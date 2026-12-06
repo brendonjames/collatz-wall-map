@@ -16,9 +16,9 @@ This repository does **not** accept full proof claims. We only accept:
 
 ## The Wall Map (Three Volumes — Builds 97A–272)
 
-* **Volume 1 (Builds 97A–202):** [Collatz Shop Log & Statistical Graveyard](vol1-collatz-shop-log) — Empirical lab log, exact laws, and the six statistical traps that killed our false positives.
-* **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](vol2-coupling-seam-monograph) — Formal structural obstructions, Base-6 light-cone board dynamics, unconditional theorems, and the real half-circle shadow $Z$.
-* **Volume 3 (Builds 249–272):** [Obstruction Taxonomy & Global/Non-Abelian Closures](vol3-obstruction-taxonomy) — Unifies Collatz and Erdős #406 around the Free/Forced Seam, audits all prior builds into Buckets A–D, and closes delayed potentials (Build 270), 2-Mahler $\odot$ 3-Mahler Hadamard overlaps (Build 271), and non-abelian Conway tiling groups (Build 272).
+* **Volume 1 (Builds 97A–202):** [Collatz Shop Log & Statistical Graveyard](vol1-collatz-shop-log.pdf) — Empirical lab log, exact laws, and the six statistical traps that killed our false positives.
+* **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](vol2-coupling-seam-monograph.pdf) — Formal structural obstructions, Base-6 light-cone board dynamics, unconditional theorems, and the real half-circle shadow $Z$.
+* **Volume 3 (Builds 249–272):** [Obstruction Taxonomy & Global/Non-Abelian Closures](vol3-obstruction-taxonomy.pdf) — Unifies Collatz and Erdős #406 around the Free/Forced Seam, audits all prior builds into Buckets A–D, and closes delayed potentials (Build 270), 2-Mahler $\odot$ 3-Mahler Hadamard overlaps (Build 271), and non-abelian Conway tiling groups (Build 272).
 
 ---
 
