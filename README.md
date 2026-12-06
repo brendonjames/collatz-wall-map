@@ -1,12 +1,49 @@
 # The Collatz Wall: Obstruction Map & AI Stress-Test
 
-An open-source map of the mathematical obstructions blocking a proof of the Collatz Conjecture—and a negative-result benchmark for frontier AI models.
+An open-source map of the mathematical obstructions blocking a proof of the **Collatz Conjecture** and **Erdős Problem #406**—and a negative-result benchmark for frontier AI models.
 
-**Core Rule:** This repository does **not** accept full proof claims. We only accept:
-1. **Obstruction Maps:** Documenting a mathematical framework thrown at Collatz and the exact structural or Diophantine wall where it breaks.
-2. **Formalized Sub-Lemmas:** Clean reformulations or partial results.
-3. **AI Benchmark Runs:** Testing whether frontier models recognize the wall or hallucinate bogus proofs.
+*Maintained by Brendon James Thomson, former Pure Mathematics PhD student at the University of Toronto.*
 
-## The Wall Map (Two-Part Drop)
-* **Volume 1 (Builds 97A–201):** [Collatz Shop Log & Statistical Graveyard](./vol1-collatz-shop-log.pdf) — Empirical lab log, exact laws, and the six statistical traps that killed our false positives.
-* **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](./vol2-coupling-seam-monograph.pdf) — Formal structural obstructions, unconditional theorems, and the real half-circle shadow $Z$.
+---
+
+## Core Rule
+This repository does **not** accept full proof claims. We only accept:
+1. **Obstruction Maps:** Documenting a mathematical framework thrown at Collatz or Erdős #406 and the exact structural, spectral, or Diophantine wall where it breaks.
+2. **Formalized Sub-Lemmas:** Clean reformulations, unconditional partial results, or exact algebraic reductions.
+3. **AI Benchmark Runs:** Testing whether frontier models recognize the wall or hallucinate bogus proofs when subjected to lethal negative controls.
+
+---
+
+## The Wall Map (Three Volumes — Builds 97A–272)
+
+* **Volume 1 (Builds 97A–202):** [Collatz Shop Log & Statistical Graveyard](vol1-collatz-shop-log.pdf) — Empirical lab log, exact laws, and the six statistical traps that killed our false positives.
+* **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](vol2-coupling-seam-monograph.pdf) — Formal structural obstructions, Base-6 light-cone board dynamics, unconditional theorems, and the real half-circle shadow $Z$.
+* **Volume 3 (Builds 249–272):** [Obstruction Taxonomy & Global/Non-Abelian Closures](VOLUME_3.pdf) — Unifies Collatz and Erdős #406 around the Free/Forced Seam, audits all prior builds into Buckets A–D, and closes delayed potentials (Build 270), 2-Mahler $\odot$ 3-Mahler Hadamard overlaps (Build 271), and non-abelian Conway tiling groups (Build 272).
+
+---
+
+## Executive Thesis: The Three-Legged Wall (Audit 269)
+
+Across 272 builds, every proof strategy tested fails to hold three legs simultaneously:
+1. **Digits (Exact Arithmetic):** Valuations, carries, integrality, and phase/location.
+2. **Real Size:** Positivity, magnitude, and the infinite zero-tail ("cold feed") above a positive integer's top bit.
+3. **Pointwise Aperiodic Infinite Horizon:** A forward statement about every seed, past its own bit-length, along an orbit that need not repeat.
+
+| Bucket | Content | Characteristic Failure |
+| :--- | :--- | :--- |
+| **A** | Digits only (mirror-blind) | Holds verbatim on negative integers ($-1, -5, -17$); cannot separate positive from negative dynamics. |
+| **B** | Size only / continuum | Height bounds and real-line dynamics; blind to integrality at primes $p \ge 5$. |
+| **C** | Blurred (averages, $L^1/L^2$ magnitudes) | Reads moduli, not phases; loses a power of the scale (e.g., $X^{0.28}$ on #406) or proves only "almost all." |
+| **D** | Finite / pointwise / periodic | Exact on fixed rungs, moduli, or closed loops; never crosses the forced-zone seam for aperiodic orbits. |
+
+---
+
+## Lethal-Control Gauntlet
+Every build is audited against mandatory negative controls before any claim is recorded:
+* **$5x+1$:** Catches tools blind to the $\log_2 q < 2$ vs. $\log_2 q > 2$ growth threshold.
+* **Negative $3x+1$ cycles ($-1, -5, -17$):** Catches sign-blind (Bucket A) invariants.
+* **Base 4 for Erdős #406:** Every even $n$ is a hit; catches base-blind spectral or algebraic arguments.
+* **$B_3$ vs. $B_{3,2}$:** Provably convergent cooldown machine vs. worst-block $9/8$ boundary case.
+* **Rational / $2$-adic ghosts ($251/13$, $76/5$):** Catches tools blind to integrality at primes $p \ge 5$.
+
+**Standing Loop Floor:** $10{,}781{,}274$ odd steps (Vol. 1, Build 118). **Wall Break:** None.
