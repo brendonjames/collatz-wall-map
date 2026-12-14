@@ -1,0 +1,3 @@
+familymc409 p 5 q 4 a 2 K 60 families 100000 TMAX 30000 seed 14
+SIGMA shared 0.015369 indep 0.016270 realized 0.015428 ratio shared/indep 0.9446  C_shared 26.03 C_indep 24.58 C_realized 25.93  (steps 18666378, width 642975723.6)
+SURV x P(T>x):  10:7.87+-0.03  30:14.08+-0.06  100:20.06+-0.14  300:23.01+-0.26  1000:24.79+-0.50  3000:25.80+-0.88  10000:27.60+-1.66  30000:0.00+-0.00

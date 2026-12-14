@@ -1,0 +1,21 @@
+# Build 411 E4 chaptered commits (state just before commit 4)
+
+$ git log --oneline -n 5
+b7d8b09 Volume 5 Arc III: Builds 368-398 (carry jump, age renewal, skew/sparse-half arc)
+5a63124 Volume 5 Arc II: Builds 336-367 (window potentials, skew-adic v1, gauntlet)
+72b8b30 Volume 5 Arc I: Builds 278-335 (foundations, sparse cones, tubes, seam specs)
+c36ab1e Update README.md
+6017438 Update README.md
+
+$ git count-objects -vH (after commits 1-3, loose objects)
+count: 2968
+size: 36.54 MiB
+in-pack: 7
+packs: 1
+size-pack: 2.19 MiB
+prune-packable: 0
+garbage: 0
+size-garbage: 0 bytes
+
+Commit 4 (Arc IV, Builds 399-411 + MASTER_BRIEF_278_410.md + BLINDSPOT sync + README + reposync411/) follows;
+its hash, the final pack size and the push result are recorded in the project-folder copy of this file and the thread report.

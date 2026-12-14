@@ -1,0 +1,51 @@
+B32 h= 1 kappa=0: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -2/3 0 0 0 1/3 1 1/3 -1   mean 0
+   x_h(b), b = 0..7: -2/3 0 0 0 2/3 2 1 -1   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B32 h= 9 kappa=2: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -2/3 0 0 0 1/3 1 1/3 -1   mean 0
+   x_h(b), b = 0..7: -2/3 0 0 0 2/3 2 1 -1   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B32 h=17 kappa=4: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -2/3 0 0 0 1/3 1 1/3 -1   mean 0
+   x_h(b), b = 0..7: -2/3 0 0 0 2/3 2 1 -1   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B32 h=25 kappa=6: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -2/3 0 0 0 1/3 1 1/3 -1   mean 0
+   x_h(b), b = 0..7: -2/3 0 0 0 2/3 2 1 -1   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B32 worst phase: 3-bit thresholds d 1/18, X 5/36
+B32P h= 1 kappa=0: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -1/3 2/3 -1/3 -2/3 0 1/3 2/3 -1/3   mean 0
+   x_h(b), b = 0..7: 0 4/3 -1/3 -2/3 0 2/3 4/3 -1/3   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/12 = 0.083333;  X < 2/3: TV < 5/24 = 0.208333
+B32P h= 9 kappa=2: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -1/3 2/3 -1/3 -2/3 0 1/3 2/3 -1/3   mean 0
+   x_h(b), b = 0..7: 0 4/3 -1/3 -2/3 0 2/3 4/3 -1/3   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/12 = 0.083333;  X < 2/3: TV < 5/24 = 0.208333
+B32P h=17 kappa=4: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -1/3 2/3 -1/3 -2/3 0 1/3 2/3 -1/3   mean 0
+   x_h(b), b = 0..7: 0 4/3 -1/3 -2/3 0 2/3 4/3 -1/3   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/12 = 0.083333;  X < 2/3: TV < 5/24 = 0.208333
+B32P h=25 kappa=6: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: -1/3 2/3 -1/3 -2/3 0 1/3 2/3 -1/3   mean 0
+   x_h(b), b = 0..7: 0 4/3 -1/3 -2/3 0 2/3 4/3 -1/3   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/12 = 0.083333;  X < 2/3: TV < 5/24 = 0.208333
+B32P worst phase: 3-bit thresholds d 1/12, X 5/24
+B52 h= 1 kappa=0: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: 0 1/3 1 1/3 -1 -2/3 0 0   mean 0
+   x_h(b), b = 0..7: 0 2/3 2 1 -1 -2/3 0 0   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B52 h= 9 kappa=2: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: 0 1/3 1 1/3 -1 -2/3 0 0   mean 0
+   x_h(b), b = 0..7: 0 2/3 2 1 -1 -2/3 0 0   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B52 h=17 kappa=4: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: 0 1/3 1 1/3 -1 -2/3 0 0   mean 0
+   x_h(b), b = 0..7: 0 2/3 2 1 -1 -2/3 0 0   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B52 h=25 kappa=6: factorization D = M r(b), X = M x(b) on all 32 u: True
+   r_h(b), b = 0..7: 0 1/3 1 1/3 -1 -2/3 0 0   mean 0
+   x_h(b), b = 0..7: 0 2/3 2 1 -1 -2/3 0 0   mean 1/4
+   sharp 3-bit thresholds on nu: d < 1/9 iff-margin TV < 1/18 = 0.055556;  X < 2/3: TV < 5/36 = 0.138889
+B52 worst phase: 3-bit thresholds d 1/18, X 5/36

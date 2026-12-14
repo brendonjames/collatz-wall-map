@@ -1,0 +1,86 @@
+# Build 411 P0 audit
+root: /home/user/collatz-wall-map
+
+## git state
+$ git status --short | head
+## main...origin/main
+(untracked: 132 build folders (278-410), reposync411/ and .gitignore, staged from the project folder)
+$ git log -n 5 --oneline
+c36ab1e Update README.md
+6017438 Update README.md
+0e74e44 Update README.md
+89b1082 Add files via upload
+99c005a Update README.md
+$ git remote -v
+origin	https://github.com/brendonjames/collatz-wall-map (fetch)
+origin	https://github.com/brendonjames/collatz-wall-map (push)
+
+## tree: 3142 files, 87.7 MB
+
+## files > 25 MB
+count >25MB: 0  >45MB: 0  >95MB: 0
+
+## compiled binaries
+ELF               62936  multibinge358/scripts/cb358.bin
+count binaries: 1
+
+## __pycache__ / .dSYM dirs
+axes324/scripts/__pycache__/
+base6_291/scripts/__pycache__/
+borrowlaw282/scripts/__pycache__/
+carrydeficit302/scripts/__pycache__/
+carryjump371/scripts/__pycache__/
+closure297/scripts/__pycache__/
+coldfeed278/scripts/__pycache__/
+complexity284/scripts/__pycache__/
+cosetsieve311/scripts/__pycache__/
+criticaltube289/scripts/__pycache__/
+cyclotail341/scripts/__pycache__/
+defectmeter361/scripts/__pycache__/
+dual32_353/scripts/__pycache__/
+dualsqueeze290/scripts/__pycache__/
+emptycell281/scripts/__pycache__/
+excursion303/scripts/__pycache__/
+fibercancel339/scripts/__pycache__/
+floors338/scripts/__pycache__/
+floors368/scripts/__pycache__/
+frobmod366/scripts/__pycache__/
+frontslice370/scripts/__pycache__/
+fullcollatz298/scripts/__pycache__/
+gibbsfreeze340/scripts/__pycache__/
+invariance323/scripts/__pycache__/
+lens287/scripts/__pycache__/
+logwindow285/scripts/__pycache__/
+mahlerz321/scripts/__pycache__/
+milestone320/scripts/__pycache__/
+nestedblock372/scripts/__pycache__/
+nonhomog292/scripts/__pycache__/
+oddwrap362/scripts/__pycache__/
+pingpongtree319/scripts/__pycache__/
+polyfiber342/scripts/__pycache__/
+primerelay333/scripts/__pycache__/
+projprox365/scripts/__pycache__/
+r4ghost337/scripts/__pycache__/
+radheight364/scripts/__pycache__/
+runfive363/scripts/__pycache__/
+skewadic347/scripts/__pycache__/
+skewghosts349/scripts/__pycache__/
+skewspec356/scripts/__pycache__/
+thetacouple369/scripts/__pycache__/
+threeswitch335/scripts/__pycache__/
+twobit318/scripts/__pycache__/
+xray322/__pycache__/
+count: 45
+
+## scope note
+Audited tree = the repository clone (`brendonjames/collatz-wall-map`, HEAD c36ab1e, "Update README.md")
+after staging the Builds 278-411 folders. Before Build 411 the repository held only README.md and
+the four volume PDFs (no build folders); the "Build 277" state lives in the README text and vol4 PDF.
+Whole project folder (all builds, not pushed): one file above 25 MB, deeplean202/raw/long_K34.txt
+(30,752,097 bytes = 29.33 MB, under the 45 MB warning line, outside this push).
+
+## dispositions
+multibinge358/scripts/cb358.bin  ELF executable -> ignored by `*.bin`. Rebuild:
+  gcc -O2 -fopenmp -o multibinge358/scripts/cb358.bin multibinge358/scripts/cone_binges358.c -lm
+45 __pycache__/ dirs -> ignored by `__pycache__/` (left on disk, never deleted).
+Files > 95 MB: none, so no regenerable dump needed an exclusion.

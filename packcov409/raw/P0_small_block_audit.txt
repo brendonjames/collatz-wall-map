@@ -1,0 +1,13 @@
+folders using a windowed engine: ['agerenewal375', 'bingeexit332', 'defectmeter361', 'harness294', 'holdouts376', 'nineadic393', 'skewspec356', 'threeswitch335', 'tuberenewal346', 'windowtube330']
+engine invocations found: 4
+block sizes used (count): B=128: 4
+invocations with B <= 15: 0
+
+Manual read of every command line in those folders that launches a windowed engine (regress375.sh, unfixed375.sh, shared375.sh,
+job376.sh, low376.sh, sweep346.sh, sweep330.sh, the RESUME lines quoted in 330/346/376 reports, 330 raw/CTRL.txt):
+  production runs (sweeps, holdouts, ck454 / [6, 262144] / (2^19, 2^20] octaves, 4171, 454000, 108252, 975127): BLK = 128 (330 state check: 150)
+  small-B runs found: 330 CTRL [5,6] B32 BLK7 (EXTINCT 33) and [77,78] B5 BLK7 (EXTINCT 5476); 346's B = 7 control on 454000 (the bug, explained in 375);
+                      375's own regression / unfixed-engine runs at B = 1..16 (deliberate).
+Re-certified on the fixed engine (windowtube375.c, compiled from 375's source), exact per-step widths (STEPS file md5):
+  [77,78] B5 to extinction: B=1, 7, 128 all EXTINCT 5476 peak 258, STEPS md5 7c57bede... identical (5,477 lines)
+  [5,6] B32: B=1, 7, 128 all EXTINCT 33, STEPS md5 2eecf7ea... identical

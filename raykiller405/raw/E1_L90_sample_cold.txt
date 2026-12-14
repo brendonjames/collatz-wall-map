@@ -1,0 +1,7 @@
+L 90 v2 3 lifts per residue 59225 residues 2000 cells 118450000
+ per-residue min joint bound: 52:6 54:29 56:115 58:321 60:678 62:684 64:167
+ survivors below 48: 0   NewMod 1237308404330945994116365296000
+
+real	0m8.473s
+user	0m8.439s
+sys	0m0.000s

@@ -1,0 +1,162 @@
+=== B32: phases h mod 32 = [1, 9, 17, 25]
+  h= 1 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h= 1 D: values -1/4 -1/2 -1/2 -1 0 0 0 0 0 0 0 0 0 0 0 0 1/8 1/4 1/4 1/2 3/8 3/4 3/4 3/2 1/8 1/4 1/4 1/2 -3/8 -3/4 -3/4 -3/2
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h= 1 X: values -1/4 -1/2 -1/2 -1 0 0 0 0 0 0 0 0 0 0 0 0 1/4 1/2 1/2 1 3/4 3/2 3/2 3 3/8 3/4 3/4 3/2 -3/8 -3/4 -3/4 -3/2
+        binary-character support (28 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.045226  X: 0.103448
+  h= 9 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h= 9 D: values 1/8 1/4 0 -1 -3/8 3/4 0 0 -1/4 1/4 1/4 0 0 -3/4 3/4 0 0 -1/2 1/4 1/2 0 0 -3/4 3/2 1/8 0 -1/2 1/2 3/8 0 0 -3/2
+        binary-character support (22 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h= 9 X: values 3/8 1/2 0 -1 -3/8 3/2 0 0 -1/4 3/4 1/2 0 0 -3/4 3/2 0 0 -1/2 3/4 1 0 0 -3/4 3 1/4 0 -1/2 3/2 3/4 0 0 -3/2
+        binary-character support (26 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.045226  X: 0.103448
+  h=17 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h=17 D: values 1/8 -1/2 1/4 -1 3/8 0 3/4 0 1/8 0 1/4 0 -3/8 0 -3/4 0 -1/4 1/4 -1/2 1/2 0 3/4 0 3/2 0 1/4 0 1/2 0 -3/4 0 -3/2
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h=17 X: values 1/4 -1/2 1/2 -1 3/4 0 3/2 0 3/8 0 3/4 0 -3/8 0 -3/4 0 -1/4 1/2 -1/2 1 0 3/2 0 3 0 3/4 0 3/2 0 -3/4 0 -3/2
+        binary-character support (28 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.045226  X: 0.103448
+  h=25 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h=25 D: values 0 1/4 1/4 -1 0 3/4 -3/4 0 1/8 1/4 -1/2 0 3/8 -3/4 0 0 1/8 -1/2 0 1/2 -3/8 0 0 3/2 -1/4 0 1/4 1/2 0 0 3/4 -3/2
+        binary-character support (22 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h=25 X: values 0 1/2 3/4 -1 0 3/2 -3/4 0 1/4 3/4 -1/2 0 3/4 -3/4 0 0 3/8 -1/2 0 1 -3/8 0 0 3 -1/4 0 1/2 3/2 0 0 3/2 -3/2
+        binary-character support (26 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.045226  X: 0.103448
+  B32 worst phase: theta_LP(d) = 1/32 = 0.031250;  theta_LP(X) = 37/416 = 0.088942;  373 worst-phase theta = 0.030000
+=== B32P: phases h mod 32 = [1, 9, 17, 25]
+  h= 1 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h= 1 D: values -1/8 -1/4 -1/4 -1/2 1/4 1/2 1/2 1 -1/8 -1/4 -1/4 -1/2 -1/4 -1/2 -1/2 -1 0 0 0 0 1/8 1/4 1/4 1/2 1/4 1/2 1/2 1 -1/8 -1/4 -1/4 -1/2
+        binary-character support (20 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h= 1 X: values 0 0 0 0 1/2 1 1 2 -1/8 -1/4 -1/4 -1/2 -1/4 -1/2 -1/2 -1 0 0 0 0 1/4 1/2 1/2 1 1/2 1 1 2 -1/8 -1/4 -1/4 -1/2
+        binary-character support (28 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 5/96 = 0.052083 (move mass to g_max = 5/6; 373 formula 0.044118)
+        LP threshold X < 2/3: theta_LP = 37/256 = 0.144531  (373-style formula 0.101351)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.048533  X: 0.111569;  binary d: 0.059603  X: 0.132743
+  h= 9 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h= 9 D: values 1/4 0 -1/4 -1/2 -1/8 1/4 -1/2 1 -1/8 1/2 0 -1/2 1/4 -1/4 1/4 -1 -1/8 -1/4 1/2 0 -1/4 1/2 -1/4 1/2 0 -1/4 -1/4 1 1/8 -1/2 1/2 -1/2
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h= 9 X: values 1/2 0 -1/4 0 -1/8 1/2 -1/2 2 0 1 0 -1/2 1/2 -1/4 1/2 -1 -1/8 0 1 0 -1/4 1 -1/4 1 0 -1/4 0 2 1/4 -1/2 1 -1/2
+        binary-character support (26 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 5/96 = 0.052083 (move mass to g_max = 5/6; 373 formula 0.044118)
+        LP threshold X < 2/3: theta_LP = 37/256 = 0.144531  (373-style formula 0.101351)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.048533  X: 0.111569;  binary d: 0.055215  X: 0.129683
+  h=17 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h=17 D: values 0 -1/4 0 -1/2 1/8 1/2 1/4 1 1/4 -1/4 1/2 -1/2 -1/8 -1/2 -1/4 -1 -1/8 0 -1/4 0 1/4 1/4 1/2 1/2 -1/8 1/2 -1/4 1 -1/4 -1/4 -1/2 -1/2
+        binary-character support (20 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h=17 X: values 0 0 0 0 1/4 1 1/2 2 1/2 -1/4 1 -1/2 -1/8 -1/2 -1/4 -1 0 0 0 0 1/2 1/2 1 1 -1/8 1 -1/4 2 -1/4 -1/4 -1/2 -1/2
+        binary-character support (28 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 5/96 = 0.052083 (move mass to g_max = 5/6; 373 formula 0.044118)
+        LP threshold X < 2/3: theta_LP = 37/256 = 0.144531  (373-style formula 0.101351)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.048533  X: 0.111569;  binary d: 0.059603  X: 0.132743
+  h=25 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h=25 D: values -1/8 0 1/2 -1/2 -1/4 1/4 -1/4 1 0 1/2 -1/4 -1/2 1/8 -1/4 1/2 -1 1/4 -1/4 -1/4 0 -1/8 1/2 -1/2 1/2 -1/8 -1/4 0 1 1/4 -1/2 1/4 -1/2
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h=25 X: values -1/8 0 1 0 -1/4 1/2 -1/4 2 0 1 0 -1/2 1/4 -1/4 1 -1 1/2 0 -1/4 0 -1/8 1 -1/2 1 0 -1/4 0 2 1/2 -1/2 1/2 -1/2
+        binary-character support (26 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 5/96 = 0.052083 (move mass to g_max = 5/6; 373 formula 0.044118)
+        LP threshold X < 2/3: theta_LP = 37/256 = 0.144531  (373-style formula 0.101351)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.048533  X: 0.111569;  binary d: 0.055215  X: 0.129683
+  B32P worst phase: theta_LP(d) = 5/96 = 0.052083;  theta_LP(X) = 37/256 = 0.144531;  373 worst-phase theta = 0.044118
+=== B52: phases h mod 32 = [1, 9, 17, 25]
+  h= 1 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h= 1 D: values 0 0 0 0 1/8 1/4 1/4 1/2 3/8 3/4 3/4 3/2 1/8 1/4 1/4 1/2 -3/8 -3/4 -3/4 -3/2 -1/4 -1/2 -1/2 -1 0 0 0 0 0 0 0 0
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h= 1 X: values 0 0 0 0 1/4 1/2 1/2 1 3/4 3/2 3/2 3 3/8 3/4 3/4 3/2 -3/8 -3/4 -3/4 -3/2 -1/4 -1/2 -1/2 -1 0 0 0 0 0 0 0 0
+        binary-character support (28 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.051429  X: 0.121294
+  h= 9 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h= 9 D: values 0 -3/4 3/4 0 0 -1/2 1/4 1/2 0 0 -3/4 3/2 1/8 0 -1/2 1/2 3/8 0 0 -3/2 1/8 1/4 0 -1 -3/8 3/4 0 0 -1/4 1/4 1/4 0
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h= 9 X: values 0 -3/4 3/2 0 0 -1/2 3/4 1 0 0 -3/4 3 1/4 0 -1/2 3/2 3/4 0 0 -3/2 3/8 1/2 0 -1 -3/8 3/2 0 0 -1/4 3/4 1/2 0
+        binary-character support (26 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.046632  X: 0.107399
+  h=17 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h=17 D: values -3/8 0 -3/4 0 -1/4 1/4 -1/2 1/2 0 3/4 0 3/2 0 1/4 0 1/2 0 -3/4 0 -3/2 1/8 -1/2 1/4 -1 3/8 0 3/4 0 1/8 0 1/4 0
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h=17 X: values -3/8 0 -3/4 0 -1/4 1/2 -1/2 1 0 3/2 0 3 0 3/4 0 3/2 0 -3/4 0 -3/2 1/4 -1/2 1/2 -1 3/4 0 3/2 0 3/8 0 3/4 0
+        binary-character support (28 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.051429  X: 0.121294
+  h=25 M: values 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2 3/8 3/4 3/4 3/2
+        binary-character support (4 modes incl. 0): [0, 1, 2, 3]
+        cyclic-character support (4 modes incl. 0): [0, 8, 16, 24]
+  h=25 D: values 3/8 -3/4 0 0 1/8 -1/2 0 1/2 -3/8 0 0 3/2 -1/4 0 1/4 1/2 0 0 3/4 -3/2 0 1/4 1/4 -1 0 3/4 -3/4 0 1/8 1/4 -1/2 0
+        binary-character support (24 modes incl. 0): [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (24 modes incl. 0): [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31]
+  h=25 X: values 3/4 -3/4 0 0 3/8 -1/2 0 1 -3/8 0 0 3 -1/4 0 1/2 3/2 0 0 3/2 -3/2 0 1/2 3/4 -1 0 3/2 -3/4 0 1/4 3/4 -1/2 0
+        binary-character support (26 modes incl. 0): [0, 1, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+        cyclic-character support (28 modes incl. 0): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+        means: M 27/32 (27/32 = 27/32), D 0, X 27/128 (= M/4: True)
+        LP threshold d < 1/9: theta_LP = 1/32 = 0.031250 (move mass to g_max = 4/3; 373 formula 0.030000)
+        LP threshold X < 2/3: theta_LP = 37/416 = 0.088942  (373-style formula 0.070755)
+        character-norm thresholds (max nonzero-mode bias of pi): cyclic d: 0.043242  X: 0.099740;  binary d: 0.046632  X: 0.107399
+  B52 worst phase: theta_LP(d) = 1/32 = 0.031250;  theta_LP(X) = 37/416 = 0.088942;  373 worst-phase theta = 0.030000

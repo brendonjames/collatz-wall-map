@@ -1,0 +1,7 @@
+C1 B5: sum P0 = (1/2) sum M on the uniform law, phases h = 1, 5 mod 8: [True, True]  -> step ratio 9/8 > 1 even when perfectly uniform: no threshold (theta = 0). PASS
+C2 B32 ghosts (-5, -9): kernel D/M per phase [-5: D/M=1/3 -9: D/M=1 | -5: D/M=1/3 -9: D/M=1 | -5: D/M=1/3 -9: D/M=1 | -5: D/M=1/3 -9: D/M=1];  pi_28(ghost mod 32) = 0.0315, 0.0314 (uniform 0.03125)
+C2 B32P ghosts (7, -5): kernel D/M per phase [7: D/M=2/3 -5: D/M=2/3 | 7: D/M=2/3 -5: D/M=2/3 | 7: D/M=2/3 -5: D/M=2/3 | 7: D/M=2/3 -5: D/M=2/3];  pi_28(ghost mod 32) = 0.2928, 0.0105 (uniform 0.03125)
+C3 B32P: min TV3 over n = 1..27 = 0.3255 (threshold 1/12 = 0.0833); min d_(n+1) = 0.1685  caught: True
+C4 3-bit LP sharpness: the two-point move of size theta gives d = 1/9 exactly, 0.999 theta gives d < 1/9, all machines and phases: PASS
+C5 B32: TV3(nu_n) < TV5(pi_n) for every n = 10..27: True
+C5 B52: TV3(nu_n) < TV5(pi_n) for every n = 10..27: True

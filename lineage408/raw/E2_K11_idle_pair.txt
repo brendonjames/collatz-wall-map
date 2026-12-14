@@ -1,0 +1,2 @@
+wall 151.4 s  rate 850.0 M nodes/s
+wall 109.2 s  rate 1178.9 M nodes/s

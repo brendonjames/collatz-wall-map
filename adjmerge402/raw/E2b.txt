@@ -1,0 +1,8 @@
+p =  3 (ord_p 2 = 2, admissible density 0.667), t = 20: lemma holds on every prefix; observed / cell-smoothed random by k:
+    k=2: 6/6 = 1.000, k=4: 54/54 = 1.000, k=6: 486/486 = 1.000, k=8: 4374/4374 = 1.000, k=10: 30732/38777 = 0.793, k=12: 57741/105572 = 0.547, k=14: 25891/38505 = 0.672, k=16: 3863/4844 = 0.797
+p =  5 (ord_p 2 = 4, admissible density 0.800), t = 20: lemma holds on every prefix; observed / cell-smoothed random by k:
+    k=2: 20/20 = 1.000, k=4: 500/496 = 1.008, k=6: 11160/11611 = 0.961, k=8: 86530/103412 = 0.837, k=10: 168428/182569 = 0.923, k=12: 123332/125929 = 0.979, k=14: 38622/38760 = 0.996, k=16: 4844/4845 = 1.000
+p =  7 (ord_p 2 = 3, admissible density 0.429), t = 20: lemma holds on every prefix; observed / cell-smoothed random by k:
+    k=2: 21/21 = 1.002, k=4: 850/749 = 1.136, k=6: 14971/26184 = 0.572, k=8: 83337/122752 = 0.679, k=10: 155323/184614 = 0.841, k=12: 117780/125969 = 0.935, k=14: 37958/38760 = 0.979, k=16: 4827/4845 = 0.996
+p = 17 (ord_p 2 = 8, admissible density 0.471), t = 20: lemma holds on every prefix; observed / cell-smoothed random by k:
+    k=2: 97/78 = 1.240, k=4: 3972/4450 = 0.893, k=6: 37135/38691 = 0.960, k=8: 125144/125968 = 0.993, k=10: 184661/184756 = 0.999, k=12: 125969/125970 = 1.000, k=14: 38760/38760 = 1.000, k=16: 4845/5033 = 0.963

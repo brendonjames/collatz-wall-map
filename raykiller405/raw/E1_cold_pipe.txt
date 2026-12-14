@@ -1,0 +1,14 @@
+== stage L = 60 (o_L = 441727494120), input 830 cells, Mod = 39790525525565592960
+L 60 v2 4 lifts per residue 525041 residues 830 cells 435784030
+ per-residue min joint bound: 46:830
+ survivors below 48: 2352090   NewMod 20891657312468484493311360
+   survivors: 2352090
+   (first attempt at this stage crashed: fixed-size input buffer of 2^20 rows; buffer now grows; stage re-run)
+== stage L = 45 (o_L = 12205809000), input 2352090 cells, Mod = 20891657312468484493311360
+   (ABORTED by hand: L = 45 lets ~43% of cells through and the survivor file filled the scratch disk; replaced by the L = 90 stage below)
+== stage L = 90 (o_L = 1209119645349000), input 2352090 cells (the L = 60 survivors), Mod = 20891657312468484493311360
+L 90 v2 3 lifts per residue 59225 residues 2352090 cells 139302530250
+ per-residue min joint bound: 48:575 50:2235 52:10518 54:34534 56:133289 58:371445 60:813412 62:821085 64:163840 66:1157
+ survivors below 48: 0   NewMod 1237308404330945994116365296000
+   survivors: 0
+DONE

@@ -1,0 +1,56 @@
+P0.1a p = 3: brute force over r < 2^t equals the distinct-state propagation at t = 8, 12, 16
+P0.1a p = 5: brute force over r < 2^t equals the distinct-state propagation at t = 8, 12, 16
+P0.1b p =  3, prefix length 10: affine states U = 438 (57.2% merged); distinct residual bit functions at horizon h = 2,4,6,8,10: [8, 64, 288, 426, 437]
+P0.1b p =  5, prefix length 10: affine states U = 924 (9.8% merged); distinct residual bit functions at horizon h = 2,4,6,8,10: [4, 64, 374, 710, 895]
+P0.1b p =  7, prefix length 10: affine states U = 844 (17.6% merged); distinct residual bit functions at horizon h = 2,4,6,8,10: [8, 32, 341, 652, 806]
+P0.1b p =  9, prefix length 10: affine states U = 1000 (2.3% merged); distinct residual bit functions at horizon h = 2,4,6,8,10: [4, 32, 378, 754, 943]
+P0.1b p = 17, prefix length 10: affine states U = 1021 (0.3% merged); distinct residual bit functions at horizon h = 2,4,6,8,10: [4, 16, 251, 773, 957]
+P0.1c p = 3, flip bit 0: orbits of x and x + 2^0 are equal at the same step within 64 steps (the wave death of 348) for 33275/65536 = 50.8% of x < 2^16
+P0.1c p = 3, flip bit 8: orbits of x and x + 2^8 are equal at the same step within 64 steps (the wave death of 348) for 12946/65536 = 19.8% of x < 2^16
+P0.1c p = 5, flip bit 0: orbits of x and x + 2^0 are equal at the same step within 64 steps (the wave death of 348) for 452/65536 = 0.7% of x < 2^16
+P0.1c p = 5, flip bit 8: orbits of x and x + 2^8 are equal at the same step within 64 steps (the wave death of 348) for 78/65536 = 0.1% of x < 2^16
+E2 p =  3, t = 20: distinct states 246912, random-occupancy expectation 389270, ratio 0.6343
+    k =  2: prefixes     190, distinct c       6 (0.032 of prefixes), range [1, 8] -> 5 admissible bins; random expects 5; observed/random 1.2000
+    k =  4: prefixes    4845, distinct c      54 (0.011 of prefixes), range [1, 80] -> 53 admissible bins; random expects 53; observed/random 1.0189
+    k =  6: prefixes   38760, distinct c     486 (0.013 of prefixes), range [1, 728] -> 485 admissible bins; random expects 485; observed/random 1.0021
+    k =  8: prefixes  125970, distinct c    4374 (0.035 of prefixes), range [1, 6560] -> 4373 admissible bins; random expects 4373; observed/random 1.0002
+    k = 10: prefixes  184756, distinct c   30732 (0.166 of prefixes), range [1, 59048] -> 39365 admissible bins; random expects 39005; observed/random 0.7879
+    k = 12: prefixes  125970, distinct c   57741 (0.458 of prefixes), range [91, 531440] -> 354233 admissible bins; random expects 106007; observed/random 0.5447
+    k = 14: prefixes   38760, distinct c   25891 (0.668 of prefixes), range [263, 4782968] -> 3188470 admissible bins; random expects 38525; observed/random 0.6721
+    k = 16: prefixes    4845, distinct c    3863 (0.797 of prefixes), range [4616, 43046720] -> 28694736 admissible bins; random expects 4845; observed/random 0.7974
+E2 p =  5, t = 20: distinct states 867196, random-occupancy expectation 936485, ratio 0.9260
+    k =  2: prefixes     190, distinct c      20 (0.105 of prefixes), range [1, 24] -> 19 admissible bins; random expects 19; observed/random 1.0527
+    k =  4: prefixes    4845, distinct c     500 (0.103 of prefixes), range [1, 624] -> 499 admissible bins; random expects 499; observed/random 1.0021
+    k =  6: prefixes   38760, distinct c   11160 (0.288 of prefixes), range [1, 15624] -> 12499 admissible bins; random expects 11937; observed/random 0.9349
+    k =  8: prefixes  125970, distinct c   86530 (0.687 of prefixes), range [1, 390624] -> 312499 admissible bins; random expects 103674; observed/random 0.8346
+    k = 10: prefixes  184756, distinct c  168428 (0.912 of prefixes), range [52, 9765624] -> 7812458 admissible bins; random expects 182588; observed/random 0.9224
+    k = 12: prefixes  125970, distinct c  123332 (0.979 of prefixes), range [4974, 244133099] -> 195302500 admissible bins; random expects 125929; observed/random 0.9794
+    k = 14: prefixes   38760, distinct c   38622 (0.996 of prefixes), range [54683, 6103407552] -> 4882682296 admissible bins; random expects 38760; observed/random 0.9964
+    k = 16: prefixes    4845, distinct c    4844 (1.000 of prefixes), range [29305833, 152586649583] -> 122045875000 admissible bins; random expects 4845; observed/random 0.9998
+E2 p =  7, t = 20: distinct states 830573, random-occupancy expectation 1025790, ratio 0.8097
+    k =  2: prefixes     190, distinct c      21 (0.111 of prefixes), range [1, 46] -> 39 admissible bins; random expects 39; observed/random 0.5426
+    k =  4: prefixes    4845, distinct c     850 (0.175 of prefixes), range [1, 2398] -> 2055 admissible bins; random expects 1861; observed/random 0.4569
+    k =  6: prefixes   38760, distinct c   14971 (0.386 of prefixes), range [1, 117604] -> 100803 admissible bins; random expects 32178; observed/random 0.4653
+    k =  8: prefixes  125970, distinct c   83337 (0.662 of prefixes), range [120, 5764532] -> 4940925 admissible bins; random expects 124378; observed/random 0.6700
+    k = 10: prefixes  184756, distinct c  155323 (0.841 of prefixes), range [1999, 282472908] -> 242117922 admissible bins; random expects 184686; observed/random 0.8410
+    k = 12: prefixes  125970, distinct c  117780 (0.935 of prefixes), range [42858, 13841246024] -> 11863888428 admissible bins; random expects 125969; observed/random 0.9350
+    k = 14: prefixes   38760, distinct c   37958 (0.979 of prefixes), range [30565210, 678222568433] -> 581307431334 admissible bins; random expects 38760; observed/random 0.9793
+    k = 16: prefixes    4845, distinct c    4827 (0.996 of prefixes), range [27296188616, 33203939561125] -> 28437122890722 admissible bins; random expects 4845; observed/random 0.9963
+E2 p =  9, t = 20: distinct states 1009285, random-occupancy expectation 1041668, ratio 0.9689
+    k =  2: prefixes     190, distinct c      54 (0.284 of prefixes), range [1, 80] -> 71 admissible bins; random expects 66; observed/random 0.8168
+    k =  4: prefixes    4845, distinct c    2508 (0.518 of prefixes), range [2, 6560] -> 5830 admissible bins; random expects 3290; observed/random 0.7622
+    k =  6: prefixes   38760, distinct c   31141 (0.803 of prefixes), range [59, 531440] -> 472339 admissible bins; random expects 37212; observed/random 0.8368
+    k =  8: prefixes  125970, distinct c  118862 (0.944 of prefixes), range [337, 43046258] -> 38263041 admissible bins; random expects 125763; observed/random 0.9451
+    k = 10: prefixes  184756, distinct c  182513 (0.988 of prefixes), range [15361, 3486775028] -> 3099341927 admissible bins; random expects 184750; observed/random 0.9879
+    k = 12: prefixes  125970, distinct c  125776 (0.998 of prefixes), range [311063, 282427230407] -> 251046150528 admissible bins; random expects 125970; observed/random 0.9985
+    k = 14: prefixes   38760, distinct c   38758 (1.000 of prefixes), range [199475431, 22876338122348] -> 20334345463927 admissible bins; random expects 38760; observed/random 0.9999
+    k = 16: prefixes    4845, distinct c    4845 (1.000 of prefixes), range [839723532575, 1851682744141583] -> 1645193796096896 admissible bins; random expects 4845; observed/random 1.0000
+E2 p = 17, t = 20: distinct states 1041544, random-occupancy expectation 1047031, ratio 0.9948
+    k =  2: prefixes     190, distinct c      97 (0.511 of prefixes), range [1, 288] -> 271 admissible bins; random expects 137; observed/random 0.7102
+    k =  4: prefixes    4845, distinct c    3972 (0.820 of prefixes), range [77, 83520] -> 78535 admissible bins; random expects 4699; observed/random 0.8454
+    k =  6: prefixes   38760, distinct c   37135 (0.958 of prefixes), range [174, 24135040] -> 22715168 admissible bins; random expects 38727; observed/random 0.9589
+    k =  8: prefixes  125970, distinct c  125144 (0.993 of prefixes), range [56827, 6975538732] -> 6565159440 admissible bins; random expects 125969; observed/random 0.9935
+    k = 10: prefixes  184756, distinct c  184661 (0.999 of prefixes), range [2052878, 2015976776382] -> 1897387975063 admissible bins; random expects 184756; observed/random 0.9995
+    k = 12: prefixes  125970, distinct c  125969 (1.000 of prefixes), range [21721810380, 582615726522816] -> 548323769141117 admissible bins; random expects 125970; observed/random 1.0000
+    k = 14: prefixes   38760, distinct c   38760 (1.000 of prefixes), range [6125878363471, 168370932575618480] -> 158460994538592950 admissible bins; random expects 38757; observed/random 1.0001
+    k = 16: prefixes    4845, distinct c    4845 (1.000 of prefixes), range [15642228841960621, 48647319340543140731] -> 45770990222777581280 admissible bins; random expects 5082; observed/random 0.9534

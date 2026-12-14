@@ -1,0 +1,6 @@
+j  units  float min Q_j (grid 3^(j+7))  certified lower bound  float max Q_j   2^j*4^j   minimizer (phi, mu)   cells refined
+1     2   2.00000000   1.99000000   6.000000       8   (0.66666667, 1)   654   iv at minimizer [2.0000000000, 2.0000000000]
+2     6   4.93582223   4.91114312   33.192532      64   (0.55555556, 7)   4694   iv at minimizer [4.9358222275, 4.9358222275]
+3    18   11.06470179   11.00937829   178.292341     512   (0.48148148, 2)   39654   iv at minimizer [11.0647017944, 11.0647017944]
+4    54   25.83442081   25.70524871   947.978480    4096   (0.49382716, 2)   354606   iv at minimizer [25.8344208114, 25.8344208114]
+closed form j = 1: Q_1 = 4cos^2(pi phi) + 4cos^2(pi(phi - mu/3)) = 4 + 4 cos(pi mu/3) cos(2 pi phi - pi mu/3) >= 4 - 2 = 2 (PROVED, attained).

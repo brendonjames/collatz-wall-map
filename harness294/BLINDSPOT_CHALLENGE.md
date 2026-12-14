@@ -203,3 +203,35 @@ Builds 371–376 since the 370 note:
 - 376: [454000, 454001] alive at 1,740,000 (memory-bound; hull unmoved at 2,226 digits; D₀(ξ****) = −1.2774). Holdouts 975127, 736825, 916681 and 1003432 die at 1,476,946 / 996,894 / 976,254 / 553,672, all phantoms. Pooled C(t) ≈ 34 flat over t = 1k … 400k on 116,394 fresh cells.
 
 The blind spot is unchanged: every statistic says critical, and no proof rules out one eternal ξ.
+
+## Sync note, Build 410 (written at Build 411)
+
+Nothing in Builds 377–410 changes a rung from open to closed. Rung 4 and Rung 5 stand exactly as written. The current targets and the new traps for a grader are below.
+
+**Rung 3(a), equidistribution.** The global proved rate is still 0.897791 (339). New since 376:
+- 98.84% of units are PROVED below 0.89276: every β with ℓ(β) ≤ 11 gets 0.891713 per trit (403 addendum). The ceiling hides in the 2¹² classes of β mod 3¹² (1.16% of units).
+- The ridge cylinder never leaks: depth is frozen under lifting and the 2 × 2 transfer is diagonal (403). A "kill shot" that pins the {0,2} phase gives a constant (1/128), not a rate, so reject it.
+- Grouped pairing at any fixed bundle depth j grows at exactly √288 (406, PROVED), so it cannot beat 0.89969. 372's dip below 0.8978 was a finite-k transient. Reject any entry built on it.
+- New target: any unconditional rate below 0.89276 for **all** units, including the ridge classes mod 3¹².
+
+**Rung 3(b), the next #406 rung.** Current floors and targets:
+- Weight: wt₃(2ⁿ) ≥ 48 for n > 8 (405). Target: weight 48.
+- Co-weight: ≤ D − 12 globally (399 addendum, coverage walk COMPLETE), and ≤ D − 41 off the 2⁸ shadow ray (405). Target: co-weight 12 on the ray.
+- Run count: R = 5 is closed except the `1110010` three-pair ghost (395). The quarter-turn arrangement is immune to every 2-adic lens at any depth (PROVED), so an entry has to kill it on odd primes. 18433 kills the all-quarter-turn family at E = 4608. The full ghost at 4608 is OPEN.
+- Multi-bit:
+  - Two-bit weights 1–7, 9 and 11 are closed for every pair (389), and weight 8 is closed for i ≤ 5.
+  - Weight 8's survivors are *lifted twins*, which no congruence on the current board separates. Separating them needs a prime whose 3-clock carries 2²², and there is none below 10¹³.
+  - Four-bit weight 3 is closed: only 39, 85, 325 and 2433 (391).
+- The all-padding relay lemma (193, 257) now holds for every padding k (405). An entry may cite it.
+
+**Rung 4 and 5, what the record now shows (do not resubmit):**
+- **Real-interval arguments.** At ratio 8/9 > 1/2, the two ±2 letter images overlap and cover all of [−2, 2]. Every real number has expansions, so no real-interval argument can force a relay exit (401, Real-Shadow Overlap Wall). Every exit is 8-adic.
+- **Denominators.** A relay in ℤ[1/3] exists iff one exists in ℤ (393, PROVED: each step strips two 3s). Phantoms with power-of-3 denominators buy nothing.
+- **Thinness meters.** Key 2-naive scores 1/4 on the lethal controls (400): B₅ is the fatter set, and it has positive cycles. The carry tax scores 4/4. The two-time operator norm scores 3/4, failing C2 (410). An entry built on a key must report its score on C1–C4 from `key2audit400/scripts/key2_scoreboard.py`.
+- **Cycle-quality oracles.** A rational cycle exists for every (L, U) with 2^L > 3^U, so no inequality on the lap triple can forbid a pair. Everything an oracle buys goes through x_min < U·2^L/(3B) (396).
+- **Non-integer loops.** A loop with a non-integer periodic point costs linear seed weight per lap (390), so a loop-shadowing argument must handle the integer loops (0, 1, 7, 9 on B₃,₂).
+- **Coin bounds.** The 5-bit condition is a 3-bit condition (407). TV₃ < 1/18 holds from n = 13, but no frequency block of the 8-to-5-bit operator contracts, so a measured TV is not a proof.
+
+**Executable state.** `reposync411/scripts/run_all_verifiers411.sh` runs the seven suites (this harness, universal seam, three-switch, skew-adic, gauntlet, Key 2.0, Key 2D) for **230 / 230 PASSED**.
+
+The blind spot is unchanged: no proof rules out one eternal ξ, and no proof rules out one sparse 2ⁿ ∈ 𝒞₃.

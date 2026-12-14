@@ -1,0 +1,8 @@
+L 78 v2 3 lifts per residue 22607 residues 77725 cells 1757129075
+ per-residue min joint bound: 46:830 48:3328 50:10627 52:24810 54:24246 56:11522 58:2257 60:102 62:3
+ survivors below 48: 830   NewMod 39790525525565592960
+
+real	2m9.765s
+user	1m49.146s
+sys	0m0.107s
+830-cell set identical to 371: True 830 830

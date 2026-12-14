@@ -1,0 +1,49 @@
+E1.1 truncated word rank: rank(m, N) = number of length-m words W of the y-chart relay with P_N W P_N != 0
+      (= words realised by some n <= N with W n <= N; distinct words have disjoint domains, so rank = that count)
+  m    N=2^10: rank / words alive  N=2^12: rank / words alive  N=2^14: rank / words alive  N=2^16: rank / words alive
+   1            2 / 2                        2 / 2                        2 / 2                        2 / 2             
+   2            4 / 4                        4 / 4                        4 / 4                        4 / 4             
+   3            8 / 8                        8 / 8                        8 / 8                        8 / 8             
+   4            3 / 3                       11 / 16                      16 / 16                      16 / 16            
+   5            1 / 1                        3 / 4                        8 / 16                      32 / 32            
+   6            0 / 0                        0 / 0                        1 / 3                        7 / 15            
+   7            0 / 0                        0 / 0                        0 / 1                        1 / 4             
+   8            0 / 0                        0 / 0                        0 / 0                        0 / 1             
+   9            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  10            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  11            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  12            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  13            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  14            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  15            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  16            0 / 0                        0 / 0                        0 / 0                        0 / 0             
+  distinct words of length m <= 10 have distinct (hence disjoint) domain classes mod 8^m: True; every live step increases y on [1, 2^16): True
+
+E1.2 the cross-commutator [L-, L+] = L- L+ - L+ L-
+  y-chart: L- L+ lives on n = [23] mod 64, L+ L- on [27] mod 64; support density 2048/65535 (0.03125); n in [1, 2^16) where both products are nonzero: 0
+  z-chart: L- L+ lives on n = [30] mod 64, L+ L- on [34] mod 64; support density 2048/65535 (0.03125); n in [1, 2^16) where both products are nonzero: 0
+  B32P: L- L+ lives on n = [39] mod 64, L+ L- on [27] mod 64; support density 2048/65535 (0.03125); n in [1, 2^16) where both products are nonzero: 0
+
+E1.3 orthogonality and the adjoint defect [L*, L] = P_dom - P_ran (densities exact on a full period)
+  B32 relay y : domain density 1/4, range density 2/9; L_a L_b* = 0 and L_a* L_b = 0 for a != b (disjoint domains and ranges, P0.1)
+  B32 relay z : domain density 1/4, range density 2/9; L_a L_b* = 0 and L_a* L_b = 0 for a != b (disjoint domains and ranges, P0.1)
+  C4 B32P     : domain density 1/4, range density 2/9; L_a L_b* = 0 and L_a* L_b = 0 for a != b (disjoint domains and ranges, P0.1)
+  C2 TWIN98   : domain density 1, range density 8/9; L_a L_b* = 0 and L_a* L_b = 0 for a != b (disjoint domains and ranges, P0.1)
+  C2 3/2 relay: domain density 1/2, range density 1/3
+  3/2 ceiling ring: domain density 1, range density 2/3
+
+E1.4 the carry derivation delta_e = L_e S2op - S2op L_e, i.e. delta_e |n> = (S2(n) - S2(L_e n)) |L_e n>;
+      the table gives the carry created per step, dS2 = S2(L_e n) - S2(n), over every n in the letter's domain in [1, 2^20]
+  y L-    : 131072 states, mean dS2 = -18205/32768 = -0.5556, min -10, max +7; -7:855 -6:2755 -5:5857 -4:9455 -3:13054 -2:16239 -1:18137 +0:17785 +1:15657 +2:12950 +3:9667 +4:5638 +5:2236
+  y L+    : 131072 states, mean dS2 = -203887/131072 = -1.5555, min -18, max +7; -8:1446 -7:3022 -6:5703 -5:9152 -4:12590 -3:15452 -2:17150 -1:17186 +0:15533 +1:12840 +2:9643 +3:6132 +4:2929 +5:963
+  z L-    : 131071 states, mean dS2 = 58254/131071 = +0.4444, min -9, max +9; -6:1237 -5:3185 -4:6043 -3:9195 -2:12450 -1:15764 +0:17975 +1:17441 +2:15197 +3:12913 +4:10101 +5:6103 +6:2435
+  z L+    : 131071 states, mean dS2 = -72818/131071 = -0.5556, min -9, max +9; -7:959 -6:2900 -5:6097 -4:10189 -3:13799 -2:15942 -1:16921 +0:17309 +1:15825 +2:12213 +3:8249 +4:5436 +5:3240 +6:1404
+  B32P L+ : 131072 states, mean dS2 = -203889/131072 = -1.5555, min -10, max +8; -8:959 -7:2900 -6:6097 -5:10189 -4:13799 -3:15942 -2:16921 -1:17309 +0:15826 +1:12213 +2:8249 +3:5436 +4:3240 +5:1404
+  C1 M2   : 1048575 states, mean dS2 = 0 = +0.0000, min +0, max +0; +0:1048575
+
+E1.5 the doubling commutator [L_e, B2] = L_e B2 - B2 L_e (B2|n> = |2n>)
+  y L-  : L B2 lives on n = nothing mod 16, B2 L on [3, 11] mod 16; n in [8, 2^16) where they cancel: 0
+  y L+  : L B2 lives on n = nothing mod 16, B2 L on [7, 15] mod 16; n in [8, 2^16) where they cancel: 0
+  z L-  : L B2 lives on n = [1, 5, 9, 13] mod 16, B2 L on [2, 10] mod 16; n in [8, 2^16) where they cancel: 0
+  z L+  : L B2 lives on n = [3, 7, 11, 15] mod 16, B2 L on [6, 14] mod 16; n in [8, 2^16) where they cancel: 0
+  C1 M2 : L B2 lives on n = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] mod 16, B2 L on [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] mod 16; n in [8, 2^16) where they cancel: 65528

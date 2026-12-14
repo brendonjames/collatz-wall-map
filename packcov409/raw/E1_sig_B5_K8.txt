@@ -1,0 +1,15 @@
+familymc409 p 5 q 4 a 2 K 8 families 20000 TMAX 5000 seed 208
+SIGMA shared 0.015314 indep 0.016272 realized 0.015398 ratio shared/indep 0.9411  C_shared 26.12 C_indep 24.58 C_realized 25.98  (steps 2676041, width 18000766.3)
+SURV x P(T>x):  10:7.95+-0.06  30:14.27+-0.15  100:19.71+-0.31  300:22.91+-0.59  1000:23.95+-1.09  3000:24.15+-1.90
+GENEALOGY snapshots 12655  (pair covariance 2 sum Cov / sum Var, binned by steps since the pair's lineages split)
+  split age 1      pairs       179988  share of indep variance -0.0709  cumulative -0.0709
+  split age 2      pairs        85333  share of indep variance -0.0028  cumulative -0.0737
+  split age 3      pairs        83588  share of indep variance +0.0130  cumulative -0.0607
+  split age 4      pairs        81731  share of indep variance +0.0134  cumulative -0.0473
+  split age 5-6    pairs       157857  share of indep variance -0.0109  cumulative -0.0582
+  split age 7-8    pairs       157784  share of indep variance +0.0009  cumulative -0.0573
+  split age 9-16   pairs       606273  share of indep variance +0.0007  cumulative -0.0566
+  split age 17-32  pairs      1187008  share of indep variance +0.0001  cumulative -0.0565
+  split age 33-64  pairs      2400715  share of indep variance +0.0018  cumulative -0.0547
+  split age >64    pairs    203804877  share of indep variance -0.0069  cumulative -0.0616
+  check: (indep + all pairs)/indep = 0.9384, shared/indep at these snapshots = 0.9384

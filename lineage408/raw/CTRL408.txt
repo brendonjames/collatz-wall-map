@@ -1,0 +1,21 @@
+C1 5x+1 start 13: pure-cone life single 6 word UUUDDD | exit-scan 6 word UUUDDD | reason cone | agree True
+C1 5x+1 start 17: pure-cone life single 6 word UUDDUD | exit-scan 6 word UUDDUD | reason cone | agree True
+C1 5x+1 start 7: pure-cone life single 3000 word UDUUDUUUDUUUUDUDUDUDUUUDDUUDDDUUUDDDUDUU | exit-scan 3000 word UDUUDUUUDUUUUDUDUDUDUUUDDUUDDDUUUDDDUDUU | reason cap | agree True
+C1 5x+1 every start 1 <= x < 20000 (cap 3000): exit-scan vs single disagreements (life, word, reason) 0 ; longest life (3000, 19999)
+C1 3x+1 every start 1 <= x < 200000: exit-scan vs single disagreements 0 ; longest life (134, 35655)
+C2 a=3 register window + lagging 12-jump catch-up: 300 random z (200..2000 bits) x 120 steps = 36000 steps, mismatches 0
+C2 a=5 register window + lagging 12-jump catch-up: 300 random z (200..2000 bits) x 120 steps = 36000 steps, mismatches 0
+C3 2-adic -1      single life  400 (bits) | exit-scan life  400 (bits) | words equal True
+C3 2-adic -5      single life  400 (bits) | exit-scan life  400 (bits) | words equal True
+C3 2-adic -17     single life  400 (bits) | exit-scan life  400 (bits) | words equal True
+C3 2-adic 76/5    single life    0 (cone) | exit-scan life    0 (cone) | words equal True
+C3 2-adic 251/13  single life    7 (cone) | exit-scan life    7 (cone) | words equal True
+C4 burst3 stem [39, 47, 98] w 12: top-16 C == Python True (C skipped walks 0) best (570, 358, 380, 438)
+C4 burst3 stem [39, 47, 98] w 25: top-16 C == Python True (C skipped walks 0) best (691, 339, 530, 610)
+C4 burst3 stem [47, 98, 339] w 12: top-16 C == Python True (C skipped walks 0) best (708, 541, 575, 620)
+C4 burst3 stem [47, 98, 339] w 25: top-16 C == Python True (C skipped walks 0) best (776, 539, 541, 579)
+C4 burst3 stem [98, 339, 501] w 12: top-16 C == Python True (C skipped walks 0) best (738, 585, 617, 651)
+C4 burst3 stem [98, 339, 501] w 25: top-16 C == Python True (C skipped walks 0) best (833, 581, 639, 664)
+C4 burst3 stem [4, 45, 49] w 12: top-16 C == Python True (C skipped walks 0) best (443, 202, 225, 251)
+C4 burst3 stem [4, 45, 49] w 25: top-16 C == Python True (C skipped walks 0) best (467, 201, 222, 327)
+C4 score(): L1 and peak headroom H1 vs Python for 61 children of the K=8 champion: mismatches 0

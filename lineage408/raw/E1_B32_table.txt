@@ -1,0 +1,11 @@
+run | L(KHI=80) | slope over K=30..80 | returns at KHI | levels K where this run strictly beats every other run
+b32beam_f256.txt | 350 | 4.721 | - | 0
+b32lin_htb.txt | 350 | 4.718 | 5448072 | 0
+b32lin_rep.txt | 350 | 4.721 | 5263343 | 0
+b32lin_rep1024.txt | 353 | 4.769 | 19787350 | 12
+b32lin_rep512.txt | 353 | 4.812 | 10135806 | 0
+b32lin_s32b30.txt | 350 | 4.718 | 19390777 | 0
+b32lin_s8b20.txt | 350 | 4.718 | 7577728 | 0
+b32lin_s8b20noh.txt | 350 | 4.721 | 7404327 | 0
+b32lin_w128s32b30.txt | 341 | 4.607 | 16165903 | 0
+b32lin_w128s8b20.txt | 346 | 4.667 | 4771322 | 0

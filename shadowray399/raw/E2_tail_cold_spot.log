@@ -1,0 +1,18 @@
+# split engine, co-weight s = 11, COLD: tail stages [36, 108, 432], J = 4, A = 4, maxbits 24; EFOLD 21; max v3(2-clock) in pool 18; ROWS 3000000
+  j = 0 mod 432: dead base 24296264 kills {'530713': 24291152, '757': 5112} [21.9s, 213 MB]  (1 done, 22s)
+  j = 27 mod 432: dead base 23775284 kills {'530713': 23771684, '757': 3600} [24.4s, 213 MB]  (2 done, 46s)
+  j = 54 mod 432: dead base 24588784 kills {'530713': 24586520, '757': 2264} [21.5s, 213 MB]  (3 done, 68s)
+  j = 81 mod 432: dead base 25308440 kills {'530713': 25302512, '757': 5928} [24.5s, 216 MB]  (4 done, 92s)
+  j = 108 mod 432: dead base 24296264 kills {'530713': 24291152, '757': 5112} [23.1s, 216 MB]  (5 done, 116s)
+  j = 135 mod 432: dead base 23775284 kills {'530713': 23771684, '757': 3600} [23.0s, 216 MB]  (6 done, 138s)
+  j = 162 mod 432: dead base 24588784 kills {'530713': 24586520, '757': 2264} [28.0s, 216 MB]  (7 done, 166s)
+  j = 189 mod 432: dead base 25308440 kills {'530713': 25302512, '757': 5928} [27.0s, 216 MB]  (8 done, 193s)
+  j = 216 mod 432: dead base 24296264 kills {'530713': 24291152, '757': 5112} [23.6s, 216 MB]  (9 done, 217s)
+  j = 243 mod 432: dead base 23775284 kills {'530713': 23771684, '757': 3600} [22.1s, 216 MB]  (10 done, 239s)
+  j = 270 mod 432: dead base 24588784 kills {'530713': 24586520, '757': 2264} [22.7s, 216 MB]  (11 done, 262s)
+  j = 297 mod 432: dead base 25308440 kills {'530713': 25302512, '757': 5928} [23.4s, 216 MB]  (12 done, 285s)
+  j = 324 mod 432: dead base 24296264 kills {'530713': 24291152, '757': 5112} [23.8s, 216 MB]  (13 done, 309s)
+  j = 351 mod 432: dead base 23775284 kills {'530713': 23771684, '757': 3600} [23.6s, 216 MB]  (14 done, 333s)
+  j = 378 mod 432: dead base 24588784 kills {'530713': 24586520, '757': 2264} [24.5s, 216 MB]  (15 done, 357s)
+  j = 405 mod 432: dead base 25308440 kills {'530713': 25302512, '757': 5928} [23.6s, 216 MB]  (16 done, 381s)
+DONE TAIL 0..431 step 27: 16/16 dead; base survivors 391875088; kills {'530713': 391807472, '757': 67616}; max rss 216 MB  [381s]

@@ -1,0 +1,28 @@
+n 4 N 256 c 7 mode F: kept 5670 of 20736 cells; fraction-cells kept 70/256
+n 4 mode F: 2 113.2352414273 20650 80.664062
+n 4 N 256 c 7 mode W: kept 71 of 20736 cells; fraction-cells kept 70/256
+n 4 mode W: 2 95.2158743624 0 0.000000
+n 5 N 256 c 7 mode F: kept 17010 of 62208 cells; fraction-cells kept 70/256
+n 5 mode F: 2 361.0999866536 62122 242.664062
+n 5 N 256 c 7 mode W: kept 71 of 62208 cells; fraction-cells kept 70/256
+n 5 mode W: 2 303.4900005606 0 0.000000
+n 6 N 256 c 7 mode F: kept 51030 of 186624 cells; fraction-cells kept 70/256
+n 6 mode F: 2 1151.2968048099 186538 728.664062
+n 6 N 256 c 7 mode W: kept 71 of 186624 cells; fraction-cells kept 70/256
+n 6 mode W: 2 967.5041405152 0 0.000000
+n 7 N 256 c 7 mode F: kept 153090 of 559872 cells; fraction-cells kept 70/256
+n 7 mode F: 2 3670.5028848969 559786 2186.664062
+n 7 N 256 c 7 mode W: kept 71 of 559872 cells; fraction-cells kept 70/256
+n 7 mode W: 2 3084.4560088854 0 0.000000
+n 8 N 256 c 7 mode F: kept 459270 of 1679616 cells; fraction-cells kept 70/256
+n 8 mode F: 2 11701.9540659009 1679530 6560.664062
+n 8 N 256 c 7 mode W: kept 71 of 1679616 cells; fraction-cells kept 70/256
+n 8 mode W: 2 9833.5051176841 0 0.000000
+n 9 N 256 c 7 mode F: kept 1377810 of 5038848 cells; fraction-cells kept 70/256
+n 9 mode F: 2 37306.9559098724 5038762 19682.664062
+n 9 N 256 c 7 mode W: kept 71 of 5038848 cells; fraction-cells kept 70/256
+n 9 mode W: 2 31350.1071303251 0 0.000000
+n 10 N 256 c 7 mode F: kept 4133430 of 15116544 cells; fraction-cells kept 70/256
+n 10 mode F: 2 118938.0672581469 15116458 59048.664062
+n 10 N 256 c 7 mode W: kept 71 of 15116544 cells; fraction-cells kept 70/256
+n 10 mode W: 2 99947.0340910147 0 0.000000

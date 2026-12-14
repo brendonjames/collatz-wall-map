@@ -1,0 +1,28 @@
+26c26
+< 3. **The half tube is super-Poisson because survivors come in chains, but less than independent chains would give (MEASURED).**
+---
+> 3. **The half tube is over-dispersed because survivors come in chains, but less than independent chains would give (MEASURED).**
+30c30
+<    - The B₅ relay is nearly Poisson (1.23, mean −0.02). Its first post-tape step is exact: **N_{B+1} = 2^(B−1) − 1 for every B = 10 … 30**.
+---
+>    - The B₅ relay is near-unit-dispersion (E[Z²] ≈ 1; measured 1.23, mean −0.02). Its first post-tape step is exact: **N_{B+1} = 2^(B−1) − 1 for every B = 10 … 30**.
+142c142
+< So the half tube **is** super-Poisson, and the chains are why. But small boxes are steadier than independent chains: the integers fill the residue classes more evenly than random draws would. The excess grows toward D = 3 as the boxes get bigger. Part of 351's question is now answered: the super-Poisson variance is the chain structure k → ⌈3k/2⌉, and the shortfall below D is lattice regularity that fades with B (MEASURED; that it fades all the way to 3 is HEURISTIC).
+---
+> So the half tube **is** over-dispersed, and the chains are why. But small boxes are steadier than independent chains: the integers fill the residue classes more evenly than random draws would. The excess grows toward D = 3 as the boxes get bigger. Part of 351's question is now answered: the over-dispersed variance is the chain structure k → ⌈3k/2⌉, and the shortfall below D is lattice regularity that fades with B (MEASURED; that it fades all the way to 3 is HEURISTIC).
+152c152
+< - **B₅ is the opposite: almost perfectly regular at the first step.** Exactly 2^(B−1) − 1 of the 2ᴮ legal tapes leave an odd tank, at every B from 10 to 30 (COMPUTER-ASSISTED; a proof is OPEN). After that, it settles to near-Poisson.
+---
+> - **B₅ is the opposite: almost perfectly regular at the first step.** Exactly 2^(B−1) − 1 of the 2ᴮ legal tapes leave an odd tank, at every B from 10 to 30 (COMPUTER-ASSISTED; a proof is OPEN). After that, it settles to near-unit dispersion (E[Z²] ≈ 1).
+154c154
+< So the three targets give three different second-moment pictures: regular-then-chained (half tube), over-dispersed (relay) and near-Poisson (B₅). None of them shows a persistent sign that grows with B.
+---
+> So the three targets give three different second-moment pictures: regular-then-chained (half tube), over-dispersed (relay) and near-unit-dispersion (B₅). None of them shows a persistent sign that grows with B.
+230c230
+< | B₅ relay | comparison | near-Poisson (E[Z²] = 1.23); first post-tape step exactly 2^(B−1) − 1 |
+---
+> | B₅ relay | comparison | near-unit-dispersion (E[Z²] = 1.23); first post-tape step exactly 2^(B−1) − 1 |
+259c259
+< | **C** (statistics) | streaky discrepancy sign; deep-tail ~10% deficit; chain index 3.00 and E[Z²] climbing toward it; relay E[Z²] 4.8; B₅ near-Poisson; uniform −G; weak edge lean of top records (MEASURED) |
+---
+> | **C** (statistics) | streaky discrepancy sign; deep-tail ~10% deficit; chain index 3.00 and E[Z²] climbing toward it; relay E[Z²] 4.8; B₅ near-unit-dispersion; uniform −G; weak edge lean of top records (MEASURED) |

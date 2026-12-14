@@ -1,0 +1,13 @@
+C2 t = 8: 128 distinct letter words over 128 odd prefixes (injective: no merging)
+C2 t = 12: 2048 distinct letter words over 2048 odd prefixes (injective: no merging)
+C2 t = 16: 32768 distinct letter words over 32768 odd prefixes (injective: no merging)
+merge-point lemma p = 3: every even a with T(a) = T(b), b odd < 2^16: a = p b + 1 (0 exceptions); merge values v = (p + 1)/2 mod p
+merge-point lemma p = 5: every even a with T(a) = T(b), b odd < 2^16: a = p b + 1 (0 exceptions); merge values v = (p + 1)/2 mod p
+merge-point lemma p = 7: every even a with T(a) = T(b), b odd < 2^16: a = p b + 1 (0 exceptions); merge values v = (p + 1)/2 mod p
+merge-point lemma p = 9: every even a with T(a) = T(b), b odd < 2^16: a = p b + 1 (0 exceptions); merge values v = (p + 1)/2 mod p
+merge-point lemma p = 17: every even a with T(a) = T(b), b odd < 2^16: a = p b + 1 (0 exceptions); merge values v = (p + 1)/2 mod p
+C4 5x+1, depth 20: prefix r = 7 has state (k = 13, c = 8749); prefixes sharing it: 1 [7]
+C4 5x+1, depth 20: prefix r = 13 has state (k = 9, c = 26); prefixes sharing it: 1 [13]
+C4 5x+1, depth 20: prefix r = 17 has state (k = 9, c = 34); prefixes sharing it: 1 [17]
+C4 5x+1, depth 20: prefix r = 31 has state (k = 11, c = 1479); prefixes sharing it: 1 [31]
+C4: 867196 states at depth 20, 96453 of them shared; fraction of prefixes in shared states 0.2650

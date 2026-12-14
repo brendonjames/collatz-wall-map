@@ -1,0 +1,12 @@
+(a) B32: live depth-m cylinders = 2^m for m = 0..20 (exact enumeration); measure at m = 20 = 1/1099511627776 = (2/8)^20; box dimension log 2 / log 8 = 0.333333
+(a) B5: live depth-m cylinders = 2^m for m = 0..20 (exact enumeration); measure at m = 20 = 1/1048576 = (2/4)^20; box dimension log 2 / log 4 = 0.500000
+(a) VERDICT: counts are identical (2^m both), but the brief's "identical measure 4^-m, dimension 1/3" holds only for B32; B5 has measure 2^-m and dimension 1/2.  B5 is the FATTER set, and it is B5 that has positive cycles: thinness points the wrong way at best.
+(b) m = 8: parity-word map is a bijection Z/2^8 -> {0,1}^8 for 3x+1 and for 5x+1: True
+(b) m = 12: parity-word map is a bijection Z/2^12 -> {0,1}^12 for 3x+1 and for 5x+1: True
+(b) m = 16: parity-word map is a bijection Z/2^16 -> {0,1}^16 for 3x+1 and for 5x+1: True
+(b) m = 20: parity-word map is a bijection Z/2^20 -> {0,1}^20 for 3x+1 and for 5x+1: True
+(b) h = Q5^-1 o Q3 mod 2^16 preserves the exact 2-adic distance of every tested pair (|x - x'|_2 = |h(x) - h(x')|_2): True; h(13) = 15723, h(17) = 65007
+(b) 5x+1 positive cycle through 13: [13, 33, 83, 208, 104, 52, 26]; 3x+1 has the same cylinder measures, so measure cannot see this cycle
+(b) 5x+1 positive cycle through 17: [17, 43, 108, 54, 27, 68, 34]; 3x+1 has the same cylinder measures, so measure cannot see this cycle
+(c) ghosts: -5 and -9 are fixed by the relay (points of the pinned set); -5 + 8^m t and -9 + 8^m t (t = 1..50, m = 1..20) relay >= m steps: failures 0.  Every neighbourhood of a ghost holds positive integers, so no topological / measure key can separate them.
+P0 done in 7s: Key 2-naive fails C3 (ghost neighbourhoods) and C4 (5x+1 and B5 are as thin or thinner, with positive cycles).

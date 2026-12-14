@@ -1,0 +1,2 @@
+co-weight s = 11, EFOLD = 21: coverage walk 83 nodes; certificates used 41 of 41; folded tail 432/432 dead: True; uncovered branches 0 []
+COMPLETE

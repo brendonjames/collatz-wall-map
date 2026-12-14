@@ -1,0 +1,8 @@
+L 60 v2 4 lifts per residue 525041 residues 830 cells 435784030
+ per-residue min joint bound: 46:830
+ survivors below 48: 2352090   NewMod 20891657312468484493311360
+
+real	0m38.628s
+user	0m27.832s
+sys	0m0.240s
+(survivor lists for the single-L runs were deleted to save space: 10,045,424 and 2,352,090 lines; the L = 60 list is regenerated identically by hot and cold, md5 87d653f99391d64a5575438c68b81d95 sorted)

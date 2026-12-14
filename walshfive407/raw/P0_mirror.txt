@@ -1,0 +1,12 @@
+B32 h= 1: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32 h= 9: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32 h=17: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32 h=25: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32P h= 1: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 6  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32P h= 9: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 6  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32P h=17: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 6  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B32P h=25: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 6  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B52 h= 1: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B52 h= 9: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B52 h=17: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9
+B52 h=25: D(u') = -rho^3 D(u; 1/rho): True   M(u') = rho^3 M(u; 1/rho): True   |D+|_1 = 5  |D-|_1 = 21/2   |M+|_1 = 27  |M-|_1 = 9

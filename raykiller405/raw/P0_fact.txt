@@ -1,0 +1,25 @@
+L =  40: 3^L-1 = 2^5 * 5^2 * 11^2 * 41 * 61 * 1181 * 42521761
+        product check OK; all 7 primes certified: True; largest 8 digits; v2 = 5; o_L = 3449577780 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  45: 3^L-1 = 2 * 11^2 * 13 * 181 * 757 * 1621 * 4561 * 927001
+        product check OK; all 8 primes certified: True; largest 6 digits; v2 = 1; o_L = 12205809000 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  48: 3^L-1 = 2^6 * 5 * 7 * 13 * 17 * 41 * 73 * 97 * 193 * 577 * 769 * 6481
+        product check OK; all 12 primes certified: True; largest 4 digits; v2 = 6; o_L = 51840 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: True
+L =  54: 3^L-1 = 2^3 * 7 * 13 * 19 * 37 * 109 * 433 * 757 * 8209 * 19441 * 19927
+        product check OK; all 11 primes certified: True; largest 5 digits; v2 = 3; o_L = 53003160 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  60: 3^L-1 = 2^4 * 5^2 * 7 * 11^2 * 13 * 31 * 61 * 73 * 271 * 1181 * 4561 * 47763361
+        product check OK; all 12 primes certified: True; largest 8 digits; v2 = 4; o_L = 441727494120 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  66: 3^L-1 = 2^3 * 7 * 13 * 23 * 67 * 661 * 3851 * 25411 * 176419 * 2413941289
+        product check OK; all 10 primes certified: True; largest 10 digits; v2 = 3; o_L = 51326426636100 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  72: 3^L-1 = 2^5 * 5 * 7 * 13 * 19 * 37 * 41 * 73 * 757 * 6481 * 530713 * 282429005041
+        product check OK; all 12 primes certified: True; largest 12 digits; v2 = 5; o_L = 70607251260 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  78: 3^L-1 = 2^3 * 7 * 13^2 * 79 * 157 * 313 * 2887 * 6553 * 7333 * 10141 * 398581 * 797161
+        product check OK; all 12 primes certified: True; largest 6 digits; v2 = 3; o_L = 27032094180 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  84: 3^L-1 = 2^4 * 5 * 7^2 * 13 * 29 * 43 * 73 * 547 * 1093 * 2269 * 2857 * 16493 * 368089 * 109688713
+        product check OK; all 14 primes certified: True; largest 9 digits; v2 = 4; o_L = 422323892084933748 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  90: 3^L-1 = 2^3 * 7 * 11^2 * 13 * 19 * 31 * 37 * 61 * 181 * 271 * 757 * 1621 * 4561 * 387631 * 755551 * 927001
+        product check OK; all 16 primes certified: True; largest 6 digits; v2 = 3; o_L = 1209119645349000 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+L =  96: 3^L-1 = 2^7 * 5 * 7 * 13 * 17 * 41 * 73 * 97 * 193 * 577 * 769 * 6481 * 76801 * 21523361 * 24127552321
+        product check OK; all 15 primes certified: True; largest 11 digits; v2 = 7; o_L = 3505315462889817600 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: True
+L = 108: 3^L-1 = 2^4 * 5 * 7 * 13 * 19 * 37 * 73 * 109 * 433 * 757 * 8209 * 19441 * 19927 * 530713 * 150094634909578633
+        product check OK; all 15 primes certified: True; largest 18 digits; v2 = 4; o_L = 30769400156463619560 (exact order verified: True); 257 | 3^L-1: False; 16 | o_L: False
+ord_257(3) = 256, ord_257(2) = 16; 3^16 - 1 = 43046720 = {2: 6, 5: 1, 17: 1, 41: 1, 193: 1}

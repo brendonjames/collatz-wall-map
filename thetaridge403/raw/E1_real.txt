@@ -1,0 +1,33 @@
+j = 8 (m = 16): realized max F_8 on d>=8 bases = 4513.25 = 0.3780 of the ridge cap; at d = 8, theta = 2114.2253
+     d>=j  :   120 bases, max 0.3780, mean 0.1726 of the cap
+j = 9 (m = 17): realized max F_8 on d>=8 bases = 6306.04 = 0.5281 of the ridge cap; at d = 8, theta = 1.5651
+     d>=j  :    82 bases, max 0.5245, mean 0.1736 of the cap
+     d=8   :   158 bases, max 0.5281, mean 0.1730 of the cap
+j = 10 (m = 18): realized max F_8 on d>=8 bases = 8559.75 = 0.7168 of the ridge cap; at d = 9, theta = 2187.3364
+     d>=j  :    58 bases, max 0.6528, mean 0.1956 of the cap
+     d=8   :   316 bases, max 0.6713, mean 0.1823 of the cap
+     d=9   :   106 bases, max 0.7168, mean 0.1764 of the cap
+j = 11 (m = 19): realized max F_8 on d>=8 bases = 7031.02 = 0.5888 of the ridge cap; at d = 8, theta = 6558.2712
+     d>=j  :    38 bases, max 0.3898, mean 0.1742 of the cap
+     d=10  :    64 bases, max 0.4474, mean 0.1619 of the cap
+     d=8   :   652 bases, max 0.5888, mean 0.1683 of the cap
+     d=9   :   206 bases, max 0.5465, mean 0.1619 of the cap
+j = 12 (m = 20): realized max F_8 on d>=8 bases = 7590.78 = 0.6357 of the ridge cap; at d = 10, theta = 729.2195
+     d>=j  :     5 bases, max 0.2451, mean 0.2094 of the cap
+     d=10  :    40 bases, max 0.6357, mean 0.2000 of the cap
+     d=11  :    15 bases, max 0.5559, mean 0.2427 of the cap
+     d=8   :   608 bases, max 0.5944, mean 0.1811 of the cap
+     d=9   :   132 bases, max 0.5819, mean 0.1651 of the cap
+j = 13 (m = 21): realized max F_8 on d>=8 bases = 7597.24 = 0.6362 of the ridge cap; at d = 9, theta = 8.5799
+     d>=j  :     4 bases, max 0.2253, mean 0.1645 of the cap
+     d=10  :    80 bases, max 0.4045, mean 0.1689 of the cap
+     d=11  :    28 bases, max 0.4380, mean 0.1768 of the cap
+     d=12  :     8 bases, max 0.2614, mean 0.1737 of the cap
+     d=8   :  1120 bases, max 0.6256, mean 0.1746 of the cap
+     d=9   :   360 bases, max 0.6362, mean 0.1670 of the cap
+Mass split at the argmax beta inside the 256 classes (exact V_m by discrete-log transform):
+  m = 10: best in-class beta = 29524, V = 9981.76 (0.7372 of global V_m); d>=8 bases 4/512 = 0.00781 of the count carry 0.11253 of the mass
+  m = 11: best in-class beta = 88573, V = 27527.14 (0.7422 of global V_m); d>=8 bases 8/1024 = 0.00781 of the count carry 0.12958 of the mass
+  m = 12: best in-class beta = 265720, V = 78037.84 (0.7854 of global V_m); d>=8 bases 16/2048 = 0.00781 of the count carry 0.14558 of the mass
+  m = 13: best in-class beta = 797161, V = 211023.94 (0.7980 of global V_m); d>=8 bases 32/4096 = 0.00781 of the count carry 0.17159 of the mass
+  m = 14: best in-class beta = 2391484, V = 582720.75 (0.8234 of global V_m); d>=8 bases 64/8192 = 0.00781 of the count carry 0.19809 of the mass

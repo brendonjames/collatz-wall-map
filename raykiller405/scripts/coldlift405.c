@@ -1,0 +1,55 @@
+/* Build 405 cold lift engine (no code shared with the hot side).
+   For each kept residue (b, c, n0 mod Mod), split n by n mod NewMod = lcm(Mod, o_L) (F = NewMod/Mod lifts) and add the
+   modulus 3^L - 1 carry-drop floor: wt(K_c) + S3(rep of 2^n - K_c in [1, 3^L - 1]), K_c = 2^c mod 3^13.
+   2^n mod 3^L-1 = 2^v * (2^(n-v) mod Mo), Mo the odd part, v = v2(3^L-1)  (n >= v always: n >= Mod).
+   usage: coldlift405 L o_L Mod T infile outfile      (infile lines: b c n0)
+   prints the histogram of per-residue minimum joint bounds and writes survivors (joint < T) as "j c n". */
+#include <stdio.h>
+#include <stdlib.h>
+#include "cold405.h"
+static u128 parse128(const char *s){ u128 x = 0; for (; *s; s++) x = x * 10 + (unsigned)(*s - '0'); return x; }
+static void print128(FILE *f, u128 x){ char b[50]; int i = 49; b[i] = 0; if (!x) b[--i] = '0'; while (x){ b[--i] = '0' + (int)(x % 10); x /= 10; } fputs(b + i, f); }
+static u128 gcd128(u128 a, u128 b){ while (b){ u128 t = a % b; a = b; b = t; } return a; }
+int main(int argc, char **argv){
+  int L = atoi(argv[1]); u128 oL = parse128(argv[2]), Mod = parse128(argv[3]); int T = atoi(argv[4]);
+  s3_init();
+  /* M = 3^L - 1 as u192, odd part */
+  u192 M = {{1, 0, 0}};
+  for (int i = 0; i < L; i++){ u192 t; add192(&t, &M, &M); add192(&M, &t, &M); }
+  u192 one = {{1, 0, 0}}; sub192(&M, &M, &one);
+  int v = 0; u192 Mo = M; while (!(Mo.w[0] & 1)){ Mo.w[0] = (Mo.w[0] >> 1) | (Mo.w[1] << 63); Mo.w[1] = (Mo.w[1] >> 1) | (Mo.w[2] << 63); Mo.w[2] >>= 1; v++; }
+  mont MT; mont_setup(&MT, &Mo);
+  /* exact order check of 2 mod Mo is done in Python (P0); here only 2^oL == 1 */
+  { u192 r, x; pow2_mont(&MT, &r, oL); from_mont(&MT, &x, &r); if (!(x.w[0] == 1 && !x.w[1] && !x.w[2])){ fprintf(stderr, "2^o_L != 1 mod Mo\n"); return 1; } }
+  u128 NewMod = Mod / gcd128(Mod, oL) * oL; u128 F = NewMod / Mod;
+  FILE *fi = fopen(argv[5], "r"); long cap = 1 << 20, n = 0; long *B = malloc(sizeof(long) * cap), *C = malloc(sizeof(long) * cap); u128 *N0 = malloc(sizeof(u128) * cap);
+  char s1[64]; long bb, cc; while (fscanf(fi, "%ld %ld %63s", &bb, &cc, s1) == 3){ if (n == cap){ cap *= 2; B = realloc(B, sizeof(long) * cap); C = realloc(C, sizeof(long) * cap); N0 = realloc(N0, sizeof(u128) * cap); } B[n] = bb; C[n] = cc; N0[n] = parse128(s1); n++; } fclose(fi);
+  FILE *fo = fopen(argv[6], "w"); long hist[400] = {0}; long nsurv = 0;
+  u192 stm; pow2_mont(&MT, &stm, Mod);
+  #pragma omp parallel for schedule(dynamic, 1)
+  for (long it = 0; it < n; it++){
+    uint64_t P13 = 1594323, K = 1, base = 2; long e = C[it]; while (e){ if (e & 1) K = K * base % P13; base = base * base % P13; e >>= 1; }
+    int wk = s3_64(K); u192 Ku = {{K, 0, 0}};
+    u192 y; pow2_mont(&MT, &y, N0[it] + Mod - v);
+    int mn = 1 << 30; long ls = 0; u128 nn = N0[it] % NewMod;
+    char *buf = NULL; size_t bl = 0; FILE *mem = open_memstream(&buf, &bl);
+    for (u128 k = 0; k < F; k++){
+      u192 x, r; from_mont(&MT, &x, &y);
+      /* r = 2^v x  (< M) */
+      r = x; for (int i = 0; i < v; i++){ u192 t; add192(&t, &r, &r); r = t; }
+      int s;
+      if (cmp192(&r, &Ku) == 0) s = 2 * L;
+      else { u192 Y; if (cmp192(&r, &Ku) > 0) sub192(&Y, &r, &Ku); else { u192 t; add192(&t, &r, &M); sub192(&Y, &t, &Ku); } s = s3_192(&Y); }
+      int j = wk + s; if (B[it] > j) j = (int)B[it];
+      if (j < mn) mn = j;
+      nn += Mod; if (nn >= NewMod) nn -= NewMod;
+      if (j < T){ fprintf(mem, "%d %ld ", j, C[it]); print128(mem, nn); fputc('\n', mem); ls++; }
+      montmul(&MT, &y, &y, &stm); }
+    fclose(mem);
+    #pragma omp critical
+    { hist[mn < 400 ? mn : 399]++; nsurv += ls; fputs(buf, fo); }
+    free(buf); }
+  fclose(fo);
+  printf("L %d v2 %d lifts per residue ", L, v); print128(stdout, F); printf(" residues %ld cells ", n); print128(stdout, F * (u128)n);
+  printf("\n per-residue min joint bound:"); for (int i = 0; i < 400; i++) if (hist[i]) printf(" %d:%ld", i, hist[i]);
+  printf("\n survivors below %d: %ld   NewMod ", T, nsurv); print128(stdout, NewMod); printf("\n"); return 0; }

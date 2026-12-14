@@ -1,0 +1,19 @@
+snapshots 100, mean pieces 6464; shared/indep pooled = 0.8697
+pair covariance 2 sum Cov / sum Var by SEPARATION AGE (lower bound on split age) | by RANK DISTANCE
+       1: age -0.0161 (cum -0.0161)   | rank -0.0950 (cum -0.0950)
+       2: age -0.0152 (cum -0.0313)   | rank -0.0003 (cum -0.0953)
+       3: age -0.0143 (cum -0.0456)   | rank +0.0002 (cum -0.0951)
+       4: age -0.0132 (cum -0.0588)   | rank -0.0006 (cum -0.0957)
+     5-6: age -0.0205 (cum -0.0793)   | rank -0.0004 (cum -0.0961)
+     7-8: age -0.0091 (cum -0.0883)   | rank +0.0002 (cum -0.0959)
+    9-16: age -0.0018 (cum -0.0901)   | rank +0.0007 (cum -0.0952)
+   17-32: age +0.0040 (cum -0.0861)   | rank -0.0035 (cum -0.0987)
+   33-64: age -0.0251 (cum -0.1112)   | rank +0.0111 (cum -0.0875)
+     >64: age -0.0191 (cum -0.1303)   | rank -0.0428 (cum -0.1303)
+check: 1 + all pairs = 0.8697
+  t 1000 N 9 shared/indep 1.8231  age<=4 -0.0047  age<=8 +0.1441
+  t 3000 N 82 shared/indep 1.7563  age<=4 -0.0775  age<=8 -0.0316
+  t 5000 N 190 shared/indep 0.4409  age<=4 -0.0831  age<=8 -0.0168
+  t 195000 N 9116 shared/indep 0.2227  age<=4 -0.0645  age<=8 -0.0093
+  t 197000 N 8326 shared/indep 1.8805  age<=4 -0.0582  age<=8 -0.0206
+  t 199000 N 9826 shared/indep 0.3335  age<=4 -0.0561  age<=8 -0.0675

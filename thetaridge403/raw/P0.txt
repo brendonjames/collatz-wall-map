@@ -1,0 +1,21 @@
+P0.0 classes: units mod 3^8 = 4374; ridge-root classes (rho_8 in C_8, i.e. ell >= 8) = 256  (5.85%)
+  lifts of the 256 classes to mod 3^9: 768; with rho_9 in C_9 (ell >= 9): 512 = 0.666667 of the lifts = (2/3)^1 = 0.666667
+  lifts of the 256 classes to mod 3^10: 2304; with rho_10 in C_10 (ell >= 10): 1024 = 0.444444 of the lifts = (2/3)^2 = 0.444444
+  lifts of the 256 classes to mod 3^11: 6912; with rho_11 in C_11 (ell >= 11): 2048 = 0.296296 of the lifts = (2/3)^3 = 0.296296
+P0.2 counting lemma #{a in C_j : d(a) >= r} = 2^(j-r) [rho_r in C_r]: 16128 checks (all 256 classes, j = 8..13, r = 1..j), 0 failures
+  so in every ridge-root class exactly 2^(j-8) of the 2^(j-1) bases (1/128) have d >= 8, and exactly one (a = rho_j) has d >= j when rho_j in C_j
+P0.2b depth classes are frozen under A = a + 3^j A' (exact depth d < j inherited; d >= j stays >= j): 3000 random checks, 0 failures
+  => the (ridge cylinder, off-ridge) 2x2 transfer is DIAGONAL: no mass ever flows between d >= 8 and d <= 7 bases.
+P0.1 phase audit. 339 Lemma 2: theta_a = (beta a^-1 mod 3^m)/3^j, a REAL number in [0, 3^n), m = j + n.
+  integer part = top n trits of beta a^-1 mod 3^m; fractional part = (beta a^-1 mod 3^j)/3^j = bottom j trits.
+  x = beta a^-1 agrees with the pin +-2a in EXACTLY the bottom min(d, m) trits: 1078 checks, 0 failures
+  bases with 8<=d<j :   222; fractional part of theta pinned to +-2a/3^j: 0; whole theta pinned: 0
+  bases with j<=d<m :   856; fractional part of theta pinned to +-2a/3^j: 856; whole theta pinned: 0
+  => fraction pinned  <=>  d >= j  (the bottom d trits are the LEAST significant trits of the fraction; the free trits d..j-1 are its LEADING ones)
+     whole theta pinned <=> d >= m = j + n; then theta = +2a/3^j in [0,1) (mu = +2) or 3^n - 2a/3^j (mu = -2).
+  Brief case "r >= j + n": correct, and it happens for at most ONE base (a = rho_m mod 3^j). Case "8 <= r < j": theta mod 1 is free in its top j - r trits.
+P0.3 two-step modulus 3^(j+2n): the linear formula A^-1 = a^-1 - 3^j a^-2 A' is exact  <=>  j + 2 v3(A') >= 2n  (so for every A' with A' != 0 mod 3: <=> j >= 2n): 3000 checks, 0 failures
+  So the brief's nu (A')^2 / 3^(2n-j) term is an integer (vanishes) exactly in the regime j >= 2n it uses; curvature lives only at j < 2n (369: j in [k,2k)).
+P0.4 spray identity sum_A' |G_m(beta A^-1)| = |G_j| * F_n(theta_a; mu_a), F_n = sum_A' f_n(theta_a - mu_a A'): 400 random cases, max rel err 1.4e-13
+  The child phases theta_a - mu_a A' ARE the summation variable of F_n: the "linear spray" is already priced into every fiber sup.
+  The child's own next-level fraction is (theta_a - mu_a A' mod 3^n)/3^n, so pricing the spray over two generations is exactly the 2n-trit fiber T_2n(mu) (j >= 2n), whose ridge rate T_2n(2)^(1/2n) decreases to 3.18809 (339: n <= 20).

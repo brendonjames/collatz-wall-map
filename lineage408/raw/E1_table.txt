@@ -1,0 +1,14 @@
+run | L(KHI=150) | slope over K=50..150 | steps at KHI | levels K where this run strictly beats every other run
+beam_f256w250.txt | 22153 | 151.525 | 16740675234 | 0
+lin_htb256.txt | 22153 | 151.525 | 16927001487 | 0
+lin_lin160s8.txt | 21577 | 147.601 | 12491987078 | 0
+lin_lin256s16.txt | 22175 | 151.539 | 27772353189 | 7
+lin_lin96s16.txt | 21812 | 149.538 | 15592180920 | 0
+lin_one1024.txt | 21545 | 149.177 | 759569685 | 0
+lin_one1024h.txt | 22275 | 155.115 | 1433383563 | 7
+lin_one2048h_partial_K66.txt | None | 156.525 | - | 6
+lin_one256.txt | 20124 | 138.373 | 183664487 | 0
+lin_one256h.txt | 20965 | 144.237 | 346332174 | 0
+lin_one256h_lam10.txt | 21427 | 149.764 | 520444667 | 0
+lin_one256h_lam2.5.txt | 21319 | 145.847 | 263175424 | 0
+lin_rep512.txt | 22485 | 155.743 | 32795095094 | 80

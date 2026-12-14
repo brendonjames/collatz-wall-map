@@ -1,0 +1,9 @@
+b32y: forward inputs weight <= 3 below 2^96 (95 admissible), backward outputs weight <= 3 below 2^96 (147536)
+m: upper bound on Delta_m (F = found from a low-weight input, B = from a low-weight output)
+  1:3F 2:6B 3:6B 4:10B 5:9B 6:19B 7:27B 8:31B 9:none 10:none 11:none 12:none 13:none 14:none 15:none 16:none 17:none 18:none 19:none 20:none
+  21:none 22:none 23:none 24:none 25:none 26:none 27:none 28:none 29:none 30:none 31:none 32:none 33:none 34:none 35:none 36:none 37:none 38:none 39:none 40:none
+  41:none 42:none 43:none 44:none 45:none 46:none 47:none 48:none 49:none 50:none 51:none 52:none 53:none 54:none 55:none 56:none 57:none 58:none 59:none 60:none
+
+real	0m0.368s
+user	0m0.355s
+sys	0m0.000s

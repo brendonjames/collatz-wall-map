@@ -1,0 +1,7 @@
+(1) L = 84: genuine lifts passing all lenses 300/300 (must be 300); random residues passing 0/3000
+(1) L = 90: genuine lifts passing all lenses 300/300 (must be 300); random residues passing 0/3000
+(1) L = 108: genuine lifts passing all lenses 300/300 (must be 300); random residues passing 0/3000
+(1) L = 144: genuine lifts passing all lenses 300/300 (must be 300); random residues passing 0/3000
+(2) planted Y in C3 with 256 low trits and Sigma_up > 0: 11984 (Y, L) checks; bound > true zero count: 0 (must be 0); bound exact: 7226
+(2b) lethal hypothesis check: 16 (Y, L) checks with Sigma_up = 0 (Y = 256 padded with ones): carry-drop bound overshoots in 16 (it must: positivity is load-bearing), plain [0, M) bound overshoots in 0 (must be 0)
+(3) base 4: 800 (m, L) checks of the base-4 carry-drop floor against the true count D - 1: false floors 0 (must be 0)

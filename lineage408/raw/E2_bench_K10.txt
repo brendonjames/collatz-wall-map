@@ -1,0 +1,6 @@
+./walk128_374 : 8.7 7.2 7.5
+CHAIN=0 FAST=0 ./walk128_408 : 9.4 7.9 7.9
+CHAIN=0 FAST=1 ./walk128_408 : 8.0 7.3 6.7
+CHAIN=1 FAST=1 ./walk128_408 : 7.4 7.5 7.8
+CHAIN=2 FAST=0 ./walk128_408 : 8.7 6.5 7.2
+CHAIN=2 FAST=1 ./walk128_408 : 5.2 5.5 5.5

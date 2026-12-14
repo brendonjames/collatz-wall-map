@@ -1,0 +1,2 @@
+champion (frobmod366): 227 bits, S2 = 48, relays 78 pinned steps => tau_78* <= 48
+random-residue model (HEURISTIC): tau_m* ~ 3m*h, H(h) = 2/3 -> h = 0.1740, slope 0.5219 (B32); B5: H(h) = 1/2 -> h = 0.1100, slope 0.2201; model at m = 78: 40.7

@@ -1,0 +1,19 @@
+2020 orbits x 10000 steps (33s); final size of last orbit 1728 bits
+letter counts {-3: 2525715, -2: 2526835, -1: 2525428, 0: 2525653, 1: 2526233, 2: 2523538, 3: 2522656, 4: 2523942} (each should be ~1/8)
+transition: P(pinned -> pinned) = 0.24993, P(free -> pinned) = 0.24995 (coin model 0.25 both); counts [[11361857, 3786243], [3787770, 1262110]]
+re-entry bursts after first exit: 3785750; per orbit-step 0.18741 (coin model (3/4)(1/4) = 0.18750)
+  burst length 1: 2840194 = 0.750233  vs coin model 0.750000  ratio 1.0003
+  burst length 2: 708986 = 0.187278  vs coin model 0.187500  ratio 0.9988
+  burst length 3: 177331 = 0.046842  vs coin model 0.046875  ratio 0.9993
+  burst length 4: 44342 = 0.011713  vs coin model 0.011719  ratio 0.9995
+  burst length 5: 11234 = 0.002967  vs coin model 0.002930  ratio 1.0129
+  burst length 6: 2791 = 0.000737  vs coin model 0.000732  ratio 1.0066
+  burst length 7: 670 = 0.000177  vs coin model 0.000183  ratio 0.9665
+  burst length 8: 151 = 0.000040  vs coin model 0.000046  ratio 0.8713
+  longest re-entry burst: 11
+  memory: P(burst continues past 1 | lasted 1) = 0.24977 (n = 3787770)
+  memory: P(burst continues past 2 | lasted 2) = 0.25019 (n = 946089)
+  memory: P(burst continues past 3 | lasted 3) = 0.25049 (n = 236698)
+  memory: P(burst continues past 4 | lasted 4) = 0.25164 (n = 59291)
+  memory: P(burst continues past 5 | lasted 5) = 0.24685 (n = 14920)
+  memory: P(burst continues past 6 | lasted 6) = 0.24219 (n = 3683)

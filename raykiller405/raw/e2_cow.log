@@ -1,0 +1,21 @@
+19 non-shadow sub-classes with 371 co-weight bound <= 36 (L = 72)
+  cell c =    52568 t =  54353: L=72 bound 35; +L=78 (22607 lifts): min 45, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 45
+  cell c =    94358 t =   9630: L=72 bound 36; +L=78 (22607 lifts): min 47, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 47
+  cell c =   118826 t =  24528: L=72 bound 34; +L=78 (22607 lifts): min 45, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 45
+  cell c =   230784 t =  56689: L=72 bound 34; +L=78 (22607 lifts): min 45, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 45
+  cell c =   445256 t =  21504: L=72 bound 36; +L=78 (22607 lifts): min 46, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 46
+  cell c =   506924 t =  25048: L=72 bound 36; +L=78 (22607 lifts): min 47, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 47
+  cell c =   531440 t =  32077: L=72 bound 34; +L=78 (22607 lifts): min 44, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 44
+  cell c =   618828 t =  35619: L=72 bound 36; +L=78 (22607 lifts): min 44, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 44
+  cell c =   629882 t =  49864: L=72 bound 36; +L=78 (22607 lifts): min 48, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 48
+  cell c =   687284 t =   1330: L=72 bound 36; +L=78 (22607 lifts): min 46, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 46
+  cell c =   732962 t =  12947: L=72 bound 36; +L=78 (22607 lifts): min 45, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 45
+  cell c =   749600 t =  54488: L=72 bound 36; +L=78 (22607 lifts): min 47, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 47
+  cell c =   775844 t =  59394: L=72 bound 35; +L=78 (22607 lifts): min 45, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 45
+  cell c =   818504 t =  39506: L=72 bound 35; +L=78 (22607 lifts): min 46, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 46
+  cell c =   841664 t =  10120: L=72 bound 35; +L=78 (22607 lifts): min 50, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 50
+  cell c =   911022 t =  25460: L=72 bound 36; +L=78 (22607 lifts): min 48, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 48
+  cell c =   959280 t =  35687: L=72 bound 35; +L=78 (22607 lifts): min 42, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 42
+  cell c =  1040676 t =  58739: L=72 bound 34; +L=78 (22607 lifts): min 47, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 47
+  cell c =  1054862 t =  60200: L=72 bound 35; +L=78 (22607 lifts): min 47, lifts below 40: 0; +L=48: min -, below 40: 0; +L=54: min -  => cell floor >= 47
+NEW floor over these 19 cells: 42  (every other non-shadow sub-class had 371 bound >= 37)

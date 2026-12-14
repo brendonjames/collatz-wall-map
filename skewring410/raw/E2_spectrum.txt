@@ -1,0 +1,47 @@
+E2.1 the one-sided weighted norm ||L^m||_(rho -> rho) = sup rho^(S2(L^m n) - S2(n)) is INFINITE for every m >= 1
+  order of 2 mod 9^m = 2 * 3^(2m-1) = every unit class, checked m = 1..10 (so 2 reaches every class prime to 3)
+  m = 1: 1 of 2 branches have image class prime to 3 (exactly the words ending in L-); branch -: n with L^m n = 2^K: K=8: S2(n)=5, K=14: S2(n)=8, K=20: S2(n)=11, K=26: S2(n)=14 ...
+  m = 2: 2 of 4 branches have image class prime to 3 (exactly the words ending in L-); branch +-: n with L^m n = 2^K: K=20: S2(n)=10, K=74: S2(n)=37, K=128: S2(n)=64, K=182: S2(n)=91 ...
+  m = 3: 4 of 8 branches have image class prime to 3 (exactly the words ending in L-); branch ++-: n with L^m n = 2^K: K=74: S2(n)=39, K=560: S2(n)=282, K=1046: S2(n)=525, K=1532: S2(n)=768 ...
+  m = 4: 8 of 16 branches have image class prime to 3 (exactly the words ending in L-); branch -++-: n with L^m n = 2^K: K=560: S2(n)=280, K=4934: S2(n)=2467, K=9308: S2(n)=4654, K=13682: S2(n)=6841 ...
+  m = 5: 16 of 32 branches have image class prime to 3 (exactly the words ending in L-); branch -++--: n with L^m n = 2^K: K=4910: S2(n)=2466, K=44276: S2(n)=22149, K=83642: S2(n)=41832, K=123008: S2(n)=61515 ...
+  m = 6: 32 of 64 branches have image class prime to 3 (exactly the words ending in L-); branch -++++-: n with L^m n = 2^K: K=186212: S2(n)=93218, K=540506: S2(n)=270365, K=894800: S2(n)=447512, K=1249094: S2(n)=624659 ...
+  PROVED: S2(t) >= (K - bitlen R)/S2(9^m) because S2 is submultiplicative and 2^K - R carries K - bitlen(R) ones,
+          so S2(n) = S2(r) + S2(t) -> infinity along the branch and rho^(1 - S2(n)) -> infinity.
+
+E2.2 eigenstates: integer periodic points of the pinned relay, all words of length <= 12 (vacuum OFF)
+  integer periodic points: [-9, -5]  (all words of length <= 12, 8190 words); every periodic point is S/(8^k - 9^k) < 0
+
+E2.3 the two-time carry cost Delta_m = min S2(n) + S2(L^m n) on the y-chart relay: bracket per depth
+  m  tau*  t=0 value  t-search UB  window(2^20)  lower bound  bracket  | model tau  excess | z-chart t=0
+   1    2       3          3           3           3             3 |     1    +1  |  4
+   2    4       6          6           6           6             6 |     2    +2  |  6
+   3    4       6          6           6           6             6 |     3    +1  |  7
+   4    6      10         10          10           9       [9, 10] |     3    +3  |  8
+   5    6       9          9           9           9             9 |     4    +2  |  10
+   6    8      14         14          14          11      [11, 14] |     5    +3  |  12
+   7    8      16         16          16          11      [11, 16] |     5    +3  |  14
+   8    9      19         19          19          12      [12, 19] |     6    +3  |  12
+   9   10      19         19          20          13      [13, 19] |     6    +4  |  15
+  10   10      21         21          21          13      [13, 21] |     7    +3  |  17
+  11   11      22         22           -          14      [14, 22] |     7    +4  |  18
+  12   11      23         23           -          14      [14, 23] |     8    +3  |  18
+  13   12      24         24           -          15      [15, 24] |     8    +4  |  21
+  14   13      26         26           -          16      [16, 26] |     9    +4  |  17
+  15   14      30         30           -          17      [17, 30] |     9    +5  |  17
+  16   14      30         30           -          17      [17, 30] |    10    +4  |  23
+  17   15      32         32           -          18      [18, 32] |    11    +4  |  25
+  18   16      34         34           -          19      [19, 34] |    11    +5  |  24
+  19   16      36         36           -          19      [19, 36] |    12    +4  |  25
+  20   17      37         37           -          20      [20, 37] |    12    +5  |  28
+  21   17      38         38           -          20      [20, 38] |    13    +4  |  30
+  22   18      39         39           -          21      [21, 39] |    13    +5  |  29
+  23   18      42         42           -          21      [21, 42] |    14    +4  |  32
+  24   19      44         44           -          22      [22, 44] |    14    +5  |  31
+  25   20      42         42           -          23      [23, 42] |    15    +5  |  34
+  26   20      48         48           -          23      [23, 48] |    15    +5  |  35
+  27   21      45         45           -          24      [24, 45] |    16    +5  |  37
+  28   22      50         50           -          25      [25, 50] |    16    +6  |  35
+  29   22      53         53           -          25      [25, 53] |    17    +5  |  34
+  30   22      51         51           -          25      [25, 51] |    17    +5  |  45
+  lower bound: Delta_m = min_w [S2(r_w) + mu_w]; mu_w in {1, 2} is decided exactly (relaytree410.c), every other branch pays >= S2(r_w) + 3.

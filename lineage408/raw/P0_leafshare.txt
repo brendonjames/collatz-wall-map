@@ -1,0 +1,46 @@
+K = 10: total nodes 5,675,465,069
+   level w= 0:                  1  share   0.00000%  ratio to level below      nan
+   level w= 1:                  1  share   0.00000%  ratio to level below    1.000
+   level w= 2:                  2  share   0.00000%  ratio to level below    2.000
+   level w= 3:                  5  share   0.00000%  ratio to level below    2.500
+   level w= 4:                103  share   0.00000%  ratio to level below   20.600
+   level w= 5:              1,786  share   0.00003%  ratio to level below   17.340
+   level w= 6:             31,207  share   0.00055%  ratio to level below   17.473
+   level w= 7:            585,311  share   0.01031%  ratio to level below   18.756
+   level w= 8:         11,713,071  share   0.20638%  ratio to level below   20.012
+   level w= 9:        246,588,062  share   4.34481%  ratio to level below   21.052
+   level w=10:      5,416,545,520  share  95.43791%  ratio to level below   21.966
+   top level w=K share: 95.4379%   top two levels: 99.7827%
+   top level split: walk steps 5,175,105,115 (91.184% of all nodes), walk-entry nodes 241,440,405 (4.254%), walks launched 235,051,905 (big 1,128,604); mean walk length 22.02
+   walk entries per weight-(K-1) node: 0.9791
+K = 11: total nodes 128,709,043,746
+   level w= 0:                  1  share   0.00000%  ratio to level below      nan
+   level w= 1:                  1  share   0.00000%  ratio to level below    1.000
+   level w= 2:                  2  share   0.00000%  ratio to level below    2.000
+   level w= 3:                  5  share   0.00000%  ratio to level below    2.500
+   level w= 4:                103  share   0.00000%  ratio to level below   20.600
+   level w= 5:              1,786  share   0.00000%  ratio to level below   17.340
+   level w= 6:             31,207  share   0.00002%  ratio to level below   17.473
+   level w= 7:            585,311  share   0.00045%  ratio to level below   18.756
+   level w= 8:         11,713,071  share   0.00910%  ratio to level below   20.012
+   level w= 9:        246,588,062  share   0.19159%  ratio to level below   21.052
+   level w=10:      5,416,545,520  share   4.20836%  ratio to level below   21.966
+   level w=11:    123,033,578,677  share  95.59047%  ratio to level below   22.714
+   top level w=K share: 95.5905%   top two levels: 99.7988%
+   top level split: walk steps 117,827,778,036 (91.546% of all nodes), walk-entry nodes 5,205,800,641 (4.045%), walks launched 5,179,611,090 (big 27,918,336); mean walk length 22.75
+   walk entries per weight-(K-1) node: 0.9611
+K = 12: total nodes 2,998,657,149,069
+   level w= 0:                  1  share   0.00000%  ratio to level below      nan
+   level w= 1:                  1  share   0.00000%  ratio to level below    1.000
+   level w= 2:                  2  share   0.00000%  ratio to level below    2.000
+   level w= 3:                  5  share   0.00000%  ratio to level below    2.500
+   level w= 4:                103  share   0.00000%  ratio to level below   20.600
+   level w= 5:              1,786  share   0.00000%  ratio to level below   17.340
+   level w= 6:             31,207  share   0.00000%  ratio to level below   17.473
+   level w= 7:            585,311  share   0.00002%  ratio to level below   18.756
+   level w= 8:         11,713,071  share   0.00039%  ratio to level below   20.012
+   level w= 9:        246,588,062  share   0.00822%  ratio to level below   21.052
+   level w=10:      5,416,545,520  share   0.18063%  ratio to level below   21.966
+   level w=11:    123,033,578,677  share   4.10296%  ratio to level below   22.714
+   level w=12:  2,869,948,105,323  share  95.70778%  ratio to level below   23.327
+   top level w=K share: 95.7078%   top two levels: 99.8107%

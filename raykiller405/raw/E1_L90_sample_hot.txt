@@ -1,0 +1,2 @@
+NewMod 1237308404330945994116365296000
+L = 90: 2000 residues < 48 lifted x 59225 = 118450000 cells in 93 s; per-residue minimum joint bound histogram {52: 6, 54: 29, 56: 115, 58: 321, 60: 678, 62: 684, 64: 167}; survivors below 48: 0; their bounds {}

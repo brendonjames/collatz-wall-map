@@ -1,0 +1,15 @@
+3 t 30 U 154390110 merged 0.8562 beta 1.90975 range-bound 323269790 U/bound 0.4776 saturated k 0 .. 12
+5 t 26 U 53826479 merged 0.1979 beta 1.99127 range-bound 63403452 U/bound 0.8490 saturated k 0 .. 5
+7 t 26 U 52790515 merged 0.2134 beta 1.99835 range-bound 66912601 U/bound 0.7889 saturated k 0 .. 0
+9 t 26 U 64486000 merged 0.0391 beta 1.99965 range-bound 67084231 U/bound 0.9613 saturated k 0 .. 0
+17 t 26 U 66649328 merged 0.0068 beta 1.99998 range-bound 67108801 U/bound 0.9932 saturated k 0 .. 0
+3 asymptotic range-bound exponent 0.96538 beta <= 1.95257
+5 asymptotic range-bound exponent 1.0 beta <= 2.0
+7 asymptotic range-bound exponent 1.0 beta <= 2.0
+9 asymptotic range-bound exponent 1.0 beta <= 2.0
+17 asymptotic range-bound exponent 1.0 beta <= 2.0
+3 [(1, 2, 2), (2, 6, 6), (3, 18, 18), (4, 54, 54), (5, 162, 162), (6, 486, 486)]
+5 [(1, 4, 4), (2, 20, 20), (3, 100, 100), (4, 500, 500), (5, 2500, 2500), (6, 12495, 12500)]
+7 [(1, 3, 6), (2, 21, 42), (3, 147, 294), (4, 1016, 2058), (5, 6477, 14406), (6, 35462, 100842)]
+9 [(1, 6, 8), (2, 54, 72), (3, 483, 648), (4, 3905, 5832), (5, 25173, 52488), (6, 121889, 230230)]
+17 [(1, 8, 16), (2, 111, 272), (3, 1220, 2600), (4, 9316, 14950), (5, 49681, 65780), (6, 195712, 230230)]

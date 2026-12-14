@@ -1,0 +1,49 @@
+[ok] S01 C1: 4^k has base-4 digits in {0,1} for k <= 300, so tau_m*(C1) = S2(4^k) = 1 for every m (PROVED: 4^k = 1 followed by zeros)
+      -> tau* = 1 forever; a key must call C1 bounded, and it does  (0.00s)
+[ok] S02 C1: the 4/2 ring x -> (4x + 0)/2 has exactly 2 prefixes per length (digit 0 forced after step 0), n <= 16
+      -> collapse: every digit after the first is 0  (0.10s)
+[ok] S03 C2 TWIN98: every z >= 4 strictly increases (9z + d >= 9z - 3 > 8z), so every z0 >= 4 is eternal (PROVED); checked z0 = 4..5000, 200 steps
+      -> all eternal and increasing  (0.18s)
+[ok] S04 C2 TWIN98: z0 = 2^k (k = 2..60, S2 = 1) runs 1000 steps with no tuning of any bit above bit 0; tau_m*(TWIN98) = 1 for all m
+      -> letters used along the 2^k orbits: [-3, -2, -1, 0, 1, 2, 3, 4] (all eight: the full alphabet absorbs every carry)  (0.02s)
+[ok] S05 C2 full 3/2 relay u -> (3u -/+ 1)/2 (odd output): every odd u >= 3 stays odd >= 3 (PROVED); u0 = 3 eternal, tau* = S2(3) = 2 exactly
+      -> u0 = 3 runs 5000 steps; odd u >= 3 has S2 >= 2, so tau* = 2  (0.00s)
+[ok] S06 C3: S2(8^m - 5) = 3m - 1 for m = 1..500 (PROVED: 8^m - 5 = (2^(3m) - 2^3) + 3)
+      -> exact  (0.00s)
+[ok] S07 C3: S2(8^m - 9) = 3m - 1 for m = 2..500 (PROVED: (2^(3m) - 2^4) + 7)
+      -> exact  (0.00s)
+[ok] S08 C3: the ghost cylinder L^m has tau_m = 3m - 1 -> infinity, and the two ghost branches are the HEAVIEST of all 2^m branches for m >= 2 (E2 table, m <= 22)
+      -> ghost branch = max-weight branch at every depth 2..22 (at m = 1 the l-branch 7 has S2 = 3)  (0.00s)
+[ok] S09 C3: -5 and -9 are relay fixed points; -5 + 8^m t lies in the depth-m ghost cylinder (relays >= m steps), m <= 25, t <= 30
+      -> positive integers enter every ghost neighbourhood, but pay 3m - 1 bits to do it  (0.00s)
+[ok] S10 C4 B5 (full map with halving): positive cycles through 31, 37, 61 (length 4 each); floor cone y_t >= y_0 keeps them forever; tau* <= S2(37) = 3
+      -> cycles [[31, 39, 49, 62], [37, 47, 59, 74], [61, 77, 97, 122]]; S2 = 5, 3, 5  (0.00s)
+[ok] S11 C4 premise fix: in the PURE B5 relay (odd every step) 31 -> 39 -> 49 -> 62 dies at step 3; pure-relay tau* climbs (8 at m = 22)
+      -> B5 pure relay tau_m*, m = 1..22: [1, 2, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 7, 7, 7, 7, 8, 8, 8]  (0.00s)
+[ok] S12 C4 5x+1 floor cone: cycles 13 (S2 = 3) and 17 (S2 = 2), 7 steps each, minima 13 and 17: tau*_floor <= 2 forever
+      -> bounded, as it must be  (0.00s)
+[ok] S13 C4 5x+1 strict cone x_t > x_0: cycles excluded (they return to x_0); 7 stays above 7 for 20,000 steps (COMPUTER-ASSISTED), so tau*_strict <= 3 for m <= 20000
+      -> min after start 9; log2 x_20000 = 3107; divergence of 7 itself is OPEN  (0.01s)
+[ok] S14 B32 pinned relay has NO positive periodic point: every periodic word of length <= 12 gives a rational point in [-9, -5] (PROVED form: x(W) = N/(8^K - 9^K) < 0)
+      -> all 8190 periodic points in [-9, -5] = [-9, -5]: the trivial set T among positives is empty  (0.03s)
+[ok] S15 B32 monotone tax: tau_(m+1)(child) >= tau_m(parent) (child residue = parent + 8^m j, PROVED), so tau_m* is non-decreasing; E2: 2,4,4,...,18 at m = 22
+      -> tau_m*, m = 1..22: [2, 4, 4, 6, 6, 8, 8, 9, 10, 10, 11, 11, 12, 13, 14, 14, 15, 16, 16, 17, 17, 18]  (0.00s)
+[ok] S16 K2.1 (T empty, cylinder-closed target): bounded tau* <=> a positive eternal point exists.  Lemma exercised: weight <= B integers are closed in Z_2 (limit of finite sets of <= B bit positions)
+      -> every positive y < 2^66 with S2 <= 3 dies within 1 relay steps (tau_8* = 9 > 3 says the same)  (0.02s)
+[ok] S17 K2.1 needs T empty: #406 has the trivial point n = 8; its shadows n = 8 + 2*3^(m-1) keep 2^n = 256 mod 3^m (m <= 200), so S3(n) = 6 (m >= 3) is bounded while no nontrivial n is known
+      -> bounded tax from a trivial shadow: the theorem must exclude the cylinders of T (or the dichotomy below applies)  (0.01s)
+[ok] S18 #406: no 8 < n <= 30000 has 2^n in C3 (low-trit filter mod 3^60, then full digits); 371 floor wt3 >= 46 (imported, COMPUTER-ASSISTED)
+      -> none  (0.01s)
+[ok] S19 #406 live tree: classes n mod 2*3^(m-1) whose low m trits of 2^n are in {0,1}: exactly 2^(m-1) of the 2*3^(m-1) classes (m <= 14): the same 2-child law as the relays, one level shifted
+      -> counts [1, 2, 4, 8, 16, 32]... 2^(m-1)  (3.49s)
+[ok] S20 3x+1 strict cone: every x0 < 2^60, x0 >= 2, S2 <= 3 drops below x0 within 1242 steps (spot of 345: S2 <= 12 => drop within 1242, imported)
+      -> worst drop time 7; with 345: tau_m* >= 13 for m >= 1242  (0.01s)
+[ok] S21 half tube: even cores 2^B ride B free zeros (weight 1 survives B steps), so the raw tax is 1 forever; the odd-core tax s_min^odd = 1, 2, 3, 4 first at m = 1, 4, 10, 22 (355, imported)
+      -> the limit point 0 = lim 2^B is why K2.1 must be run on odd cores there  (0.00s)
+[ok] S22 B32 excursion cone (344): every y0 >= 10 with S2 <= 28 drops within 106 returns (imported); spot: y0 < 2^60 with S2 <= 3 drop within 106 returns
+      -> worst 2 steps  (0.01s)
+[ok] S23 SCOREBOARD: Key 2.0 gives the true verdict on all four lethal controls (bounded where a positive eternal point exists, unbounded on ghosts)
+      -> C1: tau* 1 (bounded) | C2: tau* 1 (bounded) | C3: tau* 3m-1 (unbounded) | C4: tau* 2 (bounded)  (0.00s)
+[ok] S24 Key 1 / Key 2-naive / Key 2.0 separation count on C1..C4 (from P0 and S01..S13): 0 / 1 / 4
+      -> Key 1: 0/4, Key 2-naive: 1/4, Key 2.0: 4/4  (0.00s)
+24/24 checks passed in 3.9s

@@ -1,0 +1,13 @@
+C1 planted {0,1} numbers, L = 45: weight bound never exceeds the true weight: 0 violations in 4000 (1009 equalities)
+C1 planted {0,1} numbers, L = 60: weight bound never exceeds the true weight: 0 violations in 4000 (1290 equalities)
+C1 planted {0,1} numbers, L = 90: weight bound never exceeds the true weight: 0 violations in 4000 (1879 equalities)
+C2 zero-residue plant L = 60, K = 256: X - K = 0 mod 3^L - 1, true weight 124 = wt(K) + 2L = 124: True
+C2 zero-residue plant L = 60, K = 4: X - K = 0 mod 3^L - 1, true weight 122 = wt(K) + 2L = 122: True
+C2 zero-residue plant L = 60, K = 1: X - K = 0 mod 3^L - 1, true weight 121 = wt(K) + 2L = 121: True
+C2 zero-residue plant L = 90, K = 256: X - K = 0 mod 3^L - 1, true weight 184 = wt(K) + 2L = 184: True
+C2 zero-residue plant L = 90, K = 4: X - K = 0 mod 3^L - 1, true weight 182 = wt(K) + 2L = 182: True
+C2 zero-residue plant L = 90, K = 1: X - K = 0 mod 3^L - 1, true weight 181 = wt(K) + 2L = 181: True
+C3 true 2^8: n = 8, 2^(n-8) - 1 = 0, so the lemma equation reads 0 = 3^(13+k)(3^m - 1): only m = 0, i.e. no padding: 256 = 100111_3, weight 4, D = 6.
+C3b padded 2^8 is the e-shadow of every residue map: 2^8 mod 3^L - 1 = 256 for all L >= 6; the ray n = 8 mod R sees exactly that, which is why no map can kill it.
+C4 base-4 control: 4^m (weight 1 in base 4) under the base-4 carry-drop map mod 4^L - 1 (L = 6, 12): min bound 1, max 1 -> floor 1, no false floor.
+C5 base-5 analogue of the padding equation, k < 200, a < 30, m < 60: solutions []

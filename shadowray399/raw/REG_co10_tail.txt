@@ -1,0 +1,9 @@
+# split engine, co-weight s = 10, HOT: tail stages [36, 72, 144, 432], J = 4, A = 5, maxbits 59; EFOLD 20; max v3(2-clock) in pool 18; ROWS 3000000
+  j = 0 mod 432: dead base 294496 kills {'530713': 294496} [2.9s, 115 MB]  (1 done, 3s)
+  j = 71 mod 432: dead base 257000 kills {'530713': 257000} [2.8s, 115 MB]  (2 done, 6s)
+  j = 142 mod 432: dead base 420784 kills {'530713': 420784} [2.7s, 115 MB]  (3 done, 8s)
+  j = 213 mod 432: dead base 423336 kills {'530713': 423336} [2.6s, 115 MB]  (4 done, 11s)
+  j = 284 mod 432: dead base 638344 kills {'530713': 638344} [2.6s, 115 MB]  (5 done, 14s)
+  j = 355 mod 432: dead base 423640 kills {'530713': 423640} [2.6s, 115 MB]  (6 done, 16s)
+  j = 426 mod 432: dead base 414480 kills {'530713': 414480} [2.6s, 115 MB]  (7 done, 19s)
+DONE TAIL 0..431 step 71: 7/7 dead; base survivors 2872080; kills {'530713': 2872080}; max rss 115 MB  [19s]

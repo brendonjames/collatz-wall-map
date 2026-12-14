@@ -1,0 +1,20 @@
+cell c 52568 L72 35 joint72+78 45 argk 1840 below40 0
+cell c 94358 L72 36 joint72+78 47 argk 9247 below40 0
+cell c 118826 L72 34 joint72+78 45 argk 8228 below40 0
+cell c 230784 L72 34 joint72+78 45 argk 16075 below40 0
+cell c 445256 L72 36 joint72+78 46 argk 13302 below40 0
+cell c 506924 L72 36 joint72+78 47 argk 5955 below40 0
+cell c 531440 L72 34 joint72+78 44 argk 9670 below40 0
+cell c 618828 L72 36 joint72+78 44 argk 20613 below40 0
+cell c 629882 L72 36 joint72+78 48 argk 4125 below40 0
+cell c 687284 L72 36 joint72+78 46 argk 14007 below40 0
+cell c 732962 L72 36 joint72+78 45 argk 10157 below40 0
+cell c 749600 L72 36 joint72+78 47 argk 8501 below40 0
+cell c 775844 L72 35 joint72+78 45 argk 8958 below40 0
+cell c 818504 L72 35 joint72+78 46 argk 15038 below40 0
+cell c 841664 L72 35 joint72+78 50 argk 4638 below40 0
+cell c 911022 L72 36 joint72+78 48 argk 16163 below40 0
+cell c 959280 L72 35 joint72+78 42 argk 8398 below40 0
+cell c 1040676 L72 34 joint72+78 47 argk 7084 below40 0
+cell c 1054862 L72 35 joint72+78 47 argk 1054 below40 0
+FLOOR over cells: 42
