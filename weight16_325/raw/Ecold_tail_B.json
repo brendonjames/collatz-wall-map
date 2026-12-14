@@ -1,0 +1,650 @@
+[
+ {
+  "rho": 1,
+  "k": 433,
+  "E": [
+   433
+  ],
+  "r": 14,
+  "base": 4244356,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 4244356,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 3,
+  "k": 435,
+  "E": [
+   435
+  ],
+  "r": 14,
+  "base": 6534570,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6534570,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 5,
+  "k": 437,
+  "E": [
+   437
+  ],
+  "r": 14,
+  "base": 6455554,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6455554,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 7,
+  "k": 439,
+  "E": [
+   439
+  ],
+  "r": 14,
+  "base": 7901594,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 7901594,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 9,
+  "k": 441,
+  "E": [
+   441
+  ],
+  "r": 14,
+  "base": 5818522,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 5818522,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 11,
+  "k": 443,
+  "E": [
+   443
+  ],
+  "r": 14,
+  "base": 6748294,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6748294,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 13,
+  "k": 445,
+  "E": [
+   445
+  ],
+  "r": 14,
+  "base": 4294428,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 4294428,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 15,
+  "k": 447,
+  "E": [
+   447
+  ],
+  "r": 14,
+  "base": 6273312,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6273312,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 17,
+  "k": 449,
+  "E": [
+   449
+  ],
+  "r": 14,
+  "base": 6952096,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6952096,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 19,
+  "k": 451,
+  "E": [
+   451
+  ],
+  "r": 14,
+  "base": 8573800,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 8573800,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 21,
+  "k": 453,
+  "E": [
+   453
+  ],
+  "r": 14,
+  "base": 5474926,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 5474926,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 23,
+  "k": 455,
+  "E": [
+   455
+  ],
+  "r": 14,
+  "base": 6299998,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6299998,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 25,
+  "k": 457,
+  "E": [
+   457
+  ],
+  "r": 14,
+  "base": 4238132,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 4238132,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 27,
+  "k": 459,
+  "E": [
+   459
+  ],
+  "r": 14,
+  "base": 6670282,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6670282,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 29,
+  "k": 461,
+  "E": [
+   461
+  ],
+  "r": 14,
+  "base": 6834392,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6834392,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 31,
+  "k": 463,
+  "E": [
+   463
+  ],
+  "r": 14,
+  "base": 9677040,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 9677040,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 33,
+  "k": 465,
+  "E": [
+   465
+  ],
+  "r": 14,
+  "base": 5309910,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 5309910,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 35,
+  "k": 467,
+  "E": [
+   467
+  ],
+  "r": 14,
+  "base": 6528088,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6528088,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 37,
+  "k": 469,
+  "E": [
+   469
+  ],
+  "r": 14,
+  "base": 4244356,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 4244356,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 39,
+  "k": 471,
+  "E": [
+   471
+  ],
+  "r": 14,
+  "base": 6534570,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6534570,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 41,
+  "k": 473,
+  "E": [
+   473
+  ],
+  "r": 14,
+  "base": 6455554,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6455554,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 43,
+  "k": 475,
+  "E": [
+   475
+  ],
+  "r": 14,
+  "base": 7901594,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 7901594,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 45,
+  "k": 477,
+  "E": [
+   477
+  ],
+  "r": 14,
+  "base": 5818522,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 5818522,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 47,
+  "k": 479,
+  "E": [
+   479
+  ],
+  "r": 14,
+  "base": 6748294,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6748294,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 49,
+  "k": 481,
+  "E": [
+   481
+  ],
+  "r": 14,
+  "base": 4294428,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 4294428,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 51,
+  "k": 483,
+  "E": [
+   483
+  ],
+  "r": 14,
+  "base": 6273312,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6273312,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 53,
+  "k": 485,
+  "E": [
+   485
+  ],
+  "r": 14,
+  "base": 6952096,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6952096,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 55,
+  "k": 487,
+  "E": [
+   487
+  ],
+  "r": 14,
+  "base": 8573800,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 8573800,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 57,
+  "k": 489,
+  "E": [
+   489
+  ],
+  "r": 14,
+  "base": 5474926,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 5474926,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 59,
+  "k": 491,
+  "E": [
+   491
+  ],
+  "r": 14,
+  "base": 6299998,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6299998,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 61,
+  "k": 493,
+  "E": [
+   493
+  ],
+  "r": 14,
+  "base": 4238132,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 4238132,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 63,
+  "k": 495,
+  "E": [
+   495
+  ],
+  "r": 14,
+  "base": 6670282,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6670282,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 65,
+  "k": 497,
+  "E": [
+   497
+  ],
+  "r": 14,
+  "base": 6834392,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6834392,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 67,
+  "k": 499,
+  "E": [
+   499
+  ],
+  "r": 14,
+  "base": 9677040,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 9677040,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 69,
+  "k": 501,
+  "E": [
+   501
+  ],
+  "r": 14,
+  "base": 5309910,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 5309910,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ },
+ {
+  "rho": 71,
+  "k": 503,
+  "E": [
+   503
+  ],
+  "r": 14,
+  "base": 6528088,
+  "pre": 0,
+  "lift": 0,
+  "alive": false,
+  "kills": {
+   "530713": 6528088,
+   "757": 0
+  },
+  "classes": 2,
+  "survivors_pre": 0
+ }
+]

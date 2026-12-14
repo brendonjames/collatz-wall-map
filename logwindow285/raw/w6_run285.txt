@@ -1,0 +1,17 @@
+DEAD  level 2 () free 5: L=12 J=4 4 primes, M~2^20   [0s]
+DEAD  level 2 (1,) free 4: L=12 J=4 4 primes, M~2^20   [0s]
+refine level 2 (2,) free 4 -> level 3
+  refine level 3 (2,) free 4 -> level 4
+    DEAD  level 4 (2,) free 4: L=81 J=0 4 primes, M~2^32   [0s]
+    DEAD  level 4 (2, 4) free 3: L=6 J=3 2 primes, M~2^10   [0s]
+  refine level 3 (2, 3) free 3 -> level 4
+    DEAD  level 4 (2, 3) free 3: L=81 J=0 4 primes, M~2^32   [0s]
+    DEAD  level 4 (2, 3, 4) free 2: L=4 J=4 1 primes, M~2^7   [0s]
+refine level 2 (1, 2) free 3 -> level 3
+  refine level 3 (1, 2) free 3 -> level 4
+    refine level 4 (1, 2) free 3 -> level 5
+      DEAD  level 5 (1, 2) free 3: L=486 J=3 10 primes, M~2^74   [0s]
+      DEAD  level 5 (1, 2, 5) free 2: L=4 J=4 1 primes, M~2^7   [0s]
+    DEAD  level 4 (1, 2, 4) free 2: L=81 J=0 4 primes, M~2^32   [0s]
+  DEAD  level 3 (1, 2, 3) free 2: L=4 J=4 1 primes, M~2^7   [0s]
+weight 6: ALL PATTERNS DEAD; certificate rows 10; time 0s

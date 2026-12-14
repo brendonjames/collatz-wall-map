@@ -1,0 +1,25 @@
+# P0.1  base-4 commensurable control
+  base 4, W = 2 (x4 = append a 0 digit), r = 1: random integer weights, Psi(4x) = Psi(x) fails on 0 of 20000 x
+    rank of the constraints Psi(4x) - Psi(x) = 0: 0  (so all 3 weights stay free)
+  base 4, W = 2 (x4 = append a 0 digit), r = 2: random integer weights, Psi(4x) = Psi(x) fails on 0 of 20000 x
+    rank of the constraints Psi(4x) - Psi(x) = 0: 0  (so all 15 weights stay free)
+  base 4, W = 2 (x4 = append a 0 digit), r = 3: random integer weights, Psi(4x) = Psi(x) fails on 0 of 20000 x
+    rank of the constraints Psi(4x) - Psi(x) = 0: 0  (so all 63 weights stay free)
+  base 4, W = 1 (odd: x2^W = x2 then whole-cell shifts), r = 1: constraint rank 2 of 3 -> 1 independent invariants survive
+  base 4, W = 1 (odd: x2^W = x2 then whole-cell shifts), r = 2: constraint rank 8 of 12 -> 4 independent invariants survive
+  base 4, W = 3 (odd: x2^W = x2 then whole-cell shifts), r = 1: constraint rank 2 of 3 -> 1 independent invariants survive
+  base 4, W = 3 (odd: x2^W = x2 then whole-cell shifts), r = 2: constraint rank 8 of 12 -> 4 independent invariants survive
+  base 4, W = 5 (odd: x2^W = x2 then whole-cell shifts), r = 1: constraint rank 2 of 3 -> 1 independent invariants survive
+  base 4, W = 5 (odd: x2^W = x2 then whole-cell shifts), r = 2: constraint rank 8 of 12 -> 4 independent invariants survive
+  explicit survivor at W odd: w(d) = number of 1-bits of d (binary weight). Psi(2x) = Psi(x) fails on 0 of 200000 x
+# P0.2  x2^W invariance forces x3^W invariance (Psi(3^W x) = Psi(2^W 3^W x) = Psi(6^W x) = Psi(x)); ranks and block lengths
+  r = 1, W =  4: integer constraints reach rank 5/5 by x <= 5; with x3^W too: 5; cyclic blocks reach full rank at L = 2 (rank 5)
+  r = 1, W = 12: integer constraints reach rank 5/5 by x <= 5; with x3^W too: 5; cyclic blocks reach full rank at L = 3 (rank 5)
+  r = 2, W =  4: integer constraints reach rank 30/30 by x <= 49; with x3^W too: 30; cyclic blocks reach full rank at L = 3 (rank 30)
+  r = 2, W = 12: integer constraints reach rank 30/30 by x <= 35; with x3^W too: 30; cyclic blocks reach full rank at L = 3 (rank 30)
+  r = 3, W =  4: integer constraints reach rank 180/180 by x <= 215; with x3^W too: 180; cyclic blocks reach full rank at L = 4 (rank 180)
+  r = 3, W = 12: integer constraints reach rank 180/180 by x <= 215; with x3^W too: 180; cyclic blocks reach full rank at L = 4 (rank 180)
+
+real	0m2.562s
+user	0m2.540s
+sys	0m0.008s

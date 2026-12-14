@@ -1,0 +1,9 @@
+lens: base L=48 primes [5, 7, 13, 17, 73, 97, 193, 577, 769] J=6; extras [37, 19, 163, 3889] (ord_2 [36, 18, 162, 648], ord_3 [18, 18, 162, 81]); Lx=1296; max 3-part of ord_2 = 3^4
+res1296    3 (j=1299): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [14s]
+res1296    3 (j=2595): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [26s]
+res1296  147 (j=1443): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [39s]
+res1296  147 (j=2739): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [52s]
+res1296  291 (j=1587): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [64s]
+res1296  291 (j=2883): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [75s]
+res1296  435 (j=1731): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [87s]
+res1296  435 (j=3027): ALIVE {'classes': 64, 'survivors': 1, 'lifted': 1}  [100s]

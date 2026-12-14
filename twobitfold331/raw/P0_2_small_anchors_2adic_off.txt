@@ -1,0 +1,19 @@
+R1 = 4287887275121905 (2^0 * 10 odd primes), verify on 0 primes, pair table built
+SURV M1_a1 k=5 E={1,2,5} i%2592=8 free=
+SURV M2_a0 k=5 E={1,2,3} i%2592=3 free=
+SURV M3_a2 k=5 E={1,2,5} i%2592=8 free=
+SURV M4_a0 k=5 E={3} i%2592=2307 free=3,4
+SURV M4_a0 k=5 E={4} i%2592=1155 free=3,3
+SURV M5_a1 k=5 E={5} i%2592=2309 free=3,4
+SURV M4_a0 k=5 E={3,4} i%2592=579 free=3
+SURV M5_a1 k=5 E={3,5} i%2592=1733 free=4
+SURV M5_a1 k=5 E={4,5} i%2592=581 free=3
+SURV M5_a1 k=5 E={3,4,5} i%2592=5 free=
+SURV M7_a1 k=5 E={2,4} i%2592=1730 free=4
+CLASS M1_a1 survivors 1
+CLASS M2_a0 survivors 1
+CLASS M3_a2 survivors 1
+CLASS M4_a0 survivors 3
+CLASS M5_a1 survivors 4
+CLASS M7_a1 survivors 1
+DONE classes=12 dead=6 alive=6 queries=1665 survivors=11 N=0 wall=0.0s

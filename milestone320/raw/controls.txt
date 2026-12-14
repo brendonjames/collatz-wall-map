@@ -1,0 +1,2 @@
+base-4 family (must stay open): open: u in 1 classes mod 2, v in 1 classes mod 1  deductions 1
+planted (12,6) (must stay open): open: u in 2 classes mod 36, v in 2 classes mod 36  u=12 alive: True  v=6 alive: True

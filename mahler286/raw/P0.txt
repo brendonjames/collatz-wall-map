@@ -1,0 +1,70 @@
+=== P0.1a the brief's audit of Build 285's "+11" table ===
+  y0 = 8*2^0(4^k-1)/3 + 3, k =  10 (22 bits): S2 along 4 steps [12, 3, 3, 5, 4]; one-step gain -9 (k - 1 = 9)
+  y0 = 8*2^0(4^k-1)/3 + 3, k =  30 (62 bits): S2 along 4 steps [32, 3, 3, 5, 4]; one-step gain -29 (k - 1 = 29)
+  y0 = 8*2^0(4^k-1)/3 + 3, k = 100 (202 bits): S2 along 4 steps [102, 3, 3, 5, 4]; one-step gain -99 (k - 1 = 99)
+  y0 = 8*2^0(4^k-1)/3 + 3, k = 300 (602 bits): S2 along 4 steps [302, 3, 3, 5, 4]; one-step gain -299 (k - 1 = 299)
+  y0 = 8*2^3(4^k-1)/3 + 3, k =  10 (25 bits): S2 along 4 steps [12, 21, 21, 21, 20]; one-step gain 9 (k - 1 = 9)
+  y0 = 8*2^3(4^k-1)/3 + 3, k =  30 (65 bits): S2 along 4 steps [32, 61, 61, 61, 60]; one-step gain 29 (k - 1 = 29)
+  y0 = 8*2^3(4^k-1)/3 + 3, k = 100 (205 bits): S2 along 4 steps [102, 201, 201, 201, 200]; one-step gain 99 (k - 1 = 99)
+  y0 = 8*2^3(4^k-1)/3 + 3, k = 300 (605 bits): S2 along 4 steps [302, 601, 601, 601, 600]; one-step gain 299 (k - 1 = 299)
+  -> The brief writes the gadget as 8(4^k-1)/3 + 3 (j = 0). That one COLLAPSES: (9y+5)/8 = 3*4^k + 1, weight 3.
+     Build 282/285 used 8*2^j(4^k-1)/3 + 3 with j = 3: then (9y+5)/8 = 3*2^j(4^k-1) + 4 and the gain is k - 1 (102 -> 201 at
+     k = 100, as the brief says). With that correction the audit stands: the absolute one-step gain is unbounded;
+     Build 285's "gain 8-11" column was a y0 < 2^20 artefact and is retired. Its ratio column was the meaningful one.
+
+=== P0.1b fixed sparse weight s0, long seeds (bitlength up to 300) ===
+  s0 = 2, all 44850 seeds 2^a + 2^b, b < a < 300: max S2(y_m), m = 1..15: [3, 3, 5, 6, 7, 7, 7, 8, 9, 10, 14, 14, 14, 15, 16]  (1s)
+  s0 = 3, all 280840 seeds with bits < 120: max S2(y_m): [5, 6, 9, 12, 13, 13, 13, 16, 20, 20, 27, 27, 28, 29, 31]  (3s)
+  s0 = 4, 300912 random + spaced seeds below 2^300: max S2(y_m): [8, 15, 20, 21, 20, 27, 41, 33, 44, 48, 44, 48, 53, 63, 68]  (4s)
+  s0 = 5, 300912 random + spaced seeds below 2^300: max S2(y_m): [10, 19, 26, 27, 26, 36, 54, 46, 58, 63, 59, 65, 71, 83, 90]  (5s)
+  The ceiling for fixed s0 (E1 theorem): S2(y_m) <= S2(3^U) s0 + S2(S_W) with U <= 2m; the measured maxima grow with m,
+  they do not saturate once the seed is long enough for 3^U copies to sit apart (see E1).
+
+=== P0.1c nested-doubling seeds and the cyclotomic densities in the brief ===
+  k =  2: y0 = (4^(2k+1) - 7)/9, 7 bits, S2(y0) = 4 (2k+1 = 5); branches SSHH, S2 along: [4, 4, 1, 1, 1]
+  k =  5: y0 = (4^(2k+1) - 7)/9, 19 bits, S2(y0) = 10 (2k+1 = 11); branches SSHH, S2 along: [10, 10, 1, 1, 1]
+  k =  8: y0 = (4^(2k+1) - 7)/9, 31 bits, S2(y0) = 16 (2k+1 = 17); branches SSHH, S2 along: [16, 16, 1, 1, 1]
+  k = 11: y0 = (4^(2k+1) - 7)/9, 43 bits, S2(y0) = 22 (2k+1 = 23); branches SSHH, S2 along: [22, 22, 1, 1, 1]
+  k = 14: y0 = (4^(2k+1) - 7)/9, 55 bits, S2(y0) = 28 (2k+1 = 29); branches SSHH, S2 along: [28, 28, 1, 1, 1]
+  k = 20: y0 = (4^(2k+1) - 7)/9, 79 bits, S2(y0) = 40 (2k+1 = 41); branches SSHH, S2 along: [40, 40, 1, 1, 1]
+  k = 50: y0 = (4^(2k+1) - 7)/9, 199 bits, S2(y0) = 100 (2k+1 = 101); branches SSHH, S2 along: [100, 100, 1, 1, 1]
+  (4^(2k+1) - 7)/9 is an integer iff 4^(2k+1) = 7 mod 9 iff 2k+1 = 2 mod 3 iff k = 2 mod 3. CHECKED.
+  Its weight is ~ half its bitlength (period 000111 of 1/9): the pre-image of a doubled seed is already dense.
+  (8^k-1)/7  [001]                 k = 40: S2(3^u y) for u = 0..6: [40, 80, 41, 82, 44, 81, 44]  (ratios [1.0, 2.0, 1.02, 2.05, 1.1, 2.02, 1.1])
+  (16^k-1)/15 [0001]               k = 40: S2(3^u y) for u = 0..6: [40, 80, 80, 82, 81, 80, 82]  (ratios [1.0, 2.0, 2.0, 2.05, 2.02, 2.0, 2.05])
+  (64^k-1)/63 [000001]             k = 40: S2(3^u y) for u = 0..6: [40, 80, 80, 160, 81, 162, 84]  (ratios [1.0, 2.0, 2.0, 4.0, 2.02, 4.05, 2.1])
+  (2^18k-1)/(2^18-1) [1 per 18]    k = 40: S2(3^u y) for u = 0..6: [40, 80, 80, 160, 120, 240, 240]  (ratios [1.0, 2.0, 2.0, 4.0, 3.0, 6.0, 6.0])
+  Reading: a spaced-bit seed multiplies its weight by S2(3^u) (non-overlapping copies of 3^u), NOT by 2 per factor of 3;
+  ...but only while the copies do not touch: the spacing must exceed bitlength(3^u). (16^k-1)/15 (spacing 4): x3, x9 -> 2k
+  (the brief is right), but x27 (5 bits) overlaps and gives 2.05k, not 4k. (64^k-1)/63 (spacing 6): x27 -> 4k, x243 -> 4.05k.
+  The 18-spaced family: x27 -> 4k, x81 -> 3k, x243 -> 6k, x729 -> 6k = S2(3^u) per block exactly.
+  So "density 1/8 never reaches 1/2" in the brief is not the mechanism; spacing vs bitlength(3^u) is.
+
+=== P0.2 the half-density identity S2((2^(2*3^(U-1)) - 1)/3^U) = 3^(U-1) ===
+  U = 1: p =     2, S2(Q_U) = 1, 3^(U-1) = 1, equal: True
+  U = 2: p =     6, S2(Q_U) = 3, 3^(U-1) = 3, equal: True
+  U = 3: p =    18, S2(Q_U) = 9, 3^(U-1) = 9, equal: True
+  U = 4: p =    54, S2(Q_U) = 27, 3^(U-1) = 27, equal: True
+  U = 5: p =   162, S2(Q_U) = 81, 3^(U-1) = 81, equal: True
+  U = 6: p =   486, S2(Q_U) = 243, 3^(U-1) = 243, equal: True
+  U = 7: p =  1458, S2(Q_U) = 729, 3^(U-1) = 729, equal: True
+  U = 8: p =  4374, S2(Q_U) = 2187, 3^(U-1) = 2187, equal: True
+  Lemma (PROVED, general form). If 1 <= A <= 2^M then S2((2^M - 1) A) = M.
+    Proof: (2^M - 1)A = 2^M (A - 1) + (2^M - A). The second piece is < 2^M and equals the complement of A - 1 in M bits,
+    so it has M - S2(A - 1) ones; the first is A - 1 shifted clear of it. Total M.  QED
+  Corollary: 2^M = -1 mod 3^U for M = 3^(U-1) (the 3-part of 2^M + 1 is 3^(1 + v3(M)) = 3^U), so A = (2^M + 1)/3^U is an
+    integer < 2^M and Q_U = (2^M - 1) A has weight exactly M = half its 2M bits.  More generally: whenever D | 2^M + 1,
+    the binary period of 1/D (length 2M) has density exactly 1/2. When -1 is not a power of 2 mod D (e.g. D = 7, 127: odd
+    order) the density is free: 1/7 = 001 (1/3), 1/127 = 0000001 (1/7).
+    D =   3: period   2, ones   1, density 1/2, -1 a power of 2 mod D: True
+    D =   5: period   4, ones   2, density 1/2, -1 a power of 2 mod D: True
+    D =   7: period   3, ones   1, density 1/3, -1 a power of 2 mod D: False
+    D =   9: period   6, ones   3, density 1/2, -1 a power of 2 mod D: True
+    D =  11: period  10, ones   5, density 1/2, -1 a power of 2 mod D: True
+    D =  13: period  12, ones   6, density 1/2, -1 a power of 2 mod D: True
+    D =  17: period   8, ones   4, density 1/2, -1 a power of 2 mod D: True
+    D =  27: period  18, ones   9, density 1/2, -1 a power of 2 mod D: True
+    D =  31: period   5, ones   1, density 1/5, -1 a power of 2 mod D: False
+    D = 127: period   7, ones   1, density 1/7, -1 a power of 2 mod D: False
+    D =  81: period  54, ones  27, density 1/2, -1 a power of 2 mod D: True
+    D = 243: period 162, ones  81, density 1/2, -1 a power of 2 mod D: True

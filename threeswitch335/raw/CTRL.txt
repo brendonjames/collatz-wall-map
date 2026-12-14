@@ -1,0 +1,5 @@
+C1 commensurable base 4: 4^m has base-4 digits {0,1} for m <= 400: True (2 is not a unit mod 4: no slivering, nothing to bridge)
+C2 critical 3/2: every odd u in [3, 2000] relays 80 of 80 steps (defect never opens): True
+C3 polynomial ghosts -5 + 8^K t (K, t <= 24, 576 integers): >= K L-steps, shadow on the low side for every relay step: True
+C3 ghost shadows: -5 -> Xi = 2 - 2 = 0, -9 -> Xi = -2 + 2 = 0 (bridge335 C3); the brief's 'x = 1/4 fixed point' enters the gap at t = 5
+B5 midpoint -2: z = y + 2 gives z -> (5z -+ 1)/4 on all odd |y| <= 3001: True; ghosts -1, -3 shadow to Xi = 0; gap edges 2/5, 3/5 exact (bridge335 X1)

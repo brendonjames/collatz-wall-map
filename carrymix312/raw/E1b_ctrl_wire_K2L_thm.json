@@ -1,0 +1,22 @@
+[
+ {
+  "W": 3,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 0.9999999999999997
+ },
+ {
+  "W": 4,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 0.9999999999999994
+ },
+ {
+  "W": 5,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 1.0000000000000029
+ },
+ {
+  "W": 6,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 2.0000000000000004
+ }
+]

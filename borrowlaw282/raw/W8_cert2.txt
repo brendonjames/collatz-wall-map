@@ -1,0 +1,3 @@
+  level 2 (1,) free 6 primes [5, 7, 13, 19, 37, 73] J=3 L=36: reachable targets 0 (two-key multiset engine)
+  level 4 (2,) free 6 primes [13, 109, 433, 3889] J=0 L=81: reachable targets 0 (two-key multiset engine)
+  level 4 (2, 3) free 5 primes [13, 109, 433, 3889] J=0 L=81: reachable targets 0 (two-key multiset engine)

@@ -1,0 +1,5 @@
+w=4, i in [3,77]: 1500 slices (g3 <= 6); not closed: []; solutions (i, j, a1, gaps, value): [(4, 14, 2, (1, 2, 4), 16400), (14, 4, 2, (1, 2, 4), 16400)]
+w=4, i in [78,151]: 1480 slices (g3 <= 6); not closed: []; solutions (i, j, a1, gaps, value): []
+w=4, i in [152,225]: 1480 slices (g3 <= 6); not closed: []; solutions (i, j, a1, gaps, value): []
+w=4, i in [226,300]: 1500 slices (g3 <= 6); not closed: []; solutions (i, j, a1, gaps, value): []
+(the (14, 4) row is the same value 16400 with the roles of the two bits swapped; the slice equation 2^i + 2^j is symmetric)

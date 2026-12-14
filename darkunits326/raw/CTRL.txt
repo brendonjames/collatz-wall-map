@@ -1,0 +1,6 @@
+p = 3, digits 012, unit alpha, k = 2 (s = 5): max triangle = 0.0000  (18 alphas)
+p = 3, digits 012, unit alpha, k = 3 (s = 8): max triangle = 0.0000  (162 alphas)
+p = 3, digits 01, nonprim alpha, k = 2 (s = 5): max triangle = 0.4264  (6 alphas)
+p = 3, digits 01, nonprim alpha, k = 3 (s = 8): max triangle = 0.2830  (54 alphas)
+p = 5, digits 01, unit alpha, k = 2 (s = 5): max triangle = 0.7074;  max Z2_pinned = 189.7 = 0.4743 * (4p)^k  (100 alphas)
+p = 5, digits 01, unit alpha, k = 3 (s = 8): max triangle = 0.5260;  max Z2_pinned = 3490.5 = 0.4363 * (4p)^k  (2500 alphas)

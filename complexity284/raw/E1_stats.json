@@ -1,0 +1,242 @@
+[
+ {
+  "a": 0,
+  "p": 1,
+  "eqs": 1,
+  "closed": 1,
+  "open": 0,
+  "kinds": {
+   "2-adic": 0,
+   "3-adic": 0,
+   "sieve": 1
+  }
+ },
+ {
+  "a": 0,
+  "p": 2,
+  "eqs": 6,
+  "closed": 6,
+  "open": 0,
+  "kinds": {
+   "2-adic": 0,
+   "3-adic": 2,
+   "sieve": 4
+  }
+ },
+ {
+  "a": 0,
+  "p": 3,
+  "eqs": 21,
+  "closed": 21,
+  "open": 0,
+  "kinds": {
+   "2-adic": 4,
+   "3-adic": 8,
+   "sieve": 9
+  }
+ },
+ {
+  "a": 0,
+  "p": 4,
+  "eqs": 60,
+  "closed": 60,
+  "open": 0,
+  "kinds": {
+   "2-adic": 6,
+   "3-adic": 26,
+   "sieve": 28
+  }
+ },
+ {
+  "a": 0,
+  "p": 5,
+  "eqs": 155,
+  "closed": 155,
+  "open": 0,
+  "kinds": {
+   "2-adic": 46,
+   "3-adic": 60,
+   "sieve": 49
+  }
+ },
+ {
+  "a": 0,
+  "p": 6,
+  "eqs": 378,
+  "closed": 378,
+  "open": 0,
+  "kinds": {
+   "2-adic": 76,
+   "3-adic": 158,
+   "sieve": 144
+  }
+ },
+ {
+  "a": 0,
+  "p": 7,
+  "eqs": 889,
+  "closed": 889,
+  "open": 0,
+  "kinds": {
+   "2-adic": 340,
+   "3-adic": 310,
+   "sieve": 239
+  }
+ },
+ {
+  "a": 0,
+  "p": 8,
+  "eqs": 2040,
+  "closed": 2040,
+  "open": 0,
+  "kinds": {
+   "2-adic": 126,
+   "3-adic": 964,
+   "sieve": 950
+  }
+ },
+ {
+  "a": 1,
+  "p": 1,
+  "eqs": 2,
+  "closed": 2,
+  "open": 0,
+  "kinds": {
+   "2-adic": 0,
+   "3-adic": 1,
+   "sieve": 1
+  }
+ },
+ {
+  "a": 1,
+  "p": 2,
+  "eqs": 12,
+  "closed": 12,
+  "open": 0,
+  "kinds": {
+   "2-adic": 0,
+   "3-adic": 6,
+   "sieve": 6
+  }
+ },
+ {
+  "a": 1,
+  "p": 3,
+  "eqs": 42,
+  "closed": 42,
+  "open": 0,
+  "kinds": {
+   "2-adic": 13,
+   "3-adic": 17,
+   "sieve": 12
+  }
+ },
+ {
+  "a": 1,
+  "p": 4,
+  "eqs": 120,
+  "closed": 120,
+  "open": 0,
+  "kinds": {
+   "2-adic": 16,
+   "3-adic": 54,
+   "sieve": 50
+  }
+ },
+ {
+  "a": 2,
+  "p": 1,
+  "eqs": 4,
+  "closed": 4,
+  "open": 0,
+  "kinds": {
+   "2-adic": 1,
+   "3-adic": 2,
+   "sieve": 1
+  }
+ },
+ {
+  "a": 2,
+  "p": 2,
+  "eqs": 24,
+  "closed": 24,
+  "open": 0,
+  "kinds": {
+   "2-adic": 2,
+   "3-adic": 12,
+   "sieve": 10
+  }
+ },
+ {
+  "a": 2,
+  "p": 3,
+  "eqs": 84,
+  "closed": 84,
+  "open": 0,
+  "kinds": {
+   "2-adic": 37,
+   "3-adic": 29,
+   "sieve": 18
+  }
+ },
+ {
+  "a": 2,
+  "p": 4,
+  "eqs": 240,
+  "closed": 240,
+  "open": 0,
+  "kinds": {
+   "2-adic": 36,
+   "3-adic": 104,
+   "sieve": 100
+  }
+ },
+ {
+  "a": 3,
+  "p": 1,
+  "eqs": 8,
+  "closed": 8,
+  "open": 0,
+  "kinds": {
+   "2-adic": 2,
+   "3-adic": 3,
+   "sieve": 3
+  }
+ },
+ {
+  "a": 3,
+  "p": 2,
+  "eqs": 48,
+  "closed": 48,
+  "open": 0,
+  "kinds": {
+   "2-adic": 4,
+   "3-adic": 22,
+   "sieve": 22
+  }
+ },
+ {
+  "a": 3,
+  "p": 3,
+  "eqs": 168,
+  "closed": 168,
+  "open": 0,
+  "kinds": {
+   "2-adic": 86,
+   "3-adic": 47,
+   "sieve": 35
+  }
+ },
+ {
+  "a": 3,
+  "p": 4,
+  "eqs": 480,
+  "closed": 480,
+  "open": 0,
+  "kinds": {
+   "2-adic": 72,
+   "3-adic": 204,
+   "sieve": 204
+  }
+ }
+]

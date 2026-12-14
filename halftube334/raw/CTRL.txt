@@ -1,0 +1,49 @@
+C2 critical 3/2 tube {(3/2)^t x} in [0,1/3] u [2/3,1] (closed), generic residue sieve on x0-cells
+  r =  1: alive classes     2 /     2  ratio 1.0000
+  r =  2: alive classes     4 /     4  ratio 1.0000
+  r =  3: alive classes     8 /     8  ratio 1.0000
+  r =  4: alive classes    16 /    16  ratio 1.0000
+  r =  5: alive classes    32 /    32  ratio 1.0000
+  r =  6: alive classes    64 /    64  ratio 1.0000
+  r =  7: alive classes   128 /   128  ratio 1.0000
+  r =  8: alive classes   256 /   256  ratio 1.0000
+  r =  9: alive classes   512 /   512  ratio 1.0000
+  r = 10: alive classes  1024 /  1024  ratio 1.0000
+  u0 =  3: x = xi/4 ~ 0.8111352514 in cell 0: engine verdict ALIVE to t=60
+  u0 =  5: x = xi/4 ~ 1.2167028772 in cell 1: engine verdict ALIVE to t=60
+  u0 =  7: x = xi/4 ~ 1.8250543157 in cell 1: engine verdict ALIVE to t=60
+  u0 =  9: x = xi/4 ~ 2.1129590022 in cell 2: engine verdict ALIVE to t=60
+  u0 = 11: x = xi/4 ~ 2.7375814736 in cell 2: engine verdict ALIVE to t=60
+  u0 = 13: x = xi/4 ~ 3.1694385033 in cell 3: engine verdict ALIVE to t=60
+  u0 = 15: x = xi/4 ~ 3.9320886310 in cell 3: engine verdict ALIVE to t=60
+  u0 = 17: x = xi/4 ~ 4.1063722104 in cell 4: engine verdict ALIVE to t=60
+  u0 = 19: x = xi/4 ~ 4.7541577549 in cell 4: engine verdict ALIVE to t=60
+  u0 = 21: x = xi/4 ~ 5.2723979291 in cell 5: engine verdict ALIVE to t=60
+  u0 = 23: x = xi/4 ~ 5.8981329465 in cell 5: engine verdict ALIVE to t=60
+  u0 = 25: x = xi/4 ~ 6.1595583156 in cell 6: engine verdict ALIVE to t=60
+  u0 = 27: x = xi/4 ~ 6.7415001969 in cell 6: engine verdict ALIVE to t=60
+  u0 = 29: x = xi/4 ~ 7.1312366324 in cell 7: engine verdict ALIVE to t=60
+  u0 = 31: x = xi/4 ~ 7.9085968937 in cell 7: engine verdict ALIVE to t=60
+  C2 verdict: PASS (no eternal point killed)
+
+C6 planted all-survive tube [0,1): generic sieve must keep every class
+  S(r) = 2^r for r = 1..8: True
+  generic sieve, half tube, classes mod 2^r alive through step r (r = 0..10): open [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90]
+                                                                       closed [1, 2, 4, 7, 12, 21, 35, 55, 85, 130, 197]
+
+C3 near-zero cell: xi in (0,1), k stays 0 until (3/2)^t xi >= 1/2, then lands in [1/2, 3/4) and dies
+  xi = 1e-1: T = 4  log_(3/2)(1/(2 xi)) = 3.969
+  xi = 1e-2: T = 10  log_(3/2)(1/(2 xi)) = 9.648
+  xi = 1e-5: T = 27  log_(3/2)(1/(2 xi)) = 26.685
+  xi = 1e-10: T = 56  log_(3/2)(1/(2 xi)) = 55.079
+  xi = 1e-20: T = 112  log_(3/2)(1/(2 xi)) = 111.868
+  xi = 7/3e-30: T = 167  log_(3/2)(1/(2 xi)) = 166.567
+  xi = 7/3e-40: T = 224  log_(3/2)(1/(2 xi)) = 223.356
+  exact T = ceil(log_(3/2)(1/(2 xi))) for all 40 samples: True
+  C engine on cell 0 (half-open): stdout 'range 0 0 closed 0 Tmax 0 overflow 1 nodes 1', stderr 'OVF 0'  -> cell 0 is never declared dead (flagged, not counted)
+
+C4 closed >= half-open cell by cell
+  cells checked 22000, violations 0; distribution of T_closed - T_open: {1: 8262, 2: 6849, 3: 3417, 4: 1725, 5: 883, 6: 438, 7: 204, 8: 112, 9: 54, 10: 30, 11: 13, 12: 7, 13: 4, 14: 2}
+
+C5 rational xi = p/q, q <= 60, 0 < xi < 40, direct definition {(3/2)^t xi} < 1/2
+  44079 rationals checked, all leave; longest stay T = 12 at xi = 211/50

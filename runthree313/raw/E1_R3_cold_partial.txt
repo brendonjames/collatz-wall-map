@@ -1,0 +1,6 @@
+# Build 313 R = 3 tree, KF = 10, KMAX = 10, multiplier 1; stages [(144, 6), (432, 6)]; 41 catalog primes
+level 0: 1 nodes; unsieved 1; next 2; folds queued 0  [0s]
+level 1: 2 nodes; alive 1, unsieved 2; next 4; folds queued 0  [21s]
+level 2: 4 nodes; alive 2, dead 2, unsieved 3; next 4; folds queued 0  [207s]
+level 3: 4 nodes; alive 3, dead 4, unsieved 4; next 4; folds queued 0  [444s]
+level 4: 4 nodes; alive 4, dead 6, unsieved 5; next 4; folds queued 0  [703s]

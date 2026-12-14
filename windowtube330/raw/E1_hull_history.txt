@@ -1,0 +1,6 @@
+checkpoint t=100097 n=6298 hull width ~ 10^-1107 ; leading digits common to both ends: 1112 
+checkpoint t=150017 n=6309 hull width ~ 10^-2456 ; leading digits common to both ends: 2462 
+checkpoint t=199937 n=3388 hull width ~ 10^-2456 ; leading digits common to both ends: 2462 
+checkpoint t=249985 n=8706 hull width ~ 10^-2456 ; leading digits common to both ends: 2462 
+xi_lo = 122224.973477695383958636110861054996947696832328923750650198122095977847141298316891586918381974855047259450
+checkpoint t=1000065 n=40785 hull width ~ 10^-9848 ; leading digits common to both ends: 9853 

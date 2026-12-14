@@ -1,0 +1,31 @@
+
+==============================================================================
+SECTION CTRL
+==============================================================================
+C1  #406 base 4, digits {0,1}: 2^n mod 4^s is 0 for n >= 2s, so E^(4)_s is not a coset of anything
+    s=1: n with bottom 1 base-4 digits in {0,1}, n < 8: [0, 2, 3, 4, 5, 6, 7]
+    s=2: n with bottom 2 base-4 digits in {0,1}, n < 12: [0, 2, 4, 5, 6, 7, 8, 9, 10, 11]
+    s=3: n with bottom 3 base-4 digits in {0,1}, n < 16: [0, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    s=4: n with bottom 4 base-4 digits in {0,1}, n < 20: [0, 2, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    s=5: n with bottom 5 base-4 digits in {0,1}, n < 24: [0, 2, 4, 6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+    s=6: n with bottom 6 base-4 digits in {0,1}, n < 28: [0, 2, 4, 6, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+    2 is not a unit mod 4: no multiplicative character, no level tower, the identity has no content.
+C2  #406 base 5: 2 is a primitive root mod 5^s; survivors live in 1 + 5Z (D = {0,1}) 
+    D=(0, 1) s=2: |E| = 2, primitive max = 0.8090
+    D=(0, 1) s=3: |E| = 4, primitive max = 0.8026
+    D=(0, 1) s=4: |E| = 8, primitive max = 0.7553
+    D=(0, 1) s=5: |E| = 16, primitive max = 0.6869
+    D=(0, 1) s=6: |E| = 32, primitive max = 0.6911
+    D=(0, 1) s=7: |E| = 64, primitive max = 0.6089
+    D=(0, 1) s=8: |E| = 128, primitive max = 0.5184
+    proof engine decays iff |D|^2 > p: |D|^2 = 4 vs p = 5 -> FAILS: Parseval gain (p/|D|^2)^(m/2) > 1
+    D=(0, 1, 2) s=2: |E| = 6, primitive max = 0.3690
+    D=(0, 1, 2) s=3: |E| = 18, primitive max = 0.3411
+    D=(0, 1, 2) s=4: |E| = 54, primitive max = 0.2100
+    D=(0, 1, 2) s=5: |E| = 162, primitive max = 0.1644
+    D=(0, 1, 2) s=6: |E| = 486, primitive max = 0.1012
+    D=(0, 1, 2) s=7: |E| = 1458, primitive max = 0.0755
+    D=(0, 1, 2) s=8: |E| = 4374, primitive max = 0.0522
+    proof engine decays iff |D|^2 > p: |D|^2 = 9 vs p = 5 -> works (two cosets)
+C3  Collatz-side controls are inside E1/E2 (halving, B3, 5x+1, warm feed = negative cycles, 76/5 and 251/13 feeds).
+[CTRL done in 0.9 s]

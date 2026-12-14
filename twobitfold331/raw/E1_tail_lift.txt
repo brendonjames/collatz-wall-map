@@ -1,0 +1,4 @@
+tail lifting primes (G, ord2, ord3): [(5, 4, 4), (7, 3, 6), (13, 12, 3), (17, 8, 16), (19, 18, 18), (37, 36, 18), (73, 9, 12), (97, 48, 48), (193, 96, 16), (577, 144, 48), (257, 16, 256), (1153, 288, 576), (65537, 32, 65536)]
+414 tail survivors
+death level histogram (e: count; None = alive at EMAX): [(6, 414)]
+SUMMARY: 414 tail survivors, 0 alive at e = 16

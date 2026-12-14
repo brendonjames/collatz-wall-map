@@ -1,0 +1,10 @@
+=== E1.2 pipeline, alphabet {0..2}, orders r <= 6 ===
+  tails with Q-complexity <= 1: 2 patterns (all rotations), periods {1: 2}; pigeonhole cap 3^1-1 = 2
+  tails with Q-complexity <= 2: 8 patterns (all rotations), periods {1: 2, 2: 6}; pigeonhole cap 3^2-1 = 8
+  tails with Q-complexity <= 3: 54 patterns (all rotations), periods {1: 2, 2: 6, 3: 24, 4: 16, 6: 6}; pigeonhole cap 3^3-1 = 26
+  tails with Q-complexity <= 4: 152 patterns (all rotations), periods {1: 2, 2: 6, 3: 24, 4: 72, 6: 48}; pigeonhole cap 3^4-1 = 80
+  tails with Q-complexity <= 5: 734 patterns (all rotations), periods {1: 2, 2: 6, 3: 24, 4: 72, 5: 240, 6: 156, 8: 112, 10: 50, 12: 72}; pigeonhole cap 3^5-1 = 242
+  tails with Q-complexity <= 6: 1968 patterns (all rotations), periods {1: 2, 2: 6, 3: 24, 4: 72, 5: 240, 6: 696, 8: 352, 10: 360, 12: 216}; pigeonhole cap 3^6-1 = 728
+  equations to close: 95398 (top-free blocks included)
+  closed 95398/95398 (distinct 57419); kinds {'2-adic': 41616, 'sieve': 35617, '3-adic': 18165}; max J 20, max K 11; 198s
+RESULT (all digits): every {0,1,2} shape with Q-complexity <= 6 closed for n >= 20, m >= 11: open 0

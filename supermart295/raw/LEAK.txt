@@ -1,0 +1,14 @@
+=== LEAK: exact width ledger on the real tube (B_{3,2}) ===
+  W_t = total x-width after the step-t cut; S_t = (9/8) W_(t-1). Identity: W_t = W_(t-1) - excess_t, excess_t = sum phi(R) - phi(L).
+  [256, 512]: extinct at t = 1773; identity removed_t = S_t/9 + excess_t checked exactly at every step; W_t = W_(t-1) - excess_t exact.
+     W_0 = 28.444444; sum of excess over the run = 28.444444; equal to W_0 exactly: True
+     removed/stretched = 0.112984 = 1/9 + W_0/sum S = 0.112984  (exact equality: True); 3s
+     empirical mean phi by side and age (MEASURED; lattice prediction 0):
+      L1:-2.28e-04  R1:+8.85e-05  L2:-2.31e-05  R2:-6.12e-04  L3:-6.70e-04  R3:+6.02e-04  L4:+7.17e-05  R4:+2.79e-04  L5:+4.41e-04  R5:+1.36e-05  L6:-1.06e-04  R6:-1.23e-04  L7:+6.59e-04  R7:-1.56e-04  L8:-1.31e-04  R8:+2.86e-04
+  [512, 1024]: extinct at t = 11876; identity removed_t = S_t/9 + excess_t checked exactly at every step; W_t = W_(t-1) - excess_t exact.
+     W_0 = 56.888889; sum of excess over the run = 56.888889; equal to W_0 exactly: True
+     removed/stretched = 0.111253 = 1/9 + W_0/sum S = 0.111253  (exact equality: True); 58s
+     empirical mean phi by side and age (MEASURED; lattice prediction 0):
+      L1:-2.62e-04  R1:-6.89e-05  L2:+2.11e-05  R2:+6.59e-05  L3:-8.90e-05  R3:-2.82e-05  L4:-2.86e-05  R4:+5.31e-05  L5:+1.73e-04  R5:-1.62e-06  L6:-1.66e-05  R6:-1.81e-05  L7:+5.71e-05  R7:-9.12e-05  L8:-5.15e-05  R8:-5.54e-05
+  READING: removed/stretched - 1/9 = W_0 / sum_t S_t is forced by extinction itself (W_T = 0). It is the bill for dying,
+  not a per-step drift that causes dying. A fair martingale that happens to die shows exactly the same "leak".

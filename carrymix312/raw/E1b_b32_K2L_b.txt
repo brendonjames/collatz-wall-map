@@ -1,0 +1,6 @@
+B32   W=15 K2L: SURVIVES (on hunted samples) eps* = 0.0104 after 8 rounds (505061 rows)  [233s]
+B32   W=16 K2L: UNDECIDED eps* = 0.1819 after 25 rounds (72458 rows)  [80s]
+B32   W=17 K2L: SURVIVES (on hunted samples) eps* = 0.4504 after 17 rounds (73755 rows)  [59s]
+B32   W=18 K2L: SURVIVES (on hunted samples) eps* = 0.4913 after 12 rounds (74584 rows)  [45s]
+B32   W=19 K2L: UNDECIDED eps* = 0.5782 after 25 rounds (75153 rows)  [84s]
+B32   W=20 K2L: SURVIVES (on hunted samples) eps* = 1.0089 after 12 rounds (75610 rows)  [43s]

@@ -1,0 +1,1 @@
+{"R": 8, "q": 3, "worker": 2, "n_new": 617003, "n_mine": 205667, "closed": 205667, "open": [], "kinds": {"sieve": 75897, "2-adic": 95476, "3-adic": 34294}, "maxJ": 18, "maxK": 10, "seconds": 436.7220256328583}

@@ -1,0 +1,21 @@
+# Controls
+
+## 5x+1 and the negative 3x+1 cycles
+  -1 under T5: [-1, -2, -1, -2, -1]; word UD, multiplier 5/4 > 1 -> E2.2 fires (no fixed-window potential), as it must for a map believed to diverge.
+  P0.1 tautology checked on 1250 T5 segments (P0).
+  3x+1 cycle -1: word U, 3^u/2^k = 3/2 > 1; ghost potential no-go applies (they are real cycles; nothing proved kills them).
+  3x+1 cycle -5: word UUD, 3^u/2^k = 9/8 > 1; ghost potential no-go applies (they are real cycles; nothing proved kills them).
+  3x+1 cycle -17: word UUUUDUUUDDD, 3^u/2^k = 2187/2048 > 1; ghost potential no-go applies (they are real cycles; nothing proved kills them).
+
+## B3: return-map branches (3x+1)/4 and (3x+3)/4, both slope 3/4
+  every y in [4, 1e5) drops on its first return (hand proof in Build 270); no expanding ghost -> E2.2 is silent, psi = 0 certifies. Passes.
+
+## Plain halving x -> floor(x/2): ghosts 0 and -1, slope 1/2, no expanding ghost: E2.2 silent; log2 certifies. Passes.
+
+## 76/5 and 251/13 (rational T-cycles, D > 0):
+   76/5: period 5, 3 ups, 3^u/2^k = 27/32 < 1 (contracting word, so outside the expanding-word claims; P0.1 identity is exact on it).
+   251/13: period 8, 5 ups, 3^u/2^k = 243/256 < 1 (contracting word, so outside the expanding-word claims; P0.1 identity is exact on it).
+
+## Base 4 / Base 5 for E3:
+  base 5 anchors (2^n = 1 + sum of w-1 powers of 5, repeats allowed), n < 40: [(4, 4), (8, 4)]  -> the Anchor Obstruction is base-generic (Bucket A).
+  base 4: 2^n = 4^(n/2) is a single digit; f(0) = 1 is impossible for n >= 1, so the tree is empty at the root (no free zone). Tools that need the 3-adic pin do not transfer.

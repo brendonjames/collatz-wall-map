@@ -1,0 +1,10 @@
+# RANK: does invariance force the window weights to vanish?
+  radius 1: the window-count vectors of x <= 400 span rank 5 of 5 (the rest are telescoping weights with Psi = 0 identically)
+  radius 1: invariance under x2^W alone forces Psi = 0 (rank = 5) for W in {1..40}; ranks [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+            invariance under x2^W and x3^W forces Psi = 0 for W in {1..40}; ranks [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+  radius 2: the window-count vectors of x <= 1500 span rank 30 of 35 (the rest are telescoping weights with Psi = 0 identically)
+  radius 2: invariance under x2^W alone forces Psi = 0 (rank = 30) for W in {1..40}; ranks [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
+            invariance under x2^W and x3^W forces Psi = 0 for W in {1..40}; ranks [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
+  radius 3: the window-count vectors of x <= 4000 span rank 180 of 215 (the rest are telescoping weights with Psi = 0 identically)
+  radius 3: invariance under x2^W alone forces Psi = 0 (rank = 180) for W in {1..16}; ranks [180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180]
+            invariance under x2^W and x3^W forces Psi = 0 for W in {1..16}; ranks [180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180, 180]

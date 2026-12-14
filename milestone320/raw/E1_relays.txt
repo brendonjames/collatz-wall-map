@@ -1,0 +1,41 @@
+B3 a>=3 -> CONTRADICTION
+   p=7 u->v forced=False ord2=3 ordq=6 new modulus 6, 5 classes left
+   p=19 u->v forced=True ord2=18 ordq=18 new modulus 18, 0 classes left
+B3 a=2 i=1 -> CONTRADICTION
+   p=5 v->u forced=True ord2=4 ordq=2 new modulus 36, 2 classes left
+   p=7 u->v forced=True ord2=3 ordq=3 new modulus 12, 1 classes left
+   p=19 u->v forced=False ord2=18 ordq=9 new modulus 36, 2 classes left
+   p=41 v->u forced=False ord2=20 ordq=4 new modulus 180, 8 classes left
+   p=61 u->v forced=False ord2=60 ordq=5 new modulus 180, 8 classes left
+   p=73 u->v forced=False ord2=9 ordq=6 new modulus 180, 0 classes left
+B3 a=2 i=2 -> CONTRADICTION
+   p=5 v->u forced=True ord2=4 ordq=4 new modulus 108, 2 classes left
+   p=7 u->v forced=True ord2=3 ordq=6 new modulus 48, 1 classes left
+   p=17 v->u forced=False ord2=8 ordq=16 new modulus 216, 2 classes left
+   p=19 u->v forced=True ord2=18 ordq=18 new modulus 144, 1 classes left
+   p=41 v->u forced=True ord2=20 ordq=8 new modulus 1080, 2 classes left
+   p=61 u->v forced=True ord2=60 ordq=10 new modulus 720, 1 classes left
+   p=109 u->v forced=True ord2=36 ordq=27 new modulus 2160, 1 classes left
+   p=151 u->v forced=True ord2=15 ordq=50 new modulus 10800, 1 classes left
+   p=241 u->v forced=False ord2=24 ordq=120 new modulus 10800, 0 classes left
+B5 a>=2 -> CONTRADICTION
+   p=3 u->v forced=False ord2=2 ordq=2 new modulus 2, 1 classes left
+   p=41 u->v forced=True ord2=20 ordq=20 new modulus 20, 1 classes left
+   p=521 v->u forced=False ord2=260 ordq=10 new modulus 260, 12 classes left
+   p=1613 u->v forced=False ord2=52 ordq=1612 new modulus 8060, 402 classes left
+   p=1861 v->u forced=False ord2=1860 ordq=31 new modulus 24180, 1104 classes left
+   p=13 v->u forced=True ord2=12 ordq=4 new modulus 24180, 360 classes left
+   p=53 u->v forced=False ord2=52 ordq=52 new modulus 8060, 372 classes left
+   p=61 u->v forced=True ord2=60 ordq=30 new modulus 24180, 0 classes left
+B5 a=1 -> CONTRADICTION
+   p=11 u->v forced=True ord2=10 ordq=5 new modulus 320, 1 classes left
+   p=13 v->u forced=True ord2=12 ordq=4 new modulus 1500, 4 classes left
+   p=17 v->u forced=True ord2=8 ordq=16 new modulus 3000, 4 classes left
+   p=31 u->v forced=True ord2=5 ordq=3 new modulus 960, 1 classes left
+   p=71 v->u forced=True ord2=35 ordq=5 new modulus 21000, 4 classes left
+   p=97 v->u forced=True ord2=48 ordq=96 new modulus 42000, 4 classes left
+   p=101 u->v forced=True ord2=100 ordq=25 new modulus 4800, 1 classes left
+   p=113 u->v forced=True ord2=28 ordq=112 new modulus 33600, 1 classes left
+   p=181 v->u forced=True ord2=180 ordq=15 new modulus 126000, 4 classes left
+   p=193 v->u forced=False ord2=96 ordq=192 new modulus 252000, 4 classes left
+   p=257 u->v forced=True ord2=16 ordq=256 new modulus 134400, 0 classes left

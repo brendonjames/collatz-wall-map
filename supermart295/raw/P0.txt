@@ -1,0 +1,66 @@
+=== P0.1a B_5 on 1 <= y < 2^20 (even -> y/2; 3 mod 4 -> (5y+1)/4; 1 mod 4 -> (5y+3)/4) ===
+  cycle [1, 2]: length 2, odd steps 1, slope product 5/8 = 0.625000, basin 663635
+  cycle [31, 39, 49, 62]: length 4, odd steps 3, slope product 125/128 = 0.976562, basin 138199
+  cycle [59, 74, 37, 47]: length 4, odd steps 3, slope product 125/128 = 0.976562, basin 205692
+  cycle [61, 77, 97, 122]: length 4, odd steps 3, slope product 125/128 = 0.976562, basin 41049
+  unresolved: 0; longest stopping run (61, 320351); tallest excursion 26 bits (y0 = 803813); 1.0s
+  drift per return (odd/even each 1/2): (1/2) log2(5/4) - 1/2 = -0.3390 bits
+
+=== P0.1b B_{5,2} (odd y: (5y+1)/2, a second odd step if that is odd, then forced cool) ===
+  returns: even -> y/2; 3 mod 4 -> (5y+1)/4; 1 mod 8 -> (25y+7)/8; 5 mod 8 -> (25y+11)/8
+  closed forms checked against the raw definition on odd y < 4000: OK
+  drift per return (1/2, 1/4, 1/4): -0.00855 bits  -> geometric mean 0.99409  (NEGATIVE, but barely)
+  cycle [1, 4, 2]: length 3, slope product 25/32 = 0.781250, basin 6282
+  cycle [34, 17, 54, 27]: length 4, slope product 125/128 = 0.976562, basin 160
+  cycle [84, 42, 21, 67]: length 4, slope product 125/128 = 0.976562, basin 20999
+  cycle [46, 23, 29, 92]: length 4, slope product 125/128 = 0.976562, basin 38094
+  y < 2^16: unresolved 0; tallest excursion 365 bits from y0 = 30697; 2.5s
+  y < 2^20 (separate run, same code):
+    B52 y < 2^20 time 31.0s
+      cycle min 1 len 3 odd 1 basin 102717 cycle [1, 4, 2]
+      cycle min 17 len 4 odd 2 basin 907 cycle [34, 17, 54, 27]
+      cycle min 21 len 4 odd 2 basin 335506 cycle [84, 42, 21, 67]
+      cycle min 23 len 4 odd 2 basin 609445 cycle [46, 23, 29, 92]
+      unresolved (cap 20000000 returns): 0 []
+      longest resolved stopping run (124945, 961745)  tallest excursion bits (533, 747225)
+
+=== P0.1c pure-relay real tubes: lambda * rho for u -> (p u + eps)/q, eps = +-|eps| chosen by class ===
+  tail d_t = sum_r (q/p)^(r+1) eps_(t+r)/q has range length Delta = 2|eps|/(p - q); n_c allowed classes per period q
+  allowed fraction rho = n_c * (q/p) * Delta / q   (if the class translates do not overlap), so lambda rho = 2 n_c |eps| / (q (p - q))
+  B_{3,2} long relay  u=y+7        lambda = 9/8, |eps| = 2, classes 2: Delta = 4, lambda*rho = 1  CRITICAL
+  B_5 odd relay  u=y+2             lambda = 5/4, |eps| = 1, classes 2: Delta = 2, lambda*rho = 1  CRITICAL
+  B_{5,2} long relay  u=y+9/17     lambda = 25/8, |eps| = 2, classes 2: Delta = 4/17, lambda*rho = 1/17  SUBCRITICAL
+  B_{5,2} long relay from scratch: y = 1 mod 8 -> (25y+7)/8, y = 5 mod 8 -> (25y+11)/8, relay needs image = 1 mod 4.
+    ghosts: (25y+7)/8 = y at y = -7/17; (25y+11)/8 = y at y = -11/17 (rational, not integers). u = y + 9/17: u -> (25u -+ 2)/8.
+    |d| <= 2/17; class y=1 mod 8: d in [-2/17, -18/425]  (length 32/425); class 5: mirror
+    allowed fraction of a/8 mod 1 (interval hull, an over-count): rho <= 8/425; lambda * rho <= 1/17  -> SUBCRITICAL
+    and the true set is thinner still: with contraction 8/25 < 1/2 the tails form a Cantor set of dimension log 2 / log(25/8) = 0.6083
+
+=== P0.1d B_5 real tube (2/5, 3/5), C age engine (exact), out to t = 30,000 ===
+  [4, 8]: EXTINCT 27 peak 7 cpu 0.00s
+  [6, 8]: EXTINCT 27 peak 3 cpu 0.00s
+  [8, 16]: EXTINCT 80 peak 10 cpu 0.00s
+  [16, 32]: EXTINCT 79 peak 17 cpu 0.00s
+  [32, 64]: EXTINCT 112 peak 38 cpu 0.00s
+  [64, 128]: EXTINCT 5476 peak 765 cpu 0.24s
+  5/4 cascade: a_t(5 xi/4) = (5/4)^t (5/4) xi = a_(t+1)(xi), so G(5 xi / 4) = G(xi) - 1 whenever G(xi) >= 1 (PROVED, same one line).
+  exact check on 300 random rational xi in [64, 128]: 0 cascade violations
+  age-1 lattice: (5k + 2 or 3)/4 mod 1 in {0, 1/4, 2/4, 3/4}; only 2/4 lies in (2/5, 3/5): c_1 = 1/4 > 1/5 (PROVED).
+
+=== P0.2 B_{3,2} unconditional age-d lattice clip counts c_d = #{r mod 8^d : 4/9 < r/8^d < 5/9} / 8^d ===
+  (9 is a unit mod 8^d, so 9^(d-1)(9k+e) runs over every residue once as k does: c_d is the same for e = 4 and 5)
+  d =  1: c_d = 1/8 = 0.125000   (c_d - 1/9 = 1/72)
+  d =  2: c_d = 7/64 = 0.109375   (c_d - 1/9 = -1/576)
+  d =  3: c_d = 57/512 = 0.111328   (c_d - 1/9 = 1/4608)
+  d =  4: c_d = 455/4096 = 0.111084   (c_d - 1/9 = -1/36864)
+  d =  5: c_d = 3641/32768 = 0.111115   (c_d - 1/9 = 1/294912)
+  d =  6: c_d = 29127/262144 = 0.111111   (c_d - 1/9 = -1/2359296)
+  d =  7: c_d = 233017/2097152 = 0.111111   (c_d - 1/9 = 1/18874368)
+  d =  8: c_d = 1864135/16777216 = 0.111111   (c_d - 1/9 = -1/150994944)
+  d =  9: c_d = 14913081/134217728 = 0.111111   (c_d - 1/9 = 1/1207959552)
+  d = 10: c_d = 119304647/1073741824 = 0.111111   (c_d - 1/9 = -1/9663676416)
+  Age-2 mystery: an edge that reaches age 2 already survived age 1, i.e. 9k + e != 4 mod 8.
+    e = 4: survivors of age 1 among k mod 64: 56; of them in the gap at age 2: 7 -> 1/8; unconditional 7/64; every age-2 hit is an age-1 survivor: True
+    e = 5: survivors of age 1 among k mod 64: 56; of them in the gap at age 2: 7 -> 1/8; unconditional 7/64; every age-2 hit is an age-1 survivor: True
+  So the conditional rate is 7/56 = 1/8 exactly (Build 289 measured 0.1242 / 0.1256): the 7 hitting residues 29..35 (mod 64)
+  are all = 5..3 mod 8, none = 4 mod 8, so conditioning removes 8 non-hitters and keeps all 7 hitters.

@@ -1,0 +1,4 @@
+B_{3,2}: step price 0.521857 bits/step at x = 0.210584;  handoff price 0.815414 bits/handoff at x = 0.256836
+    steps per handoff along the cheapest-handoff family ~ 1.3301;  along the step-price family handoffs/step = 1/2
+B5: step price 0.220056 bits/step at x = 0.123631;  handoff price 0.372021 bits/handoff at x = 0.143170
+    steps per handoff along the cheapest-handoff family ~ 1.4852;  along the step-price family handoffs/step = 1/2

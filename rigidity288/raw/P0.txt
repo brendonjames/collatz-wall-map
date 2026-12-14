@@ -1,0 +1,22 @@
+=== P0.1 the 2^a 3^b catch ===
+  N~ 60 alpha 0.25: X = 2^15 3^28: k=2: H2 0.965 H3 0.446 sum 1.411 | k=3: H2 0.958 H3 0.338 sum 1.296 | k=4: H2 0.923 H3 0.277 sum 1.199
+  N~ 60 alpha 0.5: X = 2^30 3^19: k=2: H2 0.834 H3 0.792 sum 1.626 | k=3: H2 0.782 H3 0.630 sum 1.412 | k=4: H2 0.748 H3 0.512 sum 1.260
+  N~ 60 alpha 0.75: X = 2^45 3^9: k=2: H2 0.494 H3 0.932 sum 1.425 | k=3: H2 0.444 H3 0.849 sum 1.293 | k=4: H2 0.397 H3 0.721 sum 1.118
+  N~200 alpha 0.25: X = 2^50 3^95: k=2: H2 0.956 H3 0.462 sum 1.418 | k=3: H2 0.930 H3 0.374 sum 1.304 | k=4: H2 0.900 H3 0.305 sum 1.204
+  N~200 alpha 0.5: X = 2^100 3^63: k=2: H2 0.826 H3 0.720 sum 1.546 | k=3: H2 0.786 H3 0.657 sum 1.443 | k=4: H2 0.735 H3 0.578 sum 1.313
+  N~200 alpha 0.75: X = 2^150 3^32: k=2: H2 0.491 H3 0.900 sum 1.391 | k=3: H2 0.446 H3 0.840 sum 1.286 | k=4: H2 0.411 H3 0.772 sum 1.182
+  N~500 alpha 0.25: X = 2^125 3^237: k=2: H2 0.945 H3 0.453 sum 1.398 | k=3: H2 0.927 H3 0.398 sum 1.325 | k=4: H2 0.909 H3 0.345 sum 1.254
+  N~500 alpha 0.5: X = 2^250 3^158: k=2: H2 0.820 H3 0.713 sum 1.533 | k=3: H2 0.767 H3 0.665 sum 1.432 | k=4: H2 0.714 H3 0.616 sum 1.329
+  N~500 alpha 0.75: X = 2^375 3^79: k=2: H2 0.510 H3 0.927 sum 1.437 | k=3: H2 0.463 H3 0.896 sum 1.359 | k=4: H2 0.432 H3 0.851 sum 1.283
+  -> the sum does NOT sit at 1: it is 1.1-1.6 (MEASURED). The brief's "zero half => entropy 1/2" undercounts: the
+     block distribution is a MIXTURE (half all-zero windows, half uniform), and the entropy of a mixture exceeds the
+     average: H(1/2 delta_0 + 1/2 uniform) = 1/2 + h(1/2)/(k log b)-ish. The tail of zeros is cheaper than it looks only
+     as k -> infinity; at k = 4 the sum is already down to 1.12-1.33.
+
+=== P0.2 what #406 forces ===
+  X in C3 uses only trits 0, 1: H3^(k) <= log3 2 = 0.63093 exactly (k-blocks over a 2-letter alphabet).
+  X = 2^100: H2^(2) = 0.0404, H2^(3) = 0.0272  (= O(k log n / n) -> 0); H3^(3) = 0.9329
+  X = 2^300: H2^(2) = 0.0161, H2^(3) = 0.0108  (= O(k log n / n) -> 0); H3^(3) = 0.9735
+  X = 2^1000: H2^(2) = 0.0057, H2^(3) = 0.0038  (= O(k log n / n) -> 0); H3^(3) = 0.9943
+  So 2^n in C3 would need H2 + H3 <= 0.6309 + o(1). A proved bound H2 + H3 >= 1 - o(1) for all X would imply #406;
+  conversely any X with H2 + H3 < 0.63 shows that bound is false (but says nothing about #406).

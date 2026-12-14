@@ -1,0 +1,8 @@
+=== CTRL: lethal-control gauntlet, as run in this build ===
+plain halving on t+5 in R0+: after 200 steps = (1/2^200) t + 0; never reaches 0 (R0+ cannot prove the wire stops), bounded: OK
+B3 on t-1: after 300 steps lead coeff = 1.473e-90, constant term 0: bounded, non-terminating
+B3 on t-5: after 300 steps lead coeff = 1.325e-89, constant term 0: bounded, non-terminating
+B3 on t-17: after 300 steps lead coeff = 1.325e-89, constant term 0: bounded, non-terminating
+ghost 76/5: a T-cycle of period 5 in Q_(6)+; not in R0 (P0.1b); not an integer solution of anything in E2
+ghost 251/13: a T-cycle of period 8 in Q_(6)+; not in R0 (P0.1b); not an integer solution of anything in E2
+Base 4 / Base 5 / 5x+1 / negative cycles: see E1, E3, P0 lines. Summary table in build280.md.

@@ -1,0 +1,47 @@
+# E2.1 the 18 transitions (b_j, d_(j-1), d_j) -> (b_(j+1), e_j) of 3v - v = 2v
+  b=0 d_prev=0 d=0 -> b'=0 e=0   KEEP
+  b=0 d_prev=0 d=1 -> b'=1 e=2   delete (e=2)
+  b=0 d_prev=0 d=2 -> b'=1 e=1   KEEP
+  b=0 d_prev=1 d=0 -> b'=0 e=1   KEEP
+  b=0 d_prev=1 d=1 -> b'=0 e=0   KEEP
+  b=0 d_prev=1 d=2 -> b'=1 e=2   delete (e=2)
+  b=0 d_prev=2 d=0 -> b'=0 e=2   delete (e=2)
+  b=0 d_prev=2 d=1 -> b'=0 e=1   KEEP
+  b=0 d_prev=2 d=2 -> b'=0 e=0   KEEP
+  b=1 d_prev=0 d=0 -> b'=1 e=2   delete (e=2)
+  b=1 d_prev=0 d=1 -> b'=1 e=1   KEEP
+  b=1 d_prev=0 d=2 -> b'=1 e=0   KEEP
+  b=1 d_prev=1 d=0 -> b'=0 e=0   KEEP
+  b=1 d_prev=1 d=1 -> b'=1 e=2   delete (e=2)
+  b=1 d_prev=1 d=2 -> b'=1 e=1   KEEP
+  b=1 d_prev=2 d=0 -> b'=0 e=1   KEEP
+  b=1 d_prev=2 d=1 -> b'=0 e=0   KEEP
+  b=1 d_prev=2 d=2 -> b'=1 e=2   delete (e=2)
+  surviving pairs from b=0: 6 of 9; from b=1: 6 of 9
+  6x6 transfer matrix on (borrow, previous trit):
+[[1 1 0 0 1 1]
+ [0 1 1 0 0 1]
+ [0 0 1 0 0 0]
+ [0 0 0 0 0 0]
+ [0 0 0 1 0 0]
+ [1 0 0 1 1 0]]
+  spectral radius = 2.000000000000
+  characteristic polynomial: x**4*(x - 2)*(x - 1)  -> largest root exactly 2
+# E2.1b the language read off the surviving transitions
+  from b=0: plateau (d=p) and step down by 1 are allowed; step up by 1 is forbidden; only up-step allowed is 0 -> 2 (turns borrow ON).
+  from b=1: plateau forbidden, up impossible from 2, so the borrow switches OFF at once: every borrow run has length exactly 1.
+  => 2^n is in C3  <=>  2^(n-1), written MSB-first with a leading 0, splits into blocks "0" and "0 1^a 2" (a >= 0).
+  checked: v in language <=> 2v has only trits 0,1, for every v < 3^12 (531440 values)
+  n=2: 2^(n-1) = 2_3, #2s = 1 = B3, weight(2^n) = 2
+  n=8: 2^(n-1) = 11202_3, #2s = 2 = B3, weight(2^n) = 4
+  For 2^n in C3: B3(2^(n-1)) = number of 2s in 2^(n-1), and weight(2^n) = 2*(number of 2s). (n <= 3000)
+  Counting: blocks of length 1 and a+2 give 1/(1 - z - z^2/(1-z)) with pole at z = 1/2: growth exactly 2. Matches lambda = 2.
+  Build 281 weight floor >= 8 for n > 8  =>  2^(n-1) must carry at least 4 twos, each one an isolated borrow (0 below it, then 1s or a 0 above).
+# E2.2 k halvings back: v = 2^(n-k) with 2^k v in C3 (exact automata by product construction)
+  k=1: carry states 2, growth 2.000000000; #(v < 3^11: 2^1 v in C3) = 2047  (2^11=2048; ratio 0.9995)
+  k=2: carry states 4, growth 2.000000000; #(v < 3^11: 2^2 v in C3) = 1551  (2^11=2048; ratio 0.7573)
+  k=3: carry states 8, growth 2.000000000; #(v < 3^11: 2^3 v in C3) = 1035  (2^11=2048; ratio 0.5054)
+  k=4: carry states 16, growth 2.000000000; #(v < 3^11: 2^4 v in C3) = 1039  (2^11=2048; ratio 0.5073)
+  k=5: carry states 32, growth 2.000000000; #(v < 3^11: 2^5 v in C3) = 771  (2^11=2048; ratio 0.3765)
+  k=6: carry states 64, growth 2.000000000; #(v < 3^11: 2^6 v in C3) = 516  (2^11=2048; ratio 0.2520)
+  Growth stays exactly 2 for every k: going further back only thins the set by a bounded factor, it never changes the exponent.

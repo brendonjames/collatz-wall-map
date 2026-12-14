@@ -1,0 +1,32 @@
+refine level 3 [3] free 10 -> level 4
+  refine level 4 [3] free 10 -> level 5
+    refine level 5 [3] free 10 -> level 6
+   try level 6 [3] L=36->108: {'classes': 4, 'survivors': 22, 'lifted': 8}  [19s]
+   try level 6 [3] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [29s]
+DEAD  level 6 [3] free 10: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 13, lifted 0  [305s]
+   try level 6 [3, 6] L=36->108: {'classes': 4, 'survivors': 8, 'lifted': 4}  [310s]
+   try level 6 [3, 6] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [314s]
+DEAD  level 6 [3, 6] free 9: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 5, lifted 0  [340s]
+    refine level 5 [3, 5] free 9 -> level 6
+   try level 6 [3, 5] L=36->108: {'classes': 4, 'survivors': 6, 'lifted': 2}  [344s]
+   try level 6 [3, 5] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [349s]
+DEAD  level 6 [3, 5] free 9: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 1, lifted 0  [374s]
+   try level 6 [3, 5, 6] L=36->108: {'classes': 4, 'survivors': 4, 'lifted': 2}  [376s]
+   try level 6 [3, 5, 6] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [378s]
+DEAD  level 6 [3, 5, 6] free 8: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 1, lifted 0  [383s]
+  refine level 4 [3, 4] free 9 -> level 5
+    refine level 5 [3, 4] free 9 -> level 6
+   try level 6 [3, 4] L=36->108: {'classes': 4, 'survivors': 18, 'lifted': 6}  [387s]
+   try level 6 [3, 4] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [392s]
+DEAD  level 6 [3, 4] free 9: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 5, lifted 0  [420s]
+   try level 6 [3, 4, 6] L=36->108: {'classes': 4, 'survivors': 8, 'lifted': 4}  [422s]
+   try level 6 [3, 4, 6] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [423s]
+DEAD  level 6 [3, 4, 6] free 8: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 3, lifted 0  [427s]
+    refine level 5 [3, 4, 5] free 8 -> level 6
+   try level 6 [3, 4, 5] L=36->108: {'classes': 4, 'survivors': 4, 'lifted': 2}  [430s]
+   try level 6 [3, 4, 5] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [432s]
+DEAD  level 6 [3, 4, 5] free 8: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 1, lifted 0  [436s]
+   try level 6 [3, 4, 5, 6] L=36->108: {'classes': 4, 'survivors': 4, 'lifted': 2}  [437s]
+   try level 6 [3, 4, 5, 6] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [438s]
+DEAD  level 6 [3, 4, 5, 6] free 7: base L=54 (6 primes, 2^35) + 3 extras (Lx=162); base survivors 1, lifted 0  [440s]
+s3: ALL DEAD; rows 8; 440s

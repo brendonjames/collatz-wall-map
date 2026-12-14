@@ -1,0 +1,15 @@
+# E1.1 exact tube on I_m = [4*9^m - 4, 4*9^m], m = 1..2000, cap 4000 steps
+  m = 533: extinct at t = None, peak pieces 731  [54s]
+  m = 553: extinct at t = None, peak pieces 191  [64s]
+  m = 717: extinct at t = None, peak pieces 219  [75s]
+  m = 777: extinct at t = None, peak pieces 141  [80s]
+  m = 785: extinct at t = None, peak pieces 151  [87s]
+  m = 973: extinct at t = None, peak pieces 170  [105s]
+  m = 1109: extinct at t = None, peak pieces 296  [120s]
+  m = 1489: extinct at t = None, peak pieces 144  [129s]
+  m = 1513: extinct at t = None, peak pieces 139  [136s]
+  m = 1781: extinct at t = None, peak pieces 209  [144s]
+extinct: 490 of 500; alive at cap: [533, 553, 717, 777, 785, 973, 1109, 1489, 1513, 1781]
+T_ext: min 18, median 175.5, 90% 949, 99% 2718, max 3661 (m = 813); mean 389.65
+histogram (T: count): 18: 1, 21: 1, 25: 2, 29: 1, 30: 1, 33: 2, 34: 2, 35: 1, 39: 1, 41: 2, 42: 1, 43: 1, 44: 1, 45: 5, 46: 2, 47: 1, 48: 1, 50: 2, 51: 3, 52: 1, 53: 1, 54: 2, 55: 4, 56: 3, 57: 1, 58: 1, 59: 5, 60: 2, 61: 3, 63: 1, 64: 3, 65: 1, 67: 3, 68: 3, 69: 2, 70: 5, 71: 1, 72: 1, 74: 5, 75: 5
+deepest: m=533 T=None peak=731, m=553 T=None peak=191, m=717 T=None peak=219, m=777 T=None peak=141, m=785 T=None peak=151, m=973 T=None peak=170, m=1109 T=None peak=296, m=1489 T=None peak=144, m=1513 T=None peak=139, m=1781 T=None peak=209, m=813 T=3661 peak=110, m=105 T=3624 peak=84, m=297 T=3260 peak=124, m=405 T=3086 peak=54, m=877 T=2718 peak=136

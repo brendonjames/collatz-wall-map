@@ -1,0 +1,20 @@
+=== E2.5 [512, 1024]: removal fraction and edge clipping by age, exact (t <= 11876) ===
+  t = 2000: removed / stretched so far = 0.111596 (uniform phases: 1/9 = 0.111111)
+  t = 4000: removed / stretched so far = 0.111085 (uniform phases: 1/9 = 0.111111)
+  t = 6000: removed / stretched so far = 0.111201 (uniform phases: 1/9 = 0.111111)
+  t = 8000: removed / stretched so far = 0.111245 (uniform phases: 1/9 = 0.111111)
+  t = 10000: removed / stretched so far = 0.111222 (uniform phases: 1/9 = 0.111111)
+  final (t = 11876): removed / stretched = 0.111253  vs 1/9 = 0.111111
+  edge-in-gap rate by edge age d at the moment of cutting (age 6 = 6+):
+    age 1 L: 50506/399698 = 0.12636   (lattice 1/8^1 prediction 0.12500)
+    age 1 R: 50374/400464 = 0.12579   (lattice 1/8^1 prediction 0.12500)
+    age 2 L: 43381/349192 = 0.12423   (lattice 1/8^2 prediction 0.10938)
+    age 2 R: 43956/350090 = 0.12556   (lattice 1/8^2 prediction 0.10938)
+    age 3 L: 33724/305811 = 0.11028   (lattice 1/8^3 prediction 0.11133)
+    age 3 R: 33745/306134 = 0.11023   (lattice 1/8^3 prediction 0.11133)
+    age 4 L: 30448/272087 = 0.11191   (lattice 1/8^4 prediction 0.11108)
+    age 4 R: 30663/272389 = 0.11257   (lattice 1/8^4 prediction 0.11108)
+    age 5 L: 26732/241639 = 0.11063
+    age 5 R: 26572/241726 = 0.10993
+    age 6 L: 214907/1938656 = 0.11085
+    age 6 R: 215154/1936280 = 0.11112

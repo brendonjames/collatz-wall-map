@@ -1,0 +1,6 @@
+# E1.3b Build 300 overrun records, full orbits
+  m = 295 (938 bits): converges after 1655 returns; first drop below start after 8 returns  [0s]
+  m = 4391 (13922 bits): converges after 24796 returns; first drop below start after 9 returns  [0s]
+  m = 9752 (30916 bits): converges after 55161 returns; first drop below start after 12 returns  [0s]
+  m = 157503 (499275 bits): converges after 889700 returns; first drop below start after 12 returns  [9s]
+  m = 1384767 (4389610 bits): converges after 7818712 returns; first drop below start after 15 returns  [759s]

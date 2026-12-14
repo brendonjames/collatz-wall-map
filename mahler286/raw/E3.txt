@@ -1,0 +1,36 @@
+=== E3.1 exhaustive first-drop times tau(y) = least t with R^t y < y, all 8 <= y < 2^24 ===
+  max tau = 19 at y = 5368283;  max tau/log2 y = 1.0006 at y = 2039 (tau 11)  (3s)
+    y >=        8: max tau/log2 y = 1.0006; mean tau = 1.341
+    y >=     1024: max tau/log2 y = 1.0006; mean tau = 1.341
+    y >=    65536: max tau/log2 y = 0.8499; mean tau = 1.341
+    y >=  1048576: max tau/log2 y = 0.8499; mean tau = 1.341
+  tau histogram (tau: count): 1:12582906, 2:3145726, 3:786432, 4:131072, 5:81920, 6:32768, 7:6144, 8:5888, 9:2752, 10:1063, 11:218, 12:177, 13:91, 14:18, 15:22, 16:8, 17:1, 19:2
+  (Build 281: slowest descent below 2^32 took 27 returns; ratio 27/32 = 0.84 per bit at the top of that range.)
+
+=== E3.2 the s_min extremal relay seeds (Build 285 words), m = 1..40 ===
+  read 40 extremal words from logwindow285/raw/E1.txt
+   m =  1: seed   2 bits, S2 =  2; tau =   2 returns (1 long), peak +0.42 bits, tau/log2 y = 1.262
+   m =  2: seed   5 bits, S2 =  4; tau =   4 returns (3 long), peak +0.65 bits, tau/log2 y = 0.884
+   m =  3: seed   5 bits, S2 =  4; tau =   4 returns (3 long), peak +0.65 bits, tau/log2 y = 0.884
+   m =  4: seed   8 bits, S2 =  6; tau =   6 returns (5 long), peak +0.87 bits, tau/log2 y = 0.772
+   m =  5: seed   8 bits, S2 =  6; tau =   6 returns (5 long), peak +0.87 bits, tau/log2 y = 0.772
+   m =  6: seed  13 bits, S2 =  8; tau =   8 returns (6 long), peak +1.02 bits, tau/log2 y = 0.620
+   m =  7: seed  17 bits, S2 =  8; tau =   9 returns (7 long), peak +1.19 bits, tau/log2 y = 0.551
+   m =  8: seed  18 bits, S2 =  9; tau =  15 returns (12 long), peak +1.36 bits, tau/log2 y = 0.847
+   m =  9: seed  20 bits, S2 = 10; tau =  12 returns (10 long), peak +1.70 bits, tau/log2 y = 0.612
+   m = 10: seed  20 bits, S2 = 10; tau =  12 returns (10 long), peak +1.70 bits, tau/log2 y = 0.612
+   m = 15: seed  25 bits, S2 = 14; tau =  21 returns (17 long), peak +2.55 bits, tau/log2 y = 0.861
+   m = 20: seed  50 bits, S2 = 17; tau =  29 returns (23 long), peak +3.57 bits, tau/log2 y = 0.591
+   m = 25: seed  74 bits, S2 = 20; tau =  38 returns (30 long), peak +4.25 bits, tau/log2 y = 0.521
+   m = 30: seed  74 bits, S2 = 22; tau =  36 returns (30 long), peak +5.10 bits, tau/log2 y = 0.489
+   m = 35: seed 104 bits, S2 = 26; tau =  51 returns (42 long), peak +6.29 bits, tau/log2 y = 0.495
+   m = 40: seed 112 bits, S2 = 27; tau =  48 returns (40 long), peak +6.80 bits, tau/log2 y = 0.432
+  max tau/log2 y over the 40 extremal seeds: 1.262
+
+=== E3.3 Build 285 witness families at N = 12..24 bits (tau/log2 y) ===
+  L-run 2^N - 5                   : [0.417, 0.462, 0.429, 0.4, 0.438, 0.471, 0.444, 0.421, 0.45, 0.429, 0.409, 0.435, 0.417]
+  L'-run 2^N - 9                  : [0.417, 0.692, 0.571, 0.4, 0.625, 0.647, 0.444, 0.474, 0.5, 0.429, 0.455, 0.565, 0.417]
+  recharge 2^N - 10               : [0.083, 0.077, 0.071, 0.067, 0.063, 0.059, 0.056, 0.053, 0.05, 0.048, 0.045, 0.043, 0.042]
+  doubling 64(4^k-1)/3+3          : [0.192, 0.192, 0.161, 0.161, 0.139, 0.139, 0.122, 0.122, 0.109, 0.109, 0.098, 0.098, 0.089]
+  L' collapse 2^N + 2^(N/2) - 1   : [0.166, 0.154, 0.143, 0.133, 0.125, 0.118, 0.111, 0.105, 0.1, 0.095, 0.091, 0.087, 0.083]
+  pure L-run: 2^N - 5 binges ~ N/3 steps, tau ~ N/3 + O(1) returns -> ratio ~ 0.35-0.45, the worst structured family.

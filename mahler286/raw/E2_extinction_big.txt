@@ -1,0 +1,2 @@
+[256, 512]: impl A extinct at 1773 (peak 286, left 0) 13s | impl B extinct at 1773 (peak 286, left 0) 4s
+[512, 1024]: impl A extinct at None (peak 906, left 680) 541s | impl B extinct at None (peak 906, left 680) 149s

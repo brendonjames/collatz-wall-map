@@ -1,0 +1,1 @@
+w=5 (i=0): 1001 gap vectors with g4 <= 14; not closed: []; solutions (j, a1, gaps, value): []

@@ -1,0 +1,8 @@
+# Build 291 CTRL: gauntlet
+  B3/B32 cooldown (y+1)/2: y+1 carries in base 6 iff the bottom cell is 5; a run of k fives carries k cells.
+  odd y < 6^6 with a carry: 7776 of 23328; longest carry run: 6 (unbounded: y = 6^k - 1).
+  (y+1)/2 = floor(y/2) + 1: halve (zero-carry) then add 1 to the bottom cell rho_0 + 3 pi_1; carries iff that cell is 5.
+  halving wire: even rule alone; top cell only shrinks; any K1 potential with w(1) > 0 ... see LP rows (halving excluded: trivial).
+  x -> 2x is a zero-carry radius-1 CA in every even base b: d'_j = 2(d_j mod b/2) + floor(d_(j-1)/(b/2)). base 4, 6, 10 ASSERTED.
+  76/5 6-adic cells (low first): 2154444444444444444444444444444444444444  -> eventually periodic row; the CA sees a rational ghost row
+  251/13 6-adic cells (low first): 5130512135043420512135043420512135043420  -> eventually periodic row; the CA sees a rational ghost row

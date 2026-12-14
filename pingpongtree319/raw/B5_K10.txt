@@ -1,0 +1,10 @@
+K 10 nodes 5424 M 29 capped 0 threads 4 frontier 344
+smin 1 2 2 3 4 4 4 4 4 4 4 4 5 5 6 7 7 7 7 8 8 8 8 8 8 9 9 9 10
+count 1 2 4 8 16 32 59 106 181 273 362 455 477 457 442 425 402 389 352 293 229 165 111 65 49 29 19 11 7 3
+bywt 0 1 3 4 17 48 97 224 580 1309 3140
+zrun max 9 start 10 w 10
+zr_by_j 0 0 1 2 2 7 4 6 7 7 9 9 9 6 8 8 5 7 8 6 7 8 6 5 4 3 1 1 1 0
+deep w 10 digits 3 1 1 0 2 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 2 0 0 0 0 0 1
+deep letters LllLllLLLLLllLLlLLLLLLLllLLLl  handoffs 11
+hmax 17
+w_hand 0 2 2 4 4 4 4 5 7 7 7 7 7 8 9 10 10 10

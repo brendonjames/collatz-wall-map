@@ -1,0 +1,34 @@
+{
+ "W": 12,
+ "resumed_from": "lens287/raw/w12_cert287.json",
+ "cert": [
+  {
+   "k": 18,
+   "E": [
+    7
+   ],
+   "L": 54,
+   "primes": [
+    7,
+    13,
+    19,
+    37,
+    109,
+    433
+   ],
+   "J": 3,
+   "extras": [
+    3889,
+    1297,
+    163
+   ],
+   "Lx": 162,
+   "stats": {
+    "classes": 4,
+    "survivors": 5,
+    "lifted": 0
+   }
+  }
+ ],
+ "open": []
+}

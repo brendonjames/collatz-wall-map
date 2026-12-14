@@ -1,0 +1,3 @@
+Independent mpmath interval-arithmetic check of S_6(2.8) (200 cells on [0,1/2]):
+  interval upper bound  559216.71244296440952603732310362387
+  float+margin bound    559216.7293502751 (>= interval bound: margins are conservative)

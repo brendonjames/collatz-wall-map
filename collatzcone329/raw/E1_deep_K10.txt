@@ -1,0 +1,4 @@
+deepest word: length 817, r_W = 16209045190941378747703869619530470420213101303826692467849987317777484914192757610347942671954502816265307752733119262640724095088215441161921458612519585407368140142885279367239 (593 bits), S2(r_W) = 10, U = 516
+  all 817 prefixes: true parities, 3^U_t >= 2^t and T^t(r_W) >= r_W: OK; final slack U log2 3 - m = 0.840650; T^m(r_W)/r_W = 1.790857
+  children of the deepest node inside the cone at weight <= 10: 0 (must be 0)
+  the integer r_W itself drops below r_W at step 818

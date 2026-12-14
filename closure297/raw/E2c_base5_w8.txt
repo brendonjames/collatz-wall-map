@@ -1,0 +1,40 @@
+=== P0.3 the 5-adic lens ladder: primes l <= 10^12 with ord_l(2) = 2^a 5^b (forms 2^a 5^b m + 1, m in 1,3,7,9,11,13) ===
+  l =            641: ord_l(2) = 64 (5-depth 0, 2-part 2^6), ord_l(5) = 64
+  l =             31: ord_l(2) = 5 (5-depth 1, 2-part 2^0), ord_l(5) = 3
+  l =             11: ord_l(2) = 10 (5-depth 1, 2-part 2^1), ord_l(5) = 5
+  l =             41: ord_l(2) = 20 (5-depth 1, 2-part 2^2), ord_l(5) = 20
+  l =          40961: ord_l(2) = 10240 (5-depth 1, 2-part 2^11), ord_l(5) = 10240
+  l =         163841: ord_l(2) = 81920 (5-depth 1, 2-part 2^14), ord_l(5) = 16384
+  l =          61441: ord_l(2) = 5120 (5-depth 1, 2-part 2^10), ord_l(5) = 30720
+  l =         286721: ord_l(2) = 640 (5-depth 1, 2-part 2^7), ord_l(5) = 71680
+  l =            601: ord_l(2) = 25 (5-depth 2, 2-part 2^0), ord_l(5) = 12
+  l =            251: ord_l(2) = 50 (5-depth 2, 2-part 2^1), ord_l(5) = 25
+  l =            101: ord_l(2) = 100 (5-depth 2, 2-part 2^2), ord_l(5) = 25
+  l =            401: ord_l(2) = 200 (5-depth 2, 2-part 2^3), ord_l(5) = 25
+  l =          25601: ord_l(2) = 400 (5-depth 2, 2-part 2^4), ord_l(5) = 80
+  l =           1601: ord_l(2) = 400 (5-depth 2, 2-part 2^4), ord_l(5) = 400
+  l =           1801: ord_l(2) = 25 (5-depth 2, 2-part 2^0), ord_l(5) = 900
+  l =       26214401: ord_l(2) = 3276800 (5-depth 2, 2-part 2^17), ord_l(5) = 327680
+  l =          28001: ord_l(2) = 500 (5-depth 3, 2-part 2^2), ord_l(5) = 175
+  l =           4001: ord_l(2) = 1000 (5-depth 3, 2-part 2^3), ord_l(5) = 200
+  l =           7001: ord_l(2) = 500 (5-depth 3, 2-part 2^2), ord_l(5) = 3500
+  l =       40960001: ord_l(2) = 16000 (5-depth 3, 2-part 2^7), ord_l(5) = 4000
+  l =          16001: ord_l(2) = 8000 (5-depth 3, 2-part 2^6), ord_l(5) = 8000
+  l =          96001: ord_l(2) = 500 (5-depth 3, 2-part 2^2), ord_l(5) = 48000
+  l =        6144001: ord_l(2) = 1024000 (5-depth 3, 2-part 2^13), ord_l(5) = 51200
+  l =         384001: ord_l(2) = 64000 (5-depth 3, 2-part 2^9), ord_l(5) = 192000
+  l =         160001: ord_l(2) = 5000 (5-depth 4, 2-part 2^3), ord_l(5) = 5000
+  l =        2800001: ord_l(2) = 200000 (5-depth 5, 2-part 2^6), ord_l(5) = 50000
+  l =          62501: ord_l(2) = 62500 (5-depth 6, 2-part 2^2), ord_l(5) = 15625
+  l =         437501: ord_l(2) = 62500 (5-depth 6, 2-part 2^2), ord_l(5) = 109375
+  l =      256000001: ord_l(2) = 1000000 (5-depth 6, 2-part 2^6), ord_l(5) = 1000000
+  l =        2031251: ord_l(2) = 156250 (5-depth 7, 2-part 2^1), ord_l(5) = 203125
+  harvested 57 lens primes; pool now 78 primes
+=== E2c base-5 weight 8: the two open leaves of Build 287 ===
+  DEAD level 10 [1] free 6: base L=25 (4 primes, 2^27) + lens [160001, 4001, 41] (Lx=5000); survivors 1, lifted 0  [6s]
+  DEAD level 10 [1, 3] free 5: base L=25 (4 primes, 2^27) + lens [160001, 4001, 41] (Lx=5000); survivors 1, lifted 0  [7s]
+  result: BOTH LEAVES DEAD; rows 2; 7s
+=== controls ===
+  planted c*2^n = 1 + 5^E + (free powers): 12 runs on the killing rows, 12 survive (must be all)
+  cold-cache re-run of every row: 2 of 2 still 0 lifted
+  brute force n <= 5000: 2^n with base-5 digits in {0,1}: n = [0]

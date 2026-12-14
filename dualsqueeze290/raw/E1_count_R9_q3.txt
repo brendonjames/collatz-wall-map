@@ -1,0 +1,1 @@
+R = 9, alphabet {0..2}: shapes 10629330, raw keys (c1,E,F) 5954762, canonical triples 3588495; collapse shapes/canonical = 2.96x, raw/canonical = 1.66x (52s to generate)

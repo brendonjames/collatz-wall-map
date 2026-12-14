@@ -1,0 +1,2 @@
+DEAD  level 6 [1, 2, 4] free 10: {'base': 6, 'passA': 0, 'alive': 0, 'fates': {'cosetA': 6}, 'kills': {'6481': 6, '757': 318}}  [14s, total 14s]
+cold_6_1_2_4: ALL DEAD; certs 1; 14s

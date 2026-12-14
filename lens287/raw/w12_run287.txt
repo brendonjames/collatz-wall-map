@@ -1,0 +1,293 @@
+refine level 2 () free 11 -> level 3
+  refine level 3 () free 11 -> level 4
+    refine level 4 () free 11 -> level 5
+      refine level 5 () free 11 -> level 6
+        refine level 6 () free 11 -> level 7
+          refine level 7 () free 11 -> level 8
+            refine level 8 () free 11 -> level 9
+              refine level 9 () free 11 -> level 10
+                refine level 10 () free 11 -> level 11
+                  refine level 11 () free 11 -> level 12
+                    refine level 12 () free 11 -> level 13
+                      refine level 13 () free 11 -> level 14
+                        refine level 14 () free 11 -> level 15
+                          refine level 15 () free 11 -> level 16
+                            refine level 16 () free 11 -> level 17
+                              refine level 17 () free 11 -> level 18
+                                OPEN  level 18 () free 11
+                                DEAD  level 18 (18,) free 10: L=48 J=6 9 primes, M~2^59   [644s]
+                              DEAD  level 17 (17,) free 10: L=48 J=6 9 primes, M~2^59   [651s]
+                            DEAD  level 16 (16,) free 10: L=48 J=6 9 primes, M~2^59   [658s]
+                          DEAD  level 15 (15,) free 10: L=48 J=6 9 primes, M~2^59   [665s]
+                        DEAD  level 14 (14,) free 10: L=48 J=6 9 primes, M~2^59   [672s]
+                      DEAD  level 13 (13,) free 10: L=48 J=6 9 primes, M~2^59   [680s]
+                    DEAD  level 12 (12,) free 10: L=48 J=6 9 primes, M~2^59   [687s]
+                  refine level 11 (11,) free 10 -> level 12
+                    refine level 12 (11,) free 10 -> level 13
+                      refine level 13 (11,) free 10 -> level 14
+                        refine level 14 (11,) free 10 -> level 15
+                          refine level 15 (11,) free 10 -> level 16
+                            refine level 16 (11,) free 10 -> level 17
+                              refine level 17 (11,) free 10 -> level 18
+                                OPEN  level 18 (11,) free 10
+                                DEAD  level 18 (11, 18) free 9: L=48 J=6 9 primes, M~2^59   [746s]
+                              DEAD  level 17 (11, 17) free 9: L=48 J=6 9 primes, M~2^59   [746s]
+                            DEAD  level 16 (11, 16) free 9: L=48 J=6 9 primes, M~2^59   [747s]
+                          DEAD  level 15 (11, 15) free 9: L=48 J=6 9 primes, M~2^59   [747s]
+                        DEAD  level 14 (11, 14) free 9: L=12 J=4 4 primes, M~2^20   [747s]
+                      DEAD  level 13 (11, 13) free 9: L=48 J=6 9 primes, M~2^59   [748s]
+                    DEAD  level 12 (11, 12) free 9: L=48 J=6 9 primes, M~2^59   [749s]
+                refine level 10 (10,) free 10 -> level 11
+                  refine level 11 (10,) free 10 -> level 12
+                    refine level 12 (10,) free 10 -> level 13
+                      refine level 13 (10,) free 10 -> level 14
+                        refine level 14 (10,) free 10 -> level 15
+                          refine level 15 (10,) free 10 -> level 16
+                            refine level 16 (10,) free 10 -> level 17
+                              refine level 17 (10,) free 10 -> level 18
+                                OPEN  level 18 (10,) free 10
+                                DEAD  level 18 (10, 18) free 9: L=48 J=6 9 primes, M~2^59   [811s]
+                              DEAD  level 17 (10, 17) free 9: L=48 J=6 9 primes, M~2^59   [812s]
+                            DEAD  level 16 (10, 16) free 9: L=48 J=6 9 primes, M~2^59   [813s]
+                          DEAD  level 15 (10, 15) free 9: L=48 J=6 9 primes, M~2^59   [813s]
+                        DEAD  level 14 (10, 14) free 9: L=12 J=4 4 primes, M~2^20   [813s]
+                      DEAD  level 13 (10, 13) free 9: L=12 J=4 4 primes, M~2^20   [813s]
+                    DEAD  level 12 (10, 12) free 9: L=12 J=4 4 primes, M~2^20   [813s]
+                  refine level 11 (10, 11) free 9 -> level 12
+                    refine level 12 (10, 11) free 9 -> level 13
+                      refine level 13 (10, 11) free 9 -> level 14
+                        refine level 14 (10, 11) free 9 -> level 15
+                          refine level 15 (10, 11) free 9 -> level 16
+                            refine level 16 (10, 11) free 9 -> level 17
+                              refine level 17 (10, 11) free 9 -> level 18
+                                OPEN  level 18 (10, 11) free 9
+                                DEAD  level 18 (10, 11, 18) free 8: L=54 J=3 6 primes, M~2^35   [821s]
+                              DEAD  level 17 (10, 11, 17) free 8: L=54 J=3 6 primes, M~2^35   [824s]
+                            DEAD  level 16 (10, 11, 16) free 8: L=54 J=3 6 primes, M~2^35   [827s]
+                          DEAD  level 15 (10, 11, 15) free 8: L=54 J=3 6 primes, M~2^35   [830s]
+                        DEAD  level 14 (10, 11, 14) free 8: L=12 J=4 4 primes, M~2^20   [830s]
+                      DEAD  level 13 (10, 11, 13) free 8: L=12 J=4 4 primes, M~2^20   [830s]
+                    DEAD  level 12 (10, 11, 12) free 8: L=12 J=4 4 primes, M~2^20   [830s]
+              refine level 9 (9,) free 10 -> level 10
+                refine level 10 (9,) free 10 -> level 11
+                  refine level 11 (9,) free 10 -> level 12
+                    refine level 12 (9,) free 10 -> level 13
+                      refine level 13 (9,) free 10 -> level 14
+                        refine level 14 (9,) free 10 -> level 15
+                          refine level 15 (9,) free 10 -> level 16
+                            refine level 16 (9,) free 10 -> level 17
+                              refine level 17 (9,) free 10 -> level 18
+                                OPEN  level 18 (9,) free 10
+                                DEAD  level 18 (9, 18) free 9: L=48 J=6 9 primes, M~2^59   [906s]
+                              DEAD  level 17 (9, 17) free 9: L=48 J=6 9 primes, M~2^59   [907s]
+                            DEAD  level 16 (9, 16) free 9: L=48 J=6 9 primes, M~2^59   [907s]
+                          DEAD  level 15 (9, 15) free 9: L=48 J=6 9 primes, M~2^59   [908s]
+                        DEAD  level 14 (9, 14) free 9: L=12 J=4 4 primes, M~2^20   [908s]
+                      DEAD  level 13 (9, 13) free 9: L=48 J=6 9 primes, M~2^59   [908s]
+                    DEAD  level 12 (9, 12) free 9: L=48 J=6 9 primes, M~2^59   [909s]
+                  refine level 11 (9, 11) free 9 -> level 12
+                    refine level 12 (9, 11) free 9 -> level 13
+                      refine level 13 (9, 11) free 9 -> level 14
+                        refine level 14 (9, 11) free 9 -> level 15
+                          refine level 15 (9, 11) free 9 -> level 16
+                            refine level 16 (9, 11) free 9 -> level 17
+                              refine level 17 (9, 11) free 9 -> level 18
+                                OPEN  level 18 (9, 11) free 9
+                                DEAD  level 18 (9, 11, 18) free 8: L=54 J=3 6 primes, M~2^35   [917s]
+                              DEAD  level 17 (9, 11, 17) free 8: L=54 J=3 6 primes, M~2^35   [920s]
+                            DEAD  level 16 (9, 11, 16) free 8: L=54 J=3 6 primes, M~2^35   [924s]
+                          DEAD  level 15 (9, 11, 15) free 8: L=54 J=3 6 primes, M~2^35   [927s]
+                        DEAD  level 14 (9, 11, 14) free 8: L=12 J=4 4 primes, M~2^20   [928s]
+                      DEAD  level 13 (9, 11, 13) free 8: L=54 J=3 6 primes, M~2^35   [931s]
+                    DEAD  level 12 (9, 11, 12) free 8: L=54 J=3 6 primes, M~2^35   [934s]
+                refine level 10 (9, 10) free 9 -> level 11
+                  refine level 11 (9, 10) free 9 -> level 12
+                    refine level 12 (9, 10) free 9 -> level 13
+                      refine level 13 (9, 10) free 9 -> level 14
+                        refine level 14 (9, 10) free 9 -> level 15
+                          refine level 15 (9, 10) free 9 -> level 16
+                            refine level 16 (9, 10) free 9 -> level 17
+                              refine level 17 (9, 10) free 9 -> level 18
+                                OPEN  level 18 (9, 10) free 9
+                                DEAD  level 18 (9, 10, 18) free 8: L=54 J=3 6 primes, M~2^35   [943s]
+                              DEAD  level 17 (9, 10, 17) free 8: L=54 J=3 6 primes, M~2^35   [946s]
+                            DEAD  level 16 (9, 10, 16) free 8: L=48 J=6 9 primes, M~2^59   [949s]
+                          DEAD  level 15 (9, 10, 15) free 8: L=54 J=3 6 primes, M~2^35   [952s]
+                        DEAD  level 14 (9, 10, 14) free 8: L=12 J=4 4 primes, M~2^20   [953s]
+                      DEAD  level 13 (9, 10, 13) free 8: L=12 J=4 4 primes, M~2^20   [953s]
+                    DEAD  level 12 (9, 10, 12) free 8: L=12 J=4 4 primes, M~2^20   [953s]
+                  DEAD  level 11 (9, 10, 11) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [1002s]
+            DEAD  level 8 (8,) free 10: L=48 J=6 9 primes, M~2^59   [1012s]
+          refine level 7 (7,) free 10 -> level 8
+            refine level 8 (7,) free 10 -> level 9
+              refine level 9 (7,) free 10 -> level 10
+                refine level 10 (7,) free 10 -> level 11
+                  refine level 11 (7,) free 10 -> level 12
+                    refine level 12 (7,) free 10 -> level 13
+                      refine level 13 (7,) free 10 -> level 14
+                        refine level 14 (7,) free 10 -> level 15
+                          refine level 15 (7,) free 10 -> level 16
+                            refine level 16 (7,) free 10 -> level 17
+                              refine level 17 (7,) free 10 -> level 18
+                                OPEN  level 18 (7,) free 10
+                                DEAD  level 18 (7, 18) free 9: L=48 J=6 9 primes, M~2^59   [1155s]
+                              DEAD  level 17 (7, 17) free 9: L=48 J=6 9 primes, M~2^59   [1164s]
+                            DEAD  level 16 (7, 16) free 9: L=48 J=6 9 primes, M~2^59   [1174s]
+                          DEAD  level 15 (7, 15) free 9: L=48 J=6 9 primes, M~2^59   [1182s]
+                        DEAD  level 14 (7, 14) free 9: L=12 J=4 4 primes, M~2^20   [1187s]
+                      DEAD  level 13 (7, 13) free 9: L=48 J=6 9 primes, M~2^59   [1196s]
+                    DEAD  level 12 (7, 12) free 9: L=48 J=6 9 primes, M~2^59   [1206s]
+                  refine level 11 (7, 11) free 9 -> level 12
+                    refine level 12 (7, 11) free 9 -> level 13
+                      refine level 13 (7, 11) free 9 -> level 14
+                        refine level 14 (7, 11) free 9 -> level 15
+                          refine level 15 (7, 11) free 9 -> level 16
+                            refine level 16 (7, 11) free 9 -> level 17
+                              refine level 17 (7, 11) free 9 -> level 18
+                                OPEN  level 18 (7, 11) free 9
+                                DEAD  level 18 (7, 11, 18) free 8: L=54 J=3 6 primes, M~2^35   [1295s]
+                              DEAD  level 17 (7, 11, 17) free 8: L=54 J=3 6 primes, M~2^35   [1310s]
+                            DEAD  level 16 (7, 11, 16) free 8: L=54 J=3 6 primes, M~2^35   [1325s]
+                          DEAD  level 15 (7, 11, 15) free 8: L=54 J=3 6 primes, M~2^35   [1341s]
+                        DEAD  level 14 (7, 11, 14) free 8: L=12 J=4 4 primes, M~2^20   [1345s]
+                      DEAD  level 13 (7, 11, 13) free 8: L=12 J=4 4 primes, M~2^20   [1349s]
+                    DEAD  level 12 (7, 11, 12) free 8: L=12 J=4 4 primes, M~2^20   [1354s]
+                refine level 10 (7, 10) free 9 -> level 11
+                  refine level 11 (7, 10) free 9 -> level 12
+                    refine level 12 (7, 10) free 9 -> level 13
+                      refine level 13 (7, 10) free 9 -> level 14
+                        refine level 14 (7, 10) free 9 -> level 15
+                          refine level 15 (7, 10) free 9 -> level 16
+                            refine level 16 (7, 10) free 9 -> level 17
+                              refine level 17 (7, 10) free 9 -> level 18
+                                OPEN  level 18 (7, 10) free 9
+                                DEAD  level 18 (7, 10, 18) free 8: L=54 J=3 6 primes, M~2^35   [1442s]
+                              DEAD  level 17 (7, 10, 17) free 8: L=54 J=3 6 primes, M~2^35   [1458s]
+                            DEAD  level 16 (7, 10, 16) free 8: L=54 J=3 6 primes, M~2^35   [1474s]
+                          DEAD  level 15 (7, 10, 15) free 8: L=54 J=3 6 primes, M~2^35   [1491s]
+                        DEAD  level 14 (7, 10, 14) free 8: L=12 J=4 4 primes, M~2^20   [1495s]
+                      DEAD  level 13 (7, 10, 13) free 8: L=12 J=4 4 primes, M~2^20   [1499s]
+                    DEAD  level 12 (7, 10, 12) free 8: L=12 J=4 4 primes, M~2^20   [1503s]
+                  DEAD  level 11 (7, 10, 11) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [1561s]
+              refine level 9 (7, 9) free 9 -> level 10
+                refine level 10 (7, 9) free 9 -> level 11
+                  refine level 11 (7, 9) free 9 -> level 12
+                    refine level 12 (7, 9) free 9 -> level 13
+                      refine level 13 (7, 9) free 9 -> level 14
+                        refine level 14 (7, 9) free 9 -> level 15
+                          refine level 15 (7, 9) free 9 -> level 16
+                            refine level 16 (7, 9) free 9 -> level 17
+                              refine level 17 (7, 9) free 9 -> level 18
+                                OPEN  level 18 (7, 9) free 9
+                                DEAD  level 18 (7, 9, 18) free 8: L=54 J=3 6 primes, M~2^35   [1655s]
+                              DEAD  level 17 (7, 9, 17) free 8: L=54 J=3 6 primes, M~2^35   [1671s]
+                            DEAD  level 16 (7, 9, 16) free 8: L=54 J=3 6 primes, M~2^35   [1686s]
+                          DEAD  level 15 (7, 9, 15) free 8: L=54 J=3 6 primes, M~2^35   [1702s]
+                        DEAD  level 14 (7, 9, 14) free 8: L=12 J=4 4 primes, M~2^20   [1707s]
+                      DEAD  level 13 (7, 9, 13) free 8: L=54 J=3 6 primes, M~2^35   [1721s]
+                    DEAD  level 12 (7, 9, 12) free 8: L=54 J=3 6 primes, M~2^35   [1734s]
+                  DEAD  level 11 (7, 9, 11) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [1786s]
+                DEAD  level 10 (7, 9, 10) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [1841s]
+            DEAD  level 8 (7, 8) free 9: L=48 J=6 9 primes, M~2^59   [1848s]
+        refine level 6 (6,) free 10 -> level 7
+          refine level 7 (6,) free 10 -> level 8
+            refine level 8 (6,) free 10 -> level 9
+              refine level 9 (6,) free 10 -> level 10
+                refine level 10 (6,) free 10 -> level 11
+                  refine level 11 (6,) free 10 -> level 12
+                    refine level 12 (6,) free 10 -> level 13
+                      refine level 13 (6,) free 10 -> level 14
+                        refine level 14 (6,) free 10 -> level 15
+                          refine level 15 (6,) free 10 -> level 16
+                            refine level 16 (6,) free 10 -> level 17
+                              refine level 17 (6,) free 10 -> level 18
+                                OPEN  level 18 (6,) free 10
+                                DEAD  level 18 (6, 18) free 9: L=48 J=6 9 primes, M~2^59   [1996s]
+                              DEAD  level 17 (6, 17) free 9: L=48 J=6 9 primes, M~2^59   [2004s]
+                            DEAD  level 16 (6, 16) free 9: L=48 J=6 9 primes, M~2^59   [2012s]
+                          DEAD  level 15 (6, 15) free 9: L=48 J=6 9 primes, M~2^59   [2019s]
+                        DEAD  level 14 (6, 14) free 9: L=12 J=4 4 primes, M~2^20   [2023s]
+                      DEAD  level 13 (6, 13) free 9: L=12 J=4 4 primes, M~2^20   [2026s]
+                    DEAD  level 12 (6, 12) free 9: L=12 J=4 4 primes, M~2^20   [2030s]
+                  refine level 11 (6, 11) free 9 -> level 12
+                    refine level 12 (6, 11) free 9 -> level 13
+                      refine level 13 (6, 11) free 9 -> level 14
+                        refine level 14 (6, 11) free 9 -> level 15
+                          refine level 15 (6, 11) free 9 -> level 16
+                            refine level 16 (6, 11) free 9 -> level 17
+                              refine level 17 (6, 11) free 9 -> level 18
+                                OPEN  level 18 (6, 11) free 9
+                                DEAD  level 18 (6, 11, 18) free 8: L=54 J=3 6 primes, M~2^35   [2100s]
+                              DEAD  level 17 (6, 11, 17) free 8: L=54 J=3 6 primes, M~2^35   [2112s]
+                            DEAD  level 16 (6, 11, 16) free 8: L=54 J=3 6 primes, M~2^35   [2125s]
+                          DEAD  level 15 (6, 11, 15) free 8: L=54 J=3 6 primes, M~2^35   [2139s]
+                        DEAD  level 14 (6, 11, 14) free 8: L=12 J=4 4 primes, M~2^20   [2143s]
+                      DEAD  level 13 (6, 11, 13) free 8: L=12 J=4 4 primes, M~2^20   [2146s]
+                    DEAD  level 12 (6, 11, 12) free 8: L=12 J=4 4 primes, M~2^20   [2150s]
+                refine level 10 (6, 10) free 9 -> level 11
+                  refine level 11 (6, 10) free 9 -> level 12
+                    refine level 12 (6, 10) free 9 -> level 13
+                      refine level 13 (6, 10) free 9 -> level 14
+                        refine level 14 (6, 10) free 9 -> level 15
+                          refine level 15 (6, 10) free 9 -> level 16
+                            refine level 16 (6, 10) free 9 -> level 17
+                              refine level 17 (6, 10) free 9 -> level 18
+                                OPEN  level 18 (6, 10) free 9
+                                DEAD  level 18 (6, 10, 18) free 8: L=48 J=6 9 primes, M~2^59   [2232s]
+                              DEAD  level 17 (6, 10, 17) free 8: L=54 J=3 6 primes, M~2^35   [2246s]
+                            DEAD  level 16 (6, 10, 16) free 8: L=48 J=6 9 primes, M~2^59   [2263s]
+                          DEAD  level 15 (6, 10, 15) free 8: L=54 J=3 6 primes, M~2^35   [2277s]
+                        DEAD  level 14 (6, 10, 14) free 8: L=12 J=4 4 primes, M~2^20   [2280s]
+                      DEAD  level 13 (6, 10, 13) free 8: L=12 J=4 4 primes, M~2^20   [2284s]
+                    DEAD  level 12 (6, 10, 12) free 8: L=12 J=4 4 primes, M~2^20   [2288s]
+                  DEAD  level 11 (6, 10, 11) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [2342s]
+              refine level 9 (6, 9) free 9 -> level 10
+                refine level 10 (6, 9) free 9 -> level 11
+                  refine level 11 (6, 9) free 9 -> level 12
+                    refine level 12 (6, 9) free 9 -> level 13
+                      refine level 13 (6, 9) free 9 -> level 14
+                        refine level 14 (6, 9) free 9 -> level 15
+                          refine level 15 (6, 9) free 9 -> level 16
+                            refine level 16 (6, 9) free 9 -> level 17
+                              refine level 17 (6, 9) free 9 -> level 18
+                                OPEN  level 18 (6, 9) free 9
+                                DEAD  level 18 (6, 9, 18) free 8: L=54 J=3 6 primes, M~2^35   [2435s]
+                              DEAD  level 17 (6, 9, 17) free 8: L=48 J=6 9 primes, M~2^59   [2453s]
+                            DEAD  level 16 (6, 9, 16) free 8: L=54 J=3 6 primes, M~2^35   [2467s]
+                          DEAD  level 15 (6, 9, 15) free 8: L=54 J=3 6 primes, M~2^35   [2480s]
+                        DEAD  level 14 (6, 9, 14) free 8: L=12 J=4 4 primes, M~2^20   [2484s]
+                      DEAD  level 13 (6, 9, 13) free 8: L=12 J=4 4 primes, M~2^20   [2488s]
+                    DEAD  level 12 (6, 9, 12) free 8: L=12 J=4 4 primes, M~2^20   [2491s]
+                  DEAD  level 11 (6, 9, 11) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [2547s]
+                DEAD  level 10 (6, 9, 10) free 8: FIBER base L=162 (9 primes, 2^65) + extras [487, 139969, 17497, 52489] (Lx=8748); base survivors 0, lifted 0   [2604s]
+            DEAD  level 8 (6, 8) free 9: L=12 J=4 4 primes, M~2^20   [2608s]
+          refine level 7 (6, 7) free 9 -> level 8
+            refine level 8 (6, 7) free 9 -> level 9
+              refine level 9 (6, 7) free 9 -> level 10
+                refine level 10 (6, 7) free 9 -> level 11
+                  refine level 11 (6, 7) free 9 -> level 12
+                    refine level 12 (6, 7) free 9 -> level 13
+                      refine level 13 (6, 7) free 9 -> level 14
+                        refine level 14 (6, 7) free 9 -> level 15
+                          refine level 15 (6, 7) free 9 -> level 16
+                            refine level 16 (6, 7) free 9 -> level 17
+                              refine level 17 (6, 7) free 9 -> level 18
+                                OPEN  level 18 (6, 7) free 9
+                                OPEN  level 18 (6, 7, 18) free 8
+                              OPEN  level 17 (6, 7, 17) free 8
+                            OPEN  level 16 (6, 7, 16) free 8
+                          OPEN  level 15 (6, 7, 15) free 8
+                        OPEN  level 14 (6, 7, 14) free 8
+                      OPEN  level 13 (6, 7, 13) free 8
+                    OPEN  level 12 (6, 7, 12) free 8
+                  OPEN  level 11 (6, 7, 11) free 8
+                OPEN  level 10 (6, 7, 10) free 8
+              OPEN  level 9 (6, 7, 9) free 8
+            OPEN  level 8 (6, 7, 8) free 8
+      OPEN  level 5 (5,) free 10
+    OPEN  level 4 (4,) free 10
+  OPEN  level 3 (3,) free 10
+OPEN  level 2 (1,) free 10
+OPEN  level 2 (2,) free 10
+OPEN  level 2 (1, 2) free 9
+weight 12: OPEN LEAVES: [(18, []), (18, [11]), (18, [10]), (18, [10, 11]), (18, [9]), (18, [9, 11]), (18, [9, 10]), (18, [7]), (18, [7, 11]), (18, [7, 10]), (18, [7, 9]), (18, [6]), (18, [6, 11]), (18, [6, 10]), (18, [6, 9]), (18, [6, 7]), (18, [6, 7, 18]), (17, [6, 7, 17]), (16, [6, 7, 16]), (15, [6, 7, 15]), (14, [6, 7, 14]), (13, [6, 7, 13]), (12, [6, 7, 12]), (11, [6, 7, 11]), (10, [6, 7, 10]), (9, [6, 7, 9]), (8, [6, 7, 8]), (5, [5]), (4, [4]), (3, [3]), (2, [1]), (2, [2]), (2, [1, 2])]; certificate rows 115; time 2700s

@@ -1,0 +1,242 @@
+=== E3: string complexity along orbits ===
+LZn = LZ76 phrases * log2(L) / L (about 1 for a random bit string, -> 0 for periodic);
+BM2/L = F_2 linear complexity of the binary string / bitlength (1/2 for a random string); BM3/L3 same in base 3 over F_3.
+  random 64-bit integers (50): LZn mean 1.236, BM2/L mean 0.500, BM3/L3 mean 0.504
+  random 128-bit integers (50): LZn mean 1.173, BM2/L mean 0.501, BM3/L3 mean 0.504
+  random 256-bit integers (50): LZn mean 1.107, BM2/L mean 0.501, BM3/L3 mean 0.503
+  random 512-bit integers (50): LZn mean 1.081, BM2/L mean 0.500, BM3/L3 mean 0.501
+
+--- lethal controls: 2-adic truncations (256 bits) of negative cycles and rational ghosts ---
+  -1     : L_F2 of 256-bit 2-adic window =   1, LZ phrases   2, p_4 = 1
+  -5     : L_F2 of 256-bit 2-adic window =   4, LZ phrases   4, p_4 = 4
+  -17    : L_F2 of 256-bit 2-adic window =   6, LZ phrases   4, p_4 = 5
+  76/5   : L_F2 of 256-bit 2-adic window =   8, LZ phrases   5, p_4 = 8
+  251/13 : L_F2 of 256-bit 2-adic window =  13, LZ phrases   7, p_4 = 12
+  -5/7   : L_F2 of 256-bit 2-adic window =   2, LZ phrases   4, p_4 = 3
+  (every ghost: bounded BM complexity and O(1) subword complexity, as the brief says. Positive orbit strings are
+   finite with a top; the ghosts have no top.)
+
+--- (a) 3x+1 from 2^40 - 1: climb x_t = 3^t 2^(T-t) - 1 verified for t <= 40; seam at t = 40 (x = 3^40 - 1) ---
+    t=    0 bits=  40 LZn=0.266 BM2/L=0.025 BM3/L3=0.500
+    t=    5 bits=  43 LZn=0.505 BM2/L=0.814 BM3/L3=0.536
+    t=   10 bits=  46 LZn=0.720 BM2/L=0.652 BM3/L3=0.483
+    t=   15 bits=  49 LZn=0.802 BM2/L=0.510 BM3/L3=0.516
+    t=   20 bits=  52 LZn=0.987 BM2/L=0.500 BM3/L3=0.606
+    t=   25 bits=  55 LZn=0.946 BM2/L=0.509 BM3/L3=0.714
+    t=   30 bits=  58 LZn=1.111 BM2/L=0.500 BM3/L3=0.811
+    t=   35 bits=  61 LZn=1.069 BM2/L=0.492 BM3/L3=0.897
+    t=   40 bits=  64 LZn=0.938 BM2/L=0.531 BM3/L3=0.025
+    t=   50 bits=  59 LZn=1.196 BM2/L=0.492 BM3/L3=0.514
+    t=   60 bits=  55 LZn=1.261 BM2/L=0.509 BM3/L3=0.486
+    t=   70 bits=  53 LZn=1.405 BM2/L=0.509 BM3/L3=0.500
+    t=   80 bits=  52 LZn=1.206 BM2/L=0.481 BM3/L3=0.515
+    t=   90 bits=  49 LZn=1.260 BM2/L=0.531 BM3/L3=0.516
+    t=  100 bits=  47 LZn=1.064 BM2/L=0.511 BM3/L3=0.533
+    t=  110 bits=  43 LZn=1.388 BM2/L=0.512 BM3/L3=0.481
+    t=  120 bits=  41 LZn=1.437 BM2/L=0.512 BM3/L3=0.500
+    t=  130 bits=  39 LZn=1.355 BM2/L=0.513 BM3/L3=0.520
+    t=  140 bits=  34 LZn=1.347 BM2/L=0.471 BM3/L3=0.524
+    t=  150 bits=  35 LZn=1.319 BM2/L=0.514 BM3/L3=0.500
+    t=  160 bits=  36 LZn=1.292 BM2/L=0.472 BM3/L3=0.522
+    t=  170 bits=  35 LZn=1.319 BM2/L=0.514 BM3/L3=0.545
+    t=  180 bits=  35 LZn=1.172 BM2/L=0.514 BM3/L3=0.500
+    t=  190 bits=  31 LZn=1.438 BM2/L=0.581 BM3/L3=0.550
+    t=  200 bits=  28 LZn=1.374 BM2/L=0.500 BM3/L3=0.500
+    t=  210 bits=  25 LZn=1.486 BM2/L=0.560 BM3/L3=0.562
+    t=  220 bits=  22 LZn=1.419 BM2/L=0.500 BM3/L3=0.500
+    t=  230 bits=  20 LZn=1.297 BM2/L=0.550 BM3/L3=0.538
+    t=  240 bits=  21 LZn=1.464 BM2/L=0.524 BM3/L3=0.538
+    climb: BM2 at t = 1, 2, 4, 8, T/4, T/2, T: 39, 38, 36, 32, 30, 26, 34
+--- (a) 3x+1 from 2^80 - 1: climb x_t = 3^t 2^(T-t) - 1 verified for t <= 80; seam at t = 80 (x = 3^80 - 1) ---
+    t=    0 bits=  80 LZn=0.158 BM2/L=0.013 BM3/L3=0.510
+    t=   10 bits=  86 LZn=0.448 BM2/L=0.814 BM3/L3=0.509
+    t=   20 bits=  92 LZn=0.638 BM2/L=0.652 BM3/L3=0.517
+    t=   30 bits=  98 LZn=0.742 BM2/L=0.510 BM3/L3=0.500
+    t=   40 bits= 104 LZn=0.644 BM2/L=0.490 BM3/L3=0.606
+    t=   50 bits= 110 LZn=1.048 BM2/L=0.509 BM3/L3=0.725
+    t=   60 bits= 116 LZn=0.887 BM2/L=0.500 BM3/L3=0.822
+    t=   70 bits= 121 LZn=1.144 BM2/L=0.496 BM3/L3=0.909
+    t=   80 bits= 127 LZn=1.046 BM2/L=0.504 BM3/L3=0.013
+    t=  100 bits= 117 LZn=1.057 BM2/L=0.487 BM3/L3=0.500
+    t=  120 bits= 114 LZn=1.139 BM2/L=0.500 BM3/L3=0.500
+    t=  140 bits= 115 LZn=1.131 BM2/L=0.496 BM3/L3=0.493
+    t=  160 bits= 106 LZn=1.142 BM2/L=0.509 BM3/L3=0.493
+    t=  180 bits=  94 LZn=1.185 BM2/L=0.489 BM3/L3=0.508
+    t=  200 bits=  91 LZn=1.144 BM2/L=0.505 BM3/L3=0.517
+    t=  220 bits=  82 LZn=1.240 BM2/L=0.500 BM3/L3=0.500
+    t=  240 bits=  81 LZn=1.096 BM2/L=0.506 BM3/L3=0.519
+    t=  260 bits=  76 LZn=1.233 BM2/L=0.500 BM3/L3=0.500
+    t=  280 bits=  72 LZn=1.285 BM2/L=0.528 BM3/L3=0.511
+    t=  300 bits=  66 LZn=1.099 BM2/L=0.500 BM3/L3=0.524
+    t=  320 bits=  60 LZn=1.181 BM2/L=0.500 BM3/L3=0.500
+    t=  340 bits=  54 LZn=1.066 BM2/L=0.500 BM3/L3=0.559
+    t=  360 bits=  52 LZn=1.315 BM2/L=0.519 BM3/L3=0.515
+    t=  380 bits=  46 LZn=0.961 BM2/L=0.522 BM3/L3=0.517
+    t=  400 bits=  43 LZn=1.136 BM2/L=0.512 BM3/L3=0.500
+    t=  420 bits=  36 LZn=1.292 BM2/L=0.500 BM3/L3=0.478
+    t=  440 bits=  37 LZn=1.267 BM2/L=0.541 BM3/L3=0.522
+    t=  460 bits=  36 LZn=1.149 BM2/L=0.444 BM3/L3=0.522
+    t=  480 bits=  30 LZn=1.309 BM2/L=0.500 BM3/L3=0.474
+    climb: BM2 at t = 1, 2, 4, 8, T/4, T/2, T: 79, 78, 76, 72, 60, 51, 64
+--- (a) 3x+1 from 2^160 - 1: climb x_t = 3^t 2^(T-t) - 1 verified for t <= 160; seam at t = 160 (x = 3^160 - 1) ---
+    t=    0 bits= 160 LZn=0.092 BM2/L=0.006 BM3/L3=0.505
+    t=   20 bits= 172 LZn=0.389 BM2/L=0.814 BM3/L3=0.495
+    t=   40 bits= 184 LZn=0.409 BM2/L=0.652 BM3/L3=0.491
+    t=   60 bits= 196 LZn=0.583 BM2/L=0.510 BM3/L3=0.492
+    t=   80 bits= 207 LZn=0.743 BM2/L=0.502 BM3/L3=0.611
+    t=  100 bits= 219 LZn=0.923 BM2/L=0.502 BM3/L3=0.725
+    t=  120 bits= 231 LZn=0.918 BM2/L=0.498 BM3/L3=0.822
+    t=  140 bits= 242 LZn=0.949 BM2/L=0.492 BM3/L3=0.915
+    t=  160 bits= 254 LZn=1.132 BM2/L=0.500 BM3/L3=0.006
+    t=  200 bits= 243 LZn=1.076 BM2/L=0.502 BM3/L3=0.510
+    t=  240 bits= 239 LZn=1.124 BM2/L=0.494 BM3/L3=0.503
+    t=  280 bits= 231 LZn=1.122 BM2/L=0.506 BM3/L3=0.507
+    t=  320 bits= 222 LZn=1.194 BM2/L=0.500 BM3/L3=0.496
+    t=  360 bits= 214 LZn=1.158 BM2/L=0.495 BM3/L3=0.504
+    t=  400 bits= 211 LZn=1.171 BM2/L=0.502 BM3/L3=0.496
+    t=  440 bits= 204 LZn=1.166 BM2/L=0.500 BM3/L3=0.496
+    t=  480 bits= 196 LZn=1.166 BM2/L=0.480 BM3/L3=0.500
+    t=  520 bits= 189 LZn=1.160 BM2/L=0.513 BM3/L3=0.513
+    t=  560 bits= 171 LZn=1.041 BM2/L=0.503 BM3/L3=0.500
+    t=  600 bits= 172 LZn=1.209 BM2/L=0.506 BM3/L3=0.495
+    t=  640 bits= 170 LZn=1.002 BM2/L=0.500 BM3/L3=0.500
+    t=  680 bits= 154 LZn=1.180 BM2/L=0.500 BM3/L3=0.505
+    t=  720 bits= 152 LZn=1.144 BM2/L=0.500 BM3/L3=0.531
+    t=  760 bits= 142 LZn=1.057 BM2/L=0.500 BM3/L3=0.500
+    t=  800 bits= 136 LZn=1.199 BM2/L=0.507 BM3/L3=0.500
+    t=  840 bits= 119 LZn=1.159 BM2/L=0.496 BM3/L3=0.507
+    t=  880 bits= 111 LZn=1.347 BM2/L=0.514 BM3/L3=0.500
+    t=  920 bits=  98 LZn=1.215 BM2/L=0.490 BM3/L3=0.500
+    t=  960 bits=  93 LZn=1.336 BM2/L=0.505 BM3/L3=0.508
+    climb: BM2 at t = 1, 2, 4, 8, T/4, T/2, T: 159, 158, 156, 152, 120, 104, 127
+
+--- L_F2(W_2(3^T)) / bitlength(3^T), T = 1..600 ---
+    T=  5 bits=   8 L_F2=   4 ratio 0.500
+    T= 10 bits=  16 L_F2=   7 ratio 0.438
+    T= 20 bits=  32 L_F2=  15 ratio 0.469
+    T= 40 bits=  64 L_F2=  33 ratio 0.516
+    T= 80 bits= 127 L_F2=  64 ratio 0.504
+    T=160 bits= 254 L_F2= 127 ratio 0.500
+    T=320 bits= 508 L_F2= 253 ratio 0.498
+    T=600 bits= 951 L_F2= 474 ratio 0.498
+    L_F2(3^T) - ceil(L/2) over T = 1..600: min -5, max 5, mean -0.01
+    so multiplication by 3 saturates F_2 linear complexity at once: 3^T is a "random-looking" bit string from T ~ 5 on.
+    The climb x_t = 3^t 2^(T-t) - 1 is (3^t - 1) on top of (T-t) ones: its BM2 is set by the 3^t - 1 block, about t log2(3)/2.
+
+--- (b) B_3,2 return map R, Thue-Morse 160-letter relay seed (477 bits), 500 returns; first 160 letters long: 160 ---
+    t=    0 bits= 477 LZn=1.063 BM2/L=0.501 BM3/L3=0.502
+    t=   20 bits= 480 LZn=1.095 BM2/L=0.502 BM3/L3=0.502
+    t=   40 bits= 484 LZn=1.032 BM2/L=0.502 BM3/L3=0.495
+    t=   60 bits= 487 LZn=1.063 BM2/L=0.501 BM3/L3=0.500
+    t=   80 bits= 491 LZn=1.092 BM2/L=0.501 BM3/L3=0.500
+    t=  100 bits= 494 LZn=1.087 BM2/L=0.502 BM3/L3=0.500
+    t=  120 bits= 497 LZn=1.081 BM2/L=0.503 BM3/L3=0.500
+    t=  140 bits= 501 LZn=1.056 BM2/L=0.501 BM3/L3=0.500
+    t=  160 bits= 504 LZn=1.087 BM2/L=0.496 BM3/L3=0.500
+    t=  180 bits= 497 LZn=1.045 BM2/L=0.501 BM3/L3=0.500
+    t=  200 bits= 488 LZn=1.135 BM2/L=0.500 BM3/L3=0.500
+    t=  220 bits= 478 LZn=1.080 BM2/L=0.500 BM3/L3=0.500
+    t=  240 bits= 465 LZn=1.086 BM2/L=0.501 BM3/L3=0.503
+    t=  260 bits= 457 LZn=1.121 BM2/L=0.501 BM3/L3=0.502
+    t=  280 bits= 450 LZn=1.038 BM2/L=0.498 BM3/L3=0.500
+    t=  300 bits= 440 LZn=1.058 BM2/L=0.500 BM3/L3=0.500
+    t=  320 bits= 428 LZn=1.062 BM2/L=0.505 BM3/L3=0.504
+    t=  340 bits= 418 LZn=1.104 BM2/L=0.500 BM3/L3=0.500
+    t=  360 bits= 408 LZn=1.063 BM2/L=0.505 BM3/L3=0.500
+    t=  380 bits= 398 LZn=1.063 BM2/L=0.503 BM3/L3=0.506
+    t=  400 bits= 383 LZn=1.143 BM2/L=0.499 BM3/L3=0.500
+    t=  420 bits= 373 LZn=1.054 BM2/L=0.501 BM3/L3=0.498
+    t=  440 bits= 360 LZn=1.109 BM2/L=0.500 BM3/L3=0.500
+    t=  460 bits= 347 LZn=1.119 BM2/L=0.501 BM3/L3=0.502
+    t=  480 bits= 332 LZn=1.059 BM2/L=0.500 BM3/L3=0.495
+    t=  500 bits= 322 LZn=1.087 BM2/L=0.494 BM3/L3=0.498
+--- (b) B_3,2 return map R, alternating 160-letter relay seed (480 bits), 500 returns; first 160 letters long: 160 ---
+    t=    0 bits= 480 LZn=0.111 BM2/L=0.023 BM3/L3=0.505
+    t=   20 bits= 484 LZn=0.295 BM2/L=0.847 BM3/L3=0.505
+    t=   40 bits= 487 LZn=0.422 BM2/L=0.719 BM3/L3=0.503
+    t=   60 bits= 491 LZn=0.564 BM2/L=0.591 BM3/L3=0.500
+    t=   80 bits= 494 LZn=0.688 BM2/L=0.502 BM3/L3=0.500
+    t=  100 bits= 497 LZn=0.793 BM2/L=0.501 BM3/L3=0.608
+    t=  120 bits= 501 LZn=0.913 BM2/L=0.503 BM3/L3=0.731
+    t=  140 bits= 504 LZn=1.033 BM2/L=0.502 BM3/L3=0.852
+    t=  160 bits= 508 LZn=1.115 BM2/L=0.498 BM3/L3=0.034
+    t=  180 bits= 496 LZn=1.083 BM2/L=0.500 BM3/L3=0.498
+    t=  200 bits= 487 LZn=1.118 BM2/L=0.501 BM3/L3=0.500
+    t=  220 bits= 477 LZn=1.045 BM2/L=0.501 BM3/L3=0.502
+    t=  240 bits= 468 LZn=1.061 BM2/L=0.500 BM3/L3=0.498
+    t=  260 bits= 457 LZn=1.083 BM2/L=0.501 BM3/L3=0.500
+    t=  280 bits= 447 LZn=1.083 BM2/L=0.501 BM3/L3=0.496
+    t=  300 bits= 438 LZn=1.082 BM2/L=0.500 BM3/L3=0.495
+    t=  320 bits= 426 LZn=1.107 BM2/L=0.500 BM3/L3=0.498
+    t=  340 bits= 415 LZn=1.090 BM2/L=0.499 BM3/L3=0.500
+    t=  360 bits= 404 LZn=1.029 BM2/L=0.500 BM3/L3=0.502
+    t=  380 bits= 394 LZn=1.116 BM2/L=0.500 BM3/L3=0.502
+    t=  400 bits= 381 LZn=1.080 BM2/L=0.504 BM3/L3=0.498
+    t=  420 bits= 368 LZn=1.089 BM2/L=0.500 BM3/L3=0.500
+    t=  440 bits= 359 LZn=1.088 BM2/L=0.504 BM3/L3=0.502
+    t=  460 bits= 348 LZn=1.043 BM2/L=0.500 BM3/L3=0.500
+    t=  480 bits= 337 LZn=1.121 BM2/L=0.499 BM3/L3=0.502
+    t=  500 bits= 321 LZn=1.089 BM2/L=0.498 BM3/L3=0.502
+
+--- (c) 5x+1 from 7, t <= 1500 (final bitlength 238) ---
+    t=    0 bits=   3 LZn=1.057 BM2/L=0.333 BM3/L3=0.500
+    t=  100 bits=  26 LZn=1.266 BM2/L=0.538 BM3/L3=0.529
+    t=  200 bits=  50 LZn=1.129 BM2/L=0.500 BM3/L3=0.516
+    t=  300 bits=  42 LZn=1.284 BM2/L=0.500 BM3/L3=0.481
+    t=  400 bits=  54 LZn=1.172 BM2/L=0.519 BM3/L3=0.500
+    t=  500 bits=  65 LZn=1.112 BM2/L=0.508 BM3/L3=0.488
+    t=  600 bits=  88 LZn=1.248 BM2/L=0.500 BM3/L3=0.500
+    t=  700 bits= 111 LZn=1.224 BM2/L=0.495 BM3/L3=0.514
+    t=  800 bits= 141 LZn=1.165 BM2/L=0.504 BM3/L3=0.506
+    t=  900 bits= 141 LZn=1.114 BM2/L=0.504 BM3/L3=0.483
+    t= 1000 bits= 153 LZn=1.091 BM2/L=0.503 BM3/L3=0.505
+    t= 1100 bits= 171 LZn=1.171 BM2/L=0.503 BM3/L3=0.491
+    t= 1200 bits= 183 LZn=1.150 BM2/L=0.508 BM3/L3=0.504
+    t= 1300 bits= 213 LZn=1.126 BM2/L=0.502 BM3/L3=0.507
+    t= 1400 bits= 238 LZn=1.095 BM2/L=0.504 BM3/L3=0.500
+    t= 1500 bits= 238 LZn=1.095 BM2/L=0.500 BM3/L3=0.500
+--- (d) B_3 from 2^80 - 1: 480 steps, peak bits 81 ---
+    t=    0 bits=  80 LZn=0.158 BM2/L=0.013 BM3/L3=0.510
+    t=   48 bits=  34 LZn=0.449 BM2/L=0.971 BM3/L3=0.500
+    t=   96 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  144 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  192 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  240 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  288 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  336 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  384 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  432 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  480 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+--- (d) B_3 from 2^160 - 1: 960 steps, peak bits 161 ---
+    t=    0 bits= 160 LZn=0.092 BM2/L=0.006 BM3/L3=0.505
+    t=   96 bits=  66 LZn=0.275 BM2/L=0.985 BM3/L3=0.500
+    t=  192 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  288 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  384 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  480 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  576 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  672 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  768 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  864 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+    t=  960 bits=   2 LZn=1.000 BM2/L=0.500 BM3/L3=1.000
+
+--- E3.2 zone averages (mean, min, max, samples) over states with >= 40 bits ---
+  3x+1 T=40 climb                        lz: 0.856 [0.385,1.248] n=40  bm2: 0.581 [0.460,0.951] n=40  bm3: 0.644 [0.025,0.975] n=40
+  3x+1 T=40 forced                       lz: 1.274 [0.961,1.492] n=85  bm2: 0.508 [0.465,0.545] n=85  bm3: 0.480 [0.025,0.593] n=85
+  3x+1 T=80 climb                        lz: 0.779 [0.233,1.234] n=80  bm2: 0.587 [0.484,0.975] n=80  bm3: 0.656 [0.013,0.988] n=80
+  3x+1 T=80 forced                       lz: 1.204 [0.961,1.557] n=331  bm2: 0.501 [0.426,0.547] n=331  bm3: 0.498 [0.013,0.571] n=331
+  3x+1 T=160 climb                       lz: 0.729 [0.136,1.143] n=160  bm2: 0.588 [0.481,0.988] n=160  bm3: 0.661 [0.006,0.994] n=160
+  3x+1 T=160 forced                      lz: 1.144 [0.968,1.395] n=800  bm2: 0.502 [0.468,0.529] n=800  bm3: 0.499 [0.006,0.534] n=800
+  B32 Thue-Morse binge                   lz: 1.084 [1.014,1.145] n=160  bm2: 0.500 [0.493,0.508] n=160  bm3: 0.501 [0.491,0.506] n=160
+  B32 Thue-Morse after                   lz: 1.094 [0.995,1.187] n=340  bm2: 0.500 [0.487,0.508] n=340  bm3: 0.501 [0.490,0.512] n=340
+  B32 alternating binge                  lz: 0.662 [0.130,1.120] n=160  bm2: 0.610 [0.495,0.977] n=160  bm3: 0.610 [0.034,0.963] n=160
+  B32 alternating after                  lz: 1.094 [1.006,1.171] n=340  bm2: 0.501 [0.493,0.510] n=340  bm3: 0.495 [0.034,0.510] n=340
+  5x+1 from 7 (t 300..1500)              lz: 1.175 [0.993,1.513] n=401  bm2: 0.502 [0.462,0.549] n=401  bm3: 0.503 [0.424,0.559] n=401
+  B3 T=80                                lz: 0.301 [0.235,0.399] n=42  bm2: 0.982 [0.975,0.988] n=42  bm3: 0.507 [0.450,0.558] n=42
+  B3 T=160                               lz: 0.219 [0.137,0.399] n=122  bm2: 0.988 [0.975,0.994] n=122  bm3: 0.504 [0.450,0.558] n=122
+  random 400-bit seed, 3x+1, t<=600      lz: 1.097 [1.006,1.187] n=300  bm2: 0.501 [0.489,0.514] n=300  bm3: 0.501 [0.490,0.514] n=300
+  random 400-bit seed, B3, t<=600        lz: 1.115 [0.959,1.288] n=300  bm2: 0.501 [0.485,0.524] n=300  bm3: 0.502 [0.486,0.527] n=300
+  random 400-bit seed, B32, t<=600       lz: 1.105 [1.013,1.202] n=300  bm2: 0.501 [0.485,0.510] n=300  bm3: 0.501 [0.491,0.514] n=300
+  random 400-bit seed, 5x+1, t<=600      lz: 1.089 [1.002,1.176] n=300  bm2: 0.500 [0.489,0.509] n=300  bm3: 0.501 [0.493,0.514] n=300
+  halving (seed >> t)                    lz: 1.139 [1.058,1.344] n=181  bm2: 0.501 [0.477,0.533] n=181  bm3: 0.502 [0.464,0.545] n=181
+time 31s

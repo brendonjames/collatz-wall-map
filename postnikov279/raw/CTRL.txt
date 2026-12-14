@@ -1,0 +1,13 @@
+
+==============================================================================
+SECTION CTRL
+==============================================================================
+Base 4 #406: 2 is not a unit mod 4^s; there is no cyclic unit group for n -> 2^n to walk, no characters, nothing to bound.
+   (2^n mod 4^s = 0 for n >= 2s; the survivor proportion tends to 1.)  The engine is silent: PASSED.
+   checked: every n >= 2s survives s base-4 digits, s = 1..5.
+Base 5 {0,1} (|D|^2 = 4 < 5): Build 278's L^2 engine fails, the L^8 / L^10 engine works: PROVED decay 0.97639 per trit (E3.1).
+Base 5 {0,1,2} two-coset: PROVED 0.86334 per trit (E3.3).
+Base 7 {0,1} (4 < 7, 2 has index 2 mod 7^s): C_s sits in 1 + 7Z, which <2^3> covers; PROVED 0.98824 per trit (E3.1).
+Collatz multiplicative-character twin: not applicable. In base 2 the only proper digit restrictions are {0} or {1},
+   which leave one residue per level; there is no Cantor set for the engine to act on.
+[CTRL done in 0.0s]

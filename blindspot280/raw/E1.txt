@@ -1,0 +1,22 @@
+=== E1: the R0+ barrier and the axiom ladder ===
+E1.1 cycle through -1: k=1, u=1, 3^u/2^k = 1.500000, prod(3+1/x_i) = 2^k exactly
+E1.1 cycle through -5: k=3, u=2, 3^u/2^k = 1.125000, prod(3+1/x_i) = 2^k exactly
+E1.1 cycle through -17: k=11, u=7, 3^u/2^k = 1.067871, prod(3+1/x_i) = 2^k exactly
+E1.1 cycle through 1: k=2, u=1, 3^u/2^k = 0.750000, prod(3+1/x_i) = 2^k exactly
+E1.1 every integer cycle with |x| <= 10^5: negative ones have 3^u > 2^k, positive {1,2} has 3^u < 2^k.
+     proof: prod over odd steps of (3 + 1/x_i) = 2^k; x_i < 0 makes every factor < 3, so 2^k < 3^u.
+E1.1 T5 cycle through -1: k=2, u=1, 5^u/2^k = 1.250000 -> t-1 in R0+ RUNS AWAY
+E1.1 T5 cycle through 1: k=5, u=2, 5^u/2^k = 0.781250 -> t+1 in R0+ contracts
+E1.1 T5 cycle through 13: k=7, u=3, 5^u/2^k = 0.976562 -> t+13 in R0+ contracts
+E1.1 T5 cycle through 17: k=7, u=3, 5^u/2^k = 0.976562 -> t+17 in R0+ contracts
+E1.1 T5 on t+7 (MEASURED): after 2000 steps the multiplier on t is 5^985/2^2000 = 2^287.1; the integer part is 291 bits
+E1.2 2^T - 1 climbs exactly T steps and lands on 3^T - 1 (T = 1..199). Climb length = v_2(x - (-1)) = T.
+E1.2 for loop points -1, -5, -17: x = x_w + 2^V*odd follows the loop word for exactly V steps (V < 40, 4 odd parts).
+     so an element can ride a periodic word forever only if x - x_w has infinite 2-adic valuation,
+     i.e. is divisible by every 2^k without being 0. In R0+ that is the whole infinite part h(t).
+E1.2 3^T mod 8 in {1,3} always: 3^T = -1 (= 7 mod 8) is impossible at every depth; 3^T = 0 mod 2 impossible.
+E1.2 tau = log_3(-5) in Z_2 exists; truncation mod 2^38: T = 205450132747 has 3^T = -5 mod 2^40
+E1.2 after the climb, 3^T - 1 (T = 205450132747) has the same letters as the integer orbit of -6 (-6,-3,-4,-2,-1,-1,...) for the first 40 of the next 60 steps
+     (letters read from 3^T - 1 mod 2^64; v_2(3^T + 5) = 40):
+     agreement length = v_2(3^T + 5) exactly: 4 letters to reach -1, then a SECOND climb on the -1 word. Its length is set by
+     how many 2-adic digits of T agree with tau: exactly the high-2-adic-valuation question v_2(3^c + K) of E2.

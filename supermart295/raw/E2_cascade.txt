@@ -1,0 +1,7 @@
+[4096,8192] last piece at t=226796: x-width 0.047746, xi-width 0.000e+00
+[8192,16384] last piece at t=226790: x-width 0.047746, xi-width 0.000e+00
+[16384,32768] last piece at t=226784: x-width 0.047746, xi-width 0.000e+00
+left ends: xi(8192)/xi(4096) == (9/8)^6 exactly: True
+left ends: xi(16384)/xi(8192) == (9/8)^6 exactly: True
+(8/9) xi** = 3708.034056: frac at step 0 = 0.504257, in (4/9,5/9): True  -> xi** is a fresh record born in [4096, 8192]
+xi** (left end of the last piece) = 4171.53831272142  (9/8)^6 = 2.0272865295410156

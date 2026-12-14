@@ -1,0 +1,29 @@
+# Build 300 CTRL
+
+## 3x+1 (odd step (3y+1)/2): its relay ghost is -1 (the only integer fixed point of the odd step).
+  2^B - 1 (runs2 = 1) runs exactly B odd steps: True
+  => on 3x+1 the run meter is flat already at runs2 = 1 and the binge is B, not B/3: the ghost basin is {1}, but the ghost
+     is cheaper (one 1-bit pattern).  Negative cycles -5, -17 involve even steps, so they are NOT relay ghosts; as full-orbit ghosts
+     full orbits of -C, odd C < 4000, end in cycle: {'-1': 645, '-5': 644, '-17': 711}
+     2^B - C shadows the full orbit of -C for ~B steps: on 3x+1 the dense side is ruled by THREE negative cycles, not two fixed points.
+
+## B_5 (y = 3 mod 4 -> (5y+1)/4, y = 1 mod 4 -> (5y+3)/4): ghosts -1 and -3 (both fixed), plus positive cycles.
+  B5(-1) = -1, B5(-3) = -3.  2^B - 1 runs [2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8] odd steps (B = 4..15):
+  the same truncated-ghost binge (length ~ B/2), so the dense side of B_5 is also ruled by integer ghosts.  B_5 still has the
+  positive 4-cycle {31, 39, 49, 62} (Build 295): no run meter could ever close B_5.
+
+## 5x+1: positive drift, relays are not the issue (orbits escape on average). halving wire: no long steps, every relay is empty.
+## B_3: at most one up-step before a forced cooldown, so every relay has length <= 1 and there is nothing to pinch.
+## rational ghosts 76/5, 251/13 (3x+1 over Z_2): their 2-adic expansions are purely periodic with period 5 / 8 letters, so
+   runs2 of the K-bit truncation of 76/5 for K = 40, 80, 160: [20, 40, 80]  (grows linearly: rational ghosts are EXPENSIVE for the run meter)
+   runs2 of the K-bit truncation of 251/13 for K = 40, 80, 160: [19, 39, 79]  (grows linearly: rational ghosts are EXPENSIVE for the run meter)
+   Only INTEGER ghosts are cheap.  On B_{3,2} the integer ghosts are exactly -5 and -9 (E1.1a).
+
+## base 4 / base 5 meters on the witnesses 2^(3m+2) - 9
+   m = 10: base-2 runs 3, base-4 digit runs 3, base-5 digit runs 10
+   m = 100: base-2 runs 3, base-4 digit runs 3, base-5 digit runs 98
+   m = 1000: base-2 runs 3, base-4 digit runs 3, base-5 digit runs 1035
+   base 4 is base 2 in pairs and stays flat; base 5 grows, but base-5 digits are blind to the 2-adic relay, so a base-5 meter
+   cannot see words at all.  The phenomenon is a base-2 (relay-native) one.
+
+## negative cycles of 3x+1 -1, -5, -17: lengths 1, 3, 11 (full map); B_{3,2} positive cycle 7 -> 9 -> 7 (relay length 1).

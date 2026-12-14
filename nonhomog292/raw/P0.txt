@@ -1,0 +1,20 @@
+# Build 292 P0: premise checks
+  R (return map: y/2; (3y+1)/4 on 1,5 mod 8; (9y+5)/8 on 3; (9y+9)/8 on 7) == micro-step B32 machine, y < 2e5.
+
+## P0.1 the drain seed and its triples
+  triple(2^N - 5) = (N-1, N, 2) and triple(2^w (2^N - 5)) = (N-1, 0, 0), N = 4..3000, w in {1,2,7,30}. ASSERTED.
+  drain: y_t = 9^t 2^(N-3t) - 5 is an L-step (3 mod 8) for t < N/3; at N = 3M, y_M = 9^M - 5 = 4 mod 8 (even). M < 400 ASSERTED.
+  log2 gain over the drain: M log2(9/8) = (log2(9/8)/3) N = 0.05664 N
+
+## P0.2 sublinear F dies on the drain alone (PROVED): see build292.md; the drain gains 0.05664 N in log2,
+  any F with |F(x)| = o(|x|) changes by o(N) between (N-1, N, 2) and the drain end, so chained windows cannot all drop.
+
+## P0.3 gadget blocks
+  inert 3(4^r-1): S2 = 2r, S2(9B) = 2r exactly when r >= 3 (r = 1, 2 give 3, 5). r < 300 ASSERTED.
+  doubling (4^k-1)/3: (k, 2k); brief's 64(4^k-1)/3 + 3 -L-> 24(4^k-1)+4 = 4 mod 8, weights (k+2) -> (2k+1). k < 300 ASSERTED.
+  collapse (2^(6j+3)+1)/9: (3j+1) -> 2 exactly. j < 300 ASSERTED.
+  115 -> 1035: 5 -> 4 CONFIRMED. But 115 cannot fix parity: with inert (2r,2r), doubling (k,2k) and 115 (5,4)
+  every after-weight 2r + 2k + 4m is EVEN. A parity fixer needs S2(9B) odd.
+  odd-weight x9-inert blocks below 2^17: 8128; smallest: [31, 62, 93, 117, 124, 127, 143, 157, 173, 186]. 31 = 11111_2 -> 279 = 100010111_2: (5, 5).
+  every weight pair in the brief's hand list checks (15: 4->4, 43: 4->4, 75: 4->5, 19: 3->5, ...).
+  weight-shifter: for 30 <= a < 400, a/2 <= b <= 2a - 13, blocks with (S2(H), S2(9H)) = (a, b) found and checked; failures: 1

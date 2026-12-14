@@ -1,0 +1,15 @@
+B32 T_<=12: 313 nodes, z_m == simulate(r_W, m) on all: True (mismatches 0)
+B5 T_<=12: 31558 nodes, z_m == simulate(r_W, m) on all: True (mismatches 0)
+  tree_K44.txt: m=70 weight=44 y_m == z_m: True; runs exactly m steps: True
+  tree_K45.txt: m=72 weight=45 y_m == z_m: True; runs exactly m steps: True
+  tree_K46.txt: m=75 weight=46 y_m == z_m: True; runs exactly m steps: True
+  tree_K47.txt: m=75 weight=46 y_m == z_m: True; runs exactly m steps: True
+  tree_K48.txt: m=78 weight=48 y_m == z_m: True; runs exactly m steps: True
+  tree_K49.txt: m=78 weight=48 y_m == z_m: True; runs exactly m steps: True
+  B5_K20.txt: m=74 weight=20 y_m == z_m: True; runs exactly m steps: True
+  B5_K21.txt: m=77 weight=21 y_m == z_m: True; runs exactly m steps: True
+  B5_K22.txt: m=81 weight=22 y_m == z_m: True; runs exactly m steps: True
+  B5_K23.txt: m=87 weight=23 y_m == z_m: True; runs exactly m steps: True
+  B5_K24.txt: m=89 weight=24 y_m == z_m: True; runs exactly m steps: True
+  B5_K25.txt: m=93 weight=25 y_m == z_m: True; runs exactly m steps: True
+  B5_K26.txt: m=98 weight=26 y_m == z_m: True; runs exactly m steps: True

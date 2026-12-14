@@ -1,0 +1,6 @@
+# CYC: carry-wrap identities, exact
+  (i) 2^W R_m(b) = q 6^(Lm) + R_m(s) - q, (ii) floor((2^W R_m(b) + q)/2^W) = R_m(b) with digits [q][R_m(s)], (iii) T^W(2^W u - 1) = 3^W u - 1: all exact on 3000 random (W <= 20, L <= 12, m <= 9, b)
+  radius 1: sum_k |count_k(R_m(b)) - m * cyc_count_k(b)| <= 0 for every tested (L, b, m): the m-coefficient is exactly the cyclic window count (boundary only, no m-dependence)
+  radius 2: sum_k |count_k(R_m(b)) - m * cyc_count_k(b)| <= 3 for every tested (L, b, m): the m-coefficient is exactly the cyclic window count (boundary only, no m-dependence)
+  radius 3: sum_k |count_k(R_m(b)) - m * cyc_count_k(b)| <= 6 for every tested (L, b, m): the m-coefficient is exactly the cyclic window count (boundary only, no m-dependence)
+  x2^W permutes [1, N-1] for N = 6^L - 1 (L <= 4, W in 1,2,3,5,8): yes (N is odd)

@@ -1,0 +1,40 @@
+# E1.0 low-term two-base identities of large height: 3^N = sum of w signed terms 2^u 3^v (greedy cascade)
+  Each term is the {2,3}-integer nearest the current remainder; the first may not be 3^N itself.
+  If the terms are super-increasing (each beats the sum of all later ones), no signed subsum vanishes,
+  and the (w+1)-term equation 3^N - sum = 0 is non-degenerate (same 4-line argument as P0.2).
+  N=   20: w =    5 terms, super-increasing True, common factor 3^4*2^0, height 20 (after removing it: 16), N/w = 4.00, N/(w log2 w) = 1.723   [0.0s]
+  N=   50: w =   12 terms, super-increasing True, common factor 3^1*2^0, height 65 (after removing it: 64), N/w = 4.17, N/(w log2 w) = 1.162   [0.0s]
+  N=  100: w =   22 terms, super-increasing True, common factor 3^1*2^0, height 117 (after removing it: 116), N/w = 4.55, N/(w log2 w) = 1.019   [0.0s]
+  N=  200: w =   36 terms, super-increasing True, common factor 3^1*2^0, height 239 (after removing it: 238), N/w = 5.56, N/(w log2 w) = 1.075   [0.0s]
+  N=  400: w =   67 terms, super-increasing True, common factor 3^0*2^0, height 505 (after removing it: 505), N/w = 5.97, N/(w log2 w) = 0.984   [0.1s]
+  N=  800: w =  120 terms, super-increasing True, common factor 3^0*2^0, height 1074 (after removing it: 1074), N/w = 6.67, N/(w log2 w) = 0.965   [0.3s]
+  N= 1600: w =  218 terms, super-increasing True, common factor 3^0*2^0, height 2401 (after removing it: 2401), N/w = 7.34, N/(w log2 w) = 0.945   [2.2s]
+  N= 3200: w =  413 terms, super-increasing True, common factor 3^1*2^0, height 4887 (after removing it: 4886), N/w = 7.75, N/(w log2 w) = 0.892   [24.0s]
+  example N=20: 3^20 = +2^193^8 +2^163^6 -2^73^8 -2^63^4 +2^03^4
+  -> heights grow faster than linearly in the number of terms (N/w climbs with N). Each identity is exact (COMPUTER-ASSISTED).
+  Any oracle bound "height <= Phi(w)" for general non-degenerate {2,3} equations must satisfy Phi(w) >= N at each of these w.
+    w =    6 terms total: Phi(w) >= 20  (= 3.33 w)
+    w =   13 terms total: Phi(w) >= 50  (= 3.85 w)
+    w =   23 terms total: Phi(w) >= 100  (= 4.35 w)
+    w =   37 terms total: Phi(w) >= 200  (= 5.41 w)
+    w =   68 terms total: Phi(w) >= 400  (= 5.88 w)
+    w =  121 terms total: Phi(w) >= 800  (= 6.61 w)
+    w =  219 terms total: Phi(w) >= 1600  (= 7.31 w)
+    w =  414 terms total: Phi(w) >= 3200  (= 7.73 w)
+# E1.1 counting heuristic for the true height scale (HEURISTIC)
+  (w+1)-term signed equations with exponents <= n: about (2 n^2)^w choices; the total is an integer of size ~6^n,
+  so a "random" choice vanishes with chance ~6^-n. Expected solutions at height n: (2n^2)^w 6^-n -> heights up to n ~ 2 w log2 n / log2 6.
+    w=    10: heuristic height scale n* ~ 47  (4.7 w)
+    w=   100: heuristic height scale n* ~ 782  (7.8 w)
+    w=  1000: heuristic height scale n* ~ 10,748  (10.7 w)
+    w= 10000: heuristic height scale n* ~ 135,793  (13.6 w)
+  So heuristic and greedy both say: heights ~ w log w. Not exponential, not linear.
+# E1.2 conditional weight floors from an oracle ES(Phi): wt3(2^n) >= least even w with Phi(w) >= n
+  S1 double-exp 2^(2^(2w))          : floor at n = 10^6:            3   n = 10^100:            5   n = 10^(10^6): 11
+  S2a 2^(w^2)                       : floor at n = 10^6:            5   n = 10^100:           19   n = 10^(10^6): 1,823
+  S2b 2^w                           : floor at n = 10^6:           20   n = 10^100:          333   n = 10^(10^6): 3,321,929
+  S3 polynomial w^3                 : floor at n = 10^6:          100   n = 10^100:     ~10^33.3   n = 10^(10^6): ~10^333333.3
+  w log2 w (heuristic truth)        : floor at n = 10^6:       62,747   n = 10^100:     ~10^97.5   n = 10^(10^6): ~10^999993.5
+  linear 1.585 w (what #406 needs)  : floor at n = 10^6:      630,915   n = 10^100:     ~10^99.8   n = 10^(10^6): ~10^999999.8
+  #406 needs the floor to pass 0.6309 n + 1 (every possible weight). Only a Phi below ~1.585 w does that,
+  and the cascades above show Phi(w) >= N with N/w already > 1.585 at every tested size: no general oracle can supply it.

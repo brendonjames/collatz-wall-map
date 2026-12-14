@@ -1,0 +1,29 @@
+R1 = 2043928486860715 (2^0 * 10 odd primes), verify on 7 primes, pair table built
+SURV M1_a1 k=5 E={1,2,5} i%7776=8 free=
+SURV M2_a0 k=5 E={1,2,3} i%7776=3 free=
+SURV M3_a2 k=5 E={1,2,5} i%7776=8 free=
+SURV M5_a1 k=5 E={3,4,5} i%7776=5 free=
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,2598,5
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,6486,5
+SURV M9_a3 k=5 E={} i%7776=2598 free=2598,3893,5
+SURV M9_a3 k=5 E={} i%7776=2598 free=3893,6486,5
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,5,2598
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,3893,2598
+SURV M9_a3 k=5 E={} i%7776=2598 free=3893,3893,2598
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,2598,3893
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,6486,3893
+SURV M9_a3 k=5 E={} i%7776=2598 free=2598,3893,3893
+SURV M9_a3 k=5 E={} i%7776=2598 free=3893,6486,3893
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,5,6486
+SURV M9_a3 k=5 E={} i%7776=2598 free=5,3893,6486
+SURV M9_a3 k=5 E={} i%7776=2598 free=3893,3893,6486
+SURV M9_a3 k=5 E={5} i%7776=5190 free=5,1302
+SURV M9_a3 k=5 E={5} i%7776=5190 free=5,5190
+SURV M9_a3 k=5 E={5} i%7776=5190 free=1302,3893
+SURV M9_a3 k=5 E={5} i%7776=5190 free=3893,5190
+CLASS M1_a1 survivors 1
+CLASS M2_a0 survivors 1
+CLASS M3_a2 survivors 1
+CLASS M5_a1 survivors 1
+CLASS M9_a3 survivors 18
+DONE classes=12 dead=7 alive=5 queries=4992 survivors=22 N=0 wall=0.1s

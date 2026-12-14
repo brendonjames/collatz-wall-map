@@ -1,0 +1,140 @@
+=== E1.1 minimum-weight relay seeds ===
+A seed y0 runs the {L, L'} word W of length m iff y0 = r_W (mod 8^m) for a unique residue r_W (each letter fixes 3 more bits).
+Every such y0 is r_W + 8^m t, whose low 3m bits are r_W: S2(y0) >= S2(r_W). So s_min(m) = min over W of S2(r_W)
+is the exact least binary weight of ANY positive integer that binges m long steps.
+  exhaustive over all 2^m words (m <= 20):
+   m= 1: s_min =   2   (2.000 per step; 3m-1 = 2)  argmin word L  r_W = 3
+   m= 2: s_min =   4   (2.000 per step; 3m-1 = 5)  argmin word lL  r_W = 23
+   m= 3: s_min =   4   (1.333 per step; 3m-1 = 8)  argmin word lLl  r_W = 23
+   m= 4: s_min =   6   (1.500 per step; 3m-1 = 11)  argmin word LllL  r_W = 219
+   m= 5: s_min =   6   (1.200 per step; 3m-1 = 14)  argmin word LllLL  r_W = 219
+   m= 6: s_min =   8   (1.333 per step; 3m-1 = 17)  argmin word lLlLll  r_W = 7703
+   m= 7: s_min =   8   (1.143 per step; 3m-1 = 20)  argmin word LllLlll  r_W = 82139
+   m= 8: s_min =   9   (1.125 per step; 3m-1 = 23)  argmin word LllLlLll  r_W = 213211
+   m= 9: s_min =  10   (1.111 per step; 3m-1 = 26)  argmin word lLlLllLll  r_W = 794135
+   m=10: s_min =  10   (1.000 per step; 3m-1 = 29)  argmin word lLlLllLllL  r_W = 794135
+   m=11: s_min =  11   (1.000 per step; 3m-1 = 32)  argmin word lLlLllLLllL  r_W = 9182743
+   m=12: s_min =  11   (0.917 per step; 3m-1 = 35)  argmin word LllLlLllLLLl  r_W = 2181251291
+   m=13: s_min =  12   (0.923 per step; 3m-1 = 38)  argmin word lLllllllllLLl  r_W = 53024279
+   m=14: s_min =  13   (0.929 per step; 3m-1 = 41)  argmin word LllLlLllLLLLll  r_W = 105260466395
+   m=15: s_min =  14   (0.933 per step; 3m-1 = 44)  argmin word llLLlLlLlLlLLLl  r_W = 22180087
+   m=16: s_min =  14   (0.875 per step; 3m-1 = 47)  argmin word lLllllllllLLllLL  r_W = 4947855349271
+   m=17: s_min =  15   (0.882 per step; 3m-1 = 50)  argmin word LllLlLllLLLlLLlll  r_W = 3644313518299
+   m=18: s_min =  16   (0.889 per step; 3m-1 = 53)  argmin word LllLllLllllLlLLLLl  r_W = 4752388735195
+   m=19: s_min =  16   (0.842 per step; 3m-1 = 56)  argmin word LllLlLllLLLlLLlllLl  r_W = 2255444127203547
+   m=20: s_min =  17   (0.850 per step; 3m-1 = 59)  argmin word lLlLllLlllllllllLLLL  r_W = 600748350774807
+   weight histogram m=5 (lowest weights: count): [(6, 1), (7, 3), (8, 4), (9, 6), (10, 8), (11, 4)]
+   weight histogram m=10 (lowest weights: count): [(10, 2), (11, 7), (12, 16), (13, 38), (14, 75), (15, 119)]
+   weight histogram m=15 (lowest weights: count): [(14, 5), (15, 28), (16, 85), (17, 186), (18, 435), (19, 864)]
+   weight histogram m=20 (lowest weights: count): [(17, 3), (18, 14), (19, 105), (20, 432), (21, 1108), (22, 2384)]
+   brute-force check (all y < 8^m, m <= 6): least weight of a seed that binges m steps equals s_min(m). OK
+   pure L^5: r = 8^m - 5, S2 = 14 (= 3m - 1); pure L'^5: r = 8^m - 9, S2 = 14 (= 3m - 1)
+   pure L^10: r = 8^m - 5, S2 = 29 (= 3m - 1); pure L'^10: r = 8^m - 9, S2 = 29 (= 3m - 1)
+   pure L^20: r = 8^m - 5, S2 = 59 (= 3m - 1); pure L'^20: r = 8^m - 9, S2 = 59 (= 3m - 1)
+  best-first search (priority = weight so far; weights only grow) for m = 21..40:
+   m=21: s_min =  17 (0.810/step) word lLlLllLlllllllllLLLLL
+   m=22: s_min =  18 (0.818/step) word lLlLllLlllllllllLLLLLL
+   m=23: s_min =  18 (0.783/step) word LllLlLllLLLllllllLLLllL
+   m=24: s_min =  19 (0.792/step) word LllLlLllLLLllllllLLLllLl
+   m=25: s_min =  20 (0.800/step) word LllllLLLlllLLlllllllllLLL
+   m=26: s_min =  20 (0.769/step) word LllLllLllLLllLllLLlLLlLlll
+   m=27: s_min =  21 (0.778/step) word LllLllLllLLllLllLLlLLlLllll
+   m=28: s_min =  22 (0.786/step) word LllLllLllLlLLLlLLlllLlLLLlLL
+   m=29: s_min =  22 (0.759/step) word LllLllLllLlLllllLllLLLllllLll
+   m=30: s_min =  22 (0.733/step) word LllLllLllLlLllllLllLLLllllLllL
+   m=31: s_min =  23 (0.742/step) word LllLllLllLlLllllLllLLLllllLllLL
+   m=32: s_min =  23 (0.719/step) word LllLllLllLlLllllLllLLLllllLllLLl
+   m=33: s_min =  24 (0.727/step) word LllLllLllLlLllllLllLLLllllLllLLll
+   m=34: s_min =  25 (0.735/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLL
+   m=35: s_min =  26 (0.743/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLLL
+   m=36: s_min =  26 (0.722/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLLLL
+   m=37: s_min =  26 (0.703/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLLLLl
+   m=38: s_min =  27 (0.711/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLLLLll
+   m=39: s_min =  27 (0.692/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLLLLllL
+   m=40: s_min =  27 (0.675/step) word LllLlLllLLLllllllLLLllLLLLlLllLLLLLLllLL
+   (542594 nodes popped)
+  s_min(m)/m for m >= 10: min 0.675, max 1.000.
+
+=== E1.1b binge caps (PROVED from P0.1 + s_min) ===
+  (a) single ghost: a run of m consecutive L steps needs y0 = -5 (mod 8^m), i.e. S2(y0) >= 3m - 1; same for L' with -9.
+  (b) any relay (mixed L/L') of m long steps needs S2(y0) >= s_min(m) (table above).
+  (c) combined with P0.2: a seed with S2(y0) = s0 reaches, after t steps, weight at most (3.17 t + 1) s0 + 6.17 t, so it
+      cannot START an m-step binge before step t with (3.17 t + 1) s0 + 6.17 t >= s_min(m).
+
+=== E1.2 the sublinear-window no-go (PROVED; witnesses evaluated exactly) ===
+Psi(y) = log2 y + alpha S2(y) + beta5 v2(y + 5) + beta9 v2(y + 9). Window W(y) = o(log2 y). Claim: for every real
+(alpha, beta5, beta9) there are y with Psi(R^W(y) y) > Psi(y) (indeed by any prescribed amount).
+  witness families (all exact):
+   alpha > 0 : y = 2^(W-1) (2^N + 8 2^j (4^k - 1)/3 + 3), k > W/alpha: W-1 halvings, then one L step turns weight k+3
+               into 2k+3 (doubling lemma) while 2^N keeps the bitlength; Delta Psi = -(W-1) + log2(9/8) + alpha k.
+   alpha < 0 : y = 2^(W-1) (2^N + 2^k - 1), k > W/|alpha| + 3: the L' step maps 2^N + 2^k - 1 to 9 (2^(N-3) + 2^(k-3)),
+               weight k+1 -> 4; Delta Psi = -(W-1) + log2(9/8) + |alpha| (k - 3).
+   alpha = 0, beta5 > 0 (or beta9 > 0): y = 2^W (2^(N-1) - 5) (or -9): W halvings land on a tank of depth N - 1;
+               Delta Psi = -W + beta (N - 1).
+   alpha = 0, beta5, beta9 <= 0: y = 2^N - 5: W consecutive L steps, log2 up by ~0.17 W, v2(y+5) down by 3W, v2(y+9) = 2;
+               Delta Psi = 0.17 W + 3 |beta5| W > 0.
+   In every case the v2 terms not mentioned are 0 at both ends (even numbers, and odd images), checked exactly.
+  evaluated exactly: windows ceil(log log), ceil(3 log log), ceil(sqrt log), ceil(log^0.9), ceil(log/20) x 11 coefficient
+  choices; for each, the smallest N = 1000 * 2^i (<= 2^17) where the witness fits. Delta Psi > 0 in 44 of 55 cases.
+    N=  4000 ceil(log2 log2 y)      coeffs (1.0, 0, 0)       : doubling gadget W=    12 Delta Psi = +11.17
+    N=  4000 ceil(log2 log2 y)      coeffs (0.05, 0, 0)      : doubling gadget W=    12 Delta Psi = +1.67
+    N=  4000 ceil(log2 log2 y)      coeffs (-1.0, 0, 0)      : L' collapse     W=    12 Delta Psi = +8.17
+    N=  4000 ceil(log2 log2 y)      coeffs (-0.05, 0, 0)     : L' collapse     W=    12 Delta Psi = +1.52
+    N=  4000 ceil(log2 log2 y)      coeffs (0, 1.0, 1.0)     : recharge        W=    12 Delta Psi = +3989.00
+    N=  4000 ceil(log2 log2 y)      coeffs (0, 0.01, 0)      : recharge        W=    12 Delta Psi = +27.99
+    N=  4000 ceil(log2 log2 y)      coeffs (0, 0, 0.01)      : recharge        W=    12 Delta Psi = +27.99
+    N=  1000 ceil(log2 log2 y)      coeffs (0, -1.0, -1.0)   : L-run           W=    10 Delta Psi = +31.70
+    N=  1000 ceil(log2 log2 y)      coeffs (0, 0, 0)         : L-run           W=    10 Delta Psi = +1.70
+    N=  4000 ceil(log2 log2 y)      coeffs (0.3, 0.5, -0.2)  : doubling gadget W=    12 Delta Psi = +4.17
+    N=  4000 ceil(log2 log2 y)      coeffs (-0.3, -0.5, 0.2) : L' collapse     W=    12 Delta Psi = +3.27
+    N=  1000 ceil(3 log2 log2 y)    coeffs (1.0, 0, 0)       : doubling gadget W=    31 Delta Psi = +11.17
+    N=  4000 ceil(3 log2 log2 y)    coeffs (0.05, 0, 0)      : doubling gadget W=    36 Delta Psi = +1.67
+    N=  1000 ceil(3 log2 log2 y)    coeffs (-1.0, 0, 0)      : L' collapse     W=    31 Delta Psi = +8.17
+    N=  1000 ceil(3 log2 log2 y)    coeffs (-0.05, 0, 0)     : L' collapse     W=    31 Delta Psi = +1.52
+    N=  1000 ceil(3 log2 log2 y)    coeffs (0, 1.0, 1.0)     : recharge        W=    31 Delta Psi = +970.00
+    N=  4000 ceil(3 log2 log2 y)    coeffs (0, 0.01, 0)      : recharge        W=    36 Delta Psi = +3.99
+    N=  4000 ceil(3 log2 log2 y)    coeffs (0, 0, 0.01)      : recharge        W=    36 Delta Psi = +3.99
+    N=  1000 ceil(3 log2 log2 y)    coeffs (0, -1.0, -1.0)   : L-run           W=    30 Delta Psi = +95.10
+    N=  1000 ceil(3 log2 log2 y)    coeffs (0, 0, 0)         : L-run           W=    30 Delta Psi = +5.10
+    N=  1000 ceil(3 log2 log2 y)    coeffs (0.3, 0.5, -0.2)  : doubling gadget W=    31 Delta Psi = +4.07
+    N=  1000 ceil(3 log2 log2 y)    coeffs (-0.3, -0.5, 0.2) : L' collapse     W=    31 Delta Psi = +3.17
+    N=  1000 ceil(sqrt(log2 y))     coeffs (1.0, 0, 0)       : doubling gadget W=    33 Delta Psi = +11.17
+    N=  2000 ceil(sqrt(log2 y))     coeffs (0.05, 0, 0)      : doubling gadget W=    46 Delta Psi = +1.67
+    N=  1000 ceil(sqrt(log2 y))     coeffs (-1.0, 0, 0)      : L' collapse     W=    33 Delta Psi = +8.17
+    N=  1000 ceil(sqrt(log2 y))     coeffs (-0.05, 0, 0)     : L' collapse     W=    33 Delta Psi = +1.52
+    N=  1000 ceil(sqrt(log2 y))     coeffs (0, 1.0, 1.0)     : recharge        W=    33 Delta Psi = +968.00
+    N= 16000 ceil(sqrt(log2 y))     coeffs (0, 0.01, 0)      : recharge        W=   127 Delta Psi = +32.99
+    N= 16000 ceil(sqrt(log2 y))     coeffs (0, 0, 0.01)      : recharge        W=   127 Delta Psi = +32.99
+    N=  1000 ceil(sqrt(log2 y))     coeffs (0, -1.0, -1.0)   : L-run           W=    32 Delta Psi = +101.44
+    N=  1000 ceil(sqrt(log2 y))     coeffs (0, 0, 0)         : L-run           W=    32 Delta Psi = +5.44
+    N=  1000 ceil(sqrt(log2 y))     coeffs (0.3, 0.5, -0.2)  : doubling gadget W=    33 Delta Psi = +4.17
+    N=  1000 ceil(sqrt(log2 y))     coeffs (-0.3, -0.5, 0.2) : L' collapse     W=    33 Delta Psi = +3.27
+    N= 32000 ceil((log2 y)^0.9)     coeffs (1.0, 0, 0)       : doubling gadget W= 14907 Delta Psi = +268.38
+    N=  4000 ceil((log2 y)^0.9)     coeffs (0, 1.0, 1.0)     : recharge        W=  2427 Delta Psi = +373.47
+    N= 64000 ceil((log2 y)^0.9)     coeffs (0, -1.0, -1.0)   : L-run           W= 21163 Delta Psi = +67085.12
+    N= 64000 ceil((log2 y)^0.9)     coeffs (0, 0, 0)         : L-run           W= 21163 Delta Psi = +3596.12
+    N=  2000 ceil(log2 y / 20)      coeffs (1.0, 0, 0)       : doubling gadget W=   106 Delta Psi = +9.17
+    N=  2000 ceil(log2 y / 20)      coeffs (-1.0, 0, 0)      : L' collapse     W=   106 Delta Psi = +6.17
+    N=  2000 ceil(log2 y / 20)      coeffs (0, 1.0, 1.0)     : recharge        W=   106 Delta Psi = +1891.34
+    N=  1000 ceil(log2 y / 20)      coeffs (0, -1.0, -1.0)   : L-run           W=    50 Delta Psi = +158.50
+    N=  1000 ceil(log2 y / 20)      coeffs (0, 0, 0)         : L-run           W=    50 Delta Psi = +8.50
+    N=  2000 ceil(log2 y / 20)      coeffs (0.3, 0.5, -0.2)  : doubling gadget W=   106 Delta Psi = +358.07
+    N=  2000 ceil(log2 y / 20)      coeffs (-0.3, -0.5, 0.2) : L' collapse     W=   106 Delta Psi = +1.07
+  not reachable with N <= 2^17 bits (the witness exists only for larger N, or not at all for a LINEAR window): [('ceil((log2 y)^0.9)', (0.05, 0, 0), 'doubling gadget'), ('ceil((log2 y)^0.9)', (-1.0, 0, 0), "L' collapse"), ('ceil((log2 y)^0.9)', (-0.05, 0, 0), "L' collapse"), ('ceil((log2 y)^0.9)', (0, 0.01, 0), 'recharge'), ('ceil((log2 y)^0.9)', (0, 0, 0.01), 'recharge'), ('ceil((log2 y)^0.9)', (0.3, 0.5, -0.2), 'doubling gadget'), ('ceil((log2 y)^0.9)', (-0.3, -0.5, 0.2), "L' collapse"), ('ceil(log2 y / 20)', (0.05, 0, 0), 'doubling gadget'), ('ceil(log2 y / 20)', (-0.05, 0, 0), "L' collapse"), ('ceil(log2 y / 20)', (0, 0.01, 0), 'recharge'), ('ceil(log2 y / 20)', (0, 0, 0.01), 'recharge')]
+Theorem (PROVED). For any real alpha, beta5, beta9 and any window W(y) with W(y)/log2 y -> 0, Psi(R^W(y) y) - Psi(y) is
+  unbounded above. More precisely each witness needs only N >= C (W + 1)/min(|alpha|, ...) bits, so even LINEAR windows
+  W = delta log2 y die once delta < |alpha| / C. Build 270's one-step-per-bit window is the right order: nothing
+  sublinear can certify B_3,2 with (log2, S2, v2).
+
+=== E1.3 sparse-seed binge check (brief: y0 = 2^N + 3) ===
+  2^10 + 3: letters L H H S S L  (the binge stops after one L, as the brief says)
+  2^20 + 3: letters L H H S S S  (the binge stops after one L, as the brief says)
+  2^50 + 3: letters L H H S S S  (the binge stops after one L, as the brief says)
+time 11s
+
+=== E1.1c heuristic growth rate of s_min(m) (HEURISTIC) ===
+  Each letter adds 3 bits t = (target - y_m) mod 8; the two letters' choices are t and t XOR 4, so the two children
+  cost u and u + 1 with u = S2(t mod 4) ~ Bin(2, 1/2), shared. Treat the y_m mod 8 as fresh coin flips: a branching
+  random walk with two children. Its minimum grows at speed v = sup_theta -Lambda(-theta)/theta,
+  Lambda(-theta) = 2 log((1 + e^-theta)/2) + log(1 + e^-theta). Numerically v = 0.5219 (theta = 1.56).
+  Prediction s_min(m) ~ 0.52 m - O(log m); measured 27/40 = 0.675 at m = 40, still falling toward it.

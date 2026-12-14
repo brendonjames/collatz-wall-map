@@ -1,0 +1,35 @@
+refine level 2 [2] free 10 -> level 3
+  refine level 3 [2] free 10 -> level 4
+    refine level 4 [2] free 10 -> level 5
+      refine level 5 [2] free 10 -> level 6
+   try level 6 [2] L=36->108: {'classes': 4, 'survivors': 224, 'lifted': 55}  [26s]
+   try level 6 [2] L=48->144: {'classes': 64, 'survivors': 13, 'lifted': 13}  [38s]
+   try level 6 [2] L=54->162: {'classes': 4, 'survivors': 62, 'lifted': 7}  [313s]
+   try level 6 [2] L=36->324: {'classes': 4, 'survivors': 224, 'lifted': 21}  [336s]
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/closure297/raw/../scripts/w12_297.py", line 97, in <module>
+    ok = True
+    
+  File "/mnt/attach/project-files/closure297/raw/../scripts/w12_297.py", line 91, in solve
+    open_leaves.append((k, list(E))); log(f'{"  " * depth}OPEN  level {k} {list(E)} free {r}'); save(); return False
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/closure297/raw/../scripts/w12_297.py", line 91, in solve
+    open_leaves.append((k, list(E))); log(f'{"  " * depth}OPEN  level {k} {list(E)} free {r}'); save(); return False
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/closure297/raw/../scripts/w12_297.py", line 91, in solve
+    open_leaves.append((k, list(E))); log(f'{"  " * depth}OPEN  level {k} {list(E)} free {r}'); save(); return False
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/mnt/attach/project-files/closure297/raw/../scripts/w12_297.py", line 86, in solve
+    if r < 0: return True
+    
+  File "/mnt/attach/project-files/closure297/raw/../scripts/w12_297.py", line 71, in try_leaf
+    n, st = fiber_run(e, ex, Jb, Lx, K, k, r, cap=300000)
+            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/project-files/logwindow285/scripts/mitm285.py", line 302, in fiber_run
+    if lift_alive(u, eng.L, Lx, tx, Mx, eng.base): nlift += 1
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/project-files/logwindow285/scripts/mitm285.py", line 238, in lift_alive
+    assert Mx < 2 ** 62
+           ^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,28 @@
+=== E2 the handoff-fuel law on B_{3,2} ===
+Ghost -5 run: x + 5 = 2^(3m + r) u, u odd. m long steps give x_m + 5 = 2^r 9^m u. With r = 2: x_m + 9 = 4 (9^m u + 1),
+so the fuel deposited on ghost -9 is f = 2 + v_2(9^m u + 1).
+LAW (PROVED). 9 = 1 + 8, so the powers 9^x (x in Z_2) fill exactly 1 + 8 Z_2 and v_2(9^x - 1) = 3 + v_2(x).
+  If u = 7 mod 8 then -1/u = 1 mod 8, so -1/u = 9^(m_hat) for a unique m_hat(u) in Z_2, and
+     9^m u + 1 = u (9^m - 9^m_hat) = u 9^m_hat (9^(m - m_hat) - 1)  =>  v_2(9^m u + 1) = 3 + v_2(m - m_hat(u)).
+  If u = 3 mod 8: 9^m u + 1 = u + 1 = 4 mod 8, so v = 2 (fuel 4). If u = 1 mod 4: v = 1 (fuel 3). No m-dependence at all.
+  So:  fuel = 3 (u = 1 mod 4),  4 (u = 3 mod 8),  5 + v_2(m - m_hat(u)) (u = 7 mod 8).
+  Mirror (ghost -9 -> -5, r = 2): fuel 2 + v_2(9^m u - 1) = 5 + v_2(m - m_check(u)) for u = 1 mod 8, 9^m_check = 1/u.
+  identity checked for all u = 7 mod 8, u < 500, 1 <= m <= 200 (m_hat known mod 2^700): 12400 cases, 0 failures.
+  mirror law, u = 1 mod 8 (u > 1), u < 500, m <= 200: 12400 cases, 0 failures.
+  Live check on actual B_{3,2} orbits: x0 = 2^(3m+2) u - 5, run m steps, read the fuel and the L' run that follows.
+  1000 orbits (u = 7 mod 8 < 200, m <= 40): word L^m, landing 4 9^m u - 5 = 7 mod 8, fuel 5 + v_2(m - m_hat), then exactly
+  floor(fuel/3) L' steps: 0 failures.
+
+The ghost clock. m_hat(u) is a 2-adic "time" at which the handoff would carry infinite fuel. A real run of length m gets
+5 + (number of low bits m shares with m_hat). Over m = 1..M the fuel exceeds 5 + k for about M / 2^(k+1) values of m, and the
+record fuel up to M is 5 + (largest k with some 1 <= m <= M, m = m_hat mod 2^k) (MEASURED below):
+  u =   7: m_hat mod 2^16 = 64937; (M, record fuel, predicted 5 + k_max): [(10, 10, 10), (100, 12, 12), (1000, 15, 15), (10000, 18, 18)]
+  u =  15: m_hat mod 2^16 = 57722; (M, record fuel, predicted 5 + k_max): [(10, 9, 9), (100, 11, 11), (1000, 18, 18), (10000, 19, 19)]
+  u =  23: m_hat mod 2^16 =  4083; (M, record fuel, predicted 5 + k_max): [(10, 9, 9), (100, 11, 11), (1000, 14, 14), (10000, 24, 24)]
+  u =  31: m_hat mod 2^16 = 59796; (M, record fuel, predicted 5 + k_max): [(10, 9, 9), (100, 12, 12), (1000, 16, 16), (10000, 18, 18)]
+  u = 127: m_hat mod 2^16 =  9552; (M, record fuel, predicted 5 + k_max): [(10, 8, 8), (100, 13, 13), (1000, 15, 15), (10000, 21, 21)]
+  u = 255: m_hat mod 2^16 = 62112; (M, record fuel, predicted 5 + k_max): [(10, 8, 8), (100, 12, 12), (1000, 17, 17), (10000, 18, 18)]
+  u = 511: m_hat mod 2^16 = 34112; (M, record fuel, predicted 5 + k_max): [(10, 8, 8), (100, 13, 13), (1000, 15, 15), (10000, 20, 20)]
+  The record fuel grows like log2 M (+5): a handoff can only carry a big tank if the run length m hits m_hat(u) 2-adically.
+  That is a per-handoff statement. A binge strings many handoffs whose (m, u) are set by the previous tank, so a long binge
+  needs the run lengths to keep landing near a moving 2-adic target. Each landing costs bits of the start (CONDITIONAL / OPEN to chain).

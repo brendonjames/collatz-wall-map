@@ -1,0 +1,30 @@
+# Build 304 E2: continued-fraction profile of g_t, t = 1..200
+   per map: mean over seeds of (#partial quotients)/ln q_t and (sum of partial quotients)/(ln q_t ln ln q_t) at t = 50, 100, 200;
+   random baseline: Euclid on random p/q, q of the same size (expected #pq / ln q -> 12 ln2 / pi^2 = 0.8428)
+   B32   (2000-bit seeds): t=50: len/lnq 0.8452, sum/(lnq lnlnq) 5.085, max pq 19290  t=100: len/lnq 0.8600, sum/(lnq lnlnq) 2.756, max pq 11076  t=200: len/lnq 0.8469, sum/(lnq lnlnq) 2.798, max pq 55220
+   3x+1  (2000-bit seeds): t=50: len/lnq 0.8856, sum/(lnq lnlnq) 4.079, max pq 14227  t=100: len/lnq 0.8860, sum/(lnq lnlnq) 2.105, max pq 5872  t=200: len/lnq 0.8528, sum/(lnq lnlnq) 137.684, max pq 5545270
+   5x+1  (2000-bit seeds): t=50: len/lnq 0.8469, sum/(lnq lnlnq) 2.488, max pq 1827  t=100: len/lnq 0.8726, sum/(lnq lnlnq) 1.755, max pq 2701  t=200: len/lnq 0.8486, sum/(lnq lnlnq) 5.172, max pq 150607
+   random p/q with 150-bit q: len/lnq 0.8596, sum/(lnq lnlnq) 3.082
+   random p/q with 300-bit q: len/lnq 0.8545, sum/(lnq lnlnq) 2.417
+   random p/q with 600-bit q: len/lnq 0.8467, sum/(lnq lnlnq) 2.486
+## forced zone (small seeds, t up to 200 or until the orbit cycles)
+   3x+1  y0 = 27           t =  20: log2 q =    23.66, #pq/lnq = 0.610, y_t has 9 bits
+   3x+1  y0 = 27           t =  60: log2 q =    57.46, #pq/lnq = 0.954, y_t has 6 bits
+   3x+1  y0 = 27           t = 100: log2 q =   100.00, #pq/lnq = 0.894, y_t has 1 bits
+   3x+1  y0 = 27           t = 200: log2 q =   200.00, #pq/lnq = 0.743, y_t has 1 bits
+   3x+1  y0 = 703          t =  20: log2 q =    25.32, #pq/lnq = 0.741, y_t has 15 bits
+   3x+1  y0 = 703          t =  60: log2 q =    64.94, #pq/lnq = 0.866, y_t has 15 bits
+   3x+1  y0 = 703          t = 100: log2 q =    99.95, #pq/lnq = 0.996, y_t has 5 bits
+   3x+1  y0 = 703          t = 200: log2 q =   200.00, #pq/lnq = 0.815, y_t has 1 bits
+   5x+1  y0 = 7            t =  20: log2 q =    30.18, #pq/lnq = 1.099, y_t has 14 bits
+   5x+1  y0 = 7            t =  60: log2 q =    74.30, #pq/lnq = 0.913, y_t has 18 bits
+   5x+1  y0 = 7            t = 100: log2 q =   123.06, #pq/lnq = 0.715, y_t has 26 bits
+   5x+1  y0 = 7            t = 200: log2 q =   244.54, #pq/lnq = 0.850, y_t has 50 bits
+   B32   y0 = 3566845947   t =  20: log2 q =    61.59, #pq/lnq = 1.054, y_t has 35 bits
+   B32   y0 = 3566845947   t =  60: log2 q =   125.00, #pq/lnq = 0.762, y_t has 10 bits
+   B32   y0 = 3566845947   t = 100: log2 q =   215.00, #pq/lnq = 0.872, y_t has 3 bits
+   B32   y0 = 3566845947   t = 200: log2 q =   465.00, #pq/lnq = 0.776, y_t has 3 bits
+   B32   y0 = 142215888314 t =  20: log2 q =    56.07, #pq/lnq = 1.003, y_t has 197 bits
+   B32   y0 = 142215888314 t =  60: log2 q =   182.43, #pq/lnq = 0.815, y_t has 204 bits
+   B32   y0 = 142215888314 t = 100: log2 q =   256.99, #pq/lnq = 0.876, y_t has 186 bits
+   B32   y0 = 142215888314 t = 200: log2 q =   427.00, #pq/lnq = 0.848, y_t has 126 bits

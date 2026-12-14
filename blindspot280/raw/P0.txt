@@ -1,0 +1,23 @@
+=== P0: premise checks ===
+P0.1a ring closure, order compatibility, no element strictly between 0 and 1: 3000 random triples OK
+P0.1b division by every tested modulus (2..65537) exists, remainder = p(0) mod m, unique: 3000 OK
+      remainder depends only on the constant term p(0): the infinite part h(t) is divisible by EVERY m.
+P0.1b 76/5 and 251/13 are not elements of R0 (constant term not an integer): OK
+P0.1c structure law T^k(c + h) = T^k_Z(c) + (3^u/2^k) h: 400 random p, 60 steps each, exact OK
+      no non-constant cycle: equality would need 3^u = 2^k with k >= 1 (odd = even), impossible; same for 5^u.
+P0.1d T^(1m)(t-1) = (3/2)^m t -1, checked m = 1..40 exactly; ratio 1.500000 > 1
+P0.1d T^(3m)(t-5) = (9/8)^m t -5, checked m = 1..40 exactly; ratio 1.125000 > 1
+P0.1d T^(11m)(t-17) = (2187/2048)^m t -17, checked m = 1..40 exactly; ratio 1.067871 > 1
+P0.1d B3 on 300 random (p,s) with deg p >= 1, 200 steps: degree constant, lead coeff = c_d 3^u/2^k with u <= ceil(k/2),
+      state-0 values strictly decreasing, every value <= 2p. Largest lead ratio after 200 steps: 3.207e-13
+      => bounded above, never terminates (no degree-0 value is ever reached): descent without a bottom.
+P0.2 for n = 0..5000: 3^d < 2^n < 3^(d+1) (n>=1) and max f(3) = (3^(d+1)-1)/2 < 2^(n+1): so 2^n | f(3) <=> f(3) = 2^n
+P0.2 brute force n = 0..22 over all f with f(0)=1: solutions exist exactly for n = 0, 2, 8 (f(3) = 2^n) OK
+     note: f(0)=1 is automatic once f != 0 and f(3) = 2^n (3 | f(3) otherwise). The real hypothesis is f != 0.
+P0.2 base 4, n = 1..24: with f(0)=1 NO solutions (f(4) odd); with f != 0 exactly f = X^(n/2) at even n, none at odd n. OK
+P0.2 base 5: max f(5) < 2^(n+1) for n <= 3000, so the same equivalence holds (2^n | f(5) <=> f(5) = 2^n)
+P0.3 digit sum of 2^n is even for n = 1..3000 (f(1) = f(3) mod 2); odd weights dead for n >= 1. OK
+P0.3 w=2: v_2(1 + 3^a) in {1,2} for a <= 3000 (proof: 3^even = 1, 3^odd = 3 mod 8, so 1+3^a = 2 or 4 mod 8); n = 2 only. OK
+P0.3 general parity law (n >= 3): with o = number of odd exponents, w + 2o = 0 mod 8.
+     w=2: impossible (o<=1). w=4: o = 2 (two of a,b,c odd, one even; f(-1) = 0). w=6: o in {1,5}. w=8: o in {0,4}.
+P0.3 w=4 check over a<b<c<=12: 90 triples with 8 | 1+3^a+3^b+3^c, all have f(-1) = 0. OK

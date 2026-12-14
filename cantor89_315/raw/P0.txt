@@ -1,0 +1,14 @@
+# P0: relay residue sets, the subset-sum formula, and the double-product Fourier identity
+B32: R_m by direct simulation == Build 305 subset-sum set {(8^m - 5 + sum sigma_j A_mj) mod 8^m} for m = 1..12; |R_m| = 2^m (injective)
+rho = 0.5000, m = 1: Z direct 0.375000000000, Fourier 0.375000000000 (diff 0.0e+00); |hat1_R| product err 8.6e-16, hat W product err 6.0e-16; DC 0.843750; triangle T_m = 1.5443 >= Z^(0) = 1.5000 >= 1
+rho = 0.5000, m = 2: Z direct 0.187500000000, Fourier 0.187500000000 (diff 1.4e-16); |hat1_R| product err 4.8e-14, hat W product err 1.8e-14; DC 0.711914; triangle T_m = 2.5153 >= Z^(0) = 1.6875 >= 1
+rho = 0.5000, m = 3: Z direct 0.140625000000, Fourier 0.140625000000 (diff 1.1e-16); |hat1_R| product err 1.8e-12, hat W product err 1.1e-12; DC 0.600677; triangle T_m = 3.9939 >= Z^(0) = 1.8984 >= 1
+rho = 0.5000, m = 4: Z direct 0.087890625000, Fourier 0.087890625000 (diff 1.1e-16); |hat1_R| product err 1.5e-11, hat W product err 2.7e-11; DC 0.506822; triangle T_m = 5.8087 >= Z^(0) = 2.0654 >= 1
+rho = 0.5000, m = 5: Z direct 0.076904296875, Fourier 0.076904296875 (diff 1.1e-16); |hat1_R| product err 4.3e-10, hat W product err 7.3e-10; DC 0.427631; triangle T_m = 8.5061 >= Z^(0) = 2.2328 >= 1
+rho = 0.5000, m = 6: Z direct 0.052185058594, Fourier 0.052185058594 (diff 1.7e-16); |hat1_R| product err 5.9e-09, hat W product err 2.0e-08; DC 0.360813; triangle T_m = 12.0347 >= Z^(0) = 2.1911 >= 1
+rho = 0.3333, m = 1: Z direct 0.148148148148, Fourier 0.148148148148 (diff 0.0e+00); |hat1_R| product err 8.6e-16, hat W product err 3.3e-16; DC 0.592593; triangle T_m = 1.3574 >= Z^(0) = 1.3333 >= 1
+rho = 0.3333, m = 2: Z direct 0.032921810700, Fourier 0.032921810700 (diff 1.2e-16); |hat1_R| product err 4.8e-14, hat W product err 1.3e-14; DC 0.351166; triangle T_m = 1.9841 >= Z^(0) = 1.3827 >= 1
+rho = 0.3333, m = 3: Z direct 0.019509221155, Fourier 0.019509221155 (diff 1.0e-17); |hat1_R| product err 1.8e-12, hat W product err 4.0e-13; DC 0.208098; triangle T_m = 2.8456 >= Z^(0) = 1.4339 >= 1
+rho = 0.3333, m = 4: Z direct 0.005599869035, Fourier 0.005599869035 (diff 1.1e-17); |hat1_R| product err 1.5e-11, hat W product err 8.0e-12; DC 0.123318; triangle T_m = 3.8014 >= Z^(0) = 1.4578 >= 1
+rho = 0.3333, m = 5: Z direct 0.003820221289, Fourier 0.003820221289 (diff 6.9e-17); |hat1_R| product err 4.3e-10, hat W product err 1.5e-10; DC 0.073077; triangle T_m = 5.1900 >= Z^(0) = 1.4790 >= 1
+rho = 0.3333, m = 6: Z direct 0.001296699618, Fourier 0.001296699618 (diff 5.6e-18); |hat1_R| product err 5.9e-09, hat W product err 2.9e-09; DC 0.043305; triangle T_m = 6.8785 >= Z^(0) = 1.4365 >= 1

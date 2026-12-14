@@ -1,0 +1,90 @@
+=== P0.1 the greedy super-increasing step, exact ===
+  K = 4, V_K = 52, N = 300: terms 84, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 4, V_K = 52, N = 600: terms 142, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 4, V_K = 52, N = 1200: terms 254, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 6, V_K = 252, N = 300: terms 205, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 6, V_K = 252, N = 600: terms 247, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 6, V_K = 252, N = 1200: terms 353, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 8, V_K = 664, N = 300: terms 244, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 8, V_K = 664, N = 600: terms 492, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  K = 8, V_K = 664, N = 1200: terms 614, every greedy step |R'| < 2^-(K+2)|R|: True; |T_(j+1)| < 2^-K |T_j| on greedy part: True; super-increasing incl. binary tail: True
+  -> the brief's two "miracle properties" hold exactly on every instance (and are PROVED in E1).
+
+=== P0.2 shadow census: n <= 300 with base-3 digit sum S3(2^n) <= 14 ===
+  n =   1: S3 =  2, trits 1, twos at [0], top two at 0
+  n =   2: S3 =  2, trits 2, twos at [], top two at -1
+  n =   3: S3 =  4, trits 2, twos at [0, 1], top two at 1
+  n =   4: S3 =  4, trits 3, twos at [1], top two at 1
+  n =   5: S3 =  4, trits 4, twos at [0], top two at 0
+  n =   6: S3 =  4, trits 4, twos at [3], top two at 3
+  n =   7: S3 =  6, trits 5, twos at [0, 2], top two at 2
+  n =   8: S3 =  4, trits 6, twos at [], top two at -1
+  n =   9: S3 =  8, trits 6, twos at [0, 1, 2, 5], top two at 5
+  n =  10: S3 =  8, trits 7, twos at [1, 2], top two at 2
+  n =  11: S3 = 10, trits 7, twos at [0, 2, 5, 6], top two at 6
+  n =  12: S3 = 10, trits 8, twos at [2, 4, 6], top two at 6
+  n =  13: S3 =  8, trits 9, twos at [0, 4, 6], top two at 6
+  n =  14: S3 = 10, trits 9, twos at [2, 8], top two at 8
+  n =  16: S3 = 12, trits 11, twos at [1, 4, 5, 6, 7], top two at 7
+  n =  17: S3 = 14, trits 11, twos at [0, 5, 6, 7, 10], top two at 10
+  n =  18: S3 = 12, trits 12, twos at [4, 6, 7], top two at 7
+  n =  20: S3 = 14, trits 13, twos at [7, 9, 10, 11], top two at 11
+  n =  23: S3 = 12, trits 15, twos at [0, 6, 11, 13], top two at 13
+  n =  24: S3 = 10, trits 16, twos at [10], top two at 10
+  n =  25: S3 = 12, trits 16, twos at [0, 2, 6, 8, 15], top two at 15
+  n =  26: S3 = 14, trits 17, twos at [10, 14], top two at 14
+  None above n = 26. Relaxed weight-12 anchors (2^n = 1 + 11 powers of 3 with repeats) exist iff S3(2^n) <= 12 and
+  12 - S3 is even (split 3^e = 3^(e-1) * 3 adds 2 terms); with trit 0 equal to 1 (the "1 +" term) after splitting.
+
+=== P0.3 Pierpont lens primes l = 2^a 3^b + 1, 1 <= a <= 32, 1 <= b <= 18 ===
+  94 primes. Lens depth = v3(ord_l(2)) (how many trits of n the prime reads); cost = ord_l(3) (lift period).
+   depth  ord_3         l                 a   b   ord_2
+      16  86093442      86093443            1  16  86093442
+      16  39182082048   33853318889473     18  17  705277476864
+      16  235092492288  1410554953729      15  16  44079842304
+      16  940369969152  90275517038593     21  16  176319369216
+      16  11555266180939776 92442129447518209  31  16  722204136308736
+      15  28697814      258280327           1  17  14348907
+      15  66119763456   6347497291777      14  18  7346640384
+      15  2507653251072 270826551115777    21  17  7522959753216
+      15  67706637778944 3249918613389313   23  18  3761479876608
+      14  7346640384    29386561537        11  15  2448880128
+      13  4782969       57395629            2  15  6377292
+      13  53496602689536 34665798542819329  28  17  213986410758144
+      13  160489808068608 3851755393646593   28  15  213986410758144
+      13  160489808068608 61628086298345473  32  15  1711891286065152
+      12  1062882       19131877            2  14  2125764
+      12  2834352       102036673           6  13  17006112
+      12  1934917632    1253826625537      18  14  17414258688
+      12  139314069504  22568879259649     19  16  8707129344
+      11  1062882       8503057             4  12  1417176
+      11  544195584     1088391169         11  12  45349632
+      11  34828517376   69657034753        17  12  2902376448
+      11  4458050224128 142657607172097    28  12  1486016741376
+      11  15850845241344 1711891286065153   30  13  95105071448064
+      10  78732         472393              3  10  59049
+      10  314928        11337409            6  11  1889568
+      10  10319560704   123834728449       21  10  15479341056
+      10  2972033482752 17832200896513     25  12  247669456896
+      10  63403380965376 126806761930753    31  10  31701690482688
+      10  95105071448064 1141260857376769   31  12  7925422620672
+       9  20155392      120932353          11  10  10077696
+       9  80621568      483729409          13  10  40310784
+       8  2187          52489               3   8  13122
+       8  104976        209953              5   8  6561
+       8  279936        725594113          12  11  3359232
+       8  419904        839809              7   8  52488
+       8  859963392     3439853569         19   8  107495424
+       8  16307453952   880602513409       27   8  55037657088
+       8  55037657088   1761205026817      28   8  27518828544
+       7  729           17497               3   7  4374
+       7  39366         39367               1   9  2187
+       7  78732         629857              5   9  8748
+       7  2239488       11609505793        16  11  35831808
+       7  11943936      71663617           15   7  35831808
+       7  9172942848    18345885697        23   7  9172942848
+       6  972           139969              6   7  5832
+       6  47775744      6879707137         20   8  23887872
+       6  65229815808   2348273369089      30   7  391378894848
+       6  440301256704  84537841287169     32   9  1565515579392
+  cheapest lens per depth (ord_3, l): 6: (972, 139969), 7: (729, 17497), 8: (2187, 52489), 9: (20155392, 120932353), 10: (78732, 472393), 11: (1062882, 8503057), 12: (1062882, 19131877), 13: (4782969, 57395629), 14: (7346640384, 29386561537), 15: (28697814, 258280327), 16: (86093442, 86093443)

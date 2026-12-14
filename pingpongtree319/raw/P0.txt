@@ -1,0 +1,73 @@
+P0.1 regression: macrotree319 (OpenMP, D0=14, w=K fast-forward, limb trimming) vs Build 293 tree_K*.txt
+columns: K nodes M  (match = header numbers AND full smin + per-depth count lines identical)
+K2 ok 2 2 1
+K3 ok 3 3 1
+K4 ok 4 6 3
+K5 ok 5 9 3
+K6 ok 6 13 5
+K7 ok 7 24 5
+K8 ok 8 38 7
+K9 ok 9 60 8
+K10 ok 10 108 10
+K11 ok 11 185 12
+K12 ok 12 314 13
+K13 ok 13 522 14
+K14 ok 14 876 16
+K15 ok 15 1514 17
+K16 ok 16 2593 19
+K17 ok 17 4440 21
+K18 ok 18 7611 23
+K19 ok 19 13074 24
+K20 ok 20 22338 26
+K21 ok 21 37958 27
+K22 ok 22 64453 30
+K23 ok 23 109747 32
+K24 ok 24 187110 33
+K25 ok 25 318651 34
+K26 ok 26 542591 37
+K27 ok 27 923800 40
+K28 ok 28 1573126 40
+K29 ok 29 2680385 41
+K30 ok 30 4565367 43
+K31 ok 31 7772849 45
+K32 ok 32 13231358 49
+K33 ok 33 22523513 51
+K34 ok 34 38336975 52
+K35 ok 35 65258720 54
+K36 ok 36 111100402 56
+K37 ok 37 189133329 57
+K38 ok 38 321971011 57
+K39 ok 39 548136081 61
+K40 ok 40 933170896 62
+K41 ok 41 1588692116 66
+K42 ok 42 2704611523 67
+K43 ok 43 4604363839 69
+K44 ok 44 7838675264 70 (smin, count, bywt identical; deep record differs only in tie-break: two depth-70 nodes of weight 44 exist)
+
+timing K=44: Build 293 single thread 7.8 min; macrotree319 4 threads real 56.5 s, user 224.3 s  => wall speedup 8.3x, per-core speedup 2.1x
+
+K 24 nodes 187110 top-shell nodes 77363 share 0.4134626690182246
+ w=K nodes with a child 19415 fraction 0.25095976112611973  (dead fraction 0.7490402388738803 )
+ w=K-1 nodes with 0/1/2 children [11237, 22745, 11312] [0.2481, 0.5022, 0.2497]
+
+deep records at K=44 re-run in independent Python:
+tree_K44.txt: digits 70  X bits 194  weight 44  run 70  handoffs 38  runs 39  exit y mod 8 = 5
+  X = 14221588831423097472185543766528691758391662822585495461399
+  letters lLlLllLlllllLllllLlLLllLLLLLLllLLlLLlllLlLLlllLllllLlLllllLlLlLlLlLlll
+  run length = floor(v/3) on every run: True  | internal handoffs obey v=2 mod 3 and u = 7 (L) / 1 (l) mod 8: True
+  run lengths [1, 1, 1, 1, 2, 1, 5, 1, 4, 1, 1, 2, 2, 6, 2, 2, 1, 2, 3, 1, 1, 2, 3, 1, 4, 1, 1, 1, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3]
+  v values    [5, 5, 5, 5, 8, 5, 17, 5, 14, 5, 5, 8, 8, 20, 8, 8, 5, 8, 11, 5, 5, 8, 11, 5, 14, 5, 5, 5, 14, 5, 5, 5, 5, 5, 5, 5, 5, 5, 10]
+  u mod 8     [1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 3]
+  cofactor bits [189, 189, 189, 189, 186, 190, 178, 191, 182, 192, 192, 189, 189, 178, 191, 191, 194, 191, 189, 195, 195, 193, 190, 196, 188, 197, 198, 198, 189, 199, 199, 199, 199, 199, 199, 200, 200, 200, 195]
+  run-length histogram [(1, 24), (2, 7), (3, 3), (4, 3), (5, 1), (6, 1)]
+  y bit length start/end 194 206
+tree_K44.txt: digits 70  X bits 208  weight 44  run 70  handoffs 40  runs 41  exit y mod 8 = 6
+  X = 206290671814989504778455738693890702562538082544392818970531351
+  letters lLlllLlllLlLllLlLLLLLllLllllLLlLLllLLLlLLLLlLLlLLLlLlLLlllLLlLlLlLlLll
+  run length = floor(v/3) on every run: True  | internal handoffs obey v=2 mod 3 and u = 7 (L) / 1 (l) mod 8: True
+  run lengths [1, 1, 3, 1, 3, 1, 1, 1, 2, 1, 1, 5, 2, 1, 4, 2, 1, 2, 2, 3, 1, 4, 1, 2, 1, 3, 1, 1, 1, 2, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  v values    [5, 5, 11, 5, 11, 5, 5, 5, 8, 5, 5, 17, 8, 5, 14, 8, 5, 8, 8, 11, 5, 14, 5, 8, 5, 11, 5, 5, 5, 8, 11, 8, 5, 5, 5, 5, 5, 5, 5, 5, 6]
+  u mod 8     [1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 1, 7, 7]
+  cofactor bits [203, 203, 197, 203, 198, 204, 204, 204, 202, 205, 205, 193, 203, 206, 198, 204, 208, 205, 205, 202, 209, 200, 210, 207, 210, 204, 211, 211, 211, 209, 206, 209, 213, 213, 213, 213, 213, 214, 214, 214, 213]
+  run-length histogram [(1, 24), (2, 9), (3, 5), (4, 2), (5, 1)]
+  y bit length start/end 208 219

@@ -1,0 +1,7 @@
+K 2 nodes 2 M 1 capped 0
+smin 2
+count 1 1
+bywt 0 0 1
+zrun max 0 start -1 w -1
+zr_by_j 0 0
+deep w 2 digits 3

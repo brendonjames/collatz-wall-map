@@ -1,0 +1,39 @@
+# P0. Premise checks (Build 281)
+
+## P0.1 Ghost identity, divisibility, and the monolithic tautology
+  3x+1 : 1250 segments, identity + 2^k | Dx-S + tautology Dx-S = 2^k(x-T_w x) all hold; expanding segments 162 (all have T_w x > x)
+  5x+1 : 1250 segments, identity + 2^k | Dx-S + tautology Dx-S = 2^k(x-T_w x) all hold; expanding segments 922 (all have T_w x > x)
+  B3   : 1250 segments, identity + 2^k | Dx-S + tautology Dx-S = 2^k(x-T_w x) all hold; expanding segments 4 (all have T_w x > x)
+  B32  : 1250 segments, identity + 2^k | Dx-S + tautology Dx-S = 2^k(x-T_w x) all hold; expanding segments 26 (all have T_w x > x)
+
+  Exit Lemma contrast (fixed word repeated): x = g + 2^V*odd follows w^m for exactly floor(V/3) periods
+    ghost -5 (UUD): checked V=3..39 x 4 odd parts: run = floor(V/3) exactly
+    ghost -9 (UUC): checked V=3..39 x 4 odd parts: run = floor(V/3) exactly
+
+## P0.2 B_{3,2} definition (Build 236) and the residue-mod-8 table
+  micro-steps from state 0 compose to R on every y in [-1e5, 1e5]:
+   y = 0,2,4,6 mod 8: D, y/2 | 1,5: UD, (3y+1)/4 | 3: UUD, (9y+5)/8 | 7: UUC, (9y+9)/8   -- brief table CONFIRMED
+  2-adic fixed points: (9y+5)/8 = y <=> y = -5 ; (9y+9)/8 = y <=> y = -9.  Long steps: y+5 -> (9/8)(y+5) on 3 mod 8, y+9 -> (9/8)(y+9) on 7 mod 8 (exact).
+  -5 micro-orbit: [-5, -7, -10, -5]  (state returns to 0)
+  -9 micro-orbit: [-9, -13, -19, -9]  (state returns to 0)
+
+## P0.3 Integer cycles of R reached from |y| <= 1e5: [(-9,), (-5,), (0,), (1,), (7, 9)]
+  multiplier around each cycle (product of slopes 1/2, 3/4, 9/8):
+    (-9,): neg, multiplier 9/8 (> 1)
+    (-5,): neg, multiplier 9/8 (> 1)
+    (0,): zero, multiplier 1/2 (< 1)
+    (1,): pos, multiplier 3/4 (< 1)
+    (7, 9): pos, multiplier 27/32 (< 1)
+
+## P0.4 B_{3,2} inside R0+ (polynomials in t with integer constant term)
+  t-5: after 3m micro-steps = (9/8)^m t -5 exactly, m = 1..40  -> unbounded runaway in R0+
+  t-9: after 3m micro-steps = (9/8)^m t -9 exactly, m = 1..40  -> unbounded runaway in R0+
+  c in [-300,300], h = t, 600 micro-steps: 209 runaways, 392 contracting.
+   runaway constant parts end (under R) at [-9, -5]; contracting ones end at [0, 1, 7, 9]
+
+## P0.5 The brief's recharge example x = (2^V - 21)/3
+  (2^V - 21)/3 is NEVER an integer (2^V - 21 = 2^V != 0 mod 3), checked V < 400. Correct algebra:
+  (3x+1)/4 + 5 = 3(x+7)/4, so depth on ghost -5 after a UD step is v2(x+7) - 2; x = 2^N - 7 lands at depth N-2 (N = 4..199).
+
+## P0.6 min(v2(x+c), log2(x+c)) = v2(x+c) for every positive integer x and c > 0 (a nonzero integer's 2-power divides it).
+  The "size-aware" cap in the brief's Phi never binds on positive integers: Phi is exactly Build 270's Horn-2 potential.

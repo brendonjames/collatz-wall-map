@@ -1,0 +1,17 @@
+=== P0.2 B_{5,3} positive-drift cooled control ===
+  B_{5,cap=2} == Build 295 B_{5,2} on [-2000, 200000): OK
+  class frequencies mod 2^8 (H = halving, c = number of (5z+1)/2 steps): {'H': 128, 2: 32, 1: 64, 3: 32}
+  -> probabilities 1/2, 1/4, 1/8, 1/8 exactly (PROVED: each odd step of (5z+1)/2 reads one fresh bit)
+  mean drift = -1/2 + (1/4)log2(5/4) + (1/8)log2(25/8) + (1/8)log2(125/16) = 0.156687 bits/return
+    closed form (7/8)log2 5 - 15/8 = 0.156687  (brief quoted +0.17528; the four terms as written sum to 0.15669)
+  long relay: y -> (125 y + 39)/16 or (125 y + 47)/16, ghosts -39/109, -47/109; midpoint coordinate u = y + 43/109 gives u -> (125 u -/+ 4)/16
+  lam*rho = 2*2*4/(16*109) = 1/109  (subcritical; matches the brief)
+  long-return residues mod 16: [5, 13]  (n_c = 2)
+  runaway test y0 = 3, 7, ..., 199 (cap 3); stop at > 10000 bits or a repeat (cycle) or 2e5 returns
+   runaway past 10000 bits: 18 / 50;  mean returns to 10000 bits = 66465 (drift predicts 63821)
+   captured by a cycle: [(3, 4), (7, 12), (11, 13), (15, 9), (19, 8), (23, 13), (27, 4), (35, 16), (43, 5), (47, 19), (51, 8), (55, 24), (59, 18), (75, 21), (83, 5), (91, 16), (95, 24), (115, 17), (119, 23), (127, 35), (135, 42), (143, 14), (147, 17), (155, 15), (159, 34), (163, 11), (175, 23), (179, 13), (183, 13), (187, 260), (191, 264), (199, 33)]
+   undecided: []
+   cycle through 1: length 3, max 4
+   cycle through 7: length 12, max 1792
+   cycle through 13: length 4, max 104
+   cycle through 17: length 4, max 54

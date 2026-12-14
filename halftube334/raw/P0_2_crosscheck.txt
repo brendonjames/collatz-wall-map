@@ -1,0 +1,20 @@
+closed=0 decade=1 [1,9]: MATCH  Tmax 12 champion(sieve) 4 champion(321) 4
+closed=0 decade=2 [10,99]: MATCH  Tmax 25 champion(sieve) 53 champion(321) 53
+closed=0 decade=3 [100,999]: MATCH  Tmax 29 champion(sieve) 149 champion(321) 149
+closed=0 decade=4 [1000,9999]: MATCH  Tmax 39 champion(sieve) 8101 champion(321) 8101
+closed=0 decade=5 [10000,99999]: MATCH  Tmax 38 champion(sieve) 12152 champion(321) 12152
+closed=0 decade=6 [100000,999999]: MATCH  Tmax 47 champion(sieve) 690773 champion(321) 690773
+closed=0 decade=7 [1000000,9999999]: MATCH  Tmax 58 champion(sieve) 9547742 champion(321) 9547742
+closed=0 decade=8 [10000000,99999999]: MATCH  Tmax 60 champion(sieve) 60983717 champion(321) 60983717
+closed=0 decade=9 [100000000,999999999]: MATCH  Tmax 75 champion(sieve) 396683704 champion(321) 396683704
+closed=0 decade=10 [1000000000,9999999999]: MATCH  Tmax 77 champion(sieve) 5328275054 champion(321) 5328275054
+closed=1 decade=1 [1,9]: MATCH  Tmax 14 champion(sieve) 4 champion(321) 4
+closed=1 decade=2 [10,99]: MATCH  Tmax 26 champion(sieve) 53 champion(321) 53
+closed=1 decade=3 [100,999]: MATCH  Tmax 31 champion(sieve) 149 champion(321) 149
+closed=1 decade=4 [1000,9999]: MATCH  Tmax 43 champion(sieve) 8101 champion(321) 8101
+closed=1 decade=5 [10000,99999]: MATCH  Tmax 42 champion(sieve) 12152 champion(321) 12152
+closed=1 decade=6 [100000,999999]: MATCH  Tmax 48 champion(sieve) 690773 champion(321) 690773
+closed=1 decade=7 [1000000,9999999]: MATCH  Tmax 62 champion(sieve) 4607950 champion(321) 4607950
+closed=1 decade=8 [10000000,99999999]: MATCH  Tmax 64 champion(sieve) 99308813 champion(321) 99308813
+closed=1 decade=9 [100000000,999999999]: MATCH  Tmax 77 champion(sieve) 396683704 champion(321) 396683704
+(MATCH = identical full depth histogram, identical Tmax, identical least champion; decade 10 half-open compared to 321 raw file E2_z_c0_d10.txt)

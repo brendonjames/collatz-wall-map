@@ -1,0 +1,12 @@
+odd C=-1 w=3 JMIN=6 cert 11 open 0 sols [] 0.0 s
+odd C=-1 w=5 JMIN=6 cert 11 open 0 sols [] 0.4 s
+odd C=-1 w=7 JMIN=6 cert 13 open 0 sols [] 24.1 s
+w4 C=-2 w=4 JMIN=6 cert 13 open 0 sols [] 0.0 s
+w4 C=-4 w=4 JMIN=6 cert 11 open 0 sols [] 0.0 s
+w4 C=-8 w=4 JMIN=6 cert 9 open 0 sols [] 0.0 s
+w4 C=-16 w=4 JMIN=6 cert 9 open 0 sols [] 0.0 s
+w4 C=-32 w=4 JMIN=6 cert 12 open 0 sols [(10, [1, 4, 5, 6])] 0.0 s
+w4 C=-64 w=4 JMIN=7 cert 19 open 0 sols [] 0.1 s
+w4 C=-128 w=4 JMIN=8 cert 14 open 0 sols [] 0.0 s
+w4 C=-256 w=4 JMIN=9 cert 17 open 0 sols [(9, [1, 2, 3, 6]), (11, [2, 3, 4, 7])] 0.0 s
+w4 C=-512 w=4 JMIN=10 cert 15 open 0 sols [] 0.0 s

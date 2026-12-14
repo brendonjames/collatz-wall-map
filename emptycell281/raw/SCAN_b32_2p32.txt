@@ -1,0 +1,21 @@
+B32 positive scan 1..4294967295
+all starts descend below themselves (hence reach {1} or {7,9} by induction): YES (bad=0)
+relay audit: ghost runs=1252698810, run-length failures=0, exit-residue failures=0, handoff-fuel failures=0
+run exits by r=V mod 3: r0(even)=715827884 r1(UD)=357913940 r2(handoff)=178956986 ; handoffs=178956986
+longest binge from a start: 19 long steps at x=3566845947 (log2 x/3=10.577)
+most handoffs in one binge: 11 at x=3789677019
+max binge overrun len - log2(x)/3: 8.423 at x=3566845947 (len 19)
+binge length histogram (starts): 0:3221225471 1:805306368 2:201326592 3:50331648 4:12582912 5:3145728 6:786432 7:196608 8:49152 9:12288 10:3072 11:758 12:197 13:51 14:15 15:1 16:0 17:0 18:1 19:1
+max steps to first descent: 27 at x=2211733015
+max long steps before first descent: 20 at x=578775287; max ratio longsteps/log2x (x>1000): 0.7277 at x=2039
+max excursion before descent: 3.2286 bits at x=3566845947
+one-step recharge max d[v2(y+5)+v2(y+9)] = 33 at x=4294967278 (branch 0)
+  branch 0 (H): max recharge 33 at x=4294967278
+  branch 1 (S): max recharge 30 at x=1431655753
+  branch 2 (L): max recharge 27 at x=3817748699
+  branch 3 (L'): max recharge 24 at x=477218583
+one-step dPhi max (alpha=beta=0.06) = 1.7899 at x=3817748699
+
+real	3m50.091s
+user	3m48.485s
+sys	0m0.016s

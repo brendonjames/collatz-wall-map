@@ -1,0 +1,21 @@
+# Build 306 P0
+## P0.1 tautology: for any f in Z[X], (3 - q) | f(3) - f(q); so f(q) = 2^n mod |3 - q| is f(3) = 2^n mod |3 - q| renamed.
+   2000 random integer polynomials x q in [-12, 12]: (3 - q) | f(3) - f(q): True
+   Teeth need a size bound on |f(q)| smaller than |3 - q|.  For {0,1} polynomials |f(q)| <= sum_j |q|^j, which exceeds |3 - q| for every |q| >= 2 once deg >= 2;
+   for q = -1 (|3-q| = 4): f(-1) = e_even - e_odd in [-w, w], 4 | f(-1): a real (weak) constraint; q = 1: 2 | w.  For q = -2 (mod 5): f(-2) is
+   the negabinary value of the trit string (a bijection {0,1}-strings <-> Z), any residue mod 5 is reachable: no teeth.
+   n = 0: trits [1]; N_2 = f(2) = 1, N_-2 = f(-2) = 1 (negabinary digits [1]), f(-1) = 1, f(-5) = 1; 4 | N_2 - N_-2: True; N_-2 = 2^n mod 5: True
+   n = 2: trits [1, 1]; N_2 = f(2) = 3, N_-2 = f(-2) = -1 (negabinary digits [1, 1]), f(-1) = 0, f(-5) = -4; 4 | N_2 - N_-2: True; N_-2 = 2^n mod 5: True
+   n = 8: trits [1, 1, 1, 0, 0, 1]; N_2 = f(2) = 39, N_-2 = f(-2) = -29 (negabinary digits [1, 1, 1, 0, 0, 1]), f(-1) = 0, f(-5) = -3104; 4 | N_2 - N_-2: True; N_-2 = 2^n mod 5: True
+   negabinary bijection: 2000 random {0,1} strings with top digit 1 reproduced exactly from f(-2): True
+## P0.1b cyclotomic folding on n = 8 (256 = 100111_3): c_r = sum_{j = r mod m} eps_j; sum c_r 3^r = 2^n mod 3^m - 1
+   m =  2: c = [2, 2], sum c_r 3^r mod 8 = 0, 2^8 mod = 0; |f(zeta)|^2 = 0.000000 = |sum c_r zeta^r|^2 = 0.000000
+   m =  3: c = [1, 1, 2], sum c_r 3^r mod 26 = 22, 2^8 mod = 22; |f(zeta)|^2 = 1.000000 = |sum c_r zeta^r|^2 = 1.000000
+   m =  4: c = [1, 2, 1, 0], sum c_r 3^r mod 80 = 16, 2^8 mod = 16; |f(zeta)|^2 = 4.000000 = |sum c_r zeta^r|^2 = 4.000000
+   m =  6: c = [1, 1, 1, 0, 0, 1], sum c_r 3^r mod 728 = 256, 2^8 mod = 256; |f(zeta)|^2 = 3.000000 = |sum c_r zeta^r|^2 = 3.000000
+   m = 12: c = [1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0], sum c_r 3^r mod 531440 = 256, 2^8 mod = 256; |f(zeta)|^2 = 5.732051 = |sum c_r zeta^r|^2 = 5.732051
+## P0.2 Hasse at X = 2: 2^n = f(2 + 1) = N_2 + sum_{k>=1} sum_{j>=k} C(j,k) eps_j 2^(j-k)  (Taylor at 2 with step 1)
+   asserted on n = 0, 2, 8 and 500 random {0,1} polynomials (both expansions, at 2 with step 1 and at 1 with step 2): True
+   Comparison: at X = 1 the k-th Hasse coefficient is a plain binomial digit-sum (weight 2^k, positive); at X = 2 it is the
+   k-th binomial transform of the binary integer N_2 (weight 1).  Both are exact rewrites of f(3); neither carries a size
+   constraint that f(3) = 2^n did not already carry.  PROVED (Taylor), no new teeth.

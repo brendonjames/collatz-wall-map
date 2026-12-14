@@ -1,0 +1,137 @@
+=== E2: the weight ladder ===
+E2.0 exhaustive n = 0..5000 (exact big integers): 2^n has only digits 0,1 in base 3 exactly for n = 0, 2, 8.
+     weights: n=0 w=1, n=2 w=2 (4 = 11_3), n=8 w=4 (256 = 100111_3). No w=4 or w=6 solution with 8 < n <= 5000.
+     n <= 5000 covers every top exponent c <= 3154 (>= 3000).
+E2.1 3-adic pin (n = 1..3000): v_3(2^n - 1) = 1 + v_3(n) for n even, 0 for n odd;
+     the lowest nonzero trit above trit 0 sits at a1 = 1 + v_3(n) and equals s mod 3, where n = 2*3^(a1-1)*s.
+     => any 2^n in C3 (n >= 1) has n even, a1 = 1 + v_3(n) <= 1 + log_3 n, and s = 1 mod 3.
+--- E2.2 the brief's cascade on 2^n - 13 = 3^c (anchor 256 - 13 = 243) ---
+  lift laws checked (m, j < 400): v3(2^m - 1) = 1 + v3(m) (m even), 0 (m odd); v2(3^j - 1) = 1 (j odd), 2 + v2(j) (j even)
+  step 1: v3(2^m - 1) = 5  =>  m even, v3(m) = 4, so 162 | m and 486 does not divide m.  [brief: OK]
+  step 2: v2(3^j - 1) = 8  =>  j even, 2 + v2(j) = 8, so v2(j) = 6.  [brief says 3 + v2 = 8, v2 = 5: WRONG; correct value 6]
+  orders (exact): ord19(2)=18, ord19(3)=18; ord757(2)=756, ord757(3)=9; ord41(2)=20, ord41(3)=8;
+                  ord17(2)=8, ord17(3)=16; ord193(2)=96, ord193(3)=16; ord65537(2)=32, ord65537(3)=65536
+  3 generates mod 65537: 3^32768 = -1 (mod 65537) verified by 15 squarings; order is a power of 2 dividing 2^16, not 2^15.
+  step 3: 64 | j => 3^16 - 1 | 3^j - 1 => 193 | 3^j - 1 => 193 | 2^m - 1 => 96 | m => 32 | m.  [brief: OK]
+  step 4: 32 | m => 65537 | 2^32 - 1 | 2^m - 1 => 65537 | 3^j - 1 => 2^16 | j, contradicting v2(j) = 6.  [brief: OK]
+  side claims: 19 | 2^m - 1 (18 | m) => 18 | j: true. 9 | j => 757 | 3^j - 1: true. Not needed.
+  engine: start: m = 0 mod 162 with v3(m) = 4 exactly; j = 0 mod 64 with v2(j) = 6 exactly
+  engine: 5 | 3^j - 1 (ord_5(3) = 4 | 64) => ord_5(2) = 4 | m => m = 0 mod 324
+  engine: 7 | 2^m - 1 (ord_7(2) = 3 | 324) => ord_7(3) = 6 | j => j = 0 mod 192
+  engine: 17 | 3^j - 1 (ord_17(3) = 16 | 192) => ord_17(2) = 8 | m => m = 0 mod 648
+  engine: 19 | 2^m - 1 (ord_19(2) = 18 | 648) => ord_19(3) = 18 | j => j = 0 mod 576
+  engine: 41 | 3^j - 1 (ord_41(3) = 8 | 576) => ord_41(2) = 20 | m => m = 0 mod 3240
+  engine: 61 | 2^m - 1 (ord_61(2) = 60 | 3240) => ord_61(3) = 10 | j => j = 0 mod 2880
+  engine: 97 | 3^j - 1 (ord_97(3) = 48 | 2880) => ord_97(2) = 48 | m => m = 0 mod 6480
+  engine: 109 | 2^m - 1 (ord_109(2) = 36 | 6480) => ord_109(3) = 27 | j => j = 0 mod 8640
+  engine: 151 | 2^m - 1 (ord_151(2) = 15 | 6480) => ord_151(3) = 50 | j => j = 0 mod 43200
+  engine: 163 | 2^m - 1 (ord_163(2) = 162 | 6480) => ord_163(3) = 162 | j => j = 0 mod 129600
+  engine: 193 | 3^j - 1 (ord_193(3) = 16 | 129600) => ord_193(2) = 96 | m => m = 0 mod 12960
+  engine: 257 | 2^m - 1 (ord_257(2) = 16 | 12960) => ord_257(3) = 256 | j => j = 0 mod 518400
+  engine: CONTRADICTION: 2^8 | j but v2(j) = 6
+  direct: 2^4 - 13 = 3^1
+  direct: 2^8 - 13 = 3^5
+  THEOREM (slice K=13): 2^n - 13 = 3^c only for (n,c) = (4,1), (8,5). [brief missed (4,1); harmless for w=4 since c > b = 2]
+--- E2.3 the complete w = 4 theorem ---
+  Case a=1 (3 does not divide n): b = v3(2^n - 4) = 1 + v3(n-2).  If b >= 3 then 18 | n-2, so 2^n = 4 mod 7 and mod 73,
+    so 3^(c-b) = -1 mod 7 (forces c-b = 3 mod 6: odd) and mod 73 (forces c-b = 6 mod 12: even). Clash. So b = 2,
+    and 2^n - 13 = 3^c with c > 2: n = 8 only (slice K=13).
+  Case a>=3 (9 | n): 18 | n, so 2^n = 1 mod 7 and mod 19. LEMMA (exhaustive, 18^3 residue triples): no sum of three
+    powers of 3 is divisible by 133 = 7*19. But 2^n - 1 = 3^a + 3^b + 3^c. Dead.
+  Case a=2 (v3(n) = 1): n = 6 or 12 mod 18. Mod 7, 19, 73 (all have ord(2) | 18):
+    n = 6 mod 18: surviving (b mod 36, c mod 36) = [(3, 3)]
+    n = 12 mod 18: surviving (b mod 36, c mod 36) = []
+    so b = c = 3 mod 36 (the ghost of 64 = 1 + 9 + 27 + 27, a base-3 "2101"). Then 3^b = 3^c = 27 mod 757 (ord 9),
+    2^n = 64 mod 757, ord757(2) = 756 = 4*27*7, so 27 | n - 6, v3(2^(n-6) - 1) >= 4, and 2^n - 10 = 64(2^(n-6)-1) + 54
+    has v3 exactly 3. But 2^n - 10 = 3^b(1 + 3^(c-b)) has v3 = b. So b = 3 and 2^n - 37 = 3^c with c > 3.
+    engine K=37: start: m = 0 mod 18 with v3(m) = 2 exactly; j = 0 mod 16 with v2(j) = 4 exactly
+    engine K=37: 5 | 3^j - 1 (ord_5(3) = 4 | 16) => ord_5(2) = 4 | m => m = 0 mod 36
+    engine K=37: 7 | 2^m - 1 (ord_7(2) = 3 | 36) => ord_7(3) = 6 | j => j = 0 mod 48
+    engine K=37: 17 | 3^j - 1 (ord_17(3) = 16 | 48) => ord_17(2) = 8 | m => m = 0 mod 72
+    engine K=37: 19 | 2^m - 1 (ord_19(2) = 18 | 72) => ord_19(3) = 18 | j => j = 0 mod 144
+    engine K=37: 41 | 3^j - 1 (ord_41(3) = 8 | 144) => ord_41(2) = 20 | m => m = 0 mod 360
+    engine K=37: 61 | 2^m - 1 (ord_61(2) = 60 | 360) => ord_61(3) = 10 | j => j = 0 mod 720
+    engine K=37: 97 | 3^j - 1 (ord_97(3) = 48 | 720) => ord_97(2) = 48 | m => m = 0 mod 720
+    engine K=37: 109 | 2^m - 1 (ord_109(2) = 36 | 720) => ord_109(3) = 27 | j => j = 0 mod 2160
+    engine K=37: 151 | 2^m - 1 (ord_151(2) = 15 | 720) => ord_151(3) = 50 | j => j = 0 mod 10800
+    engine K=37: 193 | 3^j - 1 (ord_193(3) = 16 | 10800) => ord_193(2) = 96 | m => m = 0 mod 1440
+    engine K=37: 257 | 2^m - 1 (ord_257(2) = 16 | 1440) => ord_257(3) = 256 | j => j = 0 mod 172800
+    engine K=37: CONTRADICTION: 2^8 | j but v2(j) = 4
+    THEOREM (slice K=37): 2^n - 37 = 3^c only for (6,3), which has c = b. Dead.
+  ==> THEOREM W4: 2^n = 1 + 3^a + 3^b + 3^c with 1 <= a < b < c has exactly one solution, n = 8 (a,b,c) = (1,2,5).
+    brute: n=8 is a w=4 solution
+  where real size enters: only through "n > 8 => c > 5" and "n > 6 => c > 3" (ordering), and b < c.
+  everything else is valuations at 2 and 3 and congruences at 7, 19, 73, 757, 17, 41, 193, 65537.
+--- E2.4 the brief's Congruence-Obstruction Lemma ---
+  For primes l >= 5 alone it is TRUE and trivial: (8,1,2,5) solves every congruence mod l, and so does
+  (8 + k*L2, 1, 2, 5 + j*L3) whenever L2, L3 are multiples of the orders. Congruences coprime to 6 can never
+  separate a real solution from its lifts.  With the 2-place it is FALSE: n >= 9 means 2^9 | 2^n, so 512 | 13 + 3^c,
+    c = 69 mod 128 is the only class with 512 | 13 + 3^c
+  and 69 != 5 mod 128: the anchor lift is cut by the 2-adic place. The finite system {2^9, 3^6, 7, 17, 19, 41, 73,
+  193, 757, 65537} plus exact valuations is a complete certificate for w = 4, n >= 9.
+--- E2.5 where the anchor cascade engine closes: all anchors 2^n0 - 3^c0 = K > 0, 3 <= n0 <= 40 ---
+  LEMMA (PROVED): a contradiction needs v2(Dj) > n0-2 or v3(Dm) > c0-1, i.e. some certificate prime l with
+  2^(n0-1) | ord_l(3) | l-1 or 3^c0 | ord_l(2) | l-1. So every certificate holds a prime l > min(2^(n0-1), 3^c0).
+  n0 =  3: closed  0 of  1
+  n0 =  4: closed  1 of  2
+  n0 =  5: closed  3 of  3
+  n0 =  6: closed  3 of  3
+  n0 =  7: closed  4 of  4
+  n0 =  8: closed  5 of  5
+  n0 =  9: closed  5 of  5
+  n0 = 10: closed  6 of  6
+  n0 = 11: closed  6 of  6
+  n0 = 12: closed  7 of  7
+  n0 = 13: closed  8 of  8
+  n0 = 14: closed  8 of  8
+  n0 = 15: closed  9 of  9
+  n0 = 16: closed 10 of 10
+  n0 = 17: closed 10 of 10
+  n0 = 18: closed  9 of 11
+  n0 = 19: closed  9 of 11
+  n0 = 20: closed  9 of 12
+  n0 = 21: closed  9 of 13
+  n0 = 22: closed  9 of 13
+  n0 = 23: closed  9 of 14
+  n0 = 24: closed  9 of 15
+  n0 = 25: closed  9 of 15
+  n0 = 26: closed  9 of 16
+  n0 = 27: closed  9 of 17
+  n0 = 28: closed  9 of 17
+  n0 = 29: closed  9 of 18
+  n0 = 30: closed  9 of 18
+  n0 = 31: closed  9 of 19
+  n0 = 32: closed  9 of 20
+  n0 = 33: closed  9 of 20
+  n0 = 34: closed  9 of 21
+  n0 = 35: closed  9 of 22
+  n0 = 36: closed  9 of 22
+  n0 = 37: closed  9 of 23
+  n0 = 38: closed  9 of 23
+  n0 = 39: closed  9 of 24
+  n0 = 40: closed  9 of 25
+  anchors with a second real solution (cannot close, correctly): [(3, 1, 5, [(5, 3)]), (4, 1, 13, [(8, 5)])]
+  closures stop at n0 = 18: v2(j) = 16 there, and no prime l < 2*10^5 has 2^17 | l - 1 (the first is 786433 = 6*2^17 + 1).
+  shortest hand chain (both slices): 2^B | j with B = 6 (K=13) or 4 (K=37) => 16 | j => 193 | 3^j - 1 => 96 | m
+  => 16 | m => 257 | 2^16 - 1 | 2^m - 1 => ord_257(3) = 256 | j => 2^8 | j. Contradiction. 65537 is not needed;
+  the brief's 65537 route (32 | m => 65537 | 2^m - 1 => 2^16 | j) is also valid.
+--- E2.6 w = 6: where the w=4 kills stop ---
+  ordered 1-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 0 (random model 0.1)
+  ordered 2-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 18 (random model 2.4)
+  ordered 3-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 0 (random model 43.8)
+  ordered 4-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 1422 (random model 789.3)
+  ordered 5-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 10800 (random model 14207.3)
+  w=4 needed k=3: zero survivors. w=6 needs k=5: survivors exist, so the 9 | n case no longer dies by 7*19.
+  even with 7*19*73 (mod 36): k=4 survivors 1080, k=5 survivors 2160.
+  w=6 integer anchors (repeated exponents allowed) with n <= 30: 5
+    2^4 = 1 + 3^1 + 3^1 + 3^1 + 3^1 + 3^1
+    2^6 = 1 + 3^1 + 3^1 + 3^1 + 3^3 + 3^3
+    2^6 = 1 + 3^2 + 3^2 + 3^2 + 3^2 + 3^3
+    2^8 = 1 + 3^1 + 3^1 + 3^1 + 3^1 + 3^5
+    2^8 = 1 + 3^1 + 3^2 + 3^4 + 3^4 + 3^4
+  each anchor solves every congruence mod l >= 5, so every slice through it must be cut by an exact valuation.
+  the cascade needs ONE free power on each side (2^n0(2^m - 1) = 3^c0(3^j - 1)); with two free 3-powers
+  the right side is 3^b0(3^j1 - 1) + 3^c0(3^j2 - 1), whose 2-adic valuation is not pinned. That is the stall.
+  w=6, case a1=1 with e2 >= 3: 2^n = 4 mod 7 and 73, so 3^e2 + 3^e3 + 3^e4 + 3^e5 = 0 mod 7*73.
+    ordered 4-tuples mod 36 that survive: 5832 (the w=4 analog was a 2-term clash with zero survivors)
+  for comparison, w=4 anchors with n <= 30: [(4, (1, 1, 2)), (6, (2, 3, 3)), (8, (1, 2, 5))]

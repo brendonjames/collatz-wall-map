@@ -1,0 +1,38 @@
+# w=10 driver run (time limit 3000 s; stopped by hand while listing OPEN leaves past the limit)
+DEAD  level 2 () free 9: primes [5, 7, 13, 17, 73, 97, 193, 577, 769] J=0 L=48 M~2^53   [5s]
+DEAD  level 2 (1,) free 8: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [5s]
+refine level 2 (2,) free 8 -> level 3
+  refine level 3 (2,) free 8 -> level 4
+    refine level 4 (2,) free 8 -> level 5
+      refine level 5 (2,) free 8 -> level 6
+        refine level 6 (2,) free 8 -> level 7
+          refine level 7 (2,) free 8 -> level 8
+            refine level 8 (2,) free 8 -> level 9
+              refine level 9 (2,) free 8 -> level 10
+                refine level 10 (2,) free 8 -> level 11
+                  refine level 11 (2,) free 8 -> level 12
+                    OPEN  level 12 (2,) free 8
+                    OPEN  level 12 (2, 12) free 7
+                  refine level 11 (2, 11) free 7 -> level 12
+                    OPEN  level 12 (2, 11) free 7
+                    OPEN  level 12 (2, 11, 12) free 6
+                refine level 10 (2, 10) free 7 -> level 11
+                  refine level 11 (2, 10) free 7 -> level 12
+                    OPEN  level 12 (2, 10) free 7
+                    OPEN  level 12 (2, 10, 12) free 6
+                  refine level 11 (2, 10, 11) free 6 -> level 12
+                    OPEN  level 12 (2, 10, 11) free 6
+                    OPEN  level 12 (2, 10, 11, 12) free 5
+              DEAD  level 9 (2, 9) free 7: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1255s]
+            refine level 8 (2, 8) free 7 -> level 9
+              refine level 9 (2, 8) free 7 -> level 10
+                refine level 10 (2, 8) free 7 -> level 11
+                  refine level 11 (2, 8) free 7 -> level 12
+                    OPEN  level 12 (2, 8) free 7
+                    OPEN  level 12 (2, 8, 12) free 6
+                  refine level 11 (2, 8, 11) free 6 -> level 12
+                    OPEN  level 12 (2, 8, 11) free 6
+                    OPEN  level 12 (2, 8, 11, 12) free 5
+                refine level 10 (2, 8, 10) free 6 -> level 11
+                  refine level 11 (2, 8, 10) free 6 -> level 12
+                    OPEN  level 12 (2, 8, 10) free 6

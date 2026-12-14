@@ -1,0 +1,80 @@
+
+==============================================================================
+SECTION P0
+==============================================================================
+P0.1  zero-carry energy E_2q(D_m) = C(2q,q)^m for q <= b-1 (Z count and mod-b^m count), brute force
+   b=3 q=1: E_2q = C(2,1)^m = 2^m exactly, m=1..7; mod-b^m count identical
+   b=3 q=2: E_2q = C(4,2)^m = 6^m exactly, m=1..7; mod-b^m count identical
+   b=5 q=1: E_2q = C(2,1)^m = 2^m exactly, m=1..5; mod-b^m count identical
+   b=5 q=2: E_2q = C(4,2)^m = 6^m exactly, m=1..5; mod-b^m count identical
+   b=5 q=3: E_2q = C(6,3)^m = 20^m exactly, m=1..5; mod-b^m count identical
+   b=5 q=4: E_2q = C(8,4)^m = 70^m exactly, m=1..5; mod-b^m count identical
+   b=7 q=1: E_2q = C(2,1)^m = 2^m exactly, m=1..4; mod-b^m count identical
+   b=7 q=2: E_2q = C(4,2)^m = 6^m exactly, m=1..4; mod-b^m count identical
+   b=7 q=3: E_2q = C(6,3)^m = 20^m exactly, m=1..4; mod-b^m count identical
+P0.1b exact unit L^2q energy  sum_{b not | u} |G_m(u)|^2q = (b C - 4^q)(b C)^(m-1)  (q <= b-1), FFT check
+   b=3 q=1: unit energy = (2)*(6)^(m-1)  OK m=1..8  (max rel err 4.4e-16)
+   b=3 q=2: unit energy = (2)*(18)^(m-1)  OK m=1..8  (max rel err 8.9e-16)
+   b=5 q=1: unit energy = (6)*(10)^(m-1)  OK m=1..6  (max rel err 2.2e-16)
+   b=5 q=2: unit energy = (14)*(30)^(m-1)  OK m=1..6  (max rel err 3.3e-16)
+   b=5 q=3: unit energy = (36)*(100)^(m-1)  OK m=1..6  (max rel err 5.6e-16)
+   b=5 q=4: unit energy = (94)*(350)^(m-1)  OK m=1..6  (max rel err 7.8e-16)
+P0.1c base 3 with carries (q >= 3): exact E_2q by brute force vs carry-automaton DP; PF eigenvalue lambda_q; max-class R_q
+   q | m: E_Z(brute)=E_Z(DP) ; E_mod(brute)=E_mod(DP) | C(2q,q)^m | lambda_q | R_q | E_mod/E_Z max
+   q=1: m=1:2/2 m=2:4/4 m=3:8/8 m=4:16/16 ... | C^m base 2 | lambda=2.000000 | R_q=2 | wrap factor <= 1.0000
+   q=2: m=1:6/6 m=2:36/36 m=3:216/216 m=4:1296/1296 ... | C^m base 6 | lambda=6.000000 | R_q=6 | wrap factor <= 1.0000
+   q=3: m=1:20/22 m=2:430/482 m=3:9380/10552 m=4:205180/230972 ... | C^m base 20 | lambda=21.888194 | R_q=22 | wrap factor <= 1.1259
+   q=4: m=1:70/86 m=2:5796/7380 m=3:494424/633096 m=4:42375312/54307584 ... | C^m base 70 | lambda=85.780160 | R_q=86 | wrap factor <= 1.2818
+   q=5: m=1:252/342 m=2:82404/116874 m=3:27996408/39936438 m=4:9559325916/13646321766 ... | C^m base 252 | lambda=341.700429 | R_q=342 | wrap factor <= 1.4277
+   q=6: m=1:924/1366 m=2:1203246/1865514 m=3:1634159340/2547629856 m=4:2230240391676/3479148912780 ... | C^m base 924 | lambda=1365.640976 | R_q=1366 | wrap factor <= 1.5601
+   q=3 closed form: lambda_3 = 13 + sqrt(79) = 21.888194  (> 20: carries ADD collisions)
+   DP vs brute agree for every (q, m) above; for q >= 3 the m=6 DP extends (exact ints):
+     q=3: m=1:22, m=2:482, m=3:10552, m=4:230972, m=5:5055592, m=6:110657912, m=7:2422102432, m=8:53015451152
+     q=4: m=1:86, m=2:7380, m=3:633096, m=4:54307584, m=5:4658519952, m=6:399608674992, m=7:34278497198640, m=8:2940414985224432
+     q=5: m=1:342, m=2:116874, m=3:39936438, m=4:13646321766, m=5:4662955048122, m=6:1593333787489434, m=7:544442841211113558, m=8:186036352659474276006
+     q=6: m=1:1366, m=2:1865514, m=3:2547629856, m=4:3479148912780, m=5:4751268506336376, m=6:6488526990179902824, m=7:8860998336085329675408, m=8:12100942416233547847865952
+P0.2  the brief's Holder numbers. Per-m rate of the half-way split with L^2q: (b E/2^(2q+1))^(1/2q), E = per-digit energy
+   base 3 L^2: exact per-m 0.866025 (per trit 0.930605); brief 0.866025  -> OK
+   base 3 L^4: exact per-m 0.866025 (per trit 0.930605); brief 0.866025  -> OK
+   base 5 L^2: exact per-m 1.118034 (per trit 1.057371); brief 1.118  -> OK
+   base 5 L^4: exact per-m 0.983995 (per trit 0.991965); brief 0.984  -> OK
+   base 5 L^6: exact per-m 0.959692 (per trit 0.979638); brief 0.9598  -> OK
+   base 5 L^8: exact per-m 0.953564 (per trit 0.976506); brief 0.953  -> OK
+   base 5 L^8 per trit: (175/256)^(1/16) = 0.976506   [brief: 0.9763 in P0.2, 0.9765 later; correct 0.97650]
+   base 5 L^6 exact: (25/32)^(1/6) = 0.959692  [brief 0.9598 is a rounding of 3.839/4; correct 0.95969]
+   Criterion check. Brief's first form 'L^2q needs C(2q,q) b < |D|^2q' vs the correct 'b E_2q-per-digit < |D|^(2q+1)':
+     b=3 q=1: bC=6, |D|^2q=4, |D|^(2q+1)=8 -> brief form FAILS, correct form passes, actual rate 0.8660
+     b=3 q=2: bC=18, |D|^2q=16, |D|^(2q+1)=32 -> brief form FAILS, correct form passes, actual rate 0.8660
+     b=5 q=2: bC=30, |D|^2q=16, |D|^(2q+1)=32 -> brief form FAILS, correct form passes, actual rate 0.9840
+     b=5 q=4: bC=350, |D|^2q=256, |D|^(2q+1)=512 -> brief form FAILS, correct form passes, actual rate 0.9536
+P0.3  zero-carry thresholds at q = b-1:  b C(2b-2, b-1) / (2 * 4^(b-1))
+   b= 3: 3*6 / 32 = 0.56250  <1   per-m 0.866025 per trit 0.930605  brief matches
+   b= 5: 5*70 / 512 = 0.68359  <1   per-m 0.953564 per trit 0.976506  brief matches
+   b= 7: 7*924 / 8192 = 0.78955  <1   per-m 0.980502 per trit 0.990203  brief matches
+   b=11: 11*184756 / 2097152 = 0.96908  <1   per-m 0.998431 per trit 0.999215  brief matches
+   b=13: 13*2704156 / 33554432 = 1.04767  >1   per-m 1.001942 per trit 1.000971  brief matches
+   b=17: 17*601080390 / 8589934592 = 1.18957  >1   per-m 1.005440 per trit 1.002716  
+   b=19: 19*9075135300 / 137438953472 = 1.25458  >1   per-m 1.006320 per trit 1.003155  
+   Note: the brief's very first test 'b C(2(b-1),b-1) < 4^(b-1)' is the wrong inequality (b=3: 18 > 16 'fails' yet the rate is 0.866);
+   the corrected form with 2*4^(b-1) is right, and so is every number the brief then lists for b = 3, 5, 7, 11, 13.
+   Brief's 'q > b^2/pi' heuristic: wrong constant (C/4^q ~ 1/sqrt(pi q) gives b/(2 sqrt(pi q)) < 1, i.e. q > b^2/(4 pi)),
+   and the zero-carry window q <= b-1 is not where the story ends: see P0.4 / E3.
+P0.4  carries are NOT a ceiling. Rigorous bound: E~_2q(D_m) <= R_q^m, R_q = max_a sum_{j=a mod b} C(2q,j).
+      Filter bound (proved in E3): R_q <= (4^q/b)(1 + (b-1) cos(pi/b)^(2q)), so b R_q / 2^(2q+1) -> 1/2 < 1 for EVERY odd b.
+   b= 3: best q (proved, R_q) =   1, per-m 0.866025, per trit 0.930605 | with exact PF eigenvalue: q=1, per trit 0.930605
+   b= 5: best q (proved, R_q) =   5, per-m 0.953339, per trit 0.976391 | with exact PF eigenvalue: q=5, per trit 0.976338
+   b= 7: best q (proved, R_q) =   9, per-m 0.976621, per trit 0.988241 | with exact PF eigenvalue: q=9, per trit 0.988226
+   b=11: best q (proved, R_q) =  23, per-m 0.990666, per trit 0.995322 | with exact PF eigenvalue: q=23, per trit 0.995318
+   b=13: best q (proved, R_q) =  33, per-m 0.993334, per trit 0.996662 | with exact PF eigenvalue: q=33, per trit 0.996659
+P0.5  base 3 floor: for every q, lambda_q >= 4^q/3 (pigeonhole on classes mod 3^m), so the L^2q half-way rate is
+      >= (1/2)^(1/2q) per m; for q >= 3 that is >= 2^(-1/6) = 0.8909 > 0.8660. Exact rates:
+     q=1: lambda=2.0000  4^q/3=1.3333  per-m 0.866025  per trit 0.930605
+     q=2: lambda=6.0000  4^q/3=5.3333  per-m 0.866025  per trit 0.930605
+     q=3: lambda=21.8882  4^q/3=21.3333  per-m 0.894719  per trit 0.945896
+     q=4: lambda=85.7802  4^q/3=85.3333  per-m 0.917603  per trit 0.957916
+     q=5: lambda=341.7004  4^q/3=341.3333  per-m 0.933133  per trit 0.965988
+     q=6: lambda=1365.6410  4^q/3=1365.3333  per-m 0.943892  per trit 0.971541
+     q=7: lambda=5461.5946  4^q/3=5461.3333  per-m 0.951698  per trit 0.975550
+     q=8: lambda=21845.5572  4^q/3=21845.3333  per-m 0.957604  per trit 0.978572
+   -> min over q is sqrt(3)/2 per m, attained at q = 1 and q = 2 only (tie: 18/32 = (6/8)^2).
+[P0 done in 0.5s]

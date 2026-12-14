@@ -1,0 +1,9 @@
+# LEMMAC: the counting step, as an exact linear system on unknown values v[0..6^r D)
+  r = 1: every D coprime to 6 below 60: solution space = {0}
+  r = 2: every D coprime to 6 below 14: solution space = {0}
+  ablation, drop the plus1 equations (r = 1, D = 13): solution space dimension 1
+  ablation, drop the period equations (r = 1, D = 13): solution space dimension 53
+
+real	0m0.048s
+user	0m0.044s
+sys	0m0.004s

@@ -1,0 +1,12 @@
+# Build 303 controls
+B_(5,2) (H; (5y+3)/4; (25y+5)/8; (25y+1)/8): weight-2 node at depth 40 in the C tree: word SlHLLHlHHLlHLHHSllHLHHHLLHHSlHHlLHSSSSlL, r_W = 5 (weight 2)
+   orbit of r_W under B_(5,2): after 400 returns y has 2 bits (start 3); min over orbit 3
+   perturbed slopes B_(5,2): {'H': -1.0, 'S': 0.3354, 'L': 1.6484, 'l': 1.6448}  mean drift -0.0086
+## 3x+1 / B_3 sanity: the same tree for the plain map (odd -> (3y+1)/2, H) is the Build 293 single path; skipped here (no new content).
+## negative cycles of B_(3,2): -5 -> L: (9(-5)+5)/8 = -5 (fixed), -9 -> L': -9 (fixed); their words L^inf, L'^inf have cone sums
+   +0.1824, +0.1923 per step: infinite cone paths, but r_W -> -5, -9 in the 2-adics have infinitely many 1-bits (weight -> infinity),
+   so they never live in a weight-capped tree.  This is exactly why the weight cap is the right meter.
+   -5 mod 2^60 has weight 59, word LLLLLLLLLLLL
+   -9 mod 2^60 has weight 59, word llllllllllll
+cycle [5, 7, 22, 11, 35, 110, 55, 172, 86, 43, 135, 422, 211, 660, 330, 165, 207, 647, 2022, 1011, 3160, 1580, 790, 395, 1235, 3860, 1930, 965, 1207, 3772, 1886, 943, 2947, 9210, 4605, 5757, 7197, 8997, 11247, 35147, 109835, 343235, 1072610, 536305, 670382, 335191, 1047472, 523736, 261868, 130934, 65467, 204585, 255732, 127866, 63933, 79917, 99897, 124872, 62436, 31218, 15609, 19512, 9756, 4878, 2439, 7622, 3811, 11910, 5955, 18610, 9305, 11632, 5816, 2908, 1454, 727, 2272, 1136, 568, 284, 142, 71, 222, 111, 347, 1085, 1357, 1697, 2122, 1061, 1327, 4147, 12960, 6480, 3240, 1620, 810, 405, 507, 1585, 1982, 991, 3097, 3872, 1936, 968, 484, 242, 121, 152, 76, 38, 19, 60, 30, 15, 47, 147, 460, 230, 115, 360, 180, 90, 45, 57, 72, 36, 18, 9, 12, 6, 3, 10] 134
+SlHLLHlHHLlHLHHSllHLHHHLLHHSlHHlLHSSSSlLLLHSHlHHHHLSHHSSSHHHSHHHlHLHLHSHHHHlHHHHHlHlLSSSHSlLHHHHHSLSHlSHHHHHSHHHLHHllLHHLHHHSSHHHSHHLH perturbed cone per period -0.03885283767253461

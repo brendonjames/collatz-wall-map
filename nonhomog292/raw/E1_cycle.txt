@@ -1,0 +1,102 @@
+# Build 292 E1: the arbitrary-F cycle, built and walked exactly
+  Potential: Phi(y) = log2 y + F(S2(y), v2(y+5), v2(y+9)), F arbitrary. Windows chained with the given W(y).
+  [W = ceil(log2 log2 y)] N = 300: Wmax = 12, K = K'' = 13, Lb = 379; |y0| = 692 bits, |G| = 594 bits
+     link A: z0 = 2 y0, triple (511, 0, 0) --11 windows, 110 returns--> triple (542, 0, 0); Delta log2 = +6.993
+     link B: G = 2X,   triple (542, 0, 0) --1 windows, 10 returns--> triple (511, 0, 0); Delta log2 = -8.830
+     gadget blocks (S2, S2 x9, bits): [(504, 504, 506), (1, 2, 1), (28, 2, 54)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = -1.838  -> no contradiction at this N (window too long for this N)
+  [W = ceil(log2 log2 y)] N = 600: Wmax = 13, K = K'' = 14, Lb = 682; |y0| = 1296 bits, |G| = 1069 bits
+     link A: z0 = 2 y0, triple (945, 0, 0) --19 windows, 209 returns--> triple (999, 0, 0); Delta log2 = +24.985
+     link B: G = 2X,   triple (999, 0, 0) --1 windows, 11 returns--> triple (945, 0, 0); Delta log2 = -9.830
+     gadget blocks (S2, S2 x9, bits): [(942, 942, 944), (49, 2, 96)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +15.155  -> CONTRADICTION: some window must rise
+  [W = ceil(log2 log2 y)] N = 1200: Wmax = 14, K = K'' = 15, Lb = 1285; |y0| = 2500 bits, |G| = 2034 bits
+     link A: z0 = 2 y0, triple (1835, 0, 0) --34 windows, 408 returns--> triple (1921, 0, 0); Delta log2 = +59.970
+     link B: G = 2X,   triple (1921, 0, 0) --1 windows, 11 returns--> triple (1835, 0, 0); Delta log2 = -9.830
+     gadget blocks (S2, S2 x9, bits): [(1824, 1824, 1826), (1, 2, 1), (5, 5, 5), (82, 2, 162)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +50.140  -> CONTRADICTION: some window must rise
+  [W = ceil(log2 log2 y)] N = 3000: Wmax = 15, K = K'' = 16, Lb = 3088; |y0| = 6103 bits, |G| = 4789 bits
+     link A: z0 = 2 y0, triple (4569, 0, 0) --77 windows, 1001 returns--> triple (4671, 0, 0); Delta log2 = +168.925
+     link B: G = 2X,   triple (4671, 0, 0) --1 windows, 13 returns--> triple (4569, 0, 0); Delta log2 = -11.830
+     gadget blocks (S2, S2 x9, bits): [(4564, 4564, 4566), (97, 2, 192)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +157.095  -> CONTRADICTION: some window must rise
+  [W = ceil(sqrt(log2 y))] N = 300: Wmax = 49, K = K'' = 50, Lb = 490; |y0| = 840 bits, |G| = 805 bits
+     link A: z0 = 2 y0, triple (545, 0, 0) --4 windows, 119 returns--> triple (663, 0, 0); Delta log2 = -2.007
+     link B: G = 2X,   triple (663, 0, 0) --1 windows, 29 returns--> triple (545, 0, 0); Delta log2 = -27.830
+     gadget blocks (S2, S2 x9, bits): [(538, 538, 540), (2, 4, 3), (97, 2, 192)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = -29.838  -> no contradiction at this N (window too long for this N)
+  [W = ceil(sqrt(log2 y))] N = 600: Wmax = 70, K = K'' = 71, Lb = 853; |y0| = 1523 bits, |G| = 1352 bits
+     link A: z0 = 2 y0, triple (1031, 0, 0) --6 windows, 240 returns--> triple (1179, 0, 0); Delta log2 = -6.015
+     link B: G = 2X,   triple (1179, 0, 0) --1 windows, 37 returns--> triple (1031, 0, 0); Delta log2 = -35.830
+     gadget blocks (S2, S2 x9, bits): [(1018, 1018, 1020), (2, 4, 3), (5, 5, 5), (115, 2, 228)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = -41.845  -> no contradiction at this N (window too long for this N)
+  [W = ceil(sqrt(log2 y))] N = 1200: Wmax = 98, K = K'' = 99, Lb = 1537; |y0| = 2830 bits, |G| = 2336 bits
+     link A: z0 = 2 y0, triple (2022, 0, 0) --8 windows, 432 returns--> triple (2168, 0, 0); Delta log2 = +35.970
+     link B: G = 2X,   triple (2168, 0, 0) --1 windows, 49 returns--> triple (2022, 0, 0); Delta log2 = -47.830
+     gadget blocks (S2, S2 x9, bits): [(2016, 2016, 2018), (1, 2, 1), (100, 2, 198)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = -11.860  -> no contradiction at this N (window too long for this N)
+  [W = ceil(sqrt(log2 y))] N = 3000: Wmax = 155, K = K'' = 156, Lb = 3508; |y0| = 6660 bits, |G| = 5291 bits
+     link A: z0 = 2 y0, triple (4853, 0, 0) --13 windows, 1074 returns--> triple (5065, 0, 0); Delta log2 = +95.925
+     link B: G = 2X,   triple (5065, 0, 0) --1 windows, 73 returns--> triple (4853, 0, 0); Delta log2 = -71.830
+     gadget blocks (S2, S2 x9, bits): [(4848, 4848, 4850), (136, 2, 270)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +24.095  -> CONTRADICTION: some window must rise
+  [W = 1 + floor(0.004 log2 y)] N = 300: Wmax = 10, K = K'' = 11, Lb = 373; |y0| = 682 bits, |G| = 560 bits
+     link A: z0 = 2 y0, triple (509, 0, 0) --34 windows, 102 returns--> triple (523, 0, 0); Delta log2 = +14.993
+     link B: G = 2X,   triple (523, 0, 0) --1 windows, 3 returns--> triple (509, 0, 0); Delta log2 = -1.830
+     gadget blocks (S2, S2 x9, bits): [(498, 498, 500), (1, 2, 1), (5, 5, 5), (10, 2, 18)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +13.162  -> CONTRADICTION: some window must rise
+  [W = 1 + floor(0.004 log2 y)] N = 600: Wmax = 20, K = K'' = 21, Lb = 703; |y0| = 1324 bits, |G| = 1138 bits
+     link A: z0 = 2 y0, triple (957, 0, 0) --34 windows, 204 returns--> triple (1033, 0, 0); Delta log2 = +29.985
+     link B: G = 2X,   triple (1033, 0, 0) --1 windows, 5 returns--> triple (957, 0, 0); Delta log2 = -3.830
+     gadget blocks (S2, S2 x9, bits): [(944, 944, 946), (2, 4, 3), (5, 5, 5), (70, 2, 138)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +26.155  -> CONTRADICTION: some window must rise
+  [W = 1 + floor(0.004 log2 y)] N = 1200: Wmax = 39, K = K'' = 40, Lb = 1360; |y0| = 2596 bits, |G| = 2137 bits
+     link A: z0 = 2 y0, triple (1926, 0, 0) --37 windows, 407 returns--> triple (2017, 0, 0); Delta log2 = +60.970
+     link B: G = 2X,   triple (2017, 0, 0) --1 windows, 9 returns--> triple (1926, 0, 0); Delta log2 = -7.830
+     gadget blocks (S2, S2 x9, bits): [(1912, 1912, 1914), (2, 4, 3), (5, 5, 5), (76, 2, 150)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +53.140  -> CONTRADICTION: some window must rise
+  [W = 1 + floor(0.004 log2 y)] N = 3000: Wmax = 97, K = K'' = 98, Lb = 3334; |y0| = 6431 bits, |G| = 5109 bits
+     link A: z0 = 2 y0, triple (4705, 0, 0) --38 windows, 1010 returns--> triple (4895, 0, 0); Delta log2 = +159.925
+     link B: G = 2X,   triple (4895, 0, 0) --1 windows, 21 returns--> triple (4705, 0, 0); Delta log2 = -19.830
+     gadget blocks (S2, S2 x9, bits): [(4698, 4698, 4700), (2, 4, 3), (145, 2, 288)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +140.095  -> CONTRADICTION: some window must rise
+  [W = 1] N = 300: Wmax = 1, K = K'' = 2, Lb = 346; |y0| = 647 bits, |G| = 553 bits
+     link A: z0 = 2 y0, triple (471, 0, 0) --101 windows, 101 returns--> triple (504, 0, 0); Delta log2 = +15.993
+     link B: G = 2X,   triple (504, 0, 0) --2 windows, 2 returns--> triple (471, 0, 0); Delta log2 = -0.830
+     gadget blocks (S2, S2 x9, bits): [(468, 468, 470), (34, 2, 66)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +15.162  -> CONTRADICTION: some window must rise
+  [W = 1] N = 600: Wmax = 1, K = K'' = 2, Lb = 646; |y0| = 1247 bits, |G| = 1057 bits
+     link A: z0 = 2 y0, triple (933, 0, 0) --201 windows, 201 returns--> triple (987, 0, 0); Delta log2 = +32.985
+     link B: G = 2X,   triple (987, 0, 0) --2 windows, 2 returns--> triple (933, 0, 0); Delta log2 = -0.830
+     gadget blocks (S2, S2 x9, bits): [(930, 930, 932), (55, 2, 108)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +32.155  -> CONTRADICTION: some window must rise
+  [W = 1] N = 1200: Wmax = 1, K = K'' = 2, Lb = 1246; |y0| = 2446 bits, |G| = 1873 bits
+     link A: z0 = 2 y0, triple (1828, 0, 0) --401 windows, 401 returns--> triple (1840, 0, 0); Delta log2 = +66.970
+     link B: G = 2X,   triple (1840, 0, 0) --2 windows, 2 returns--> triple (1828, 0, 0); Delta log2 = -0.830
+     gadget blocks (S2, S2 x9, bits): [(1820, 1820, 1822), (5, 5, 5), (13, 2, 24)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +66.140  -> CONTRADICTION: some window must rise
+  [W = 1] N = 3000: Wmax = 1, K = K'' = 2, Lb = 3046; |y0| = 6047 bits, |G| = 4817 bits
+     link A: z0 = 2 y0, triple (4515, 0, 0) --1001 windows, 1001 returns--> triple (4655, 0, 0); Delta log2 = +168.925
+     link B: G = 2X,   triple (4655, 0, 0) --2 windows, 2 returns--> triple (4515, 0, 0); Delta log2 = -0.830
+     gadget blocks (S2, S2 x9, bits): [(4510, 4510, 4512), (1, 2, 1), (142, 2, 282)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +168.095  -> CONTRADICTION: some window must rise
+  [W = adversarial (2 + bitlen mod 7)] N = 300: Wmax = 8, K = K'' = 9, Lb = 367; |y0| = 675 bits, |G| = 624 bits
+     link A: z0 = 2 y0, triple (467, 0, 0) --20 windows, 101 returns--> triple (531, 0, 0); Delta log2 = +15.993
+     link B: G = 2X,   triple (531, 0, 0) --1 windows, 3 returns--> triple (467, 0, 0); Delta log2 = -1.830
+     gadget blocks (S2, S2 x9, bits): [(454, 454, 456), (2, 4, 3), (5, 5, 5), (64, 2, 126)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +14.162  -> CONTRADICTION: some window must rise
+  [W = adversarial (2 + bitlen mod 7)] N = 600: Wmax = 8, K = K'' = 9, Lb = 667; |y0| = 1275 bits, |G| = 1074 bits
+     link A: z0 = 2 y0, triple (927, 0, 0) --42 windows, 205 returns--> triple (990, 0, 0); Delta log2 = +28.985
+     link B: G = 2X,   triple (990, 0, 0) --1 windows, 5 returns--> triple (927, 0, 0); Delta log2 = -3.830
+     gadget blocks (S2, S2 x9, bits): [(918, 918, 920), (5, 5, 5), (61, 2, 120)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +25.155  -> CONTRADICTION: some window must rise
+  [W = adversarial (2 + bitlen mod 7)] N = 1200: Wmax = 8, K = K'' = 9, Lb = 1267; |y0| = 2476 bits, |G| = 2042 bits
+     link A: z0 = 2 y0, triple (1818, 0, 0) --87 windows, 405 returns--> triple (1918, 0, 0); Delta log2 = +62.970
+     link B: G = 2X,   triple (1918, 0, 0) --1 windows, 7 returns--> triple (1818, 0, 0); Delta log2 = -5.830
+     gadget blocks (S2, S2 x9, bits): [(1810, 1810, 1812), (2, 4, 3), (100, 2, 198)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +57.140  -> CONTRADICTION: some window must rise
+  [W = adversarial (2 + bitlen mod 7)] N = 3000: Wmax = 8, K = K'' = 9, Lb = 3067; |y0| = 6073 bits, |G| = 4774 bits
+     link A: z0 = 2 y0, triple (4508, 0, 0) --207 windows, 1001 returns--> triple (4630, 0, 0); Delta log2 = +168.925
+     link B: G = 2X,   triple (4630, 0, 0) --1 windows, 2 returns--> triple (4508, 0, 0); Delta log2 = -0.830
+     gadget blocks (S2, S2 x9, bits): [(4502, 4502, 4504), (1, 2, 1), (121, 2, 240)]
+     cycle: triples match exactly (F cancels for EVERY F); total Delta log2 = +168.095  -> CONTRADICTION: some window must rise

@@ -1,0 +1,7 @@
+K 7 nodes 24 M 5 capped 0
+smin 2 4 4 6 6
+count 1 2 4 6 7 4
+bywt 0 0 1 1 3 3 4 11
+zrun max 2 start 3 w 6
+zr_by_j 0 0 1 2 1 0
+deep w 6 digits 3 3 3 0 0

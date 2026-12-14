@@ -1,0 +1,4 @@
+base 4 : REFUSED: 2 is not a unit mod 4, so the b-adic pin 2^i = (1+T)/Q mod b^(k+1) cannot even be formed
+  census j <= 200, digits in {0,1}: by weight {2: 5050}; first: [(0, 2, 2), (0, 4, 2), (2, 4, 2), (0, 6, 2), (2, 6, 2), (4, 6, 2), (0, 8, 2), (2, 8, 2), (4, 8, 2), (6, 8, 2), (0, 10, 2), (2, 10, 2)]
+base 5 : premise holds: 2 has order 20 = |units mod 25| = 20 -> primitive root
+  census j <= 600, digits in {0,1}: by weight {1: 1, 2: 2, 4: 1}; first: [(0, 2, 1), (1, 2, 2), (1, 7, 2), (4, 14, 4)]

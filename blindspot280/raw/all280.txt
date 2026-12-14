@@ -1,0 +1,278 @@
+=== P0: premise checks ===
+P0.1a ring closure, order compatibility, no element strictly between 0 and 1: 3000 random triples OK
+P0.1b division by every tested modulus (2..65537) exists, remainder = p(0) mod m, unique: 3000 OK
+      remainder depends only on the constant term p(0): the infinite part h(t) is divisible by EVERY m.
+P0.1b 76/5 and 251/13 are not elements of R0 (constant term not an integer): OK
+P0.1c structure law T^k(c + h) = T^k_Z(c) + (3^u/2^k) h: 400 random p, 60 steps each, exact OK
+      no non-constant cycle: equality would need 3^u = 2^k with k >= 1 (odd = even), impossible; same for 5^u.
+P0.1d T^(1m)(t-1) = (3/2)^m t -1, checked m = 1..40 exactly; ratio 1.500000 > 1
+P0.1d T^(3m)(t-5) = (9/8)^m t -5, checked m = 1..40 exactly; ratio 1.125000 > 1
+P0.1d T^(11m)(t-17) = (2187/2048)^m t -17, checked m = 1..40 exactly; ratio 1.067871 > 1
+P0.1d B3 on 300 random (p,s) with deg p >= 1, 200 steps: degree constant, lead coeff = c_d 3^u/2^k with u <= ceil(k/2),
+      state-0 values strictly decreasing, every value <= 2p. Largest lead ratio after 200 steps: 3.207e-13
+      => bounded above, never terminates (no degree-0 value is ever reached): descent without a bottom.
+P0.2 for n = 0..5000: 3^d < 2^n < 3^(d+1) (n>=1) and max f(3) = (3^(d+1)-1)/2 < 2^(n+1): so 2^n | f(3) <=> f(3) = 2^n
+P0.2 brute force n = 0..22 over all f with f(0)=1: solutions exist exactly for n = 0, 2, 8 (f(3) = 2^n) OK
+     note: f(0)=1 is automatic once f != 0 and f(3) = 2^n (3 | f(3) otherwise). The real hypothesis is f != 0.
+P0.2 base 4, n = 1..24: with f(0)=1 NO solutions (f(4) odd); with f != 0 exactly f = X^(n/2) at even n, none at odd n. OK
+P0.2 base 5: max f(5) < 2^(n+1) for n <= 3000, so the same equivalence holds (2^n | f(5) <=> f(5) = 2^n)
+P0.3 digit sum of 2^n is even for n = 1..3000 (f(1) = f(3) mod 2); odd weights dead for n >= 1. OK
+P0.3 w=2: v_2(1 + 3^a) in {1,2} for a <= 3000 (proof: 3^even = 1, 3^odd = 3 mod 8, so 1+3^a = 2 or 4 mod 8); n = 2 only. OK
+P0.3 general parity law (n >= 3): with o = number of odd exponents, w + 2o = 0 mod 8.
+     w=2: impossible (o<=1). w=4: o = 2 (two of a,b,c odd, one even; f(-1) = 0). w=6: o in {1,5}. w=8: o in {0,4}.
+P0.3 w=4 check over a<b<c<=12: 90 triples with 8 | 1+3^a+3^b+3^c, all have f(-1) = 0. OK
+=== E1: the R0+ barrier and the axiom ladder ===
+E1.1 cycle through -1: k=1, u=1, 3^u/2^k = 1.500000, prod(3+1/x_i) = 2^k exactly
+E1.1 cycle through -5: k=3, u=2, 3^u/2^k = 1.125000, prod(3+1/x_i) = 2^k exactly
+E1.1 cycle through -17: k=11, u=7, 3^u/2^k = 1.067871, prod(3+1/x_i) = 2^k exactly
+E1.1 cycle through 1: k=2, u=1, 3^u/2^k = 0.750000, prod(3+1/x_i) = 2^k exactly
+E1.1 every integer cycle with |x| <= 10^5: negative ones have 3^u > 2^k, positive {1,2} has 3^u < 2^k.
+     proof: prod over odd steps of (3 + 1/x_i) = 2^k; x_i < 0 makes every factor < 3, so 2^k < 3^u.
+E1.1 T5 cycle through -1: k=2, u=1, 5^u/2^k = 1.250000 -> t-1 in R0+ RUNS AWAY
+E1.1 T5 cycle through 1: k=5, u=2, 5^u/2^k = 0.781250 -> t+1 in R0+ contracts
+E1.1 T5 cycle through 13: k=7, u=3, 5^u/2^k = 0.976562 -> t+13 in R0+ contracts
+E1.1 T5 cycle through 17: k=7, u=3, 5^u/2^k = 0.976562 -> t+17 in R0+ contracts
+E1.1 T5 on t+7 (MEASURED): after 2000 steps the multiplier on t is 5^985/2^2000 = 2^287.1; the integer part is 291 bits
+E1.2 2^T - 1 climbs exactly T steps and lands on 3^T - 1 (T = 1..199). Climb length = v_2(x - (-1)) = T.
+E1.2 for loop points -1, -5, -17: x = x_w + 2^V*odd follows the loop word for exactly V steps (V < 40, 4 odd parts).
+     so an element can ride a periodic word forever only if x - x_w has infinite 2-adic valuation,
+     i.e. is divisible by every 2^k without being 0. In R0+ that is the whole infinite part h(t).
+E1.2 3^T mod 8 in {1,3} always: 3^T = -1 (= 7 mod 8) is impossible at every depth; 3^T = 0 mod 2 impossible.
+E1.2 tau = log_3(-5) in Z_2 exists; truncation mod 2^38: T = 205450132747 has 3^T = -5 mod 2^40
+E1.2 after the climb, 3^T - 1 (T = 205450132747) has the same letters as the integer orbit of -6 (-6,-3,-4,-2,-1,-1,...) for the first 40 of the next 60 steps
+     (letters read from 3^T - 1 mod 2^64; v_2(3^T + 5) = 40):
+     agreement length = v_2(3^T + 5) exactly: 4 letters to reach -1, then a SECOND climb on the -1 word. Its length is set by
+     how many 2-adic digits of T agree with tau: exactly the high-2-adic-valuation question v_2(3^c + K) of E2.
+=== E2: the weight ladder ===
+E2.0 exhaustive n = 0..5000 (exact big integers): 2^n has only digits 0,1 in base 3 exactly for n = 0, 2, 8.
+     weights: n=0 w=1, n=2 w=2 (4 = 11_3), n=8 w=4 (256 = 100111_3). No w=4 or w=6 solution with 8 < n <= 5000.
+     n <= 5000 covers every top exponent c <= 3154 (>= 3000).
+E2.1 3-adic pin (n = 1..3000): v_3(2^n - 1) = 1 + v_3(n) for n even, 0 for n odd;
+     the lowest nonzero trit above trit 0 sits at a1 = 1 + v_3(n) and equals s mod 3, where n = 2*3^(a1-1)*s.
+     => any 2^n in C3 (n >= 1) has n even, a1 = 1 + v_3(n) <= 1 + log_3 n, and s = 1 mod 3.
+--- E2.2 the brief's cascade on 2^n - 13 = 3^c (anchor 256 - 13 = 243) ---
+  lift laws checked (m, j < 400): v3(2^m - 1) = 1 + v3(m) (m even), 0 (m odd); v2(3^j - 1) = 1 (j odd), 2 + v2(j) (j even)
+  step 1: v3(2^m - 1) = 5  =>  m even, v3(m) = 4, so 162 | m and 486 does not divide m.  [brief: OK]
+  step 2: v2(3^j - 1) = 8  =>  j even, 2 + v2(j) = 8, so v2(j) = 6.  [brief says 3 + v2 = 8, v2 = 5: WRONG; correct value 6]
+  orders (exact): ord19(2)=18, ord19(3)=18; ord757(2)=756, ord757(3)=9; ord41(2)=20, ord41(3)=8;
+                  ord17(2)=8, ord17(3)=16; ord193(2)=96, ord193(3)=16; ord65537(2)=32, ord65537(3)=65536
+  3 generates mod 65537: 3^32768 = -1 (mod 65537) verified by 15 squarings; order is a power of 2 dividing 2^16, not 2^15.
+  step 3: 64 | j => 3^16 - 1 | 3^j - 1 => 193 | 3^j - 1 => 193 | 2^m - 1 => 96 | m => 32 | m.  [brief: OK]
+  step 4: 32 | m => 65537 | 2^32 - 1 | 2^m - 1 => 65537 | 3^j - 1 => 2^16 | j, contradicting v2(j) = 6.  [brief: OK]
+  side claims: 19 | 2^m - 1 (18 | m) => 18 | j: true. 9 | j => 757 | 3^j - 1: true. Not needed.
+  engine: start: m = 0 mod 162 with v3(m) = 4 exactly; j = 0 mod 64 with v2(j) = 6 exactly
+  engine: 5 | 3^j - 1 (ord_5(3) = 4 | 64) => ord_5(2) = 4 | m => m = 0 mod 324
+  engine: 7 | 2^m - 1 (ord_7(2) = 3 | 324) => ord_7(3) = 6 | j => j = 0 mod 192
+  engine: 17 | 3^j - 1 (ord_17(3) = 16 | 192) => ord_17(2) = 8 | m => m = 0 mod 648
+  engine: 19 | 2^m - 1 (ord_19(2) = 18 | 648) => ord_19(3) = 18 | j => j = 0 mod 576
+  engine: 41 | 3^j - 1 (ord_41(3) = 8 | 576) => ord_41(2) = 20 | m => m = 0 mod 3240
+  engine: 61 | 2^m - 1 (ord_61(2) = 60 | 3240) => ord_61(3) = 10 | j => j = 0 mod 2880
+  engine: 97 | 3^j - 1 (ord_97(3) = 48 | 2880) => ord_97(2) = 48 | m => m = 0 mod 6480
+  engine: 109 | 2^m - 1 (ord_109(2) = 36 | 6480) => ord_109(3) = 27 | j => j = 0 mod 8640
+  engine: 151 | 2^m - 1 (ord_151(2) = 15 | 6480) => ord_151(3) = 50 | j => j = 0 mod 43200
+  engine: 163 | 2^m - 1 (ord_163(2) = 162 | 6480) => ord_163(3) = 162 | j => j = 0 mod 129600
+  engine: 193 | 3^j - 1 (ord_193(3) = 16 | 129600) => ord_193(2) = 96 | m => m = 0 mod 12960
+  engine: 257 | 2^m - 1 (ord_257(2) = 16 | 12960) => ord_257(3) = 256 | j => j = 0 mod 518400
+  engine: CONTRADICTION: 2^8 | j but v2(j) = 6
+  direct: 2^4 - 13 = 3^1
+  direct: 2^8 - 13 = 3^5
+  THEOREM (slice K=13): 2^n - 13 = 3^c only for (n,c) = (4,1), (8,5). [brief missed (4,1); harmless for w=4 since c > b = 2]
+--- E2.3 the complete w = 4 theorem ---
+  Case a=1 (3 does not divide n): b = v3(2^n - 4) = 1 + v3(n-2).  If b >= 3 then 18 | n-2, so 2^n = 4 mod 7 and mod 73,
+    so 3^(c-b) = -1 mod 7 (forces c-b = 3 mod 6: odd) and mod 73 (forces c-b = 6 mod 12: even). Clash. So b = 2,
+    and 2^n - 13 = 3^c with c > 2: n = 8 only (slice K=13).
+  Case a>=3 (9 | n): 18 | n, so 2^n = 1 mod 7 and mod 19. LEMMA (exhaustive, 18^3 residue triples): no sum of three
+    powers of 3 is divisible by 133 = 7*19. But 2^n - 1 = 3^a + 3^b + 3^c. Dead.
+  Case a=2 (v3(n) = 1): n = 6 or 12 mod 18. Mod 7, 19, 73 (all have ord(2) | 18):
+    n = 6 mod 18: surviving (b mod 36, c mod 36) = [(3, 3)]
+    n = 12 mod 18: surviving (b mod 36, c mod 36) = []
+    so b = c = 3 mod 36 (the ghost of 64 = 1 + 9 + 27 + 27, a base-3 "2101"). Then 3^b = 3^c = 27 mod 757 (ord 9),
+    2^n = 64 mod 757, ord757(2) = 756 = 4*27*7, so 27 | n - 6, v3(2^(n-6) - 1) >= 4, and 2^n - 10 = 64(2^(n-6)-1) + 54
+    has v3 exactly 3. But 2^n - 10 = 3^b(1 + 3^(c-b)) has v3 = b. So b = 3 and 2^n - 37 = 3^c with c > 3.
+    engine K=37: start: m = 0 mod 18 with v3(m) = 2 exactly; j = 0 mod 16 with v2(j) = 4 exactly
+    engine K=37: 5 | 3^j - 1 (ord_5(3) = 4 | 16) => ord_5(2) = 4 | m => m = 0 mod 36
+    engine K=37: 7 | 2^m - 1 (ord_7(2) = 3 | 36) => ord_7(3) = 6 | j => j = 0 mod 48
+    engine K=37: 17 | 3^j - 1 (ord_17(3) = 16 | 48) => ord_17(2) = 8 | m => m = 0 mod 72
+    engine K=37: 19 | 2^m - 1 (ord_19(2) = 18 | 72) => ord_19(3) = 18 | j => j = 0 mod 144
+    engine K=37: 41 | 3^j - 1 (ord_41(3) = 8 | 144) => ord_41(2) = 20 | m => m = 0 mod 360
+    engine K=37: 61 | 2^m - 1 (ord_61(2) = 60 | 360) => ord_61(3) = 10 | j => j = 0 mod 720
+    engine K=37: 97 | 3^j - 1 (ord_97(3) = 48 | 720) => ord_97(2) = 48 | m => m = 0 mod 720
+    engine K=37: 109 | 2^m - 1 (ord_109(2) = 36 | 720) => ord_109(3) = 27 | j => j = 0 mod 2160
+    engine K=37: 151 | 2^m - 1 (ord_151(2) = 15 | 720) => ord_151(3) = 50 | j => j = 0 mod 10800
+    engine K=37: 193 | 3^j - 1 (ord_193(3) = 16 | 10800) => ord_193(2) = 96 | m => m = 0 mod 1440
+    engine K=37: 257 | 2^m - 1 (ord_257(2) = 16 | 1440) => ord_257(3) = 256 | j => j = 0 mod 172800
+    engine K=37: CONTRADICTION: 2^8 | j but v2(j) = 4
+    THEOREM (slice K=37): 2^n - 37 = 3^c only for (6,3), which has c = b. Dead.
+  ==> THEOREM W4: 2^n = 1 + 3^a + 3^b + 3^c with 1 <= a < b < c has exactly one solution, n = 8 (a,b,c) = (1,2,5).
+    brute: n=8 is a w=4 solution
+  where real size enters: only through "n > 8 => c > 5" and "n > 6 => c > 3" (ordering), and b < c.
+  everything else is valuations at 2 and 3 and congruences at 7, 19, 73, 757, 17, 41, 193, 65537.
+--- E2.4 the brief's Congruence-Obstruction Lemma ---
+  For primes l >= 5 alone it is TRUE and trivial: (8,1,2,5) solves every congruence mod l, and so does
+  (8 + k*L2, 1, 2, 5 + j*L3) whenever L2, L3 are multiples of the orders. Congruences coprime to 6 can never
+  separate a real solution from its lifts.  With the 2-place it is FALSE: n >= 9 means 2^9 | 2^n, so 512 | 13 + 3^c,
+    c = 69 mod 128 is the only class with 512 | 13 + 3^c
+  and 69 != 5 mod 128: the anchor lift is cut by the 2-adic place. The finite system {2^9, 3^6, 7, 17, 19, 41, 73,
+  193, 757, 65537} plus exact valuations is a complete certificate for w = 4, n >= 9.
+--- E2.5 where the anchor cascade engine closes: all anchors 2^n0 - 3^c0 = K > 0, 3 <= n0 <= 40 ---
+  LEMMA (PROVED): a contradiction needs v2(Dj) > n0-2 or v3(Dm) > c0-1, i.e. some certificate prime l with
+  2^(n0-1) | ord_l(3) | l-1 or 3^c0 | ord_l(2) | l-1. So every certificate holds a prime l > min(2^(n0-1), 3^c0).
+  n0 =  3: closed  0 of  1
+  n0 =  4: closed  1 of  2
+  n0 =  5: closed  3 of  3
+  n0 =  6: closed  3 of  3
+  n0 =  7: closed  4 of  4
+  n0 =  8: closed  5 of  5
+  n0 =  9: closed  5 of  5
+  n0 = 10: closed  6 of  6
+  n0 = 11: closed  6 of  6
+  n0 = 12: closed  7 of  7
+  n0 = 13: closed  8 of  8
+  n0 = 14: closed  8 of  8
+  n0 = 15: closed  9 of  9
+  n0 = 16: closed 10 of 10
+  n0 = 17: closed 10 of 10
+  n0 = 18: closed  9 of 11
+  n0 = 19: closed  9 of 11
+  n0 = 20: closed  9 of 12
+  n0 = 21: closed  9 of 13
+  n0 = 22: closed  9 of 13
+  n0 = 23: closed  9 of 14
+  n0 = 24: closed  9 of 15
+  n0 = 25: closed  9 of 15
+  n0 = 26: closed  9 of 16
+  n0 = 27: closed  9 of 17
+  n0 = 28: closed  9 of 17
+  n0 = 29: closed  9 of 18
+  n0 = 30: closed  9 of 18
+  n0 = 31: closed  9 of 19
+  n0 = 32: closed  9 of 20
+  n0 = 33: closed  9 of 20
+  n0 = 34: closed  9 of 21
+  n0 = 35: closed  9 of 22
+  n0 = 36: closed  9 of 22
+  n0 = 37: closed  9 of 23
+  n0 = 38: closed  9 of 23
+  n0 = 39: closed  9 of 24
+  n0 = 40: closed  9 of 25
+  anchors with a second real solution (cannot close, correctly): [(3, 1, 5, [(5, 3)]), (4, 1, 13, [(8, 5)])]
+  closures stop at n0 = 18: v2(j) = 16 there, and no prime l < 2*10^5 has 2^17 | l - 1 (the first is 786433 = 6*2^17 + 1).
+  shortest hand chain (both slices): 2^B | j with B = 6 (K=13) or 4 (K=37) => 16 | j => 193 | 3^j - 1 => 96 | m
+  => 16 | m => 257 | 2^16 - 1 | 2^m - 1 => ord_257(3) = 256 | j => 2^8 | j. Contradiction. 65537 is not needed;
+  the brief's 65537 route (32 | m => 65537 | 2^m - 1 => 2^16 | j) is also valid.
+--- E2.6 w = 6: where the w=4 kills stop ---
+  ordered 1-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 0 (random model 0.1)
+  ordered 2-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 18 (random model 2.4)
+  ordered 3-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 0 (random model 43.8)
+  ordered 4-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 1422 (random model 789.3)
+  ordered 5-tuples of exponents mod 18 with sum of 3-powers = 0 mod 133: 10800 (random model 14207.3)
+  w=4 needed k=3: zero survivors. w=6 needs k=5: survivors exist, so the 9 | n case no longer dies by 7*19.
+  even with 7*19*73 (mod 36): k=4 survivors 1080, k=5 survivors 2160.
+  w=6 integer anchors (repeated exponents allowed) with n <= 30: 5
+    2^4 = 1 + 3^1 + 3^1 + 3^1 + 3^1 + 3^1
+    2^6 = 1 + 3^1 + 3^1 + 3^1 + 3^3 + 3^3
+    2^6 = 1 + 3^2 + 3^2 + 3^2 + 3^2 + 3^3
+    2^8 = 1 + 3^1 + 3^1 + 3^1 + 3^1 + 3^5
+    2^8 = 1 + 3^1 + 3^2 + 3^4 + 3^4 + 3^4
+  each anchor solves every congruence mod l >= 5, so every slice through it must be cut by an exact valuation.
+  the cascade needs ONE free power on each side (2^n0(2^m - 1) = 3^c0(3^j - 1)); with two free 3-powers
+  the right side is 3^b0(3^j1 - 1) + 3^c0(3^j2 - 1), whose 2-adic valuation is not pinned. That is the stall.
+  w=6, case a1=1 with e2 >= 3: 2^n = 4 mod 7 and 73, so 3^e2 + 3^e3 + 3^e4 + 3^e5 = 0 mod 7*73.
+    ordered 4-tuples mod 36 that survive: 5832 (the w=4 analog was a 2-term clash with zero survivors)
+  for comparison, w=4 anchors with n <= 30: [(4, (1, 1, 2)), (6, (2, 3, 3)), (8, (1, 2, 5))]
+=== E3: the 2-adic carry chain and the extinction curve ===
+E3.1 f(3) = sum 2^i H_i with H_i = sum_j C(j,i) eps_j; carry chain c_(i+1) = floor((H_i + c_i)/2) reproduces the bits; 300 random OK
+E3.1 c_(d+1) = floor(f(3) / 2^(d+1)) exactly. 2^n | f(3) <=> bits 0..d zero AND c_(d+1) = 0 mod 2^(n-d-1);
+     with the size cap, c_(d+1) must EQUAL 2^(n-d-1).
+E3.2 can c_(d+1) reach 2^(n-d-1) at all? Only if (3^(d+1)-1)/2 >= 2^n. That holds for 1107 of n = 1..3000 (0.3690).
+     max c_(d+1) / 2^(n-d-1) = 3^(d+1)/2^(n+1) ranges over [0.5000, 1.4986]: brief's "within 1.5" is right,
+     but on the other ~63% of n even the all-ones f falls short: those n die by real size alone (top-trit cut).
+E3.3 extinction: survivors S(K) = #{eps in {0,1}^(d+1), eps_0 = eps_d = 1 : f(3) = 0 mod 2^K}, K* = last K with S > 0
+     n   d   K*   K*/n   K*-(d-1)   S(1..6)                     model 2^(d-1-K) at K=6
+    9   5    8  0.889      4     [8, 6, 4, 2, 2, 1]   0.2
+   10   6    4  0.400     -1     [16, 6, 3, 1, 0]   0.5
+   11   6    4  0.364     -1     [16, 6, 3, 1, 0]   0.5
+   12   7    7  0.583      1     [32, 20, 10, 5, 2, 1]   1.0
+   13   8    6  0.462     -1     [64, 28, 13, 7, 4, 1]   2.0
+   14   8    6  0.429     -1     [64, 28, 13, 7, 4, 1]   2.0
+   15   9    8  0.533      0     [128, 72, 34, 17, 9, 6]   4.0
+   16  10   10  0.625      1     [256, 120, 60, 30, 15, 8]   8.0
+   17  10   10  0.588      1     [256, 120, 60, 30, 15, 8]   8.0
+   18  11   11  0.611      1     [512, 272, 136, 69, 34, 15]   16.0
+   19  11   11  0.579      1     [512, 272, 136, 69, 34, 15]   16.0
+   20  12   10  0.500     -1     [1024, 496, 250, 124, 62, 31]   32.0
+   21  13   11  0.524     -1     [2048, 1056, 532, 266, 133, 69]   64.0
+   22  13   11  0.500     -1     [2048, 1056, 532, 266, 133, 69]   64.0
+   23  14   16  0.696      3     [4096, 2016, 1008, 505, 251, 124]   128.0
+   24  15   15  0.625      1     [8192, 4160, 2080, 1040, 521, 260]   256.0
+   25  15   15  0.600      1     [8192, 4160, 2080, 1040, 521, 260]   256.0
+   26  16   14  0.538     -1     [16384, 8128, 4060, 2029, 1015, 508]   512.0
+   27  17   15  0.556     -1     [32768, 16512, 8248, 4124, 2062, 1031]   1024.0
+   28  17   15  0.536     -1     [32768, 16512, 8248, 4124, 2062, 1031]   1024.0
+   29  18   14  0.483     -3     [65536, 32640, 16320, 8160, 4080, 2040]   2048.0
+   30  18   14  0.467     -3     [65536, 32640, 16320, 8160, 4080, 2040]   2048.0
+   31  19   17  0.548     -1     [131072, 65792, 32896, 16446, 8223, 4111]   4096.0
+   32  20   18  0.562     -1     [262144, 130816, 65416, 32710, 16356, 8178]   8192.0
+   33  20   18  0.545     -1     [262144, 130816, 65416, 32710, 16356, 8178]   8192.0
+   34  21   19  0.559     -1     [524288, 262656, 131344, 65672, 32834, 16418]   16384.0
+   35  22   19  0.543     -2     [1048576, 523776, 261888, 130942, 65472, 32735]   32768.0
+   36  22   19  0.528     -2     [1048576, 523776, 261888, 130942, 65472, 32735]   32768.0
+   37  23   25  0.676      3     [2097152, 1049600, 524800, 262400, 131201, 65601]   65536.0
+   38  23   25  0.658      3     [2097152, 1049600, 524800, 262400, 131201, 65601]   65536.0
+   39  24   23  0.590      0     [4194304, 2096128, 1048048, 524026, 262012, 131008]   131072.0
+   40  25   24  0.600      0     [8388608, 4196352, 2098144, 1049072, 524535, 262267]   262144.0
+   41  25   24  0.585      0     [8388608, 4196352, 2098144, 1049072, 524535, 262267]   262144.0
+   42  26   22  0.524     -3     [16777216, 8386560, 4193280, 2096640, 1048320, 524158]   524288.0
+   43  27   28  0.651      2     [33554432, 16781312, 8390656, 4195332, 2097667, 1048833]   1048576.0
+   44  27   28  0.636      2     [33554432, 16781312, 8390656, 4195332, 2097667, 1048833]   1048576.0
+   45  28   26  0.578     -1     [67108864, 33550336, 16775200, 8387596, 4193798, 2096901]   2097152.0
+   46  29   26  0.565     -2     [134217728, 67117056, 33558592, 16779296, 8389648, 4194823]   4194304.0
+   47  29   26  0.553     -2     [134217728, 67117056, 33558592, 16779296, 8389648, 4194823]   4194304.0
+   48  30   30  0.625      1     [268435456, 134209536, 67104768, 33552388, 16776197, 8388096]   8388608.0
+   49  30   30  0.612      1     [268435456, 134209536, 67104768, 33552388, 16776197, 8388096]   8388608.0
+   50  31   35  0.700      5     [536870912, 268451840, 134225920, 67112960, 33556478, 16778241]   16777216.0
+   51  32   31  0.608      0     [1073741824, 536854528, 268427200, 134213596, 67106797, 33553399]   33554432.0
+   52  32   31  0.596      0     [1073741824, 536854528, 268427200, 134213596, 67106797, 33553399]   33554432.0
+   53  33   30  0.566     -2     [2147483648, 1073774592, 536887168, 268443584, 134221792, 67110896]   67108864.0
+   54  34   32  0.593     -1     [4294967296, 2147450880, 1073725440, 536862720, 268431360, 134215680]   134217728.0
+   55  34   32  0.582     -1     [4294967296, 2147450880, 1073725440, 536862720, 268431360, 134215680]   134217728.0
+   56  35   35  0.625      1     [8589934592, 4295032832, 2147516416, 1073758200, 536879100, 268439550]   268435456.0
+   57  35   35  0.614      1     [8589934592, 4295032832, 2147516416, 1073758200, 536879100, 268439550]   268435456.0
+   58  36   37  0.638      2     [17179869184, 8589869056, 4294934656, 2147467336, 1073733666, 536866833]   536870912.0
+   59  37   47  0.797     11     [34359738368, 17180000256, 8590000384, 4295000192, 2147500100, 1073750050]   1073741824.0
+   60  37   47  0.783     11     [34359738368, 17180000256, 8590000384, 4295000192, 2147500100, 1073750050]   1073741824.0
+E3.3 least-squares slope of K*(n) over n = 9..60: 0.6811   (log_3 2 = 0.6309)  MEASURED
+     mean of K* - (d-1): 0.40; range -3..11
+     record: d = 37 (n = 59, 60) reaches K* = 47 via f(3) = 4745 * 2^47 = 11110010110101101110101010110010110001_3
+     (a 2^-11 event under the coin model; MEASURED, no structure claimed). Slope without n = 59, 60:
+     0.6346
+E3.4 base 5 (eps_0 = eps_d = 1):
+  n=  9 d=  3 K*=  2 K*/n=0.222
+  n= 12 d=  5 K*=  6 K*/n=0.500
+  n= 15 d=  6 K*=  7 K*/n=0.467
+  n= 18 d=  7 K*=  5 K*/n=0.278
+  n= 21 d=  9 K*=  7 K*/n=0.333
+  n= 24 d= 10 K*= 12 K*/n=0.500
+  n= 27 d= 11 K*= 10 K*/n=0.370
+  n= 30 d= 12 K*= 11 K*/n=0.367
+  n= 33 d= 14 K*= 14 K*/n=0.424
+  n= 36 d= 15 K*= 14 K*/n=0.389
+  n= 39 d= 16 K*= 14 K*/n=0.359
+  n= 42 d= 18 K*= 19 K*/n=0.452
+  n= 45 d= 19 K*= 18 K*/n=0.400
+  n= 48 d= 20 K*= 20 K*/n=0.417
+  n= 51 d= 21 K*= 18 K*/n=0.353
+  n= 54 d= 23 K*= 22 K*/n=0.407
+  n= 57 d= 24 K*= 24 K*/n=0.421
+  n= 60 d= 25 K*= 22 K*/n=0.367
+  n= 63 d= 27 K*= 25 K*/n=0.397
+E3.4 base 4: f(4) = sum eps_j 4^j has v_2 = 2*min{j : eps_j = 1}. With eps_0 = 1: K* = 0 for every n.
+     Without it (f != 0): K* = 2d >= n - 1, every even n survives to K = n (f = X^(n/2)). No extinction: the control passes.
+=== CTRL: lethal-control gauntlet, as run in this build ===
+plain halving on t+5 in R0+: after 200 steps = (1/2^200) t + 0; never reaches 0 (R0+ cannot prove the wire stops), bounded: OK
+B3 on t-1: after 300 steps lead coeff = 1.473e-90, constant term 0: bounded, non-terminating
+B3 on t-5: after 300 steps lead coeff = 1.325e-89, constant term 0: bounded, non-terminating
+B3 on t-17: after 300 steps lead coeff = 1.325e-89, constant term 0: bounded, non-terminating
+ghost 76/5: a T-cycle of period 5 in Q_(6)+; not in R0 (P0.1b); not an integer solution of anything in E2
+ghost 251/13: a T-cycle of period 8 in Q_(6)+; not in R0 (P0.1b); not an integer solution of anything in E2
+Base 4 / Base 5 / 5x+1 / negative cycles: see E1, E3, P0 lines. Summary table in build280.md.

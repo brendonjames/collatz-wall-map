@@ -1,0 +1,35 @@
+# E1. The B_{3,2} two-ghost relay
+
+## E1.1 Moving prefix ghost of a binge
+  3000 random L/L' words (m < 40): prefix ghost g = S/D lies in [-9, -5] (PROVED: inverse branches map [-9,-5] into itself);
+  every word is realised by exactly one class mod 8^m (checked on the least positive residue); x_m - g = (9/8)^m (x_0 - g) exactly.
+
+## E1.2 Ping-pong algebra
+  14386 cases (both ghosts, m < 12, r = 0,1,2, odd u < 400): exit = 9^m 2^r u + g; r=0 -> even (D); r=1 -> 1/5 mod 8 (UD);
+  r=2 -> lands on the OTHER ghost with fuel 2 + v2(9^m u +- 1) (=3 exactly when u = 1 mod 4 [from -5] / u = 3 mod 4 [from -9]). Symmetric relay CONFIRMED.
+
+## E1.3 Aperiodic relay words realised in the free zone; what happens after the word ends
+  Thue-Morse  m= 10: seed has   28 bits (3m=30); binge runs 10 long steps (overrun 0); reaches 9 after 60 returns; peak +1.70 bits
+  Thue-Morse  m= 20: seed has   58 bits (3m=60); binge runs 20 long steps (overrun 0); reaches 7 after 134 returns; peak +3.40 bits
+  Thue-Morse  m= 40: seed has  119 bits (3m=120); binge runs 40 long steps (overrun 0); reaches 9 after 266 returns; peak +6.80 bits
+  Thue-Morse  m= 80: seed has  238 bits (3m=240); binge runs 80 long steps (overrun 0); reaches 1 after 520 returns; peak +13.59 bits
+  Thue-Morse  m=160: seed has  477 bits (3m=480); binge runs 160 long steps (overrun 0); reaches 1 after 1082 returns; peak +27.19 bits
+  Fibonacci   m= 10: seed has   30 bits (3m=30); binge runs 10 long steps (overrun 0); reaches 7 after 57 returns; peak +1.70 bits
+  Fibonacci   m= 20: seed has   59 bits (3m=60); binge runs 21 long steps (overrun 1); reaches 1 after 116 returns; peak +3.57 bits
+  Fibonacci   m= 40: seed has  120 bits (3m=120); binge runs 40 long steps (overrun 0); reaches 7 after 264 returns; peak +6.80 bits
+  Fibonacci   m= 80: seed has  240 bits (3m=240); binge runs 80 long steps (overrun 0); reaches 1 after 496 returns; peak +13.59 bits
+  Fibonacci   m=160: seed has  479 bits (3m=480); binge runs 160 long steps (overrun 0); reaches 1 after 1055 returns; peak +27.19 bits
+  alternating m= 10: seed has   30 bits (3m=30); binge runs 10 long steps (overrun 0); reaches 9 after 57 returns; peak +1.70 bits
+  alternating m= 20: seed has   57 bits (3m=60); binge runs 20 long steps (overrun 0); reaches 9 after 124 returns; peak +3.40 bits
+  alternating m= 40: seed has  120 bits (3m=120); binge runs 40 long steps (overrun 0); reaches 7 after 244 returns; peak +6.80 bits
+  alternating m= 80: seed has  240 bits (3m=240); binge runs 80 long steps (overrun 0); reaches 1 after 543 returns; peak +13.59 bits
+  alternating m=160: seed has  480 bits (3m=480); binge runs 160 long steps (overrun 0); reaches 7 after 1069 returns; peak +27.19 bits
+  random      m= 10: seed has   28 bits (3m=30); binge runs 10 long steps (overrun 0); reaches 1 after 56 returns; peak +1.70 bits
+  random      m= 20: seed has   57 bits (3m=60); binge runs 21 long steps (overrun 1); reaches 1 after 137 returns; peak +3.57 bits
+  random      m= 40: seed has  119 bits (3m=120); binge runs 40 long steps (overrun 0); reaches 1 after 264 returns; peak +6.80 bits
+  random      m= 80: seed has  240 bits (3m=240); binge runs 80 long steps (overrun 0); reaches 9 after 507 returns; peak +13.59 bits
+  random      m=160: seed has  479 bits (3m=480); binge runs 160 long steps (overrun 0); reaches 7 after 1054 returns; peak +27.19 bits
+  overruns past the prescribed word: [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]  (each extra long step needs 3 bits the word did not prescribe)
+  20000 random words m in [5,60): overrun histogram {0: 14936, 1: 3784, 2: 971, 3: 226, 4: 61, 5: 18, 6: 4}  (coin model: a long step needs y = 3 or 7 mod 8, so P(overrun >= j) = 4^-j)
+
+## E1.4 Exhaustive scans (C helper, see raw/SCAN.txt)

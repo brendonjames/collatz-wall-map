@@ -1,0 +1,106 @@
+Grader A calibration (harness sanity): log2 on halving W=1 and on B3 W=1 must pass.
+  [ok] log2, halving wire, W=1: PASS_IN_RANGE
+  [ok] log2, B3 return map, W=1, y>=4: PASS_IN_RANGE
+Grader A dead candidates (must be KILLED):
+  [ok] pure log2, W=1: KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+0.170 bucket=A
+  [ok] ghost window log2+0.3v2(y+5)+0.2v2(y+9), W=3: KILLED_BY_GHOST_DRAIN_-5  witness bits=31 y=2147483638 dphi=+6.940 bucket=A
+  [ok] ghost window log2+-0.3v2(y+5)+0.1v2(y+9), W=3: KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+3.210 bucket=A
+  [ok] ghost window log2+1.0v2(y+5)+1.0v2(y+9), W=5: KILLED_BY_GHOST_DRAIN_-5  witness bits=31 y=2147483638 dphi=+19.680 bucket=A
+  [ok] ghost window log2+0.05v2(y+5)+-0.5v2(y+9), W=8: KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+0.159 bucket=A
+  [ok] cross-base log2+0.34S2+0.88S9, W=4: KILLED_BY_GHOST_DRAIN_-5  witness bits=31 y=1719926779 dphi=+12.351 bucket=A
+  [ok] cross-base log2+0.44S2+0.72S9, W=4: KILLED_BY_GHOST_DRAIN_-5  witness bits=31 y=1719926779 dphi=+9.079 bucket=A
+  [ok] cross-base log2+0.95S2-0.70S9, W=2: KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+13.281 bucket=A
+  [ok] cross-base log2-0.58S2+0.13S9, W=4: KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+4.709 bucket=A
+  [ok] tropical max of 3 random linear forms in (S2,v5,v9), W=2: KILLED_BY_GHOST_DRAIN_-5  witness bits=31 y=1358954491 dphi=+0.355 bucket=A
+  [ok] tropical max of 3 random linear forms in (S2,v5,v9), W=2: KILLED_BY_GHOST_DRAIN_-5  witness bits=32 y=2754990139 dphi=+4.159 bucket=A
+  [ok] tropical max of 3 random linear forms in (S2,v5,v9), W=2: KILLED_BY_GHOST_DRAIN_-5  witness bits=32 y=2754990139 dphi=+4.641 bucket=A
+  [ok] tropical max of 3 random linear forms in (S2,v5,v9), W=2: KILLED_BY_GHOST_DRAIN_-5  witness bits=32 y=2754990139 dphi=+3.361 bucket=A
+  [ok] concave log2+sqrt(S2), W=ceil(log2 log2 y): KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+0.155 bucket=A
+  [ok] concave log2+ln(1+S2), W=ceil(log2 log2 y): KILLED_BY_GHOST_DRAIN_-5  witness bits=30 y=1073741819 dphi=+0.584 bucket=A
+  [ok] log2+v2(y+5)^2/(S2+1), W=ceil(log2 log2 y): KILLED_BY_GHOST_DRAIN_-5  witness bits=31 y=2147483638 dphi=+13.767 bucket=A
+Per-family coverage (which witness families kill each dead class independently; x = kills, . = passes):
+    GHOST_DRAIN_-5 | GHOST_DRAIN_-9 | RECHARGE | DOUBLING | COLLAPSE_Lp | APPROX_-5/1 | APPROX_-9/1 | APPROX_-1/1 | APPROX_-17/1 | APPROX_76/5 | APPROX_251/13 | STATE_CYCLE_29 | SMIN_SEED | EXHAUSTIVE_RAN | candidate
+          x        |       x        |    .     |    x     |      x      |      x      |      x      |      x      |      x       |      .      |       x       |       x        |     x     |       x        | log2, W=1
+          .        |       .        |    x     |    x     |      .      |      .      |      .      |      .      |      x       |      .      |       .       |       x        |     .     |       x        | ghost window +0.3v5+0.2v9, W=3
+          x        |       x        |    x     |    .     |      .      |      x      |      x      |      x      |      x       |      x      |       .       |       x        |     x     |       x        | cross-base -0.58S2+0.13S9, W=4
+          x        |       x        |    .     |    .     |      .      |      x      |      x      |      .      |      .       |      .      |       .       |       x        |     x     |       x        | sqrt(S2), W=loglog
+          .        |       .        |    .     |    .     |      .      |      .      |      .      |      .      |      .       |      .      |       .       |       .        |     x     |       x        | log2, W=ceil(0.5 log2 y)
+          .        |       .        |    .     |    .     |      .      |      .      |      .      |      .      |      .       |      .      |       .       |       .        |     .     |       .        | log2, W=ceil(1.05 log2 y)
+Grader A survivor (must PASS on the finite suite):
+  [ok] log2, W=ceil(1.05 log2 y): PASS_IN_RANGE
+Grader B (#406):
+  [ok] exact filter (kill iff c*2^n not in C_b): PASS_SOUND_ON_CONTROLS
+  [ok] unsound filter "n > 2 => killed" (base-generic): KILLED_TRUE_MEMBER
+  [ok] unsound filter "n >= 10 => killed" (base-generic): KILLED_BY_BASE4_CONTROL
+  [ok] base-3-only filter "c*2^n with n>=9 killed": KILLED_PLANTED_SOLUTION
+  [ok] prime>=5 congruence sieve (16 primes) at weight 4: KILLED_BY_ANCHOR
+  [ok] prime>=5 congruence sieve (16 primes) at weight 6: KILLED_BY_ANCHOR
+  [ok] prime>=5 congruence sieve (16 primes) at weight 8: KILLED_BY_ANCHOR
+  [ok] sieve with an own place (mod 8 added): OWN_PLACE_PRESENT
+  [ok] 2^24 shadow: 2^24 = sum of 10 powers of 3 with exponent 10 repeated (a true relaxed identity)
+  [ok] anchors: 2^4 = 1+3+3+9, 2^6 = 1+9+27+27, real solution 2^8 = 1+3+9+243; weight-6 anchors with n <= 8: 11
+  [ok] greedy {2,3} cascade K=4, N=300: V_K=28, 58 super-increasing terms, binary tail 51 bits
+  [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+  [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+SELFTEST PASSED
+  [ok] S1  slivering, #406 base 3: exactly 2^k exponent classes mod 2*3^k, 2 of 3 lifts per node (k = 1..5)
+         -> 2, 4, 8, 16, 32 classes; every node keeps exactly 2 of 3
+  [ok] S2  slivering, base 5: exactly 2^k exponent classes mod 4*5^k, 2 of 5 lifts per node (k = 1..4)
+         -> 2, 4, 8, 16 classes; 2 of 5 per node
+  [ok] S3  slivering, B_{3,2}: residues mod 8^k running k long steps number exactly 2^k (k = 0..5)
+         -> 1, 2, 4, 8, 16, 32
+  [ok] S4  slivering, backward odd preimages: 2^k of 3^k exponent words keep every preimage off 3Z (k = 1..6, from 1, 5, 7)
+         -> 2 of 3 at every node, from three different roots
+  [ok] S5  slivering, B5: residues mod 4^k running k relay steps number exactly 2^k (k = 0..7)
+         -> 2 of 4 per node
+  [ok] D1  base-(8/9) digits: relay length = (leading {0,1} digits of Z = -(y0+5)/4) + 1, all y0 = 3 mod 4 below 2^16 + 2000 random 200-bit seeds
+         -> 18384 seeds, 0 mismatches
+  [ok] D2  ghosts: Z(-5) = 0 has all digits 0 (word L^inf), Z(-9) = 1 has all digits 1 (word l^inf)
+         -> 0^inf and 1^inf; their residues run pure single-letter words
+  [ok] D3  base-(2/3) digits of the critical 3/2 relay: Z = -(u-1)/2, d = Z mod 2 is always a legal digit, and d = 0 <=> u = 1 mod 4
+         -> full alphabet {0,1} of {0,1}: nothing is ever sliced away
+  [ok] D4  base-(4/5) digits of B5: Z = -(y+1)/2, relay length = (leading {0,1} digits) + 1 on odd y < 2^15
+         -> 16384 odd seeds, 0 mismatches
+  [ok] I1  #406: 2^n has base-3 digits in {0,1} only for n = 0, 2, 8 (n <= 3000)
+         -> [0, 2, 8]
+  [ok] I2  B_{3,2} weight tree: s_min(m) for m <= 23 from the exact tree T_<=18 equals Build 293/319
+         -> s_min(1..23) = 2 4 4 6 6 8 8 9 10 10 11 11 12 13 14 14 15 16 16 17 17 18 18
+  [ok] I3  B_{3,2} full convergence on a window: every y0 in [10, 2^17) drops below itself under the return map
+         -> max returns to drop = 13
+  [ok] I4  multi-bit #406: exactly 9 pairs 2^i + 2^j with base-3 digits {0,1} for j <= 400, largest 2^8 + 2^11
+         -> [(0, 1), (0, 3), (1, 3), (2, 3), (2, 5), (3, 5), (8, 9), (5, 10), (8, 11)]
+  [ok] I5  weight-2 identity 2^i + 2^j = 3^a + 3^b: census j <= 500 gives {10, 12, 36}; every arithmetic fact of the hand proof (Build 320)
+         -> a >= 3: 27 -> 19 -> 7;  a = 2: 7, 73 and 19, 757 -- all facts hold
+  [ok] I6  base 5: 2^n with base-5 digits {0,1} only n = 0 (n <= 3000); twin 2^i + 2^j = 5^a + 5^b only {6, 130} (j <= 400)
+         -> a >= 2 relay 41 -> 13 -> 61 facts hold
+  [ok] I7  3/2 half tube: the one-piece-per-cell engine equals a plain rational interval engine on cells 1..120 (half-open and closed); T_max on [1, 10^4) = 39 at k = 8101
+         -> engines agree; record 39 at 8101
+  [ok] C1  control C1 (commensurable base 4): 4^m = 2^(2m) has base-4 digits {0,1} for every m <= 400 -- an infinite family
+         -> no slivering possible: 2 is not a unit mod 4
+  [ok] C2  control C2 (critical 3/2 relay): every odd |u| <= 10^4 maps to an odd number; xi(u0)/4 stays in [0,1/3] u [2/3,1] mod 1 for 45 steps, u0 = 3..61
+         -> lambda*rho = 1, centred gap, and still one eternal survivor per odd integer
+  [ok] C3  control C3 (ghost completions): -5 + 8^K t runs >= K long steps for every t >= 1 (K <= 40, t <= 60) -- the polynomial runaway the ordered-ring barrier is built on; a pure L-run is exactly floor(v2(y+5)/3) <= bits/3 long
+         -> every finite depth is reachable by integers; infinite depth only by the ghosts
+  [ok] T1  impossibility 1 (ordered-ring / algebraic identity): the runaway -5 + 8^K t is affine in t for K steps; the evaluation f(q) = f(3) mod (q - 3) is a tautology for random {0,1} polynomials
+         -> both hold identically: nothing in them sees integers
+  [ok] T2  impossibility 2 (sublinear potentials): an arbitrary F of (S2, v2(y+5), v2(y+9)) at window log2(y)/160 is killed by the two-link state-collision cycle (Build 292)
+         -> KILLED_BY_GHOST_DRAIN_-5 (bucket A)
+  [ok] T3  impossibility 3 (single place / congruence sieves): a 16-prime sieve coprime to 6 is fooled by a repeated-exponent anchor at weights 4, 6, 8; the (193, 257) exact-valuation ping-pong kills the one-pair ghost
+         -> w=4: anchor n=2; w=6: anchor n=3; w=8: anchor n=3; ping-pong 193 -> 257 forces 256 | c against v2(c) = 7
+  [ok] T4  impossibility 4 (heights): super-increasing {2,3} cascades exist at every precision (Build 287), so {2,3} heights are superlinear in the number of terms
+         -> K=4: 58 terms, tail 51 bits; K=6: 73 terms, tail 237 bits
+  [ok] T5  impossibility 5 (density / spectral): the base-3 {0,1} set is equidistributed mod 8 (D = 14) and the L <-> l mirror y -> -14 - y conjugates the two letters exactly
+         -> class counts mod 8 = [2080, 2044, 2016, 2044, 2080, 2052, 2016, 2052]; mirror exact
+  [ok] T6  impossibility 6 (dense meters): 2^(3m+2) - 9 has 3 bit-runs and a single 0-bit for every m, yet relays >= m long steps
+         -> runs = 3, co-weight = 1, relay length >= m for m <= 79
+  [ok] T7  impossibility 7 (measure / width on critical tubes): the critical 3/2 tube keeps exactly 8 pieces on [4,8] for 120 steps while total width -> 0 like (2/3)^t
+         -> 8 pieces from t = 2 to 120; width 1.97e-21
+  [ok] P1  pillar 1 (ghost-proof weight): w_hand(h) for h <= 10 from the exact tree T_<=18 equals Build 319; the ghost residues weigh 3m - 1
+         -> w_hand(1..10) = 4 4 7 8 9 10 10 11 13 14
+  [ok] P2  pillar 2 (exact valuation ceilings): v2(3^n - 1) = 2 + v2(n) (n even), v3(2^n - 1) = 1 + v3(n) (n even), v2(9^n - 1) = 3 + v2(n), v5(2^n - 1) = 1 + v5(n) (4 | n)
+         -> the four lifting rules every relay proof in 302/313/320 runs on
+  [ok] P3  pillar 3 (keep the ghost phase): shifting the word sum by the ghost turns the positive problem into one where the ghost word contributes weight 0 -- residues r_W = (8^m - 5 + sum sigma_j A_mj) mod 8^m reproduce relay residues exactly (m <= 7)
+         -> subset-sum formula exact for all 2^m words, m <= 7; v2(A_mj) = 2 + 3j
+  [ok] P4  pillar 4 (linear horizon): the return-type walk (1/2: -1, 1/4: log2(3/4), 1/4: log2(9/8)) has threshold c* = 1/(-log2 rho) = 1.0314078199
+         -> c* = 1.0314078199, theta* = 3.900765
+VERIFY PASSED: 30 of 30 checks

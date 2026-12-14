@@ -1,0 +1,15 @@
+machine B5 KMAX 14 GMAX 16 nodes 28229135
+  K   M1   M2 M2-M1  M2/M1  witness for M2 (least residue X, binge depths, gap letters)
+  2    3    4     1  1.333  X=5 binges [3, 1] gap letters 2
+  3    4    7     3  1.750  X=517 binges [3, 4] gap letters 2
+  4   12   14     2  1.167  X=325 binges [12, 2] gap letters 1
+  5   14   16     2  1.143  X=4194629 binges [11, 5] gap letters 1
+  6   15   20     5  1.333  X=2101573 binges [6, 14] gap letters 3
+  7   19   25     6  1.316  X=137439052101 binges [10, 15] gap letters 1
+  8   25   30     5  1.200  X=2199046324549 binges [12, 18] gap letters 1
+  9   28   38    10  1.357  X=1152923703653171525 binges [12, 26] gap letters 1
+ 10   29   41    12  1.414  X=147583242363469824325 binges [14, 27] gap letters 1
+ 11   34   45    11  1.324  X=302379038146020763500869 binges [14, 31] gap letters 1
+ 12   37   49    12  1.324  X=24178663975534946963947845 binges [14, 35] gap letters 1
+ 13   42   55    13  1.310  X=39290090074226369717338437 binges [12, 43] gap letters 1
+ 14   48   57     9  1.188  X=324518592948516801009525737914693 binges [12, 45] gap letters 1

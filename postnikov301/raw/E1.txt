@@ -1,0 +1,29 @@
+# Build 301 E1: Route A, valuation shells of Tr((MM*)^2)
+
+## E1.1 shell identity and pair counts
+  (MM*)_{A,A'} = G_m(beta(A^-1 - A'^-1)); at j = v3(A - A'), G_m(3^j u) = 2^j G_(m-j)(u), so the shell carries 4^j |G_(m-j)(u)|^2.
+  ordered pair count at shell j = 2^(2m-2-j), j = 1..m-1: confirmed m = 2..8.
+  Brief's average: mean of |G_n(u)|^2 over units mod 3^n = 2*6^(n-1) / (2*3^(n-1)) = 2^(n-1), NOT (3/2)2^n.  So the random-unit
+  prediction per shell is 2^(2m-2-j) * 4^j * 2^(m-j-1) = 8^m / 8 exactly (matches Build 279's measured profile).
+
+## E1.2 measured shell profile S_j / 8^m at the worst beta (max Tr)
+  m = 3 (beta = 4): Tr/8^m = 0.7739; shells j=1..2: 0.149 0.125; diagonal 0.500
+  m = 4 (beta = 5): Tr/8^m = 0.8954; shells j=1..3: 0.157 0.113 0.125; diagonal 0.500
+  m = 5 (beta = 37): Tr/8^m = 1.0306; shells j=1..4: 0.148 0.135 0.122 0.125; diagonal 0.500
+  m = 6 (beta = 34): Tr/8^m = 1.1773; shells j=1..5: 0.134 0.137 0.141 0.140 0.125; diagonal 0.500
+  m = 7 (beta = 277): Tr/8^m = 1.3274; shells j=1..6: 0.139 0.135 0.147 0.141 0.140 0.125; diagonal 0.500
+  m = 8 (beta = 277): Tr/8^m = 1.4721; shells j=1..7: 0.142 0.140 0.146 0.139 0.141 0.140 0.125; diagonal 0.500
+  Each off-diagonal shell carries ~1/8 of 8^m: Tr ~ (1/2 + (m-1)/8) 8^m.  MEASURED Lambda = 8 (times a factor m).
+
+## E1.3 what an unstructured shell bound can prove (PROVED reduction + MEASURED rate)
+  For fixed A the map A' -> u (shell j) is injective into units mod 3^(m-j), and that is ALL a shell count knows.  The best such
+  bound replaces the shell by the 2^(n-1) LARGEST values of |G_n|^2 over units (n = m - j): Tr <= 8^m/2 + 2^(m-1) sum_j 4^j Top_(2^(n-1))(|G_n|^2).
+   n = 6: Top_(2^(n-1)) |G_n|^2 ^(1/n) = 4.4938   (random set: 4, all units: 6)
+   n = 8: Top_(2^(n-1)) |G_n|^2 ^(1/n) = 4.7995   (random set: 4, all units: 6)
+   n = 10: Top_(2^(n-1)) |G_n|^2 ^(1/n) = 4.9758   (random set: 4, all units: 6)
+   n = 12: Top_(2^(n-1)) |G_n|^2 ^(1/n) = 5.1065   (random set: 4, all units: 6)
+   n = 14: Top_(2^(n-1)) |G_n|^2 ^(1/n) = 5.1977   (random set: 4, all units: 6)
+  large-deviation limit of the top sum (min over q of 2^(1-1/q) Z(2q)^(1/q), n = 14): gamma = 5.8641
+  => an unstructured shell bound gives Lambda = 2 gamma ~ 11.73 > 9: Route A cannot beat 0.9306 without using WHICH units
+     the Cantor inverses hit.  And even Lambda = 8 only reaches 2^(-1/8) = 0.9170 per trit, because sigma >= 2^(m/2) (PROVED).
+  Verdict Route A: OBSTRUCTED as an unstructured count (Lambda_rearr >= 9 MEASURED, sigma-ceiling 0.9170 PROVED).

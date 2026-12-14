@@ -1,0 +1,31 @@
+# Build 302 R = 3 open leaves (30) against the Build 313 coset lens
+11111000000000000: DEAD  stage survivors {72: 0}
+11110000000000000: DEAD  stage survivors {72: 0}
+11100000001111111: DEAD  stage survivors {72: 0}
+11100000000000111: DEAD  stage survivors {72: 0}
+11100000000000011: DEAD  stage survivors {72: 0}
+11100000000000000: DEAD  stage survivors {72: 0}
+11111100000000000: DEAD  stage survivors {72: 0}
+11100100011111111: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100001111111: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000111111: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000011111: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000001111: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000000111: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000000011: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000000001: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11100100000000000: PROVED dead (one-pair n = 8 ghost, (193, 257) ping-pong)
+11111111111111111: all-ones prefix, covered by the all-ones fold (P0.2)
+11111111111111110: DEAD  stage survivors {72: 0}
+11111111111111100: DEAD  stage survivors {72: 0}
+11111111111111000: DEAD  stage survivors {72: 0}
+11111111111110000: DEAD  stage survivors {72: 0}
+11111111111100000: DEAD  stage survivors {72: 0}
+11111111111000000: DEAD  stage survivors {72: 0}
+11111111110000000: DEAD  stage survivors {72: 0}
+11111111100000000: DEAD  stage survivors {72: 0}
+11111111000000000: DEAD  stage survivors {72: 0}
+11111110000000000: DEAD  stage survivors {72: 0}
+11100111111111111: DEAD  stage survivors {72: 0}
+11100111111000000: DEAD  stage survivors {72: 0}
+11100111100000000: DEAD  stage survivors {72: 0}

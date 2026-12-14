@@ -1,0 +1,8 @@
+B5 [4,8]: python run_U extinct 27 (0.0s), C ['EXTINCT 27 peak 7 cpu 0.00s'], per-step counts identical True (28 steps)
+B5 [6,8]: python run_U extinct 27 (0.0s), C ['EXTINCT 27 peak 3 cpu 0.00s'], per-step counts identical True (28 steps)
+B5 [8,16]: python run_U extinct 80 (0.0s), C ['EXTINCT 80 peak 10 cpu 0.00s'], per-step counts identical True (81 steps)
+B5 [16,32]: python run_U extinct 79 (0.0s), C ['EXTINCT 79 peak 17 cpu 0.00s'], per-step counts identical True (80 steps)
+B5 [32,64]: python run_U extinct 112 (0.0s), C ['EXTINCT 112 peak 38 cpu 0.00s'], per-step counts identical True (113 steps)
+B5 [64,128]: python run_U extinct 5476 (121.4s), C ['EXTINCT 5476 peak 765 cpu 0.26s'], per-step counts identical True (5477 steps)
+
+[exited with code 0]

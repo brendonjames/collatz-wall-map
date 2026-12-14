@@ -1,0 +1,23 @@
+=== P0.1 exact integer engines vs Build 286 (Fraction engines A: 13 s / 541 s, B: 4 s / 149 s) ===
+  [6, 8]: Build 286 31 | engine U 31 (peak 3) 0.00s | engine X 31 (peak 3) 0.00s | OK
+  [8, 12]: Build 286 29 | engine U 29 (peak 4) 0.00s | engine X 29 (peak 4) 0.00s | OK
+  [12, 16]: Build 286 134 | engine U 134 (peak 8) 0.00s | engine X 134 (peak 8) 0.00s | OK
+  [16, 24]: Build 286 132 | engine U 132 (peak 12) 0.00s | engine X 132 (peak 12) 0.00s | OK
+  [24, 32]: Build 286 219 | engine U 219 (peak 14) 0.00s | engine X 219 (peak 14) 0.00s | OK
+  [32, 48]: Build 286 218 | engine U 218 (peak 19) 0.00s | engine X 218 (peak 19) 0.00s | OK
+  [48, 64]: Build 286 281 | engine U 281 (peak 52) 0.01s | engine X 281 (peak 52) 0.01s | OK
+  [64, 96]: Build 286 370 | engine U 370 (peak 84) 0.01s | engine X 370 (peak 84) 0.01s | OK
+  [96, 128]: Build 286 369 | engine U 369 (peak 74) 0.02s | engine X 369 (peak 74) 0.02s | OK
+  [128, 192]: Build 286 367 | engine U 367 (peak 117) 0.03s | engine X 367 (peak 117) 0.04s | OK
+  [192, 256]: Build 286 363 | engine U 363 (peak 86) 0.02s | engine X 363 (peak 86) 0.02s | OK
+  [256, 512]: Build 286 1773 | engine U 1773 (peak 286) 0.85s | engine X 1773 (peak 286) 0.19s | OK
+  [512, 1024] at t = 4000: engine U 680 pieces (peak 906) 44.9s | engine X 680 pieces (peak 906) 3.4s
+    piece sets identical endpoint by endpoint: True; Build 286 had 680 (peak 906)
+    speed-up on [512, 1024] to t = 4000: U 12x / 3.3x, X 158x / 43x vs Build 286 A / B
+
+=== P0.1b why engine X is cheap: endpoint ages ===
+  t = 1000: mean endpoint age 7.9, max 57, share with age <= 20: 0.920
+  t = 2000: mean endpoint age 9.4, max 40, share with age <= 20: 0.874
+  t = 4000: mean endpoint age 7.2, max 43, share with age <= 20: 0.930
+  (an edge is re-cut with chance ~1/9 per step, so ages are roughly geometric with mean ~9: the numbers carry
+   0.17 t + 3 age bits instead of the 3.17 t bits of the brief's engine)

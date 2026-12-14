@@ -1,0 +1,63 @@
+=== E1.1 the exact asymptotic amplification constant mu*_m ===
+Theorem (PROVED). Let mu*_m = limsup over S2(y0) -> infinity of S2(R^m y0)/S2(y0) on B_{3,2}. Then
+    mu*_m = max over 0 <= U <= 2m of S2(3^U).   On 3x+1 (T map): mu*_m(T) = max over 0 <= U <= m of S2(3^U).
+  Upper: 2^K y_m = 3^U y0 + S_W with y0 = sum of S2(y0) powers of 2, each 3^U 2^e has weight S2(3^U); subadditivity gives
+    S2(y_m) <= S2(3^U) S2(y0) + S2(S_W) <= S2(3^U) S2(y0) + 6.17 m  (Build 285: bitlength S_W <= 6.17 m - 1). Divide, let S2 -> oo.
+  Lower: every U in 0..2m is the U of some m-letter word over {H, S, L} (dU = 0, 1, 2). Take r_W running W and
+    y0 = r_W + sum_{j=1..k} 2^(M_j), M_1 > 3m + 3 + bitlen(r_W) + 1, gaps M_(j+1) - M_j > 2m log2 3 + 3m + 2. Each high bit is 0 mod 8
+    at every step (M_j - K_t >= 3), so the branch sequence is r_W's, and the map is affine with the same constants: y_m =
+    R^m(r_W) + sum 3^U 2^(M_j - K). The copies do not overlap each other or R^m(r_W), so S2(y_m) = S2(R^m r_W) + k S2(3^U).
+    Ratio -> S2(3^U) as k -> oo.  QED
+  NOTE: the brief's spacing "> 4m" is a little short for U = 2m (bitlength 9^m = 3.17m + 1 plus 3m shift room); the
+  construction below uses the safe gap.
+
+  max_{U <= u} S2(3^U), u = 0..40: [1, 2, 2, 4, 4, 6, 6, 6, 6, 8, 9, 13, 13, 13, 14, 15, 15, 15, 15, 17, 17, 20, 20, 22, 22, 22, 24, 30, 30, 30, 30, 30, 30, 34, 34, 34, 34, 34, 36, 36, 36]
+  m : mu*_m (B32) [argmax U] | mu*_m (3x+1)
+    1:   2 [U =  1, 3^U = 11] |   2
+    2:   4 [U =  3, 3^U = 11011] |   2
+    3:   6 [U =  5, 3^U = 11110011] |   4
+    4:   6 [U =  5, 3^U = 11110011] |   4
+    5:   9 [U = 10, 3^U = 1110011010101001] |   6
+    6:  13 [U = 11, 3^U = ...] |   6
+    7:  14 [U = 14, 3^U = ...] |   6
+    8:  15 [U = 15, 3^U = ...] |   6
+    9:  15 [U = 15, 3^U = ...] |   8
+   10:  17 [U = 19, 3^U = ...] |   9
+   11:  20 [U = 21, 3^U = ...] |  13
+   12:  22 [U = 23, 3^U = ...] |  13
+   16:  30 [U = 27, 3^U = ...] |  15
+   20:  36 [U = 38, 3^U = ...] |  17
+   24:  45 [U = 46, 3^U = ...] |  22
+   28:  46 [U = 51, 3^U = ...] |  30
+   32:  57 [U = 63, 3^U = ...] |  30
+   36:  68 [U = 71, 3^U = ...] |  34
+   40:  72 [U = 78, 3^U = ...] |  36
+  mu*_m / m at m = 40: 9/5 = 1.800; at m = 80 (U <= 160): 1.812; 1.585 m heuristic (S2(3^U) ~ U log2(3)/2 +
+    fluctuation, the max over U adds a sqrt-type excess).  The 3.17 m of Build 285 is exactly 2x too big, as the brief says.
+
+=== E1.2 explicit attaining seeds (exact) ===
+  m =  1 word S            U =  1: S2(y0) = 61, S2(y_m) = 121 = S2(R^m r_W) + k S2(3^U) = 121: True; ratio 1.984 -> 2
+  m =  2 word LS           U =  3: S2(y0) = 63, S2(y_m) = 242 = S2(R^m r_W) + k S2(3^U) = 242: True; ratio 3.841 -> 4
+  m =  3 word LLS          U =  5: S2(y0) = 66, S2(y_m) = 365 = S2(R^m r_W) + k S2(3^U) = 365: True; ratio 5.530 -> 6
+  m =  4 word LLSH         U =  5: S2(y0) = 66, S2(y_m) = 365 = S2(R^m r_W) + k S2(3^U) = 365: True; ratio 5.530 -> 6
+  m =  5 word LLLLL        U = 10: S2(y0) = 74, S2(y_m) = 548 = S2(R^m r_W) + k S2(3^U) = 548: True; ratio 7.405 -> 9
+  m =  6 word LLLLLS       U = 11: S2(y0) = 75, S2(y_m) = 791 = S2(R^m r_W) + k S2(3^U) = 791: True; ratio 10.547 -> 13
+  m =  7 word LLLLLLL      U = 14: S2(y0) = 80, S2(y_m) = 853 = S2(R^m r_W) + k S2(3^U) = 853: True; ratio 10.662 -> 14
+  m =  8 word LLLLLLLS     U = 15: S2(y0) = 81, S2(y_m) = 913 = S2(R^m r_W) + k S2(3^U) = 913: True; ratio 11.272 -> 15
+  m =  9 word LLLLLLLSH    U = 15: S2(y0) = 81, S2(y_m) = 913 = S2(R^m r_W) + k S2(3^U) = 913: True; ratio 11.272 -> 15
+  m = 10 word LLLLLLLLLS   U = 19: S2(y0) = 87, S2(y_m) = 1035 = S2(R^m r_W) + k S2(3^U) = 1035: True; ratio 11.897 -> 17
+  m = 11 word LLLLLLLLLLS  U = 21: S2(y0) = 90, S2(y_m) = 1219 = S2(R^m r_W) + k S2(3^U) = 1219: True; ratio 13.544 -> 20
+  m = 12 word LLLLLLLLLLLS U = 23: S2(y0) = 93, S2(y_m) = 1340 = S2(R^m r_W) + k S2(3^U) = 1340: True; ratio 14.409 -> 22
+
+=== E1.3 two consecutive doublings? (the brief's question) ===
+  mu*_2 = max(S2(1), S2(3), S2(9), S2(27), S2(81)) = S2(27) = 4, via the word L S (U = 3), not L L (U = 4: S2(81) = 3).
+  So the asymptotic two-step ratio 4 IS reached (spaced bits, word LS) and is never exceeded asymptotically.
+  mu*_3 = S2(3^5) = S2(243) = 6 (< 8): a third doubling is impossible asymptotically. In general mu*_m ~ 1.6 m << 2^m.
+  Why the doubling gadget doubles only once: its weight lives in a density-1/2 block 0101..; the next multiplication by 3^U
+  acts on a dense block, where carries cancel (P0.2 lemma: (2^M - 1)A has weight exactly M), so density cannot exceed 1.
+  The spaced-bit family wins by NEVER letting the copies touch: no carries, pure multiplication of weight by S2(3^U).
+
+=== E1.4 5x+1 control ===
+  5x+1 (T5): same proof gives mu*_m(T5) = max_{U <= m} S2(5^U): [2, 3, 6, 6, 6, 7, 8, 12, 13, 13, 15, 15, 15, 17, 20, 20, 20, 24, 24, 26]
+  5x+1 check m = 6, U = 6: S2(y_m) = 285, predicted 285: True
+  -> the weight-amplification constant does not see fate (5x+1 diverges, 3x+1 does not): Bucket A tool, not a descent proof.

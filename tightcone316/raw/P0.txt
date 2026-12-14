@@ -1,0 +1,57 @@
+P0.1 exact worst-case ratios at y >= Y0 = 2^32 (each ratio (p y + c)/(2^k y) decreases in y, so y = Y0 is the max)
+  H  ratio 1/2  slope -1.0  scale 2^44: floor -17592186044416 ceil -17592186044415 (fractional part 0.0, so no rounding tie)
+  H  ratio 1/2  slope -1.0  scale 2^48: floor -281474976710656 ceil -281474976710655 (fractional part 0.0, so no rounding tie)
+      excess over pure slope: 0.0
+  S  ratio 12884901889/17179869184  slope -0.4150374991668759  scale 2^44: floor -7301416900753 ceil -7301416900752 (fractional part 0.16774, so no rounding tie)
+  S  ratio 12884901889/17179869184  slope -0.4150374991668759  scale 2^48: floor -116822670412046 ceil -116822670412045 (fractional part 0.683845, so no rounding tie)
+      excess over pure slope: 1.11968e-10
+  L  ratio 38654705669/34359738368  slope 0.1699250016289255  scale 2^44: floor 2989352242253 ceil 2989352242254 (fractional part 0.748937, so no rounding tie)
+  L  ratio 38654705669/34359738368  slope 0.1699250016289255  scale 2^48: floor 47829635876059 ceil 47829635876060 (fractional part 0.983, so no rounding tie)
+      excess over pure slope: 1.86613e-10
+  L' ratio 38654705673/34359738368  slope 0.169925001778216  scale 2^44: floor 2989352244880 ceil 2989352244881 (fractional part 0.0951092, so no rounding tie)
+  L' ratio 38654705673/34359738368  slope 0.169925001778216  scale 2^48: floor 47829635918081 ceil 47829635918082 (fractional part 0.521748, so no rounding tie)
+      excess over pure slope: 3.35904e-10
+  max per-step excess delta = 3.3590361e-10
+P0.2 one-sided gap  g(K) = K - floor(K / log2 3) log2 3  (how close 3^U can come to 2^K from below)
+  record K=     1 U=     0  g=1.0  1-3^U/2^K=0.5  K*delta=3.359e-10  margin x2.977e+9
+  record K=     2 U=     1  g=0.4150375  1-3^U/2^K=0.25  K*delta=6.718e-10  margin x6.178e+8
+  record K=     5 U=     3  g=0.2451125  1-3^U/2^K=0.15625  K*delta=1.68e-9  margin x1.459e+8
+  record K=     8 U=     5  g=0.075187496  1-3^U/2^K=0.05078125  K*delta=2.687e-9  margin x2.798e+7
+  record K=    27 U=    17  g=0.055637488  1-3^U/2^K=0.037830807  K*delta=9.069e-9  margin x6.135e+6
+  record K=    46 U=    29  g=0.036087479  1-3^U/2^K=0.024703678  K*delta=1.545e-8  margin x2.336e+6
+  record K=    65 U=    41  g=0.01653747  1-3^U/2^K=0.011397452  K*delta=2.183e-8  margin x7.574e+5
+  record K=   149 U=    94  g=0.013524932  1-3^U/2^K=0.0093309625  K*delta=5.005e-8  margin x2.702e+5
+  record K=   233 U=   147  g=0.010512394  1-3^U/2^K=0.0072601531  K*delta=7.827e-8  margin x1.343e+5
+  record K=   317 U=   200  g=0.0074998558  1-3^U/2^K=0.005185015  K*delta=1.065e-7  margin x7.043e+4
+  record K=   401 U=   253  g=0.0044873175  1-3^U/2^K=0.0031055393  K*delta=1.347e-7  margin x3.331e+4
+  record K=   485 U=   306  g=0.0014747793  1-3^U/2^K=0.0010217168  K*delta=1.629e-7  margin x9053.0
+  record K=  1539 U=   971  g=0.0014117998  1-3^U/2^K=0.00097810636  K*delta=5.17e-7  margin x2731.0
+  record K=  2593 U=  1636  g=0.0013488202  1-3^U/2^K=0.000934494  K*delta=8.71e-7  margin x1549.0
+  record K=  3647 U=  2301  g=0.0012858406  1-3^U/2^K=0.00089087973  K*delta=1.225e-6  margin x1050.0
+  record K=  4701 U=  2966  g=0.0012228611  1-3^U/2^K=0.00084726356  K*delta=1.579e-6  margin x774.4
+  record K=  5755 U=  3631  g=0.0011598815  1-3^U/2^K=0.00080364548  K*delta=1.933e-6  margin x600.0
+  record K=  6809 U=  4296  g=0.0010969019  1-3^U/2^K=0.0007600255  K*delta=2.287e-6  margin x479.6
+  record K=  7863 U=  4961  g=0.0010339223  1-3^U/2^K=0.00071640362  K*delta=2.641e-6  margin x391.5
+  record K=  8917 U=  5626  g=0.00097094278  1-3^U/2^K=0.00067277983  K*delta=2.995e-6  margin x324.2
+  record K=  9971 U=  6291  g=0.00090796321  1-3^U/2^K=0.00062915414  K*delta=3.349e-6  margin x271.1
+  record K= 11025 U=  6956  g=0.00084498364  1-3^U/2^K=0.00058552654  K*delta=3.703e-6  margin x228.2
+  record K= 12079 U=  7621  g=0.00078200407  1-3^U/2^K=0.00054189704  K*delta=4.057e-6  margin x192.7
+  record K= 13133 U=  8286  g=0.0007190245  1-3^U/2^K=0.00049826563  K*delta=4.411e-6  margin x163.0
+  record K= 14187 U=  8951  g=0.00065604493  1-3^U/2^K=0.00045463232  K*delta=4.765e-6  margin x137.7
+  record K= 15241 U=  9616  g=0.00059306536  1-3^U/2^K=0.0004109971  K*delta=5.12e-6  margin x115.8
+  record K= 16295 U= 10281  g=0.00053008579  1-3^U/2^K=0.00036735998  K*delta=5.474e-6  margin x96.84
+  record K= 17349 U= 10946  g=0.00046710622  1-3^U/2^K=0.00032372095  K*delta=5.828e-6  margin x80.15
+  record K= 18403 U= 11611  g=0.00040412666  1-3^U/2^K=0.00028008002  K*delta=6.182e-6  margin x65.38
+  record K= 19457 U= 12276  g=0.00034114709  1-3^U/2^K=0.00023643719  K*delta=6.536e-6  margin x52.2
+  record K= 20511 U= 12941  g=0.00027816752  1-3^U/2^K=0.00019279244  K*delta=6.89e-6  margin x40.37
+  record K= 21565 U= 13606  g=0.00021518795  1-3^U/2^K=0.0001491458  K*delta=7.244e-6  margin x29.71
+  record K= 22619 U= 14271  g=0.00015220838  1-3^U/2^K=0.00010549724  K*delta=7.598e-6  margin x20.03
+  record K= 23673 U= 14936  g=8.9228811e-5  1-3^U/2^K=6.1846786e-5  K*delta=7.952e-6  margin x11.22
+  record K= 24727 U= 15601  g=2.6249242e-5  1-3^U/2^K=1.8194423e-5  K*delta=8.306e-6  margin x3.16
+  first K <= 30000 with g(K) <= K*delta: None
+  => for every node with at most 30000 consumed bits the 2^32 cone and the pure cone 3^U >= 2^K agree (every prefix).
+
+P0.2 extension (float walk with exact recheck of records, delta = L' excess):
+record 24727 15601 2.6249242e-5 K*delta 8.30589e-6 margin 3.1603
+record 75235 47468 1.5768158e-5 K*delta 2.52717e-5 margin 0.62395
+FIRST FAIL 75235 47468

@@ -1,0 +1,4 @@
+primes with 3-depth <= 4 (35): alive=True {72: 332, 144: 572, 432: 1724} sample [[0, 0, 5, 6], [144, 144, 5, 6], [288, 288, 5, 6]]
+primes with 3-depth <= 5 (38): alive=False {72: 332, 144: 572, 432: 0} sample []
+primes with 3-depth <= 6 (39): alive=False {72: 0} sample []
+primes with 3-depth <= 12 (40): alive=False {72: 0} sample []

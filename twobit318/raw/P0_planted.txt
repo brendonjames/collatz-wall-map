@@ -1,0 +1,7 @@
+# planted-solution survival controls (plant.py, seed 318): C = 2^j - sum_E 3^a, run Lens(C, w, 6).run(2, max(E)+2, 900)
+planted w 3 j 61 E [3, 25, 29] -> found True  cert 42 open 3 (unrefined leaves at the depth cap, next to the plant) 0.0 s
+planted w 4 j 97 E [10, 26, 39, 48] -> found True  cert 101 open 7 0.4 s
+planted w 5 j 150 E [38, 53, 82, 84, 90] -> found True  cert 333 open 31 21.7 s
+planted w 6 j 200 E [24, 45, 48, 81, 92, 94] -> found True  cert 651 open 63 110.9 s
+planted w 7 j 333 E [1, 23, 42, 104, 173, 181, 190] -> found True  cert 1346 open 63 365.2 s
+# true solutions recovered by the real runs: i = 8 -> j = 9 (768, E = [1,2,3,6]) and j = 11 (2304, E = [2,3,4,7]); i = 5 -> j = 10 (1056, E = [1,4,5,6])

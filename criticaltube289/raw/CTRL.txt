@@ -1,0 +1,25 @@
+=== CTRL.1 B_5: does every odd residue expand, and is there really no gap? ===
+  checked y < 200: odd y -> (5y+1)/4 (y = 3 mod 4) or (5y+3)/4 (y = 1 mod 4). Every odd y expands by 5/4: the brief is right.
+  But a RELAY needs the next value odd too, and that is a 2-adic condition (2 of the 4 odd residues mod 8).
+  Tail sum: y_t = a_t + d_t with a_t = (5/4)^t xi, d_t = -sum_r (4/5)^r c_{t+r}/5, c in {1, 3}, so d in [-3, -1];
+  y = 1 mod 4 (c = 3): a mod 4 in [12/5, 4];  y = 3 mod 4 (c = 1): a mod 4 in [0, 8/5].  Forbidden: {a/4} in (2/5, 3/5).
+  So B_5 HAS a gap, of width 1/5, and lam * rho = (5/4)(4/5) = 1: critical, exactly like B_{3,2}.
+  exact check on random finite B_5 relays (Fractions): 9000 (t, relay) pairs, 0 violations, closest |{a/4} - 1/2| = 0.107 (forbidden half-width 0.100)
+
+=== CTRL.2 generic tubes: frac(lam^t xi / M) not in (a/D, b/D), engine U, block [64, 128] ===
+  B_{3,2} (9/8, cut 1/9) critical: extinct at 370, peak 154, left 0 (0.0s); pieces t=0:9, t=5:37, t=10:39, t=20:63, t=40:68, t=60:88, t=80:104, t=100:132, t=120:114
+  B_5 (5/4, cut 1/5) critical: extinct at None, peak 765, left 386 (26.6s); pieces t=0:17, t=5:54, t=10:67, t=20:65, t=40:84, t=60:80, t=80:74, t=100:75, t=120:86
+  brief supercritical (5/4, cut 1/15) lam rho = 7/6: extinct at None, peak 2792024, left 2792024 (20.1s); pieces t=0:65, t=5:588, t=10:1564, t=20:7386, t=40:143859, t=60:2792024
+  supercritical (9/8, cut 1/18) lam rho = 17/16: extinct at None, peak 79051, left 79051 (1.5s); pieces t=0:9, t=5:58, t=10:103, t=20:228, t=40:832, t=60:2699, t=80:8000, t=100:25547, t=120:79051
+  subcritical (9/8, cut 2/9) lam rho = 7/8: extinct at 53, peak 22, left 0 (0.0s); pieces t=0:9, t=5:20, t=10:14, t=20:12, t=40:3
+  subcritical (5/4, cut 2/5) lam rho = 3/4: extinct at 24, peak 21, left 0 (0.0s); pieces t=0:17, t=5:14, t=10:7, t=20:3
+  supercritical: pieces grow like (lam rho)^t and never die; subcritical: dead within a few dozen steps;
+  critical: slow random walk to extinction.
+
+=== CTRL.3 3x+1, ghosts, halving, base 4/5, 76/5, 251/13 ===
+  3x+1 (u = x + 1, u -> 3u/2): d = 0, so the tube is a single point per residue (rho = 0): killed by the 2-adic pin.
+  -5, -9: u = 2, -2 are the fixed points of round(9u/8), xi = 0: outside every block [A, B] with A > 0.
+  -1, -17: leave the relay (-1 -> 0 by L'; -17 -> -18), so they never enter the tube.
+  plain halving: no long steps, no tube. Base 4 / base 5: no relay structure; n/a.
+  76/5, 251/13: 3x+1 rational cycles. Closed orbits have no expanding infinite relay, so xi is not defined for
+  them and the tube says nothing (correctly: the tube is about runaways, not about loops).

@@ -1,0 +1,50 @@
+lifting primes (p, ord2, ord3): [(5, 4, 4), (7, 3, 6), (13, 12, 3), (17, 8, 16), (19, 18, 18), (37, 36, 18), (73, 9, 12), (97, 48, 48), (109, 36, 27), (163, 162, 162), (193, 96, 16), (257, 16, 256), (433, 72, 27), (487, 243, 486), (577, 144, 48), (1153, 288, 576), (1297, 648, 162), (2593, 81, 648), (3889, 648, 81), (10369, 1296, 5184), (65537, 32, 65536)]
+47 survivors to lift
+m0_a0        E=[1, 2, 5]  i=7     free=[]                 levels: e5:1 e6:1 e7:0 -> DEAD at e=7
+m1_a1        E=[1, 2]     i=8     free=[5]                levels: e5:1 e6:1 e7:1 e8:0 -> DEAD at e=8
+m9_a3        E=[]         i=6     free=[5, 3894, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=6     free=[6, 3893, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=6     free=[5, 3893, 6]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=6     free=[5, 6, 3893]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=6     free=[3893, 3894, 3893] levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=6     free=[5, 5, 3894]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=6     free=[3893, 3893, 3894] levels: e5:1 e6:0 -> DEAD at e=6
+m3_a2        E=[1, 2]     i=8     free=[5]                levels: e5:1 e6:1 e7:1 e8:0 -> DEAD at e=8
+m9_a3        E=[]         i=2598  free=[5, 6486, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=2598  free=[2598, 3893, 5]    levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=2598  free=[5, 3893, 2598]    levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=2598  free=[5, 2598, 3893]    levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=2598  free=[3893, 6486, 3893] levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=2598  free=[5, 5, 6486]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=2598  free=[3893, 3893, 6486] levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[5, 1302, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[3893, 5190, 5]    levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[5, 5, 1302]       levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[3893, 3893, 1302] levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[5, 5190, 3893]    levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[1302, 3893, 3893] levels: e5:1 e6:0 -> DEAD at e=6
+m9_a3        E=[]         i=5190  free=[5, 3893, 5190]    levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[5, 3894, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[6, 3893, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[5, 3893, 6]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[5, 6, 3893]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[3893, 3894, 3893] levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[5, 5, 3894]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=15    free=[3893, 3893, 3894] levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[5, 6486, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[2598, 3893, 5]    levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[5, 3893, 2598]    levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[5, 2598, 3893]    levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[3893, 6486, 3893] levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[5, 5, 6486]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=2607  free=[3893, 3893, 6486] levels: e5:1 e6:0 -> DEAD at e=6
+m7773_a2     E=[1, 2]     i=11    free=[5]                levels: e5:1 e6:1 e7:1 e8:0 -> DEAD at e=8
+m7767_a3     E=[]         i=5199  free=[5, 1302, 5]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=5199  free=[3893, 5190, 5]    levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=5199  free=[5, 5, 1302]       levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=5199  free=[3893, 3893, 1302] levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=5199  free=[5, 5190, 3893]    levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=5199  free=[1302, 3893, 3893] levels: e5:1 e6:0 -> DEAD at e=6
+m7767_a3     E=[]         i=5199  free=[5, 3893, 5190]    levels: e5:1 e6:0 -> DEAD at e=6
+m7775_a1     E=[1, 2]     i=9     free=[5]                levels: e5:1 e6:1 e7:1 e8:0 -> DEAD at e=8
+SUMMARY: 47 survivors lifted to e <= 16, 0 still alive

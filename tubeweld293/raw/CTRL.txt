@@ -1,0 +1,13 @@
+# Build 293 CTRL
+  3x+1: a run of m odd steps forces y = -1 mod 2^(m+1): one word, r = 2^(m+1) - 1, s_min = m + 1 -> infinity.
+        The equivalence then PROVES no positive integer has infinitely many consecutive odd steps (known, trivially).
+        The ghost -1 is the infinite-weight limit. One letter means no branching, so the tree is a single path.
+  B3: same: one forced letter per step, weight grows 1 per step; s_min -> infinity PROVED by hand.
+  halving wire: no long steps at all. n/a.
+  B5 (5x+1 relay control): least weight among odd y < 2^21 running m relay steps, m = 1..: 1:2 2:2 3:3 4:4 5:4 6:4 7:4 8:4 9:4 10:4 11:4 12:5 13:5 14:7 15:7 16:8 17:8 18:8 19:8
+  (each B5 relay step fixes 2 bits; children differ in the 2-bit: E[sum x^dw] = (1+x)^2/2, x* = sqrt2 - 1,
+   min speed solves sup -ln((1+e^-t)^2/2)/t; same critical branching shape as B32.)
+   B5 model speed 0.2201 per step (B32: 0.5222).
+  -5, -9: the infinite-weight ghosts of the two pure words; -17: leaves the relay. 76/5, 251/13: periodic 2-adic,
+  infinite weight; they are infinite paths of the tree with unbounded weight, exactly what the equivalence allows.
+  base 4 / base 5: no #406 content. n/a.

@@ -1,0 +1,6 @@
+3x+1  W= 1 K3L: DEAD after 0 rounds (22968 rows); certificate 182 seeds, verified True  [6s]
+3x+1  W= 2 K3L: DEAD after 0 rounds (23418 rows); certificate 182 seeds, verified True  [4s]
+3x+1  W= 3 K3L: DEAD after 0 rounds (23868 rows); certificate 182 seeds, verified True  [4s]
+3x+1  W= 4 K3L: DEAD after 0 rounds (24318 rows); certificate 182 seeds, verified True  [4s]
+3x+1  W= 5 K3L: DEAD after 0 rounds (24768 rows); certificate 181 seeds, verified True  [4s]
+3x+1  W= 6 K3L: DEAD after 0 rounds (25218 rows); certificate 182 seeds, verified True  [5s]

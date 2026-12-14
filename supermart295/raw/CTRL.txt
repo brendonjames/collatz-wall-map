@@ -1,0 +1,23 @@
+=== CTRL lethal controls for the Build 295 mechanisms ===
+  [phi-neutrality] mean phi on the conditional lattice for other critical single-branch tubes p/(p-1):
+    lambda = 3/2, gap (1/3, 2/3): h_1 = 1/2 vs 1/p; E[phi|S_d] = ['0', '0', '0', '0', '0', '0', '0', '0']
+    lambda = 5/4, gap (2/5, 3/5): h_1 = 1/4 vs 1/p; E[phi|S_d] = ['0', '0', '0', '0', '0', '0', '0', '0']
+    lambda = 9/8, gap (4/9, 5/9): h_1 = 1/8 vs 1/p; E[phi|S_d] = ['0', '0', '0', '0', '0', '0', '0', '0']
+    lambda = 17/16, gap (8/17, 9/17): h_1 = 1/16 vs 1/p; E[phi|S_d] = ['0', '0', '0', '0', '0', '0']
+    (p = 3, q = 2: the B_3-type relay; p = 17, q = 16: a deeper critical relay. All neutral.)
+  [off-centre gap] same lattice, gap (3/9, 4/9) (not centred): E[phi | S_d] for e = 3 and e = 4:
+    e = 3: ['7/576', '11/896', '22741/1843200', '648031/52494336', '36903637/2989228032', '29164093/2362310656']
+    e = 4: ['7/576', '11/896', '22741/1843200', '648031/52494336', '36903637/2989228032', '29164093/2362310656']
+    -> with no reflection symmetry the conditional lattice is NOT width-neutral; neutrality is a symmetry fact, not luck.
+  [negative cycles / ghosts] B_{3,2} ghosts -5, -9 (u = +-2) and B_5 ghosts -1, -3 (u = -+1) have xi = 0: a_t = 0 forever,
+    frac 0 is never in the gap, so xi = 0 survives every step. Every argument here is symmetric under xi -> -xi, so it cannot
+    tell positive blocks from the negative side where the ghost cycles live: lattice hazards alone can never prove extinction.
+    B_{3,2}: -5: [-5, -5, -5, -5, -5, -5] | -9: [-9, -9, -9, -9, -9, -9] | -17: [-17, -18, -9, -9, -9, -9]
+    B_5: -1: [-1, -1, -1, -1, -1, -1] | -3: [-3, -3, -3, -3, -3, -3]
+    B_{5,2}: -1: [-1, -1, -1, -1, -1, -1] | -3: [-3, -8, -4, -2, -1, -1] | -5: [-5, -6, -3, -8, -4, -2]
+  [5x+1] odd y -> (5y+1)/2, image odd iff y = 1 mod 4 -> u = y + 1/3 maps u -> 5u/2 exactly: one class, eps = 0, Delta = 0,
+    lambda * rho = 0. The pure-odd relay tube is empty; 5x+1 diverges by positive drift (1/2)log2(5/2) - 1/2 = +0.1610 bits/step, not by a tube. B_{5,2} sits at -0.0086: the same kind of machine, just under the line.
+  [halving] slope 1/2 < 1: no relay, no tube. [B_3] relay slope 3/4 < 1 (p < q): contracting, no tube.
+  [rational ghosts 76/5, 251/13 for 3x+1] they are 3x+1 cycles in Q with odd denominators; on the tube side they have bounded
+    orbits, so xi = lim (8/9)^t u_t = 0: they sit at the permanent survivor xi = 0, outside every block [A, 2A]. Not a threat, not a test.
+  [base 4 / base 5] B_5 is the q = 4 analogue: its tube is run with the same engine (P0.1d); the lattice is mod 4^d.

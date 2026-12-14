@@ -1,0 +1,73 @@
+# E1.1a the borrow chain on uniform random digits (exact)
+  b=3: stationary P(borrow ON) = 0.500000000000 (-> 1/2);  P(OFF->ON) = 0.555556, P(ON->OFF) = 0.555556  (independent-pair guess: 1/3)
+    exact E[B_b] over uniform D-digit strings: D=5: E[B]-D/2 = 0.248971; D=10: E[B]-D/2 = 0.249996; D=20: E[B]-D/2 = 0.250000; D=40: E[B]-D/2 = 0.250000
+  b=9: stationary P(borrow ON) = 0.500000000000 (-> 1/2);  P(OFF->ON) = 0.629630, P(ON->OFF) = 0.629630  (independent-pair guess: 4/9)
+    exact E[B_b] over uniform D-digit strings: D=5: E[B]-D/2 = 0.437493; D=10: E[B]-D/2 = 0.437500; D=20: E[B]-D/2 = 0.437500; D=40: E[B]-D/2 = 0.437500
+  So: neighbouring pairs share a digit, the borrow alone is NOT a 2-state Markov chain (P(OFF->ON) is not (b-1)/2b),
+  but the flip d -> (b-1)-d swaps up-entered and down-entered plateaus, so P(ON) = 1/2 exactly in the bulk.
+  Hence E[(b-1)B_b(v)] = (b-1)D/2 + O(1) = E[S_b(v)] + O(1).
+# E1.1b exact step law along a 3x+1 orbit: S3(x_{t+1}) - S3(x_t) = [x_t odd] + Delta(x_{t+1}), Delta(v) = S3(v) - 2B3(v)
+  x0 = 2^20-1:
+    t=0: S3=13 B3=8 S2=20 S3/log3x=1.030 Delta=-3
+    t=10: S3=27 B3=14 S2=18 S3/log3x=1.655 Delta=-1
+    t=19: S3=39 B3=19 S2=17 S3/log3x=1.987 Delta=1
+    t=20: S3=40 B3=20 S2=16 S3/log3x=2.000 Delta=0
+    t=21: S3=20 B3=20 S2=16 S3/log3x=1.033 Delta=-20
+    t=25: S3=18 B3=8 S2=17 S3/log3x=1.009 Delta=2
+    t=40: S3=15 B3=8 S2=15 S3/log3x=1.043 Delta=-1
+    t=60: S3=15 B3=8 S2=10 S3/log3x=1.394 Delta=-1
+  x0 = 2^40-1:
+    t=0: S3=27 B3=13 S2=40 S3/log3x=1.070 Delta=1
+    t=20: S3=53 B3=28 S2=36 S3/log3x=1.625 Delta=-3
+    t=39: S3=79 B3=39 S2=32 S3/log3x=1.993 Delta=1
+    t=40: S3=80 B3=40 S2=27 S3/log3x=2.000 Delta=0
+    t=41: S3=40 B3=40 S2=27 S3/log3x=1.016 Delta=-40
+    t=45: S3=35 B3=15 S2=27 S3/log3x=0.950 Delta=5
+    t=80: S3=39 B3=22 S2=24 S3/log3x=1.190 Delta=-5
+    t=120: S3=26 B3=13 S2=23 S3/log3x=1.019 Delta=0
+  x0 = 2^80-1:
+    t=0: S3=59 B3=28 S2=80 S3/log3x=1.169 Delta=3
+    t=40: S3=107 B3=53 S2=67 S3/log3x=1.640 Delta=1
+    t=79: S3=159 B3=79 S2=70 S3/log3x=1.997 Delta=1
+    t=80: S3=160 B3=80 S2=66 S3/log3x=2.000 Delta=0
+    t=81: S3=80 B3=80 S2=66 S3/log3x=1.008 Delta=-80
+    t=85: S3=70 B3=30 S2=66 S3/log3x=0.911 Delta=10
+    t=160: S3=70 B3=33 S2=45 S3/log3x=1.052 Delta=4
+    t=240: S3=50 B3=23 S2=38 S3/log3x=0.979 Delta=4
+  3^40-1 = 22...2 (base 3): S3 = 80 = 2*40, B3 = 40 (one up-entered plateau of length 40)
+# E1.1c Build 281 champion B_{3,2} binge, y0 = 3,566,845,947
+    0 L  y=    3566845947 S9= 43 B9=  6 S2= 22 log2y= 31.73
+    1 L  y=    4012701691 S9= 35 B9=  6 S2= 24 log2y= 31.90
+    2 L  y=    4514289403 S9= 59 B9=  5 S2= 17 log2y= 32.07
+    3 L  y=    5078575579 S9= 43 B9=  8 S2= 20 log2y= 32.24
+    4 L' y=    5713397527 S9= 63 B9=  6 S2= 16 log2y= 32.41
+    5 L  y=    6427572219 S9= 43 B9=  8 S2= 25 log2y= 32.58
+    6 L  y=    7231018747 S9= 51 B9=  6 S2= 18 log2y= 32.75
+    7 L  y=    8134896091 S9= 51 B9=  7 S2= 18 log2y= 32.92
+    8 L' y=    9151758103 S9= 55 B9=  7 S2= 19 log2y= 33.09
+    9 L  y=   10295727867 S9= 35 B9=  7 S2= 20 log2y= 33.26
+   10 L  y=   11582693851 S9= 51 B9=  5 S2= 18 log2y= 33.43
+   11 L' y=   13030530583 S9= 47 B9=  7 S2= 16 log2y= 33.60
+   12 L  y=   14659346907 S9= 43 B9=  6 S2= 20 log2y= 33.77
+   13 L' y=   16491765271 S9= 39 B9=  6 S2= 22 log2y= 33.94
+   14 L  y=   18553235931 S9= 27 B9=  5 S2= 21 log2y= 34.11
+   15 L' y=   20872390423 S9= 63 B9=  4 S2= 19 log2y= 34.28
+   16 L  y=   23481439227 S9= 35 B9=  8 S2= 23 log2y= 34.45
+   17 L  y=   26416619131 S9= 51 B9=  5 S2= 20 log2y= 34.62
+   18 L  y=   29718696523 S9= 59 B9=  7 S2= 21 log2y= 34.79
+   19 S  y=   33433533589 S9= 45 B9=  8 S2= 19 log2y= 34.96
+   20 H  y=   25075150192 S9= 48 B9=  8 S2= 18 log2y= 34.55
+   21 H  y=   12537575096 S9= 48 B9=  6 S2= 18 log2y= 33.55
+   22 H  y=    6268787548 S9= 52 B9=  6 S2= 18 log2y= 32.55
+   23 H  y=    3134393774 S9= 46 B9=  6 S2= 18 log2y= 31.55
+   24 L' y=    1567196887 S9= 47 B9=  6 S2= 18 log2y= 30.55
+   25 L  y=    1763096499 S9= 43 B9=  6 S2= 18 log2y= 30.72
+   26 H  y=    1983483562 S9= 34 B9=  6 S2= 17 log2y= 30.89
+   27 S  y=     991741781 S9= 29 B9=  6 S2= 17 log2y= 29.89
+   word: LLLLL'LLLL'LLL'LL'LL'LLLSHHHHL'LHSHHHHHHHLSSHS
+# E1.1d 5x+1 runaway from 7 (x -> (5x+1)/2 odd, x/2 even), digit densities
+  t=100: log2 x = 26, S5/log5 = 2.4138 (2.0 random), S3/log3 = 1.0374 (1.0), S2/log2 = 0.6545 (0.5)
+  t=500: log2 x = 65, S5/log5 = 1.5762 (2.0 random), S3/log3 = 1.0270 (1.0), S2/log2 = 0.4011 (0.5)
+  t=1000: log2 x = 153, S5/log5 = 2.0892 (2.0 random), S3/log3 = 1.0097 (1.0), S2/log2 = 0.5517 (0.5)
+  t=2000: log2 x = 291, S5/log5 = 1.7774 (2.0 random), S3/log3 = 1.0165 (1.0), S2/log2 = 0.5000 (0.5)
+  every density sits at its random value (b-1)/2: digit sums of a runaway look like noise in all three bases.

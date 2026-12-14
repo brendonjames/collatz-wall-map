@@ -1,0 +1,4 @@
+range 10 99 closed 0 Tmax 25 overflow 0
+hist 0 0 23 12 12 11 6 7 5 7 3 2 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+champions 53
+wall .009148490

@@ -1,0 +1,19 @@
+# E1.2 binary weight of x_m = 4*9^m - 9, m = 1..50000
+m with S2(x_m) <= 44: 26 values, largest 29; list [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29]
+  m in [1, 2): min S2/m = 4.0000 (m = 1, S2 = 4), mean S2/m = 4.0000, bits/m ~ 5.0000
+  m in [2, 4): min S2/m = 2.6667 (m = 3, S2 = 8), mean S2/m = 2.8333, bits/m ~ 4.0000
+  m in [4, 8): min S2/m = 2.1667 (m = 6, S2 = 13), mean S2/m = 2.2881, bits/m ~ 3.6667
+  m in [8, 16): min S2/m = 1.6667 (m = 12, S2 = 20), mean S2/m = 1.8942, bits/m ~ 3.4167
+  m in [16, 32): min S2/m = 1.5172 (m = 29, S2 = 44), mean S2/m = 1.7669, bits/m ~ 3.2414
+  m in [32, 64): min S2/m = 1.4127 (m = 63, S2 = 89), mean S2/m = 1.6413, bits/m ~ 3.2063
+  m in [64, 128): min S2/m = 1.3805 (m = 113, S2 = 156), mean S2/m = 1.6353, bits/m ~ 3.1947
+  m in [128, 256): min S2/m = 1.4308 (m = 130, S2 = 186), mean S2/m = 1.6036, bits/m ~ 3.1923
+  m in [256, 512): min S2/m = 1.4471 (m = 416, S2 = 602), mean S2/m = 1.5895, bits/m ~ 3.1755
+  m in [512, 1024): min S2/m = 1.4876 (m = 726, S2 = 1080), mean S2/m = 1.5880, bits/m ~ 3.1736
+  m in [1024, 2048): min S2/m = 1.5115 (m = 1736, S2 = 2624), mean S2/m = 1.5869, bits/m ~ 3.1711
+  m in [2048, 4096): min S2/m = 1.5301 (m = 2279, S2 = 3487), mean S2/m = 1.5864, bits/m ~ 3.1711
+  m in [4096, 8192): min S2/m = 1.5413 (m = 4393, S2 = 6771), mean S2/m = 1.5858, bits/m ~ 3.1705
+  m in [8192, 16384): min S2/m = 1.5534 (m = 8455, S2 = 13134), mean S2/m = 1.5853, bits/m ~ 3.1702
+  m in [16384, 32768): min S2/m = 1.5633 (m = 18334, S2 = 28662), mean S2/m = 1.5851, bits/m ~ 3.1701
+  m in [32768, 50001): min S2/m = 1.5640 (m = 35494, S2 = 55514), mean S2/m = 1.5850, bits/m ~ 3.1700
+reference: half the bit length per m = log2(9)/2 = 1.5850

@@ -1,0 +1,5 @@
+# planted control: the same bottom-window filter on c*2^n (c*2^n in C_3 known from Build 302)
+  c = 4087: window survivors for n <= 200000: [12]  (planted n = 12 kept: True)
+  c = 23549: window survivors for n <= 200000: [13]  (planted n = 13 kept: True)
+  c = 2423: window survivors for n <= 200000: [11, 13]  (planted n = 13 kept: True)
+  c = 3505: window survivors for n <= 200000: [12]  (planted n = 12 kept: True)

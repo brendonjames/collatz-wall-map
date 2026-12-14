@@ -1,0 +1,172 @@
+# Master brief: Builds 278–297, the 20-build run
+
+This brief is built from the reports on disk, `build278.md` through `build297.md`. It replaces `MASTER_BRIEF_278_296.md` and `MASTER_BRIEF_278_294.md` (kept on disk unchanged). That includes `postnikov279/build279.md`, which the brief's folder list left out but which is on disk; its results (the higher-moment energy floor 0.9306 per trit, and every odd prime base where 2 generates 1 + pℤ) are in the table. It replaces `rigidity288/MORNING_BRIEF_278_288.md` and `base6_291/MASTER_BRIEF_278_291.md`.
+
+Every line carries its status tag and the build that earned it.
+
+**The headline is the same as at 288: no build broke the wall.** Audit 269's empty cell is a pointwise forward statement about an aperiodic orbit, and it is still empty. What moved:
+- three #406 floors went up, and one new ceiling appeared; Build 297 then closed weight 12 outright (wt₃ ≥ 14), killed the lone A_Q equation, and pushed the co-weight ceiling to D − 6;
+- the real relay tube is now empty up to 32768 (record extinction 226,797, Build 295), and the "leak" was shown to be a consequence of extinction, not its cause;
+- three more potential families are provably dead.
+
+---
+
+## 1. Master benchmark table
+
+| Benchmark | Before 278 | After 288 | **After 296** | Status |
+|---|---|---|---|---|
+| Collatz loop floor | 10,781,274 ups | unchanged | **unchanged** (the floor is the convergent numerator of log₃2, 283) | — |
+| (12, 19) cycles | open | none (all 50,388 words, 283) | unchanged | COMPUTER-ASSISTED |
+| #406 count | ≤ 2N^(log₃2) | unchanged | unchanged | PROVED |
+| **#406 weight floor** (1-trits in a counterexample 2ⁿ ∈ 𝒞₃, n > 8) | ≥ 4 | ≥ 12 | **≥ 14: weight 12 closed, full coverage walk with 0 uncovered branches** (297; empty tail folded onto j mod 144, anchor shadows of 2¹⁸ and 2²⁴ killed by the coset lens) | COMPUTER-ASSISTED |
+| **#406 co-weight ceiling** (wt₃(2ⁿ) vs the trit count D) | none | none | **wt₃(2ⁿ) ≤ D − 6 for n > 8** (s = 0 by hand; s ≤ 4 in 290; s = 5 in 297; s = 6 OPEN on budget) | PROVED (s = 0) + COMPUTER-ASSISTED |
+| **Annihilator floor on counterexamples** | — | A_Q ≥ 11 | **A_Q ≥ 13** (orders 11 and 12 closed, 290) | COMPUTER-ASSISTED |
+| **Annihilator floor on 2ⁿ** | — | A_Q(W₃(2ⁿ)) ≥ 8, n ≥ 23 | **≥ 9 for all n ≥ 26** (290 sweep; the last equation 533·2ⁿ − 7099·3ᵐ = −6865 has only (18, 9), killed by a 4-prime relay 17 → 241 → 39367 → 196831, 297) | COMPUTER-ASSISTED + PROVED certificate |
+| Base-5 analogue | — | weight 8: 17 dead rows, 2 open leaves | **A_Q ≥ 9 (290); weight 8 closed by the 5-adic lens ladder, 57 primes (297)** | COMPUTER-ASSISTED |
+| Block equidistribution (2/3)^g | measured | PROVED for fixed g, uniform while g ≤ 0.070r | unchanged | PROVED (proved rate 0.931 against measured 0.793) |
+| Shadow census | — | S₃(2ⁿ) ≤ 14 only for n ≤ 26 (to 300) | unchanged | COMPUTER-ASSISTED |
+| **B₃,₂ convergence scan** | — | every start below 2³² drops below itself | unchanged | COMPUTER-ASSISTED |
+| B₃,₂ binge price s_min(m) | — | exact for m ≤ 40 (27 at m = 40) | **exact for m ≤ 70: s_min(70) = 44; every integer of weight ≤ 44, any size, takes ≤ 70 long steps** (293); tree grows 1.702 per weight level, matching (1+x)³/4 | COMPUTER-ASSISTED |
+| **s_min → ∞ ⟺ no infinite positive relay** | — | — | **PROVED** (293): the empty cell re-metered by weight | PROVED |
+| Weight amplification μ*_m | — | exact: max over U ≤ 2m of S₂(3^U); μ*₄₀ = 72 | unchanged | PROVED |
+| **Critical real relay tube** | — | empty on [6, 512] | **empty on [6, 32768]**: [512, 4096] die near 11,870 (289); [4096, 8192], [8192, 16384], [16384, 32768] die at **226,797 / 226,791 / 226,785**, all killed by one record ξ** = 4171.5383127214… and its (9/8)⁶ images (295, exact C engine) | COMPUTER-ASSISTED |
+| Tube extinction law | — | — | **9/8 cascade: G(9ξ/8) = G(ξ) − 1**, so extinction drops by ≤ 11 per doubling; deep survivors ξ* = 670.823… (289), ξ** = 4171.538… (295) | PROVED |
+| **Age-lattice hazard** | — | measured 1/8 at age 1 | **exact conditional hazard to age 9 (7/56 = 1/8 at age 2); c_d = (8ᵈ − (−1)ᵈ)/(9·8ᵈ); the lattice is width-neutral (E[φ] = 0 by a mirror map); the 0.111253 leak = 1/9 + W₀/ΣS exactly for any dying block** (295) | PROVED + COMPUTER-ASSISTED |
+| **B₅ / B₅,₂ phase** | — | B₅ critical (289) | **B₅ tube dies ([64,128] at 5,476); B₅ has three positive 4-cycles (125/128); B₅,₂ long relay subcritical (λρ = 1/17), drift −0.0086, converges below 2²⁰; criticality needs p − q = 1** (295) | PROVED + COMPUTER-ASSISTED |
+| **Handoff-fuel clock** | fuel 2 + v₂(9ᵐu + 1) (281) | — | **fuel = 5 + v₂(m − m̂(u)) for u ≡ 7 mod 8, with m̂(u) ∈ ℤ₂ the 2-adic time where 9^m̂ = −1/u; constant 3 or 4 otherwise** (296) | PROVED |
+| **Joint sum-entropy H₂ + H₃** | — | > 0 for X ≥ 4; exhaustive minima on Mersenne numbers; the Mersenne channel climbs to 0.99 by 3000 bits | unchanged | PROVED (> 0) / MEASURED (floor) |
+| **B₃,₂ potentials below log y** | — | linear, homogeneous, cross-base dead | **every F(S₂, any odd tanks) dead at windows ≤ log₂y/160** (292, state-collision cycle) | PROVED |
+| **Log-length window threshold** | Build 270: survives at about one step per bit | — | **pure log₂ fails at c = 1.0 only on y = 16151, clean from c = 1.05 on [2¹⁰, 2²⁰); log₂ + ψ(mod 8) positive from c = 1.0 on [2¹⁰, 2²²)** (292) | COMPUTER-ASSISTED |
+| **Executable grader** | — | — | **`harness294/blindspot_harness.py`: 32 of 32 self-tests pass** (294) | — |
+| **Cell-block potentials (base 6)** | untested | untested | **pure block sums dead on every machine, wire included; blocks + cell count dead on 3x+1, 5x+1, B₃,₂ for W ≤ 8** (291) | COMPUTER-ASSISTED (exact certificates) + CONDITIONAL (all W) |
+| **Wall break** | No | No | **No** | — |
+
+---
+
+## 2. The barrier catalog: which door each theorem locked
+
+Two sentences each: what it says, and which way into the empty cell it shuts.
+
+1. **The ordered-ring barrier (280, PROVED).** In the ring of integer-constant polynomials, T^k(c + h) = T^k(c) + (3^u/2^k)·h, and that ring has runaway orbits while satisfying every ordered-ring axiom. It shuts every proof that uses only ordered-ring algebra: something must see that integers have bounded 2-adic depth.
+
+2. **The periodic-word exit lemma with the cold-feed weld (280, PROVED).** An orbit follows a periodic word for exactly v₂(x − x_w) letters, and a nonzero integer's 2-adic depth is at most its bit length. It's the one axiom that kills the polynomial runaways, and it shows that "depth ≤ size" is the weld every later attack has to use.
+
+3. **Fixed-window ghost-potential no-go (281, PROVED).** For any finite set of 2-adic ghost points and any real weights, no fixed-window potential certifies B₃,₂, because every branch has a 2-adic preimage of every ghost (the recharge law). It shuts the door on "decorate log y with distances to the ghosts".
+
+4. **Repeated-exponent anchor obstruction (281, PROVED).** Congruences at primes ≥ 5 can never close any even #406 weight on their own, because repeated exponents give anchor identities they can't see. That shuts the sieve-only route to #406: the 2-adic and 3-adic places have to be in the proof.
+
+5. **Cross-base digit-sum no-go (282, PROVED).** No log₂y + αS₂ + βS₉ + γB₉ decreases over a fixed window on B₃,₂, and the digit-sum doubling lemma S₂(3^c(4^k − 1)) = 2k is what drives it. It shuts mixed-base digit-sum potentials.
+
+6. **Sublinear-window no-go, linear (285, PROVED), and the tank inequality v₂(y + c) ≤ S₂(y) + S₂(c − 1).** No linear combination of log₂y, S₂ and the ghost tanks works with windows o(log y). It shuts every linear tank potential below the one-step-per-bit window.
+
+7. **4-ray no-go for continuous 1-homogeneous F (288, PROVED).** Doubling and collapse force F(1,0,0) = 0, recharge forces F(1,1,0) ≤ 0, and the chained drain forces F(1,1,0) ≥ log₂(9/8)/3. That shuts every max-plus, min-plus, norm or cone potential of the tank state.
+
+8. **Mixed {2,3} superlinear oracle barrier (283 → 287, PROVED).** Non-degenerate (w+1)-term {2,3} equations can have height Φ(w) with Φ(w)/w → ∞, and explicitly Φ(w) ≥ 3.786(w − 93) − 1. That shuts the door on a general {2,3} oracle with linear height as a route to #406.
+
+9. **The (4/9, 5/9) tube and its 9/8 cascade (286, 289, PROVED).** Every infinite B₃,₂ relay gives a real ξ whose (9/8)-orbit avoids a fixed window, and the extinction time obeys G(9ξ/8) = G(ξ) − 1. It turns "no infinite relay" into a real-number avoidance problem of dimension zero, and it shows the deep survivors come in 9/8-chains. In the random-phase model it's a martingale, but the real tube dies faster through the 1/8 age lattice.
+
+10. **Pigeonhole collapse and deflation lemmas (284, PROVED).** A two-ended rational recurrence on a finite alphabet is purely periodic. That shuts low-complexity #406 counterexamples and gives the annihilator floors their engine.
+
+11. **Entropy reduction and why it is circular (288, PROVED).** H₂ + H₃ ≥ 1 − o(1) for every X would imply #406, but the minimisers are Mersenne numbers, so that bound is stronger than #406 itself. It shuts entropy as a way *around* #406. It's only a way to restate it.
+
+12. **Co-weight s = 0 (290, PROVED).** 2^(n+1) + 1 = 3^D has only the small solutions, so 2ⁿ is never all 1s in base 3 past them. It locks the first rung of the co-weight ladder by hand. The computer then climbs to s = 4 with lens primes.
+
+13. **Carry-free base-2q CA theorem and the q = 1 exception (291, PROVED).** For odd q ≥ 3, T_q is a radius-1 carry-free CA in base 2q, with one broadcast bit. The cooldown (x+1)/2 is q = 1 and brings long carries back. It shows "carries" were never the obstacle: 5x+1 is exactly as local, so locality can't tell the machines apart.
+
+14. **Edge lemma for cell-block potentials (291, PROVED), with the block-sum death (COMPUTER-ASSISTED, CONDITIONAL for all W).** On the base-6 board a periodic interior can't pay for any decrease, so a block potential lives or dies on its two O(1) edges, and pure block sums die even on the halving wire. It shuts the base-6 "local energy" door. What's left once you add a cell count is size, which is log y again.
+
+16. **Arbitrary-F sublinear-window no-go (292, PROVED).** For any function F of (S₂, v₂(y+c₁), …, v₂(y+c_r)) with odd c_i, and any window ≤ log₂y/160, log₂y + F fails on B₃,₂, through a two-link cycle whose endpoints share their exact tank triples, so F cancels identically. That shuts the whole sublinear door, and it leaves only potentials that read size itself, at windows of order log y.
+
+17. **Post-seam equivalence (292, PROVED as reformulation).** Pure log₂ certifies at window c·log₂y exactly when every integer's forced continuation beats the +0.0566·log₂y its free low bits can buy. It shows the last potential regime *is* the empty cell with a ruler.
+
+18. **Weight equivalence (293, PROVED).** s_min(m) → ∞ iff no positive integer runs an infinite relay. The proof walks a prefix-closed tree that branches in two. It turns the relay question into a monotone count that can be closed weight level by weight level. Weight 44 is closed, and any growing floor is the whole problem.
+
+19. **Width-neutral age lattice and the leak-as-bill identity (295, PROVED).** The width a piece loses is s/9 + φ(R) − φ(L) for an explicit sawtooth φ, and a mirror map on birth cells makes E[φ | age] = 0 at every age, so the excess clip rates are width-neutral and removed/stretched − 1/9 equals W₀/ΣS for any block that dies. It shuts the door on "the lattice leak makes the tube subcritical": the drift is exactly zero, and only variance or correlation is left.
+
+20. **One-place interpolation no-go and the ghost clock (296, PROVED).** For every Cantor K ≡ 1 mod 3 the equation 4^m = K has exactly one root m̂(K) in ℤ₃, and for most prefixes the last exponent of 1 + Σ3^(aᵢ) = 2ⁿ has exactly one root in ℤ₂; the same valuation calculus gives the B₃,₂ handoff fuel 5 + v₂(m − m̂(u)). It shuts every single-place power-series argument on #406: roots always exist, and only the two places plus size together separate n = 8 from the ghosts.
+
+15. **Cycle-sign theorem for B₃,₂ and the convergent-ghost table (281, 283, closure axis).** The sign of a nonzero cycle is the sign of (multiplier − 1), and the ghosts −1, −5, −17, 76/5 and 251/13 all sit at convergents of log₃2. It explains why the ghosts exist without saying anything about aperiodic orbits.
+
+---
+
+## 3. Spotlight on the empty cell: the three sharpest open problems
+
+Ranked by how close each sits to a genuine empty-cell statement.
+
+### 1. The critical tube on B₃,₂ (286 / 289)
+
+**The problem.** Prove that every real ξ above some ξ₀ eventually lands in the forbidden window, i.e. the (4/9, 5/9) tube is empty above ξ₀.
+
+**Why it's closest.** It's a statement about the real place alone, and it would bound every infinite B₃,₂ relay by ξ < ξ₀. That's a pointwise size constraint on a would-be aperiodic orbit, which is the empty cell's own currency.
+
+**State of play.** Empty on [6, 4096] with extinction times near 11,870, and the 9/8 cascade (PROVED) says extinction can drop by at most 11 per doubling. The real tube dies faster than the random-phase martingale:
+- removed fraction 0.111253 against 1/9;
+- age-1 clipping at rate 1/8;
+- lockstep fluctuations of 1.08 against 0.60.
+
+**Update (295).** The tube is now empty on [6, 32768], with record extinction 226,797. The age-lattice "leak" turned out to be width-neutral (PROVED): the 0.111253 is the bill for dying, not a drift. **The gap is now a variance statement:** prove that the collective swings of Σφ (lockstep, about 3× the independent variance) force extinction above some ξ₀.
+
+### 2. The joint sum-entropy gap H₂ + H₃ > log₃2 (288)
+
+**The problem.** Prove a uniform floor H₂(X) + H₃(X) ≥ c > log₃2 for large X.
+
+**Why it matters.** 2ⁿ ∈ 𝒞₃ has H₂ → 0 and H₃ ≤ log₃2, so any such floor kills #406. The exhaustive minimisers are Mersenne numbers and their one-bit cousins, whose base-3 entropy climbs to 0.99 by 3000 bits.
+
+**The gap.** The bound is *stronger* than #406, so it's a target that contains #406 rather than a lemma toward it. The honest open piece is the Mersenne/power channel: proving that the base-3 blocks of 2^m − 1 or 2ⁿ have entropy bounded away from log₃2.
+
+### 3. #406's last finite cracks: weight 12, co-weight 5–6, and the one open equation (290 → mostly closed in 297)
+
+**The problem.** Close three finite gaps:
+- the 7 open weight-12 leaves (the empty pattern with 11 free exponents, plus 6 shallow nodes);
+- co-weight s = 5, 6;
+- the lone equation 533·2ⁿ − 7099·3ᵐ = −6865 above its anchor (18, 9).
+
+**Why it's here.** Each one is Bucket D and finite, but together they'd give clean all-n floors.
+
+**Build 297 update.** Two of three are done. The equation dies to a 4-prime relay (PROVED certificate), so A_Q(W₃(2ⁿ)) ≥ 9 for all n ≥ 26. Weight 12 is closed (wt₃ ≥ 14). Co-weight reached s = 5 (D − 6); s = 6 is still OPEN. New tools: the tail fold (an infinite leaf family read by the lens only through j mod 144) and the coset lens (any prime factor of 3¹⁴⁴ − 1, whatever its 2-clock, tested by one power check).
+
+**What it doesn't do.** None of these touches the empty cell itself. Unbounded weight is the aperiodic statement, and no finite floor reaches it.
+
+**Standing behind all three: the potential program.** Every fixed-window, linear, homogeneous, cross-base and now cell-block potential is dead. The only survivor is Build 270's one-step-per-bit window with a ψ on 8 residues, COMPUTER-ASSISTED on [2¹⁰, 2¹⁸). Build 292 closed that: every F of weight and odd tanks dies below log₂y/160. What survives is log₂ + ψ at c ≈ 1, and its validity is equivalent to uniform post-seam contraction (292). Builds 298–299 push the threshold to 2³⁰ and settle the 3x+1 version.
+
+---
+
+## 4. Audit 269 tally, Builds 278–297
+
+| Bucket | What landed there |
+|---|---|
+| **A** (local, digit-level, or a meta no-go on a tool class) | One-place interpolation no-go and ghost clock (296); Arbitrary-F no-go (292); Ordered-ring barrier; ghost-potential no-go; cross-base no-go; linear and homogeneous window no-gos; Φ(w)/w → ∞; anchor obstruction; carry-free CA theorem and the edge lemma (291) |
+| **B** (heights and size) | Convergent tables, oracle floors (283); the top-edge odometer (291, a size counter) |
+| **C** (statistics and magnitudes, killed by controls) | (2/3)^g equidistribution; string complexity; joint entropy; tube leak rates (289), now shown width-neutral (295); base-6 interior statistics of 2ⁿ (291) |
+| **D** (finite window or finite description) | weight ≤ 44 ⇒ ≤ 70 long steps (293); linear-window phase map (292); #406 weights 4–12 (12 closed in 297); co-weight ≤ 5; A_Q floors incl. 533·2ⁿ − 7099·3ᵐ = −6865 (297); base-5 weight 8 (297); (12, 19); the 2³² scan; s_min; shadow census; tube extinction on [6, 32768] (295); B₅ tube extinction (295); block-potential certificates for W ≤ 8 |
+| **Closure axis** | Cycle-sign theorem; convergent ghosts; rational ghosts 76/5 and 251/13 as periodic 6-adic rows |
+| **Empty cell** | **Still empty.** The two standing aperiodic statements are unbounded-weight 2ⁿ ∈ 𝒞₃ and "every B₃,₂ relay is finite". |
+
+*Checked against the files:* each number in §1 was read from the corresponding build report, or from `MORNING_BRIEF_278_288.md` for Builds 278–288, and matches it.
+
+---
+
+## 5. Where everything lives (278–297)
+
+| Build | Folder | Report |
+|---|---|---|
+| 278 | `coldfeed278/` | `build278.md` |
+| 279 | `postnikov279/` | `build279.md` |
+| 280 | `blindspot280/` | `build280.md` |
+| 281 | `emptycell281/` | `build281.md` |
+| 282 | `borrowlaw282/` | `build282.md` |
+| 283 | `ostrowski283/` | `build283.md` |
+| 284 | `complexity284/` | `build284.md` |
+| 285 | `logwindow285/` | `build285.md` |
+| 286 | `mahler286/` | `build286.md` |
+| 287 | `lens287/` | `build287.md` |
+| 288 | `rigidity288/` | `build288.md`, `MORNING_BRIEF_278_288.md` |
+| 289 | `criticaltube289/` | `build289.md` |
+| 290 | `dualsqueeze290/` | `build290.md` |
+| 291 | `base6_291/` | `build291.md`, `MASTER_BRIEF_278_291.md` |
+| 292 | `nonhomog292/` | `build292.md` |
+| 293 | `tubeweld293/` | `build293.md` (tree engine `scripts/smintree293.c`) |
+| 294 | `harness294/` | `build294.md`, `blindspot_harness.py`, `BLINDSPOT_CHALLENGE.md`, this file |
+| 295 | `supermart295/` | `build295.md` (C lazy-age engine `scripts/agetube295.c`) |
+| 296 | `padicsml296/` | `build296.md` |
+| 297 | `closure297/` | `build297.md` (coset lens `scripts/kill297.py`, tail fold `scripts/tail297*.py`); this file is `harness294/MASTER_BRIEF_278_297.md` |

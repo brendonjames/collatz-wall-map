@@ -1,0 +1,29 @@
+# weight 10: 19 certificate rows
+# 1. coverage
+  every 9-subset of {1..16} matches exactly one row.
+# 2. rows re-run
+  plain level 2 ()                     free 9: swapped keys + opposite split -> reachable 0
+  plain level 2 (1,)                   free 8: swapped keys + opposite split -> reachable 0
+  fiber level 6 (2,)                   free 8: base survivors 1 (each re-summed exactly), all lifts brute-forced: none lifts to extras [487, 139969]
+  fiber level 8 (2, 6)                 free 7: base survivors 1 (each re-summed exactly), lifts re-checked by an opposite-split hash join: none lifts to extras [487, 139969, 17497, 52489]
+  fiber level 10 (2, 6, 8)              free 6: base survivors 1 (each re-summed exactly), lifts re-checked by an opposite-split hash join: none lifts to extras [472393, 629857, 139969]
+  fiber level 10 (2, 6, 8, 10)          free 5: base survivors 1 (each re-summed exactly), lifts re-checked by an opposite-split hash join: none lifts to extras [472393, 629857, 139969]
+  plain level 9 (2, 6, 8, 9)           free 5: swapped keys + opposite split -> reachable 0
+  plain level 7 (2, 6, 7)              free 6: swapped keys + opposite split -> reachable 0
+  plain level 5 (2, 5)                 free 7: swapped keys + opposite split -> reachable 0
+  plain level 4 (2, 4)                 free 7: swapped keys + opposite split -> reachable 0
+  fiber level 5 (2, 3)                 free 7: base survivors 0 (each re-summed exactly), lifts re-checked by an opposite-split hash join: none lifts to extras [1459]
+  plain level 5 (2, 3, 5)              free 6: swapped keys + opposite split -> reachable 0
+  plain level 4 (2, 3, 4)              free 6: swapped keys + opposite split -> reachable 0
+  fiber level 6 (1, 2)                 free 7: base survivors 2 (each re-summed exactly), all lifts brute-forced: none lifts to extras [139969]
+  plain level 6 (1, 2, 6)              free 6: swapped keys + opposite split -> reachable 0
+  plain level 5 (1, 2, 5)              free 6: swapped keys + opposite split -> reachable 0
+  plain level 4 (1, 2, 4)              free 6: swapped keys + opposite split -> reachable 0
+  plain level 4 (1, 2, 3)              free 6: swapped keys + opposite split -> reachable 0
+  plain level 4 (1, 2, 3, 4)           free 5: swapped keys + opposite split -> reachable 0
+# 3. planted control
+  399 planted weight-10 solutions of c 2^n = 1 + 9 powers of 3 (c < 6e5, n < 44)
+  47 row tests on 18 of 19 rows: every planted solution survives its row.
+# 4. brute force
+  2^n has only trits 0, 1 for n <= 3000 exactly at n = 0, 2, 8.
+VERIFIED weight 10. time 403s

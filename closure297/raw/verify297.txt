@@ -1,0 +1,27 @@
+V1 certificates loaded: 209 distinct nodes from 11 files
+   tail fold (all j >= 21 via 144 residues + 6481 ghost killer) consistent: True
+   certificates used: 198; by source {'closure297': 57, 'lens287': 115, 'dualsqueeze290': 26}; direct 11-exponent checks 0
+   uncovered branches: 0 []
+   V1 COVERAGE: COMPLETE
+V2 cold rerun level 7 [2] (closure297/raw/w12_297_s2.json): alive 0 {'classes': 4, 'survivors': 62, 'lifted': 0}  [413s]
+V2 cold rerun level 6 [1, 2, 4, 6] (closure297/raw/w12_297_s12.json): alive 0 {'classes': 4, 'survivors': 0, 'lifted': 0}  [0s]
+V2 cold rerun level 6 [3, 5] (closure297/raw/w12_297_s3.json): alive 0 {'classes': 4, 'survivors': 1, 'lifted': 0}  [29s]
+V3 planted c*2^13 (c=63919108696100280574199, free exps [13, 14, 15, 19, 34, 45, 46, 47, 49, 56]) in leaf level 7 [2]: alive 1 {'classes': 4, 'survivors': 44, 'lifted': 1} -> PASS
+V3 planted c*2^12 (c=93144635122823306395038625, free exps [12, 15, 24, 34, 38, 44, 62]) in leaf level 6 [1, 2, 4, 6]: alive 2 {'classes': 4, 'survivors': 12, 'lifted': 2} -> PASS
+V4 residue 0: j=144 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  j=144 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  j=288 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  same: True
+V4 residue 3: j=147 (1, {'classes': 64, 'survivors': 1, 'lifted': 1})  j=147 (1, {'classes': 64, 'survivors': 1, 'lifted': 1})  j=291 (1, {'classes': 64, 'survivors': 1, 'lifted': 1})  same: True
+V4 residue 50: j=50 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  j=194 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  j=338 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  same: True
+V4 residue 99: j=99 (1, {'classes': 64, 'survivors': 1, 'lifted': 1})  j=243 (1, {'classes': 64, 'survivors': 1, 'lifted': 1})  j=387 (1, {'classes': 64, 'survivors': 1, 'lifted': 1})  same: True
+V4 residue 140: j=140 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  j=284 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  j=428 (0, {'classes': 64, 'survivors': 0, 'lifted': 0})  same: True
+V5 cold rerun subgroup lens level 6 [2]: dead True {'base_survivors': 13, 'lifts': 524, 'alive': 0, 'killed_by': {757: 483, 530713: 41}}  [11s]
+V5 cold rerun subgroup lens level 8 [2, 6]: dead True {'base_survivors': 6, 'lifts': 15, 'alive': 0, 'killed_by': {282429005041: 6, 530713: 9}}  [3s]
+V5 cold rerun subgroup lens level 10 [2, 6, 8]: dead True {'base_survivors': 5, 'lifts': 8, 'alive': 0, 'killed_by': {282429005041: 5, 530713: 3}}  [1s]
+V5 cold rerun subgroup lens level 10 [2, 6, 8, 10]: dead True {'base_survivors': 5, 'lifts': 8, 'alive': 0, 'killed_by': {282429005041: 5, 530713: 3}}  [0s]
+V5 cold rerun subgroup lens level 9 [2, 6, 8, 9]: dead True {'base_survivors': 1, 'lifts': 3, 'alive': 0, 'killed_by': {282429005041: 1, 530713: 2}}  [0s]
+V5 cold rerun subgroup lens level 7 [2, 6, 7]: dead True {'base_survivors': 1, 'lifts': 3, 'alive': 0, 'killed_by': {282429005041: 1, 530713: 2}}  [0s]
+V5 cold rerun subgroup lens level 5 [2, 5]: dead True {'base_survivors': 1, 'lifts': 9, 'alive': 0, 'killed_by': {530713: 3, 757: 6}}  [3s]
+V5 cold rerun subgroup lens level 4 [2, 4]: dead True {'base_survivors': 0, 'lifts': 0, 'alive': 0, 'killed_by': {}}  [3s]
+V5 cold rerun subgroup lens level 3 [2, 3]: dead True {'base_survivors': 4, 'lifts': 46, 'alive': 0, 'killed_by': {757: 46}}  [4s]
+V5 planted c*2^8 (free [19, 27, 41, 42, 45, 53, 54, 60, 61, 76]) in leaf level 6 [2]: dead False {'base_survivors': 1, 'lifts': 81, 'alive': 1, 'killed_by': {757: 69, 1418632417: 3, 530713: 8}} -> PASS
+V5 planted c*2^8 (free [21, 26, 29, 45, 49, 54, 63, 77, 80]) in leaf level 8 [2, 6]: dead False {'base_survivors': 1, 'lifts': 44, 'alive': 2, 'killed_by': {757: 38, 1418632417: 2, 530713: 2}} -> PASS
+V5 planted c*2^8 (free [11, 16, 28, 41, 59, 67, 85, 89]) in leaf level 10 [2, 6, 8]: dead False {'base_survivors': 1, 'lifts': 72, 'alive': 4, 'killed_by': {757: 48, 1418632417: 4, 530713: 16}} -> PASS

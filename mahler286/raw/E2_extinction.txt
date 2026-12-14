@@ -1,0 +1,12 @@
+# E2.4 real-tube extinction, two independent exact implementations (scripts/tube286.py), closed intervals and degenerate points kept
+[6, 8]: impl A extinct at 31 (peak 3, left 0) 0s | impl B extinct at 31 (peak 3, left 0) 0s
+[8, 12]: impl A extinct at 29 (peak 4, left 0) 0s | impl B extinct at 29 (peak 4, left 0) 0s
+[12, 16]: impl A extinct at 134 (peak 8, left 0) 0s | impl B extinct at 134 (peak 8, left 0) 0s
+[16, 24]: impl A extinct at 132 (peak 12, left 0) 0s | impl B extinct at 132 (peak 12, left 0) 0s
+[24, 32]: impl A extinct at 219 (peak 14, left 0) 0s | impl B extinct at 219 (peak 14, left 0) 0s
+[32, 48]: impl A extinct at 218 (peak 19, left 0) 0s | impl B extinct at 218 (peak 19, left 0) 0s
+[48, 64]: impl A extinct at 281 (peak 52, left 0) 0s | impl B extinct at 281 (peak 52, left 0) 0s
+[64, 96]: impl A extinct at 370 (peak 84, left 0) 0s | impl B extinct at 370 (peak 84, left 0) 0s
+[96, 128]: impl A extinct at 369 (peak 74, left 0) 0s | impl B extinct at 369 (peak 74, left 0) 0s
+[128, 192]: impl A extinct at 367 (peak 117, left 0) 0s | impl B extinct at 367 (peak 117, left 0) 0s
+[192, 256]: impl A extinct at 363 (peak 86, left 0) 0s | impl B extinct at 363 (peak 86, left 0) 0s

@@ -1,0 +1,15 @@
+# PAIRS: for each (r, W), the least pair M = aW, M' = bW with 0 < D = 2^M - 3^M' <= 3^M' / 6^(2r-1)
+#   then Lemma B gives period D on [0, B), B = 3^M'/6^(r-1) >= 6^r D, and Lemma C gives Psi = 0 on [0, B)
+  r = 1: every W in 1..120 has a pair (82 confirmed with exact integers, the rest by 120-digit logs with margin); first six W=1:(a=8,b=5), W=2:(a=8,b=5), W=3:(a=27,b=17), W=4:(a=46,b=29), W=5:(a=46,b=29), W=6:(a=46,b=29); largest 2-exponent M = 58200
+  r = 2: every W in 1..120 has a pair (5 confirmed with exact integers, the rest by 120-digit logs with margin); first six W=1:(a=401,b=253), W=2:(a=485,b=306), W=3:(a=485,b=306), W=4:(a=485,b=306), W=5:(a=3647,b=2301), W=6:(a=6809,b=4296); largest 2-exponent M = 2967240
+  r = 3: every W in 1..120 has a pair (1 confirmed with exact integers, the rest by 120-digit logs with margin); first six W=1:(a=22619,b=14271), W=2:(a=23673,b=14936), W=3:(a=24727,b=15601), W=4:(a=24727,b=15601), W=5:(a=24727,b=15601), W=6:(a=24727,b=15601); largest 2-exponent M = 36239280
+  r = 4: every W in 1..120 has a pair (0 confirmed with exact integers, the rest by 120-digit logs with margin); first six W=1:(a=301994,b=190537), W=2:(a=301994,b=190537), W=3:(a=301994,b=190537), W=4:(a=301994,b=190537), W=5:(a=301994,b=190537), W=6:(a=301994,b=190537); largest 2-exponent M = 2050549800
+  r = 5: every W in 1..120 has a pair (0 confirmed with exact integers, the rest by 120-digit logs with margin); first six W=1:(a=301994,b=190537), W=2:(a=17087915,b=10781274), W=3:(a=17087915,b=10781274), W=4:(a=17087915,b=10781274), W=5:(a=17087915,b=10781274), W=6:(a=17087915,b=10781274); largest 2-exponent M = 75616667640
+  r = 6: every W in 1..120 has a pair (0 confirmed with exact integers, the rest by 120-digit logs with margin); first six W=1:(a=272500658,b=171928773), W=2:(a=630138897,b=397573379), W=3:(a=630138897,b=397573379), W=4:(a=630138897,b=397573379), W=5:(a=630138897,b=397573379), W=6:(a=630138897,b=397573379); largest 2-exponent M = 1252783270920
+#   infinitely many pairs: r = 1, W = 1, all a < 2000 that work:
+    [(8, 5), (16, 10), (27, 17), (35, 22), (43, 27), (46, 29), (54, 34), (62, 39), (65, 41), (73, 46), (81, 51), (92, 58)] ... 278 pairs
+  smallest instance: 2^8 - 3^5 = 13; B = 3^5 = 243; 6 D = 78 <= B
+
+real	0m0.183s
+user	0m0.165s
+sys	0m0.017s

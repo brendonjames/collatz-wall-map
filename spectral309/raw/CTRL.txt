@@ -1,0 +1,19 @@
+=== controls: base 4 and base 5 ===
+  base 4, k = 1: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 1.000000
+  base 4, k = 2: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.500000
+  base 4, k = 3: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.500000
+  base 4, k = 4: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.250000
+  base 4, k = 5: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.250000
+  base 4, k = 6: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.125000
+  base 4, k = 7: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.125000
+  base 4, k = 8: N_k(D=14)/2^D = 0.999939;  |C_4 cap [0,2^k)|/2^k = 0.062500
+  base 5, k = 1: N_k(D=10)/2^D = 0.999023;  |C_5 cap [0,2^k)|/2^k = 1.000000
+  base 5, k = 2: N_k(D=10)/2^D = 0.483398;  |C_5 cap [0,2^k)|/2^k = 0.500000
+  base 5, k = 3: N_k(D=10)/2^D = 0.483398;  |C_5 cap [0,2^k)|/2^k = 0.500000
+  base 5, k = 4: N_k(D=10)/2^D = 0.240234;  |C_5 cap [0,2^k)|/2^k = 0.250000
+  base 5, k = 5: N_k(D=10)/2^D = 0.245117;  |C_5 cap [0,2^k)|/2^k = 0.250000
+  base 5, k = 6: N_k(D=10)/2^D = 0.121094;  |C_5 cap [0,2^k)|/2^k = 0.125000
+  base 5, k = 7: N_k(D=10)/2^D = 0.081055;  |C_5 cap [0,2^k)|/2^k = 0.078125
+  base 5, k = 8: N_k(D=10)/2^D = 0.063477;  |C_5 cap [0,2^k)|/2^k = 0.062500
+  base 4: N_k/2^D = 1 - 2^-D for EVERY k: an element of C_4 is divisible by 2^k iff its bottom ceil(k/2) base-4 digits are 0 (chance 2^-ceil(k/2), not 2^-k),
+  and that exactly cancels the 2^ceil(k/2) extra room below 2^k 4^D. kappa^(4) = 1 forever; the 'C_b cap [0,2^k)/2^k' column does not apply because C_4 is not equidistributed mod 4.

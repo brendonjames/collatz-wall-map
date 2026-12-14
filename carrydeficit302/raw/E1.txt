@@ -1,0 +1,190 @@
+# Build 302 E1: signed run-count sieve (runsieve302.py, 2-adic lens 2^10 in lift stage)
+
+## R = 2 (Lb 576): 66 nodes, 22 dead by count, 22 dead by sieve, 21 small, 0 open; only n = 8
+
+## R = 3, Lb 576, depth 16, shard 0/4
+{'nodes': 94, 'dead_count': 0, 'dead_sieve': 48, 'small': 1, 'survivors': 8560, 'lifted': 45, 'time': 9.231786251068115}
+   open 16 11111000000000000
+   open 16 11110000000000000
+   open 16 11100000001111111
+   open 16 11100000000000111
+   open 16 11100000000000011
+   open 16 11100000000000000
+
+## R = 3, Lb 576, depth 16, shard 1/4
+{'nodes': 16, 'dead_count': 1, 'dead_sieve': 15, 'small': 0, 'survivors': 2, 'lifted': 0, 'time': 0.23605966567993164}
+
+## R = 3, Lb 576, depth 16, shard 2/4
+{'nodes': 112, 'dead_count': 0, 'dead_sieve': 21, 'small': 33, 'survivors': 14991, 'lifted': 58, 'time': 4.92244029045105}
+   open 16 11111100000000000
+   open 16 11100100011111111
+   open 16 11100100001111111
+   open 16 11100100000111111
+   open 16 11100100000011111
+   open 16 11100100000001111
+   open 16 11100100000000111
+   open 16 11100100000000011
+   open 16 11100100000000001
+   open 16 11100100000000000
+
+## R = 3, Lb 576, depth 16, shard 3/4
+{'nodes': 170, 'dead_count': 0, 'dead_sieve': 79, 'small': 0, 'survivors': 45685, 'lifted': 91, 'time': 2008.733812570572}
+   open 16 11111111111111111
+   open 16 11111111111111110
+   open 16 11111111111111100
+   open 16 11111111111111000
+   open 16 11111111111110000
+   open 16 11111111111100000
+   open 16 11111111111000000
+   open 16 11111111110000000
+   open 16 11111111100000000
+   open 16 11111111000000000
+   open 16 11111110000000000
+   open 16 11100111111111111
+   open 16 11100111111000000
+   open 16 11100111100000000
+
+## R = 4, Lb 144, depth 14, budget 1500 s, shard 0/2
+{'nodes': 404, 'dead_count': 0, 'dead_sieve': 139, 'small': 0, 'survivors': 231548, 'lifted': 265, 'time': 1503.7552132606506}
+   open 14 111111011111111
+   open 14 111111011111110
+   open 14 111111011111100
+   open 14 111111011111000
+   open 14 111111011110000
+   open 14 111111011100000
+   open 14 111111011000000
+   open 14 111111010000000
+   open 14 111111001111111
+   open 14 111111001111110
+   open 14 111111001111100
+   open 14 111111001111000
+   open 14 111111001110000
+   open 14 111111001100000
+   open 14 111111001000000
+   open 14 111111000111111
+   open 14 111111000111110
+   open 14 111111000111100
+   open 14 111111000111000
+   open 14 111111000110000
+   open 14 111111000100000
+   open 14 111111000011111
+   open 14 111111000011110
+   open 14 111111000011100
+   open 14 111111000011000
+   open 14 111111000010000
+   open 14 111111000001111
+   open 14 111111000001110
+   open 14 111111000001100
+   open 14 111111000001000
+   open 14 111111000000111
+   open 14 111111000000110
+   open 14 111111000000100
+   open 14 111111000000011
+   open 14 111111000000010
+   open 14 111111000000001
+   open 14 111111000000000
+   open 14 111110011111111
+   open 14 111110010000000
+   open 14 111110001111111
+   open 14 111110001000000
+   open 14 111110000111111
+   open 14 111110000100000
+   open 14 111110000011111
+   open 14 111110000010000
+   open 14 111110000001111
+   open 14 111110000001000
+   open 14 111110000000111
+   open 14 111110000000100
+   open 14 111110000000011
+   open 14 111110000000010
+   open 14 111110000000001
+   open 14 111110000000000
+   open 14 111101011111111
+   open 14 111101001111111
+   open 14 111101000111111
+   open 14 111101000011111
+   open 14 111101000001111
+   open 14 111101000000111
+   open 14 111101000000011
+   open 14 111101000000001
+   open 14 111101000000000
+   open 14 111100011111111
+   open 14 111100001111111
+   open budget 6(1, 0, 0, 0, 0, 0, 0)
+   open budget 6(1, 0, 0, 0, 0, 1, 0)
+   open budget 6(1, 0, 0, 0, 1, 0, 0)
+   open budget 6(1, 0, 0, 0, 1, 1, 0)
+   open budget 6(1, 0, 0, 1, 0, 0, 0)
+   open budget 6(1, 0, 0, 1, 0, 1, 0)
+   open budget 6(1, 0, 0, 1, 1, 0, 0)
+   open budget 6(1, 0, 0, 1, 1, 1, 0)
+   open budget 6(1, 0, 1, 0, 0, 0, 0)
+   open budget 6(1, 0, 1, 0, 0, 1, 0)
+   open budget 6(1, 0, 1, 0, 1, 0, 0)
+   open budget 6(1, 0, 1, 0, 1, 1, 0)
+   open budget 6(1, 0, 1, 1, 0, 0, 0)
+   open budget 6(1, 0, 1, 1, 0, 1, 0)
+   open budget 6(1, 0, 1, 1, 1, 0, 0)
+   open budget 6(1, 0, 1, 1, 1, 1, 0)
+   open budget 6(1, 1, 0, 0, 0, 0, 0)
+   open budget 6(1, 1, 0, 0, 0, 1, 0)
+   open budget 6(1, 1, 0, 0, 1, 0, 0)
+   open budget 6(1, 1, 0, 0, 1, 1, 0)
+   open budget 6(1, 1, 0, 1, 0, 0, 0)
+   open budget 6(1, 1, 0, 1, 0, 1, 0)
+   open budget 6(1, 1, 0, 1, 1, 0, 0)
+   open budget 6(1, 1, 0, 1, 1, 1, 0)
+   open budget 6(1, 1, 1, 0, 0, 0, 0)
+   open budget 6(1, 1, 1, 0, 0, 1, 0)
+   open budget 6(1, 1, 1, 0, 1, 0, 0)
+   open budget 6(1, 1, 1, 0, 1, 1, 0)
+   open budget 9(1, 1, 1, 1, 0, 0, 0, 0, 0, 0)
+   open budget 9(1, 1, 1, 1, 0, 0, 0, 0, 0, 1)
+
+## R = 4 shard 1/2: stalled on the all-ones level-6 node (cap overflow) for > 30 min; stopped, OPEN
+
+## ghost diagnostics (diag302.py)
+  111001 0^11: Es [(3,+),(5,-),(6,+)], 576 lifted fakes, all class (8, 8), plus = minus = (e): zero pair +3^e - 3^e
+  111 0^14: Es [(3,+)], 597 lifted fakes, e.g. class (8, 43664030), plus (e, 6), minus (e, 5): n = 8 relation shifted + zero pair
+  11111 0^12: 8 lifted fakes, e.g. plus (4,5) minus (3,3); plus (51,390) minus (389,437)
+  111 0^7 1^7: 1 lifted fake, plus (6,10) minus (5,)
+
+## planted controls
+planted 4087 12 trits 1000111111111101 R 3
+6 1000111 alive surv 1 true class ((12, 12), 1, 1)
+7 10001111 alive surv 1 true class ((12, 12), 1, 1)
+8 100011111 alive surv 1 true class ((12, 12), 1, 1)
+9 1000111111 alive surv 1 true class ((12, 12), 1, 1)
+10 10001111111 alive surv 1 true class ((12, 12), 1, 1)
+11 100011111111 alive surv 1 true class ((12, 12), 1, 1)
+12 1000111111111 alive surv 1 true class ((12, 12), 1, 1)
+13 10001111111111 alive surv 1 true class ((12, 12), 1, 1)
+14 100011111111110 alive surv 1 true class ((12, 12), 1, 1)
+15 1000111111111101 alive surv 1 true class ((12, 12), 1, 1)
+16 10001111111111010 all boundaries seen (small bucket)
+planted 23549 13 trits 100011000000011111 R 3
+6 1000110 alive surv 1 true class ((13, 13), 1, 1)
+7 10001100 alive surv 1 true class ((13, 13), 1, 1)
+8 100011000 alive surv 1 true class ((13, 13), 1, 1)
+9 1000110000 alive surv 1 true class ((13, 13), 1, 1)
+10 10001100000 alive surv 1 true class ((13, 13), 1, 1)
+11 100011000000 alive surv 1 true class ((13, 13), 1, 1)
+12 1000110000000 alive surv 1 true class ((13, 13), 1, 1)
+13 10001100000001 alive surv 1 true class ((13, 13), 1, 1)
+14 100011000000011 alive surv 1 true class ((13, 13), 1, 1)
+15 1000110000000111 alive surv 1 true class ((13, 13), 1, 1)
+16 10001100000001111 alive surv 1 true class ((13, 13), 1, 1)
+17 100011000000011111 alive surv 1 true class ((13, 13), 1, 1)
+18 1000110000000111110 all boundaries seen (small bucket)
+planted 2423 13 trits 1100000110011011 R 4
+6 1100000 alive surv 2 true class ((13, 13), 2, 2)
+7 11000001 alive surv 1 true class ((13, 13), 1, 1)
+8 110000011 alive surv 1 true class ((13, 13), 1, 1)
+9 1100000110 alive surv 1 true class ((13, 13), 1, 1)
+10 11000001100 alive surv 1 true class ((13, 13), 1, 1)
+11 110000011001 alive surv 1 true class ((13, 13), 1, 1)
+12 1100000110011 alive surv 1 true class ((13, 13), 1, 1)
+13 11000001100110 alive surv 1 true class ((13, 13), 1, 1)
+14 110000011001101 alive surv 1 true class ((13, 13), 1, 1)
+15 1100000110011011 alive surv 1 true class ((13, 13), 1, 1)
+16 11000001100110110 all boundaries seen (small bucket)

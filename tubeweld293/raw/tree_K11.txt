@@ -1,0 +1,7 @@
+K 11 nodes 185 M 12 capped 0
+smin 2 4 4 6 6 8 8 9 10 10 11 11
+count 1 2 4 8 16 26 37 37 28 14 9 2 1
+bywt 0 0 1 1 3 3 4 11 14 22 48 77
+zrun max 3 start 8 w 11
+zr_by_j 0 0 1 2 1 2 2 3 3 1 0 1 0
+deep w 11 digits 3 3 3 0 4 6 0 0 2 0 2 0

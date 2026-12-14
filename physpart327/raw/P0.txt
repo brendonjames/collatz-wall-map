@@ -1,0 +1,10 @@
+## B32 (b = 3), depths 0..26
+one-step identity Z_(m+1) = (1+rho) sum rho^(S2 r + S2 c), exact Fractions, rho in {1/2,1/4,1/3}, m = 0..25: 0 failures
+## B32P (b = 3), depths 0..26
+one-step identity Z_(m+1) = (1+rho) sum rho^(S2 r + S2 c), exact Fractions, rho in {1/2,1/4,1/3}, m = 0..25: 0 failures
+## B52 (b = 3), depths 0..24
+one-step identity Z_(m+1) = (1+rho) sum rho^(S2 r + S2 c), exact Fractions, rho in {1/2,1/4,1/3}, m = 0..23: 0 failures
+## B5 (b = 2), depths 0..28
+one-step identity Z_(m+1) = (1+rho) sum rho^(S2 r + S2 c), exact Fractions, rho in {1/2,1/4,1/3}, m = 0..27: 0 failures
+## B53 (b = 4), depths 0..16
+one-step identity Z_(m+1) = (1+rho) sum rho^(S2 r + S2 c), exact Fractions, rho in {1/2,1/4,1/3}, m = 0..15: 0 failures

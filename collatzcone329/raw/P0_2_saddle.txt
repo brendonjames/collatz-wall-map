@@ -1,0 +1,7 @@
+theta*                                     0.48807713209387167661
+mu* = min (2^-theta + (3/2)^theta)         1.9318131064668754472
+x* = 2/mu* - 1                             0.035296837621022603177
+1/x* (growth per weight level)             28.331149966942236114
+x_e (second saddle point)                  0.0056448088823080326048
+c_e* = x_e/(1+x_e) bits per step           0.0056131238708245071808
+1/c_e* (steps per weight unit)             178.15391625289587931

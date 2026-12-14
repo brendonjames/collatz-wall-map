@@ -1,0 +1,4 @@
+base 5, alphabet {0,1}, Q-complexity <= 4: shapes 427, canonical triples 133; pool 19 primes
+  closed 133/133; kinds {'5-adic': 50, 'sieve': 57, '2-adic': 26}; open 0; 0s
+  direct: 2^n with base-5 digits in {0,1}, n <= 3000: [0]
+  base 4: 2^(2j) = 100..0 in base 4; the string satisfies s_(i+1) = 0 * s_i above the leading digit, i.e. Q(X) = X kills it: A_Q = 1, as briefed

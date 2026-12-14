@@ -1,0 +1,14 @@
+{
+ "tally": {
+  "unsieved": 11,
+  "dead": 11,
+  "alive": 1
+ },
+ "folds": [
+  {
+   "bits": "11111111111",
+   "alive": []
+  }
+ ],
+ "open": []
+}

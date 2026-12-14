@@ -1,0 +1,15 @@
+planted c*2^n = 2423*2^13 = 19849216; trits (low first) [1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1]; high first 1101100110000011; runs of 1s = 4
+3-multisets mod 144: 508080 rows, built in 0.04s
+  planted path node k=2 bits 110 (free 6): ALIVE base 2 classes 7  [0.32s]
+  planted path node k=3 bits 1100 (free 6): ALIVE base 2 classes 7  [0.23s]
+  planted path node k=4 bits 11000 (free 6): ALIVE base 2 classes 7  [0.23s]
+  planted path node k=5 bits 110000 (free 6): ALIVE base 2 classes 7  [0.24s]
+  planted path node k=6 bits 1100000 (free 6): ALIVE base 2 classes 7  [0.24s]
+  planted path node k=7 bits 11000001 (free 5): ALIVE base 1 classes 7  [0.01s]
+  planted path node k=8 bits 110000011 (free 5): ALIVE base 1 classes 7  [0.01s]
+  planted path node k=9 bits 1100000110 (free 4): ALIVE base 1 classes 7  [0.12s]
+  planted path node k=10 bits 11000001100 (free 4): ALIVE base 1 classes 7  [0.05s]
+  planted path node k=11 bits 110000011001 (free 3): ALIVE base 1 classes 7  [0.02s]
+  real (c = 1) node 110 (free 6): DEAD base 0 kills {}  [2.0s]
+  real (c = 1) node 10 (free 6): ALIVE base 23616 kills {56227703611393: 23461, 1418632417: 2, 282429005041: 6, 15121: 106502, 10512289: 178, 16569793: 16, 433: 16, 1155169: 8}  [0.4s]
+  real (c = 1) node 11110 (free 6): ALIVE base 516 kills {56227703611393: 227, 6481: 288, 15121: 728}  [0.4s]

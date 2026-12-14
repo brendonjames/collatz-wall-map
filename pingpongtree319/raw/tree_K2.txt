@@ -1,0 +1,10 @@
+K 2 nodes 2 M 1 capped 0 threads 4 frontier 0
+smin 2
+count 1 1
+bywt 0 0 1
+zrun max 0 start -1 w 0
+zr_by_j 0 0
+deep w 2 digits 3
+deep letters L  handoffs 0
+hmax 0
+w_hand 0

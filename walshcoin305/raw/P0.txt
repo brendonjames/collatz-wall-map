@@ -1,0 +1,23 @@
+# Build 305 P0: the subset-sum formula for relay residues
+  8^m z_m = 9^m r_W + S_W, S_W = sum_j (5 + 4 s_j) 9^(m-1-j) 8^j;  r_W = -9^(-m) S_W mod 8^m;  r_W = (8^m - 5 + sum s_j A_(m,j)) mod 8^m,
+  A_(m,j) = -4 * 8^j * 9^(-(j+1)) mod 8^m, v2(A_(m,j)) = 2 + 3j.  PROVED (expand S_W = 5(9^m - 8^m) + 4 sum s_j 9^(m-1-j) 8^j, multiply by -9^(-m)).
+   m =  1: v2(A_j) = 2 + 3j for all j; all 2 words checked: word, r_W and z_m agree: True
+   m =  2: v2(A_j) = 2 + 3j for all j; all 4 words checked: word, r_W and z_m agree: True
+      m = 2: A = [28, 32], residues LL, LL', L'L, L'L' = [59, 27, 23, 55] (brief: 59, 27, 23, 55)
+   m =  3: v2(A_j) = 2 + 3j for all j; all 8 words checked: word, r_W and z_m agree: True
+   m =  4: v2(A_j) = 2 + 3j for all j; all 16 words checked: word, r_W and z_m agree: True
+   m =  5: v2(A_j) = 2 + 3j for all j; all 32 words checked: word, r_W and z_m agree: True
+   m =  6: v2(A_j) = 2 + 3j for all j; all 64 words checked: word, r_W and z_m agree: True
+   m =  7: v2(A_j) = 2 + 3j for all j; all 128 words checked: word, r_W and z_m agree: True
+   m =  8: v2(A_j) = 2 + 3j for all j; all 256 words checked: word, r_W and z_m agree: True
+   m =  9: v2(A_j) = 2 + 3j for all j; all 512 words checked: word, r_W and z_m agree: True
+   m = 10: v2(A_j) = 2 + 3j for all j; all 1024 words checked: word, r_W and z_m agree: True
+   m = 11: v2(A_j) = 2 + 3j for all j; all 2048 words checked: word, r_W and z_m agree: True
+   m = 12: v2(A_j) = 2 + 3j for all j; all 4096 words checked: word, r_W and z_m agree: True
+   m = 13: v2(A_j) = 2 + 3j for all j; all 8192 words checked: word, r_W and z_m agree: True
+   m = 14: v2(A_j) = 2 + 3j for all j; all 16384 words checked: word, r_W and z_m agree: True
+   m = 15: v2(A_j) = 2 + 3j for all j; all 32768 words checked: word, r_W and z_m agree: True
+   m = 16: v2(A_j) = 2 + 3j for all j; all 65536 words checked: word, r_W and z_m agree: True
+   m = 17: v2(A_j) = 2 + 3j for all j; all 131072 words checked: word, r_W and z_m agree: True
+   m = 18: v2(A_j) = 2 + 3j for all j; all 262144 words checked: word, r_W and z_m agree: True
+  NB: the brief writes A_(2,0) = -4*57 = 28 and A_(2,1) = -32*49 = 32 mod 64: confirmed.

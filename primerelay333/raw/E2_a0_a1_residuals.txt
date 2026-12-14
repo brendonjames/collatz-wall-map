@@ -1,0 +1,2 @@
+3^b - 17 = 2^k  i.e. 2^k + 17 = 3^b : solutions (k,b) = [(6, 4)]; closed True; K0=12 V0=8 Lk=139968 Lv=82944; start classes k 32 b 81; prime steps (p, ord2, ord3, k left, b left) [(5, 4, 4, 16, 81), (7, 3, 6, 16, 27), (17, 8, 16, 8, 27), (19, 18, 18, 8, 9), (97, 48, 48, 4, 9), (109, 36, 27, 4, 3), (163, 162, 162, 0, 0)]
+3^b - 11 = 2^k  i.e. 2^k + 11 = 3^b : solutions (k,b) = [(4, 3)]; closed True; K0=12 V0=8 Lk=139968 Lv=82944; start classes k 32 b 81; prime steps (p, ord2, ord3, k left, b left) [(5, 4, 4, 16, 81), (7, 3, 6, 16, 27), (17, 8, 16, 0, 0)]

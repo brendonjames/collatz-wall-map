@@ -1,0 +1,9 @@
+# Build 293 E3: zero deserts (forced overruns) inside T<=K
+  K = 44: longest run of zero octal digits on any path: L = 16, starting at column j = 44, node weight 44.
+  Meaning (PROVED): the integer y* = r_(W_j) < 8^j itself runs j + L long steps: an overrun of L steps past its
+  own 3j-bit free zone, using no new bits.
+  longest zero run by starting column j (nonzero entries): 2:1 3:2 4:1 5:2 6:3 7:3 8:3 9:6 10:4 11:8 12:5 13:6 14:7 15:8 16:8 17:8 18:8 19:9 20:10 21:11 22:11 23:12 24:11 25:12 26:13 27:12 28:12 29:14 30:14 31:14 32:14 33:14 34:15 35:15 36:15 37:14 38:14 39:15 40:14 41:13 42:12 43:12 44:16 45:12 46:16 47:11 48:12 49:13 50:12 51:11 52:10 53:8 54:10 55:9 56:10 57:9 58:8 59:7 60:8 61:6 62:5 63:5 64:4 65:5 66:2 67:2
+  max over j of L(j)/j = 0.727
+  longest long-step run by bitlength (all y < 2^22): 2:1 3:1 4:1 5:3 6:2 7:2 8:5 9:4 10:3 11:5 12:5 13:6 14:7 15:7 16:8 17:7 18:9 19:9 20:10 21:9 22:10
+  free-zone length is bits/3 steps; the excess run - bits/3 is the forced overrun.
+  6:+0.0 7:-0.3 8:+2.3 9:+1.0 10:-0.3 11:+1.3 12:+1.0 13:+1.7 14:+2.3 15:+2.0 16:+2.7 17:+1.3 18:+3.0 19:+2.7 20:+3.3 21:+2.0 22:+2.7

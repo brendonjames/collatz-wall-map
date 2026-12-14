@@ -1,0 +1,17 @@
+# Build 298 CTRL: lethal controls
+  3x+1 negative cycle through -1: length 1, points [-1]
+  3x+1 negative cycle through -5: length 3, points [-5, -7, -10]
+  3x+1 negative cycle through -17: length 11, points [-17, -25, -37, -55, -82, -41, -61, -91, -136, -68, -34]
+  rational loop ghost 76/5: on a 5-cycle of 3x+1 over Z_(2): ['76/5', '38/5', '19/5', '31/5', '49/5']
+  rational loop ghost 251/13: on a 8-cycle of 3x+1 over Z_(2): ['251/13', '383/13', '581/13', '878/13', '439/13', '665/13', '1004/13', '502/13']
+  => no potential of ANY form decreases along these orbits; the theorem only concerns positive integers, where it is a real obstruction.
+  5x+1 positive cycle through 1: length 5
+  5x+1 positive cycle through 13: length 7
+  5x+1 positive cycle through 17: length 7
+  => 5x+1 has positive cycles, so every potential fails there trivially (control consistent).
+  B3 control: one up then forced cooldown; odd y -> ((3y+1)/2 + 1)/2 or (3y+1)/4: slope 3/4 per odd return, log2(3/4) = -0.415.
+    largest one-return log2 change over odd y < 2^16: +0.0000 (bounded; no drain gains linearly in N) -> the cycle never closes on B3, as it must not.
+    E2 agrees: K2L block potentials SURVIVE on B3 from W = 6 (eps* > 0 on all hunted samples), exactly Build 291's threshold.
+  halving wire: log2 drops by W every window; no link can gain, the E1 cycle never closes. E2: K2L survives on the wire from W = 3 (291: W = 3).
+  base 4: a pure block sum is shift-invariant and 4y -> y is a shift, so every even W gives Delta = 0 exactly: True (y < 5000). Pure base-4 block sums die on the wire at every even W, trivially.
+  base 5: halving is not a local rule in base 5 (2 is a unit mod 5 but halving carries across the whole row); out of scope for the zero-carry board.

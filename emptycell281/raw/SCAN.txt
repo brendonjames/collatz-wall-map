@@ -1,0 +1,29 @@
+B32 positive scan 1..9999999
+all starts descend below themselves (hence reach {1} or {7,9} by induction): YES (bad=0)
+relay audit: ghost runs=2916662, run-length failures=0, exit-residue failures=0, handoff-fuel failures=0
+run exits by r=V mod 3: r0(even)=1666669 r1(UD)=833331 r2(handoff)=416662 ; handoffs=416662
+longest binge from a start: 11 long steps at x=9182743 (log2 x/3=7.710)
+most handoffs in one binge: 7 at x=794135
+max binge overrun len - log2(x)/3: 3.467 at x=794135 (len 10)
+binge length histogram (starts): 0:7499999 1:1875000 2:468751 3:117189 4:29295 5:7325 6:1831 7:454 8:116 9:34 10:4 11:1
+max steps to first descent: 19 at x=5368283
+max long steps before first descent: 15 at x=8996315; max ratio longsteps/log2x (x>1000): 0.7277 at x=2039
+max excursion before descent: 1.8692 bits at x=9182743
+one-step recharge max d[v2(y+5)+v2(y+9)] = 24 at x=8388590 (branch 0)
+  branch 0 (H): max recharge 24 at x=8388590
+  branch 1 (S): max recharge 22 at x=5592393
+  branch 2 (L): max recharge 16 at x=9320667
+  branch 3 (L'): max recharge 18 at x=7456535
+one-step dPhi max (alpha=beta=0.06) = 1.2499 at x=7456535
+B32 negative scan -1..-9999999: ->0 2908203, ->-5 5683510, ->-9 1408286, unresolved 0
+3x+1 scan 2..9999999: all descend below start: YES (bad=0)
+ghost -1 climbs: length = v2(x+1) verified, failures=0; longest climb 23 at x=8388607
+forced halvings right after a climb exit (v2 of 3^r u - 1), counts over 4999999 odd starts: 1:2499997 2:1249995 3:625005 4:312502 5:156251 6:78125 7:39062 8:19528 9:9767 10:4883 11:2444 12:1221 13:607 14:304 15:153 16:78 17:40 18:17 19:9
+max steps to first descent 246 at x=8088063; max ups before descent 155 at x=8088063; max ups/log2x (x>1000) 7.0140 at x=1126015
+
+3x+1: 2^T - 1 climbs T steps onto 3^T - 1; fuel and fate after the exit
+  T=10: climb 10 ups to 3^T-1, then 8 more steps until below 2^T-1 (s/T = 0.80)
+  T=20: climb 20 ups to 3^T-1, then 34 more steps until below 2^T-1 (s/T = 1.70)
+  T=40: climb 40 ups to 3^T-1, then 79 more steps until below 2^T-1 (s/T = 1.98)
+  T=80: climb 80 ups to 3^T-1, then 144 more steps until below 2^T-1 (s/T = 1.80)
+  T=160: climb 160 ups to 3^T-1, then 506 more steps until below 2^T-1 (s/T = 3.16)

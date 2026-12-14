@@ -1,0 +1,66 @@
+# P0.1 the (b-1) telescoping borrow law
+  S_b((b-1)v) = (b-1) B_b(v), b_(D+2) = 0, chain digits = digits of (b-1)v: all 50004 cases, b in [2, 3, 4, 5, 6, 9]. HOLDS
+# P0.1 windowed law on infinite b-adic strings (negatives, rational ghosts)
+  window of N columns: sum_{j<N} e_j = (b-1)*sum_{j=1..N} b_j + (b_N - d_{N-1})   [the boundary term is the cold feed]
+  b=3 x=      5: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, 0, 0, 0]
+  b=3 x=   1234: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, 0, 0, 0]
+  b=3 x=     -1: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-1, -1, -1, -1, -1]
+  b=3 x=     -5: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-1, -1, -1, -1, -1]
+  b=3 x=     -9: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-1, -1, -1, -1, -1]
+  b=3 x=    -17: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-1, -1, -1, -1, -1]
+  b=3 x=     -2: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-1, -1, -1, -1, -1]
+  b=3 x=   76/5: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, -1, -1, -1]
+  b=3 x= 251/13: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, -1, 0, 0]
+  b=3 x=   -5/7: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, -1, 0, 0]
+  b=9 x=      5: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, 0, 0, 0]
+  b=9 x=   1234: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, 0, 0, 0, 0]
+  b=9 x=     -1: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-7, -7, -7, -7, -7]
+  b=9 x=     -5: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-7, -7, -7, -7, -7]
+  b=9 x=     -9: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-7, -7, -7, -7, -7]
+  b=9 x=    -17: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-7, -7, -7, -7, -7]
+  b=9 x=     -2: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-7, -7, -7, -7, -7]
+  b=9 x=   76/5: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-6, -1, -6, -6, -1]
+  b=9 x= 251/13: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [0, -1, -5, 0, -1]
+  b=9 x=   -5/7: boundary defect (b_N - d_(N-1)) at N=10,11,12,40,41: [-6, -3, -5, -6, -3]
+  positive integers: defect 0 once N > D+1 (the cold zeros close the sum).
+  negative integers: digits end in (b-1)(b-1)..., borrow stuck ON, defect = 1-(b-1) = 2-b forever; both full sums are infinite.
+  rationals with denominator prime to b: periodic digit tail, defect cycles with the period, never settles to 0.
+  R0+: c + h*t with t = 0 mod every b^N has the digits of c in every window and NO top: the law has nothing to close on.
+# P0.1 the channel signs in the midpoint frame u = y + 7
+  ghost -5: y=-5 (3 mod 8, letter L) -> -5;  u = 2 -> 2;  u mod 8 = 2
+  ghost -9: y=-9 (7 mod 8, letter L') -> -9;  u = -2 -> -2;  u mod 8 = 6
+  checked 10000 L steps and 10000 L' steps (y >= 1):
+    L  (y = 3 mod 8, ghost -5, u = 2 mod 8): u' = (9u-2)/8,  S9(u) + 8(1+v9(u)) - 2 = 8 B9(u'),  S9(y) + 5 = 8 B9(y')  HOLD
+    L' (y = 7 mod 8, ghost -9, u = 6 mod 8): u' = (9u+2)/8,  S9(u) + 2 = 8 B9(u'),  S9(y+1) = 8 B9(y')  HOLD
+    the header's labels (ghost -5 on u = 6, 9u+2) are swapped; the in-line correction is the right one.
+  u = 2 (ghost -5) is a fixed point: (9*2-2)/8 = 2;  S9(2)+8-2 = 8 = 8*B9(2) = 8
+# P0.1 Collatz and #406 specializations
+  S3(x) + [x odd] = 2 B3(Tx): 11993 Collatz steps. HOLDS
+  S3(2^n) = 2 B3(2^(n-1)), n = 1..2000. HOLDS
+# P0.2 what B_b(v) counts
+  three closed forms agree with the chain on 30,000 integers (b = 2,3,4,5,9,10):
+   (i)  column j borrows  <=>  b*(v mod b^j) < v mod b^(j+1)   [compare the string with itself shifted up one]
+   (ii) B = number of columns 0..D+1 of the padded string 0,d_0,...,d_D,0 whose plateau was ENTERED FROM BELOW BY A STEP UP
+   (iii) B = S_b(v) - (total carry mass when multiplying v by b-1 column by column)
+  the guess "sum of lengths of maximal weakly-increasing runs" counts every digit (= D+1) and FAILS, e.g. v=940016 b=2 digits LSB-first [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 1]: B=12, guess=20
+  hand example: LSB-first trits 2,1,1,2 (v=68): plateaus 2^,1v,1v,2^,0v -> B = 2 (the run 1,1,2 is weakly increasing but only its top column borrows)
+  B/S has no fixed value: S - (b-1)B = (sum of digits on down-entered plateaus) - (sum of (b-1-d) on up-entered plateaus)
+  exact range of S_b(v) - (b-1)B_b(v) over D-digit v (exhaustive, b=3 and 9, D<=6): [-(b-2)D, (b-2)(D-1)]:
+    b=3 D=1: min -1, max 0
+    b=3 D=2: min -2, max 1
+    b=3 D=3: min -3, max 2
+    b=3 D=4: min -4, max 3
+    b=3 D=5: min -5, max 4
+    b=3 D=6: min -6, max 5
+    b=9 D=1: min -7, max 0
+    b=9 D=2: min -14, max 7
+    b=9 D=3: min -21, max 14
+    b=9 D=4: min -28, max 21
+    b=9 D=5: min -35, max 28
+    b=9 D=6: min -42, max 35
+# P0.3 5x+1 control
+  base 5: S5(5x+1) = S5(x)+1 always (no carries). When 4 | 5x+1: S5(x)+1 = 4 B5((5x+1)/4) on all 50000 cases. HOLDS
+  but the plain 5x+1 halving step 2x' = 5x+1 has S5(2x') not divisible by 4 in 50000 of 100,000 odd x: no telescoping law for /2 in base 5
+  general family: in base q, every step x -> (qx + c)/(q-1) with 0 <= c < q obeys S_q(x) + c = (q-1) B_q(x'): 19074 checks, q in 3,4,5,7,10
+  3x+1 is the member of that family whose divisor (q-1 = 2) is ALSO the divisor of its other step x -> x/2,
+  so every letter (U and D) of a 3x+1 orbit obeys the law in one base. 5x+1 has U (base 5, /4 only) and D (/2) in different bases.

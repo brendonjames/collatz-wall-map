@@ -1,0 +1,43 @@
+# Build 289 E1, big blocks, engine X, stopped at the compute cap (~16 min wall each, 3 in parallel)
+## block starting at 4096
+    t = 2000: 4282 pieces, peak 5679, 18s
+    t = 4000: 6111 pieces, peak 6380, 40s
+    t = 6000: 9762 pieces, peak 9914, 80s
+    t = 8000: 6899 pieces, peak 10054, 141s
+    t = 10000: 9630 pieces, peak 10054, 201s
+    t = 12000: 8085 pieces, peak 11638, 281s
+    t = 14000: 4239 pieces, peak 11638, 333s
+    t = 16000: 1683 pieces, peak 11638, 366s
+    t = 18000: 2357 pieces, peak 11638, 388s
+    t = 20000: 1998 pieces, peak 11638, 407s
+    t = 22000: 234 pieces, peak 11638, 420s
+    t = 24000: 2369 pieces, peak 11638, 431s
+    t = 26000: 2662 pieces, peak 11638, 459s
+    t = 28000: 3309 pieces, peak 11638, 485s
+    t = 30000: 3869 pieces, peak 11638, 526s
+    t = 32000: 5507 pieces, peak 11638, 598s
+    t = 34000: 6077 pieces, peak 11638, 699s
+    t = 36000: 6424 pieces, peak 11638, 819s
+    t = 38000: 5591 pieces, peak 11638, 944s
+## block starting at 8192
+    t = 2000: 8919 pieces, peak 12653, 42s
+    t = 4000: 9884 pieces, peak 12653, 88s
+    t = 6000: 16008 pieces, peak 16198, 167s
+    t = 8000: 12619 pieces, peak 16845, 276s
+    t = 10000: 14917 pieces, peak 16845, 360s
+    t = 12000: 13738 pieces, peak 17569, 470s
+    t = 14000: 8265 pieces, peak 17569, 556s
+    t = 16000: 5960 pieces, peak 17569, 623s
+    t = 18000: 7678 pieces, peak 17569, 697s
+    t = 20000: 7224 pieces, peak 17569, 778s
+    t = 22000: 1665 pieces, peak 17569, 832s
+    t = 24000: 4938 pieces, peak 17569, 873s
+    t = 26000: 5087 pieces, peak 17569, 940s
+## block starting at 16384
+    t = 2000: 17034 pieces, peak 20114, 72s
+    t = 4000: 15151 pieces, peak 20114, 171s
+    t = 6000: 26277 pieces, peak 26380, 298s
+    t = 8000: 22111 pieces, peak 26457, 449s
+    t = 10000: 21512 pieces, peak 26457, 579s
+    t = 12000: 20901 pieces, peak 26457, 755s
+    t = 14000: 19794 pieces, peak 26457, 953s

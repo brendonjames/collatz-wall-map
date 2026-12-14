@@ -1,0 +1,7 @@
+# one-pair n = 8 ghost chase
+  v2(3^c - 1) = 1 (c odd), v2(c) + 2 (c even): asserted c < 2000.  So v2(c) = 7: 128 | c, 256 does not divide c.
+  ord_193(3) = 16 divides 128 | c  =>  193 | 3^c - 1  =>  193 | 2^a - 1
+  ord_193(2) = 96 => 96 | a => 16 | a
+  ord_257(2) = 16 divides a  =>  257 | 2^a - 1  =>  257 | 3^c - 1 (257 is prime to 3^y)
+  ord_257(3) = 256 => 256 | c, contradicting v2(c) = 7.  No solution with a >= 1.  PROVED.
+  brute force a, c <= 400: solutions []

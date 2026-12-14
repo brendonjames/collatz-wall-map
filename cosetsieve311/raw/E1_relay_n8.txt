@@ -1,0 +1,6 @@
+relay steps 12 dead True v2(du) 8 v3(dv) 10
+  19: 2-clock 18 divides v  =>  3-clock 18 divides u   (now u-divisor 1152)
+  41: 3-clock 8 divides u  =>  2-clock 20 divides v   (now v-divisor 1180980)
+  193: 3-clock 16 divides u  =>  2-clock 96 divides v   (now v-divisor 9447840)
+  257: 2-clock 16 divides v  =>  3-clock 256 divides u   (now u-divisor 2304)
+  contradiction: 2^8 | u against v2(u) = 7

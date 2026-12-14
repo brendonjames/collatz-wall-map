@@ -1,0 +1,10 @@
+# co-weight s = 8, leaves (j,[j]) for j in [19, 17, 15, 13, 11, 9, 7, 5, 3, 1]: stages [72, 144, 432], J = 5, A = 6, refine to k <= 24
+  node k=19 E=[19]: DEAD base 3920064 why  kills {282429005041: 3920064}  [25s]
+  node k=17 E=[17]: DEAD base 985600 why  kills {282429005041: 985600}  [21s]
+  node k=15 E=[15]: DEAD base 4524288 why  kills {282429005041: 4524288}  [24s]
+  node k=13 E=[13]: DEAD base 922688 why  kills {282429005041: 922688}  [21s]
+  node k=11 E=[11]: DEAD base 3870720 why  kills {282429005041: 3870720}  [24s]
+  node k=9 E=[9]: DEAD base 3720320 why  kills {282429005041: 3720320}  [23s]
+  node k=7 E=[7]: DEAD base 4896928 why  kills {282429005041: 4896928}  [40s]
+  node k=5 E=[5]: DEAD base 1957440 why  kills {282429005041: 1956880, 530713: 560}  [28s]
+  node k=3 E=[3]: ALIVE base 1036874 why  kills {6481: 1021304, 282429005041: 14988, 530713: 180, 56227703611393: 102778, 15121: 878749, 16569793: 291}  [5s]

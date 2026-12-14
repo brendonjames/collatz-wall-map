@@ -1,0 +1,2 @@
+champion shadow at t = 78: x-interval width 0.5000; further real lifetime: ALIVE at +5000
+control: 40 random x-intervals of width 0.5000 at 240-bit size: lifetimes [258, 117, 114, 181, 59, 416, 91, 108, 1520, 754, 144, 131, 110, 199, 310, 172, 1622, 185, 42, 170, 190, 54, 269, 397, 99, 69, 4025, 391, 467, 98, None, 627, 80, 304, 78, 214, 80, 535, 69, 328] (None = alive at 5000); alive 1/40

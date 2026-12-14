@@ -1,0 +1,29 @@
+# coverage
+  every 7-subset of {1..16} matches exactly one of the 12 rows: the rows partition all exponent sets.
+# small rows: sumset engine and pinsieve281
+  level 2 ()             free 7 primes [5, 7, 13, 73] J=0 L=12 M=33215: reachable 0; pinsieve281: 0
+  level 2 (1,)           free 6 primes [5, 7, 13, 19, 37, 73] J=3 L=36 M=186801160: reachable 0; pinsieve281: n/a
+  level 4 (2,)           free 6 primes [13, 109, 433, 3889] J=0 L=81 M=2386138729: reachable 0; pinsieve281: n/a
+  level 4 (2, 4)         free 5 primes [7, 13] J=3 L=6 M=728: reachable 0; pinsieve281: 0
+  level 4 (2, 3)         free 5 primes [13, 109, 433, 3889] J=0 L=81 M=2386138729: reachable 0; pinsieve281: n/a
+  level 4 (2, 3, 4)      free 4 primes [7, 13] J=3 L=6 M=728: reachable 0; pinsieve281: 0
+  level 4 (1, 2, 3)      free 4 primes [13, 109, 433, 3889] J=0 L=81 M=2386138729: reachable 0; pinsieve281: 0
+  level 4 (1, 2, 3, 4)   free 3 primes [13, 109, 433, 3889] J=0 L=81 M=2386138729: reachable 0; pinsieve281: 0
+  level 4 (1, 2, 4)      free 4 primes [13, 109, 433, 3889] J=0 L=81 M=2386138729: reachable 0; pinsieve281: 0
+  level 5 (1, 2, 5)      free 4 primes [5, 7, 13, 19, 37, 73] J=3 L=36 M=186801160: reachable 0; pinsieve281: 0
+  level 6 (1, 2, 6)      free 4 primes [5, 7, 13, 19, 37, 73] J=3 L=36 M=186801160: reachable 0; pinsieve281: 0
+# the tail row (level 6, pattern {1,2}, five free exponents)
+  primes [5, 7, 13, 19, 37, 73, 109, 163, 433, 487, 1297, 3889, 139969], J=4, L=972, modulus ~2^100, targets 4
+  run A (keys as given, peel 1 + 2|2): reachable targets 0
+  run B (primes re-split between the keys (13, 19, 37, 3889, 139969) | (5, 7, 73, 109, 163, 433, 487, 1297)): reachable targets 0
+# planted control: c*2^n = 1 + seven distinct powers of 3 must survive the row it falls in
+   planted tail case c=4135 n=6 exps=(1, 2, 7, 8, 9, 10, 11): survives (1 target(s)); witness residues (7, 10, 11, 8, 9)
+   planted tail case c=9235 n=8 exps=(1, 2, 7, 10, 11, 12, 13): survives (1 target(s)); witness residues (7, 12, 13, 10, 11)
+   planted tail case c=49345 n=4 exps=(1, 2, 7, 9, 10, 11, 12): survives (1 target(s)); witness residues (7, 11, 12, 9, 10)
+   planted tail case c=51275 n=7 exps=(1, 2, 7, 8, 11, 13, 14): survives (1 target(s)); witness residues (7, 13, 14, 8, 11)
+   planted tail case c=67319 n=5 exps=(1, 2, 7, 8, 9, 12, 13): survives (1 target(s)); witness residues (7, 12, 13, 8, 9)
+   planted tail case c=74845 n=8 exps=(1, 2, 7, 8, 9, 14, 15): survives (1 target(s)); witness residues (7, 14, 15, 8, 9)
+  874 planted weight-8 solutions (c < 4e5, n < 40); 72 row tests run, 12 of 12 rows exercised: every one survives.
+# brute force
+  2^n has only trits 0,1 for n <= 3000 exactly at n = 0, 2, 8 (weights 1, 2, 4).
+THEOREM W8: no 2^n equals 1 + seven distinct powers of 3 (rows need n >= 4; smaller n are covered by brute force). time 713s

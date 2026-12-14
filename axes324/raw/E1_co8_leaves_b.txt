@@ -1,0 +1,12 @@
+# co-weight s = 8, leaves (j,[j]) for j in [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]: stages [48, 144, 432], J = 6, A = 7, refine to k <= 24
+  node k=2 E=[2]: DEAD base 0 why  kills {}  [9s]
+  node k=4 E=[4]: DEAD base 139 why  kills {6481: 139}  [10s]
+  node k=6 E=[6]: DEAD base 129 why  kills {6481: 129}  [11s]
+  node k=8 E=[8]: DEAD base 96 why  kills {6481: 96}  [11s]
+  node k=10 E=[10]: DEAD base 35 why  kills {6481: 35}  [11s]
+  node k=12 E=[12]: DEAD base 0 why  kills {}  [11s]
+  node k=14 E=[14]: DEAD base 0 why  kills {}  [8s]
+  node k=16 E=[16]: DEAD base 0 why  kills {}  [8s]
+  node k=18 E=[18]: DEAD base 0 why  kills {}  [10s]
+  node k=20 E=[20]: DEAD base 0 why  kills {}  [12s]
+DONE E1_co8_leaves_b: 10 certificates, 0 open  [101s]

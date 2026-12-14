@@ -1,0 +1,15 @@
+START t=50 pieces=2
+SEG t=100050 pieces=6260 dead_shards=1 wall=97s
+SEG t=200050 pieces=3380 dead_shards=2 wall=249s
+SEG t=300050 pieces=8499 dead_shards=2 wall=673s
+RESUMING from merged checkpoint
+START t=300050 pieces=8499
+SEG t=320050 pieces=22311 dead_shards=0 wall=174s
+SEG t=340050 pieces=18015 dead_shards=0 wall=372s
+SEG t=360050 pieces=20916 dead_shards=0 wall=640s
+SEG t=380050 pieces=19405 dead_shards=0 wall=929s
+SEG t=400050 pieces=17074 dead_shards=0 wall=1127s
+SEG t=420050 pieces=22359 dead_shards=0 wall=1330s
+SEG t=440050 pieces=17110 dead_shards=0 wall=1555s
+SEG t=460050 pieces=22537 dead_shards=0 wall=1790s
+STOPPED by hand at t=460050 (budget); cell alive with 22537 pieces; resume: python3 -I holdout317.py SHARD 122224 122225 50 20000 TMAX <workdir with merged.ck> 4

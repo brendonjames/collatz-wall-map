@@ -1,0 +1,35 @@
+resuming 33 open weight-12 leaves from lens287/raw/w12_cert287.json
+DEAD  level 18 E=[6, 7, 18] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [3s]
+DEAD  level 17 E=[6, 7, 17] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [6s]
+DEAD  level 16 E=[6, 7, 16] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [9s]
+DEAD  level 15 E=[6, 7, 15] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [11s]
+DEAD  level 14 E=[6, 7, 14] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [14s]
+DEAD  level 13 E=[6, 7, 13] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [17s]
+DEAD  level 12 E=[6, 7, 12] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [19s]
+DEAD  level 11 E=[6, 7, 11] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [22s]
+DEAD  level 10 E=[6, 7, 10] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [25s]
+DEAD  level 9 E=[6, 7, 9] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [28s]
+DEAD  level 8 E=[6, 7, 8] free 8: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 0, lifted 0  [31s]
+DEAD  level 18 E=[10, 11] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [56s]
+DEAD  level 18 E=[9, 11] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [82s]
+DEAD  level 18 E=[9, 10] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 4, lifted 0  [107s]
+DEAD  level 18 E=[7, 11] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [132s]
+DEAD  level 18 E=[7, 10] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 2, lifted 0  [158s]
+DEAD  level 18 E=[7, 9] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [183s]
+DEAD  level 18 E=[6, 11] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 2, lifted 0  [207s]
+DEAD  level 18 E=[6, 10] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 3, lifted 0  [229s]
+DEAD  level 18 E=[6, 9] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 3, lifted 0  [254s]
+DEAD  level 18 E=[6, 7] free 9: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 1, lifted 0  [277s]
+OPEN  level 2 E=[1, 2] free 9
+DEAD  level 18 E=[11] free 10: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 14, lifted 0  [548s]
+DEAD  level 18 E=[10] free 10: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 10, lifted 0  [820s]
+DEAD  level 18 E=[9] free 10: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 12, lifted 0  [1096s]
+OPEN  level 18 E=[7] free 10
+OPEN  level 18 E=[6] free 10
+OPEN  level 5 E=[5] free 10
+OPEN  level 4 E=[4] free 10
+OPEN  level 3 E=[3] free 10
+OPEN  level 2 E=[1] free 10
+OPEN  level 2 E=[2] free 10
+OPEN  level 18 E=[] free 11
+weight 12 resume: 24 of 33 leaves killed, 9 open; 1096s

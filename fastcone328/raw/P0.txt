@@ -1,0 +1,32 @@
+P0.1 fastcone328.c against Build 316 (exctree316.c outputs in tightcone316/raw/)
+== P0_K20_fastcone.txt
+fastcone328 KMAX 20 MCAP 300 D0 10 fastforward ON threads 4  pure cone exact (FL table)  capped 0  ffnodes 25415738 (low-word walks 21857626, big walks 6)  maxlimbs 4  wall 0.4 s  rate 173.7 M nodes/s
+W 18 4484681 6523200 58
+W 20 47273370 68299026 69
+deepest m = 69 weight 20 word LllLLSLlLSLLllLLlLlSlllLLLLLHSLSlllSHlLSLSlllLllLSllSLLllHSlLllLllLSH
+== P0_K20_noff.txt
+fastcone328 KMAX 20 MCAP 300 D0 10 fastforward OFF threads 4  pure cone exact (FL table)  capped 0  ffnodes 0  maxlimbs 0  wall 0.7 s  rate 101.0 M nodes/s
+W 18 4484681 6523200 58
+W 20 47273370 68299026 69
+deepest m = 69 weight 20 word LllLLSLlLSLLllLLlLlSlllLLLLLHSLSlllSHlLSLSlllLllLSllSLLllHSlLllLllLSH
+== P0_K23_fastcone.txt
+fastcone328 KMAX 23 MCAP 300 D0 12 fastforward ON threads 4  pure cone exact (FL table)  capped 0  ffnodes 921748452 (low-word walks 773578052, big walks 127)  maxlimbs 5  wall 14.8 s  rate 164.0 M nodes/s
+W 18 4484681 6523200 58
+W 20 47273370 68299026 69
+W 23 1695326631 2430753120 79
+deepest m = 79 weight 23 word LllLLSLlLSLLllLLlLLSLlLSLllHLSLlLlLSLSSLlLLlLlSLLLSlSHLllLLSLSLLlHllLLLlHLlLSLL
+== P0_K23_noff_v1.txt
+fastcone328 KMAX 23 MCAP 300 D0 12 fastforward OFF threads 4  pure cone exact (FL table)  capped 0  ffnodes 0  maxlimbs 0  wall 25.6 s  rate 95.1 M nodes/s
+W 18 4484681 6523200 58
+W 20 47273370 68299026 69
+W 23 1695326631 2430753120 79
+deepest m = 79 weight 23 word LllLLSLlLSLLllLLlLLSLlLSLllHLSLlLlLSLSSLlLLlLlSLLLSlSHLllLLSLSLLlHllLLLlHLlLSLL
+== P0_K18_singlethread.txt
+fastcone328 KMAX 18 MCAP 300 D0 8 fastforward ON threads 1  pure cone exact (FL table)  capped 0  ffnodes 2384885 (low-word walks 2099796, big walks 0)  maxlimbs 0  wall 0.2 s  rate 34.9 M nodes/s
+W 18 4484681 6523200 58
+deepest m = 58 weight 18 word LllLLSLlLSLLllLLlLlSLLlLHLLLLlHLLLSLLlSHlSllllllHlLLSllllS
+
+K = 20: per-weight, per-depth counts and deepest word identical to tightcone316/raw/P0_pure_K20.txt (diff empty)
+K = 23: identical to tightcone316/raw/E1_p3_Y32_K23.txt (diff shows only the frontier banner line)
+Python big-int independent tree (fastcone328.py BRUTE) = C, weights 0..17: identical (P0_brute_K17.txt)
+316 reference: K=20 68,299,026 nodes Emax 69; K=23 2,430,753,120 nodes Emax 79; K=23 took 62 s (37 M nodes/s)

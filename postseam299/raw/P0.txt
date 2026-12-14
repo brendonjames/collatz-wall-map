@@ -1,0 +1,24 @@
+# Build 299 P0: premise checks
+  return map R == micro-step B_{3,2} machine on y < 2*10^5.
+
+## P0.1 C scanner vs Build 292 on [2^10, 2^22) (4,193,280 seeds)
+  c = 0.25: C scanner  12384 failures; Build 292  12384  MATCH
+  c = 0.33: C scanner   7717 failures; Build 292   7717  MATCH
+  c = 0.40: C scanner   1936 failures; Build 292   1936  MATCH
+  c = 0.50: C scanner    518 failures; Build 292    518  MATCH
+  c = 0.60: C scanner    113 failures; Build 292    113  MATCH
+  c = 0.75: C scanner     18 failures; Build 292     18  MATCH
+  c = 0.85: C scanner      3 failures; Build 292      3  MATCH
+  c = 1.00: C scanner      1 failures; Build 292      1  MATCH
+  c = 1.25: C scanner      0 failures; Build 292      0  MATCH
+  c = 1.00 lone failure: y = [16151] (Build 292: 16151)
+  peak first-passage ratio tau/log2 y = 1.0006 at y = 2039 (Build 292: 1.0006 at 2039)
+  independent Python recount of the failure counts on octaves 10..14 at c = 0.50, 0.85, 1.00: identical.
+  ALL MATCH: True
+
+## P0.2 first passage vs exact window: y = 16151 at c = 1.00
+  log2 16151 = 13.9793, W = 14. Orbit (t, R^t y, >= y?):
+   1:18171* 2:20443* 3:22999* 4:25875* 5:29110* 6:14555 7:16375* 8:18423* 9:20727* 10:23319* 11:26235* 12:29515* 13:33205* 14:24904* 15:12452 16:6226 17:3113 18:2335 19:2628 20:1314
+  first passage tau = 6 (dips below itself at t = 6), but R^14(y) = 24904 >= y: a RE-BOUNCE.
+  last bad window B = 14; so 16151 fails the exact-window test at c = 1.00 although its first passage ratio is only 0.429.
+  The two metrics differ: c*_fp(N) = max (tau - 1)/log2 y, c*_win(N) = max B/log2 y (both computed for every octave in E1).

@@ -1,0 +1,12 @@
+# Build 292 CTRL
+  B3: every 4 <= y < 1e6 drops on its first return; log2 y with W = 1 certifies. The cycle needs a drain with
+      multiplier > 1 (L: 9/8); B3's branches have slope 3/4 and 1/2, so link A cannot gain. The theorem is silent. Passes.
+  halving wire: no expanding branch, same silence. Passes.
+  3x+1: drain on ghost -1: 2^N - 1 -> 3^N - 1 in N odd steps (gain 0.585 N). The same cycle (tank v2(y+1),
+      a halving-run landing, a x3 weight-shifter) applies verbatim: no F(S2, v2(y+1), v2(y+5), v2(y+17)) at o(log y). 
+      The ghosts -1, -5, -17 are exactly the drains. Consistent with Builds 281-288.
+  5x+1: orbits diverge measurably; no potential of any kind is expected. The cycle construction applies (drain on
+      ghost -1 of 5x+1 gains log2(5/2) per step) and the theorem says no; correct.
+  76/5, 251/13: closed rational cycles of 3x+1 with multiplier < 1? 76/5 and 251/13 sit at convergents (283); they are
+      not B32 drains; the theorem uses only the -5 drain. n/a.
+  base 4 / base 5: no #406 content. n/a.

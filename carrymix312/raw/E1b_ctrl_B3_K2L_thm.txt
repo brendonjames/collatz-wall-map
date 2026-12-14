@@ -1,0 +1,4 @@
+B3    W= 6 K2L: SURVIVES (on hunted samples) eps* = 0.2228 after 11 rounds (28239 rows)  [19s]
+B3    W= 7 K2L: SURVIVES (on hunted samples) eps* = 1.0000 after 0 rounds (28339 rows)  [2s]
+B3    W= 8 K2L: SURVIVES (on hunted samples) eps* = 1.0000 after 0 rounds (28824 rows)  [2s]
+B3    W= 9 K2L: SURVIVES (on hunted samples) eps* = 1.0000 after 1 rounds (29599 rows)  [4s]

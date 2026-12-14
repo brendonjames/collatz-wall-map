@@ -1,0 +1,11 @@
+   try level 18 [] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [85s]
+refine level 18 [] free 11 -> level 19
+   try level 19 [] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [201s]
+  refine level 19 [] free 11 -> level 20
+   try level 20 [] L=48->144: {'classes': 64, 'survivors': 1, 'lifted': 1}  [315s]
+    OPEN  level 20 [] free 11
+   try level 20 [20] L=36->108: {'classes': 4, 'survivors': 64, 'lifted': 9}  [378s]
+DEAD  level 20 [20] free 10: base L=48 (9 primes, 2^59) + 2 extras (Lx=144); base survivors 0, lifted 0  [393s]
+   try level 19 [19] L=36->108: {'classes': 4, 'survivors': 14, 'lifted': 3}  [413s]
+DEAD  level 19 [19] free 10: base L=48 (9 primes, 2^59) + 2 extras (Lx=144); base survivors 0, lifted 0  [425s]
+empty: OPEN LEAVES [(20, [])]; rows 2; 425s

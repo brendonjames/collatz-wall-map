@@ -1,0 +1,36 @@
+# E2.1 decoupling lemma (PROVED: uniqueness of division by 3^p)
+  even K: 2^(q+r) = 2^r * 3^p + 2^r d  with 0 < 2^r d < 3^p  =>  trits >= p are those of 2^r, trits < p are those of 2^r d.
+  odd  K: 2^(q+r) = (2^r - 1) * 3^p + (3^p - 2^r d)  with 0 < 2^r d <= 3^p  =>  upper block 2^r - 1, lower block 3^p - 2^r d.
+  K= 2 (even, q=2): window r = 0..1: r=0:ALIVE, r=1:upper block
+  K= 3 (odd , q=3): window r = 0..3: r=0:lower block, r=1:lower block, r=2:lower block, r=3:upper block
+  K= 4 (even, q=8): window r = 0..4: r=0:ALIVE, r=1:upper block, r=2:lower block, r=3:upper block, r=4:upper block
+  K= 5 (odd , q=19): window r = 0..6: r=0:lower block, r=1:lower block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:lower block, r=6:upper block
+  K= 6 (even, q=65): window r = 0..6: r=0:lower block, r=1:upper block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:upper block, r=6:upper block
+  K= 7 (odd , q=84): window r = 0..8: r=0:lower block, r=1:lower block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:lower block, r=6:upper block, r=7:upper block, r=8:lower block
+  K= 8 (even, q=485): window r = 0..9: r=0:lower block, r=1:upper block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:upper block, r=6:upper block, r=7:upper block, r=8:lower block, r=9:upper block
+  K= 9 (odd , q=1054): window r = 0..14: r=0:lower block, r=1:lower block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:lower block, r=6:upper block, r=7:upper block, r=8:lower block, r=9:upper block, r=10:upper block, r=11:upper block, r=12:upper block, r=13:upper block, r=14:upper block
+  K=10 (even, q=24727): window r = 0..15: r=0:lower block, r=1:upper block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:upper block, r=6:upper block, r=7:upper block, r=8:lower block, r=9:upper block, r=10:upper block, r=11:upper block, r=12:upper block, r=13:upper block, r=14:upper block, r=15:upper block
+  K=11 (odd , q=50508): window r = 0..17: r=0:lower block, r=1:lower block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:lower block, r=6:upper block, r=7:upper block, r=8:lower block, r=9:upper block, r=10:upper block, r=11:upper block, r=12:upper block, r=13:upper block, r=14:upper block, r=15:upper block, r=16:upper block, r=17:upper block
+  K=12 (even, q=125743): window r = 0..18: r=0:lower block, r=1:upper block, r=2:lower block, r=3:upper block, r=4:upper block, r=5:upper block, r=6:upper block, r=7:upper block, r=8:lower block, r=9:upper block, r=10:upper block, r=11:upper block, r=12:upper block, r=13:upper block, r=14:upper block, r=15:upper block, r=16:upper block, r=17:upper block, r=18:upper block
+  -> only n = 2 and n = 8 survive any window; inside every even window the upper block 2^r must itself be in C3 (r in {0,2,8}),
+     and in every odd window the lower block 3^p - 2^r|d| starts with the 2-run of P0.1b.
+  window sizes ~ log2(q_(K+1)): the windows cover a vanishing share of n (about log2 q_(K+1) values per convergent).
+# E2.2 the decoupling lemma IS the top-trit sieve: upper block = floor(2^n / 3^p) = the top trits of 2^n
+  Multi-scale sieve: keep n only if the top j trits of 2^n are all 0/1. Measured on n in [9, 100000] vs exact log-measure.
+  top-trit extraction cross-checked against exact integers for n <= 3000, j = 1, 5, 10.
+   top  1 trits in {0,1}: survivors  63087 / 99992 = 0.63092   exact log-measure 0.63093   (2/3)^j-scale ratio 0.9464
+   top  2 trits in {0,1}: survivors  46494 / 99992 = 0.46498   exact log-measure 0.46497   (2/3)^j-scale ratio 1.0462
+   top  3 trits in {0,1}: survivors  32294 / 99992 = 0.32297   exact log-measure 0.32297   (2/3)^j-scale ratio 1.0900
+   top  4 trits in {0,1}: survivors  21850 / 99992 = 0.21852   exact log-measure 0.21853   (2/3)^j-scale ratio 1.1063
+   top  5 trits in {0,1}: survivors  14638 / 99992 = 0.14639   exact log-measure 0.14642   (2/3)^j-scale ratio 1.1119
+   top  6 trits in {0,1}: survivors   9778 / 99992 = 0.09779   exact log-measure 0.09778   (2/3)^j-scale ratio 1.1138
+   top  7 trits in {0,1}: survivors   6516 / 99992 = 0.06517   exact log-measure 0.06523   (2/3)^j-scale ratio 1.1144
+   top  8 trits in {0,1}: survivors   4348 / 99992 = 0.04348   exact log-measure 0.04349   (2/3)^j-scale ratio 1.1147
+   top  9 trits in {0,1}: survivors   2891 / 99992 = 0.02891   exact log-measure 0.02900   (2/3)^j-scale ratio 1.1147
+   top 10 trits in {0,1}: survivors   1918 / 99992 = 0.01918   exact log-measure 0.01933   (2/3)^j-scale ratio 1.1148
+   top 11 trits in {0,1}: survivors   1237 / 99992 = 0.01237   exact log-measure 0.01289   (2/3)^j-scale ratio 1.1148
+   top 12 trits in {0,1}: survivors    837 / 99992 = 0.00837   exact log-measure 0.00859   (2/3)^j-scale ratio 1.1148
+   top 13 trits in {0,1}: survivors    561 / 99992 = 0.00561   exact log-measure 0.00573   (2/3)^j-scale ratio 1.1148
+   top 14 trits in {0,1}: survivors    379 / 99992 = 0.00379   exact log-measure 0.00382   (2/3)^j-scale ratio 1.1148
+  The surviving share falls like (2/3)^j: every extra trit read costs a factor 2/3. Killing every n <= N needs j ~ log3 N,
+  which is the standing count 2N^(log3 2) again. The convergent windows add nothing beyond reading top trits.

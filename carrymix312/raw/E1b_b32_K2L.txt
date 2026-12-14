@@ -1,0 +1,2 @@
+B32   W=13 K2L: DEAD after 12 rounds (135703 rows); certificate 32 seeds, verified True  [88s]
+B32   W=14 K2L: DEAD after 0 rounds (258867 rows); certificate 32 seeds, verified True  [30s]

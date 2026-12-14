@@ -1,0 +1,26 @@
+# Build 411 armor: keep compiled output, caches and scratch out of git.
+# Sources (.c .h .py .sh), docs (.md), data (.json .jsonl .txt .log) and certificates stay tracked.
+
+# Python bytecode caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled C output (sources are kept; rebuild commands live in each build's .md)
+*.o
+*.so
+*.dylib
+*.dSYM/
+*.bin
+*.out
+a.out
+# Extensionless compiled executable, if ever regenerated next to its source
+multibinge358/scripts/cb358
+
+# OS / editor scratch
+.DS_Store
+*.swp
+*~
+
+# Regenerable scratch dumps above GitHub's 95 MB safety line go here by exact path
+# (none in Builds 278-411 as of Build 411).

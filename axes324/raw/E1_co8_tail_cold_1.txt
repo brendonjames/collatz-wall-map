@@ -1,0 +1,13 @@
+# co-weight s = 8 folded tail: leaf (j,[j]), j >= 21; n = -1 mod 3^20, n even; residues j mod 432: [216, 217, 218, 219, 220]... (216)
+  max v3(2-clock) over all lens primes = 18 <= EFOLD = 20: the verdict depends on j only through j mod 432
+  j = 216 mod 432: dead  base 965920  kills {282429005041: 965920}  [20s]
+  j = 217 mod 432: dead  base 1008128  kills {282429005041: 1008128}  [19s]
+  j = 218 mod 432: dead  base 3306080  kills {282429005041: 3306080}  [21s]
+  j = 219 mod 432: dead  base 5576672  kills {282429005041: 5576672}  [24s]
+  j = 220 mod 432: dead  base 6457792  kills {282429005041: 6457792}  [25s]
+  j = 221 mod 432: dead  base 1957440  kills {282429005041: 1957440}  [22s]
+  j = 222 mod 432: dead  base 4549280  kills {282429005041: 4549280}  [24s]
+  j = 223 mod 432: dead  base 4896928  kills {282429005041: 4896928}  [23s]
+  j = 224 mod 432: dead  base 2942976  kills {282429005041: 2942976}  [22s]
+  j = 225 mod 432: dead  base 3720320  kills {282429005041: 3720320}  [22s]
+  j = 226 mod 432: dead  base 3694336  kills {282429005041: 3694336}  [23s]

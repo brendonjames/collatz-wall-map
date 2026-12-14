@@ -1,0 +1,17 @@
+=== CTRL lethal controls ===
+[5x+1 / B_5] the same clock law holds with 5 = 1 + 4: v_2(5^x - 1) = 2 + v_2(x), so for u = 3 mod 4,
+  v_2(5^m u + 1) = 2 + v_2(m - m_hat_5(u)): 0 failures (u < 400, m < 150). The law lives on divergent 5x+1 too, so it
+  can never prove convergence by itself: it is a bookkeeping law for tanks, machine-blind.
+[negative cycles] u = -1: 9^m (-1) + 1 = 1 - 9^m, root m_hat = 0, an integer: fuel 3 + v_2(m) + 2. The ghost itself is the case where the
+  2-adic clock time is a genuine integer. Checked: True
+  -17 (3x+1 negative cycle) and -1: their 3x+1 runs are single-ghost; no handoff, the law is vacuous there.
+[rational ghosts 76/5, 251/13] u may be any 2-adic unit, rationals with odd denominators included:
+  u = 76/5: u = 4 mod 8, fuel constant 2
+  u = 251/13 (= 7 mod 8 2-adically): law holds for m < 150 with 0 failures. Rational starts obey the same clock.
+  u = -7/5: u = 5 mod 8, fuel constant 3
+  u = 23/13: u = 3 mod 8, fuel constant 4
+[B_3 / halving] B_3 has one odd branch per return and one ghost (-1 type); halving has none. No handoff: nothing to measure.
+[base 5 {0,1} analogue of #406] 2^n = 1 mod 5 needs 4 | n; 16 = 1 + 15 and v_5(log 16) = 1, so every K = 1 mod 5 (digits {0,1} or not)
+  has an exact 5-adic root (199 K checked mod 5^11: True). Same no-go: one place alone never kills a K.
+[base 4] 2^(2k) = 4^k is always a {0,1} string in base 4: every root is a genuine integer, infinitely many true solutions.
+  The lens says "root exists" for all of them and is right: it raises no false alarm, and it cannot tell real from ghost.

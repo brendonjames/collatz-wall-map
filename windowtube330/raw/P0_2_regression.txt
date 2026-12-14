@@ -1,0 +1,13 @@
+cell [4171,4172] B32 (9,3,4), BLK 128
+1 thread: EXTINCT 226797 peak 4986 wall 32.68s (317 serial: 80.99s cpu)
+4 threads: EXTINCT 226797 peak 4986 wall 9.69s
+per-step counts t=0..226797 vs 317 STEP lines: identical (cmp)
+last survivor (t=226796) L and R endpoints equal as exact rationals (38670-bit numerators)
+
+B5 [77,78] (5,2,2): EXTINCT 5476 peak 258
+
+[122224,122225] BLK 128 run: n(100050)=6260  n(460050)=22537
+[122224,122225] BLK 150 run: ALIVE 460050 n 22537 peak 23969 wall 465.52s
+317: t=460050 n=22537 | 330: next=460051 n=22537 BLK=150
+pieces compared 22537 (as sorted sets), mismatches 0, max numerator bits 78477
+STATE_IDENTICAL

@@ -1,0 +1,6 @@
+B32   W=15 K2L: DEAD after 0 rounds (73219 rows); certificate 32 seeds, verified True  [6s]
+B32   W=16 K2L: DEAD after 0 rounds (75172 rows); certificate 32 seeds, verified True  [6s]
+B32   W=17 K2L: DEAD after 0 rounds (76524 rows); certificate 32 seeds, verified True  [6s]
+B32   W=18 K2L: DEAD after 0 rounds (77373 rows); certificate 32 seeds, verified True  [6s]
+B32   W=19 K2L: DEAD after 0 rounds (77957 rows); certificate 32 seeds, verified True  [7s]
+B32   W=20 K2L: DEAD after 0 rounds (78493 rows); certificate 32 seeds, verified True  [7s]

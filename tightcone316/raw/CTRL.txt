@@ -1,0 +1,60 @@
+# Build 316 controls
+B52 cycle through 5: length 134 max 1072610 U 101 K 235
+  pure lap sum log2(5^U/2^K) = -0.485262416376
+  perturbed lap sum at Y0=2^6: -0.0388528376725  (true lap sum = 0 exactly; all cycle values < 2^21 < 2^32)
+  perturbed lap sum at Y0=2^32: -0.485262409699  (true lap sum = 0 exactly; all cycle values < 2^21 < 2^32)
+ghost -5: weight of -5 mod 2^64 = 63 -> infinite 2-adic weight, never in a weight-capped tree
+ghost -9: weight of -9 mod 2^64 = 63 -> infinite 2-adic weight, never in a weight-capped tree
+rational 76/5: 2-adic image mod 2^64 has weight 33 (periodic expansion, infinite weight unless it is a nonneg integer)
+rational 251/13: 2-adic image mod 2^64 has weight 33 (periodic expansion, infinite weight unless it is a nonneg integer)
+
+B32 min_theta Psi(0,theta) = 0.510665821058 theta 3.9007648
+   x* = 0.281498276135  growth 1/x* = 3.55241962306  theta* = 3.289047703
+B52 min_theta Psi(0,theta) = 0.999969587427 theta 0.010252367
+   x* = 1.731500376e-5  growth 1/x* = 57753.3804704  theta* = 0.01023347012
+B53 min_theta Psi(0,theta) = 1.0 theta 0.0
+   x* = 0: no exponential weight price; weight-capped tree is heuristically infinite
+
+## exact-rational generic cone trees (ctrl316.py)
+B32 Kmax 10 MCAP 300 Y0 2^32: CLOSED after 840 nodes, depth-capped leaves 0
+  W 0 1 1 0
+  W 1 0 1 0
+  W 2 1 2 1
+  W 3 1 3 1
+  W 4 3 6 3
+  W 5 4 10 4
+  W 6 6 16 5
+  W 7 23 39 8
+  W 8 59 98 11
+  W 9 190 288 18
+  W 10 552 840 23
+  deepest depth 23 word lLlllSLlLlHLlLLlSllLHLL
+B52 Kmax 2 MCAP 40 Y0 2^6: CLOSED after 81 nodes, depth-capped leaves 2
+  W 0 1 1 0
+  W 1 1 2 1
+  W 2 79 81 40
+  deepest depth 40 word LHSlHLLHlHHLlHLHHSllHLHHHLLHHSlHHlLHSSSS
+B52 Kmax 2 MCAP 300 Y0 2^32: CLOSED after 264 nodes, depth-capped leaves 0
+  W 0 1 1 0
+  W 1 1 2 1
+  W 2 262 264 133
+  deepest depth 133 word LHSlHLLHlHHLlHLHHSllHLHHHLLHHSlHHlLHSSSSlLLLHSHlHHHHLSHHSSSHHHSHHHlHLHLHSHHHHlHHHHHlHlLSSSHSlLHHHHHSLSHlSHHHHHSHHHLHHllLHHLHHHSSHHHSH
+B52 Kmax 4 MCAP 300 Y0 2^32: NODECAP after 3000001 nodes, depth-capped leaves 20233
+  W 0 1 1 0
+  W 1 0 1 0
+  W 2 133 134 133
+  W 3 16833 16967 300
+  W 4 2983034 3000001 300
+  deepest depth 300 word lHLLlHHSlHLLSLHHHlSlllSHSHSHLSlSHSLLHlHLSSHHSHSHSSHSSLLSHHSHHSSlHHSLllSHSLHHSLHHSlHSSHSLHHHlSSHSHSHHSLlHLlSSHLSHHHHSLSHlHHSlHlHHSlLHHSLSLHHHHSHSHHSHlHSSHHLHHSSSlHHSHHHSHHSHSlHHLLSSlSHHHSHSSHSHHSLLSHLL
+B53 Kmax 2 MCAP 300 Y0 2^32: CLOSED after 314 nodes, depth-capped leaves 1
+  W 0 1 1 0
+  W 1 2 3 2
+  W 2 311 314 300
+  deepest depth 300 word qHq12H121111HH3HHH1H32H1HH3q111HH233HqHHHqqH33HHH12211H111H13H2HH1HHHHHH123HHHH1H1qH1H3q21H2H1HHqH1H3112232HHHHH23H2qHH3HHHH1HHHHqHHH222H12HHHH1H1213H111H3HHHH1HHH123H2H1HHHH11HHq12Hq232H2H1HH11qHq2HH
+B53 Kmax 4 MCAP 300 Y0 2^32: NODECAP after 3000001 nodes, depth-capped leaves 21622
+  W 0 1 1 0
+  W 1 0 1 0
+  W 2 57 58 57
+  W 3 11966 12024 300
+  W 4 2987977 3000001 300
+  deepest depth 300 word q1q11H2113H1HH1H12H123HHHqH31H1H1H3HHH1HHHH1qHqHH1HH2HH3HHH11H1112HHH3HH1H22HH1H2HHHHHH2HHH1HHH1H1H1111H22H2HHHHH111Hq21qHH2121211HHHHH1HH1H2H11q1q1H2HH1HHHHH11HHHHH23q2HHHHHH212HHHH1H2HqH1H22HH3H1H13

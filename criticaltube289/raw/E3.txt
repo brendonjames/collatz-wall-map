@@ -1,0 +1,11 @@
+=== E3.1 component-to-word: is the letter constant on a surviving component? ===
+  letter at step j: L if {a_j/8} in [0, 4/9], L' if in [5/9, 1). The cut separates 4/9|5/9, but the letter ALSO
+  flips at {a_j/8} = 0 (an integer of the cell coordinate x), and a surviving component [k+5/9, k+1+4/9] contains
+  the integer k+1 in its interior. So a component can carry two words; count it exactly.
+  [64, 128]: t=5: 37 comps / 64 words / 2^t | t=10: 39 comps / 84 words / 2^t | t=20: 63 comps / 139 words / 2^t | t=40: 68 comps / 102 words / 2^t | t=80: 104 comps / 198 words / 2^t | t=160: 102 comps / 173 words / 2^t | t=320: 3 comps / 5 words / 2^t
+  [256, 512]: t=5: 146 comps / 242 words / 2^t | t=10: 201 comps / 337 words / 2^t | t=20: 259 comps / 393 words / 2^t | t=40: 229 comps / 415 words / 2^t | t=80: 286 comps / 470 words / 2^t | t=160: 161 comps / 314 words / 2^t | t=320: 56 comps / 93 words / 2^t | t=400: 25 comps / 41 words / 2^t
+  [512, 1024]: t=5: 284 comps / 506 words / 2^t | t=10: 432 comps / 712 words / 2^t | t=20: 484 comps / 835 words / 2^t | t=40: 558 comps / 961 words / 2^t | t=80: 587 comps / 990 words / 2^t | t=160: 521 comps / 881 words / 2^t | t=320: 542 comps / 995 words / 2^t | t=400: 738 comps / 1273 words / 2^t
+
+=== E3.2 the word-collapse ratio vs integers ===
+  integers u0 in [512, 1024] still relaying: t=0: 128, t=1: 32, t=2: 8, t=3: 0
+  real components at t = 5, 10, 20, 40: 284, 432, 484, 558  (2^40 = 1099511627776)

@@ -1,0 +1,17 @@
+xi*** = 611124867388476919793180554305274984738484161644619/5000000000000000000000000000000000000000000000 (+- 1e-46): itinerary certified for the first 882 steps (ok)
+  first 60 letters: LlLLllLlLLllLLLLlLLLLllllLlLlLLLLllLLLLlllLlLLLllLLLLLlLLLLL
+  L fraction over 882 steps: 0.4966
+  tau_0 = -0.357823063806650 (+- 1.5e-45);  Z_0 = xi - tau_0 = 122225.331300759193255;  D_0 = -0.668699240809391
+  => xi*** is the shadow of an integer relay start z_0 iff D_0 = 0.  |D_0| = 0.668699 >> error 1.6e-45: NOT a shadow at t = 0.
+  integers y0 with xi*** in (y0+5, y0+9): [122216, 122217, 122218, 122219]; letter-legal (y0 = 3, 7 mod 8): [122219]
+    y0 = 122216: y0 mod 8 = 0: no relay step at all
+    y0 = 122217: y0 mod 8 = 1: no relay step at all
+    y0 = 122218: y0 mod 8 = 2: no relay step at all
+    y0 = 122219: relay 1 steps, word L; depth-1 shadow interval [122224.000000, 122227.555556] contains xi***: True; words agree for 1 steps
+
+  defect trajectory D_t, t < 482: range [-2.4521, +2.6451] (bound +-32/9 = 3.5556)
+  D_(t+1) - (9/8) D_t is an integer at every step: True; kicks used: [-3, -2, -1, 0, 1, 2, 3]
+  closest approach of D_t to an integer: 7.633e-04  (0 would mean x_t is an integer-relay shadow)
+  D_t histogram over 8 equal bins of [-32/9, 32/9]: [0, 16, 105, 122, 119, 95, 25, 0]
+
+319 champion X (227 bits): relay 78 steps; depth-78 shadow interval width 4.094e-04 in xi

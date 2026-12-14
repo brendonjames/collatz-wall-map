@@ -1,0 +1,20 @@
+# Build 301 E2: Route B, the s = 3k - 1 quadratic three-way split
+
+  x = A + 3^k B, A in C_k, B = B0 + 3^(k-1) B1 (B0 in D_(k-1), B1 in D_k).  With w = A^-1 B mod 3^(2k-1):
+  F = sum_A chi(A) Q(A) G_k(alpha A^-1),  Q(A) = sum_{B0} e(alpha (A^-1 B0 - 2^-1 3^k A^-2 B0^2) / 3^(2k-1)).  B1 drops out of the square.
+  k = 2, s = 5: identity error 1.5e-13 (54 primitive h).  max_h: |F|/|C_s| = 0.3632; triangle over A = 0.3648; Cauchy-Schwarz = 0.3659; mean |Q|^2 / 2^(k-1) = 1.785
+      Build 278 bound at s = 5: 0.6124;  per-trit of CS value: 0.8179
+  k = 3, s = 8: identity error 2.3e-11 (1458 primitive h).  max_h: |F|/|C_s| = 0.2134; triangle over A = 0.2264; Cauchy-Schwarz = 0.2466; mean |Q|^2 / 2^(k-1) = 2.165
+      Build 278 bound at s = 8: 0.4593;  per-trit of CS value: 0.8395
+  k = 4, s = 11: identity error 2.5e-09 (3029 primitive h).  max_h: |F|/|C_s| = 0.1060; triangle over A = 0.1206; Cauchy-Schwarz = 0.1298; mean |Q|^2 / 2^(k-1) = 2.091
+      Build 278 bound at s = 11: 0.3977;  per-trit of CS value: 0.8306
+  k = 5, s = 14: identity error 2.0e-07 (3003 primitive h).  max_h: |F|/|C_s| = 0.0312; triangle over A = 0.0461; Cauchy-Schwarz = 0.0588; mean |Q|^2 / 2^(k-1) = 2.215
+      Build 278 bound at s = 14: 0.2983;  per-trit of CS value: 0.8167
+
+  What a proof gets from this split (PROVED arithmetic):
+   trivial |Q| <= 2^(k-1):           |F|/|C_s| <= (3/4)^(k/2) * const  -> (3/4)^(1/6) = 0.9532 per trit (WORSE than 0.9306)
+   square-root Q (|Q|^2 ~ 2^(k-1)):  (3/8)^(k/2) * const              -> (3/8)^(1/6) = 0.8491 per trit
+  The gap is exactly a mean-square bound for Q over A in C_k: sum_A |Q(A)|^2 = sum_{B0,B0'} sum_{A in C_k} e(alpha(A^-1 d - 2^-1 3^k A^-2 d d'))
+  with d = B0 - B0', d' = B0 + B0'.  The inner sum is an exponential sum over Cantor INVERSES: the same object as F itself.
+  Completing A to all units mod 3^(2k-1) pays (3/2)^(2k-1) against a gain of at most 2^(k-1): a net loss (Build 279 Prop 1.3 logic).
+  Verdict Route B: the cancellation is REAL (mean |Q|^2/2^(k-1) stays O(1) above), but no self-contained count reaches it. OBSTRUCTED.

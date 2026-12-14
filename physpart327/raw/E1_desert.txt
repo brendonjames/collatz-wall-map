@@ -1,0 +1,9 @@
+E1.1 zero-desert witnesses N = 2^(3m+2) - 9 (B32), relay length m + l, desert at depth m+1 = l - 1
+  m = 1: relay 3 = m + 2; node at depth 2 with desert 1
+  m = 7: relay 10 = m + 3; node at depth 8 with desert 2
+  m = 24: relay 29 = m + 5; node at depth 25 with desert 4
+  m = 295: relay 301 = m + 6; node at depth 296 with desert 5
+  m = 704: relay 711 = m + 7; node at depth 705 with desert 6
+  C census cross-check (depth <= 22): every witness desert appears in desert_B32.txt at its depth: 21/21 OK
+  exact M_1(N_1; 1/2) = 1.500000 >= 1  (3/2)
+  exact M_2(N_7; 1/2) = 2.250000 >= 1  (9/4)

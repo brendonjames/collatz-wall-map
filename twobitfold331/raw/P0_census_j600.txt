@@ -1,0 +1,11 @@
+two-bit values 2^i + 2^j (0 <= i < j <= 600) with ternary digits in {0,1}:
+  i=0 j=1 value=3 weight=1
+  i=0 j=3 value=9 weight=1
+  i=1 j=3 value=10 weight=2
+  i=2 j=3 value=12 weight=2
+  i=2 j=5 value=36 weight=2
+  i=3 j=5 value=40 weight=4
+  i=8 j=9 value=768 weight=4
+  i=5 j=10 value=1056 weight=4
+  i=8 j=11 value=2304 weight=4
+by weight: {1: 2, 2: 3, 4: 4}

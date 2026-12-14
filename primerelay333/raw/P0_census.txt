@@ -1,0 +1,15 @@
+P0.1 base-5 two-bit census, 0 <= i < j <= 5000: 4 values  (5.9s)
+  one-bit 2^n in C_5, n <= 5000: n in [0]
+  i    j   value            w  o(odd exps)  5-exponents
+  0    2    5                1  1            [1]
+  1    2    6                2  1            [0, 1]
+  1    7    130              2  2            [1, 3]
+  4    14   16400            4  1            [2, 3, 4, 6]
+  (filter survivor 0,4,6 = 81 has ternary weight 1, not 2)
+P0.2 three-bit weight-2 census, all 0 <= i < j < k <= 5000: 4 solutions from 5 filter survivors
+  i  j   k    a  b   value
+  1  4   6    0  4   82
+  2  3   4    0  3   28
+  2  4   6    1  4   84
+  2  6   8    4  5   324
+  i-pin check (i in {1,2}, i = 1 iff b - a even): True

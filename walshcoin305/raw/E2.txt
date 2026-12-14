@@ -1,0 +1,20 @@
+# Build 305 E2: base-(8/9) 2-adic digits of Z = -(y0 + 5)/4 and B_{3,2} relays
+  recursion: d_j = Z_j mod 8, Z_(j+1) = (9 Z_j - d_j)/8.  With y_j = -4 Z_j - 5 this is y_(j+1) = (9 y_j + 5 + 4 d_j)/8:
+  d = 0 is L ((9y+5)/8), d = 1 is L' ((9y+9)/8); d = 2..7 are the "illegal" steps (9y + 13..33)/8 that keep y = 3 mod 4.
+  10000 random y0 = 3 mod 4 (up to 62 bits): relay length = (#leading digits in {0,1}) + 1: 10000/10000
+   (the extra +1: the last long step lands on y = 1 mod 4, i.e. an illegal digit is the *next* step; digits read "long AND stays long")
+  digit frequencies over 400000 digits: [0.1243, 0.1259, 0.1235, 0.1257, 0.1252, 0.1247, 0.1253, 0.1254]  (uniform 0.125)
+  y0 = -5: Z = 0, digits [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  y0 = -9: Z = 1, digits [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  Z = 1: sum_j 8^j/9^(j+1) = (1/9)/(1 - 8/9) = 1 in R and in Z_2 (|8/9|_2 = 1/8 < 1): -9 <-> 1^inf.  Z = 0: -5 <-> 0^inf.
+  Eventually periodic {0,1} digit strings: their sum is the same rational in R and in Z_2, and lies in [0, 1] (R-sum of nonneg terms <= 1):
+    (0)^inf -> Z = 0 = 0.000000;  2-adic digits of that rational: 000;  y0 = -4Z - 5 = -5
+    (1)^inf -> Z = 1 = 1.000000;  2-adic digits of that rational: 111;  y0 = -4Z - 5 = -9
+    (01)^inf -> Z = 8/17 = 0.470588;  2-adic digits of that rational: 010101;  y0 = -4Z - 5 = -117/17
+    (10)^inf -> Z = 9/17 = 0.529412;  2-adic digits of that rational: 101010;  y0 = -4Z - 5 = -121/17
+    (001)^inf -> Z = 64/217 = 0.294931;  2-adic digits of that rational: 001001001;  y0 = -4Z - 5 = -1341/217
+    (011)^inf -> Z = 136/217 = 0.626728;  2-adic digits of that rational: 011011011;  y0 = -4Z - 5 = -1629/217
+    (0001)^inf -> Z = 512/2465 = 0.207708;  2-adic digits of that rational: 000100010001;  y0 = -4Z - 5 = -14373/2465
+  So no eventually periodic digit string gives Z <= -2 (y0 >= 3): only a non-periodic {0,1} string could, and then its real sum
+  (in [0,1]) and its 2-adic value (a negative integer) disagree.  PROVED (one line each).
+  longest {0,1}-digit prefixes for y0 < 2^22 (y0 = 3 mod 4): [(9, 3702551), (9, 794135), (8, 4165371), (8, 3753975), (8, 3741207), (8, 3715319)]

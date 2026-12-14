@@ -1,0 +1,15 @@
+co-weight s = 6, level k = 10, c = 1: base Lb = 144, J = 6, primes [17, 19, 37, 73, 97, 193, 577, 769] (59 bits), A = 7
+  coset lens A (d | 144): [5, 7, 13, 41, 757, 6481, 530713, 1418632417, 282429005041, 56227703611393]
+  coset lens B (d | 432, lift 3): [109, 433, 2161, 8209, 15121, 19441, 19927, 1155169, 10512289, 16569793, 3958044610033, 150094634909578633]
+  coset lens C (d | 576, lift 4): [1153, 7297, 64513, 68737, 76801, 21523361, 96948097, 24127552321, 70613232600577, 77826286120321, 926510094425921]
+    sides r=0: sorted h=0 (1), query g=0 x D (144)
+    sides r=1: sorted h=1 (144), query g=0 x D (144)
+    sides r=2: sorted h=2 (10440), query g=0 x D (144)
+    sides r=3: sorted h=2 (10440), query g=1 x D (20736)
+    sides r=4: sorted h=3 (508080), query g=1 x D (20736)
+    sides r=5: sorted h=3 (508080), query g=2 x D (1503360)
+    sides r=6: sorted h=4 (18671940), query g=2 x D (1503360)
+  {'patterns': 848, 'classes': 54272, 'base': 1259, 'killA': 1259, 'killB': 0, 'killC': 0, 'alive': 0, 'overflow': 0, 'time': 120.6}
+  kills by prime: {757: 1148, 6481: 76, 530713: 24, 282429005041: 11}
+  small solutions (D <= k+1, direct): n = []
+  VERDICT s = 6: CLOSED

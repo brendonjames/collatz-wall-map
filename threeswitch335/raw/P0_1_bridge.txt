@@ -1,0 +1,18 @@
+X1  midpoint centring (exact on every residue and 3000 random 300-bit integers)
+  B32: z = y + 7: z' = (9 z +- 2)/8, letters z = 2 / 6 mod 8: True;  |tau| <= 2;  sigma = -1 forces tau in [-2, 14/9], frac(x) in [0, 4/9]  (gap starts at 4/9: exact = True)
+  B5: z = y + 2: z' = (5 z +- 1)/4, letters z = 1 / 3 mod 4: True;  |tau| <= 1;  sigma = -1 forces tau in [-1, 3/5], frac(x) in [0, 2/5]  (gap starts at 2/5: exact = True)
+  C2: z = y + 0: z' = (3 z +- 1)/2, letters z = 1 / 3 mod 4: True;  |tau| <= 1;  sigma = -1 forces tau in [-1, 1/3], frac(x) in [0, 1/3]  (gap starts at 1/3: exact = True)
+
+X2  shadow theorem: every integer relay prefix of length n puts its whole depth-n shadow interval on the relay's side of the gap
+  B32: 8692 integer seeds, 11573 relay steps: depth-n shadow interval sits on the relay's side of the gap at every step: True
+  B5: 8692 integer seeds, 17414 relay steps: depth-n shadow interval sits on the relay's side of the gap at every step: True
+  C2: 1023 odd u, 60 steps each (never stops): shadow on the right side every step: True
+
+C3  ghosts: the real shadows of the ghost fixed points
+  B32 ghost y =  -5 (z =   2): word all -1 for 200 steps; shadow Xi in [+0.000e+00, +2.353e-10]  -> Xi = 2 + (-2) = 0
+  B32 ghost y =  -9 (z =  -2): word all +1 for 200 steps; shadow Xi in [-2.353e-10, +0.000e+00]  -> Xi = -2 + (+2) = 0
+  B5 ghost y =  -1 (z =   1): word all -1 for 200 steps; shadow Xi in [+0.000e+00, +8.299e-20]  -> Xi = 1 + (-1) = 0
+  B5 ghost y =  -3 (z =  -1): word all +1 for 200 steps; shadow Xi in [-8.299e-20, +0.000e+00]  -> Xi = -1 + (+1) = 0
+  C2 ghost y =   1 (z =   1): word all -1 for 200 steps; shadow Xi in [+0.000e+00, +1.210e-35]  -> Xi = 1 + (-1) = 0
+  C2 ghost y =  -1 (z =  -1): word all +1 for 200 steps; shadow Xi in [-1.210e-35, +0.000e+00]  -> Xi = -1 + (+1) = 0
+  brief's x = (-5+7)/8 = 1/4 is NOT a tube point: frac((9/8)^t/4) enters (4/9,5/9) at t = 5. The ghost's shadow is z + tau = 2 - 2 = 0, i.e. x = 0.

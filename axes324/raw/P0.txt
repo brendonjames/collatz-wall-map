@@ -1,0 +1,32 @@
+anchor: 2^9 + 1 + 2(3^3 + 3^4 + 3^6 + ... + 3^11) = 531441 = 3^12 ? True
+trits of 2^8 padded to D = 12 (low first): [1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  prime 19: 3-clock 18, 2-clock 18
+  prime 41: 3-clock 8, 2-clock 20
+  prime 193: 3-clock 16, 2-clock 96
+  prime 257: 3-clock 256, 2-clock 16
+  v2(3^u - 1) = 1 (u odd), 2 + v2(u) (u even): checked u < 4000, 0 failures
+LEMMA (PROVED).  For every D0 >= 0 and all u, v >= 1:  3^D0 (3^u - 1) != 2^9 (2^v - 1).
+  1. 2^v - 1 is odd, so v2(3^u - 1) = 9: u is even and v2(u) = 7 exactly.
+  2. 16 | u and the 3-clock of 193 is 16, so 193 | 3^u - 1, so 193 | 2^v - 1, so the 2-clock 96 divides v: 16 | v.
+  3. The 2-clock of 257 is 16, so 257 | 2^v - 1, so 257 | 3^u - 1, so the 3-clock 256 divides u: v2(u) >= 8. Contradiction.
+  (19 and 41 are not needed: the 2-adic ceiling v2(u) = 7 alone feeds 193.)  D0 never enters, so the lemma kills the off-anchor
+  lift of 2^8 padded to ANY length, i.e. for every co-weight s >= 2 at once, and the anchor 2^0, 2^2 paddings die to the 2^6 lens.
+  box check D0 < 40, u < 300: 0 solutions
+  padded anchor n = 0: zeros (1, 2, 3, 4, 5, 6, 7, 8), D = 9: identity holds? True;  2^(n+1) = 2 is 0 mod 2^6? False
+  padded anchor n = 2: zeros (2, 3, 4, 5, 6, 7, 8, 9), D = 10: identity holds? True;  2^(n+1) = 8 is 0 mod 2^6? False
+  padded anchor n = 8: zeros (3, 4, 6, 7, 8, 9, 10, 11), D = 12: identity holds? True;  2^(n+1) = 512 is 0 mod 2^6? True
+planted c*2^n = 2423*2^13 = 19849216; trits (low first) [1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1]; high first 1101100110000011; runs of 1s = 4
+3-multisets mod 144: 508080 rows, built in 0.04s
+  planted path node k=2 bits 110 (free 6): ALIVE base 2 classes 7  [0.32s]
+  planted path node k=3 bits 1100 (free 6): ALIVE base 2 classes 7  [0.23s]
+  planted path node k=4 bits 11000 (free 6): ALIVE base 2 classes 7  [0.23s]
+  planted path node k=5 bits 110000 (free 6): ALIVE base 2 classes 7  [0.24s]
+  planted path node k=6 bits 1100000 (free 6): ALIVE base 2 classes 7  [0.24s]
+  planted path node k=7 bits 11000001 (free 5): ALIVE base 1 classes 7  [0.01s]
+  planted path node k=8 bits 110000011 (free 5): ALIVE base 1 classes 7  [0.01s]
+  planted path node k=9 bits 1100000110 (free 4): ALIVE base 1 classes 7  [0.12s]
+  planted path node k=10 bits 11000001100 (free 4): ALIVE base 1 classes 7  [0.05s]
+  planted path node k=11 bits 110000011001 (free 3): ALIVE base 1 classes 7  [0.02s]
+  real (c = 1) node 110 (free 6): DEAD base 0 kills {}  [2.0s]
+  real (c = 1) node 10 (free 6): ALIVE base 23616 kills {56227703611393: 23461, 1418632417: 2, 282429005041: 6, 15121: 106502, 10512289: 178, 16569793: 16, 433: 16, 1155169: 8}  [0.4s]
+  real (c = 1) node 11110 (free 6): ALIVE base 516 kills {56227703611393: 227, 6481: 288, 15121: 728}  [0.4s]

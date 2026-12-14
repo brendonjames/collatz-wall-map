@@ -1,0 +1,3 @@
+  [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+  [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+SELFTEST PASSED

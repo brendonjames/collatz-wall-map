@@ -1,0 +1,28 @@
+=== P0.1 the automaton of x2^k (base 3, outputs {0,1}) against Build 282 ===
+  k = 1: automaton count #(1 <= v < 3^11 : 2^1 v in C_3) = 2047, brute force = 2047, Build 282 = 2047: True
+  k = 2: automaton count #(1 <= v < 3^11 : 2^2 v in C_3) = 1551, brute force = 1551, Build 282 = 1551: True
+  k = 3: automaton count #(1 <= v < 3^11 : 2^3 v in C_3) = 1035, brute force = 1035, Build 282 = 1035: True
+  k = 4: automaton count #(1 <= v < 3^11 : 2^4 v in C_3) = 1039, brute force = 1039, Build 282 = 1039: True
+  k = 5: automaton count #(1 <= v < 3^11 : 2^5 v in C_3) = 771, brute force = 771, Build 282 = 771: True
+  k = 6: automaton count #(1 <= v < 3^11 : 2^6 v in C_3) = 516, brute force = 516, Build 282 = 516: True
+  NOTE: the brief lists these as k = 0..5; Build 282's loop is k = 1..6 (2047 = 2^11 - 1 is doubling, a bijection onto even {0,1}-strings).
+=== P0.2 cosine products over one period of 3^j (and 5^j) mod 2^L ===
+  base 3, L = 2: period 2; product = 0.5;  all-odd product = 0.5 = 2^(1 - 2^(L-1)): True;  closed form 0.5: True
+  base 3, L = 3: period 2; product = 0.3535533905932737622;  all-odd product = 0.125 = 2^(1 - 2^(L-1)): True;  closed form 0.3535533905932737622: True
+  base 3, L = 4: period 4; product = 0.08838834764831844055;  all-odd product = 0.0078125 = 2^(1 - 2^(L-1)): True;  closed form 0.08838834764831844055: True
+  base 3, L = 5: period 8; product = 0.0055242717280199025344;  all-odd product = 0.000030517578125 = 2^(1 - 2^(L-1)): True;  closed form 0.0055242717280199025344: True
+  base 3, L = 6: period 16; product = 0.000021579186437577744275;  all-odd product = 4.6566128730773925781e-10 = 2^(1 - 2^(L-1)): True;  closed form 0.000021579186437577744275: True
+  base 3, L = 7: period 32; product = 3.2927225399135962334e-10;  all-odd product = 1.084202172485504434e-19 = 2^(1 - 2^(L-1)): True;  closed form 3.2927225399135962334e-10: True
+  base 3, L = 8: period 64; product = 7.6664670834168704072e-20;  all-odd product = 5.8774717541114375398e-39 = 2^(1 - 2^(L-1)): True;  closed form 7.6664670834168704072e-20: True
+  base 3, L = 9: period 128; product = 4.1560001335645899195e-39;  all-odd product = 1.7272337110188889251e-77 = 2^(1 - 2^(L-1)): True;  closed form 4.1560001335645899195e-39: True
+  base 3, L = 10: period 256; product = 1.2213386697554619509e-77;  all-odd product = 1.4916681462400413487e-154 = 2^(1 - 2^(L-1)): True;  closed form 1.2213386697554619509e-77: True
+  base 5, L = 2: period 1; product = 0.7071067811865475244;  all-odd product = 0.5 = 2^(1 - 2^(L-1)): True;  closed form 0.7071067811865475244: True
+  base 5, L = 3: period 2; product = 0.3535533905932737622;  all-odd product = 0.125 = 2^(1 - 2^(L-1)): True;  closed form 0.3535533905932737622: True
+  base 5, L = 4: period 4; product = 0.08838834764831844055;  all-odd product = 0.0078125 = 2^(1 - 2^(L-1)): True;  closed form 0.08838834764831844055: True
+  base 5, L = 5: period 8; product = 0.0055242717280199025344;  all-odd product = 0.000030517578125 = 2^(1 - 2^(L-1)): True;  closed form 0.0055242717280199025344: True
+  base 5, L = 6: period 16; product = 0.000021579186437577744275;  all-odd product = 4.6566128730773925781e-10 = 2^(1 - 2^(L-1)): True;  closed form 0.000021579186437577744275: True
+  base 5, L = 7: period 32; product = 3.2927225399135962334e-10;  all-odd product = 1.084202172485504434e-19 = 2^(1 - 2^(L-1)): True;  closed form 3.2927225399135962334e-10: True
+  base 5, L = 8: period 64; product = 7.6664670834168704072e-20;  all-odd product = 5.8774717541114375398e-39 = 2^(1 - 2^(L-1)): True;  closed form 7.6664670834168704072e-20: True
+  base 5, L = 9: period 128; product = 4.1560001335645899195e-39;  all-odd product = 1.7272337110188889251e-77 = 2^(1 - 2^(L-1)): True;  closed form 4.1560001335645899195e-39: True
+  base 5, L = 10: period 256; product = 1.2213386697554619509e-77;  all-odd product = 1.4916681462400413487e-154 = 2^(1 - 2^(L-1)): True;  closed form 1.2213386697554619509e-77: True
+  base 4 control: 4^j = 0 mod 2^L once 2j >= L, so cos(pi u 4^j / 2^L) = +-1 from then on: no decay at all.

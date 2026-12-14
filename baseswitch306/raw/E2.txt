@@ -1,0 +1,29 @@
+# Build 306 E2: cyclotomic box folding
+## E2.1 (PROVED) the integer box has no teeth for any m <= d: the box is c_r in [0, B_r], B_r = #{j <= d : j = r mod m} >= 1, and
+   >= 2 for every r once m <= (d + 1)/2.  Digits {0, 1, 2} in base 3 represent every residue mod 3^m - 1 (as 0 .. 3^m - 1), so EVERY
+   residue class, in particular 2^n mod 3^m - 1, is hit by some box vector.  For (d+1)/2 < m <= d some B_r = 1, and the box is the
+   digit set {0,1} on those columns: then it is #406 restricted to a few columns, again no new information beyond the digits.
+   n =        8, m =  2: d = 5, box c_r <= 3; expected box vectors per residue ~ (B+1)^m/(3^m - 1) = 10^0.3
+   n =        8, m =  3: d = 5, box c_r <= 2; expected box vectors per residue ~ (B+1)^m/(3^m - 1) = 10^0.0
+   n =      100, m = 12: d = 63, box c_r <= 6; expected box vectors per residue ~ (B+1)^m/(3^m - 1) = 10^4.4
+   n =   249968, m = 12: d = 157712, box c_r <= 13143; expected box vectors per residue ~ (B+1)^m/(3^m - 1) = 10^43.7
+   n =   249968, m = 36: d = 157712, box c_r <= 4381; expected box vectors per residue ~ (B+1)^m/(3^m - 1) = 10^113.9
+   n =  9076914, m = 36: d = 5726895, box c_r <= 159081; expected box vectors per residue ~ (B+1)^m/(3^m - 1) = 10^170.1
+## E2.2 the root-of-unity version (HEURISTIC count, PROVED congruence)
+   In Z[zeta_m]: (3 - zeta) | f(3) - f(zeta), norm of (3 - zeta) = Phi_m(3); so f(zeta) = 2^n mod (3 - zeta).  The candidates are
+   lattice points of the coset 2^n + (3 - zeta) whose every conjugate has |.| <= w.  Count ~ vol{|sigma(x)| <= w} / covol
+   = (pi w^2)^(phi/2) / (Phi_m(3) * sqrt|disc| / 2^(phi/2)) ~ (c w / 3)^phi(m): enormous once w >= 14 (the standing weight floor).
+   m =  3 (Phi_m(3) = 13), w =   4: ~4.46 candidates for f(zeta)
+   m =  3 (Phi_m(3) = 13), w =  14: ~54.7 candidates for f(zeta)
+   m =  3 (Phi_m(3) = 13), w = 100: ~2.79e+03 candidates for f(zeta)
+   m =  4 (Phi_m(3) = 10), w =   4: ~5.03 candidates for f(zeta)
+   m =  4 (Phi_m(3) = 10), w =  14: ~61.6 candidates for f(zeta)
+   m =  4 (Phi_m(3) = 10), w = 100: ~3.14e+03 candidates for f(zeta)
+   m =  6 (Phi_m(3) = 7), w =   4: ~8.29 candidates for f(zeta)
+   m =  6 (Phi_m(3) = 7), w =  14: ~102 candidates for f(zeta)
+   m =  6 (Phi_m(3) = 7), w = 100: ~5.18e+03 candidates for f(zeta)
+   m = 12 (Phi_m(3) = 73), w =   4: ~11.5 candidates for f(zeta)
+   m = 12 (Phi_m(3) = 73), w =  14: ~1.73e+03 candidates for f(zeta)
+   m = 12 (Phi_m(3) = 73), w = 100: ~4.51e+06 candidates for f(zeta)
+   So the cyclotomic norm bound bites only for w below ~3, where #406 is already settled by hand.  No teeth.
+## E2.3 near-misses: folded feasibility is identically 1 (E2.1), so it cannot correlate with the {0,1}-prefix depth j_min.

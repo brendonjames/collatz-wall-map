@@ -1,0 +1,6 @@
+base lens L=48 primes [5, 7, 13, 17, 73, 97, 193, 577, 769], J=6; ghost-killer prime 6481: ord_3 = 24, ord_2 = 810 = 2*3^4*5
+res   3 (j=147): base survivors 1, killed by 6481: 1  DEAD  [11s]
+res   3 (j=291): base survivors 1, killed by 6481: 1  DEAD  [21s]
+res  57 (j=201): base survivors 1, killed by 6481: 1  DEAD  [31s]
+res  57 (j=345): base survivors 1, killed by 6481: 1  DEAD  [41s]
+test: done

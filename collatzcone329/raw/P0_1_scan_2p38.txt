@@ -1,0 +1,4 @@
+T = x/2, (3x+1)/2: all 2 <= x0 < 2^38 checked (sieve mod 2^26, 1037374 survivor classes, 4096 starts each)
+direct range x0 < 67108864: max stopping time 376 at x0 = 63728127, non-dropping (cap 1e5) 0
+sieved range: max stopping time 547 at x0 = 12235060455 (dropped classes stop by step 26), non-dropping (cap 1e5) 0
+tau_max(2^38) = 547   wall 124.0 s

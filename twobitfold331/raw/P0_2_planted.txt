@@ -1,0 +1,4 @@
+planted P0: x=643 y=850 z=34851 i0=5394 | fold survivor found: True | lifted to e=16: 2 states, planted residues among them: True
+planted P1: x=819 y=2554 z=203579 i0=7333 | fold survivor found: True | lifted to e=16: 2 states, planted residues among them: True
+planted P2: x=183 y=2298 z=38903 i0=5020 | fold survivor found: True | lifted to e=16: 4 states, planted residues among them: True
+planted P3: x=231 y=3882 z=10423 i0=5555 | fold survivor found: True | lifted to e=16: 2 states, planted residues among them: True

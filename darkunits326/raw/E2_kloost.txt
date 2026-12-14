@@ -1,0 +1,2 @@
+lemma: 132 random (h, c1, c2), k = 2..4: K = 0 whenever v3(h) != v3(c1): 29 of 29; max |K| / (2 * 3^(k+j)) = 0.5770 (<= 1 required)
+completion at k = 4, one pair: |S| = 3.552; trivial bound 54; completed bound sum_h |c_h||K(h)| = 53.6  (ratio to trivial 0.99)

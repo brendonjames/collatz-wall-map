@@ -1,0 +1,9 @@
+E1.2 saddle: min_theta Psi(x*, theta) = 1
+  x*       = 0.281498276134876
+  theta*   = 3.28904770271098
+  gamma*=1/x* = 3.55241962306321   (tree growth per unit weight)
+  d log G/dx at x* = 2.11433081246;  typical weight per step of the counted nodes c_typ = x* G'/G = 0.595180478887  -> typical depth/weight 1.680162632
+  c_e* (first-moment min weight per step): x_e = 0.0727835319738, theta_e = 3.72749040891, c_e* = 0.183828140375  -> Emax(K) ~ K / c_e* = 5.439863548 K
+  x = 1 sanity: Psi(1, theta) = 2^-theta + (3/4)^theta + 2 (9/8)^theta;  min = 3.34026531363 at theta 2.191253466
+  same saddle with Build 303 Y0 = 64 slopes: x* = 0.26624533168, 1/x* = 3.75593439964, theta* = 3.095768352
+  Y0 = 64: c_e* = 0.170044752984

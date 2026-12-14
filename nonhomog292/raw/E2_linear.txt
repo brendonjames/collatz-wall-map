@@ -1,0 +1,13 @@
+# Build 292 E2: windows W(y) = ceil(c log2 y), exhaustive y in [2^10, 2^22)
+  vectorised return map checked exactly on 2000 random seeds x 34 returns (integer compare z >= y is exact).
+  c = 0.25: pure log2 fails (z >= y) on    12384 of 4193280 seeds (worst rise +1.020 at y = 1064951); log2 + psi(y mod 8): eps* = -1.0196
+  c = 0.33: pure log2 fails (z >= y) on     7717 of 4193280 seeds (worst rise +1.359 at y = 2692631); log2 + psi(y mod 8): eps* = -1.3594
+  c = 0.40: pure log2 fails (z >= y) on     1936 of 4193280 seeds (worst rise +1.529 at y = 1980635); log2 + psi(y mod 8): eps* = -1.5293
+  c = 0.50: pure log2 fails (z >= y) on      518 of 4193280 seeds (worst rise +1.699 at y = 794135); log2 + psi(y mod 8): eps* = -1.2842
+  c = 0.60: pure log2 fails (z >= y) on      113 of 4193280 seeds (worst rise +1.454 at y = 440315); log2 + psi(y mod 8): eps* = -0.7842
+  c = 0.75: pure log2 fails (z >= y) on       18 of 4193280 seeds (worst rise +0.700 at y = 16151); log2 + psi(y mod 8): eps* = -0.6998
+  c = 0.85: pure log2 fails (z >= y) on        3 of 4193280 seeds (worst rise +0.870 at y = 16151); log2 + psi(y mod 8): eps* = -0.1622
+  c = 1.00: pure log2 fails (z >= y) on        1 of 4193280 seeds (worst rise +0.625 at y = 16151); log2 + psi(y mod 8): eps* = +0.5702
+  c = 1.25: pure log2 fails (z >= y) on        0 of 4193280 seeds (worst rise -0.619 at y = 8183); log2 + psi(y mod 8): eps* = +1.6108
+  c = 1.50: pure log2 fails (z >= y) on        0 of 4193280 seeds (worst rise -2.525 at y = 38647); log2 + psi(y mod 8): eps* = +3.3556
+  first time below itself / log2 y: max 1.0006 at y = 2039; mean 0.0656; all seeds drop within 34 returns: True

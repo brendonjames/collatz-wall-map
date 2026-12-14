@@ -1,0 +1,35 @@
+== B5,3 long relay (y=13 mod 16 -> (125y+39)/16, y=5 mod 16 -> (125y+47)/16) ==
+B53 K 24 nodes 11731 M 23 Hmax 14
+ smin [2, 4, 6, 7, 8, 9, 9, 10, 11, 12, 14, 15, 16, 16, 18, 19, 20, 20, 21, 23, 24, 24, 24]
+ w_hand [0, 4, 6, 9, 10, 11, 12, 13, 15, 17, 19, 19, 20, 22, 23]
+ deep X 377943838839503723881205 w 24 h 12
+
+== 3x+1 single path (odd y -> (3y+1)/2) ==
+3x+1 K 20 nodes 21 M 20 Hmax 0
+ smin [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+ w_hand [0]
+ deep X 1048575 w 20 h 0
+
+== B5 python cross-check of the C engine ==
+B5 K 10 nodes 5424 M 29 Hmax 17
+ smin [1, 2, 2, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 9, 9, 9, 10]
+ w_hand [0, 2, 2, 4, 4, 4, 4, 5, 7, 7, 7, 7, 7, 8, 9, 10, 10, 10]
+ deep X 2508546114071 w 10 h 15
+
+== B32 python cross-check of the C engine ==
+B32 K 18 nodes 7611 M 23 Hmax 15
+ smin [2, 4, 4, 6, 6, 8, 8, 9, 10, 10, 11, 11, 12, 13, 14, 14, 15, 16, 16, 17, 17, 18, 18]
+ w_hand [0, 4, 4, 7, 8, 9, 10, 10, 11, 13, 14, 15, 16, 17, 17, 18]
+ deep X 1153566988833079515 w 18 h 10
+
+== Ghosts: the residue of -5 / -9 mod 8^m runs m steps with 0 handoffs; binary weight of that residue ==
+m 1  -5 residue weight 2 run (1, 0)  | -9 residue weight 1 run (1, 0)  | 3m = 3
+m 2  -5 residue weight 5 run (2, 0)  | -9 residue weight 5 run (2, 0)  | 3m = 6
+m 3  -5 residue weight 8 run (3, 0)  | -9 residue weight 8 run (3, 0)  | 3m = 9
+m 5  -5 residue weight 14 run (5, 0)  | -9 residue weight 14 run (5, 0)  | 3m = 15
+m 10  -5 residue weight 29 run (10, 0)  | -9 residue weight 29 run (10, 0)  | 3m = 30
+m 20  -5 residue weight 59 run (20, 0)  | -9 residue weight 59 run (20, 0)  | 3m = 60
+m 44  -5 residue weight 131 run (44, 0)  | -9 residue weight 131 run (44, 0)  | 3m = 132
+m 70  -5 residue weight 209 run (70, 0)  | -9 residue weight 209 run (70, 0)  | 3m = 210
+
+== Halving wire (y -> y/2): no odd letters, so the relay tree is the root alone: M = 0, Hmax = 0 for every K; the equivalence is vacuous (nothing to run). ==

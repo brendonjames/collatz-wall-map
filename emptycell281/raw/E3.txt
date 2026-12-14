@@ -1,0 +1,123 @@
+# E3. #406 weight 6: the pinning tree and the anchors
+
+## E3.0 weight 4: representations 2^n = 1 + (sum of 3 powers 3^e, e>=1, repeats allowed), n <= 40: 3
+    2^4 = 1 + 3^1 + 3^1 + 3^2   [anchor]
+    2^6 = 1 + 3^2 + 3^3 + 3^3   [anchor]
+    2^8 = 1 + 3^1 + 3^2 + 3^5   [REAL]
+## E3.0 weight 6: representations 2^n = 1 + (sum of 5 powers 3^e, e>=1, repeats allowed), n <= 40: 5
+    2^4 = 1 + 3^1 + 3^1 + 3^1 + 3^1 + 3^1   [anchor]
+    2^6 = 1 + 3^1 + 3^1 + 3^1 + 3^3 + 3^3   [anchor]
+    2^6 = 1 + 3^2 + 3^2 + 3^2 + 3^2 + 3^3   [anchor]
+    2^8 = 1 + 3^1 + 3^1 + 3^1 + 3^1 + 3^5   [anchor]
+    2^8 = 1 + 3^1 + 3^2 + 3^4 + 3^4 + 3^4   [anchor]
+## E3.0 weight 8: representations 2^n = 1 + (sum of 7 powers 3^e, e>=1, repeats allowed), n <= 40: 5
+  Anchors exist for every even w from 4 to 86 using n <= 8 alone ((2^n-1)/3 split into w-1 powers of 3).
+
+## E3.1 Sequential pinning = reading trits
+  a_{j+1} = v3(2^n - K_j) is the position of the next nonzero trit of 2^n (checked n <= 3000): pinning is free and always "succeeds".
+  It is BOUNDED only where an anchor 2^{n0} - K = 3^{c0} u0 makes v3(2^n - K) = min(c0 + v3(u0), 1 + v3(n - n0)) explicit.
+  2^(8+m) - 13 = 256(2^m - 1) + 3^5: v3 = min(1 + v3(m), 5) for even m with v3(m) != 4, and >= 5 when 81 | m  (m <= 4000). CONFIRMED.
+  In the branch a1 = 1, a2 = 2 (3 does not divide n, v3(n-2) = 1, trit 2 = 1) one automatically has 9 | m, so a3 in {3, 4} or a3 >= 5 (81 | m). CONFIRMED.
+  K3 = 40 branch (a = 1,2,3): odd exponents 1 and 3 already -> o >= 2, but the mod-8 parity law needs o in {1,5}; o = 5 impossible (a2 = 2 even). DEAD (PROVED).
+    check: 40 + 3^a4 + 3^a5 is never 0 mod 8 (a4 < a5 <= 60).
+  K3 = 94 branch (a = 1,2,4): o = 1 forces a4, a5 EVEN; anchor 2^8 - 94 = 162 = 3^4 + 3^4 (the 5th weight-6 anchor).
+
+## E3.2 Repeated-Exponent Anchor Obstruction (PROVED) and its 2-adic / 3-adic undoing
+  primes >= 5 dividing (2^36-1)(3^36-1): [5, 7, 13, 19, 37, 73, 109, 757, 530713]
+  all 5 weight-6 anchors x 16 primes x 20 random distinct lifts: every lift satisfies 2^n = 1 + sum 3^a (mod p). No prime >= 5 sees them.
+  2-adic undoing: a lift a_i = e_i + k_i L3 has f(3) = 2^n0 + sum 3^e_i (3^{k_i L3} - 1); each bracket has v2 = 2 + v2(k_i L3) >= 2 + v2(L3).
+  So if v2(L3) >= n0 - 1 then v2(f(3)) = n0 exactly, contradicting n > n0.  257 (ord_257(3) = 256) does it for every n0 <= 8:
+    checked: 5 anchors x 200 random lifts with L3 = 256 -> v2(f(3)) = n0 exactly.
+  3-adic undoing (the pin): n = n0 + k L2 with 3^s | L2 gives v3(2^n - K) = v3(2^n0 - K) whenever that is < 1 + s, freezing the pinned exponent at the anchor value.
+
+## E3.3 Tail sieves: do primes from 2^36-1 (+2-adic) kill the high-v3 tails?
+   tail A (a1=1, a2>=3, four free exponents), primes [5, 7, 13, 19, 37, 73, 109], 2-adic J=0: L = 108, modulus 2545165805: ordered 4-tuples surviving 0  (random model 0.107)
+   tail A (a1=1, a2>=3, four free exponents), primes [5, 7, 13, 19, 37, 73, 109], 2-adic J=3: L = 108, modulus 20361326440: ordered 4-tuples surviving 0  (random model 0.0134)
+   tail A (a1=1, a2>=3, four free exponents), primes [5, 7, 13, 19, 37, 73, 109], 2-adic J=5: L = 216, modulus 81445305760: ordered 4-tuples surviving 0  (random model 0.0535)
+   tail A (a1=1, a2>=3, four free exponents), primes [5, 7, 13, 19, 37, 73, 109], 2-adic J=7: L = 864, modulus 325781223040: ordered 4-tuples surviving 0  (random model 3.42)
+   tail A (a1=1, a2>=3, four free exponents), primes [7, 19, 73], 2-adic J=7: L = 288, modulus 1242752: ordered 4-tuples surviving 0  (random model 1.11e+04)
+   tail A (a1=1, a2>=3, four free exponents), primes [5, 7, 13, 19, 37, 73, 109, 17, 257], 2-adic J=10: L = 6912, modulus 11386705307694080: ordered 4-tuples surviving 0  (random model 1.6)
+   tail C (9 | n, five free exponents), primes [7, 19], J=0: L = 18, modulus 133: ordered 5-tuples surviving 21600  (random model 2.84e+04)
+   tail C (9 | n, five free exponents), primes [7, 19, 73], J=0: L = 36, modulus 9709: ordered 5-tuples surviving 4320  (random model 1.25e+04)
+   tail C (9 | n, five free exponents), primes [5, 7, 13, 19, 37, 73, 109], J=0: L = 108, modulus 2545165805: ordered 5-tuples surviving 0  (random model 11.5)
+   tail C (9 | n, five free exponents), primes [5, 7, 13, 19, 37, 73, 109], J=5: L = 216, modulus 81445305760: ordered 5-tuples surviving 0  (random model 11.5)
+
+## E3.4 Pinned-class clash engine: the K = 94 branch, one fixed a4 = A at a time
+  Branch: 2^n = 1 + 3 + 9 + 81 + 3^A + 3^a5, A even >= 6, a5 > A even, n > 5000 (search).
+  Engine: 2^n = 94 + 3^A (mod 3^(A+1)) fixes n mod 2*3^A; every prime l with ord_l(2) | 2*3^A then knows 2^n mod l,
+  hence 3^a5 mod l, hence a5 mod ord_l(3); the 2-adic place gives a5 mod 2^(J-2) from 3^a5 = -94 - 3^A (mod 2^J). Clash => branch dead.
+  primes l < 3e6 with ord_l(2) | 2*3^40: 7 (ord2 3, ord3 6), 19 (ord2 18, ord3 18), 73 (ord2 9, ord3 12), 163 (ord2 162, ord3 162), 487 (ord2 243, ord3 486), 1459 (ord2 486, ord3 1458), 2593 (ord2 81, ord3 648), 17497 (ord2 4374, ord3 729), 39367 (ord2 2187, ord3 39366), 52489 (ord2 13122, ord3 2187), 71119 (ord2 81, ord3 71118), 80191 (ord2 729, ord3 16038), 87211 (ord2 54, ord3 5814), 97687 (ord2 729, ord3 10854), 135433 (ord2 162, ord3 67716), 139483 (ord2 486, ord3 15498), 209953 (ord2 6561, ord3 104976), 262657 (ord2 27, ord3 14592), 379081 (ord2 729, ord3 189540), 472393 (ord2 59049, ord3 78732), 1220347 (ord2 39366, ord3 406782), 1299079 (ord2 6561, ord3 1299078)
+   A =  6: DEAD by 7: 3^a5 = 0
+   A =  8: DEAD by 73: target not a power of 3
+   A = 10: DEAD by 17497: target not a power of 3
+   A = 12: DEAD by 7: 3^a5 = 0
+   A = 14: DEAD by 73: target not a power of 3
+   A = 16: DEAD by 2593: target not a power of 3
+   A = 18: DEAD by 7: 3^a5 = 0
+   A = 20: DEAD by 73: target not a power of 3
+   A = 22: DEAD by 17497: target not a power of 3
+   A = 24: DEAD by 7: 3^a5 = 0
+   A = 26: DEAD by 73: target not a power of 3
+   A = 28: DEAD by 2593: target not a power of 3
+   A = 30: DEAD by 7: 3^a5 = 0
+   A = 32: DEAD by 73: target not a power of 3
+   A = 34: DEAD by 2593: target not a power of 3
+   A = 36: DEAD by 7: 3^a5 = 0
+   A = 38: DEAD by 73: target not a power of 3
+   A = 40: DEAD by 2593: target not a power of 3
+   A = 42: DEAD by 7: 3^a5 = 0
+   A = 44: DEAD by 73: target not a power of 3
+   A = 46: DEAD by 2593: target not a power of 3
+   A = 48: DEAD by 7: 3^a5 = 0
+   A = 50: DEAD by 73: target not a power of 3
+   A = 52: DEAD by 2593: target not a power of 3
+   A = 54: DEAD by 7: 3^a5 = 0
+   A = 56: DEAD by 73: target not a power of 3
+   A = 58: DEAD by 17497: target not a power of 3
+   A = 60: DEAD by 7: 3^a5 = 0
+  killed 28 of 28 even A in [6, 60]; stalled: []
+  (each kill is a finite certificate for that one branch; the whole branch is subsumed by E3.5 below)
+
+## E3.5 The level-k pinned sieve and Theorem W6 (COMPUTER-ASSISTED)
+  Pattern at level k = the set E of exponents <= k; it forces 2^n = 1 + sum_E 3^e (mod 3^(k+1)), i.e. one class of n mod 2*3^k;
+  primes l with ord_l(2) = 2^a 3^b (b <= k) then know 2^n mod l up to n mod 2^a; free exponents (> k) are residues mod L.
+  Certificate (level, pattern, primes, 2-adic J):
+  coverage: every 5-subset of {1..14} matches exactly one certificate pattern (the patterns partition all exponent sets).
+   level 2 pattern ()                 free 5  primes [5, 73] J=4  L=12: survivors 0 (engine) / 0 (independent re-check)
+   level 2 pattern (1,)               free 4  primes [7, 73] J=3  L=12: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2,)               free 4  primes [13, 109, 3889] J=0  L=81: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 3)             free 3  primes [109, 3889] J=0  L=81: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 4)             free 3  primes [73] J=4  L=12: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 5)             free 3  primes [73] J=3  L=12: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 3, 4)          free 2  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 3, 5)          free 2  primes [5] J=3  L=4: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 4, 5)          free 2  primes [73] J=3  L=12: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (2, 3, 4, 5)       free 1  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 3)          free 2  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 4)          free 2  primes [3889] J=0  L=81: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 5)          free 2  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 3, 4)       free 1  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 3, 5)       free 1  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 4, 5)       free 1  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 5 pattern (1, 2, 3, 4, 5)    free 0  primes [13] J=0  L=3: survivors 0 (engine) / 0 (independent re-check)
+   level 6 pattern (1, 2)             free 3  primes [487, 37, 163] J=3  L=486: survivors 0 (engine) / 0 (independent re-check)
+   level 6 pattern (1, 2, 6)          free 2  primes [487, 13] J=0  L=486: survivors 0 (engine) / 0 (independent re-check)
+  => no 2^n with n >= 4 equals 1 + five distinct powers of 3; n < 4 is too small (2^n < 364). THEOREM W6.
+  control: weight 4 with J = 8
+     level k=2: primes [5, 7, 13, 73], J=8, L=192, modulus ~2^24
+       patterns tested 4, dead 2, alive 2: [(2,), (1, 2)]
+     level k=5: primes [7, 73, 163, 3889], J=8, L=5184, modulus ~2^37
+       patterns tested 11, dead 9, alive 2: [(1, 2), (1, 2, 5)]
+     level k=6: primes [487, 13, 73], J=8, L=15552, modulus ~2^27
+       patterns tested 3, dead 2, alive 1: [(1, 2, 5)]
+  control: weight 4 with J = 9
+     level k=2: primes [5, 7, 13, 73], J=9, L=384, modulus ~2^25
+       patterns tested 4, dead 2, alive 2: [(2,), (1, 2)]
+     level k=5: primes [7, 73, 163, 3889], J=9, L=10368, modulus ~2^38
+       patterns tested 11, dead 10, alive 1: [(1, 2)]
+     level k=6: primes [487, 13, 73], J=9, L=31104, modulus ~2^28
+       patterns tested 2, dead 2, alive 0: []
+  -> the engine re-proves Theorem W4 (n = 8 only) with a different certificate (no 193 -> 257 cascade), and keeps n = 8 alive when J <= 8.
+  control: 111 planted weight-6 solutions of c*2^n = 1 + five powers of 3 (c < 2e5): every one survives its certificate test
+   (11 of 19 certificate entries exercised, both engines). The sieve never kills a true solution.
+  brute force n <= 3000: 2^n in C3 only for n = 0, 2, 8 (consistent).

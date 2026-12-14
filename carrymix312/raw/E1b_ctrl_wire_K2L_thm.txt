@@ -1,0 +1,4 @@
+wire  W= 3 K2L: SURVIVES (on hunted samples) eps* = 1.0000 after 0 rounds (26295 rows)  [3s]
+wire  W= 4 K2L: SURVIVES (on hunted samples) eps* = 1.0000 after 0 rounds (26840 rows)  [2s]
+wire  W= 5 K2L: SURVIVES (on hunted samples) eps* = 1.0000 after 1 rounds (27641 rows)  [3s]
+wire  W= 6 K2L: SURVIVES (on hunted samples) eps* = 2.0000 after 0 rounds (27850 rows)  [2s]

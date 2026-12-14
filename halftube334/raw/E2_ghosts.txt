@@ -1,0 +1,47 @@
+(1) negative integer orbits of k -> ceil(3k/2):
+    k = 0 -> 0 (word 0^inf);  k = -1 -> -1 (word 1^inf, tail sum 3 > 3/2: dies at step 2 in either tube)
+    for k <= -2, |k| -> floor(3|k|/2) >= |k| + 1, so the orbit runs to -inf: the only negative cycles are {0} and {-1}.
+    half-open survival of the negative cells k0 in [-200000, -1]: longest T = 44 at k0 = -171170 (no negative eternal cell)
+(2) periodic parity words W^inf, period L <= 15:
+  half-open [0,1/2):  L : #admissible primitive words, max k(W), min k(W), all k(W) <= 0, integer k(W)
+    L= 1:     1   max +0.000000   min +0.000000   all <= 0: True
+    L= 2:     0
+    L= 3:     3   max -0.210526   min -0.473684   all <= 0: True
+    L= 4:     4   max -0.123077   min -0.415385   all <= 0: True
+    L= 5:     5   max -0.075829   min -0.383886   all <= 0: True
+    L= 6:     6   max -0.048120   min -0.365414   all <= 0: True
+    L= 7:    14   max -0.031083   min -0.458961   all <= 0: True
+    L= 8:    16   max -0.020301   min -0.449643   all <= 0: True
+    L= 9:    36   max -0.013354   min -0.494340   all <= 0: True
+    L=10:    50   max -0.008824   min -0.489978   all <= 0: True
+    L=11:    77   max -0.005848   min -0.487113   all <= 0: True
+    L=12:   120   max -0.003884   min -0.498328   all <= 0: True
+    L=13:   195   max -0.002582   min -0.497042   all <= 0: True
+    L=14:   266   max -0.001719   min -0.496187   all <= 0: True
+    L=15:   435   max -0.001144   min -0.499482   all <= 0: True
+    total admissible primitive periodic words L <= 15: 1228; integer realisers: [('0', 0)]
+  closed [0,1/2]:  L : #admissible primitive words, max k(W), min k(W), all k(W) <= 0, integer k(W)
+    L= 1:     1   max +0.000000   min +0.000000   all <= 0: True
+    L= 2:     0
+    L= 3:     3   max -0.210526   min -0.473684   all <= 0: True
+    L= 4:     4   max -0.123077   min -0.415385   all <= 0: True
+    L= 5:     5   max -0.075829   min -0.383886   all <= 0: True
+    L= 6:     6   max -0.048120   min -0.365414   all <= 0: True
+    L= 7:    14   max -0.031083   min -0.458961   all <= 0: True
+    L= 8:    16   max -0.020301   min -0.449643   all <= 0: True
+    L= 9:    36   max -0.013354   min -0.494340   all <= 0: True
+    L=10:    50   max -0.008824   min -0.489978   all <= 0: True
+    L=11:    77   max -0.005848   min -0.487113   all <= 0: True
+    L=12:   120   max -0.003884   min -0.498328   all <= 0: True
+    L=13:   195   max -0.002582   min -0.497042   all <= 0: True
+    L=14:   266   max -0.001719   min -0.496187   all <= 0: True
+    L=15:   435   max -0.001144   min -0.499482   all <= 0: True
+    total admissible primitive periodic words L <= 15: 1228; integer realisers: [('0', 0)]
+  examples (half-open): W, k(W), offset delta(W) = u/2 with u = sum_s eps_s (2/3)^(s+1) over the periodic word
+    (0)^inf: admissible True; k(W) = 0; delta(W) = 0 = 0.000000
+    (100)^inf: admissible True; k(W) = -9/19; delta(W) = 9/19 = 0.473684
+    (1000)^inf: admissible True; k(W) = -27/65; delta(W) = 27/65 = 0.415385
+    (10100)^inf: admissible False; k(W) = -117/211; delta(W) = 117/211 = 0.554502
+    (100100)^inf: admissible True; k(W) = -9/19; delta(W) = 9/19 = 0.473684
+    (1001000)^inf: admissible True; k(W) = -945/2059; delta(W) = 945/2059 = 0.458961
+admissible primitive periodic words L <= 15: 1228; k(W) + delta(W) == 0 exactly for all: True

@@ -1,0 +1,938 @@
+[
+ {
+  "res432": 19,
+  "j": 451,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 67,
+  "j": 499,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 115,
+  "j": 547,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 163,
+  "j": 595,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 211,
+  "j": 643,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 259,
+  "j": 691,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 307,
+  "j": 739,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 355,
+  "j": 787,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 403,
+  "j": 835,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 20,
+  "j": 452,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 68,
+  "j": 500,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 116,
+  "j": 548,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 164,
+  "j": 596,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 212,
+  "j": 644,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 260,
+  "j": 692,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 308,
+  "j": 740,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 356,
+  "j": 788,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 404,
+  "j": 836,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 21,
+  "j": 453,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 69,
+  "j": 501,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 117,
+  "j": 549,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 165,
+  "j": 597,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 213,
+  "j": 645,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 261,
+  "j": 693,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 309,
+  "j": 741,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 357,
+  "j": 789,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 405,
+  "j": 837,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 22,
+  "j": 454,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 70,
+  "j": 502,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 118,
+  "j": 550,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 166,
+  "j": 598,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 214,
+  "j": 646,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 262,
+  "j": 694,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 310,
+  "j": 742,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 358,
+  "j": 790,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 406,
+  "j": 838,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 23,
+  "j": 455,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 71,
+  "j": 503,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 119,
+  "j": 551,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 167,
+  "j": 599,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 215,
+  "j": 647,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 263,
+  "j": 695,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 311,
+  "j": 743,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 359,
+  "j": 791,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 407,
+  "j": 839,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 24,
+  "j": 456,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 72,
+  "j": 504,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 120,
+  "j": 552,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 168,
+  "j": 600,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 216,
+  "j": 648,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 264,
+  "j": 696,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 312,
+  "j": 744,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 360,
+  "j": 792,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 408,
+  "j": 840,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 25,
+  "j": 457,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 73,
+  "j": 505,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 121,
+  "j": 553,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 169,
+  "j": 601,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 217,
+  "j": 649,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 265,
+  "j": 697,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 313,
+  "j": 745,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 361,
+  "j": 793,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 409,
+  "j": 841,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 26,
+  "j": 458,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 74,
+  "j": 506,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 122,
+  "j": 554,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 170,
+  "j": 602,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 218,
+  "j": 650,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 266,
+  "j": 698,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 314,
+  "j": 746,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 362,
+  "j": 794,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 410,
+  "j": 842,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 27,
+  "j": 459,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 75,
+  "j": 507,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 123,
+  "j": 555,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 171,
+  "j": 603,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 219,
+  "j": 651,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 267,
+  "j": 699,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 315,
+  "j": 747,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 363,
+  "j": 795,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 411,
+  "j": 843,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 28,
+  "j": 460,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 76,
+  "j": 508,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 124,
+  "j": 556,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 172,
+  "j": 604,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 220,
+  "j": 652,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 268,
+  "j": 700,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 316,
+  "j": 748,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 364,
+  "j": 796,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 412,
+  "j": 844,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 29,
+  "j": 461,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 77,
+  "j": 509,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 125,
+  "j": 557,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 173,
+  "j": 605,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 221,
+  "j": 653,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 269,
+  "j": 701,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 317,
+  "j": 749,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 365,
+  "j": 797,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 413,
+  "j": 845,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 30,
+  "j": 462,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 78,
+  "j": 510,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 126,
+  "j": 558,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 174,
+  "j": 606,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 222,
+  "j": 654,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 270,
+  "j": 702,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 318,
+  "j": 750,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 366,
+  "j": 798,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 414,
+  "j": 846,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 31,
+  "j": 463,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 79,
+  "j": 511,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 127,
+  "j": 559,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 175,
+  "j": 607,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 223,
+  "j": 655,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 271,
+  "j": 703,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 319,
+  "j": 751,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 367,
+  "j": 799,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ },
+ {
+  "res432": 415,
+  "j": 847,
+  "base": 0,
+  "fates": {},
+  "kills": {},
+  "dead": true
+ }
+]

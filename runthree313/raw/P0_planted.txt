@@ -1,0 +1,4 @@
+# Planted controls (scripts/plant.py, engine multiplier c): survivors at the last stage along the true trit path, level 4 ... D-1
+4087*2^12 trits 1000111111111101 R=3: alive at every level 4..15 (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1 survivors)
+23549*2^13 trits 100011000000011111 R=3: alive at every level 4..17 (2, 2, then 1 survivor at every level 6..17)
+2423*2^13 R=4 (meet-in-the-middle path): level 6 alive (cap), level 7 alive with 12 survivors at 72/144/432; deeper levels not completed (run stopped for time)

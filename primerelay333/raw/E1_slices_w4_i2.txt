@@ -1,0 +1,1 @@
+w=4, i=2: 560 gap vectors with g3 <= 16; not closed: []; solutions: []

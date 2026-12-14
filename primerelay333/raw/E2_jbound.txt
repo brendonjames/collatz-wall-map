@@ -1,0 +1,4 @@
+primes (p, ord_p(3) = 2^t, ord_p(2)): [(5, 4, 4), (17, 16, 8), (41, 8, 20), (193, 16, 96), (257, 256, 16), (59393, 2048, 232), (65537, 65536, 32)]
+T = 16: a runs mod 2^16; j runs mod Lambda = 13920; claim covers every solution with j >= T + 2 = 18
+(i, a mod 2^T) cells with R = 1,3 mod 8: 98304; cells whose every j-class dies, by the prime that emptied them: {('j-only', 193): 10, ('j-only', 257): 61440, ('j-only', 59393): 26, ('j-only', 65537): 36786, ('joint', 17): 38, ('joint', 257): 4}
+surviving (i, a) cells: 0

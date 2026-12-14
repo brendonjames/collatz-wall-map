@@ -1,0 +1,32 @@
+P0.1:
+T = x/2, (3x+1)/2: all 2 <= x0 < 2^38 checked (sieve mod 2^26, 1037374 survivor classes, 4096 starts each)
+direct range x0 < 67108864: max stopping time 376 at x0 = 63728127, non-dropping (cap 1e5) 0
+sieved range: max stopping time 547 at x0 = 12235060455 (dropped classes stop by step 26), non-dropping (cap 1e5) 0
+tau_max(2^38) = 547   wall 124.0 s
+cross-check: brute force (no sieve) tau_max(2^24) = 287 at 13421671 = sieve engine at 2^24
+
+P0.2 window:
+floor 2^38: per-odd-step excess log2(1 + 1/(3Y)) = 1.7495e-12 bits
+record one-sided gaps g(t) = t - floor(t/log2 3) log2 3 (t, u, g):
+   t = 16295, u = 10281, g = 0.00053008579
+   t = 17349, u = 10946, g = 0.00046710622
+   t = 18403, u = 11611, g = 0.00040412666
+   t = 19457, u = 12276, g = 0.00034114709
+   t = 20511, u = 12941, g = 0.00027816752
+   t = 21565, u = 13606, g = 0.00021518795
+   t = 22619, u = 14271, g = 0.00015220838
+   t = 23673, u = 14936, g = 8.9228811e-5
+   t = 24727, u = 15601, g = 2.6249242e-5
+   t = 75235, u = 47468, g = 1.5768158e-5
+   t = 125743, u = 79335, g = 5.2870743e-6
+   t = 301994, u = 190537, g = 9.3064654e-8
+FIRST DIFFERENCE between E_Y and the pure cone: t = 301994, u = 190537, gap 9.3064654e-8 <= u*excess 3.333441e-7
+
+P0.2 saddles:
+theta*                                     0.48807713209387167661
+mu* = min (2^-theta + (3/2)^theta)         1.9318131064668754472
+x* = 2/mu* - 1                             0.035296837621022603177
+1/x* (growth per weight level)             28.331149966942236114
+x_e (second saddle point)                  0.0056448088823080326048
+c_e* = x_e/(1+x_e) bits per step           0.0056131238708245071808
+1/c_e* (steps per weight unit)             178.15391625289587931

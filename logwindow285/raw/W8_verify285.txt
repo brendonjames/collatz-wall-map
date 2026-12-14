@@ -1,0 +1,22 @@
+# weight 8: 12 certificate rows
+# 1. coverage
+  every 7-subset of {1..16} matches exactly one row.
+# 2. rows re-run
+  plain level 2 ()                     free 7: swapped keys + opposite split -> reachable 0
+  plain level 2 (1,)                   free 6: swapped keys + opposite split -> reachable 0
+  plain level 4 (2,)                   free 6: swapped keys + opposite split -> reachable 0
+  plain level 4 (2, 4)                 free 5: swapped keys + opposite split -> reachable 0
+  plain level 4 (2, 3)                 free 5: swapped keys + opposite split -> reachable 0
+  plain level 4 (2, 3, 4)              free 4: swapped keys + opposite split -> reachable 0; Build 282 engine: 0
+  fiber level 6 (1, 2)                 free 5: base survivors 1 (each re-summed exactly), all lifts brute-forced: none lifts to extras [139969]
+  plain level 6 (1, 2, 6)              free 4: swapped keys + opposite split -> reachable 0; Build 282 engine: 0
+  plain level 5 (1, 2, 5)              free 4: swapped keys + opposite split -> reachable 0; Build 282 engine: 0
+  plain level 4 (1, 2, 4)              free 4: swapped keys + opposite split -> reachable 0; Build 282 engine: 0
+  plain level 4 (1, 2, 3)              free 4: swapped keys + opposite split -> reachable 0; Build 282 engine: 0
+  plain level 4 (1, 2, 3, 4)           free 3: swapped keys + opposite split -> reachable 0; Build 282 engine: 0
+# 3. planted control
+  1111 planted weight-8 solutions of c 2^n = 1 + 7 powers of 3 (c < 6e5, n < 44)
+  36 row tests on 12 of 12 rows: every planted solution survives its row.
+# 4. brute force
+  2^n has only trits 0, 1 for n <= 3000 exactly at n = 0, 2, 8.
+VERIFIED weight 8. time 14s

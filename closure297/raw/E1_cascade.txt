@@ -1,0 +1,20 @@
+=== P0.1 the equation and its anchor ===
+  533 = 13 * 41: True;  7099 = 31 * 229: True; both prime to 6
+  533 * 2^18 - 7099 * 3^9 = -6865 (want -6865)
+  all solutions with n < 400, m < 260 (direct): [(18, 9)]
+  size: for n > 18, 7099*3^m = 533*2^n + 6865 > 533*2^18 + 6865 = 7099*3^9, so m > 9; and conversely. So u, v >= 1 together.
+  3-adic pin: v_3(LHS) = v_3(2^u - 1) (533 prime to 3); v_3(RHS) = 9 + v_3(3^v - 1) = 9. So v_3(2^u - 1) = 9:
+    u even (2^odd - 1 = 1 mod 3), and v_3(4^(u/2) - 1) = 1 + v_3(u/2) = 9 => v_3(u) = 8, 2 * 3^8 = 13122 | u, 3^9 not | u.
+  2-adic pin: v_2(LHS) = 18; v_2(3^v - 1) = 1 if v odd, 2 + v_2(v) if v even  =>  v even and v_2(v) = 16: 2^16 | v, 2^17 not | v.
+  (both valuation laws asserted for exponents < 400)
+
+=== E1 cascade over primes l < 2,000,000 ===
+  orders computed for 148,927 primes in 1s
+  rounds 1; transfers used 160; final Du = 95432831447763231196458636207774517900414349083487539505758883480909942958448869718800296465811923601550374679726570676066271021557760000 (v_2 14, v_3 9), Dv: v_2 16, v_3 9, size 462 bits
+  CONTRADICTION: True  (fired by ('v->u', 196831, 98415, 196830))
+  pruned certificate (4 transfers), each checked by recomputing the order from scratch:
+    l =        17: ord_l(3) = 16 divides v (known 2^16...) => l | 3^v - 1 => l | 2^u - 1 => ord_l(2) = 8 | u.  u-divisor now v2=3 v3=8
+    l =       241: ord_l(2) = 24 divides u => l | 2^u - 1 => l | 3^v - 1 => ord_l(3) = 120 | v.  v-divisor now v2=16 v3=1
+    l =     39367: ord_l(2) = 2187 divides u => l | 2^u - 1 => l | 3^v - 1 => ord_l(3) = 39366 | v.  v-divisor now v2=16 v3=9
+    l =    196831: ord_l(3) = 196830 divides v (known 2^16...) => l | 3^v - 1 => l | 2^u - 1 => ord_l(2) = 98415 | u.  u-divisor now v2=3 v3=9
+  => v_3(u) >= 9 or v_2(v) >= 16: contradicts the pins (8 and 16). No solution with n > 18.

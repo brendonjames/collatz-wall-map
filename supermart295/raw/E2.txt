@@ -1,0 +1,69 @@
+=== E2 C lazy-age engine (scripts/agetube295.c): cross-checks and frontier ===
+  [6,8] python ext 31 (0.0s)  C ['EXTINCT 31 peak 3 cpu 0.00s']  (0.00s wall)  per-step counts identical: True (32 steps)  last survivor identical: True
+  [64,96] python ext 370 (0.0s)  C ['EXTINCT 370 peak 84 cpu 0.00s']  (0.00s wall)  per-step counts identical: True (371 steps)  last survivor identical: True
+  [64,128] python ext 370 (0.0s)  C ['EXTINCT 370 peak 154 cpu 0.00s']  (0.00s wall)  per-step counts identical: True (371 steps)  last survivor identical: True
+  [256,512] python ext 1773 (0.2s)  C ['EXTINCT 1773 peak 286 cpu 0.01s']  (0.01s wall)  per-step counts identical: True (1774 steps)  last survivor identical: True
+  [512,1024] python ext 11876 (7.8s)  C ['EXTINCT 11876 peak 906 cpu 0.43s']  (0.43s wall)  per-step counts identical: True (11877 steps)  last survivor identical: True
+  B5 [4,8]: python run_U extinct 27 (0.0s), C ['EXTINCT 27 peak 7 cpu 0.00s'], per-step counts identical True (28 steps)
+  B5 [6,8]: python run_U extinct 27 (0.0s), C ['EXTINCT 27 peak 3 cpu 0.00s'], per-step counts identical True (28 steps)
+  B5 [8,16]: python run_U extinct 80 (0.0s), C ['EXTINCT 80 peak 10 cpu 0.00s'], per-step counts identical True (81 steps)
+  B5 [16,32]: python run_U extinct 79 (0.0s), C ['EXTINCT 79 peak 17 cpu 0.00s'], per-step counts identical True (80 steps)
+  B5 [32,64]: python run_U extinct 112 (0.0s), C ['EXTINCT 112 peak 38 cpu 0.00s'], per-step counts identical True (113 steps)
+  B5 [64,128]: python run_U extinct 5476 (121.4s), C ['EXTINCT 5476 peak 765 cpu 0.26s'], per-step counts identical True (5477 steps)
+--- [4096, 8192] ---
+    PROG t=5000 n=6309 peak=7096 Wprev=628.1480 cpu=2.5s
+    PROG t=20000 n=1998 peak=11638 Wprev=210.4560 cpu=13.6s
+    PROG t=35000 n=6241 peak=11638 Wprev=611.8080 cpu=23.0s
+    PROG t=50000 n=20897 peak=22136 Wprev=2115.4885 cpu=59.2s
+    PROG t=65000 n=30898 peak=33496 Wprev=3162.8114 cpu=181.8s
+    PROG t=80000 n=18801 peak=33496 Wprev=1885.1326 cpu=293.2s
+    PROG t=95000 n=10302 peak=33496 Wprev=1050.6844 cpu=375.2s
+    PROG t=110000 n=2991 peak=33496 Wprev=317.9309 cpu=412.9s
+    PROG t=125000 n=13885 peak=33496 Wprev=1368.8627 cpu=459.7s
+    PROG t=140000 n=9440 peak=33496 Wprev=964.7822 cpu=540.9s
+    PROG t=155000 n=17771 peak=33496 Wprev=1808.7027 cpu=639.2s
+    PROG t=170000 n=7391 peak=33496 Wprev=752.1483 cpu=713.3s
+    PROG t=185000 n=4921 peak=33496 Wprev=493.0736 cpu=790.0s
+    PROG t=200000 n=1629 peak=33496 Wprev=162.7254 cpu=818.2s
+    PROG t=215000 n=2220 peak=33496 Wprev=213.7394 cpu=842.1s
+    PROG t=225000 n=164 peak=33496 Wprev=19.0692 cpu=848.2s
+    EXTINCT 226797 peak 33496 cpu 848.34s
+    last survivor at t = 226796: xi in [4171.538312721420161872916201869507, 4171.538312721420161872916201869507]
+--- [8192, 16384] ---
+    PROG t=5000 n=11023 peak=12653 Wprev=1102.8902 cpu=5.7s
+    PROG t=20000 n=7224 peak=17569 Wprev=758.2122 cpu=30.3s
+    PROG t=35000 n=9502 peak=17569 Wprev=925.7326 cpu=45.5s
+    PROG t=50000 n=25715 peak=27697 Wprev=2602.8025 cpu=101.2s
+    PROG t=65000 n=37860 peak=41109 Wprev=3885.4409 cpu=261.5s
+    PROG t=80000 n=19843 peak=41109 Wprev=1990.6974 cpu=384.7s
+    PROG t=95000 n=11724 peak=41109 Wprev=1193.8103 cpu=474.4s
+    PROG t=110000 n=3062 peak=41109 Wprev=308.7126 cpu=511.6s
+    PROG t=125000 n=13549 peak=41109 Wprev=1353.4438 cpu=558.5s
+    PROG t=140000 n=9507 peak=41109 Wprev=965.7298 cpu=650.3s
+    PROG t=155000 n=17932 peak=41109 Wprev=1815.8680 cpu=748.3s
+    PROG t=170000 n=7401 peak=41109 Wprev=739.4632 cpu=812.8s
+    PROG t=185000 n=4965 peak=41109 Wprev=493.7084 cpu=884.0s
+    PROG t=200000 n=1619 peak=41109 Wprev=166.2085 cpu=913.0s
+    PROG t=215000 n=2256 peak=41109 Wprev=211.4234 cpu=937.6s
+    PROG t=225000 n=184 peak=41109 Wprev=16.6834 cpu=944.7s
+    EXTINCT 226791 peak 41109 cpu 944.79s
+    last survivor at t = 226790: xi in [8456.903428844391831382387005759175, 8456.903428844391831382387005759175]
+--- [16384, 32768] ---
+    PROG t=5000 n=19429 peak=20335 Wprev=1988.1216 cpu=11.0s
+    PROG t=20000 n=15203 peak=26457 Wprev=1565.9560 cpu=62.4s
+    PROG t=35000 n=9886 peak=26457 Wprev=961.4953 cpu=85.9s
+    PROG t=50000 n=26183 peak=28438 Wprev=2674.8593 cpu=144.5s
+    PROG t=65000 n=39282 peak=42280 Wprev=4032.7398 cpu=317.8s
+    PROG t=80000 n=19485 peak=42280 Wprev=1977.8516 cpu=442.9s
+    PROG t=95000 n=11627 peak=42280 Wprev=1208.7972 cpu=531.3s
+    PROG t=110000 n=3137 peak=42280 Wprev=304.6395 cpu=569.7s
+    PROG t=125000 n=13439 peak=42280 Wprev=1359.1782 cpu=620.4s
+    PROG t=140000 n=9500 peak=42280 Wprev=963.5650 cpu=716.8s
+    PROG t=155000 n=17864 peak=42280 Wprev=1825.6457 cpu=808.4s
+    PROG t=170000 n=7357 peak=42280 Wprev=747.7620 cpu=871.6s
+    PROG t=185000 n=4982 peak=42280 Wprev=495.6481 cpu=946.1s
+    PROG t=200000 n=1567 peak=42280 Wprev=163.0672 cpu=974.3s
+    PROG t=215000 n=2149 peak=42280 Wprev=202.3871 cpu=996.6s
+    PROG t=225000 n=161 peak=42280 Wprev=15.4821 cpu=1002.6s
+    EXTINCT 226785 peak 42280 cpu 1002.72s
+    last survivor at t = 226784: xi in [17144.566402925462491080044299040457, 17144.566402925462491080044299040457]

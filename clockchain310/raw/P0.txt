@@ -1,0 +1,11 @@
+=== P0.1 the handoff law (derivation in build310.md), asserted exhaustively ===
+  all y = 3 mod 4 below 2^24: 4194304 relays, 85599 with >= 3 runs, law violations: 0;  most runs H = 8 at y = 794135
+  200,000 random 200-bit seeds: 4087 relays with >= 3 runs, violations: 0
+=== P0.2 survival per handoff: exact 2-adic law vs integers ===
+  2-adic (PROVED): given a handoff out of run k with cofactor u_k (fresh odd 2-adic), the next run hands off again iff
+  v = v2(9^m u + eps) is a multiple of 3 and >= 3: probability sum_{j=1..} 2^-(3j) = 1/7. Next run length m = v/3: P(m = q | survive) = 7 * 8^-q.
+  integers below 2^24: handoffs followed by another handoff: 99860 of 699046 = 0.14285  (2-adic 1/7 = 0.14286)
+  run length after a surviving handoff: m=1: 0.8750 (7*8^-1 = 0.8750), m=2: 0.1094 (7*8^-2 = 0.1094), m=3: 0.0136 (7*8^-3 = 0.0137), m=4: 0.0017 (7*8^-4 = 0.0017)
+  so the number of runs in a relay is geometric with ratio 1/7 after the first handoff; H runs cost about log2(7) = 2.81 bits per extra handoff
+=== P0.2b bit budget along the chain ===
+  log2 u_(k+1) = log2 u_k + m_k log2 9 - 3 m_(k+1) + log2(1 + eps/(9^m u)) exactly; the start obeys y0 + 5 = 2^(3 m_1 + 2) u_1.

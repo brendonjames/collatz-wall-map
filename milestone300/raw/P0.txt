@@ -1,0 +1,31 @@
+# Build 300 P0: premise checks
+
+## P0.0 the map and the two ghosts
+  L: y = 3 mod 8 -> (9y+5)/8, fixed point -5 (y+5 -> 9/8 (y+5)).  L': y = 7 mod 8 -> (9y+9)/8, fixed point -9.
+  NAF weights: S_NAF(-5) = 2, S_NAF(-9) = 2 (brief: 2, 2).  S_NAF(8^m-5) = 3 and S_NAF(8^m-9) = 3 for m = 2..60: True
+
+## P0.1 co-weight c2 <= 1 classification, asserted for every B in [4, 400] and every zero position 0 <= z < B-1
+  80194 integers checked: ALL classifications hold.
+    c2 = 0 (2^B - 1): exactly 1 long step (L'), lands on even 9*2^(B-3).                         PROVED (y+9 = 2^B)
+    c2 = 1, z = 0, 1: 0 long steps.                                                                  PROVED (even / 5 mod 8)
+    c2 = 1, z >= 4: exactly 1 step (L'), lands on even 9*2^(z-3)*(2^(B-z) - 1).                      PROVED (y+9 = 2^z (2^(B-z)-1))
+    c2 = 1, z = 2 (2^B - 5): floor(B/3) steps, +1 when B = 2 mod 3 (one L' at 4*9^m - 5, fuel v2(4(9^m+1)) = 3). PROVED
+    c2 = 1, z = 3 (2^B - 9): floor(B/3) steps when B = 0, 1 mod 3; when B = 3m+2: m steps of L', then the relay of x = 4*9^m - 9.
+
+## P0.2 the seam integer x = 4*9^m - 9 (B = 3m+2)
+  x = 27 mod 32 for every m (checked m < 3000, and PROVED: 9^m = 1 mod 8 => 4*9^m = 4 mod 32): True
+  x mod 64 = 27 (m odd) / 59 (m even): True.   x mod 8 = 3 => the first post-seam step is L (handoff to ghost -5).
+  x = 27 mod 32 => (9x+5)/8 = 31 + 36k (x = 27 + 32k) = 3 mod 4 => the SECOND post-seam step is also long, always.  So overrun >= 2.
+  fuel v2(x + 5) = v2(4(9^m - 1)) = 5 + v2(m) for m < 5000 (brief; PROVED by the halving-of-exponent rule for 9^m - 1): True
+  brief's m-odd trace: one L to (9^(m+1) - 19)/2 = 7 mod 8, then v2(. + 9) = 3 + v2(k+1) (m = 2k+1, k < 800): True
+
+## P0.3 the brief's termination mechanism ("each handoff consumes bits of v2(m), so O(log m) handoffs")
+  Each handoff does NOT shrink m.  The post-seam relay of x = 4*9^m - 9 for n steps depends only on x mod 2^(3n+2),
+  i.e. on m mod 2^(3n-3); each further step reads ~3 fresh 2-adic digits of m.  The map m -> 4*9^m - 9 sends the 2-adic
+  integers ONTO the class 27 + 32Z_2 (9 generates 1 + 8Z_2), so for every word W that a point of 27 + 32Z_2 can run,
+  some 2-adic m* makes x run W forever.  Steering by m: termination for integer m cannot come from 2-adic bookkeeping alone.
+  exact overrun ell(4*9^m - 9) for B = 3m+2 <= 400: 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 5 2 2 2 2 2 2 3 3 2 2 2 2 2 2 4 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 4 4 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 4 2 2 2 2 2 2 3 3 2 2 2 2 2 2 5 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 4 4 2 2 2 2
+
+## P0.4 c_min(m) = 3m - max S2(r_W) and the NAF floor
+  c_min(m) = 1 for m = 2..9 exhaustively (c_min(1) = 0: r = 7 runs 1 step), and for every m: 8^m - 5 (L^m) and 8^m - 9 (P^m) have exactly one 0-bit in 3m bits;
+  c_min = 0 would need r_W = 8^m - 1, which runs only 1 step.  PROVED: c_min(m) = 1 for all m >= 2.  The co-weight meter is flat.

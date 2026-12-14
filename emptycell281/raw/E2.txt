@@ -1,0 +1,44 @@
+# E2. Recharge: exact one-step law and the fixed-window no-go
+
+## E2.1 Recharge law (PROVED): R_b(x) - g = lambda_b (x - p_{b,g}), so v2(R_b x - g) = v2(x - p_{b,g}) - cost_b
+   ghost  -5, branch H : preimage p = -10    (2-adic, = 6 mod 8, in branch domain: True); cost 1
+   ghost  -5, branch S : preimage p = -7     (2-adic, = 1 mod 8, in branch domain: True); cost 2
+   ghost  -5, branch L : preimage p = -5     (2-adic, = 3 mod 8, in branch domain: True); cost 3
+   ghost  -5, branch L': preimage p = -49/9  (2-adic, = 7 mod 8, in branch domain: True); cost 3
+   ghost  -9, branch H : preimage p = -18    (2-adic, = 6 mod 8, in branch domain: True); cost 1
+   ghost  -9, branch S : preimage p = -37/3  (2-adic, = 1 mod 8, in branch domain: True); cost 2
+   ghost  -9, branch L : preimage p = -77/9  (2-adic, = 3 mod 8, in branch domain: True); cost 3
+   ghost  -9, branch L': preimage p = -9     (2-adic, = 7 mod 8, in branch domain: True); cost 3
+  Every branch has a 2-adic preimage of every ghost: a single step can deposit ANY depth up to log2 x - cost on either ghost.
+  Integer entry points: 2^N - 10 (H -> -5), 2^N - 7 (S -> -5), 2^N - 18 (H -> -9); rational ones -49/9, -37/3, -77/9 are the ghost-to-ghost handoffs.
+
+## E2.2 Fixed-Window Ghost-Potential No-Go (PROVED); witnesses constructed and evaluated exactly
+   G=['-5', '-9'] alpha=[0.01, 1.0] W=8 B=1: binge 12x8, window drift +13.43 > 2B
+   G=['-5', '-9'] alpha=[-0.3, 1.0] W=2 B=1: binge 7x2, window drift +14.98 > 2B
+   G=['-5', '-9', '-123/11'] alpha=[0.2, 0.06, 0.05] W=6 B=5: recharge j=1, window drift +80.67 > 2B
+   G=['-5', '-9', '-76', '-98', '117', '-192'] alpha=[0.04, 0.01, 0.2, 0.04, 0.04, 0.06] W=6 B=0: binge 35x6, window drift +10.48 > 2B
+   G=['-5', '-9', '245/13', '171'] alpha=[0, -0.3, -0.3, 0.06] W=6 B=5: binge 21x6, window drift +21.41 > 2B
+   G=['-5', '-9', '-267/13'] alpha=[0, 0.05, 0] W=5 B=5: binge 25x5, window drift +21.24 > 2B
+   G=['-5', '-9', '-5', '382/3'] alpha=[0.01, -0.3, 0.06, 0.01] W=1 B=1: recharge j=1, window drift +26.59 > 2B
+   G=['-5', '-9'] alpha=[0.01, 0.01] W=1 B=1: binge 87x1, window drift +12.17 > 2B
+   G=['-5', '-9', '103/3', '-89/11', '-8'] alpha=[-0.3, 0.2, 0, 0, -0.3] W=4 B=5: binge 6x4, window drift +25.68 > 2B
+   G=['-5', '-9'] alpha=[0.01, -0.3] W=8 B=1: binge 12x8, window drift +13.43 > 2B
+   G=['-5', '-9', '-67/3', '334', '313/5'] alpha=[0.04, 0, 0.05, -0.3, 0] W=4 B=1: binge 62x4, window drift +12.38 > 2B
+   G=['-5', '-9', '-353/11', '140'] alpha=[0.04, -0.3, 0.01, 1.0] W=7 B=1: binge 36x7, window drift +12.58 > 2B
+  60 random (G, alpha, W, B) configurations: every one has an explicit positive-integer witness with drift > 2B + 5.
+  Case split: alpha(-5) < log2(9/8)/3 = 0.05664 -> binge on -5 (other ghost terms cancel exactly); alpha(-5) >= 0.05664 -> recharge through -5*2^j.
+
+## E2.3 Phi jumps at every ghost transition (alpha = beta = 0.06), positive x < 2^20
+   H  -> L : max dPhi +0.2600 at x=1048566
+   H  -> L': max dPhi +0.2600 at x=1048558
+   L  -> H : max dPhi +0.1150 at x=3
+   L  -> L : max dPhi +0.0034 at x=59
+   L  -> L': max dPhi +1.0699 at x=932059
+   L  -> S : max dPhi +0.0010 at x=11
+   L' -> H : max dPhi -0.0370 at x=15
+   L' -> L : max dPhi +0.8899 at x=116503
+   L' -> L': max dPhi +0.0159 at x=55
+   L' -> S : max dPhi +0.1226 at x=7
+   S  -> L : max dPhi +0.6650 at x=1048569
+   S  -> L': max dPhi +0.6650 at x=349513
+  Inside a run (L->L, L'->L'): dPhi = log2(9/8) - 0.18 + log2(1 + c/9x) < 0 once x > 100 (the tiny positives are small-x carries). Every positive spike is an entry (recharge).

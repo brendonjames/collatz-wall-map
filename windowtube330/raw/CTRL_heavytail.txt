@@ -1,0 +1,12 @@
+B32 octave (262144,524288] fresh cells n = 29126  median = 40  mean = 305.9  max = 274227
+   P(T >    100) = 0.25819  (7520 cells)
+   P(T >   1000) = 0.03475  (1012 cells)
+   P(T >  10000) = 0.00340  (99 cells)
+   P(T > 100000) = 0.00027  (8 cells)
+   tail exponent log P / log x over [1e3,1e5]: -1.051
+B5 (4096,108253] fresh cells (317 file, timeouts excluded) n = 20827  median = 27  mean = 202.6  max = 172494
+   P(T >    100) = 0.19715  (4106 cells)
+   P(T >   1000) = 0.02449  (510 cells)
+   P(T >  10000) = 0.00240  (50 cells)
+   P(T > 100000) = 0.00010  (2 cells)
+   tail exponent log P / log x over [1e3,1e5]: -1.203

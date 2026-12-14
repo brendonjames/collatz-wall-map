@@ -1,0 +1,29 @@
+# Build 298 E1: the arbitrary-F sublinear-window cycle on the full 3x+1 map T
+  Phi(y) = log2 y + F(S2(y), v2(y+c_1), ..., v2(y+c_r)), F ARBITRARY; tanks used for the triple check: c in (1, 3, 5, 9, 17, 1048577)
+  N=  100 W=1                            K=K''=   8 max bits    330: link A 101 windows,   101 steps, triple (182, 0).. -> (249, 0).., dlog2    +57.50; link B 2 windows, 2 steps, dlog2    -0.42; TOTAL    +57.08 => CONTRADICTION
+  N=  100 W=2+(bitlen mod 7)             K=K''=   8 max bits    330: link A  21 windows,   102 steps, triple (182, 0).. -> (249, 0).., dlog2    +56.50; link B 1 windows, 8 steps, dlog2    -6.42; TOTAL    +50.08 => CONTRADICTION
+  N=  100 W=ceil(log2 log2 y)            K=K''=   9 max bits    341: link A  12 windows,   108 steps, triple (190, 0).. -> (258, 0).., dlog2    +50.50; link B 1 windows, 9 steps, dlog2    -7.42; TOTAL    +43.08 => CONTRADICTION
+  N=  100 W=1+floor(c*log2 y), c=1/60    K=K''=   8 max bits    330: link A  19 windows,   104 steps, triple (182, 0).. -> (249, 0).., dlog2    +54.50; link B 1 windows, 6 steps, dlog2    -4.42; TOTAL    +50.08 => CONTRADICTION
+  N=  100 W=ceil(sqrt(log2 y))           K=K''=  20 max bits    375: link A   6 windows,   114 steps, triple (211, 0).. -> (281, 0).., dlog2    +44.50; link B 1 windows, 20 steps, dlog2   -18.42; TOTAL    +26.08 => CONTRADICTION
+  N=  300 W=1                            K=K''=   8 max bits    847: link A 301 windows,   301 steps, triple (479, 0).. -> (609, 0).., dlog2   +174.49; link B 2 windows, 2 steps, dlog2    -0.42; TOTAL   +174.07 => CONTRADICTION
+  N=  300 W=2+(bitlen mod 7)             K=K''=   8 max bits    847: link A  67 windows,   302 steps, triple (479, 0).. -> (609, 0).., dlog2   +173.49; link B 1 windows, 7 steps, dlog2    -5.42; TOTAL   +168.07 => CONTRADICTION
+  N=  300 W=ceil(log2 log2 y)            K=K''=  10 max bits    852: link A  31 windows,   310 steps, triple (487, 0).. -> (591, 0).., dlog2   +165.49; link B 1 windows, 10 steps, dlog2    -8.42; TOTAL   +157.07 => CONTRADICTION
+  N=  300 W=1+floor(c*log2 y), c=1/60    K=K''=  15 max bits    875: link A  23 windows,   312 steps, triple (504, 0).. -> (633, 0).., dlog2   +163.49; link B 1 windows, 13 steps, dlog2   -11.42; TOTAL   +152.07 => CONTRADICTION
+  N=  300 W=ceil(sqrt(log2 y))           K=K''=  31 max bits    940: link A  11 windows,   325 steps, triple (517, 0).. -> (678, 0).., dlog2   +150.49; link B 1 windows, 30 steps, dlog2   -28.42; TOTAL   +122.07 => CONTRADICTION
+  N=  600 W=1                            K=K''=   8 max bits   1623: link A 601 windows,   601 steps, triple (929, 0).. -> (1156, 0).., dlog2   +349.98; link B 2 windows, 2 steps, dlog2    -0.42; TOTAL   +349.56 => CONTRADICTION
+  N=  600 W=2+(bitlen mod 7)             K=K''=   8 max bits   1623: link A 127 windows,   604 steps, triple (929, 0).. -> (1156, 0).., dlog2   +346.98; link B 1 windows, 7 steps, dlog2    -5.42; TOTAL   +341.56 => CONTRADICTION
+  N=  600 W=ceil(log2 log2 y)            K=K''=  11 max bits   1634: link A  55 windows,   605 steps, triple (947, 0).. -> (1133, 0).., dlog2   +345.98; link B 1 windows, 11 steps, dlog2    -9.42; TOTAL   +336.56 => CONTRADICTION
+  N=  600 W=1+floor(c*log2 y), c=1/60    K=K''=  29 max bits   1707: link A  24 windows,   620 steps, triple (966, 0).. -> (1201, 0).., dlog2   +330.98; link B 1 windows, 25 steps, dlog2   -23.42; TOTAL   +307.56 => CONTRADICTION
+  N=  600 W=ceil(sqrt(log2 y))           K=K''=  42 max bits   1759: link A  15 windows,   601 steps, triple (978, 0).. -> (1257, 0).., dlog2   +349.98; link B 1 windows, 40 steps, dlog2   -38.42; TOTAL   +311.56 => CONTRADICTION
+  N= 1500 W=1                            K=K''=   8 max bits   3946: link A 1501 windows,  1501 steps, triple (2272, 0).. -> (2749, 0).., dlog2   +876.44; link B 2 windows, 2 steps, dlog2    -0.42; TOTAL   +876.03 => CONTRADICTION
+  N= 1500 W=2+(bitlen mod 7)             K=K''=   8 max bits   3946: link A 318 windows,  1505 steps, triple (2272, 0).. -> (2749, 0).., dlog2   +872.44; link B 1 windows, 6 steps, dlog2    -4.42; TOTAL   +868.03 => CONTRADICTION
+  N= 1500 W=ceil(log2 log2 y)            K=K''=  12 max bits   3962: link A 126 windows,  1512 steps, triple (2276, 0).. -> (2773, 0).., dlog2   +865.44; link B 1 windows, 12 steps, dlog2   -10.42; TOTAL   +855.03 => CONTRADICTION
+  N= 1500 W=1+floor(c*log2 y), c=1/60    K=K''=  71 max bits   4201: link A  24 windows,  1504 steps, triple (2399, 0).. -> (2881, 0).., dlog2   +873.44; link B 1 windows, 57 steps, dlog2   -55.42; TOTAL   +818.03 => CONTRADICTION
+  N= 1500 W=ceil(sqrt(log2 y))           K=K''=  65 max bits   4176: link A  25 windows,  1537 steps, triple (2397, 0).. -> (2909, 0).., dlog2   +840.44; link B 1 windows, 59 steps, dlog2   -57.42; TOTAL   +783.03 => CONTRADICTION
+
+## E1.2 the explicit window constant c0(3x+1)
+  Every chain point has at most B_max bits. A contradiction needs K + K'' + O(1) < N log2(3/2), with K, K'' >= max window.
+  N = 300: the cycle closes for every window W <= K = 88 (worst-case landings), with B_max = 1167 bits: c0 >= K/B_max = 0.0754 = 1/13.3
+  N = 600: the cycle closes for every window W <= K = 175 (worst-case landings), with B_max = 2288 bits: c0 >= K/B_max = 0.0765 = 1/13.1
+  N = 1500: the cycle closes for every window W <= K = 439 (worst-case landings), with B_max = 5674 bits: c0 >= K/B_max = 0.0774 = 1/12.9
+  N = 3000: the cycle closes for every window W <= K = 877 (worst-case landings), with B_max = 11297 bits: c0 >= K/B_max = 0.0776 = 1/12.9

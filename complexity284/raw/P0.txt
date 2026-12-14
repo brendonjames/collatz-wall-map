@@ -1,0 +1,77 @@
+=== P0.1 the annihilator identity ===
+Convention (the brief's P0.1): Q(X) = sum q_i X^i, f(X) = sum eps_j X^j, coefficient of X^j in Q f is sum_i q_i eps_(j-i).
+P0.1a 2000 random low-rank sequences (r = 1..6, d up to 60, Q integer, q0 != 0): interior coefficients j = r..d vanish,
+      P_low and P_high have exactly r coefficients each (degree <= r-1), Q f = P_low + X^(d+1) P_high exactly,
+      and Q(3) f(3) = P_low(3) + 3^(d+1) P_high(3). Converse (iff): on random sequences the interior coefficients equal the recurrence residuals entry by entry. OK
+      Proof (from scratch): coefficient j of Q f is sum_i q_i eps_(j-i) with 0 <= j-i <= d; for r <= j <= d every i = 0..r
+      is in range, so the coefficient IS the recurrence at j. The other coefficients sit at j < r (P_low) and d < j <= d + r
+      (P_high, shifted by X^(d+1)), r of each. Evaluate at X = 3. QED
+
+--- P0.1b the Q(3) = 0 trap ---
+Orientation check: with this convention, eps_j = lam^j satisfies the recurrence iff lam^j Q(1/lam) = 0, i.e. lam = 1/root.
+  so a factor (X - 3) in Q is the DECAYING mode 3^(-j), not the growing 3^j. (The brief computes Q = X - 3 as
+  eps_j = 3 eps_(j-1); in this convention it is -3 eps_j + eps_(j-1) = 0, eps_j = eps_(j-1)/3. Both force eps = 0 on {0,1}.)
+  Q = X - 3: nonzero {0,1} strings of length 2..12 annihilated: 0; all-ones only? True
+  Q = (X-1)(X-3): nonzero {0,1} strings of length 2..12 annihilated: 13; all-ones only? True
+  Q = (X-3)(X+2): nonzero {0,1} strings of length 2..12 annihilated: 4; all-ones only? True
+  So Q = (X-1)(X-3) kills 111...1 only because (X-1) already does: the brief's catch is right.
+P0.1c exhaustive: every nonzero {0,1} string of length 4..16 whose minimal recurrence is unique (2L <= N): 79833 strings;
+      minimal polynomial with Q(3) = 0: 0.
+      same over {0,1,2}, length 4..10: 62967 strings, Q(3) = 0 in 0.
+
+--- P0.1d the (X - 3) deflation lemma (PROVED) ---
+Lemma. Let eps in {0..q-1}^(d+1), Q in Z[X] of degree <= r annihilate the interior (Q f = P_low + X^(d+1) P_high),
+  and Q(3) = 0. If ||Q||_1 (q-1)(3^r - 1)/2 < 3^(d+1), then (X-3) divides Q, P_low and P_high in Z[X], and
+  Q/(X-3) annihilates the same interior with P_low/(X-3), P_high/(X-3). So a minimal annihilator never has the root 3
+  under that size condition.
+Proof. 0 = Q(3) f(3) = P_low(3) + 3^(d+1) P_high(3). Each coefficient of P_low is sum_(i<=j) q_i eps_(j-i), at most
+  ||Q||_1 (q-1) in size, so |P_low(3)| <= ||Q||_1 (q-1) sum_(j<r) 3^j = ||Q||_1 (q-1)(3^r - 1)/2 < 3^(d+1).
+  If P_high(3) != 0 the right side would be at least 3^(d+1) in size against |P_low(3)| < 3^(d+1). So P_high(3) = 0,
+  hence P_low(3) = 0. Dividing by the monic X - 3 is exact long division in Z[X] (no denominators), and a polynomial
+  vanishing at 3 has zero remainder. Now (X-3) [Q' f - P_low' - X^(d+1) P_high'] = 0 in Z[X], which has no zero
+  divisors, so Q' f = P_low' + X^(d+1) P_high' with deg P' <= r - 2: Q' annihilates the interior from r-1 on, which
+  contains the interior from r on. QED
+      checked on 2000 planted cases (q = 2, 3; Q = (1 - X^p)(X - 3)): P_low(3) = P_high(3) = 0, exact division in Z[X],
+      deflated identity reproduced coefficient for coefficient. OK
+
+=== E2.3 / P0.1e the pigeonhole collapse lemma (PROVED) ===
+Lemma. Let eps in {0..q-1}^N satisfy c_0 eps_j + c_1 eps_(j-1) + ... + c_L eps_(j-L) = 0 for L <= j <= N-1, c_0 != 0
+  (forward-deterministic: the newest digit is a function of the previous L). Let a = number of vanishing oldest
+  coefficients (c_L = ... = c_(L-a+1) = 0, c_(L-a) != 0), r' = L - a. If the tail eps_a..eps_(N-1) is nonzero and has
+  length >= (q^r' - 1) + r', then the tail is purely periodic with period p <= q^r' - 1, and a <= L - 1.
+Proof. On the tail the relation has order r' with both end coefficients nonzero, valid for all windows inside the tail.
+  States s_i = (eps_(a+i), ..., eps_(a+i+r'-1)) lie in {0..q-1}^r'. Forward: s_(i+1) is determined by s_i (divide by c_0).
+  Backward: the oldest digit of s_i is determined by s_(i+1) (divide by c_(L-a)). So the step is injective on the
+  states that occur. The zero state maps to the zero state both ways, so a nonzero tail never visits it. With at least
+  q^r' states s_0..s_(q^r'-1) among q^r' - 1 nonzero values, two coincide; take the first repeat s_i = s_k (i < k).
+  If i > 0, injectivity gives s_(i-1) = s_(k-1), an earlier repeat. So i = 0 and s_k = s_0 with k <= q^r' - 1,
+  and then forward determinism repeats everything: eps_(a+j+k) = eps_(a+j). If a = L the relation says eps_j = 0 for
+  j >= L, a zero tail. QED
+  The brief's statement is right, with two fixes: (1) the length condition is on the TAIL (length >= q^r' + r' - 1),
+  (2) the brief swaps index conventions between P0.1 (q_0 = newest) and E2.3 (q_r = newest); both are fine separately.
+  Over {0,1,2} (the real alphabet of 2^n in base 3) the same proof gives period <= 3^r' - 1.
+  exhaustive {0,1} strings of length 14 and 16 with L_Q <= 3: 36 strings, violations 0; largest tail period seen per r': {3: 4, 2: 2, 1: 1} (caps 1, 3, 7)
+  exhaustive {0,1,2} strings of length 11 with L_Q <= 2: 12 strings, violations 0; largest period per r': {2: 2, 1: 1} (caps 2, 8)
+  Over Q the cap 2^r - 1 is never reached for r >= 3: the period-7 cycle needs the 7th-root-of-unity factor (degree 6),
+  so its Q-complexity is 7, not 3. Over F_2 the cap IS reached (period-7 string 1110100 has F_2 complexity 3):
+    1110100 repeated: L_F2 = 3, L_F3 = 7, L_Q = 7
+
+=== P0.2 base-4 control ===
+  W_4(2^10) = 100000_4 : L_Q LSB-first = 6 (= length: 0...01 is the worst case for a forward recurrence), MSB-first = 1
+  W_4(2^20) = 10000000000_4 : L_Q LSB-first = 11 (= length: 0...01 is the worst case for a forward recurrence), MSB-first = 1
+  W_4(2^40) = 100000000000000000000_4 : L_Q LSB-first = 21 (= length: 0...01 is the worst case for a forward recurrence), MSB-first = 1
+  W_4(2^41) = 200000000000000000000_4 : L_Q LSB-first = 21 (= length: 0...01 is the worst case for a forward recurrence), MSB-first = 1
+  In the annihilator form, f = X^d (n even) is killed by Q = X (order 1, q_0 = 0): Q f = X^(d+1) * 1, so
+  Q(4) 2^n = 4^(d+1) P_high(4) reads 4 * 2^n = 4^(d+1): TRUE for n = 2d. Base 4 passes because 2^n = 4^d has solutions.
+  The same shape in base 3 reads 3 * 2^n = 3^(d+1) * P_high(3): impossible for n >= 1. This is why E1 must include
+  annihilators with q_0 = 0 (free top block): the forward (BM) convention alone would call 100...0 maximally complex.
+  Odd n in base 4 (2 * 4^d = 20...0_4): Q = X again, P_high = 2: 4 * 2^n = 4^(d+1) * 2, true.
+
+=== P0.3 sieve controls (the E1 engine must not close equations that have large solutions) ===
+  planted c1=1, E=1, F = c1 2^60 - E 3^37: sieve result stalls (correct)
+  planted c1=8, E=5, F = c1 2^100 - E 3^61: sieve result stalls (correct)
+  planted c1=26, E=7, F = c1 2^200 - E 3^120: sieve result stalls (correct)
+  planted c1=80, E=41, F = c1 2^45 - E 3^28: sieve result stalls (correct)
+  small anchor 2^n - 3^m = 5: small solutions [(3, 1), (5, 3)]; sieve closes n >= 12, m >= 8 with primes [5, 7, 17]
+  small anchor 2^n - 3^m = 13: small solutions [(4, 1), (8, 5)]; sieve closes n >= 12, m >= 8 with primes [5, 7, 17, 19, 97, 109, 193, 257]
+  small anchor 2^n - 3^m = 5: small solutions [(3, 1), (5, 3)]; sieve closes n >= 12, m >= 8 with primes [5, 7, 17]

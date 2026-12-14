@@ -1,0 +1,113 @@
+[
+ {
+  "res432": 3,
+  "j": 435,
+  "base": 7,
+  "fates": {
+   "cosetA": 7
+  },
+  "kills": {
+   "757": 1266
+  },
+  "dead": true
+ },
+ {
+  "res432": 51,
+  "j": 483,
+  "base": 7,
+  "fates": {
+   "lift144": 5,
+   "cosetA": 2
+  },
+  "kills": {
+   "757": 1161
+  },
+  "dead": true
+ },
+ {
+  "res432": 99,
+  "j": 531,
+  "base": 7,
+  "fates": {
+   "cosetA": 7
+  },
+  "kills": {
+   "757": 894
+  },
+  "dead": true
+ },
+ {
+  "res432": 147,
+  "j": 579,
+  "base": 7,
+  "fates": {
+   "cosetA": 7
+  },
+  "kills": {
+   "757": 1266
+  },
+  "dead": true
+ },
+ {
+  "res432": 195,
+  "j": 627,
+  "base": 7,
+  "fates": {
+   "lift144": 5,
+   "cosetA": 2
+  },
+  "kills": {
+   "757": 1161
+  },
+  "dead": true
+ },
+ {
+  "res432": 243,
+  "j": 675,
+  "base": 7,
+  "fates": {
+   "cosetA": 7
+  },
+  "kills": {
+   "757": 894
+  },
+  "dead": true
+ },
+ {
+  "res432": 291,
+  "j": 723,
+  "base": 7,
+  "fates": {
+   "cosetA": 7
+  },
+  "kills": {
+   "757": 1266
+  },
+  "dead": true
+ },
+ {
+  "res432": 339,
+  "j": 771,
+  "base": 7,
+  "fates": {
+   "lift144": 5,
+   "cosetA": 2
+  },
+  "kills": {
+   "757": 1161
+  },
+  "dead": true
+ },
+ {
+  "res432": 387,
+  "j": 819,
+  "base": 7,
+  "fates": {
+   "cosetA": 7
+  },
+  "kills": {
+   "757": 894
+  },
+  "dead": true
+ }
+]

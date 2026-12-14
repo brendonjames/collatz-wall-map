@@ -1,0 +1,12 @@
+W = 14: base L=48 primes [5, 7, 13, 17, 73, 97, 193, 577, 769] (2^59), J=6, classes 64; lift144 exact [37, 19]; coset A [41, 757, 6481, 530713, 1418632417, 282429005041, 56227703611393]; coset B [109, 433, 2161, 8209, 15121, 19441, 19927, 1155169, 10512289, 16569793, 3958044610033, 150094634909578633]; max v3(ord_2) over cosets = 18 <= EFOLD = 20
+res48  3: base survivors 7  [392s]
+   res432   3 (j=435): DEAD fates {'cosetA': 7} kills {757: 1266}  [399s]
+   res432  51 (j=483): DEAD fates {'lift144': 5, 'cosetA': 2} kills {757: 1161}  [399s]
+   res432  99 (j=531): DEAD fates {'cosetA': 7} kills {757: 894}  [399s]
+   res432 147 (j=579): DEAD fates {'cosetA': 7} kills {757: 1266}  [399s]
+   res432 195 (j=627): DEAD fates {'lift144': 5, 'cosetA': 2} kills {757: 1161}  [399s]
+   res432 243 (j=675): DEAD fates {'cosetA': 7} kills {757: 894}  [399s]
+   res432 291 (j=723): DEAD fates {'cosetA': 7} kills {757: 1266}  [399s]
+   res432 339 (j=771): DEAD fates {'lift144': 5, 'cosetA': 2} kills {757: 1161}  [399s]
+   res432 387 (j=819): DEAD fates {'cosetA': 7} kills {757: 894}  [399s]
+cold3: done, 9/9 residues mod 432 dead

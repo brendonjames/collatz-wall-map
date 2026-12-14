@@ -1,0 +1,55 @@
+SURV m0_a0 k=5 E={1,2,5} i%7776=7 free=
+SURV m1_a1 k=4 E={1,2} i%7776=8 free=5
+SURV m9_a3 k=2 E={} i%7776=6 free=5,3894,5
+SURV m9_a3 k=2 E={} i%7776=6 free=6,3893,5
+SURV m9_a3 k=2 E={} i%7776=6 free=5,3893,6
+SURV m9_a3 k=2 E={} i%7776=6 free=5,6,3893
+SURV m9_a3 k=2 E={} i%7776=6 free=3893,3894,3893
+SURV m9_a3 k=2 E={} i%7776=6 free=5,5,3894
+SURV m9_a3 k=2 E={} i%7776=6 free=3893,3893,3894
+SURV m3_a2 k=3 E={1,2} i%7776=8 free=5
+SURV m9_a3 k=2 E={} i%7776=2598 free=5,6486,5
+SURV m9_a3 k=2 E={} i%7776=2598 free=2598,3893,5
+SURV m9_a3 k=2 E={} i%7776=2598 free=5,3893,2598
+SURV m9_a3 k=2 E={} i%7776=2598 free=5,2598,3893
+SURV m9_a3 k=2 E={} i%7776=2598 free=3893,6486,3893
+SURV m9_a3 k=2 E={} i%7776=2598 free=5,5,6486
+SURV m9_a3 k=2 E={} i%7776=2598 free=3893,3893,6486
+SURV m9_a3 k=2 E={} i%7776=5190 free=5,1302,5
+SURV m9_a3 k=2 E={} i%7776=5190 free=3893,5190,5
+SURV m9_a3 k=2 E={} i%7776=5190 free=5,5,1302
+SURV m9_a3 k=2 E={} i%7776=5190 free=3893,3893,1302
+SURV m9_a3 k=2 E={} i%7776=5190 free=5,5190,3893
+SURV m9_a3 k=2 E={} i%7776=5190 free=1302,3893,3893
+SURV m9_a3 k=2 E={} i%7776=5190 free=5,3893,5190
+SURV m7767_a3 k=2 E={} i%7776=15 free=5,3894,5
+SURV m7767_a3 k=2 E={} i%7776=15 free=6,3893,5
+SURV m7767_a3 k=2 E={} i%7776=15 free=5,3893,6
+SURV m7767_a3 k=2 E={} i%7776=15 free=5,6,3893
+SURV m7767_a3 k=2 E={} i%7776=15 free=3893,3894,3893
+SURV m7767_a3 k=2 E={} i%7776=15 free=5,5,3894
+SURV m7767_a3 k=2 E={} i%7776=15 free=3893,3893,3894
+SURV m7767_a3 k=2 E={} i%7776=2607 free=5,6486,5
+SURV m7767_a3 k=2 E={} i%7776=2607 free=2598,3893,5
+SURV m7767_a3 k=2 E={} i%7776=2607 free=5,3893,2598
+SURV m7767_a3 k=2 E={} i%7776=2607 free=5,2598,3893
+SURV m7767_a3 k=2 E={} i%7776=2607 free=3893,6486,3893
+SURV m7767_a3 k=2 E={} i%7776=2607 free=5,5,6486
+SURV m7767_a3 k=2 E={} i%7776=2607 free=3893,3893,6486
+SURV m7773_a2 k=3 E={1,2} i%7776=11 free=5
+SURV m7767_a3 k=2 E={} i%7776=5199 free=5,1302,5
+SURV m7767_a3 k=2 E={} i%7776=5199 free=3893,5190,5
+SURV m7767_a3 k=2 E={} i%7776=5199 free=5,5,1302
+SURV m7767_a3 k=2 E={} i%7776=5199 free=3893,3893,1302
+SURV m7767_a3 k=2 E={} i%7776=5199 free=5,5190,3893
+SURV m7767_a3 k=2 E={} i%7776=5199 free=1302,3893,3893
+SURV m7767_a3 k=2 E={} i%7776=5199 free=5,3893,5190
+SURV m7775_a1 k=4 E={1,2} i%7776=9 free=5
+CLASS m0_a0 survivors 1
+CLASS m1_a1 survivors 1
+CLASS m3_a2 survivors 1
+CLASS m9_a3 survivors 21
+CLASS m7767_a3 survivors 21
+CLASS m7773_a2 survivors 1
+CLASS m7775_a1 survivors 1
+DONE classes=7760 dead=7753 alive=7 queries=5349888 survivors=47 N=7 wall=293.6s

@@ -1,0 +1,5 @@
+CTRL ghost: cell [0,1] B32 -> GHOST REFUSED: cell [0,1] contains xi = 0, the fixed point of x -> (p/q)x, an eternal non-orbit. (exit 7). Pre-guard build died on 'FATAL: edge age 833 exceeds window' (also loud, but not named).
+CTRL [5,6] B32 BLK128: EXTINCT 33 peak 2 wall 0.02s
+CTRL [5,6] B32 BLK7:   EXTINCT 33 peak 2 wall 0.17s
+CTRL [77,78] B5 BLK7:  EXTINCT 5476 peak 258 wall 10.70s
+CTRL [4171,4172] B32 BLK37: EXTINCT 226797 peak 4986 wall 35.61s

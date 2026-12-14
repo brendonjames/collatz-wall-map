@@ -1,0 +1,2 @@
+non-fresh sub-pieces checked: 400, depth(x) = depth(3x/2 preimage) - 1 in 400 of them
+records (k, depth, set by the fresh part): [(2, 3, True), (4, 12, True), (53, 25, True), (149, 29, True)]

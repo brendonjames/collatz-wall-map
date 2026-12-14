@@ -1,0 +1,23 @@
+=== P0 premise checks ===
+P0.1  4^m = sum_k C(m,k) 3^k: term k has 3-adic size 3^(-k), so the sum converges for every m in Z_3.  Right.
+      binomial identity checked for m < 60: True
+P0.2  "trit j of 4^m is locally constant on 3-adic balls of radius 3^-j, not one power series".  Right:
+      trit j depends only on m mod 3^j (j = 1..6, 5 shifts each): 0 violations. A nonconstant locally constant function is not analytic.
+P0.3  (a) 4^m = 1 + 3^a: the dominant-coefficient bound is 1 and there is exactly one root in Z_3. Right.
+      a = 1: bound N = 1; root m mod 3^12 = 1  <- the integer m = 1 (n = 2)
+      a = 2: bound N = 1; root m mod 3^12 = 276789  (a non-integer 3-adic ghost)
+      a = 3: bound N = 1; root m mod 3^12 = 184635  (a non-integer 3-adic ghost)
+      a = 4: bound N = 1; root m mod 3^12 = 177012  (a non-integer 3-adic ghost)
+      a = 5: bound N = 1; root m mod 3^12 = 386694  (a non-integer 3-adic ghost)
+      a = 6: bound N = 1; root m mod 3^12 = 392445  (a non-integer 3-adic ghost)
+P0.4  w = 2: 1 + 3^a = 0 has no root in Z_2: 3^a for a in Z_2 is = 1 or 3 mod 8, and -1 = 7 mod 8. Right.
+      consequence: v_2(1 + 3^a) <= 2 for every integer a, so 1 + 3^a = 2^n forces n <= 2: (a, n) = (0, 1), (1, 2). check a < 2000: True
+P0.5  13 + 3^c = 0 in Z_2: c is odd, c = 1 + 2z with 9^z = -13/3; c-hat mod 2^7 = 69, mod 2^6 = 5.  Brief: c = 5 mod 64 and 69 mod 128. Right.
+P0.6  "S = 1 + sum_(i <= w-2) 3^(a_i) = 5 or 7 mod 8 for every even w >= 4".  Half right: a root for the last exponent exists
+      iff S = 5 or 7 mod 8, and that depends on the prefix, not just on w. Count over prefixes 0 < a1 < ... (w = 4, exps < 12):
+      45 of 55 prefixes have a 2-adic root (the rest have none, so they are closed outright for large n).
+P0.7  v_2(9^m u + 1) = 3 + v_2(m - m_hat(u)) for u = 7 mod 8.  Right (E2 proves it in two lines).
+      "(9^m u + 1)/8 = (u+1)/8 - m mod 4": actually holds mod 8, since (9^m - 1)/8 = m + 8 C(m,2) + ... = m mod 8.
+      checked u = 7 mod 8 < 400, m < 60: 0 failures mod 8
+P0.8  "v_2(m - m_hat) cannot exceed log2 m unless m_hat agrees with m to > log2 m bits": that is a restatement, not a bound.
+      The true ceiling is size: 3 + v_2(m - m_hat) = v_2(9^m u + 1) <= log2(9^m u + 1). Large values DO occur, at m = m_hat mod 2^k.

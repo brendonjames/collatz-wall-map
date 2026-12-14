@@ -1,0 +1,13 @@
+# co-weight sieve runs (scripts/fib290.py s k; scripts/cw4b.py for the last s=4 pattern)
+## s=1 (plain engine, k=8)
+co-weight s = 1, level k = 8, L = 576, J = 8: 9 patterns, alive 0; small solutions n = []
+## s=2 / s=3 (fiber, k=10)
+s=2: patterns 56, base survivors 8, lifted 0; small n = [8]
+s=3: patterns 176, base survivors 26, lifted 0; small n = []
+## s=4
+co-weight s = 4, level k = 10: base Lb = 576, J = 8, primes [5, 73, 97, 193, 577, 769, 1153] (60 bits); lift Lx = 46656 (f = 81), lens primes [17497, 487, 163, 1297, 3889] (53 bits); classes per pattern 64
+  patterns 386, base survivors 430, lifted survivors 1; small solutions (D <= k+1, direct): n = []; 704s
+    OPEN: ((3, 4, 6, 7), (8, 96236), 8, ())
+EXIT 0
+## s=4 last pattern with depth-8 lens 52489
+pattern (3,4,6,7) s=4 k=10, lens [52489, 17497, 487, 163] Lx 139968 : base survivors 1 lifted alive 0 pool 52489 (13122, 2187)

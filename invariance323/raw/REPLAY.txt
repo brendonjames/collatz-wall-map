@@ -1,0 +1,7 @@
+# REPLAY (r = 1, W = 1): only the invariance instances the proof uses; their rank must be full (5)
+  pair: 2^8 - 3^5 = 13; B = 243; 6^r D = 78
+  2990 invariance instances; rank 5 of 5
+
+real	0m0.044s
+user	0m0.039s
+sys	0m0.004s

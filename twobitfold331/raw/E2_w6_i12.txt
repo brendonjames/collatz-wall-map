@@ -1,0 +1,2 @@
+w6 i 1 cert 13 open [] 0 sols [] 3.1 s
+w6 i 2 cert 14 open [] 0 sols [] 3.3 s

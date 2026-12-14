@@ -1,0 +1,53 @@
+C1 cycle seeds (binge from each odd cycle element): m, y_next, dw
+  B5 y= 31 (S2=5): depth 3, y_next 31, dw +0
+  B5 y= 37 (S2=3): depth 3, y_next 37, dw +0
+  B5 y= 61 (S2=5): depth 3, y_next 61, dw +0
+  B5 y=  1 (S2=1): depth 1, y_next 1, dw +0
+  B32 y=  7 (S2=3): depth 1, y_next 7, dw +0
+  B32 y=  9 (S2=2): depth 0, y_next 7, dw +1
+  B32 y=  1 (S2=1): depth 0, y_next 1, dw +0
+  -> every nontrivial cycle passes through a single dw = 0 binge of depth 3 (B5) / 1 (B32); y=1 and B32 y=9 have depth 0 (not census nodes).
+
+C2 5x+1 cycles: binge = maximal run of odd steps y -> (5y+1)/2 that stay odd; exit halves to odd
+  cycle 13: 13->13 (m=3, dw=+0); sum dw = 0
+  cycle 17: 17->27 (m=2, dw=+2), 27->17 (m=1, dw=-2); sum dw = 0
+  -> the 17-cycle has a +2 binge paid back by a -2 binge: sign of dw per binge is NOT fixed, only the cycle sum is 0.
+
+C3 ghost drains on B32: y0 = 2^N u - g, u random odd < 2^20, g in {5, 9}; 20 seeds per N
+  g=5 N= 30: mean depth   10.00 (N/3 =   10.0), mean w_in   37.9, mean dw   -12.75, dw/depth -1.275, max dw -6
+  g=5 N= 60: mean depth   20.00 (N/3 =   20.0), mean w_in   69.2, mean dw   -25.95, dw/depth -1.297, max dw -17
+  g=5 N=120: mean depth   40.00 (N/3 =   40.0), mean w_in  128.7, mean dw   -55.85, dw/depth -1.396, max dw -38
+  g=5 N=240: mean depth   80.00 (N/3 =   80.0), mean w_in  248.4, mean dw  -112.40, dw/depth -1.405, max dw -97
+  g=5 N=480: mean depth  160.00 (N/3 =  160.0), mean w_in  487.8, mean dw  -225.30, dw/depth -1.408, max dw -201
+  g=9 N= 30: mean depth   10.00 (N/3 =   10.0), mean w_in   39.0, mean dw   -13.20, dw/depth -1.320, max dw -3
+  g=9 N= 60: mean depth   20.00 (N/3 =   20.0), mean w_in   67.4, mean dw   -26.40, dw/depth -1.320, max dw -17
+  g=9 N=120: mean depth   40.00 (N/3 =   40.0), mean w_in  128.7, mean dw   -57.35, dw/depth -1.434, max dw -45
+  g=9 N=240: mean depth   80.00 (N/3 =   80.0), mean w_in  248.6, mean dw  -108.15, dw/depth -1.352, max dw -90
+  g=9 N=480: mean depth  160.00 (N/3 =  160.0), mean w_in  488.4, mean dw  -227.40, dw/depth -1.421, max dw -193
+  -> dw/depth -> log2(9)/2 - 3 = -1.415 (in: 3 ones per step from the -g tail; out: a random-looking 9^m u, half its 3.17m bits): linear weight loss, at m/w_in ~ 1/3.
+
+C4 3x+1 spine: y = 2^m - 1 runs m steps of (3y+1)/2 to 3^m - 1
+  m=   5: S2(odd(3^m-1)) =    5, dw =    +0, dw/m = +0.000
+  m=  10: S2(odd(3^m-1)) =    8, dw =    -2, dw/m = -0.200
+  m=  20: S2(odd(3^m-1)) =   16, dw =    -4, dw/m = -0.200
+  m=  40: S2(odd(3^m-1)) =   27, dw =   -13, dw/m = -0.325
+  m=  80: S2(odd(3^m-1)) =   66, dw =   -14, dw/m = -0.175
+  m= 160: S2(odd(3^m-1)) =  123, dw =   -37, dw/m = -0.231
+  m= 320: S2(odd(3^m-1)) =  248, dw =   -72, dw/m = -0.225
+  m= 640: S2(odd(3^m-1)) =  497, dw =  -143, dw/m = -0.223
+  -> spine dw/m -> log2(3)/2 - 1 = -0.2075: the cleanest single-binge weight loss there is.
+
+C5 halving wire y = 2^k: B32 and B5 binge depth from odd part 1:
+  2^1: odd part 1, B32 depth 0, B5 depth 1 -> B32: never a census node; B5: odd part 1 sits on the trivial cycle (1, 2), a depth-1 dw=0 binge (the root's own L' child)
+  2^10: odd part 1, B32 depth 0, B5 depth 1 -> B32: never a census node; B5: odd part 1 sits on the trivial cycle (1, 2), a depth-1 dw=0 binge (the root's own L' child)
+  2^100: odd part 1, B32 depth 0, B5 depth 1 -> B32: never a census node; B5: odd part 1 sits on the trivial cycle (1, 2), a depth-1 dw=0 binge (the root's own L' child)
+
+C6 B5,3 long relay, weight-capped tree (brute digit search over base 16), exit dw = S2(odd(z_m)) - S2(X)
+  K= 8: nodes     22, terminal     20, max depth   5, frac dw<=0 0.2000, min dw -1, deepest dw<=0 depth 3
+  K=12: nodes    115, terminal    101, max depth  10, frac dw<=0 0.0594, min dw -1, deepest dw<=0 depth 5
+  K=16: nodes    529, terminal    464, max depth  14, frac dw<=0 0.0151, min dw -1, deepest dw<=0 depth 6
+  K=20: nodes   2516, terminal   2190, max depth  18, frac dw<=0 0.0050, min dw -2, deepest dw<=0 depth 8
+
+C7 Build 292 seeds on B32
+  slow seed 16151 (S2=10): first binge depth 5, y_next 14555, dw -1
+  16151 binge sequence (depth, dw) until drop: [(5, -1), (7, -4), (1, -3), (1, 1), (2, -2), (1, 0), (1, -1)]

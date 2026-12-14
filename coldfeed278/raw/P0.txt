@@ -1,0 +1,58 @@
+
+==============================================================================
+SECTION P0
+==============================================================================
+P0.1  {1,2} arrival-phase trap on the cold slice (3x+1, T = shortcut map)
+  max arrival time tau over [1, 2^(L+1)): {4: 70, 5: 71, 6: 75, 7: 81, 8: 91, 9: 113, 10: 115, 11: 150, 12: 165, 13: 174, 14: 194}
+  L=6: b~(L,300) constant on x>=1? False | equals brief's chi xor (t mod 2) on x>=1? False | equals 1 xor chi xor (t mod 2)? True (asserted)
+  L=8: b~(L,300) constant on x>=1? False | equals brief's chi xor (t mod 2) on x>=1? False | equals 1 xor chi xor (t mod 2)? True (asserted)
+  L=10: b~(L,300) constant on x>=1? False | equals brief's chi xor (t mod 2) on x>=1? False | equals 1 xor chi xor (t mod 2)? True (asserted)
+  => past the last arrival, b~ alternates in t with period 2 and b~(x) = 1 + chi(x) + t (mod 2), x >= 1;
+     the brief's sign is off by one complement (T^t(x) = 1 iff t = tau(x) mod 2).
+  ANF of the arrival-parity bit chi(x) = tau(x) mod 2 (chi(0) := 0) and of b~(L, t*) on F_2^(L+1):
+   L | weight(chi) | P(chi=1) on [1,2^(L+1)) | deg chi | #monomials | deg b~(even t) | deg b~(odd t)
+   4 |     15 | 0.4839 |  5 |     17 |  4 |  5
+   5 |     31 | 0.4921 |  6 |     30 |  5 |  6
+   6 |     67 | 0.5276 |  7 |     67 |  6 |  7
+   7 |    122 | 0.4784 |  7 |    124 |  8 |  7
+   8 |    266 | 0.5205 |  8 |    261 |  9 |  8
+   9 |    498 | 0.4868 |  9 |    508 | 10 |  9
+  10 |   1035 | 0.5056 | 11 |   1042 | 10 | 11
+  11 |   2043 | 0.4989 | 12 |   2037 | 11 | 12
+  12 |   4078 | 0.4979 | 12 |   4098 | 13 | 12
+  13 |   8251 | 0.5036 | 14 |   8221 | 13 | 14
+  14 |  16281 | 0.4969 | 15 |  16375 | 14 | 15
+  (deg = L+1 exactly when the weight is odd: the top ANF coefficient is the XOR of all values.)
+
+P0.2  coset separation at L = 8: cold 0^inf, warm 1^inf, 76/5-tail, 251/13-tail
+  76/5 is a T-cycle of length 5: ['76/5', '38/5', '19/5', '31/5', '49/5']
+  251/13 is a T-cycle of length 8: ['251/13', '383/13', '581/13', '878/13', '439/13', '665/13', '1004/13', '502/13']
+  t <= L: all four slices identical (asserted t = 0..8); b_t reads only bits 0..t.
+  t = L+1: warm-slice = cold-slice xor tail bit x_(L+1) = 1 (asserted: flip identity)
+  t = L+1: 76/5-slice = cold-slice xor tail bit x_(L+1) = 0 (asserted: flip identity)
+  t = L+1: 251/13-slice = cold-slice xor tail bit x_(L+1) = 1 (asserted: flip identity)
+  cold   vs warm  : first differ at t = 9; identical at 0 of 120 post-seam steps
+  cold   vs 76/5  : first differ at t = 10; identical at 1 of 120 post-seam steps
+  cold   vs 251/13: first differ at t = 9; identical at 0 of 120 post-seam steps
+  warm   vs 76/5  : first differ at t = 9; identical at 0 of 120 post-seam steps
+  warm   vs 251/13: first differ at t = 10; identical at 1 of 120 post-seam steps
+  76/5   vs 251/13: first differ at t = 9; identical at 0 of 120 post-seam steps
+  plain halving, cold feed: identically 0 for every t >= L+1 (asserted to t = 128)
+  cold  : attractors (min numerator/d : count, cycle length) = 0/1:1, 1/1:511
+  warm  : attractors (min numerator/d : count, cycle length) = -136/1:166, -10/1:157, -1/1:189
+  76/5  : attractors (min numerator/d : count, cycle length) = 1/5:260, 19/5:186, 23/5:34, 187/5:17, 347/5:15
+  251/13: attractors (min numerator/d : count, cycle length) = 1/13:371, 131/13:93, 211/13:8, 227/13:4, 251/13:5, 259/13:16, 283/13:3, 287/13:6, 319/13:6
+
+P0.3  exact block-discrepancy Fourier identity (r = 4,5,6; g = 1,2,3) -- see E3 for the code
+  identity: |E_R & [0,P_r)| = 2^(r-1) (2/3)^g + (1/P_R) sum_{3^g not | h} F_R(h) conj(S(h)),  R = r+g
+  where S(h) = sum_{n<P_r} e(hn/P_R); modes 3^g | h, h != 0 have S(h) = 0 exactly (full period).
+    r=4 g=1: count = 6, main 2^(r-1)(2/3)^g = 5.3333, Delta = +0.6667, float RHS error 3.6e-15, exact in F_1048627: True
+    r=4 g=2: count = 6, main 2^(r-1)(2/3)^g = 3.5556, Delta = +2.4444, float RHS error 3.4e-14, exact in F_1050733: True
+    r=4 g=3: count = 6, main 2^(r-1)(2/3)^g = 2.3704, Delta = +3.6296, float RHS error 1.8e-14, exact in F_1057051: True
+    r=5 g=1: count = 13, main 2^(r-1)(2/3)^g = 10.6667, Delta = +2.3333, float RHS error 3.6e-14, exact in F_1050733: True
+    r=5 g=2: count = 10, main 2^(r-1)(2/3)^g = 7.1111, Delta = +2.8889, float RHS error 1.4e-13, exact in F_1057051: True
+    r=5 g=3: count = 8, main 2^(r-1)(2/3)^g = 4.7407, Delta = +3.2593, float RHS error 1.9e-13, exact in F_1102249: True
+    r=6 g=1: count = 24, main 2^(r-1)(2/3)^g = 21.3333, Delta = +2.6667, float RHS error 8.5e-14, exact in F_1057051: True
+    r=6 g=2: count = 18, main 2^(r-1)(2/3)^g = 14.2222, Delta = +3.7778, float RHS error 5.1e-13, exact in F_1102249: True
+    r=6 g=3: count = 16, main 2^(r-1)(2/3)^g = 9.4815, Delta = +6.5185, float RHS error 7.1e-13
+[P0 done in 0.5 s]

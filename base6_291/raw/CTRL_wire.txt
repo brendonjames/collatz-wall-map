@@ -1,0 +1,10 @@
+# wire x -> floor(x/2): block potentials on [16, 2^18)
+  W=1: eps* K2 -0.0000   K2L -0.0000
+  W=2: eps* K2 -0.0000   K2L -0.0000
+  W=3: eps* K2 -0.0000   K2L +1.0000
+  W=4: eps* K2 -0.0000   K2L +1.0000
+
+# base-6 pair statistics of 3^n and 2^n interiors, n <= 2000 (chi^2 against uniform, 35 dof)
+  2^n: 108844 pairs, chi^2 = 33.4
+  3^n: 173594 pairs, chi^2 = 28.8
+  5^n: 255171 pairs, chi^2 = 31.2

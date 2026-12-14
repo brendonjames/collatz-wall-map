@@ -1,0 +1,23 @@
+# Build 304 P0
+## P0.1 over 5000 segments (3x+1, 5x+1, B32, B52; positive and negative integer starts), 148200 consecutive pairs:
+   (a) Wronskian S_(t+1) D_t - S_t D_(t+1) = 2^(K_t) (c D_t - d S_t), d = 2^dK - p^dU: asserted 148200 times, True
+   (b) D_t odd and gcd(S_t, D_t) = gcd(D_t, |y_t - y_0|) (and D_t y_0 - S_t = 2^K_t (y_0 - y_t)): asserted 148200 times, True
+   (c) jump: g_(t+1) - g_t = 2^(K_t) d (g_step - g_t) / D_(t+1): asserted 148200 times, True.
+       The brief's version with D_t D_(t+1) in the denominator holds in 2155 of the 148200 pairs with g_step != g_t (it has a spurious extra factor 1/D_t).
+## P0.1d loops: reduced denominator q_t at period multiples
+   3x+1  y0 = -1      period   1: g at period multiples = [Fraction(-1, 1)]  (q = [1])
+   3x+1  y0 = -5      period   3: g at period multiples = [Fraction(-5, 1)]  (q = [1])
+   3x+1  y0 = -17     period  11: g at period multiples = [Fraction(-17, 1)]  (q = [1])
+   3x+1  y0 = 1       period   2: g at period multiples = [Fraction(1, 1)]  (q = [1])
+   3x+1  y0 = 76/5    period   5: g at period multiples = [Fraction(76, 5)]  (q = [5])
+   3x+1  y0 = 251/13  period   8: g at period multiples = [Fraction(251, 13)]  (q = [13])
+   B32   y0 = -5      period   1: g at period multiples = [Fraction(-5, 1)]  (q = [1])
+   B32   y0 = -9      period   1: g at period multiples = [Fraction(-9, 1)]  (q = [1])
+   B32   y0 = 1       period   1: g at period multiples = [Fraction(1, 1)]  (q = [1])
+   B32   y0 = 7       period   2: g at period multiples = [Fraction(7, 1)]  (q = [1])
+   5x+1  y0 = 13      period   7: g at period multiples = [Fraction(13, 1)]  (q = [1])
+   5x+1  y0 = 1       period   5: g at period multiples = [Fraction(1, 1)]  (q = [1])
+## P0.2 the height bound in one line (PROVED): y_0 - g_t = (y_0 q_t - p_t)/q_t and y_0 q_t - p_t = 2^(K_t)(y_0 - y_t)/gcd(S_t, D_t)
+   carries the full 2^(K_t) (gcd is odd).  So if g_t != y_0:   q_t >= 2^(K_t) / |y_0 - g_t|.   On {L,L'} relays g_t lies in [-9, -5]
+   (each jump is a convex step toward the local ghost: lambda = 8^t / (9^(t+1) - 8^(t+1)) in (0, 1]), so q_t >= 8^t / (y_0 + 9).
+   asserted q_t |y_0 - g_t| / 2^K_t >= 1 on 2000 random orbits x 80 steps; minimum ratio seen = 1061847 (equality = gcd(S,D) = |y_t - y_0|)

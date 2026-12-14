@@ -1,0 +1,4 @@
+plant W=14: j=71 exps=[92, 160, 185, 209, 235, 262, 313, 335, 366, 369, 415, 429] n=6 c (674 bits): base survivors 1 (true present True), 144-lifts 1962 (true present True), coset A True, coset B True  [7s]
+plant W=14: j=64 exps=[86, 91, 105, 125, 137, 172, 183, 239, 313, 337, 393, 408] n=8 c (639 bits): base survivors 1 (true present True), 144-lifts 1266 (true present True), coset A True, coset B True  [3s]
+plant W=14: j=53 exps=[67, 77, 80, 93, 127, 144, 244, 253, 261, 348, 387, 411] n=8 c (644 bits): base survivors 2 (true present True), 144-lifts 1075 (true present True), coset A True, coset B True  [3s]
+planted weight-14 tail: 3/3 survive (361 draws)

@@ -1,0 +1,7 @@
+co-weight s = 5, level k = 10: base Lb = 144, J = 6, primes [17, 19, 37, 73, 97, 193, 577, 769] (59 bits); classes/pattern 64
+  stage-1 lift Lx = 11664 (f = 81), lens [17497, 139969, 487, 1459, 163] (58 bits)
+  stage-2 lift Lx = 34992, lens [52489]
+  stage-2 lift Lx = 104976, lens [52489, 209953]
+  stage-2 lift Lx = 314928, lens [472393, 52489, 209953]
+  patterns 638, base survivors 343, after stage 1 2, after all stages 0; small solutions (D <= k+1, direct): n = []; 138s
+  VERDICT s = 5: CLOSED (no pattern survives; small cases only n = [])

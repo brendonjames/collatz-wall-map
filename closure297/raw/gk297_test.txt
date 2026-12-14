@@ -1,0 +1,2 @@
+base L=48 primes [5, 7, 13, 17, 73, 97, 193, 577, 769], J=6; lift to 144 with extras [37, 19]; ghost killer G=282429005041 (ord_3 72, ord_2 2*3^12*33215)
+level 19 [2, 6, 15] free 8: base survivors 5, lifts passing 144-lens 8, alive after G 0  DEAD  [1s]

@@ -1,0 +1,23 @@
+# every y0 in [64, 2^22): first-drop time vs Emax(S2(y0)) + 1;  violations: 0
+   weight 1: slowest drop 1 returns (y0 = 64), bound Emax + 1 = 1
+   weight 2: slowest drop 1 returns (y0 = 65), bound Emax + 1 = 2
+   weight 3: slowest drop 2 returns (y0 = 67), bound Emax + 1 = 2
+   weight 4: slowest drop 2 returns (y0 = 71), bound Emax + 1 = 4
+   weight 5: slowest drop 5 returns (y0 = 535), bound Emax + 1 = 5
+   weight 6: slowest drop 6 returns (y0 = 219), bound Emax + 1 = 6
+   weight 7: slowest drop 9 returns (y0 = 32987), bound Emax + 1 = 9
+   weight 8: slowest drop 12 returns (y0 = 136727), bound Emax + 1 = 12
+   weight 9: slowest drop 15 returns (y0 = 213211), bound Emax + 1 = 21
+   weight 10: slowest drop 14 returns (y0 = 3220247), bound Emax + 1 = 25
+   weight 11: slowest drop 16 returns (y0 = 3160283), bound Emax + 1 = 29
+   weight 12: slowest drop 15 returns (y0 = 1973783), bound Emax + 1 = 31
+   weight 13: slowest drop 15 returns (y0 = 1034007), bound Emax + 1 = 37
+   weight 14: slowest drop 15 returns (y0 = 1474327), bound Emax + 1 = 46
+   weight 15: slowest drop 15 returns (y0 = 440315), bound Emax + 1 = 49
+   weight 16: slowest drop 14 returns (y0 = 638971), bound Emax + 1 = 53
+   weight 17: slowest drop 14 returns (y0 = 3358711), bound Emax + 1 = 57
+   weight 18: slowest drop 14 returns (y0 = 3602427), bound Emax + 1 = 60
+   weight 19: slowest drop 10 returns (y0 = 1048567), bound Emax + 1 = 67
+   weight 20: slowest drop 11 returns (y0 = 4063227), bound Emax + 1 = 74
+   weight 21: slowest drop 10 returns (y0 = 4194295), bound Emax + 1 = 76
+   weight 22: slowest drop 2 returns (y0 = 4194303), bound Emax + 1 = 81

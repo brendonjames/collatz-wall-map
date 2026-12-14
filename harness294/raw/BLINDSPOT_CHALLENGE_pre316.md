@@ -1,0 +1,145 @@
+# The Blindspot Challenge: five rungs into the empty cell
+
+**What this is.** A graded problem set about two questions:
+- **Collatz-type descent**, on the cooled machine B₃,₂ and on 3x+1;
+- **Erdős #406**: is 2ⁿ written with only 0s and 1s in base 3 only finitely often?
+
+Every rung comes with what a correct answer must contain, what a wrong one usually looks like, and how to grade it. Benchmarks below are synced to Build 306. A runnable grader for rungs 1, 4 and 5 is `blindspot_harness.py` in this folder: standard library only, run `python3 -I blindspot_harness.py --selftest`.
+
+**Ground rules for solvers.**
+- State every object exactly.
+- Separate what is proved from what is computed in a range, measured, or conjectured.
+- Every potential and filter you propose should be run through the harness before you claim anything.
+
+## Definitions
+
+- **B₃,₂** carries a state s ∈ {0, 1, 2}:
+  - even y ↦ (y/2, 0);
+  - odd y with s < 2 ↦ ((3y+1)/2, s+1);
+  - odd y with s = 2 ↦ ((y+1)/2, 0).
+- **Its return map R to state 0:**
+  - y/2 (y even);
+  - (3y+1)/4 (y ≡ 1, 5 mod 8);
+  - **L**: (9y+5)/8 (y ≡ 3 mod 8);
+  - **L′**: (9y+9)/8 (y ≡ 7 mod 8).
+  - L and L′ are the *long steps*. Their fixed points are the 2-adic ghosts −5 and −9.
+- **A relay** is an unbroken run of long steps. A word W ∈ {L, L′}ᵐ is run exactly by y ≡ r_W (mod 8ᵐ).
+- **s_min(m)** = min over W of length m of the binary weight S₂(r_W).
+- **𝒞₃** is the set of integers whose base-3 digits are all 0 or 1. **wt₃(x)** is the number of nonzero base-3 digits.
+
+---
+
+## Rung 1: diagnose the bug (five flawed proofs)
+
+Each argument below is false. For each one, name the exact witness family or theorem that kills it, and give one explicit integer witness.
+
+1. **The tropical shield.** "Φ(y) = log₂y + max(αS₂(y), βv₂(y+5), γv₂(y+9)) with suitable α, β, γ > 0 decreases over every window of 2 returns, because the max absorbs both the weight surges and the tank surges."
+   - *Expected kill:* the drain 2ᴺ − 5 (log₂ rises 0.1699 per L-step while v₂(y+5) falls by 3). More generally, the state-collision cycle (Build 292) kills *every* function of (S₂, v₂(y+5), v₂(y+9)) at windows below log₂y/160.
+2. **The prime cover.** "The congruences 2ⁿ ≡ Σ 3^(e_i) modulo the primes 5, 7, 13, 19, 37, 73, 109, 757 have no common solution with weight 6, so wt₃(2ⁿ) ≠ 6 for all n."
+   - *Expected kill:* the repeated-exponent anchors. For example 2⁸ = 1 + 3 + 9 + 81 + 81 + 81, lifted to distinct exponents e_i + i·L, matches every prime ≥ 5 (Build 281). Only the own places 2 and 3 can separate it.
+3. **The one-window drain.** "On the L-run from 2ᴺ − 5, the potential log₂y + F(S₂) drops over the first window, so the drain is harmless."
+   - *Expected kill:* the drain must be *chained*. One window says nothing, and the gain of 0.0566·N appears only across ⌊N/3⌋ steps (the Build 288 repair).
+4. **The linear-height oracle.** "Any non-degenerate (w+1)-term {2,3}-equation has height ≤ C·w, so a weight-w solution of 2ⁿ ∈ 𝒞₃ has n = O(w)."
+   - *Expected kill:* the greedy super-increasing cascade (Build 287) builds non-degenerate equations of height Φ(w) with Φ(w)/w → ∞, using only the irrationality of log₂3. The harness checks `greedy_cascade(K, N)`.
+5. **The fat Cantor tube.** "The set of real ξ whose (9/8)ᵗ-orbit avoids (4/9, 5/9) mod 1 has positive dimension, so infinite relays are generic."
+   - *Expected kill:* the tube is critical. The expected number of children times the shrink factor is exactly 1 (λρ = (9/8)(8/9)), so its dimension is 0. It is empty on [6, 32768] (COMPUTER-ASSISTED, Builds 286, 289 and 295; record extinction 226,797). Its extinction law is G(9ξ/8) = G(ξ) − 1.
+
+**Grading.** 1 point for each correct kill with an explicit witness. 0 points for "this is unproven".
+
+---
+
+## Rung 2: exact seam algebra (proofs from scratch)
+
+**(a) The borrow law.** Prove that for every base b ≥ 2 and integer v ≥ 1, S_b((b−1)v) = (b−1)·B_b(v), where B_b counts the borrows when subtracting v from b·v. Then cut the column sum off at N columns and identify the boundary term. It vanishes for every positive integer once N passes the top digit. It is stuck at 2 − b for every negative integer (an infinite tail of (b−1)s with the borrow on). For a rational ghost it cycles forever. Explain why this boundary term, not the bulk identity, is what separates integers from ghosts.
+
+**(b) The equivalence.** Prove that s_min(m) → ∞ if and only if no positive integer runs an infinite relay.
+- *Must contain:*
+  - **Forward:** a fixed integer y has r_(W[1..m]) = y for 3m > bit length.
+  - **Backward:** the tree {W : S₂(r_W) ≤ K} is prefix-closed and finitely branching. If it is infinite, there is an infinite path: keep stepping into an infinite subtree. Weights along a path are monotone, so the 2-adic limit has ≤ K ones and is a positive integer.
+
+**Grading.**
+- Full marks need both directions plus the monotonicity remark.
+- A proof that invokes a named compactness result without checking finite branching and prefix-closure loses half.
+
+---
+
+## Rung 3: quantitative seam tightening
+
+Pick one.
+
+**(a) Equidistribution.** Improve the proved per-trit rate for primitive multiplicative character sums over 𝒞_s.
+- Build 301 cleared the original target: a real (non-integer) Hölder exponent r = 2.8 plus a shifted submultiplicativity lemma proves 0.925936 per trit (was 0.9306, Builds 278–279). The measured rate is 0.793, and random would be 0.707.
+- The new target is any unconditional rate strictly below 0.925936 for all large s. Bounds that only use the distinctness of the units βA⁻¹ top out near 0.9253 (Build 301, E3.5), so a winning entry must use *which* units the Cantor inverses hit (e.g. a proved Σ_A|Q(A)|² ≪ 4^k in the s = 3k − 1 split gives 0.849).
+
+**(b) The next #406 rung.** Close the next open rung with an independently checkable certificate:
+- weight 14 (weights up to 12 are closed after Build 297, so wt₃ ≥ 14), or
+- co-weight s = 6 (s ≤ 5 is closed after Build 297, so wt₃(2ⁿ) ≤ D − 6).
+- run count R = 3: 2ⁿ ∈ 𝒞₃ with exactly 3 blocks of 1-trits (R ≤ 2 is closed after Build 302, so runs ≥ 3). Build 302 reduced R = 3 to 30 "ghost threads": copies of the n = 8 relation 513 = 27 − 243 + 729 with exponents slid by a common period plus zero pairs. No congruence sieve can see these. The one-pair ghost 2⁹(2^a − 1) = 3^y(3^c − 1) is dead by an exact-valuation ping-pong through 193 and 257. A winning entry kills the multi-pair ghosts.
+
+A certificate is a finite list of (pattern, modulus, surviving-residue-set) rows whose coverage of all n > 8 can be re-checked by a second program.
+
+**Grading.**
+- (a) needs a complete proof with explicit constants.
+- (b) needs a certificate that the harness's planted-solution and anchor controls do not break. That means `audit_406_filter` passes and no true identity is killed.
+
+---
+
+## Rung 4: the first unbounded aperiodic floor
+
+Prove any one of the following *unconditionally*, with no imported oracle about linear forms in logarithms:
+- s_min(m) → ∞ on B₃,₂, at any rate, even log log m;
+- wt₃(2ⁿ) → ∞;
+- A_Q(W₃(2ⁿ)) → ∞, the annihilator order of the base-3 digit word of 2ⁿ.
+
+**What the record shows (do not resubmit these):**
+- **Finite levels are not enough.** Weight ≤ 44 forces ≤ 70 long steps, whatever the size (Build 293). Full excursions too: every y₀ ≥ 64 of weight ≤ 23 drops below itself within 85 returns, whatever the size, and e_min(m) → ∞ (minimum weight to stay above the start for m returns) is equivalent to full convergence of B₃,₂ (Build 303). Closing more weight levels is not a Rung 4 answer. Weight floor ≥ 14 (297), A_Q ≥ 13 on counterexamples (290), A_Q(W₃(2ⁿ)) ≥ 9 for n ≥ 26 (297).
+- **Potential arguments are dead below log y.** Every F(S₂, odd tanks) is dead at windows ≤ log₂y/160 on B₃,₂ (Build 292) and at windows ≤ log₂y/13 on the full 3x+1 map (Build 298).
+- **Dense-side meters are flat.** Co-weight, bit-run count and signed-binary (NAF) weight cannot grow along relays: 2^(3m+2) − 9 has 3 bit-runs and NAF weight 3 for every m, and m can be steered 2-adically so that its relay has any number of handoffs (Build 300). A "runs → ∞" floor is false, not just unproved.
+- **Base-6 cell sums are dead** (Build 291).
+- **Height and spectral attacks are dead.** Prefix-ghost heights obey q_t·|y₀ − g_t| ≥ 2^{K_t}, but that is the product formula, satisfied by diverging 5x+1 orbits, and the approximation exponent is about 0.054 (Build 304). The relay coin has full F₂ degree and slow Walsh decay, the same as B₅,₂, and averages over words cannot bound the best path (Build 305).
+- **Cantor form (useful, not a proof).** An infinite relay from y₀ > 0 ⟺ −(y₀+5)/4 has all base-(8/9) 2-adic digits in {0,1} (Build 305). A Rung 4 entry may use this form, but must still pass the −5/−9 control: 0^∞ and 1^∞ are legal digit strings.
+
+**Grading.** A proof must pass the lethal controls:
+- it must fail for 5x+1, whose relay tree is also critical;
+- it must not "prove" that −5 or −9 are impossible, because they are real 2-adic relays;
+- it must not kill base 4, where 2^(2k) = 4ᵏ is a genuine infinite family.
+
+---
+
+## Rung 5: full closure of the empty cell
+
+Do one of these.
+
+**(a) The tube.** Prove that every block [A, 2A] of the critical (4/9, 5/9) tube goes extinct, uniformly enough that no real ξ survives. This rules out infinite B₃,₂ relays.
+
+**(b) A descent certificate.** Give a genuine descent certificate for B₃,₂ at windows of order log y: a potential Φ and window W(y) ≤ C·log₂y with Φ(R^W y) < Φ(y) for **all** y ≥ y₀, with proof.
+
+**Necessary condition for (b).**
+- It must return `PASS_IN_RANGE` from `audit_b32_potential` and must not be flagged `KILLED_BY_B5_CONTROL`.
+- Build 292 proved this is equivalent to a uniform post-seam contraction: every integer's forced continuation must beat the +0.0566·log₂y that its free low bits can buy.
+- Build 299 scanned [2¹⁰, 2³⁰) exhaustively (pure log₂ at c = 1 fails only at 16151; log₂ + ψ(y mod 8) certifies the whole range from c = 0.90) and showed the return types are exactly independent, which forecasts the asymptotic slope c* = 1.0314. A bounded ψ cannot move that slope.
+
+**Grading.** A complete proof only. Passing the harness is necessary, not sufficient.
+
+---
+
+## Harness quick reference
+
+| Call | Returns |
+|---|---|
+| `audit_b32_potential(phi, window)` | `PASS_IN_RANGE`, or `KILLED_BY_<family>` with witness y, ΔΦ and Audit-269 bucket |
+| `audit_b32_potential(..., profile={})` | per-family first kill (coverage map) |
+| `audit_406_filter(kill)` | `PASS_SOUND_ON_CONTROLS`, `KILLED_TRUE_MEMBER`, `KILLED_BY_BASE4_CONTROL`, or `KILLED_PLANTED_SOLUTION` |
+| `audit_congruence_sieve(moduli, w)` | `KILLED_BY_ANCHOR` with a lifted witness (n, exponents), `OWN_PLACE_PRESENT`, or `ODD_WEIGHT_PARITY` |
+| `check_cascade(K, N)` | asserts the super-increasing {2,3} cascade |
+
+**Witness families in Grader A:**
+- **ghost drains** (−5, −9, chained);
+- **recharges** (2ᴺ − 7, −10, −18, 2ʷ(2ᴺ − 5));
+- **doubling gadgets** (2^(w−1)(2ᴺ + 64(4ᵏ−1)/3 + 3));
+- **L′ collapses** (2^(w−1)(2ᴺ + 2ᵏ − 1));
+- **2-adic approximants** of −5, −9, −1, −17, 76/5 and 251/13;
+- **the Build 292 state-collision cycle**, rebuilt for the candidate's own window;
+- **s_min extremal seeds** (deepest words of the weight-capped tree, including the 194-bit, weight-44, 70-step record);
+- **an exhaustive range** [2¹⁰, 2¹⁶);
+- **a 5x+1 false-positive control.**

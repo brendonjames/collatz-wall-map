@@ -1,0 +1,23 @@
+=== P0.1 chance count of weight-w binary integers in C_b ===
+  base 3: per-bit survival factor x = (2/3)^(log_3 2) = 0.774281 = 2^(-0.3691); sum_N C(N,w) x^N = x^w/(1-x)^(w+1) < infinity for EVERY w (PROVED: ratio test, x < 1)
+    w = 1: chance-model expected total = 2.954
+    w = 2: chance-model expected total = 10.131;  expected beyond the scan range = 0
+    w = 3: chance-model expected total = 34.754;  expected beyond the scan range = 0
+    w = 4: chance-model expected total = 119.216
+    w = 5: chance-model expected total = 408.946
+  base 5: per-bit survival factor x = (2/5)^(log_5 2) = 0.673933 = 2^(-0.5693); sum_N C(N,w) x^N = x^w/(1-x)^(w+1) < infinity for EVERY w (PROVED: ratio test, x < 1)
+    w = 1: chance-model expected total = 1.227
+    w = 2: chance-model expected total = 2.535;  expected beyond the scan range = 0
+    w = 3: chance-model expected total = 5.240;  expected beyond the scan range = 0
+    w = 4: chance-model expected total = 10.831
+    w = 5: chance-model expected total = 22.387
+  base 4: 4^a1 + ... + 4^aw (distinct a) has base-4 digits {0,1} for every choice, so every w has infinitely many (PROVED, trivial).
+=== P0.2 base-(8/9) digit series and the self-similarity it shares with C_3 ===
+  sigma = 0^K -> 0  (Z = 0 <-> y0 = -5);  sigma = 1^K (K = 30 terms) -> Z = 1 mod 2^K: True  (8^30 kills the tail mod 2^64? True)
+  real partial sum of 1^200: 1 - (8/9)^200 = 0.999999999941  -> 1, same as 2-adic: the two ghosts sit at Z = 0, 1 in BOTH places (PROVED, geometric series)
+  Self-similarity: the {0,1}-digit set K_{8/9} = {sum s_j 8^j/9^(j+1)} satisfies K = {0, 1/9} + (8/9) K  (PROVED: peel the first digit).
+  Same shape as C_3 = {0,1} + 3 C_3, which is exactly M_3(z) = (1+z) M_3(z^3). Check of the product identity on coefficients:
+    prod_(k<8)(1+z^(3^k)) has 0/1 coefficients = indicator of C_3 below 3^8: True;  M_3(z) = (1+z) M_3(z^3) coefficientwise below 3^8: True
+    P_2(z) = sum z^(2^n) = z + P_2(z^2): trivially (PROVED).
+  Hadamard product (M_3 . P_2)(z) = sum_{2^n in C_3} z^(2^n). Its being the polynomial z + z^4 + z^256 is a restatement of #406 (tautology, PROVED).
+  Base-4 control: (M_4 . P_2)(z) = sum_k z^(4^k) = H with H(z) = z + H(z^4): an honest x4 Mahler series, infinitely many terms (PROVED).

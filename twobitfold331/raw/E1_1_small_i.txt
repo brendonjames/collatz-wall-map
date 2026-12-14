@@ -1,0 +1,5 @@
+direct check, 1 <= m <= 1000, 0 <= i <= 11: weight-4 two-bit values:
+  i=8 j=9 value=768 exponents=[1, 2, 3, 6]
+  i=3 j=5 value=40 exponents=[0, 1, 2, 3]
+  i=8 j=11 value=2304 exponents=[2, 3, 4, 7]
+  i=5 j=10 value=1056 exponents=[1, 4, 5, 6]

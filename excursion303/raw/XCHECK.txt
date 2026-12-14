@@ -1,0 +1,16 @@
+   K = 0: python nodes 1, Emax 0;  C nodes 1, Emax 0
+   K = 1: python nodes 0, Emax 0;  C nodes 0, Emax 0
+   K = 2: python nodes 1, Emax 1;  C nodes 1, Emax 1
+   K = 3: python nodes 1, Emax 1;  C nodes 1, Emax 1
+   K = 4: python nodes 3, Emax 3;  C nodes 3, Emax 3
+   K = 5: python nodes 4, Emax 4;  C nodes 4, Emax 4
+   K = 6: python nodes 6, Emax 5;  C nodes 6, Emax 5
+   K = 7: python nodes 23, Emax 8;  C nodes 23, Emax 8
+   K = 8: python nodes 61, Emax 11;  C nodes 61, Emax 11
+   K = 9: python nodes 214, Emax 20;  C nodes 214, Emax 20
+   K = 10: python nodes 681, Emax 24;  C nodes 681, Emax 24
+   K = 11: python nodes 2229, Emax 28;  C nodes 2229, Emax 28
+   K = 12: python nodes 7010, Emax 30;  C nodes 7010, Emax 30
+   K = 13: python nodes 22839, Emax 36;  C nodes 22839, Emax 36
+   K = 14: python nodes 74064, Emax 45;  C nodes 74064, Emax 45
+agree: True

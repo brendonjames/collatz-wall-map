@@ -1,0 +1,32 @@
+[
+ {
+  "W": 15,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 0.010437401061399867
+ },
+ {
+  "W": 16,
+  "status": "UNDECIDED",
+  "eps": 0.1819470266721538
+ },
+ {
+  "W": 17,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 0.4504355783258648
+ },
+ {
+  "W": 18,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 0.49133815958338334
+ },
+ {
+  "W": 19,
+  "status": "UNDECIDED",
+  "eps": 0.5781802373496612
+ },
+ {
+  "W": 20,
+  "status": "SURVIVES (on hunted samples)",
+  "eps": 1.008869824812226
+ }
+]

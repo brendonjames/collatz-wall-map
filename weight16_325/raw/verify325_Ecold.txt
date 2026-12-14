@@ -1,0 +1,2 @@
+certificates loaded: 86; tail residues: 72 (all dead: True)
+coverage walk from the root: COMPLETE; certificates used 87; uncovered branches 0 []

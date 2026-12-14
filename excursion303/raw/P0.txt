@@ -1,0 +1,15 @@
+# Build 303 P0
+## P0.1 four-child variable-radix extension law (asserted on 5000 random words, m <= 25)
+   5000 words: realised exactly by y = r_W mod 2^K; R^m(r_W + 2^K t) = z + 3^U t; child blocks unique; b(L') = b(L) xor 4; weight additive: True
+   Partition: mod 8 the residue classes {0,2,4,6} (H), {1,5} (S), {3} (L), {7} (L') cover each class once; the H/S/L/L' blocks
+   are the 1/2 + 1/4 + 1/8 + 1/8 = 1 of all extensions.  PROVED (z + 3^U b with 3^U odd is a bijection on b mod 2^d).
+## P0.2 perturbed slopes at y >= 64 (exact): R_c(y)/y <= rho_c
+   H: rho = 1/2 = 2^-1.000000;  max R(y)/y over 64 <= y < 4096 = 1/2 <= rho: True
+   S: rho = 193/256 = 2^-0.407543;  max R(y)/y over 64 <= y < 4096 = 49/65 <= rho: True
+   L: rho = 581/512 = 2^+0.182394;  max R(y)/y over 64 <= y < 4096 = 76/67 <= rho: True
+   l: rho = 585/512 = 2^+0.192293;  max R(y)/y over 64 <= y < 4096 = 81/71 <= rho: True
+   proof: S: (3y+1)/(4y) = 3/4 + 1/(4y) <= 3/4 + 1/256 = 193/256 for y >= 64; L: 9/8 + 5/(8y) <= 581/512; L': 9/8 + 9/(8y) <= 585/512.
+## P0.2b all 1 <= y < 64 reach {1} or the cycle {7, 9} (positive cycles of R: exactly these)
+   attractors hit: [(1,), (7, 9)]
+## P0.2c the equivalence (both directions PROVED, written out in build303.md); word of 1 = S^inf (cone sum -0.4075/step),
+   word of the cycle {7,9} = (L' S)^inf (cone sum 0.1923 - 0.4075 < 0 per period): both leave the cone, as the converse needs.

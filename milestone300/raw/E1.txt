@@ -1,0 +1,95 @@
+# Build 300 E1: dense integers are truncated negative integers
+
+## E1.1a the relay of a negative integer, and the ghost basin
+  On a long step y_{t+1} - y_t = (y_t + c)/8 with c in {5, 9}.  For y < -9 this is < 0: a negative relay strictly DEcreases;
+  for y > 0 it strictly increases.  So the only relay cycles are the fixed points -5, -9 (PROVED, no other periodic relay).
+  Relay preimages: y' = -5 needs 9y + 5 = -40 (y = -5) or 9y + 9 = -40 (no); y' = -9 needs 9y+5 = -72 (no) or 9y+9 = -72 (y = -9).
+  => G := {C > 0 : -C relays forever INTO a ghost} = {5, 9} exactly.  PROVED.
+  every odd C <= 2000000 other than 5, 9: the negative integer -C has a FINITE relay (COMPUTER-ASSISTED). longest: 10 steps at C = 794149.
+  relay length distribution of -C: 0:500000, 1:375000, 2:93749, 3:23438, 4:5858, 5:1465, 6:368, 7:86, 8:25, 9:8, 10:1
+
+## E1.1b the shadow lemma: 2^B - C runs exactly the relay of -C once B >= 3 ell(-C) + 2
+  y0 = 2^B - C = -C mod 2^B, and n long steps plus the stopping test read only y0 mod 2^(3n+2).  PROVED.
+  asserted for every odd C < 2^13 (C != 5, 9) and B from 3 ell + 2 (and > bitlength C) to 3 ell + 39: 118619 cases, 0 mismatches.
+  => for any FIXED C other than 5 and 9 the relay of 2^B - C is CONSTANT in B (eventually).  Only the two ghosts make dense integers binge.
+
+## E1.1c the one open slice: 2^(3m+2) - 9 and its post-seam overrun ell(x), x = 4*9^m - 9
+  exact big-integer overrun for every m <= 16666 (B <= 50,000): histogram 2:12500, 3:3125, 4:781, 5:196, 6:46, 7:16, 8:2
+  first m reaching each overrun: 2@1, 3@7, 4@39, 5@24, 6@295, 7@704, 8@9752
+  mod-2^140 simulation on the same range agrees with exact big integers: True
+  full B_{3,2} simulation of 2^B - 9 from the top, B = 4..2000, matches m + ell(x): True
+
+  EXACT LAW (PROVED): m -> x = 4*9^m - 9 carries Haar measure on Z_2 onto Haar measure on 27 + 32Z_2 (9^m runs over 1+8Z_2
+  bijectively, measure-preserving).  On 27 + 32Z_2 the first two steps are forced long (P0.2); each later step consumes 3 fresh
+  bits, of which exactly 2 of 8 classes (3, 7 mod 8) are long.  So the density of m with overrun ell = n is exactly 3 * 4^-(n-1), n >= 2.
+    n = 2: #(m mod 2^0 with ell >= n) = 1 of 1  -> density 1/1 = 4^-0: True
+    n = 3: #(m mod 2^3 with ell >= n) = 2 of 8  -> density 2/8 = 4^-1: True
+    n = 4: #(m mod 2^6 with ell >= n) = 4 of 64  -> density 4/64 = 4^-2: True
+    n = 5: #(m mod 2^9 with ell >= n) = 8 of 512  -> density 8/512 = 4^-3: True
+    n = 6: #(m mod 2^12 with ell >= n) = 16 of 4096  -> density 16/4096 = 4^-4: True
+    n = 7: #(m mod 2^15 with ell >= n) = 32 of 32768  -> density 32/32768 = 4^-5: True
+    n = 8: #(m mod 2^18 with ell >= n) = 64 of 262144  -> density 64/262144 = 4^-6: True
+  (COMPUTER-ASSISTED exact count of residue classes; matches the C scan to m = 10^10: counts 3/4, 3/16, 3/64, ... to the digit.)
+
+  Consequences:
+   (i)  PROVED: sup over B of [relay(2^B - 9) - floor(B/3)] = infinity.  For each n some residue class of m forces ell >= n;
+        so NO bound "relay <= B/3 + f(k)" exists, already at co-weight k = 1 (the brief hoped for one).
+   (ii) COMPUTER-ASSISTED: for m <= 10^10 (every co-weight-1 integer of at most 3*10^10 + 2 bits) the overrun is at most 18.
+   (iii) HEURISTIC: max overrun over m <= M ~ 2 + log_4 M  (= 18.6 at M = 10^10; measured 18).
+   (iv) OPEN: whether some integer m makes 4*9^m - 9 relay forever.  That integer would be a counterexample itself.
+
+## E1.1d co-weight 2 and 3, exhaustively
+  co-weight 2, B = 5..110: max over all zero patterns of [relay - floor(B/3)] = 4 (at B = 53, zeros (2, 50))
+    per B (max relay, zeros): 102:34[2, 95]; 103:35[2, 95]; 104:36[2, 101]; 105:37[2, 101]; 106:36[2, 98]; 107:36[2, 104]; 108:37[2, 104]; 109:36[2, 104]; 110:37[2, 107]
+  co-weight 3, B = 5..56: max over all zero patterns of [relay - floor(B/3)] = 3 (at B = 40, zeros (2, 35, 38))
+    per B (max relay, zeros): 48:16[2, 41, 45]; 49:16[2, 41, 45]; 50:18[2, 44, 47]; 51:20[2, 44, 47]; 52:17[2, 41, 45]; 53:18[2, 47, 50]; 54:19[2, 47, 50]; 55:18[2, 47, 50]; 56:18[2, 47, 50]
+  Every long binge above starts by riding ghost -5 or -9 in the bottom block (lowest zeros at 2 or 3); the rest is one seam overrun.
+
+## E1.2 the bit-run handoff floor rho_min(h) and the NAF floor
+  rho_min(h) := min runs2(y0) over positive y0 whose relay has >= h handoffs (L <-> L' switches).
+  Lower bound (PROVED): y0 odd => runs2(y0) odd; runs2 = 1 => y0 = 2^B - 1 => one step, 0 handoffs.  So rho_min(h) >= 3 for h >= 1.
+  Upper bound (PROVED by explicit witnesses): y0 = 2^(3m+2) - 9 has runs2 = 3 and S_NAF = 3 for every m, its word is
+  P^m (seam: 1 handoff) followed by the relay of x = 4*9^m - 9, which we STEER: pick a word W starting with L whose class meets
+  27 + 32Z_2, solve 9^m = (r_W + 9)/4 mod 2^(3n-2) for m (2-adic discrete log), take the least positive m.
+   h | overrun word length n | witness m (y0 = 2^(3m+2) - 9, runs2 = 3, S_NAF = 3) | bits of y0
+   1 |  2 | 1 | 5   (full big-integer relay re-run: OK)
+   2 |  2 | 1 | 5   (full big-integer relay re-run: OK)
+   3 |  3 | 7 | 23   (full big-integer relay re-run: OK)
+   4 |  4 | 39 | 119   (full big-integer relay re-run: OK)
+   5 |  5 | 295 | 887   (full big-integer relay re-run: OK)
+   6 |  6 | 4391 | 13175   (full big-integer relay re-run: OK)
+   7 |  7 | 4391 | 13175   (full big-integer relay re-run: OK)
+   8 |  8 | 200999 | 602999
+   9 |  9 | 1773863 | 5321591
+  10 | 10 | 10162471 | 30487415
+  11 | 11 | 245043495 | 735130487
+  12 | 12 | 245043495 | 735130487
+  13 | 13 | 15277429031 | 45832287095
+  14 | 14 | 66817036583 | 200451109751
+  15 | 15 | 479133896999 | 1437401690999
+  16 | 16 | 3777668780327 | 11333006340983
+  17 | 17 | 38962040869159 | 116886122607479
+  18 | 18 | 179699529224487 | 539098587673463
+  19 | 19 | 2431499342909735 | 7294498028729207
+  20 | 20 | 33956696734503207 | 101870090203509623
+  21 | 21 | 142043087791395111 | 426129263374185335
+  22 | 22 | 2159655720853377319 | 6478967162560131959
+  23 | 23 | 9077184748494459175 | 27231554245483377527
+  24 | 24 | 64417416969623114023 | 193252250908869342071
+  25 | 25 | 1097435085097358004519 | 3292305255292074013559
+  => rho_min(h) = 3 and NAF_min(h) = 3 for EVERY h >= 1.  PROVED.  The run meter is flat.
+
+  The finite-depth trap: the same minimum restricted to words of length <= M (exhaustive), as the brief proposed to compute:
+   words of length <= 18:  h: min runs2(r_W) (shortest length attaining) / min S_NAF(r_W)
+   0:1(1)/2  1:3(18)/3  2:3(17)/3  3:3(10)/3  4:5(11)/4  5:7(17)/5  6:7(17)/6  7:7(10)/7  8:9(18)/7  9:9(12)/8  10:9(12)/9  11:11(12)/10  12:11(13)/10  13:13(16)/11  14:13(15)/12  15:13(16)/12  16:15(17)/14  17:15(18)/15
+   This table RISES with h, and looks like the "lim rho = infinity" the brief hoped for.  It is an artefact of capping the length:
+   the cheap witnesses have length about 2^(3h).  The true floor is 3 at every h.
+
+## E1.3 the proposed equivalence "lim rho_min(h) = infinity <=> no positive infinite relay"
+  (=>) PROVED: a positive integer with R runs that relays forever has infinitely many handoffs (a word that is eventually
+       pure L or pure L' forces y + 5 or y + 9 to be divisible by every power of 8, i.e. y = -5 or -9), and every prefix of
+       its word is run by y itself, so rho_min(h) <= R for all h.
+  (<=) FAILS as a route: the left side is FALSE (rho_min = 3 constantly), unconditionally.  The compactness step breaks because
+       the run positions of the witnesses 2^(3m+2) - 9 escape to infinity; the 2-adic limit is the NEGATIVE integer -9, which
+       relays forever with zero handoffs.  (Build 293's weight meter is immune: a 2-adic limit with <= K ones is a nonnegative
+       integer, never a ghost.  Dense/run meters see the two ghosts, and that is all they see.)

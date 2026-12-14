@@ -1,0 +1,37 @@
+DEAD  level 2 () free 7: primes [5, 7, 13, 73] J=0 L=12 M~2^16   [0s]
+DEAD  level 2 (1,) free 6: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [0s]
+refine level 2 (2,) free 6 -> level 3
+  refine level 3 (2,) free 6 -> level 4
+    DEAD  level 4 (2,) free 6: primes [13, 109, 433, 3889] J=0 L=81 M~2^32   [142s]
+    DEAD  level 4 (2, 4) free 5: primes [7, 13] J=3 L=6 M~2^10   [142s]
+  refine level 3 (2, 3) free 5 -> level 4
+    DEAD  level 4 (2, 3) free 5: primes [13, 109, 433, 3889] J=0 L=81 M~2^32   [206s]
+    DEAD  level 4 (2, 3, 4) free 4: primes [7, 13] J=3 L=6 M~2^10   [206s]
+refine level 2 (1, 2) free 5 -> level 3
+  refine level 3 (1, 2) free 5 -> level 4
+    refine level 4 (1, 2) free 5 -> level 5
+      refine level 5 (1, 2) free 5 -> level 6
+        refine level 6 (1, 2) free 5 -> level 7
+          refine level 7 (1, 2) free 5 -> level 8
+            refine level 8 (1, 2) free 5 -> level 9
+              refine level 9 (1, 2) free 5 -> level 10
+                refine level 10 (1, 2) free 5 -> level 11
+                  refine level 11 (1, 2) free 5 -> level 12
+                    refine level 12 (1, 2) free 5 -> level 13
+                      refine level 13 (1, 2) free 5 -> level 14
+                        OPEN  level 14 (1, 2) free 5
+                        DEAD  level 14 (1, 2, 14) free 4: primes [7, 13] J=3 L=6 M~2^10   [1113s]
+                      DEAD  level 13 (1, 2, 13) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1113s]
+                    DEAD  level 12 (1, 2, 12) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1113s]
+                  DEAD  level 11 (1, 2, 11) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1113s]
+                DEAD  level 10 (1, 2, 10) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1113s]
+              DEAD  level 9 (1, 2, 9) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1114s]
+            DEAD  level 8 (1, 2, 8) free 4: primes [7, 13] J=3 L=6 M~2^10   [1114s]
+          DEAD  level 7 (1, 2, 7) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1114s]
+        DEAD  level 6 (1, 2, 6) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1114s]
+      DEAD  level 5 (1, 2, 5) free 4: primes [5, 7, 13, 19, 37, 73] J=3 L=36 M~2^28   [1114s]
+    DEAD  level 4 (1, 2, 4) free 4: primes [13, 109, 433, 3889] J=0 L=81 M~2^32   [1114s]
+  refine level 3 (1, 2, 3) free 4 -> level 4
+    DEAD  level 4 (1, 2, 3) free 4: primes [13, 109, 433, 3889] J=0 L=81 M~2^32   [1133s]
+    DEAD  level 4 (1, 2, 3, 4) free 3: primes [13, 109, 433, 3889] J=0 L=81 M~2^32   [1133s]
+weight 8: OPEN LEAVES: [(14, (1, 2))]; certificate rows 19; time 1133s

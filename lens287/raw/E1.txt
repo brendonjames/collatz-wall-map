@@ -1,0 +1,69 @@
+=== E1.1 V_K table (exact fixed point, error < 2^-600) ===
+  K =  2: V_K =       11  (max gap 9.474e-02 < 2^-(K+1) = 1.250e-01);  V_K 2^-K = 2.75
+  K =  3: V_K =       28  (max gap 5.564e-02 < 2^-(K+1) = 6.250e-02);  V_K 2^-K = 3.50
+  K =  4: V_K =       52  (max gap 1.955e-02 < 2^-(K+1) = 3.125e-02);  V_K 2^-K = 3.25
+  K =  5: V_K =      146  (max gap 1.352e-02 < 2^-(K+1) = 1.562e-02);  V_K 2^-K = 4.56
+  K =  6: V_K =      252  (max gap 7.500e-03 < 2^-(K+1) = 7.812e-03);  V_K 2^-K = 3.94
+  K =  7: V_K =      358  (max gap 3.013e-03 < 2^-(K+1) = 3.906e-03);  V_K 2^-K = 2.80
+  K =  8: V_K =      664  (max gap 1.538e-03 < 2^-(K+1) = 1.953e-03);  V_K 2^-K = 2.59
+  K =  9: V_K =     6290  (max gap 9.709e-04 < 2^-(K+1) = 9.766e-04);  V_K 2^-K = 12.29
+  K = 10: V_K =    11610  (max gap 4.671e-04 < 2^-(K+1) = 4.883e-04);  V_K 2^-K = 11.34
+  K = 11: V_K =    14270  (max gap 2.152e-04 < 2^-(K+1) = 2.441e-04);  V_K 2^-K = 6.97
+  K = 12: V_K =    15600  (max gap 8.923e-05 < 2^-(K+1) = 1.221e-04);  V_K 2^-K = 3.81
+  K = 13: V_K =    31866  (max gap 3.673e-05 < 2^-(K+1) = 6.104e-05);  V_K 2^-K = 3.89
+  K = 14: V_K =    47467  (max gap 2.625e-05 < 2^-(K+1) = 3.052e-05);  V_K 2^-K = 2.90
+  K = 15: V_K =   111201  (max gap 1.048e-05 < 2^-(K+1) = 1.526e-05);  V_K 2^-K = 3.39
+  K = 16: V_K =   190536  (max gap 5.287e-06 < 2^-(K+1) = 7.629e-06);  V_K 2^-K = 2.91
+  K = 17: V_K =  3159793  (max gap 3.798e-06 < 2^-(K+1) = 3.815e-06);  V_K 2^-K = 24.11
+  K = 18: V_K =  7161070  (max gap 1.844e-06 < 2^-(K+1) = 1.907e-06);  V_K 2^-K = 27.32
+  (1s)
+
+=== E1.2 cascades 3^N = sum of signed super-increasing {2,3}-terms (exact) ===
+   N      K  V_K   terms w+1   N/w     N/(w log2 w)   super-increasing  every step shaved K+2 bits
+    100    2     11       34       3.03      0.601       True              True
+    200    2     11       59       3.45      0.589       True              True
+    400    3     28       96       4.21      0.641       True              True
+    800    4     52      180       4.47      0.597       True              True
+   1600    4     52      321       5.00      0.601       True              True
+   3200    5    146      610       5.25      0.568       True              True
+   6400    6    252     1088       5.89      0.584       True              True
+
+Theorem E1 (PROVED; uses only that log2 3 is irrational). Let Phi(w) be the largest height (max exponent) of a
+  non-degenerate equation sum_{i=0}^{w} +-2^(u_i) 3^(v_i) = 0 (no vanishing proper subsum). Then Phi(w)/w -> infinity.
+  Proof. (1) log2 3 is irrational (2^a = 3^b forces a = b = 0), so {v log2 3} is dense mod 1 (pigeonhole: two of
+  0..M within 1/M, their difference generates an arithmetic progression of step < 1/M). Fix K >= 2, put d = 2^-(K+2), and
+  let V_K be finite with every alpha within d of some {v log2 3}, v <= V_K. (2) For any R > 2^(ceil(V_K log2 3) + K + 4) pick v with
+  {v log2 3} within d of {log2 R} and u the nearest integer to log2 R - v log2 3 (u >= 0 by the size of R). Then
+  |log2 R - log2(2^u 3^v)| < d, so |R - 2^u 3^v| < (2^d - 1) R <= d R. (3) Run R_0 = 3^N, T_j = sign(R_(j-1)) 2^u 3^v
+  nearest, R_j = R_(j-1) - T_j, until |R_m| < 2^(ceil(V_K log2 3)+K+4), then write R_m in binary (one sign). (4) Super-increasing:
+  |T_j| >= (1-d)|R_(j-1)|, |T_i| <= (1+d)|R_(i-1)| and |R_i| < d |R_(i-1)|, so sum_{i>j}|T_i| + |R_m| <= |R_j| (1+d)/(1-d) + |R_j|
+  < 3 |R_j| < 3d/(1-d) |T_j| < |T_j|; inside the binary tail each power exceeds all smaller ones; the tail total |R_m| <
+  d |R_(m-1)| < |T_m|. A super-increasing signed sum has no vanishing nonempty subsum (its largest term dominates), so
+  the (w+1)-term equation 3^N - sum T_i = 0 is non-degenerate (the 3^N term dominates any subset containing it as well).
+  (5) m <= N log2 3/(K + 2) + 1 and the tail has <= ceil(V_K log2 3) + K + 4 terms, so w <= N log2 3/(K+2) + C_K.
+  Hence Phi(w) >= (K + 2)(w - C_K)/log2 3 - 1 for all w >= C_K (Phi is non-decreasing: split the smallest power of 2 in
+  two equal halves to add a term without creating a vanishing subsum). So liminf Phi(w)/w >= (K + 2)/log2 3 for every K.  QED
+  Build 283's Theorem E1.3 ("no general {2,3} oracle with linear Phi can close #406") is now PROVED for all w, not just
+  at the tested w.
+
+=== E1.3 explicit rate (COMPUTER-ASSISTED for the computed K) ===
+  K =  2: Phi(w) >= 2.524 (w - 26) - 1   [beats 1.585 w once w > 71]
+  K =  3: Phi(w) >= 3.155 (w - 54) - 1   [beats 1.585 w once w > 110]
+  K =  4: Phi(w) >= 3.786 (w - 93) - 1   [beats 1.585 w once w > 161]
+  K =  5: Phi(w) >= 4.417 (w - 243) - 1   [beats 1.585 w once w > 380]
+  K =  6: Phi(w) >= 5.047 (w - 412) - 1   [beats 1.585 w once w > 601]
+  K =  7: Phi(w) >= 5.678 (w - 581) - 1   [beats 1.585 w once w > 807]
+  K =  8: Phi(w) >= 6.309 (w - 1067) - 1   [beats 1.585 w once w > 1426]
+  K =  9: Phi(w) >= 6.940 (w - 9985) - 1   [beats 1.585 w once w > 12941]
+  K = 10: Phi(w) >= 7.571 (w - 18418) - 1   [beats 1.585 w once w > 23295]
+  K = 11: Phi(w) >= 8.202 (w - 22635) - 1   [beats 1.585 w once w > 28057]
+  K = 12: Phi(w) >= 8.833 (w - 24744) - 1   [beats 1.585 w once w > 30156]
+  K = 13: Phi(w) >= 9.464 (w - 50526) - 1   [beats 1.585 w once w > 60691]
+  K = 14: Phi(w) >= 10.095 (w - 75254) - 1   [beats 1.585 w once w > 89271]
+  K = 15: Phi(w) >= 10.726 (w - 176271) - 1   [beats 1.585 w once w > 206836]
+  K = 16: Phi(w) >= 11.357 (w - 302015) - 1   [beats 1.585 w once w > 351002]
+  K = 17: Phi(w) >= 11.988 (w - 5008177) - 1   [beats 1.585 w once w > 5771227]
+  K = 18: Phi(w) >= 12.619 (w - 11350052) - 1   [beats 1.585 w once w > 12980468]
+  Taking K ~ log2 w - log2 log2 w (allowed while V_K ~ c 2^K, which the table shows for K <= 18):
+  Phi(w) >~ w log2 w / log2 3 in the computed range. HEURISTIC beyond it: V_K ~ c 2^K for all K needs bounded partial
+  quotients of log2 3 on average, which is not known; the liminf statement above does not need it.

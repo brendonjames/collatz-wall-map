@@ -1,0 +1,46 @@
+
+==============================================================================
+SECTION E2
+==============================================================================
+E2.1  folding n = 2j onto Z/3^(R-1): exact identity Delta = (1/Q) sum_{3^g not| h mod Q} F(h) conj(S~(h)), Q = 3^(R-1),
+      S~(h) = sum_{j < 3^(r-1)} e(hj/Q).  Checked exactly against the direct count for r + g <= 12:
+      r=4 g=1: count 6, main 5.333, Delta +0.667, identity gives +0.667
+      r=5 g=2: count 10, main 7.111, Delta +2.889, identity gives +2.889
+      r=6 g=3: count 16, main 9.481, Delta +6.519, identity gives +6.519
+      r=8 g=2: count 66, main 56.889, Delta +9.111, identity gives +9.111
+      r=9 g=3: count 70, main 75.852, Delta -5.852, identity gives -5.852
+      r=10 g=1: count 363, main 341.333, Delta +21.667, identity gives +21.667
+      r=11 g=1: count 681, main 682.667, Delta -1.667, identity gives -1.667
+E2.2  kernel ingredients (PROVED in the write-up): 1/sin(pi x) <= 1/(pi x) + (1 - 2/pi) on (0, 1/2];
+      grid check: 1/sin(pi x) - 1/(pi x) increasing, max 0.363380 = 1 - 2/pi
+      g=1: |sin(pi h/3^g)| weight on 3 not| h: mean c = 0.577350 (vs 1 in Build 278), partial-sum swing 0.5774
+      g=2: |sin(pi h/3^g)| weight on 3 not| h: mean c = 0.437692 (vs 1 in Build 278), partial-sum swing 0.7660
+      g=3: |sin(pi h/3^g)| weight on 3 not| h: mean c = 0.425854 (vs 1 in Build 278), partial-sum swing 1.6360
+      g=4: |sin(pi h/3^g)| weight on 3 not| h: mean c = 0.424573 (vs 1 in Build 278), partial-sum swing 4.0440
+      g=5: |sin(pi h/3^g)| weight on 3 not| h: mean c = 0.424431 (vs 1 in Build 278), partial-sum swing 11.2790
+E2.3  the ladder of improvements: first r0(g) from which the proved |Delta| <= (1/2) * main term, and stays so to r = 260
+      V0 = Build 278 (max x kernel mass, 1 + (R-1) ln 3)
+      V1 = fold mod 3^(R-1) + sharp kernel (1/(pi x) + 0.3634, sin weights, 3^g | h dropped), still max over levels
+      V2 = V1 + level tower per shell v = v_3(h): level R - v gets its own bound B(R - v)
+      V3 = V2 + exact-energy square-root tail for |h| > H (optimised H)
+      V3P = V3 + one-class energy (A^-1 = 1 mod 3, |G(-u)| = |G(u)|): B278/sqrt2, all PROVED by hand
+      V4 = V3 + COMPUTER-ASSISTED M-bounds: exact M_s (s <= 16), local energy W*_j (j <= 16), L^4 constant 2^(-1/4)
+      V0: r0(g=1..5) = [85, 103, 121, 139, 155]
+      V1: r0(g=1..5) = [69, 89, 107, 123, 141]
+      V2: r0(g=1..5) = [69, 88, 105, 121, 137]
+      V3: r0(g=1..5) = [57, 77, 94, 110, 127]
+      V3P: r0(g=1..5) = [51, 71, 89, 105, 121]
+      V4: r0(g=1..5) = [25, 42, 60, 78, 94]
+      V0 reproduces Build 278's 85, 103, 121, 139, 155 exactly.
+E2.4  proved relative error at the exact-data rows (g = 1), measured |Delta|/main from Build 278 for scale:
+      r= 9: V0   12.991  V3    3.452  V3P    2.658  V4   1.4901   measured |Delta|/main 0.0097
+      r=11: V0   13.521  V3    3.402  V3P    2.592  V4   1.0081   measured |Delta|/main 0.0024
+      r=13: V0   13.676  V3    3.305  V3P    2.499  V4   0.7438   measured |Delta|/main 0.0006
+      r=14: V0   14.659  V3    3.438  V3P    2.593  V4   0.6568   measured |Delta|/main 0.0012
+      r=15: V0   13.547  V3    3.175  V3P    2.385  V4   0.5344   measured |Delta|/main 0.0015
+      r=20: V0   13.353  V3    2.937  V3P    2.182  V4   0.9370
+      r=30: V0    9.616  V3    2.002  V3P    1.467  V4   0.3284
+      r=40: V0    6.200  V3    1.254  V3P    0.912  V4   0.1776
+E2.5  uniform range: with the tower, the error is 3^g B(R) x (linear in R); B(R) ~ (3/4)^(R/4) gives o(main) iff
+      g <= c r with c < 0.07005 (Build 278: 0.06546).
+[E2 done in 6.5s]

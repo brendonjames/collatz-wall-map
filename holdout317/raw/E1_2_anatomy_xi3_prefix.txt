@@ -1,0 +1,12 @@
+last surviving pieces at t = 360050 (extinct at t = 360051): 1
+  xi in [ 122224.9734776953839586361108610549969477 , 122224.9734776953839586361108610549969477 ]
+  width at t = 0: 2.222e-18418   width at t = T: 0.08116319444444445
+trajectory of the left endpoint: 360051 steps, 360050 outside the open gap (4/9, 5/9) (closed-endpoint semantics: it may touch the gap edge)
+  ninths histogram of frac(x_t): [45144, 45359, 44873, 44923, 1, 45015, 44286, 45323, 45127]  (bin 4 is the gap)
+  frac < 0.05: 19982 (0.0555);  frac > 0.95: 19828 (0.0551);  uniform-on-survivor-set baseline 0.05/(8/9) = 0.0563 each
+  longest run with frac < 0.05: 5  with frac > 0.95: 5  within 1/9 of 0 or 1: 10
+  below the gap: 180299, above the gap: 179751  (ratio 1.0030)
+  xi = 122224.9734776953839586361108610549969477
+  continued fraction (first 20): [122224, 1, 36, 1, 2, 2, 1, 1, 1, 2, 1, 2, 2, 12, 3, 1, 1, 1, 1, 25]
+  base-9 fraction digits (30): 867587856687785087158316027653
+  binary fraction digits (60): 111110010011010111010101100100010000111100111110110101010011  integer part 122224 = 0b11101110101110000

@@ -1,0 +1,4 @@
+wire  W= 3 K2: DEAD after 0 rounds (26295 rows); certificate 31 seeds, verified True  [2s]
+wire  W= 4 K2: DEAD after 0 rounds (26840 rows); certificate 31 seeds, verified True  [1s]
+wire  W= 5 K2: DEAD after 0 rounds (27353 rows); certificate 31 seeds, verified True  [1s]
+wire  W= 6 K2: DEAD after 0 rounds (27850 rows); certificate 31 seeds, verified True  [2s]

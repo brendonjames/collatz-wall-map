@@ -1,0 +1,3 @@
+resuming 1 open weight-12 leaves from lens287/raw/w12_cert287.json
+DEAD  level 18 E=[6] free 10: base L=54 (6 primes, 2^35, J=3) + 3 extras (Lx=162): base survivors 16, lifted 0  [258s]
+weight 12 resume: 1 of 1 leaves killed, 0 open; 258s

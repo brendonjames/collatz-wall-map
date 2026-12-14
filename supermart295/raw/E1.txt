@@ -1,0 +1,66 @@
+=== E1.1 exact conditional hazard h_d on survivor sets S_d (numpy, exact integers) ===
+--- B_{3,2} (9/8, gap (4/9,5/9)) ---
+  e = 4 (2.3s)
+   d= 1 |S_d|=          8 hit=         1 h_d=0.125000 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.875000  vs ((p-1)/p)^d=0.888889  ratio 0.98438  below: True  E[phi|S_d] = 0
+   d= 2 |S_d|=         56 hit=         7 h_d=0.125000 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.765625  vs ((p-1)/p)^d=0.790123  ratio 0.96899  below: True  E[phi|S_d] = 0
+   d= 3 |S_d|=        392 hit=        43 h_d=0.109694 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.681641  vs ((p-1)/p)^d=0.702332  ratio 0.97054  below: True  E[phi|S_d] = 0
+   d= 4 |S_d|=       2792 hit=       313 h_d=0.112106 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.605225  vs ((p-1)/p)^d=0.624295  ratio 0.96945  below: True  E[phi|S_d] = 0
+   d= 5 |S_d|=      19832 hit=      2201 h_d=0.110982 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.538055  vs ((p-1)/p)^d=0.554929  ratio 0.96959  below: True  E[phi|S_d] = 0
+   d= 6 |S_d|=     141048 hit=     15669 h_d=0.111090 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.478283  vs ((p-1)/p)^d=0.493270  ratio 0.96962  below: True  E[phi|S_d] = 0
+   d= 7 |S_d|=    1003032 hit=    111465 h_d=0.111128 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.425132  vs ((p-1)/p)^d=0.438462  ratio 0.96960  below: True  E[phi|S_d] = 0
+   d= 8 |S_d|=    7132536 hit=    792523 h_d=0.111114 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.377894  vs ((p-1)/p)^d=0.389744  ratio 0.96960  below: True  E[phi|S_d] = 0
+   d= 9 |S_d|=   50720104 hit=   5635531 h_d=0.111110 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.335906  vs ((p-1)/p)^d=0.346439  ratio 0.96960  below: True  E[phi|S_d] = 0
+   strictly below ((p-1)/p)^D for every D <= 9: True
+  e = 5 (2.3s)
+   d= 1 |S_d|=          8 hit=         1 h_d=0.125000 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.875000  vs ((p-1)/p)^d=0.888889  ratio 0.98438  below: True  E[phi|S_d] = 0
+   d= 2 |S_d|=         56 hit=         7 h_d=0.125000 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.765625  vs ((p-1)/p)^d=0.790123  ratio 0.96899  below: True  E[phi|S_d] = 0
+   d= 3 |S_d|=        392 hit=        43 h_d=0.109694 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.681641  vs ((p-1)/p)^d=0.702332  ratio 0.97054  below: True  E[phi|S_d] = 0
+   d= 4 |S_d|=       2792 hit=       313 h_d=0.112106 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.605225  vs ((p-1)/p)^d=0.624295  ratio 0.96945  below: True  E[phi|S_d] = 0
+   d= 5 |S_d|=      19832 hit=      2201 h_d=0.110982 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.538055  vs ((p-1)/p)^d=0.554929  ratio 0.96959  below: True  E[phi|S_d] = 0
+   d= 6 |S_d|=     141048 hit=     15669 h_d=0.111090 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.478283  vs ((p-1)/p)^d=0.493270  ratio 0.96962  below: True  E[phi|S_d] = 0
+   d= 7 |S_d|=    1003032 hit=    111465 h_d=0.111128 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.425132  vs ((p-1)/p)^d=0.438462  ratio 0.96960  below: True  E[phi|S_d] = 0
+   d= 8 |S_d|=    7132536 hit=    792523 h_d=0.111114 (> 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.377894  vs ((p-1)/p)^d=0.389744  ratio 0.96960  below: True  E[phi|S_d] = 0
+   d= 9 |S_d|=   50720104 hit=   5635531 h_d=0.111110 (< 1/p)  prod(1-h)=|S_(d+1)|/8^d=0.335906  vs ((p-1)/p)^d=0.346439  ratio 0.96960  below: True  E[phi|S_d] = 0
+   strictly below ((p-1)/p)^D for every D <= 9: True
+--- B_5 (5/4, gap (2/5,3/5)) ---
+  e = 2 (0.2s)
+   d= 1 |S_d|=          4 hit=         1 h_d=0.250000 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.750000  vs ((p-1)/p)^d=0.800000  ratio 0.93750  below: True  E[phi|S_d] = 0
+   d= 2 |S_d|=         12 hit=         3 h_d=0.250000 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.562500  vs ((p-1)/p)^d=0.640000  ratio 0.87891  below: True  E[phi|S_d] = 0
+   d= 3 |S_d|=         36 hit=         7 h_d=0.194444 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.453125  vs ((p-1)/p)^d=0.512000  ratio 0.88501  below: True  E[phi|S_d] = 0
+   d= 4 |S_d|=        116 hit=        25 h_d=0.215517 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.355469  vs ((p-1)/p)^d=0.409600  ratio 0.86784  below: True  E[phi|S_d] = 0
+   d= 5 |S_d|=        364 hit=        73 h_d=0.200549 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.284180  vs ((p-1)/p)^d=0.327680  ratio 0.86725  below: True  E[phi|S_d] = 0
+   d= 6 |S_d|=       1164 hit=       233 h_d=0.200172 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.227295  vs ((p-1)/p)^d=0.262144  ratio 0.86706  below: True  E[phi|S_d] = 0
+   d= 7 |S_d|=       3724 hit=       741 h_d=0.198980 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.182068  vs ((p-1)/p)^d=0.209715  ratio 0.86817  below: True  E[phi|S_d] = 0
+   d= 8 |S_d|=      11932 hit=      2381 h_d=0.199547 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.145737  vs ((p-1)/p)^d=0.167772  ratio 0.86866  below: True  E[phi|S_d] = 0
+   d= 9 |S_d|=      38204 hit=      7637 h_d=0.199901 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.116604  vs ((p-1)/p)^d=0.134218  ratio 0.86877  below: True  E[phi|S_d] = 0
+   d=10 |S_d|=     122268 hit=     24457 h_d=0.200028 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.093280  vs ((p-1)/p)^d=0.107374  ratio 0.86874  below: True  E[phi|S_d] = 0
+   d=11 |S_d|=     391244 hit=     78247 h_d=0.199995 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.074624  vs ((p-1)/p)^d=0.085899  ratio 0.86874  below: True  E[phi|S_d] = 0
+   d=12 |S_d|=    1251988 hit=    250379 h_d=0.199985 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.059701  vs ((p-1)/p)^d=0.068719  ratio 0.86876  below: True  E[phi|S_d] = 0
+   d=13 |S_d|=    4006436 hit=    801303 h_d=0.200004 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.047760  vs ((p-1)/p)^d=0.054976  ratio 0.86875  below: True  E[phi|S_d] = 0
+   strictly below ((p-1)/p)^D for every D <= 13: True
+  e = 3 (0.2s)
+   d= 1 |S_d|=          4 hit=         1 h_d=0.250000 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.750000  vs ((p-1)/p)^d=0.800000  ratio 0.93750  below: True  E[phi|S_d] = 0
+   d= 2 |S_d|=         12 hit=         3 h_d=0.250000 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.562500  vs ((p-1)/p)^d=0.640000  ratio 0.87891  below: True  E[phi|S_d] = 0
+   d= 3 |S_d|=         36 hit=         7 h_d=0.194444 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.453125  vs ((p-1)/p)^d=0.512000  ratio 0.88501  below: True  E[phi|S_d] = 0
+   d= 4 |S_d|=        116 hit=        25 h_d=0.215517 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.355469  vs ((p-1)/p)^d=0.409600  ratio 0.86784  below: True  E[phi|S_d] = 0
+   d= 5 |S_d|=        364 hit=        73 h_d=0.200549 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.284180  vs ((p-1)/p)^d=0.327680  ratio 0.86725  below: True  E[phi|S_d] = 0
+   d= 6 |S_d|=       1164 hit=       233 h_d=0.200172 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.227295  vs ((p-1)/p)^d=0.262144  ratio 0.86706  below: True  E[phi|S_d] = 0
+   d= 7 |S_d|=       3724 hit=       741 h_d=0.198980 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.182068  vs ((p-1)/p)^d=0.209715  ratio 0.86817  below: True  E[phi|S_d] = 0
+   d= 8 |S_d|=      11932 hit=      2381 h_d=0.199547 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.145737  vs ((p-1)/p)^d=0.167772  ratio 0.86866  below: True  E[phi|S_d] = 0
+   d= 9 |S_d|=      38204 hit=      7637 h_d=0.199901 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.116604  vs ((p-1)/p)^d=0.134218  ratio 0.86877  below: True  E[phi|S_d] = 0
+   d=10 |S_d|=     122268 hit=     24457 h_d=0.200028 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.093280  vs ((p-1)/p)^d=0.107374  ratio 0.86874  below: True  E[phi|S_d] = 0
+   d=11 |S_d|=     391244 hit=     78247 h_d=0.199995 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.074624  vs ((p-1)/p)^d=0.085899  ratio 0.86874  below: True  E[phi|S_d] = 0
+   d=12 |S_d|=    1251988 hit=    250379 h_d=0.199985 (< 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.059701  vs ((p-1)/p)^d=0.068719  ratio 0.86876  below: True  E[phi|S_d] = 0
+   d=13 |S_d|=    4006436 hit=    801303 h_d=0.200004 (> 1/p)  prod(1-h)=|S_(d+1)|/4^d=0.047760  vs ((p-1)/p)^d=0.054976  ratio 0.86875  below: True  E[phi|S_d] = 0
+   strictly below ((p-1)/p)^D for every D <= 13: True
+  Build 289 measured age-hit rates (L / R): 0.1264/0.1258, 0.1242/0.1256, 0.1103/0.1102, 0.1119/0.1126, 0.1106/0.1099
+
+=== E1.2 the width ledger: why clip rate is not width loss ===
+  For any closed piece [L, R] stretched to step t, the measure removed by the open gaps is exactly
+     removed = s/p + phi(frac R) - phi(frac L),   phi(x) = G(x) - x/p,   G(x) = |[0, x] cap (a/p, b/p)|.
+  (Over the reals the cumulative gap measure is floor(x)/p + G(frac x) = x/p + phi(frac x); subtract at R and L. Exact for every piece,
+   swallowed pieces included.)
+  phi is odd about 1/2: phi(1 - x) = -phi(x) because the gap is centred (a + b = p). The map k -> k* = -k - 2a p^(-1) (mod q^d)
+  sends p^(j-1)(p k + a) to its negative at every age j <= d, so it maps the survivor set S_d onto itself and negates every
+  position; hence E[phi | S_d] = 0 at every age (same for e = b):
+  the conditional lattice is width-NEUTRAL. Exact values printed above (column E[phi|S_d]) are all 0.

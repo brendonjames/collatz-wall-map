@@ -1,0 +1,9 @@
+# RANK: integer constraints Psi(2^W x) = Psi(x), x = 1, 2, ...: x needed to reach full rank
+  r = 1: full rank 5 for every W <= 80; largest x needed 7 (at W = 7)
+  r = 2: full rank 30 for every W <= 80; largest x needed 49 (at W = 4)
+  r = 3: full rank 180 for every W <= 80; largest x needed 219 (at W = 1)
+  r = 4: full rank 1080 for every W <= 6; largest x needed 1295 (at W = 1)
+
+real	0m24.908s
+user	0m24.721s
+sys	0m0.036s

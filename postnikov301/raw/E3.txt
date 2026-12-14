@@ -1,0 +1,88 @@
+# Build 301 E3: Route C. Multiplicative energy, and the fractional-power bound that breaks 0.9306
+
+## E3.1 multiplicative energy of C_m mod 3^m
+  m = 1: E_x = 1   E_x/(2K^2 - K) = 1.0000   E_x/(K^4/(2*3^(m-1))) = 2.000   E_x^(1/m) = 1.000
+  m = 2: E_x = 6   E_x/(2K^2 - K) = 1.0000   E_x/(K^4/(2*3^(m-1))) = 2.250   E_x^(1/m) = 2.449
+  m = 3: E_x = 36   E_x/(2K^2 - K) = 1.2857   E_x/(K^4/(2*3^(m-1))) = 2.531   E_x^(1/m) = 3.302
+  m = 4: E_x = 208   E_x/(2K^2 - K) = 1.7333   E_x/(K^4/(2*3^(m-1))) = 2.742   E_x^(1/m) = 3.798
+  m = 5: E_x = 1192   E_x/(2K^2 - K) = 2.4032   E_x/(K^4/(2*3^(m-1))) = 2.947   E_x^(1/m) = 4.123
+  m = 6: E_x = 6712   E_x/(2K^2 - K) = 3.3294   E_x/(K^4/(2*3^(m-1))) = 3.111   E_x^(1/m) = 4.343
+  m = 7: E_x = 37400   E_x/(2K^2 - K) = 4.6014   E_x/(K^4/(2*3^(m-1))) = 3.250   E_x^(1/m) = 4.501
+  m = 8: E_x = 206128   E_x/(2K^2 - K) = 6.3152   E_x/(K^4/(2*3^(m-1))) = 3.359   E_x^(1/m) = 4.616
+  m = 9: E_x = 1129512   E_x/(2K^2 - K) = 8.6344   E_x/(K^4/(2*3^(m-1))) = 3.451   E_x^(1/m) = 4.705
+  E_x sits between the diagonal 2K^2 and the random-set value K^4/|U|; it grows ~ 4.3-4.6 per trit (MEASURED).  An energy
+  amplification needs E_x <= K^(2+delta) with a proved delta, and every unconditional energy bound runs into the same unit-group
+  extension as Build 279.  Not used below.
+
+## E3.2 the tie at 0.9306 is a convexity accident (PROVED)
+  Build 278/279 bound sum_A |G_m(beta A^-1)| <= K^(1-1/r) (sum_{u} |G_m(u)|^r)^(1/r), K = 2^(m-1), u over ALL residues mod 3^m
+  (the 2^(m-1) values beta A^-1 are distinct).  With Z_m(r) = sum_u |G_m(u)|^r and psi(r) = lim (1/m) log Z_m(r):
+    per-m exponent h(r) = (1 - 1/r) log 2 + psi(r)/r;   psi(2) = log 6, psi(4) = log 18 (Build 279: no carries for q <= 2).
+    h(2) = h(4) = (1/2) log 12  -> (3/4)^(1/4) = 0.930605 per trit.  Build 279 only tried EVEN INTEGER r.
+  On the chord, psi(r) = log 6 + (r - 2)/2 log 3 makes h(r) = (1/2) log 12 for EVERY r in [2,4] (identity).  psi is a log-moment
+  function, hence convex, so psi lies BELOW the chord and h(r) < (1/2) log 12 strictly inside (2,4) as soon as psi is strictly convex.
+    r = 2.5: Z_14(r)^(1/14) = 7.6971  vs chord e^(log 6 + (r-2)/2 log 3) = 7.8964
+    r = 3.0: Z_14(r)^(1/14) = 10.0556  vs chord e^(log 6 + (r-2)/2 log 3) = 10.3923
+    r = 3.5: Z_14(r)^(1/14) = 13.3553  vs chord e^(log 6 + (r-2)/2 log 3) = 13.6770
+
+## E3.3 rigorous rate: submultiplicativity with a real shift
+  H_n(theta; r) := sum_{w mod 3^n} prod_{t=1}^n |2cos(pi (w + theta)/3^t)|^r,  S_n(r) := sup_theta H_n(theta; r).
+  Lemma (PROVED): Z_m(r) = H_m(0; r) and S_(a+c)(r) <= S_a(r) S_c(r).  Split w = v + 3^a w': factors t <= a read v + theta only;
+  factors t > a read (w' + (v + theta)/3^a)/3^(t-a), a shifted copy of level c.  So Z_m <= S_n^floor(m/n) S_(m mod n).
+  S_n is bounded rigorously: theta in [0, 1/2] suffices (period 1, w -> -w symmetry); on each of N cells every cosine factor is
+  replaced by its exact max over the cell (1 if the cell crosses an integer, else the larger endpoint value; |cos| has no interior
+  max between integers), + 1e-9 absolute, and the sum gets a factor 1 + 1e-8 (float64 error is < 1e-12 here).
+   n = 10, r = 2.70: S_10^(1/10) <= 8.579427 (sup cell 0.4995..0.5000)  => rate per trit 0.925979
+   n = 10, r = 2.75: S_10^(1/10) <= 8.812104 (sup cell 0.4995..0.5000)  => rate per trit 0.925944
+   n = 10, r = 2.80: S_10^(1/10) <= 9.052475 (sup cell 0.4995..0.5000)  => rate per trit 0.925936
+   n = 10, r = 2.85: S_10^(1/10) <= 9.300809 (sup cell 0.4995..0.5000)  => rate per trit 0.925952
+   n = 10, r = 2.90: S_10^(1/10) <= 9.557385 (sup cell 0.4995..0.5000)  => rate per trit 0.925992
+  best: r = 2.8, rho_3 <= 0.925936  < 0.930605  (106 s)
+
+## E3.4 THEOREM (PROVED, computer-assisted rigorous numerics)
+  For every s >= 2 and every 3 !| h, with m = floor(s/2):  M_s <= C * lambda^m,  lambda = 2^(1-1/r) S_10^(1/(10 r)) / 4 = 0.857357,
+  C = 1.2940 (worst residue of m mod 10), r = 2.8.  Per trit: lambda^(1/2) = 0.925936.
+  Proof: |F_s| <= 2^(s - 2m) sum_{A in C_m} |G_m(beta A^-1)| (Build 278 Steps 1-4); Hoelder with exponent r over the 2^(m-1) distinct
+  units; Z_m(r) <= S_10^floor(m/10) S_(m mod 10) (E3.3); divide by |C_s| = 2^(s-1).  No energy count, no imported bound.
+
+  Soundness against the exact M_s (FFT over all h):
+   s =  2: exact M_s = 0.500000   new bound 1.109448   Build 278 bound 0.707107   ok: True
+   s =  3: exact M_s = 0.469846   new bound 1.109448   Build 278 bound 0.707107   ok: True
+   s =  4: exact M_s = 0.408709   new bound 0.950694   Build 278 bound 0.612372   ok: True
+   s =  5: exact M_s = 0.363178   new bound 0.950694   Build 278 bound 0.612372   ok: True
+   s =  6: exact M_s = 0.303363   new bound 0.814139   Build 278 bound 0.530330   ok: True
+   s =  7: exact M_s = 0.277219   new bound 0.814139   Build 278 bound 0.530330   ok: True
+   s =  8: exact M_s = 0.213353   new bound 0.697163   Build 278 bound 0.459279   ok: True
+   s =  9: exact M_s = 0.153605   new bound 0.697163   Build 278 bound 0.459279   ok: True
+   s = 10: exact M_s = 0.133447   new bound 0.596990   Build 278 bound 0.397748   ok: True
+   s = 11: exact M_s = 0.107611   new bound 0.596990   Build 278 bound 0.397748   ok: True
+   s = 12: exact M_s = 0.075904   new bound 0.511211   Build 278 bound 0.344459   ok: True
+   s = 13: exact M_s = 0.066798   new bound 0.511211   Build 278 bound 0.344459   ok: True
+   s = 14: exact M_s = 0.049262   new bound 0.437756   Build 278 bound 0.298311   ok: True
+   s = 15: exact M_s = 0.041247   new bound 0.437756   Build 278 bound 0.298311   ok: True
+   s = 16: exact M_s = 0.031513   new bound 0.374856   Build 278 bound 0.258345   ok: True
+
+## E3.6 sharper constant: exact Cantor-inverse sums at the bottom (class lemma with a shift)
+  For a unit c mod 3^j: sum_{u = c mod 3^j} |G_m(u)|^r = |G_j(c)|^r H_(m-j)(c/3^j) <= |G_j(c)|^r S_(m-j) (E3.3 split).  Distinct A in C_m
+  with the same A mod 3^j land in that one class.  So sum_A |G_m(beta A^-1)|^r <= V_j(r) S_(m-j)(r), V_j = max_beta sum_{A in C_j} |G_j(beta A^-1)|^r.
+   j = 14: V_j <= 3.389982e+11  (= 0.0633 of the unit sum; 2 s)
+   j = 16: V_j <= 1.870228e+13  (= 0.0429 of the unit sum; 21 s)
+  THEOREM (sharp constant): for every s >= 32, M_s <= 2.4247e-01 * 0.857357^floor(s/2)   (per trit 0.925936).
+  It beats Build 278's bound for every m >= 16 (s >= 32) and Build 279's sharpened 0.0988 (sqrt3/2)^m for m >= 90 (s >= 180).
+    m = 16: new 2.046e-02   Build 279 9.891e-03   Build 278 8.174e-02
+    m = 25: new 5.126e-03   Build 279 2.710e-03   Build 278 2.240e-02
+    m = 50: new 1.100e-04   Build 279 7.435e-05   Build 278 6.144e-04
+    m = 100: new 5.007e-08   Build 279 5.595e-08   Build 278 4.624e-07
+    m = 200: new 1.037e-14   Build 279 3.169e-14   Build 278 2.619e-13
+
+  Widened uniform block-equidistribution slope: g/r < -ln rho / (ln 3 + ln rho) = 0.07532  (Build 279: 0.07005)
+
+## E3.5 the ceiling of this route (MEASURED + HEURISTIC)
+  Hoelder over all r is the large-deviation dual of "sum of the 2^(m-1) LARGEST |G_m(u)|"; that top sum is the best any argument
+  using only distinctness of the units beta A^-1 can do.
+   n = 6: Top_(2^(n-1)) |G_n| ^(1/n) = 2.8083  -> rate per trit (top/4^n)^(1/2n) = 0.8379
+   n = 8: Top_(2^(n-1)) |G_n| ^(1/n) = 2.9472  -> rate per trit (top/4^n)^(1/2n) = 0.8584
+   n = 10: Top_(2^(n-1)) |G_n| ^(1/n) = 3.0271  -> rate per trit (top/4^n)^(1/2n) = 0.8699
+   n = 12: Top_(2^(n-1)) |G_n| ^(1/n) = 3.0864  -> rate per trit (top/4^n)^(1/2n) = 0.8784
+   n = 14: Top_(2^(n-1)) |G_n| ^(1/n) = 3.1274  -> rate per trit (top/4^n)^(1/2n) = 0.8842
+  Hoelder optimum with the exact Z_14: 0.925292 per trit.  So this route tops out near 0.9253; the measured truth is 0.793.

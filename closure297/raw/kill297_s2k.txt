@@ -1,0 +1,19 @@
+base L=48 [5, 7, 13, 17, 73, 97, 193, 577, 769]; lift 144 extras [37, 19]; coset primes [41, 757, 6481, 530713, 1418632417, 282429005041, 56227703611393] with ord_2 [20, 756, 810, 66339, 354658104, 35303625630, 4685641967616]
+refine level 2 [2] {'base_survivors': 13, 'lifts': 524, 'alive': 13, 'killed_by': {757: 477, 530713: 34}}
+  refine level 3 [2] {'base_survivors': 13, 'lifts': 524, 'alive': 7, 'killed_by': {757: 483, 530713: 34}}
+    refine level 4 [2] {'base_survivors': 13, 'lifts': 524, 'alive': 7, 'killed_by': {757: 483, 530713: 34}}
+      refine level 5 [2] {'base_survivors': 13, 'lifts': 524, 'alive': 7, 'killed_by': {757: 483, 530713: 34}}
+        DEAD  level 6 [2] free 10: {'base_survivors': 13, 'lifts': 524, 'alive': 0, 'killed_by': {757: 483, 530713: 41}}  [60s]
+        refine level 6 [2, 6] {'base_survivors': 6, 'lifts': 15, 'alive': 6, 'killed_by': {530713: 9}}
+          refine level 7 [2, 6] {'base_survivors': 6, 'lifts': 15, 'alive': 6, 'killed_by': {530713: 9}}
+            DEAD  level 8 [2, 6] free 9: {'base_survivors': 6, 'lifts': 15, 'alive': 0, 'killed_by': {282429005041: 6, 530713: 9}}  [75s]
+            refine level 8 [2, 6, 8] {'base_survivors': 5, 'lifts': 8, 'alive': 5, 'killed_by': {530713: 3}}
+              refine level 9 [2, 6, 8] {'base_survivors': 5, 'lifts': 8, 'alive': 5, 'killed_by': {530713: 3}}
+                DEAD  level 10 [2, 6, 8] free 8: {'base_survivors': 5, 'lifts': 8, 'alive': 0, 'killed_by': {282429005041: 5, 530713: 3}}  [77s]
+                DEAD  level 10 [2, 6, 8, 10] free 7: {'base_survivors': 5, 'lifts': 8, 'alive': 0, 'killed_by': {282429005041: 5, 530713: 3}}  [77s]
+              DEAD  level 9 [2, 6, 8, 9] free 7: {'base_survivors': 1, 'lifts': 3, 'alive': 0, 'killed_by': {282429005041: 1, 530713: 2}}  [77s]
+          DEAD  level 7 [2, 6, 7] free 8: {'base_survivors': 1, 'lifts': 3, 'alive': 0, 'killed_by': {282429005041: 1, 530713: 2}}  [78s]
+      DEAD  level 5 [2, 5] free 9: {'base_survivors': 1, 'lifts': 9, 'alive': 0, 'killed_by': {530713: 3, 757: 6}}  [82s]
+    DEAD  level 4 [2, 4] free 9: {'base_survivors': 0, 'lifts': 0, 'alive': 0, 'killed_by': {}}  [86s]
+  DEAD  level 3 [2, 3] free 9: {'base_survivors': 4, 'lifts': 46, 'alive': 0, 'killed_by': {757: 46}}  [91s]
+s2k: ALL DEAD; certs 9; 91s

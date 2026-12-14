@@ -1,0 +1,5 @@
+plant s=6: D=90 zeros=[2, 26, 51, 53, 64, 69] n=10 c (132 bits): base survivors 30, true residue present True, coset/lift fate ALIVE (correct)
+plant s=6: D=52 zeros=[9, 23, 27, 31, 33, 44] n=10 c (72 bits): base survivors 20, true residue present True, coset/lift fate ALIVE (correct)
+plant s=6: D=60 zeros=[12, 29, 38, 44, 48, 50] n=11 c (84 bits): base survivors 180, true residue present True, coset/lift fate ALIVE (correct)
+plant s=6: D=50 zeros=[4, 12, 17, 21, 25, 34] n=13 c (66 bits): base survivors 90, true residue present True, coset/lift fate ALIVE (correct)
+planted co-weight s=6: 4/4 survive (3397 draws)

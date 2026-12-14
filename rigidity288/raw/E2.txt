@@ -1,0 +1,32 @@
+=== E2.0 the tropical max shield (brief) ===
+  N = 40: 2^N - 10 -> 2^(N-1) - 5: M = max(v5, v9, S2): 38 -> 39 (+1); M_1/2: 19.0 -> 39 (+20.0); M_1/3: 12.7 -> 39.0
+  N = 200: 2^N - 10 -> 2^(N-1) - 5: M = max(v5, v9, S2): 198 -> 199 (+1); M_1/2: 99.0 -> 199 (+100.0); M_1/3: 66.0 -> 199.0
+  N = 1000: 2^N - 10 -> 2^(N-1) - 5: M = max(v5, v9, S2): 998 -> 999 (+1); M_1/2: 499.0 -> 999 (+500.0); M_1/3: 332.7 -> 999.0
+  -> confirmed: M = S2 + O(1) by the tank inequality (shield), and M_lambda jumps by (1 - lambda) N on a recharge.
+
+=== E2.1 the four witnesses, exact states (s, v5, v9) at N = 600, window W = 25 ===
+  doubling      : log2 change -23.830; state (300, 0, 0) -> (597, 0, 0)
+  L' collapse   : log2 change -23.830; state (301, 0, 0) -> (4, 0, 0)
+  recharge (-5) : log2 change -25.000; state (598, 0, 0) -> (598, 599, 2)
+  recharge (-9) : log2 change -25.000; state (598, 0, 0) -> (598, 2, 599)
+  L-run drain 2^N - 5: 200 steps, log2 change +33.985 (= 200 x log2(9/8) = 33.985); state (599, 600, 2) -> (334, 0, 0)
+
+Theorem (PROVED; the 4-ray no-go). Let F : R_{>=0}^3 -> R be continuous and positively 1-homogeneous, and
+  Phi(y) = log2 y + F(S2(y), v2(y+5), v2(y+9)). No window W(y) = o(log y) makes Phi(R^W(y) y) < Phi(y) for all large y.
+  Proof. Let N -> oo with W = o(N). States below are N times a ray plus o(N) (exact values above), and
+  F(N r + o(N)) = N F(r) + o(N) by homogeneity + continuity.
+   (i) doubling: (k, O(1), O(1)) -> (2k, O(1), O(1)) in W steps, log2 change -(W-1) + O(1): needs k F(1,0,0) <= o(N): F(1,0,0) <= 0.
+  (ii) L' collapse: (k, O(1), O(1)) -> (4, O(1), O(1)), log2 change -(W-1)+O(1): needs -k F(1,0,0) <= o(N): F(1,0,0) >= 0.
+       So F(1,0,0) = 0.
+ (iii) recharge: (N-2, 0, 0) -> (N-2, N-1, 0) in W halvings, log2 change -W: needs F(1,1,0) <= F(1,0,0) = 0 (and F(1,0,1) <= 0).
+  (iv) L-run drain: y = 2^N - 5 runs ~N/3 L steps, each multiplying by ~9/8 (log2 +0.1699 per step), from (N-1, N, 2)
+       along y_t = 9^t 2^(N-3t) - 5 (exact), with v2(y_t + 5) = N - 3t. Chain the windows from y_0: Phi decreases on each.
+       Stop at the LAST chain point y_T still inside the drain (T >= N/3 - W = N/3 - o(N)), so its state is (s_T, o(N), 2)
+       with 0 <= s_T <= N + 1. Then Phi(y_T) < Phi(y_0) reads 0.1699 T + F(s_T, o(N), 2) - F(N-1, N, 2) < 0, and
+       F(s_T, o(N), 2) = s_T F(1,0,0) + o(N) = o(N) (continuity on the compact simplex), so F(1,1,0) >= 0.0566 - o(1).
+       Contradiction with (iii).  QED
+  The brief's 4 rays are right, with one repair: the L-run is not a short window, it is the CHAIN of windows along the drain
+  that gives F(1,1,0) >= log2(9/8)/3 > 0. (iii) and (iv) then clash on the single number F(1,1,0).
+
+=== E2.2 numerical attack on random tropical F (max / min of 3 linear forms), exact witnesses ===
+  2000 random tropical F at N = 400, W = 20: killed 2000 / 2000; first failing witness: {'collapse': 856, 'doubling': 1066, 'L-run': 27, 'recharge5': 38, 'recharge9': 13}

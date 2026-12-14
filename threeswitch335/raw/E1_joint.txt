@@ -1,0 +1,37 @@
+(a) unit cells [c, c+1], c = 6..1000: real lifetime vs integer-anchored threads
+  cells: 995;  integer anchors per cell: min 0, max 2, histogram [4, 779, 212]
+  longest integer-anchored thread in any cell: 5 steps;  real lifetimes: min 2, median 43, max 11876
+  cells where the real tube outlives every integer anchor: 995 of 995
+  largest phantom excess T_real - A: cell 670: T_real = 11876, anchors 1, longest anchor 2
+  sample rows (c, T_real, #anchors, longest anchor):
+    (6, 31, 0, 0)
+    (7, 30, 1, 1)
+    (8, 29, 1, 1)
+    (9, 28, 1, 1)
+    (10, 27, 1, 1)
+    (11, 26, 1, 1)
+    (12, 25, 1, 1)
+    (13, 134, 1, 1)
+    (670, 11876, 1, 2)
+    cell 4171: T_real = 226797 (Builds 295/317); integer anchors [(4163, 1)]
+    cell 122224: T_real = 460050+ (Builds 295/317); integer anchors [(122215, 1), (122219, 1)]
+
+(b) multiscale: real survivor density on xi in [6, 518] vs integer-shadow density on y in [1, 2^22]
+   m   real density   (8/9)^m    #y <= 2^22 relaying >= m   (exact 2^22*(1/4)^m)   int-shadow density   int/real    4^(1-m)
+   1   0.790123     0.888889    1048576                   1048576.0          8.889e-01          1.125e+00   1.000e+00
+   2   0.702332     0.790123     262144                    262144.0          1.975e-01          2.812e-01   2.500e-01
+   3   0.624562     0.702332      65536                     65536.0          4.390e-02          7.028e-02   6.250e-02
+   4   0.553737     0.624295      16384                     16384.0          9.755e-03          1.762e-02   1.562e-02
+   5   0.491757     0.554929       4096                      4096.0          2.168e-03          4.408e-03   3.906e-03
+   6   0.439447     0.493270       1024                      1024.0          4.817e-04          1.096e-03   9.766e-04
+   7   0.391953     0.438462        256                       256.0          1.070e-04          2.731e-04   2.441e-04
+   8   0.350811     0.389744         63                        64.0          2.342e-05          6.675e-05   6.104e-05
+   9   0.314115     0.346439         16                        16.0          5.286e-06          1.683e-05   1.526e-05
+  10   0.280163     0.307946          2                         4.0          5.874e-07          2.096e-06   3.815e-06
+  11   0.250666     0.273730          0                         1.0          0.000e+00          0.000e+00   9.537e-07
+  12   0.224476     0.243315          0                         0.2          0.000e+00          0.000e+00   2.384e-07
+  13   0.200808     0.216280          0                         0.1          0.000e+00          0.000e+00   5.960e-08
+  14   0.179214     0.192249          0                         0.0          0.000e+00          0.000e+00   1.490e-08
+
+(c) 319 champion X (227 bits, relay 78 steps): its depth-78 shadow interval (width 4.09e-04) in the real tube: ALIVE at t = 2000
+    control: 12 random intervals of the same width at 227-bit xi: lifetimes [8, 2, 14, 7, 2, 3, 14, 0, 14, 7, 2, 3]  (None = alive at 2000)

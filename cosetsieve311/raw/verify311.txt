@@ -1,0 +1,9 @@
+V1: 86 distinct dead tree nodes loaded
+   tail: 432 of 432 residues dead, 0 alive -> folded tail closed: True
+   certificates used 87; direct 13-exponent checks 0; uncovered 0 []
+   V1 COVERAGE: COMPLETE
+   (n < 6 is outside the 2^6 lens; no 2^n with n <= 300 has {0,1} base-3 digits and weight 14 -- shadow census, rechecked here: [])
+V2 cold rerun (6, [2, 3, 4, 5]): cold_6_2_3_4_5: ALL DEAD; certs 1; 7s  [13s]
+V2 cold rerun (6, [2, 3, 4]): cold_6_2_3_4: ALL DEAD; certs 1; 14s  [21s]
+V2 cold rerun (6, [1, 2, 4]): cold_6_1_2_4: ALL DEAD; certs 1; 14s  [21s]
+done

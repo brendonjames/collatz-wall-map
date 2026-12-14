@@ -1,0 +1,35 @@
+M 10000000000 unresolved 0
+OVERRUN 2 count 7500000000 first_m 1
+OVERRUN 3 count 1875000000 first_m 7
+OVERRUN 4 count 468750000 first_m 39
+OVERRUN 5 count 117187501 first_m 24
+OVERRUN 6 count 29296876 first_m 295
+OVERRUN 7 count 7324218 first_m 704
+OVERRUN 8 count 1831057 first_m 9752
+OVERRUN 9 count 457765 first_m 38400
+OVERRUN 10 count 114456 first_m 157503
+OVERRUN 11 count 28607 first_m 518336
+OVERRUN 12 count 7122 first_m 1384767
+OVERRUN 13 count 1814 first_m 3594456
+OVERRUN 14 count 433 first_m 8503000
+OVERRUN 15 count 114 first_m 43942592
+OVERRUN 16 count 25 first_m 629332184
+OVERRUN 17 count 8 first_m 652949311
+OVERRUN 18 count 4 first_m 2105727192
+HANDOFF 0 count 4285714286 first_m 2
+HANDOFF 1 count 4897959185 first_m 1
+HANDOFF 2 count 699708463 first_m 7
+HANDOFF 3 count 99958345 first_m 24
+HANDOFF 4 count 14279746 first_m 295
+HANDOFF 5 count 2039972 first_m 3096
+HANDOFF 6 count 291437 first_m 4391
+HANDOFF 7 count 41631 first_m 200999
+HANDOFF 8 count 5922 first_m 1138983
+HANDOFF 9 count 872 first_m 10162471
+HANDOFF 10 count 120 first_m 66981479
+HANDOFF 11 count 20 first_m 245043495
+HANDOFF 12 count 1 first_m 4591804711
+
+real	0m22.456s
+user	1m27.172s
+sys	0m0.008s

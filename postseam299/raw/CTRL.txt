@@ -1,0 +1,8 @@
+# Build 299 CTRL
+  B_{3,2} positive cycle through 7 (return map): [7, 9]  -> first passage is undefined on it; scans start at 2^10 > 17.
+  3x+1 negative cycle through -1: length 1
+  3x+1 negative cycle through -5: length 3
+  3x+1 negative cycle through -17: length 11
+  rational ghosts 76/5, 251/13: cycles of 3x+1 over Z_(2) (Build 298 CTRL), lengths 5 and 8.
+  halving wire: tau = 1 for every y; c* = 0. B_3: slope 3/4 per odd return, phi'(0) < 0, finite Cramer constant, no cycles above 1 (Build 291).
+  base 4/5: the return-type independence (light cone) is a base-2 fact; base 4 is base 2 squared (same answer), base 5 has no such light cone.

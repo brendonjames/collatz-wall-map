@@ -1,0 +1,3 @@
+K 24 nodes 187110 top-shell nodes 77363 share 0.4134626690182246
+ w=K nodes with a child 19415 fraction 0.25095976112611973  (dead fraction 0.7490402388738803 )
+ w=K-1 nodes with 0/1/2 children [11237, 22745, 11312] [0.2481, 0.5022, 0.2497]

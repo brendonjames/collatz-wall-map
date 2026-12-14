@@ -1,0 +1,113 @@
+
+==============================================================================
+SECTION E3
+==============================================================================
+E3.0  Fourier identity check
+  identity: |E_R & [0,P_r)| = 2^(r-1) (2/3)^g + (1/P_R) sum_{3^g not | h} F_R(h) conj(S(h)),  R = r+g
+  where S(h) = sum_{n<P_r} e(hn/P_R); modes 3^g | h, h != 0 have S(h) = 0 exactly (full period).
+    r=4 g=1: count = 6, main 2^(r-1)(2/3)^g = 5.3333, Delta = +0.6667, float RHS error 3.6e-15, exact in F_1048627: True
+    r=4 g=2: count = 6, main 2^(r-1)(2/3)^g = 3.5556, Delta = +2.4444, float RHS error 3.4e-14, exact in F_1050733: True
+    r=4 g=3: count = 6, main 2^(r-1)(2/3)^g = 2.3704, Delta = +3.6296, float RHS error 1.8e-14, exact in F_1057051: True
+    r=5 g=1: count = 13, main 2^(r-1)(2/3)^g = 10.6667, Delta = +2.3333, float RHS error 3.6e-14, exact in F_1050733: True
+    r=5 g=2: count = 10, main 2^(r-1)(2/3)^g = 7.1111, Delta = +2.8889, float RHS error 1.4e-13, exact in F_1057051: True
+    r=5 g=3: count = 8, main 2^(r-1)(2/3)^g = 4.7407, Delta = +3.2593, float RHS error 1.9e-13, exact in F_1102249: True
+    r=6 g=1: count = 24, main 2^(r-1)(2/3)^g = 21.3333, Delta = +2.6667, float RHS error 8.5e-14, exact in F_1057051: True
+    r=6 g=2: count = 18, main 2^(r-1)(2/3)^g = 14.2222, Delta = +3.7778, float RHS error 5.1e-13, exact in F_1102249: True
+    r=6 g=3: count = 16, main 2^(r-1)(2/3)^g = 9.4815, Delta = +6.5185, float RHS error 7.1e-13
+
+E3.1  primitive maxima M_s = max_{3 not | h} |F_s(h)| / |E_s|  (level tower: max over 3^g not | h at level R
+      equals max_{s in [r+1, R]} M_s)   -- FFT, top value re-evaluated by fsum direct sum
+    s= 2: M_s = 0.500000000000 at h = 1; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.7071; kappa_mult = 0.3155; sqrt(ln Q/|E|) = 0.7412
+    s= 3: M_s = 0.469846310393 at h = 1; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.7071; kappa_mult = 0.2292; sqrt(ln Q/|E|) = 0.7412
+    s= 4: M_s = 0.408709244699 at h = 7; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.6124; kappa_mult = 0.2036; sqrt(ln Q/|E|) = 0.6419
+    s= 5: M_s = 0.363178284154 at h = 74; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.6124; kappa_mult = 0.1844; sqrt(ln Q/|E|) = 0.5241
+    s= 6: M_s = 0.303362680020 at h = 200; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.5303; kappa_mult = 0.1810; sqrt(ln Q/|E|) = 0.4143
+    s= 7: M_s = 0.277219316220 at h = 151; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.5303; kappa_mult = 0.1668; sqrt(ln Q/|E|) = 0.3209
+    s= 8: M_s = 0.213353338121 at h = 205; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.4593; kappa_mult = 0.1758; sqrt(ln Q/|E|) = 0.2451
+    s= 9: M_s = 0.153605463300 at h = 43; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.4593; kappa_mult = 0.1895; sqrt(ln Q/|E|) = 0.1853
+    s=10: M_s = 0.133446698408 at h = 2311; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.3977; kappa_mult = 0.1833; sqrt(ln Q/|E|) = 0.1390
+    s=11: M_s = 0.107610739635 at h = 39971; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.3977; kappa_mult = 0.1845; sqrt(ln Q/|E|) = 0.1036
+    s=12: M_s = 0.075903798438 at h = 40597; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.3445; kappa_mult = 0.1956; sqrt(ln Q/|E|) = 0.0768
+    s=13: M_s = 0.066798106565 at h = 397667; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.3445; kappa_mult = 0.1895; sqrt(ln Q/|E|) = 0.0567
+    s=14: M_s = 0.049262304974 at h = 389896; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.2983; kappa_mult = 0.1957; sqrt(ln Q/|E|) = 0.0418
+    s=15: M_s = 0.041246520770 at h = 4183121; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.2983; kappa_mult = 0.1935; sqrt(ln Q/|E|) = 0.0306
+    s=16: M_s = 0.031513426284 at h = 1877839; proved bound sqrt(2/3)(3/4)^(floor(s/2)/2) = 0.2583; kappa_mult = 0.1967; sqrt(ln Q/|E|) = 0.0224
+  fit s>=6: M_s ~ exp(0.277) * 0.7926^s ; proved rate (3/4)^(1/4) = 0.9306; random-set rate 2^(-1/2) = 0.7071
+
+E3.2  the proof's engine, checked numerically: above the half-way trit, multiplication is addition
+    s= 4 (k+1=2, m=2) h=1: beta = 4; |F| = 2.1327 <= sum_A|G| = 2.23 <= sqrt(#A * sum|G|^2) = 2.70 <= bound 4.90; |E_s| = 8
+    s= 5 (k+1=3, m=2) h=1: beta = 4; |F| = 3.9344 <= sum_A|G| = 4.45 <= sqrt(#A * sum|G|^2) = 5.41 <= bound 9.80; |E_s| = 16
+    s= 6 (k+1=3, m=3) h=1: beta = 22; |F| = 3.8686 <= sum_A|G| = 4.35 <= sqrt(#A * sum|G|^2) = 5.51 <= bound 16.97; |E_s| = 32
+    s= 7 (k+1=4, m=3) h=1: beta = 22; |F| = 1.9961 <= sum_A|G| = 8.71 <= sqrt(#A * sum|G|^2) = 11.02 <= bound 33.94; |E_s| = 64
+    s= 8 (k+1=4, m=4) h=1: beta = 76; |F| = 3.9803 <= sum_A|G| = 12.35 <= sqrt(#A * sum|G|^2) = 17.56 <= bound 58.79; |E_s| = 128
+    s= 9 (k+1=5, m=4) h=1: beta = 76; |F| = 14.0052 <= sum_A|G| = 24.69 <= sqrt(#A * sum|G|^2) = 35.11 <= bound 117.58; |E_s| = 256
+    s=10 (k+1=5, m=5) h=1: beta = 157; |F| = 11.4845 <= sum_A|G| = 30.02 <= sqrt(#A * sum|G|^2) = 45.13 <= bound 203.65; |E_s| = 512
+    s=11 (k+1=6, m=5) h=1: beta = 157; |F| = 17.5695 <= sum_A|G| = 60.04 <= sqrt(#A * sum|G|^2) = 90.25 <= bound 407.29; |E_s| = 1024
+    s=12 (k+1=6, m=6) h=1: beta = 157; |F| = 22.9926 <= sum_A|G| = 78.26 <= sqrt(#A * sum|G|^2) = 130.97 <= bound 705.45; |E_s| = 2048
+  asserted for h in {1,2,4,5,7}: psi(w) = chi(1+3^(k+1) w) = e(beta w / 3^m), 3 not | beta; F = sum_A chi(A) G_m(beta/A);
+  sum_A |G|^2 <= 2^(k+1-m) * 2 * 6^(m-1)   (units-only Parseval).
+  units-only Parseval sum_{3 not | b} |G_m(b)|^2 = 2 * 6^(m-1): asserted m = 1..8
+
+E3.3  kernel mass K(R, g) = (1/P_R) sum_{3^g not | h} |S(h)|  vs proved bound 1 + (R-1) ln 3 and the brief's 'g log 3'
+    r= 4 g=1: K = 2.1180; 1+(R-1)ln3 = 5.3944; (2/pi) ln P_R = 3.2389; g ln 3 = 1.0986
+    r= 6 g=2: K = 3.3595; 1+(R-1)ln3 = 8.6903; (2/pi) ln P_R = 5.3371; g ln 3 = 2.1972
+    r= 8 g=3: K = 4.3462; 1+(R-1)ln3 = 11.9861; (2/pi) ln P_R = 7.4353; g ln 3 = 3.2958
+    r=10 g=1: K = 4.5408; 1+(R-1)ln3 = 11.9861; (2/pi) ln P_R = 7.4353; g ln 3 = 1.0986
+    r=10 g=5: K = 5.2734; 1+(R-1)ln3 = 16.3806; (2/pi) ln P_R = 10.2328; g ln 3 = 5.4931
+    r=11 g=3: K = 5.6804; 1+(R-1)ln3 = 15.2820; (2/pi) ln P_R = 9.5334; g ln 3 = 3.2958
+    r=12 g=2: K = 6.0038; 1+(R-1)ln3 = 15.2820; (2/pi) ln P_R = 9.5334; g ln 3 = 2.1972
+    r=13 g=1: K = 5.7522; 1+(R-1)ln3 = 15.2820; (2/pi) ln P_R = 9.5334; g ln 3 = 1.0986
+
+E3.4  exact block discrepancies Delta(r,g) = |E_(r+g) & [0,P_r)| - 2^(r-1)(2/3)^g, r + g <= 16
+   r  g | count | main | Delta/|E_r| | Fourier bound (measured M) / |E_r| | proved bound / |E_r|
+    2 1 |      2 |      1.33 | +0.33333 | 3.0044 | 4.522
+    2 3 |      2 |      0.59 | +0.70370 | 20.2765 | 30.516
+    2 5 |      2 |      0.26 | +0.86831 | 114.1414 | 171.780
+    3 1 |      3 |      2.67 | +0.08333 | 3.5115 | 5.261
+    3 3 |      3 |      1.19 | +0.45370 | 21.2302 | 31.809
+    3 5 |      3 |      0.53 | +0.61831 | 113.6576 | 170.294
+    4 1 |      6 |      5.33 | +0.08333 | 3.9183 | 6.607
+    4 3 |      6 |      2.37 | +0.45370 | 22.0570 | 37.191
+    4 5 |      5 |      1.05 | +0.49331 | 113.7637 | 191.822
+    5 1 |     13 |     10.67 | +0.14583 | 3.9395 | 6.887
+    5 2 |     10 |      7.11 | +0.18056 | 9.2121 | 16.104
+    5 3 |      8 |      4.74 | +0.20370 | 21.0905 | 36.870
+    5 4 |      8 |      3.16 | +0.30247 | 47.5134 | 83.062
+    5 5 |      7 |      2.11 | +0.30581 | 105.6917 | 184.767
+    6 1 |     24 |     21.33 | +0.08333 | 4.2091 | 8.052
+    6 3 |     16 |      9.48 | +0.20370 | 21.7094 | 41.531
+    6 5 |      7 |      4.21 | +0.08706 | 106.3291 | 203.411
+    7 1 |     42 |     42.67 | -0.01042 | 3.7082 | 7.983
+    7 3 |     24 |     18.96 | +0.07870 | 18.5831 | 40.003
+    7 5 |     13 |      8.43 | +0.07144 | 89.3335 | 192.306
+    8 1 |     98 |     85.33 | +0.09896 | 3.0073 | 8.992
+    8 3 |     41 |     37.93 | +0.02402 | 14.7291 | 44.040
+    8 5 |     16 |     16.86 | -0.00669 | 69.7165 | 208.452
+    9 1 |    169 |    170.67 | -0.00651 | 2.9058 | 8.661
+    9 3 |     70 |     75.85 | -0.02286 | 13.9689 | 41.635
+    9 5 |     28 |     33.71 | -0.02231 | 65.2585 | 194.508
+   10 1 |    363 |    341.33 | +0.04232 | 2.5797 | 9.535
+   10 2 |    250 |    227.56 | +0.04384 | 5.6322 | 20.818
+   10 3 |    161 |    151.70 | +0.01816 | 12.2102 | 45.131
+   10 4 |    108 |    101.14 | +0.01341 | 26.3120 | 97.254
+   10 5 |     74 |     67.42 | +0.01284 | 56.4072 | 208.491
+   11 1 |    681 |    682.67 | -0.00163 | 1.9864 | 9.014
+   11 3 |    287 |    303.41 | -0.01602 | 9.2797 | 42.112
+   11 5 |    124 |    134.85 | -0.01059 | 42.4556 | 192.668
+   12 1 |   1342 |   1365.33 | -0.01139 | 1.8948 | 9.771
+   12 3 |    610 |    606.81 | +0.00156 | 8.7535 | 45.140
+   13 1 |   2729 |   2730.67 | -0.00041 | 1.5056 | 9.118
+   13 3 |   1188 |   1213.63 | -0.00626 | 6.8885 | 41.714
+   14 1 |   5455 |   5461.33 | -0.00077 | 1.3513 | 9.773
+   15 1 |  10939 |  10922.67 | +0.00100 | 1.1017 | 9.031
+  g=1: |Delta|/|E_r| for r = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]: [0.14583, 0.08333, 0.01042, 0.09896, 0.00651, 0.04232, 0.00163, 0.01139, 0.00041, 0.00077, 0.001]
+  g=2: |Delta|/|E_r| for r = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]: [0.18056, 0.11806, 0.08681, 0.07118, 0.02257, 0.04384, 0.01573, 0.00499, 0.00035, 0.00218]
+  g=3: |Delta|/|E_r| for r = [5, 6, 7, 8, 9, 10, 11, 12, 13]: [0.2037, 0.2037, 0.0787, 0.02402, 0.02286, 0.01816, 0.01602, 0.00156, 0.00626]
+  where the PROVED bound first certifies the main term (bound < (2/3)^g / 2):
+    g=1: r >= 85
+    g=2: r >= 103
+    g=3: r >= 121
+    g=4: r >= 139
+    g=5: r >= 155
+  uniform range: the proved error is o(main) as long as g <= c r with c < ln(4/3)/(8 ln 3)*2 = 0.0655
+[E3 done in 2.4 s]

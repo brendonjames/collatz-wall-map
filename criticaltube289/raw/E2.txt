@@ -1,0 +1,30 @@
+=== E2.1 the width cap and the 2-child law (PROVED; checked on the exact runs) ===
+  after the step-t cut every piece sits inside one allowed component [k+5/9, k+1+4/9], so w <= 8/9 for all t >= 0.
+  next step stretches by 9/8: s <= 1. A closed interval of length <= 1 meets at most 2 allowed components
+  (3 would need length >= 8/9 + 2/9 = 10/9), so <= 2 children; 2 children need s >= 1/9 (w >= 8/81).
+  violations of w <= 8/9 on [64,96], [256,512] (all steps), [512,1024] (t <= 3000): 0
+
+=== E2.2 expected children and expected child width, uniform phase (PROVED algebra) ===
+  s = 9w/8 in (1/9, 8/9]: disjoint 8/9 - s (1 child), contains a gap s - 1/9 (2 children), clipped 2/9 (1 child)
+  s <= 1/9:             disjoint 8/9 - s (1 child), swallowed 1/9 - s (0), clipped 2s (1 child)
+  s in (8/9, 1]:        both edges in gaps s - 8/9 (1 child), contains a gap 1 - (s - 8/9) - ... (see below)
+  E[#children] = 8/9 + s in every regime; E[sum of child widths] = s - s/9 = (8/9) s = w exactly (overlap of a
+  length-s window with a density-1/9 periodic set averages s/9). Numerical check (exact phase integration):
+    s = 0.0500: E[#children] = 0.93890 (8/9 + s = 0.93889), E[child width] = 0.04444 ((8/9)s = 0.04444)
+    s = 0.1111: E[#children] = 1.00000 (8/9 + s = 1.00000), E[child width] = 0.09877 ((8/9)s = 0.09877)
+    s = 0.3000: E[#children] = 1.18890 (8/9 + s = 1.18889), E[child width] = 0.26667 ((8/9)s = 0.26667)
+    s = 0.6000: E[#children] = 1.48890 (8/9 + s = 1.48889), E[child width] = 0.53333 ((8/9)s = 0.53333)
+    s = 0.8889: E[#children] = 1.77780 (8/9 + s = 1.77778), E[child width] = 0.79012 ((8/9)s = 0.79012)
+    s = 0.9500: E[#children] = 1.83890 (8/9 + s = 1.83889), E[child width] = 0.84444 ((8/9)s = 0.84444)
+    s = 1.0000: E[#children] = 1.88890 (8/9 + s = 1.88889), E[child width] = 0.88889 ((8/9)s = 0.88889)
+
+=== E2.3 the exact (deterministic) trajectory of W_t and N_t against the martingale ===
+  [256, 512]: W_0 after the step-0 cut = 28.4444 (block width/8 x 8/9 = 28.4444)
+    t=0:N=33,W=28.44  t=100:N=227,W=19.69  t=200:N=87,W=8.92  t=300:N=35,W=3.91  t=400:N=25,W=2.81  t=500:N=30,W=2.54  t=600:N=35,W=5.16  t=700:N=51,W=5.23  t=800:N=61,W=8.19  t=900:N=125,W=14.60  t=1000:N=134,W=14.81  t=1100:N=112,W=10.88  t=1200:N=90,W=7.27  t=1300:N=77,W=6.38  t=1400:N=38,W=3.74  t=1500:N=28,W=2.69  t=1600:N=8,W=0.86  t=1700:N=6,W=0.69
+  [512, 1024]: W_0 after the step-0 cut = 56.8889 (block width/8 x 8/9 = 56.8889)
+    t=0:N=65,W=56.89  t=100:N=585,W=59.43  t=200:N=442,W=47.02  t=300:N=512,W=55.43  t=400:N=738,W=74.27  t=500:N=760,W=72.15  t=600:N=713,W=75.60  t=700:N=523,W=51.47  t=800:N=508,W=56.70  t=900:N=622,W=62.37  t=1000:N=528,W=57.90  t=1100:N=438,W=44.21  t=1200:N=391,W=36.81  t=1300:N=348,W=32.15  t=1400:N=180,W=19.43  t=1500:N=143,W=13.23  t=1600:N=154,W=14.49  t=1700:N=87,W=8.02  t=1800:N=109,W=10.17  t=1900:N=71,W=7.75  t=2000:N=127,W=12.15
+
+=== E2.4 random-phase model vs the real tube: extinction-time distribution from the same t = 20 configuration ===
+  [64, 96]: start N = 32, W = 4.781; model extinction step (from t=20) quantiles 10/50/90%: 480, 1653, 10146; real 370 (= 350 after t=20) sits at model quantile 0.01
+  [128, 192]: start N = 66, W = 8.436; model extinction step (from t=20) quantiles 10/50/90%: 924, 3590, 18635; real 367 (= 347 after t=20) sits at model quantile 0.00
+  [256, 512]: start N = 259, W = 27.194; model extinction step (from t=20) quantiles 10/50/90%: 3309, 9446, 55727; real 1773 (= 1753 after t=20) sits at model quantile 0.01

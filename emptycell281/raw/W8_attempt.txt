@@ -1,0 +1,8 @@
+level 2: alive 2: [(2,), (1, 2)] 7.7
+level 5: alive 1: [(1, 2)] 11.0
+level 6: alive 0: [] 17.8
+certificate entries 19
+level 2: alive 2: [(2,), (1, 2)] 9.7
+level 5: alive 5: [(2,), (2, 3), (1, 2), (1, 2, 4), (1, 2, 3, 4)] 54.0
+
+[exited with code 144]
