@@ -1,0 +1,2 @@
+{"k": 2, "linear_sup": 115.3354667348378, "linear_rate": 3.277107737285439, "linear_argmu": 2, "quad_sup_realizable": 101.60772644359884, "quad_rate": 3.1749119350934287, "quad_arg": [7, 7, 1], "per_trit": 0.8909141281702503}
+{"k": 3, "linear_sup": 1172.6995564528104, "linear_rate": 3.2473651589483206, "linear_argmu": 2, "quad_sup_realizable": 931.5696067178355, "quad_rate": 3.1251381350987284, "quad_arg": [25, 25, 1], "per_trit": 0.883903011520315}

@@ -1,0 +1,42 @@
+  B32 m = 42: interval [3.2867e-04, 3.2911e-04] not tight, lower bound only
+== B32 at rho_f = 0.210583890039: tight (rel width < 1e-3) to m = 41
+  fit m = 15..41: Z/G^m ~ 0.02384 m^(-1.143)
+  fit m = 20..41: Z/G^m ~ 0.02228 m^(-1.123)
+  fit m = 10..30: Z/G^m ~ 0.08128 m^(-1.532)
+  fit m = 25..41: Z/G^m ~ 0.01753 m^(-1.057)
+  m, Z/G^m: 5:9.5655e-03, 10:2.7658e-03, 15:1.1863e-03, 20:6.7158e-04, 25:6.7092e-04, 30:5.1772e-04, 35:3.7694e-04, 40:4.1756e-04
+  B5 m = 39: interval [3.9014e-03, 3.9118e-03] not tight, lower bound only
+== B5 at rho_f = 0.123630684649: tight (rel width < 1e-3) to m = 38
+  fit m = 15..38: Z/G^m ~ 0.9455 m^(-1.480)
+  fit m = 20..38: Z/G^m ~ 0.5863 m^(-1.339)
+  fit m = 10..30: Z/G^m ~ 8.506 m^(-2.164)
+  fit m = 25..38: Z/G^m ~ 9.445 m^(-2.139)
+  m, Z/G^m: 5:9.3215e-03, 10:3.8364e-02, 15:2.0495e-02, 20:7.6479e-03, 25:1.2358e-02, 30:5.2167e-03, 35:4.4393e-03
+== coin tree (independent coins) at rho_f, B32: m, typical exp<ln Z/G^m>, median, pool mean (exact mean is 1)
+    10 1.2434e-01 1.2143e-01 1.001
+    15 9.4284e-02 8.9183e-02 0.991
+    20 7.8088e-02 7.3027e-02 0.978
+    30 6.0748e-02 5.6888e-02 1.013
+    45 4.8095e-02 4.4845e-02 0.742
+    60 3.9478e-02 3.6801e-02 0.698
+    80 3.1041e-02 2.8925e-02 0.844
+   100 2.8333e-02 2.6146e-02 0.655
+   140 2.2555e-02 2.0872e-02 1.096
+   200 1.9107e-02 1.7661e-02 0.447
+  typical-value exponent over m = 15..45: -0.613
+  typical-value exponent over m = 30..100: -0.633
+  typical-value exponent over m = 60..200: -0.603
+== coin tree (independent coins) at rho_f, B5: m, typical exp<ln Z/G^m>, median, pool mean (exact mean is 1)
+    10 1.4509e-01 1.3172e-01 0.998
+    15 1.1014e-01 1.0304e-01 0.986
+    20 9.1140e-02 8.7129e-02 0.961
+    30 7.1282e-02 6.6615e-02 0.956
+    45 5.6820e-02 5.2943e-02 1.500
+    60 5.1417e-02 4.7457e-02 1.207
+    80 5.0171e-02 4.6776e-02 0.985
+   100 4.5879e-02 4.2386e-02 0.822
+   140 3.2645e-02 3.0208e-02 0.711
+   200 3.1535e-02 2.8592e-02 0.637
+  typical-value exponent over m = 15..45: -0.602
+  typical-value exponent over m = 30..100: -0.366
+  typical-value exponent over m = 60..200: -0.406

@@ -1,0 +1,4 @@
+y(0..500) from the greedy word in 0.002 s (incl. building g exactly); frequencies 0/1/2: 0.4072 / 0.5689 / 0.0240;  ones-density of g: 0.20200
+y(0..100000) from the greedy word in 4.618 s (incl. building g exactly); frequencies 0/1/2: 0.4216 / 0.5405 / 0.0379;  ones-density of g: 0.19913
+inc(1..50) = 01012211011111110122111111011211101121011211101111;  zeros at [1, 3, 9, 17, 27, 34, 39, 46];  twos at [5, 6, 19, 20, 30, 37, 42];  inc(51) = 1
+y(50) = 1, y(51) = 1  (#zeros - #twos on 1..m equals y(m) - y(0))

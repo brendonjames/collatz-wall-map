@@ -1,0 +1,3 @@
+xi = 1003432.27684204732981629695755323875503... (1200 trusted digits): itinerary certified for 4000 steps, L fraction 0.5038
+D_0 = -1.574531587273373  (error < 4.9e-205)  -> NOT an integer shadow (phantom)
+min over t < 3600 of dist(D_t, integer) = 2.153e-04 at t = 2998

@@ -1,0 +1,6 @@
+GHOST REFUSED: cell [0,1] contains xi = 0, the fixed point of x -> (p/q)x, an eternal non-orbit.
+GHOST_REFUSED xi=0
+EXTINCT 33 peak 2 wall 0.01s
+C2 [4,8]: PROG t=1500 n=4 peak=4 W=1.333333 wall=0.1s PROG t=2000 n=4 peak=4 W=1.333333 wall=0.1s ALIVE 2000 n 4 peak 4 wall 0.14s 
+C2 [5,6]: PROG t=1500 n=1 peak=1 W=0.333333 wall=0.1s PROG t=2000 n=1 peak=1 W=0.333333 wall=0.2s ALIVE 2000 n 1 peak 1 wall 0.16s 
+C2 [8,16]: PROG t=1500 n=8 peak=8 W=2.666667 wall=0.1s PROG t=2000 n=8 peak=8 W=2.666667 wall=0.2s ALIVE 2000 n 8 peak 8 wall 0.17s 

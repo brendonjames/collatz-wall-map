@@ -1,0 +1,21 @@
+== C1 4/2: the machine stops reading its tape after one digit
+distinct 14-digit outputs over all 4095 tapes of length 12: 2 -> [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+eps_t = C_t mod 2 for t >= 1 whatever b_t is (p^t = 4^t = 0 mod 2): no steering, so no active phase.
+
+== C2 critical 3/2 odd relay (= M_3/2^+ with every digit legal): every seed rings down forever
+seeds x < 5000 still legal after 500 ringdown steps: 4999 of 4999 (target = whole space, R = infinity)
+
+== C3 infinite tapes: the 2-adic points keep steering forever
+relay ghost -5 (tape 3,7,7,7,...): input tape starts [3, 7, 7, 7, 7, 7, 7, 7], output digits all allowed for 200 steps: True
+relay ghost -9: input tape starts [7, 6, 7, 7, 7, 7, 7, 7], output digits all allowed for 200 steps: True
+B5 ghost -1: input tape starts [3, 3, 3, 3, 3, 3, 3, 3], output digits all allowed for 200 steps: True
+half tube, tape of -9/19 (bits [1, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1, 0]...): output 100100100100100100100100..., legal for 200 steps: True
+3x+1 cone, tape 1^inf (x = -1): output all ones: True, inside the cone for 300 steps: True
+
+== C4 5x+1: positive cycles and divergent orbits ring down forever under the true drop rule (x_t >= x_0)
+5x+1 from 13: never below itself in 3000 steps
+5x+1 from 17: never below itself in 3000 steps
+5x+1 from 7: never below itself in 3000 steps
+5x+1 from 9: never below itself in 3000 steps
+5x+1 from 11: drops below itself at step 3
+13 and 17 never drop (they cycle through values >= themselves); 7 and 9 run off to infinity in this window.

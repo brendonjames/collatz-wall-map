@@ -1,0 +1,57 @@
+1 surviving cells, 1 distinct triples (a, b, c) mod 2^16
+extra primes available (3-clock = 2^s m, m <= 45; 2-clock <= 400): 66
+cell (5, 41, 97): 3 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 3
+   + p = 577 (2-clock 144, 3-clock 48): MA = 196608, MI = 41760, states 3
+   + p = 73 (2-clock 9, 3-clock 12): MA = 196608, MI = 41760, states 3
+   + p = 1153 (2-clock 288, 3-clock 576): MA = 589824, MI = 41760, states 3
+   + p = 37 (2-clock 36, 3-clock 18): MA = 589824, MI = 41760, states 3
+   + p = 15121 (2-clock 270, 3-clock 216): MA = 1769472, MI = 125280, states 2
+   + p = 433 (2-clock 72, 3-clock 27): MA = 1769472, MI = 125280, states 1
+   + p = 109 (2-clock 36, 3-clock 27): MA = 1769472, MI = 125280, states 1
+   + p = 19 (2-clock 18, 3-clock 18): MA = 1769472, MI = 125280, states 1
+   + p = 13 (2-clock 12, 3-clock 3): MA = 1769472, MI = 125280, states 1
+   + p = 769 (2-clock 384, 3-clock 48): MA = 1769472, MI = 501120, states 1
+   + p = 7 (2-clock 3, 3-clock 6): MA = 1769472, MI = 501120, states 1
+   + p = 641 (2-clock 64, 3-clock 640): MA = 8847360, MI = 501120, states 1
+   + p = 271 (2-clock 135, 3-clock 30): MA = 8847360, MI = 501120, states 1
+   + p = 241 (2-clock 24, 3-clock 120): MA = 8847360, MI = 501120, states 1
+   + p = 181 (2-clock 180, 3-clock 45): MA = 8847360, MI = 501120, states 1
+   + p = 61 (2-clock 60, 3-clock 10): MA = 8847360, MI = 501120, states 1
+   + p = 31 (2-clock 5, 3-clock 30): MA = 8847360, MI = 501120, states 1
+   + p = 11 (2-clock 10, 3-clock 5): MA = 8847360, MI = 501120, states 1
+   + p = 673 (2-clock 48, 3-clock 168): MA = 61931520, MI = 501120, states 1
+   + p = 2689 (2-clock 224, 3-clock 1344): MA = 61931520, MI = 3507840, states 1
+   + p = 449 (2-clock 224, 3-clock 448): MA = 61931520, MI = 3507840, states 1
+   + p = 337 (2-clock 21, 3-clock 168): MA = 61931520, MI = 3507840, states 1
+   + p = 281 (2-clock 70, 3-clock 280): MA = 61931520, MI = 3507840, states 1
+   + p = 113 (2-clock 28, 3-clock 112): MA = 61931520, MI = 3507840, states 1
+   + p = 71 (2-clock 35, 3-clock 35): MA = 61931520, MI = 3507840, states 1
+   + p = 43 (2-clock 14, 3-clock 42): MA = 61931520, MI = 3507840, states 1
+   + p = 29 (2-clock 28, 3-clock 28): MA = 61931520, MI = 3507840, states 1
+   + p = 25601 (2-clock 400, 3-clock 25600): MA = 309657600, MI = 17539200, states 3
+   + p = 1601 (2-clock 400, 3-clock 1600): MA = 309657600, MI = 17539200, states 1
+   + p = 401 (2-clock 200, 3-clock 400): MA = 309657600, MI = 17539200, states 1
+   + p = 151 (2-clock 15, 3-clock 50): MA = 309657600, MI = 17539200, states 1
+   + p = 101 (2-clock 100, 3-clock 100): MA = 309657600, MI = 17539200, states 1
+   + p = 2857 (2-clock 102, 3-clock 84): MA = 309657600, MI = 298166400, states 3
+   + p = 1093 (2-clock 364, 3-clock 7): MA = 309657600, MI = 3876163200, states 9
+   + p = 6553 (2-clock 117, 3-clock 39): MA = 4025548800, MI = 3876163200, states 6
+   + p = 1249 (2-clock 156, 3-clock 208): MA = 4025548800, MI = 3876163200, states 3
+   + p = 313 (2-clock 156, 3-clock 39): MA = 4025548800, MI = 3876163200, states 3
+   + p = 157 (2-clock 52, 3-clock 78): MA = 4025548800, MI = 3876163200, states 3
+   + p = 79 (2-clock 39, 3-clock 78): MA = 4025548800, MI = 3876163200, states 3
+   + p = 53 (2-clock 52, 3-clock 52): MA = 4025548800, MI = 3876163200, states 3
+   + p = 5153 (2-clock 112, 3-clock 736): MA = 92587622400, MI = 3876163200, states 6
+   + p = 1021 (2-clock 340, 3-clock 34): MA = 1573989580800, MI = 3876163200, states 30
+   + p = 307 (2-clock 102, 3-clock 34): MA = 1573989580800, MI = 3876163200, states 12
+   + p = 137 (2-clock 68, 3-clock 136): MA = 1573989580800, MI = 3876163200, states 4
+   + p = 103 (2-clock 51, 3-clock 34): MA = 1573989580800, MI = 3876163200, states 4
+   + p = 4177 (2-clock 87, 3-clock 232): MA = 45645697843200, MI = 3876163200, states 32
+   + p = 233 (2-clock 29, 3-clock 232): MA = 45645697843200, MI = 3876163200, states 8
+   + p = 59 (2-clock 58, 3-clock 29): MA = 45645697843200, MI = 3876163200, states 8
+   + p = 1289 (2-clock 161, 3-clock 184): MA = 45645697843200, MI = 89151753600, states 84
+   + p = 47 (2-clock 23, 3-clock 23): MA = 45645697843200, MI = 89151753600, states 16
+   + p = 1181 (2-clock 236, 3-clock 20): MA = 45645697843200, MI = 5259953462400, states 2768
+   stuck: 2768 states, next growth 838.4103170847137
+SOME CELLS REMAIN

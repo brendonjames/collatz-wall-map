@@ -1,0 +1,8 @@
+xi***: step-0 ancestor of z'_t pulled back exactly, 291 sampled t <= 3000: v_3(ancestor) == -2 j(t) (+1 if the kick that opened the run is +-3) in 291 of 291; integer ancestors: 0 (those with j(t) = 0: 0)
+   j(t) = 0 (no nonzero kick before t) holds up to t = 0  (k_0.. = [2, 0, 0, -3, 1, 0])
+   P(k_t = 0 | D_t bin), 16 bins on (-32/9, 32/9):   -  0.00 0.04 0.13 0.21 0.27 0.27 0.28 0.28 0.26 0.28 0.21 0.14 0.06 0.06 0.00
+   bin counts: 0 24 181 813 2013 2710 2857 2878 2784 2864 2759 2107 901 209 17 1
+xi_B5*: step-0 ancestor of z'_t pulled back exactly, 266 sampled t <= 614: v_5(ancestor) == -1 j(t) (+1 if the kick that opened the run is +-3) in 266 of 266; integer ancestors: 0 (those with j(t) = 0: 0)
+   j(t) = 0 (no nonzero kick before t) holds up to t = 0  (k_0.. = [1, -1, 0, 0, 0, 0])
+   P(k_t = 0 | D_t bin), 16 bins on (-8/5, 8/5):   -    -  0.00 0.27 0.27 0.39 0.69 0.73 0.75 0.66 0.35 0.31 0.25 0.00   -    - 
+   bin counts: 0 0 10 15 30 85 96 52 56 82 81 29 12 6 0 0

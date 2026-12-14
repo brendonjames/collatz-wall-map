@@ -1,0 +1,10 @@
+363 triple (E=3840) mod 1024: lhs=512 target=512 -> PASS
+363 triple (E=3840) mod 2048: lhs=512 target=1536 -> DIE
+395 quarter-turn (E=7680) mod 1024: lhs=512 target=512 -> PASS
+395 quarter-turn (E=7680) mod 2048: lhs=1536 target=1536 -> PASS
+brute E=32 mod 128: triples=20971520  (of 1073741824; fraction 2684354560/1073741824 x 1/128)
+brute E=96 mod 128: triples=15288238080  (of 782757789696; fraction 1956894474240/782757789696 x 1/128)
+brute E=512 mod 2048: triples=21990232555520  (of 18014398509481984; fraction 45035996273704960/18014398509481984 x 1/2048)
+base-4: 2^n for n=1..4000 with nonzero-run count != 1: 0
+base-4 R=1 lens kills over primes 5..2000: 0 (must be 0)
+20971520 15288238080

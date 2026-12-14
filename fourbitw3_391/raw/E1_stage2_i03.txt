@@ -1,0 +1,17 @@
+# i = 3, E = 1 + 2^3 = 9, NF = 2, PAT = 2, cell parity 1; rational ghosts (a, b, g) with E - 3^a - 3^b = 3^g: [(1, 1, 1)]
+prime 65537 ord3 65536 ord2 32: 256 of 65537 residues reachable (NF 2 PAT 2)
+prime 257 ord3 256 ord2 16: 64 of 257 residues reachable (NF 2 PAT 2)
+prime 59393 ord3 2048 ord2 232: 11368 of 59393 residues reachable (NF 2 PAT 2)
+prime 5 ord3 4 ord2 4: 4 of 5 residues reachable (NF 2 PAT 2)
+prime 17 ord3 16 ord2 8: 16 of 17 residues reachable (NF 2 PAT 2)
+prime 41 ord3 8 ord2 20: 40 of 41 residues reachable (NF 2 PAT 2)
+prime 193 ord3 16 ord2 96: 192 of 193 residues reachable (NF 2 PAT 2)
+cells 536887296 (unordered pairs of parity 1 mod 2^16), no 2-adic log 0, 1.3 s
+  killed first by 65537: 534789844
+  killed first by 257: 1570427
+  killed first by 59393: 426951
+  killed first by 5: 25628
+  killed first by 17: 4989
+  killed first by 41: 0
+  killed first by 193: 0
+stage-1 survivors (every prime alone) 69457; stage-2 survivors (joint over all primes) 0

@@ -1,0 +1,6 @@
+champion (227-bit seed): 10000 steps; letter frequencies -3: 0.1248, -2: 0.1220, -1: 0.1194, 0: 0.1265, 1: 0.1199, 2: 0.1293, 3: 0.1329, 4: 0.1252
+   v2(z) = 1 bursts: 1860; share of length r vs (3/4)(1/4)^(r-1): 1: 0.7629/0.7500, 2: 0.1817/0.1875, 3: 0.0414/0.0469, 4: 0.0097/0.0117, 5: 0.0027/0.0029, 6: 0.0011/0.0007, 7: 0.0000/0.0002; longest 78
+   first letter outside {-2, 2} (the B3,2 death time): t = 78
+500 seeds in [4, 2000]: 2000000 steps; letter frequencies -3: 0.1252, -2: 0.1248, -1: 0.1252, 0: 0.1252, 1: 0.1253, 2: 0.1244, 3: 0.1248, 4: 0.1251
+   v2(z) = 1 bursts: 373585; share of length r vs (3/4)(1/4)^(r-1): 1: 0.7491/0.7500, 2: 0.1880/0.1875, 3: 0.0473/0.0469, 4: 0.0117/0.0117, 5: 0.0028/0.0029, 6: 0.0008/0.0007, 7: 0.0002/0.0002; longest 9
+   B3,2 from the champion runs 78 steps with letters identical to the twin, then dies: twin letter at the death step is 1

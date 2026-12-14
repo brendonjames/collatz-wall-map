@@ -1,0 +1,87 @@
+== (Kb, U) = (27, 17), D = 5077565, leak 0.05563748774; 200 random words (uniform over all words), tape measured over 1000000 bits
+   lLlllLLSLH: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50019 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   LLSlLLSlLS: l=7 gcd(C,D)=1 Dr=5077565 measured rho=0.50008 tax 13.502 bits/lap yield 0.5184
+   lSSlLlLLLS: l=7 gcd(C,D)=1 Dr=5077565 measured rho=0.49990 tax 13.497 bits/lap yield 0.5186
+   llLlSLlSSl: l=7 gcd(C,D)=1 Dr=5077565 measured rho=0.50010 tax 13.503 bits/lap yield 0.5184
+   LllHlSlLll: l=8 gcd(C,D)=1 Dr=5077565 measured rho=0.49992 tax 13.498 bits/lap yield 0.5927
+   SllLlSlSLL: l=7 gcd(C,D)=1 Dr=5077565 measured rho=0.50008 tax 13.502 bits/lap yield 0.5184
+   SSlllSLLlL: l=7 gcd(C,D)=1 Dr=5077565 measured rho=0.50005 tax 13.501 bits/lap yield 0.5185
+   lHLlSlLllL: l=8 gcd(C,D)=355 Dr=14303 measured rho=0.50651 exact rho 3622/7151 (period 7151) tax 13.676 bits/lap yield 0.5850
+   lLSlllSlSL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.50019 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5183
+   LHllllLLlS: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.49978 exact rho 125096/250285 (period 250285) tax 13.494 bits/lap yield 0.5929
+   SSlllSllll: l=7 gcd(C,D)=355 Dr=14303 measured rho=0.49349 exact rho 3529/7151 (period 7151) tax 13.324 bits/lap yield 0.5254
+   lSlSSlLLLL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49983 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   lllSllSSll: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.50022 exact rho 125189/250285 (period 250285) tax 13.506 bits/lap yield 0.5183
+   LLSlLlSSlL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.50019 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5183
+   lSllLlHLlL: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50017 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   SLLLLLLLHl: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.49979 exact rho 125096/250285 (period 250285) tax 13.494 bits/lap yield 0.5928
+   SLLLlSLSll: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49980 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   SLSllLLLSL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49981 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   LSSLLlLLSL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49983 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   LLSLlllLLH: l=8 gcd(C,D)=71 Dr=71515 measured rho=0.50325 exact rho 14395/28604 (period 28604) tax 13.588 bits/lap yield 0.5888
+   llSSlSLlLl: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49984 exact rho 125096/250285 (period 250285) tax 13.496 bits/lap yield 0.5187
+   LSlLLlSlSL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49981 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   HlLllSLlLl: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.49979 exact rho 125096/250285 (period 250285) tax 13.494 bits/lap yield 0.5928
+   lLLLLSHlLl: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.49980 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5928
+   SlHllLLlll: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50020 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   LLlSlSSlLL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49980 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   LHLlLSllLL: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50017 exact rho 125189/250285 (period 250285) tax 13.504 bits/lap yield 0.5924
+   HLlLLllSlL: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50018 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   SLLLLlllSS: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49981 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   lHlLLlLSll: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50021 exact rho 125189/250285 (period 250285) tax 13.506 bits/lap yield 0.5923
+   lllHSLlLLL: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50018 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   LSllHLllLL: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50018 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   lLSllSlLSl: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49985 exact rho 125096/250285 (period 250285) tax 13.496 bits/lap yield 0.5187
+   LSLLLLlLHL: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50018 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   llLLLLSSSl: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49983 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   LlLHlLSlll: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.49978 exact rho 125096/250285 (period 250285) tax 13.494 bits/lap yield 0.5929
+   HlLlLllSLl: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50018 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   lLlLLllLHS: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50019 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   SSLlLLlSlL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.50018 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5183
+   LLllHlllLS: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.50019 exact rho 125189/250285 (period 250285) tax 13.505 bits/lap yield 0.5924
+   lSLLSlLlSL: l=7 gcd(C,D)=355 Dr=14303 measured rho=0.49349 exact rho 3529/7151 (period 7151) tax 13.324 bits/lap yield 0.5254
+   lSLLLHllll: l=8 gcd(C,D)=5 Dr=1015513 measured rho=0.49982 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5928
+   llLLlSSlSL: l=7 gcd(C,D)=5 Dr=1015513 measured rho=0.49981 exact rho 125096/250285 (period 250285) tax 13.495 bits/lap yield 0.5187
+   rho over 200 words: min 0.49349 mean 0.49997 max 0.50651; yield min 0.5183 mean 0.5619 max 0.5929 long steps per weight bit (3.7 s)
+   ceiling with rho = 1/2: l_max / (Kb/2) = 8/13.5 = 0.5926
+
+== (Kb, U) = (46, 29), D = 1738366812781, leak 0.03608747909; 200 random words (uniform over all words), tape measured over 1000000 bits
+   lHLlLLLSllSLSlLll: l=13 gcd(C,D)=1 Dr=1738366812781 measured rho=0.50002 tax 23.001 bits/lap yield 0.5652
+   LlHLLllLlLHSlLLLL: l=14 gcd(C,D)=1 Dr=1738366812781 measured rho=0.50058 tax 23.027 bits/lap yield 0.6080
+   LHlSllllllSlSlLlL: l=13 gcd(C,D)=1 Dr=1738366812781 measured rho=0.50063 tax 23.029 bits/lap yield 0.5645
+   LlLLSLllHLLlSLSll: l=13 gcd(C,D)=1 Dr=1738366812781 measured rho=0.50009 tax 23.004 bits/lap yield 0.5651
+   LLLLSLllSHlllLLSl: l=13 gcd(C,D)=1 Dr=1738366812781 measured rho=0.49974 tax 22.988 bits/lap yield 0.5655
+   lLLllSLSlLLSlSLLS: l=12 gcd(C,D)=1 Dr=1738366812781 measured rho=0.49974 tax 22.988 bits/lap yield 0.5220
+   lLlLlLLlLLHlSSLLS: l=13 gcd(C,D)=1 Dr=1738366812781 measured rho=0.50029 tax 23.013 bits/lap yield 0.5649
+   llLHLLlLLlLLLSllH: l=14 gcd(C,D)=1 Dr=1738366812781 measured rho=0.49941 tax 22.973 bits/lap yield 0.6094
+   rho over 200 words: min 0.49867 mean 0.50002 max 0.50103; yield min 0.5209 mean 0.5680 max 0.6100 long steps per weight bit (2.0 s)
+   ceiling with rho = 1/2: l_max / (Kb/2) = 14/23.0 = 0.6087
+
+== (Kb, U) = (65, 41), D = 420491770248316829, leak 0.01653747043; 200 random words (uniform over all words), tape measured over 1000000 bits
+   LllLllLSLllLlLSSlLlSSSSL: l=17 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.50013 tax 32.508 bits/lap yield 0.5229
+   lllSlLlllLLHLlLlSSlSSLLl: l=18 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.50034 tax 32.522 bits/lap yield 0.5535
+   lLLlSllllLLLSLHlllLLHLlS: l=19 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.49989 tax 32.493 bits/lap yield 0.5847
+   LlLllLlHSllLLllLlHHlLlLL: l=20 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.49908 tax 32.440 bits/lap yield 0.6165
+   lHLLllLlLLLlLllLSLSlSHLL: l=19 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.49961 tax 32.475 bits/lap yield 0.5851
+   lLllSLLHlLLSLlLSlLllllHl: l=19 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.49994 tax 32.496 bits/lap yield 0.5847
+   LLlSLHLlSLllLSLLSlllSllL: l=18 gcd(C,D)=1 Dr=420491770248316829 measured rho=0.49948 tax 32.466 bits/lap yield 0.5544
+   LlLSLLllHlLLlHLLLlSLSLLL: l=19 gcd(C,D)=29 Dr=14499716215459201 measured rho=0.49940 tax 32.461 bits/lap yield 0.5853
+   LSSLLlLLHlSLLlllLllllllH: l=19 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.49965 tax 32.477 bits/lap yield 0.5850
+   lSllSSlLSllllllllLLHLLSl: l=18 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50063 tax 32.541 bits/lap yield 0.5532
+   LSlLlSlLLLLSllLLLLLSHlLS: l=18 gcd(C,D)=29 Dr=14499716215459201 measured rho=0.49952 tax 32.469 bits/lap yield 0.5544
+   LLLHlSSLLLllLSSLLLSLllLl: l=18 gcd(C,D)=29 Dr=14499716215459201 measured rho=0.49965 tax 32.477 bits/lap yield 0.5542
+   LlLSLllHLLSSlLLLLLlLLLLH: l=19 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50009 tax 32.506 bits/lap yield 0.5845
+   LLSSLLSlHllLlHLllLlLlLll: l=19 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50025 tax 32.516 bits/lap yield 0.5843
+   LLllSlLSllSLSSSLLSLlLlLL: l=17 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50094 tax 32.561 bits/lap yield 0.5221
+   LHlSLSlLlLlLllLLLlSlLLSS: l=18 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.49978 tax 32.485 bits/lap yield 0.5541
+   LLLLLLLSSlHlLLllllLLlSHL: l=19 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50028 tax 32.518 bits/lap yield 0.5843
+   LHLlLLLLLSLLlLllllHLHLlL: l=20 gcd(C,D)=29 Dr=14499716215459201 measured rho=0.49994 tax 32.496 bits/lap yield 0.6155
+   llLlHllLLSLSLLLlLSSLLLSl: l=18 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50032 tax 32.521 bits/lap yield 0.5535
+   lLlLLlHLlLSSlllLllSLLlHL: l=19 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.49975 tax 32.483 bits/lap yield 0.5849
+   SSllLlHlllLllLLlSSSLLLLl: l=18 gcd(C,D)=29 Dr=14499716215459201 measured rho=0.50034 tax 32.522 bits/lap yield 0.5535
+   llLlllLLLlHlLHSLSlLSlLLL: l=19 gcd(C,D)=29 Dr=14499716215459201 measured rho=0.50017 tax 32.511 bits/lap yield 0.5844
+   SLlllHSlLllLLSllLLLLSSlL: l=18 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50011 tax 32.507 bits/lap yield 0.5537
+   LlllSLLLLlSLllHLLHLLlSll: l=19 gcd(C,D)=19 Dr=22131145802542991 measured rho=0.50043 tax 32.528 bits/lap yield 0.5841
+   rho over 200 words: min 0.49894 mean 0.50000 max 0.50139; yield min 0.5216 mean 0.5700 max 0.6165 long steps per weight bit (2.1 s)
+   ceiling with rho = 1/2: l_max / (Kb/2) = 20/32.5 = 0.6154
+

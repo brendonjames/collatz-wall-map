@@ -1,0 +1,5 @@
+cell k0 = 9850069454682037
+closed life of the cell (last step with survivors): 138
+longest point branch: born at t = 134 from xi_t = k = 3887478554772194466068343008137235191713 (odd); closed life 139
+m = (3k-1)/2 = 5831217832158291699102514512205852787569 ; ceiling-chart digits of m agree with g* for 3 digits
+check: life = t + 1 + (agreement) + slack ->  139 = 134 + 1 + 3 + 1

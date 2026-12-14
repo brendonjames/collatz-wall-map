@@ -1,0 +1,28 @@
+# E1.1 the boundary tail g*: greedy base-3/2 expansion of 3/2 (r_s = tail sum at s, exact)
+g* first 120 digits: 101000001001001010000000001000000100001000000100100101000000000001000100100000001001000001000010000001000100010000010010
+denominator of r_s is exactly 2^(s+1) for every s <= 4096: True
+r_s never equals 1 (so every digit is forced): True
+all tails r_s in [0, 3/2]: True ; min over s >= 1 of 3/2 - r_s = 0.000179822 ; min r_s = 0.00114694
+density of 1s in g*: 804 / 4096 = 0.19629
+
+# E1.2 the boundary set: words w with w g* in Z-bar (every tail <= 3/2), counted by length
+number of boundary strings w g* with |w| = n, n = 0..40: 1 1 1 2 3 4 6 9 13 20 30 44 67 101 150 226 340 509 764 1147 1719 2579 3870 5802 8703 13057 19582 29373 44063 66091 99136 148709 223060 334588 501890 752831 1129242 1693873 2540805 3811201 5716813
+ratio counts[n]/counts[n-1] at n = 40: 1.500003; counts[n]/(3/2)^n at n = 40: 0.517016
+every w is forced to end in 0 (the only legal digit before a head tail of 3/2): a final 1 would give tail 1 + 1 = 2 > 3/2
+
+# E1.3 m* = T^{-1}(g*) in Z_2, 4096 bits
+m* mod 2^4096 re-encodes to g* exactly: True
+m* is odd (bit 0 = 1), as the half-integer bridge needs
+popcount of m* mod 2^4096: 2054 (fraction 0.5015)
+   popcount mod 2^64: 30
+   popcount mod 2^256: 123
+   popcount mod 2^1024: 523
+   popcount mod 2^2048: 1034
+   popcount mod 2^4096: 2054
+top bit 0; the run of equal bits at the top covers bits 4093..4095 (length 3)
+=> if m* were an integer it would have |m*| >= 2^4092: a nonnegative integer below 2^K has bits K.. all 0, a negative one above -2^K has bits K.. all 1
+longest constant run of bits anywhere in m* mod 2^4096: 12 copies of 1 starting at bit 258
+m* mod 2^256 = 0xcfeb906c8d2ca6ded85c80c84b171a4aa81a09759faea17a86e4cad317a8da09
+
+# E1.4 the bridge, checked: for x = m* mod 2^N (a stand-in integer agreeing with m* on N bits), the real point xi = x + 1/2
+frac((3/2)^s (x + 1/2)) = r_s / 3 in (0, 1/2) for s = 1..1499 (the stand-in shares the first 1500 digits): True

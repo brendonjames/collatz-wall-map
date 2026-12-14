@@ -1,0 +1,9 @@
+27255143437 T* 86 T_cell 93 closed 93 gap 7 lookahead 96
+704731028141 T* 95 T_cell 99 closed 99 gap 4 lookahead 192
+8255931584461 T* 97 T_cell 106 closed 106 gap 9 lookahead 192
+62715017180782 T* 102 T_cell 109 closed 109 gap 7 lookahead 192
+119619616250377 T* 116 T_cell 120 closed 120 gap 4 lookahead 192
+9850069454682037 T* 126 T_cell 137 closed 137 gap 11 lookahead 192
+14775104182023056 T* 125 T_cell 136 closed 136 gap 11 lookahead 192
+56950096741513141 T* 131 T_cell 136 closed 136 gap 5 lookahead 192
+13272845 T* 55 T_cell 59 closed 59 gap 4 lookahead 96

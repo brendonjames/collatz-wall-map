@@ -1,0 +1,44 @@
+== C1 B_5 37-cycle
+   HlLL: (Kb, U) = (7, 3), D = 3, C = 222, x = 74
+   lLLH: (Kb, U) = (7, 3), D = 3, C = 111, x = 37
+   LLHl: (Kb, U) = (7, 3), D = 3, C = 141, x = 47
+   LHlL: (Kb, U) = (7, 3), D = 3, C = 177, x = 59
+   R =   1 laps: least seed x mod 2^7 = 74, weight 3; real map letters = W^R: True
+   R =   5 laps: least seed x mod 2^35 = 74, weight 3; real map letters = W^R: True
+   R =  18 laps: least seed x mod 2^126 = 74, weight 3; real map letters = W^R: True
+   R =  50 laps: least seed x mod 2^350 = 74, weight 3; real map letters = W^R: True
+   R = 200 laps: least seed x mod 2^1400 = 74, weight 3; real map letters = W^R: True
+   358 weight-4 record: 77 letters, 59 long, (Kb, U) = (136, 59); slack 3^... U log2 5 - Kb = 0.9938 bits (>= 0: stays in the pure cone)
+   pure-cone lap slack of HlLL: 3 log2 5 - 7 = -0.0342 bits; tax 0 bits/lap -> yield = infinite
+
+== C2 B_{3,2} {7, 9}
+   lS: (Kb, U) = (5, 3), x = 7, lap slack U log2 3 - Kb = -0.2451
+   Sl: (Kb, U) = (5, 3), x = 9, lap slack U log2 3 - Kb = -0.2451
+   S: (Kb, U) = (2, 1), x = 1, lap slack U log2 3 - Kb = -0.4150
+   R = 1: least seed 7 weight 3; letters = (lS)^R: True
+   R = 10: least seed 7 weight 3; letters = (lS)^R: True
+   R = 100: least seed 7 weight 3; letters = (lS)^R: True
+   the cone budget: R laps need 0.2451*R bits of banked slack; each banked bit costs 1/0.1699 = 5.88 long letters
+
+== C3 5x+1 cycles 13, 17 (map: odd x -> (5x+1)/2, even x -> x/2; a word of o odd steps and n halvings: x = C/(2^n - 5^o))
+   13: pattern oooeeee (n = 7, o = 3), D = 2^7 - 5^3 = 3, C/D = 13 (integer: zero tax), lap slack -0.0342
+   17: pattern ooeeoee (n = 7, o = 3), D = 2^7 - 5^3 = 3, C/D = 17 (integer: zero tax), lap slack -0.0342
+
+== C4 3x+1 rational ghosts
+   (n, o) = (5, 3): 10 cycle points; 76/5 among them: True
+     orbit 76/5, 38/5, 19/5, 31/5, 49/5 (closes after 5 steps)
+     tape one-density of the ghost: 1/2 (period 4) -> tax 5/2 bits per lap
+   (n, o) = (8, 5): 56 cycle points; 251/13 among them: True
+     orbit 251/13, 383/13, 581/13, 878/13, 439/13, 665/13, 1004/13, 502/13 (closes after 8 steps)
+     tape one-density of the ghost: 1/2 (period 12) -> tax 4 bits per lap
+     B_{3,2} (8, 5) points that are also 3x+1 cycle points: 3 of 12 (319/13, 367/13, 421/13): exactly the words in H, S, L only,
+     because S = two halving-map steps and L = three, while l = (9y+9)/8 is B_{3,2}'s own letter and is not a 3x+1 composite.
+     The 251/13 orbit itself is a different (8, 5) cycle (pattern with the 5 odd steps placed differently); same denominator 13, same density 1/2.
+
+== C5 negative ghosts
+   L: x = -5 (2^3 - 3^2 = -1 < 0: an EXPANDING lap), low 240 tape bits weight 239 -> about 2.99 bits per 3-bit lap
+   l: x = -9 (2^3 - 3^2 = -1 < 0: an EXPANDING lap), low 240 tape bits weight 239 -> about 2.99 bits per 3-bit lap
+
+== C6 tax lemma, brute force
+   6816 (word, R) pairs: real-map letters = W^R for all; weight >= floor((R*Kb - pre)/period) violated 0 times
+

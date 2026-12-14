@@ -1,0 +1,15 @@
+# m = 63, K = 40 (UNSAT), B32, one core; wall includes building the tables (L = 8 stack: about 3 s)
+B32 L 4 LF 4 m 63 K 40 UNSAT nodes 332014615 wall 7.443
+B32 L 5 LF 5 m 63 K 40 UNSAT nodes 233350360 wall 5.888
+B32 L 6 LF 6 m 63 K 40 UNSAT nodes 165107936 wall 10.449
+B32 L 7 LF 7 m 63 K 40 UNSAT nodes 117588012 wall 20.598
+B32 L 8 LF 8 m 63 K 40 UNSAT nodes 84138527 wall 23.953
+# final-collapse depth LF with L = 5 pruning
+B32 L 5 LF 5 m 63 K 40 UNSAT nodes 233350360 wall 5.355
+B32 L 5 LF 8 m 63 K 40 UNSAT nodes 233350332 wall 5.377
+B32 L 5 LF 9 m 63 K 40 UNSAT nodes 233350266 wall 5.893
+B32 L 5 LF 10 m 63 K 40 UNSAT nodes 233350075 wall 10.201
+# second tier: L = 5 everywhere plus an 8-step table when K - w < CUT (LF = 8)
+cut 3: nodes 208613153 wall 10.380 | cut 5: 131651797 14.137 | cut 7: 88761717 17.714 | cut 99: 84139459 18.319 | L2 = 7: 117588586 20.684
+# B5, m = 80, K = 21 (UNSAT), one core
+B5 L 6: nodes 26590951 wall 0.602 | L 8: 16313315 0.452 | L 10: 10077016 1.730

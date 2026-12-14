@@ -1,0 +1,21 @@
+Block-size regression: windowtube375 (fixed) vs shardedtube375ref (= 317 engine + exact 256-bit fixed-point width). Each line of a STEPS file is 't N(t) W(t)' with W the exact sum over pieces of floor(2^128 * stretched width) (order-independent integer).
+reference 454: 112a8f25f0c53999ad0a075c105b6df3 lines 30001 last: 30000 3398 0000000000000000000000000000018386da0846cde7c462acc81d5060fa76c6
+  B=1  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 34.69s | REBASE R=0 events 6774118, of which with fraction past limb 0 (the 346 bug trigger) 567622, buggy=0
+  B=2  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 20.01s | REBASE R=0 events 423337, of which with fraction past limb 0 (the 346 bug trigger) 35331, buggy=0
+  B=3  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 15.43s | REBASE R=0 events 35203, of which with fraction past limb 0 (the 346 bug trigger) 2943, buggy=0
+  B=5  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 10.23s | REBASE R=0 events 323, of which with fraction past limb 0 (the 346 bug trigger) 29, buggy=0
+  B=7  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 10.27s | REBASE R=0 events 3, of which with fraction past limb 0 (the 346 bug trigger) 1, buggy=0
+  B=16  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 11.36s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+  B=37  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 10.35s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+  B=128  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 8.37s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+  B=223  112a8f25f0c53999ad0a075c105b6df3 lines 30001  IDENTICAL | ALIVE 30000 n 3398 peak 4478 wall 8.65s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+reference 4171: e9f2d46cdda479a37d8e2a067635f3b2 lines 226798 last: 226797 0 000000000000000000000000000000000dc02e5cf56e19aa8ea32c7a37282bc0
+  B=1  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 574.28s | REBASE R=0 events 39742938, of which with fraction past limb 0 (the 346 bug trigger) 3330376, buggy=0
+  B=2  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 300.47s | REBASE R=0 events 2483462, of which with fraction past limb 0 (the 346 bug trigger) 207972, buggy=0
+  B=3  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 180.94s | REBASE R=0 events 206725, of which with fraction past limb 0 (the 346 bug trigger) 17381, buggy=0
+  B=5  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 126.31s | REBASE R=0 events 2031, of which with fraction past limb 0 (the 346 bug trigger) 166, buggy=0
+  B=7  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 151.20s | REBASE R=0 events 23, of which with fraction past limb 0 (the 346 bug trigger) 2, buggy=0
+  B=16  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 98.84s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+  B=37  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 67.30s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+  B=128  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 46.19s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0
+  B=223  e9f2d46cdda479a37d8e2a067635f3b2 lines 226798  IDENTICAL | EXTINCT 226797 peak 4986 wall 42.28s | REBASE R=0 events 0, of which with fraction past limb 0 (the 346 bug trigger) 0, buggy=0

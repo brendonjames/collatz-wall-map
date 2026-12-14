@@ -1,0 +1,14 @@
+L = 16 (v = 6): sink alone, smallest S3 on small-power rays c >= 9: [(6, 386), (8, 9), (8, 10)]  -> W(L) <= 6
+L = 32 (v = 7): sink alone, smallest S3 on small-power rays c >= 9: [(8, 9), (8, 10), (8, 13)]  -> W(L) <= 8
+L = 36 (v = 4): sink alone, smallest S3 on small-power rays c >= 9: [(8, 9), (8, 10), (8, 13)]  -> W(L) <= 8
+L = 64 (v = 8): sink alone, smallest S3 on small-power rays c >= 9: [(8, 9), (8, 10), (8, 13)]  -> W(L) <= 8
+L = 72 (v = 5): sink alone, smallest S3 on small-power rays c >= 9: [(8, 9), (8, 10), (8, 13)]  -> W(L) <= 8
+L = 128 (v = 9): sink alone, smallest S3 on small-power rays c >= 9: [(8, 9), (8, 10), (8, 13)]  -> W(L) <= 8
+L = 256 (v = 10): sink alone, smallest S3 on small-power rays c >= 10: [(8, 10), (8, 13), (10, 11)]  -> W(L) <= 8
+3^13 filter: small-power rays c in [9, 400) with 2^c mod 3^13 in C3: [186, 332]
+product 3^13 (3^72 - 1), v = 5: ray floors wt(2^n) >= (c, wt(K_c), floor): c=0: 1 -> 64 evicted by sink; c=2: 2 -> 38 evicted by sink; c=8: 4 -> 148; c=186: 6 -> 78; c=332: 5 -> 82
+product 3^13 (3^128 - 1), v = 9: ray floors wt(2^n) >= (c, wt(K_c), floor): c=0: 1 -> 128 evicted by sink; c=2: 2 -> 126 evicted by sink; c=8: 4 -> 132 evicted by sink; c=186: 6 -> 118; c=332: 5 -> 128
+product 3^13 (3^256 - 1), v = 10: ray floors wt(2^n) >= (c, wt(K_c), floor): c=0: 1 -> 256 evicted by sink; c=2: 2 -> 254 evicted by sink; c=8: 4 -> 260 evicted by sink; c=186: 6 -> 118; c=332: 5 -> 196
+L = 64: 200000 random n: S3 mean 64.00 (L = 64), min 34, 0.1% quantile 44
+L = 72: 200000 random n: S3 mean 72.01 (L = 72), min 42, 0.1% quantile 50
+L = 128: 200000 random n: S3 mean 128.01 (L = 128), min 88, 0.1% quantile 100

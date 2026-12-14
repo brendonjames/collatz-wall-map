@@ -1,0 +1,90 @@
+general seeds 2..5000: {'degenerate B = 0 (x0 = 2^a)': 12, 'q>1 free (threshold < 1)': 60, 'q<1 (full factorization)': 4898, 'q>1 by squares': 29}
+   x0 = 3: U = 2, K = 5, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 6: U = 2, K = 6, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 12: U = 2, K = 7, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 21: U = 1, K = 6, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 24: U = 2, K = 8, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 27: U = 41, K = 70, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 39: U = 11, K = 23, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 42: U = 1, K = 7, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 48: U = 2, K = 9, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 54: U = 41, K = 71, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 75: U = 3, K = 11, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 78: U = 11, K = 24, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 81: U = 6, K = 16, threshold 6 rad(x0)(1 - rho) = 0.5939: q>1 free (threshold < 1)
+   x0 = 84: U = 1, K = 8, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 96: U = 2, K = 10, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 108: U = 41, K = 72, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 150: U = 3, K = 12, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 156: U = 11, K = 25, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 162: U = 6, K = 17, threshold 6 rad(x0)(1 - rho) = 0.5939: q>1 free (threshold < 1)
+   x0 = 168: U = 1, K = 9, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 192: U = 2, K = 11, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 216: U = 41, K = 73, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 243: U = 34, K = 62, threshold 6 rad(x0)(1 - rho) = 0.7275: q>1 free (threshold < 1)
+   x0 = 300: U = 3, K = 13, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 312: U = 11, K = 26, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 324: U = 6, K = 18, threshold 6 rad(x0)(1 - rho) = 0.5939: q>1 free (threshold < 1)
+   x0 = 336: U = 1, K = 10, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 384: U = 2, K = 12, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 403: U = 4, K = 15, threshold 6 rad(x0)(1 - rho) = 9.2239: q>1 by squares
+   x0 = 423: U = 9, K = 23, threshold 6 rad(x0)(1 - rho) = 2.1078: q>1 by squares
+   x0 = 432: U = 41, K = 74, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 475: U = 7, K = 20, threshold 6 rad(x0)(1 - rho) = 5.3006: q>1 by squares
+   x0 = 486: U = 34, K = 63, threshold 6 rad(x0)(1 - rho) = 0.7275: q>1 free (threshold < 1)
+   x0 = 600: U = 3, K = 14, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 605: U = 3, K = 14, threshold 6 rad(x0)(1 - rho) = 0.9869: q>1 free (threshold < 1)
+   x0 = 624: U = 11, K = 27, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 648: U = 6, K = 19, threshold 6 rad(x0)(1 - rho) = 0.5939: q>1 free (threshold < 1)
+   x0 = 672: U = 1, K = 11, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 729: U = 9, K = 24, threshold 6 rad(x0)(1 - rho) = 0.8684: q>1 free (threshold < 1)
+   x0 = 768: U = 2, K = 13, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 806: U = 4, K = 16, threshold 6 rad(x0)(1 - rho) = 9.2239: q>1 by squares
+   x0 = 846: U = 9, K = 24, threshold 6 rad(x0)(1 - rho) = 2.1078: q>1 by squares
+   x0 = 864: U = 41, K = 75, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 891: U = 14, K = 32, threshold 6 rad(x0)(1 - rho) = 0.5124: q>1 free (threshold < 1)
+   x0 = 909: U = 2, K = 13, threshold 6 rad(x0)(1 - rho) = 0.8137: q>1 free (threshold < 1)
+   x0 = 950: U = 7, K = 21, threshold 6 rad(x0)(1 - rho) = 5.3006: q>1 by squares
+   x0 = 972: U = 34, K = 64, threshold 6 rad(x0)(1 - rho) = 0.7275: q>1 free (threshold < 1)
+   x0 = 1200: U = 3, K = 15, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 1210: U = 3, K = 15, threshold 6 rad(x0)(1 - rho) = 0.9869: q>1 free (threshold < 1)
+   x0 = 1248: U = 11, K = 28, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 1296: U = 6, K = 20, threshold 6 rad(x0)(1 - rho) = 0.5939: q>1 free (threshold < 1)
+   x0 = 1323: U = 16, K = 36, threshold 6 rad(x0)(1 - rho) = 7.1928: q>1 by squares
+   x0 = 1344: U = 1, K = 12, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 1365: U = 1, K = 12, threshold 6 rad(x0)(1 - rho) = 0.6665: q>1 free (threshold < 1)
+   x0 = 1425: U = 6, K = 20, threshold 6 rad(x0)(1 - rho) = 5.3006: q>1 by squares
+   x0 = 1458: U = 9, K = 25, threshold 6 rad(x0)(1 - rho) = 0.8684: q>1 free (threshold < 1)
+   x0 = 1536: U = 2, K = 14, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 1569: U = 9, K = 25, threshold 6 rad(x0)(1 - rho) = 249.8664: q>1 by squares
+   x0 = 1612: U = 4, K = 17, threshold 6 rad(x0)(1 - rho) = 9.2239: q>1 by squares
+   x0 = 1692: U = 9, K = 25, threshold 6 rad(x0)(1 - rho) = 2.1078: q>1 by squares
+   x0 = 1728: U = 41, K = 76, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 1782: U = 14, K = 33, threshold 6 rad(x0)(1 - rho) = 0.5124: q>1 free (threshold < 1)
+   x0 = 1818: U = 2, K = 14, threshold 6 rad(x0)(1 - rho) = 0.8137: q>1 free (threshold < 1)
+   x0 = 1900: U = 7, K = 22, threshold 6 rad(x0)(1 - rho) = 5.3006: q>1 by squares
+   x0 = 1944: U = 34, K = 65, threshold 6 rad(x0)(1 - rho) = 0.7275: q>1 free (threshold < 1)
+   x0 = 2400: U = 3, K = 16, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 2420: U = 3, K = 16, threshold 6 rad(x0)(1 - rho) = 0.9869: q>1 free (threshold < 1)
+   x0 = 2421: U = 3, K = 16, threshold 6 rad(x0)(1 - rho) = 4.1621: q>1 by squares
+   x0 = 2496: U = 11, K = 29, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares
+   x0 = 2592: U = 6, K = 21, threshold 6 rad(x0)(1 - rho) = 0.5939: q>1 free (threshold < 1)
+   x0 = 2646: U = 16, K = 37, threshold 6 rad(x0)(1 - rho) = 7.1928: q>1 by squares
+   x0 = 2688: U = 1, K = 13, threshold 6 rad(x0)(1 - rho) = 0.6562: q>1 free (threshold < 1)
+   x0 = 2730: U = 1, K = 13, threshold 6 rad(x0)(1 - rho) = 0.6665: q>1 free (threshold < 1)
+   x0 = 2850: U = 6, K = 21, threshold 6 rad(x0)(1 - rho) = 5.3006: q>1 by squares
+   x0 = 2916: U = 9, K = 26, threshold 6 rad(x0)(1 - rho) = 0.8684: q>1 free (threshold < 1)
+   x0 = 3072: U = 2, K = 15, threshold 6 rad(x0)(1 - rho) = 0.9375: q>1 free (threshold < 1)
+   x0 = 3138: U = 9, K = 26, threshold 6 rad(x0)(1 - rho) = 249.8664: q>1 by squares
+   x0 = 3224: U = 4, K = 18, threshold 6 rad(x0)(1 - rho) = 9.2239: q>1 by squares
+   x0 = 3384: U = 9, K = 26, threshold 6 rad(x0)(1 - rho) = 2.1078: q>1 by squares
+   x0 = 3456: U = 41, K = 77, threshold 6 rad(x0)(1 - rho) = 0.9952: q>1 free (threshold < 1)
+   x0 = 3564: U = 14, K = 34, threshold 6 rad(x0)(1 - rho) = 0.5124: q>1 free (threshold < 1)
+   x0 = 3636: U = 2, K = 15, threshold 6 rad(x0)(1 - rho) = 0.8137: q>1 free (threshold < 1)
+   x0 = 3800: U = 7, K = 23, threshold 6 rad(x0)(1 - rho) = 5.3006: q>1 by squares
+   x0 = 3888: U = 34, K = 66, threshold 6 rad(x0)(1 - rho) = 0.7275: q>1 free (threshold < 1)
+   x0 = 4707: U = 8, K = 25, threshold 6 rad(x0)(1 - rho) = 249.8664: q>1 by squares
+   x0 = 4800: U = 3, K = 17, threshold 6 rad(x0)(1 - rho) = 0.3369: q>1 free (threshold < 1)
+   x0 = 4840: U = 3, K = 17, threshold 6 rad(x0)(1 - rho) = 0.9869: q>1 free (threshold < 1)
+   x0 = 4842: U = 3, K = 17, threshold 6 rad(x0)(1 - rho) = 4.1621: q>1 by squares
+   x0 = 4992: U = 11, K = 30, threshold 6 rad(x0)(1 - rho) = 13.7604: q>1 by squares

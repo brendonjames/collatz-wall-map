@@ -1,0 +1,7 @@
+w = 2: 1 + u = 2^n for n <= 200 only at n = [1, 2]
+w = 3: 9 solutions with n <= 200, largest n = 8: [(8, 12, 243)]
+w = 4: 51 solutions with n <= 60, largest n = 12
+pure distinct 3^e sums: 2^n with base-3 digits in {0,1} for n <= 5000: n = [0, 2, 8] (only 0, 2, 8; the archive certificates reach far beyond, not re-run here)
+C1 base 4: 4^m is itself one unit (w = 1) for every m; with the term 1 forced, 4^m - 1 = 3 (4^(m-1) + ... + 1) has the binary-ladder decomposition, no new information
+all-subset check on 53 exact-minimum witnesses (w <= 8): vanishing proper subsums found: 0
+negative control 1 + 2 + 5 = 8: m_S + h_K = 0.000000 vs h(X) = 1.609438: identity FAILS (as it must)

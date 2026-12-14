@@ -1,0 +1,15 @@
+n= 1  brute S_open=     2  S_closed=     2  per-word disagreements with automaton: 0
+n= 2  brute S_open=     3  S_closed=     4  per-word disagreements with automaton: 0
+n= 3  brute S_open=     5  S_closed=     7  per-word disagreements with automaton: 0
+n= 4  brute S_open=     8  S_closed=    12  per-word disagreements with automaton: 0
+n= 5  brute S_open=    12  S_closed=    21  per-word disagreements with automaton: 0
+n= 6  brute S_open=    18  S_closed=    35  per-word disagreements with automaton: 0
+n= 7  brute S_open=    27  S_closed=    55  per-word disagreements with automaton: 0
+n= 8  brute S_open=    40  S_closed=    85  per-word disagreements with automaton: 0
+n= 9  brute S_open=    60  S_closed=   130  per-word disagreements with automaton: 0
+n=10  brute S_open=    90  S_closed=   197  per-word disagreements with automaton: 0
+n=11  brute S_open=   134  S_closed=   297  per-word disagreements with automaton: 0
+n=12  brute S_open=   201  S_closed=   447  per-word disagreements with automaton: 0
+n=13  brute S_open=   302  S_closed=   671  per-word disagreements with automaton: 0
+n=14  brute S_open=   452  S_closed=  1007  per-word disagreements with automaton: 0
+H4 TOTAL per-word disagreements (n <= 14): 0

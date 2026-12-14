@@ -1,0 +1,34 @@
+== P0.1 v2(3^L - 1)
+   L = 2^t: t=1: 3 (t+2 = 3), t=2: 4 (t+2 = 4), t=3: 5 (t+2 = 5), t=4: 6 (t+2 = 6), t=5: 7 (t+2 = 7), t=6: 8 (t+2 = 8), t=7: 9 (t+2 = 9), t=8: 10 (t+2 = 10), t=9: 11 (t+2 = 11), t=10: 12 (t+2 = 12), t=11: 13 (t+2 = 13), t=12: 14 (t+2 = 14)
+   law v2(3^(2^t) - 1) = t + 2 for t = 1..12: True;  odd L: v2 = 1 for L = 1..99 odd: True
+   general L = 2^a * odd (a >= 1): v2 = a + 2, checked L <= 400: True
+   (proof: 3^(2^t) - 1 = (3 - 1)(3 + 1)(3^2 + 1)...(3^(2^(t-1)) + 1); 3^(2^j) + 1 = 2 mod 4 for j >= 1, so v2 = 1 + 2 + (t - 1))
+== P0.1b the anchors in the sink: for c < v the class n = c mod ord_odd(2), n >= v lands on the CRT residue X_c (0 mod 2^v, 2^c mod odd part)
+   L =   4 (v = 4): 2^0: evicted, S3(X_c) = 4;  2^2: evicted, S3(X_c) = 4;  2^8: stays, S3 = 4
+   L =   8 (v = 5): 2^0: evicted, S3(X_c) = 8;  2^2: evicted, S3(X_c) = 6;  2^8: stays, S3 = 4
+   L =  16 (v = 6): 2^0: evicted, S3(X_c) = 16;  2^2: evicted, S3(X_c) = 14;  2^8: stays, S3 = 4
+   L =  32 (v = 7): 2^0: evicted, S3(X_c) = 32;  2^2: evicted, S3(X_c) = 26;  2^8: stays, S3 = 4
+   L =  64 (v = 8): 2^0: evicted, S3(X_c) = 64;  2^2: evicted, S3(X_c) = 60;  2^8: stays, S3 = 4
+   L = 128 (v = 9): 2^0: evicted, S3(X_c) = 126;  2^2: evicted, S3(X_c) = 118;  2^8: evicted, S3(X_c) = 132
+   L = 256 (v = 10): 2^0: evicted, S3(X_c) = 254;  2^2: evicted, S3(X_c) = 252;  2^8: evicted, S3(X_c) = 256
+   L =  36 (v = 4): 2^0: evicted, S3(X_c) = 28;  2^2: evicted, S3(X_c) = 36;  2^8: stays, S3 = 4
+   L =  72 (v = 5): 2^0: evicted, S3(X_c) = 64;  2^2: evicted, S3(X_c) = 38;  2^8: stays, S3 = 4
+   L = 108 (v = 4): 2^0: evicted, S3(X_c) = 82;  2^2: evicted, S3(X_c) = 108;  2^8: stays, S3 = 4
+   L = 128 shadow of 256: X = 256 + (3^128 - 1)/2 exactly: True;  its trits (top..bottom): 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111211222
+== P0.2 surjectivity and min weight
+   L = 3: every residue hit by C3 (lengths <= 3L): True;  min weight == S3(X) for X in [1, M-1]: mismatches 0;  residue 0 with N > 0: min weight 6 (2L = 6)
+   L = 4: every residue hit by C3 (lengths <= 3L): True;  min weight == S3(X) for X in [1, M-1]: mismatches 0;  residue 0 with N > 0: min weight 8 (2L = 8)
+   L = 5: every residue hit by C3 (lengths <= 3L): True;  min weight == S3(X) for X in [1, M-1]: mismatches 0;  residue 0 with N > 0: min weight 10 (2L = 10)
+   L = 6: every residue hit by C3 (lengths <= 3L): True;  min weight == S3(X) for X in [1, M-1]: mismatches 0;  residue 0 with N > 0: min weight 12 (2L = 12)
+   L = 7: every residue hit by C3 (lengths <= 3L): True;  min weight == S3(X) for X in [1, M-1]: mismatches 0;  residue 0 with N > 0: min weight 14 (2L = 14)
+   L = 8: every residue hit by C3 (lengths <= 3L): True;  min weight == S3(X) for X in [1, M-1]: mismatches 0;  residue 0 with N > 0: min weight 16 (2L = 16)
+   L = 16: 1000 random X: N(X) in C3 with wt = S3(X) and N(X) = X mod 3^L - 1: failures 0
+   L = 32: 1000 random X: N(X) in C3 with wt = S3(X) and N(X) = X mod 3^L - 1: failures 0
+   L = 64: 1000 random X: N(X) in C3 with wt = S3(X) and N(X) = X mod 3^L - 1: failures 0
+   L = 128: 1000 random X: N(X) in C3 with wt = S3(X) and N(X) = X mod 3^L - 1: failures 0
+   carry-drop: 3000 random multisets of powers of 3: S3(rep) <= weight and same parity: failures 0
+   product 3^2 (3^3 - 1) = 234: image size 104 = 4 x 26 = 104: True;  min weight formula wt(K) + S3(Y) mismatches 0
+   product 3^3 (3^4 - 1) = 2160: image size 640 = 8 x 80 = 640: True;  min weight formula wt(K) + S3(Y) mismatches 0
+   product 3^2 (3^5 - 1) = 2178: image size 968 = 4 x 242 = 968: True;  min weight formula wt(K) + S3(Y) mismatches 0
+   product 3^4 (3^4 - 1) = 6480: image size 1280 = 16 x 80 = 1280: True;  min weight formula wt(K) + S3(Y) mismatches 0
+   product 3^3 (3^6 - 1) = 19656: image size 5824 = 8 x 728 = 5824: True;  min weight formula wt(K) + S3(Y) mismatches 0

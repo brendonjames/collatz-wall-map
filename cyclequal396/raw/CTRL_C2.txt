@@ -1,0 +1,15 @@
+ceiling 1/(2 - log2/log3) = 0.73042271
+t = 1: q = 0.676992
+t = 2: q = 0.891519
+t = 3: q = 0.729735
+t = 4: q = 0.701403
+t = 5: q = 0.872223
+t = 10: q = 0.732962
+t = 20: q = 0.731598
+t = 30: q = 0.731220
+t = 40: q = 0.731026
+t = 50: q = 0.746560
+t = 60: q = 0.730828
+t = 70: q = 0.730771
+t = 80: q = 0.745393
+max q over the printed prefixes: 0.891519 (< 1: the orbit never needs a high-quality triple)

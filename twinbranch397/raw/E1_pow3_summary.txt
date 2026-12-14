@@ -1,0 +1,46 @@
+x0 = 3^m, m = 1..300: verdicts {'q>1 free: 6(1 - rho) < 1, no factoring needed': 259, 'q<1 (full factorization)': 17, 'q>1 by a square part': 1, 'q<1 unless a prime >= 10^5 has its square in B': 23}
+   q > 1 share: 260/300
+   fully factored: 45 (m <= 80, 5 s budget each)
+   distinct landing triples (U + m, K): 36; largest merge class: [193, 199, 201, 203, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 217, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 267, 268, 269, 270, 272, 273, 274]
+   max q among fully factored: 1.049297 at m = 4 (U = 6, K = 16); max sigma: 6.0634 at m = 22
+   rows with a repeated odd prime found: [(15, [[5, 2]], 1.0522), (22, [[31, 2]], 0.8362), (127, [[11, 2]], 0.6162), (128, [[11, 2]], 0.6162), (131, [[11, 2]], 0.6162), (132, [[11, 2]], 0.6162), (133, [[11, 2]], 0.6162), (134, [[11, 2]], 0.6162), (135, [[11, 2]], 0.6162), (137, [[11, 2]], 0.6162)]
+   threshold 6(1 - rho) over m: min 0.0061, median 0.7272, max 1.1993; share below 1: 0.863
+distinct triples: 36; q > 1 among them: 26
+   last odd value before the final power of 2, over m = 1..300: {5: 296, 341: 4}
+   per distinct triple: first m, verdict, free lower bound K log2/log(6B), last odd value, 6(1 - rho):
+     m = 1 (U+m, K) = (3, 5): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.018975; last odd 5; threshold 0.9375
+     m = 2 (U+m, K) = (8, 13): q<1 (full factorization); q >= 0.980651; last odd 5; threshold 1.1946
+     m = 3 (U+m, K) = (44, 70): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000099; last odd 5; threshold 0.9952
+     m = 4 (U+m, K) = (10, 16): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.049297; last odd 5; threshold 0.5939
+     m = 5 (U+m, K) = (39, 62): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.007460; last odd 5; threshold 0.7275
+     m = 6 (U+m, K) = (15, 24): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.008552; last odd 5; threshold 0.8684
+     m = 7 (U+m, K) = (32, 51): q<1 (full factorization); q >= 0.998286; last odd 5; threshold 1.0626
+     m = 9 (U+m, K) = (20, 32): q<1 (full factorization); q >= 0.994559; last odd 5; threshold 1.1290
+     m = 10 (U+m, K) = (56, 89): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.001232; last odd 5; threshold 0.9269
+     m = 14 (U+m, K) = (61, 97): q<1 (full factorization); q >= 0.997488; last odd 5; threshold 1.1845
+     m = 15 (U+m, K) = (85, 135): q>1 by a square part; q >= 0.999456; last odd 5; threshold 1.0522
+     m = 17 (U+m, K) = (80, 127): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.002720; last odd 5; threshold 0.7875
+     m = 21 (U+m, K) = (109, 173): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000729; last odd 5; threshold 0.9163
+     m = 22 (U+m, K) = (174, 276): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000936; last odd 5; threshold 0.8362
+     m = 25 (U+m, K) = (162, 257): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000556; last odd 5; threshold 0.9057
+     m = 26 (U+m, K) = (138, 219): q<1 unless a prime >= 10^5 has its square in B; q >= 0.999730; last odd 5; threshold 1.0419
+     m = 32 (U+m, K) = (191, 303): q<1 (full factorization); q >= 0.999852; last odd 5; threshold 1.0315
+     m = 42 (U+m, K) = (210, 333): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.002062; last odd 5; threshold 0.6219
+     m = 47 (U+m, K) = (309, 490): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000174; last odd 5; threshold 0.9427
+     m = 62 (U+m, K) = (306, 485): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.015387; last odd 341; threshold 0.0061
+     m = 66 (U+m, K) = (333, 528): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000597; last odd 5; threshold 0.8037
+     m = 74 (U+m, K) = (386, 612): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000547; last odd 5; threshold 0.7929
+     m = 81 (U+m, K) = (528, 837): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.001019; last odd 5; threshold 0.5541
+     m = 86 (U+m, K) = (492, 780): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000481; last odd 5; threshold 0.7711
+     m = 96 (U+m, K) = (516, 818): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000823; last odd 5; threshold 0.6274
+     m = 110 (U+m, K) = (593, 940): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.001166; last odd 5; threshold 0.4683
+     m = 127 (U+m, K) = (569, 902): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000775; last odd 5; threshold 0.6162
+     m = 130 (U+m, K) = (721, 1143): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000096; last odd 5; threshold 0.9267
+     m = 138 (U+m, K) = (704, 1116): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000412; last odd 5; threshold 0.7272
+     m = 174 (U+m, K) = (728, 1154): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000676; last odd 5; threshold 0.5824
+     m = 193 (U+m, K) = (1075, 1704): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000365; last odd 5; threshold 0.6496
+     m = 196 (U+m, K) = (979, 1552): q<1 unless a prime >= 10^5 has its square in B; q >= 0.999831; last odd 5; threshold 1.1993
+     m = 216 (U+m, K) = (1085, 1720): q<1 unless a prime >= 10^5 has its square in B; q >= 0.999862; last odd 5; threshold 1.1792
+     m = 266 (U+m, K) = (1239, 1964): q>1 free: 6(1 - rho) < 1, no factoring needed; q >= 1.000086; last odd 5; threshold 0.8894
+     m = 279 (U+m, K) = (1521, 2411): q<1 unless a prime >= 10^5 has its square in B; q >= 0.999982; last odd 5; threshold 1.0311
+     m = 298 (U+m, K) = (1774, 2812): q<1 unless a prime >= 10^5 has its square in B; q >= 0.999977; last odd 5; threshold 1.0465

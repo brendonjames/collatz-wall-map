@@ -1,0 +1,19 @@
+C1 flat-phase fiber (mu = 0)
+  n = 4: T(mu=0, theta=0) = 256.0 = 4^n = 256 -> rate 1.000 per trit
+  n = 6: T(mu=0, theta=0) = 4096.0 = 4^n = 4096 -> rate 1.000 per trit
+  n = 8: T(mu=0, theta=0) = 65536.0 = 4^n = 65536 -> rate 1.000 per trit
+C2 base-4 commensurable
+  s = 4: |M_s^(4)| at alpha = 2^(2s-1) = 1.000000 (rate 1.000)
+  s = 6: |M_s^(4)| at alpha = 2^(2s-1) = 1.000000 (rate 1.000)
+  s = 8: |M_s^(4)| at alpha = 2^(2s-1) = 1.000000 (rate 1.000)
+  s = 10: |M_s^(4)| at alpha = 2^(2s-1) = 1.000000 (rate 1.000)
+  base 4, r = 2: x -> x^4 on odd residues mod 4^r has 1 values for 8 inputs (max fiber 8): no unique ridge root
+  base 4, r = 3: x -> x^4 on odd residues mod 4^r has 4 values for 32 inputs (max fiber 8): no unique ridge root
+  base 4, r = 4: x -> x^4 on odd residues mod 4^r has 16 values for 128 inputs (max fiber 8): no unique ridge root
+C4 depth lemma on data (j = 10, 300 random units beta mod 3^10)
+  violations of depth(a) <= ell(beta): 0
+C3 chain step on exact data, m = 16
+  ell=1: exact V_16 = 4994072.8  <=  chain bound T8cap * V_8 = 17780175.6: True  (ratio 0.2809)
+  ell<=6: exact V_16 = 4994072.8  <=  chain bound T8cap * V_8 = 17858694.1: True  (ratio 0.2796)
+  ell<=7: exact V_16 = 4994072.8  <=  chain bound T8cap * V_8 = 19913194.9: True  (ratio 0.2508)
+  ell>=8: exact V_16 = 4370829.9; share of all-beta max = 0.8752

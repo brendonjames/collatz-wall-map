@@ -1,0 +1,53 @@
+== 3/2 ceiling (q = 2), functions of 10 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 0.00e+00, Delta 0.00e+00, [Sigma,Delta] 0.00e+00
+  Sigma == M^T Sigma0 M (Sigma0: psi_A -> psi_{A shifted up 1}): max |diff| = 0.0e+00
+  Delta in the word basis, largest off-grade root-sum-square mass: 0.00e+00
+  XOR flip D_k in the word basis, block t=9, off-diagonal share of root-sum-square^2: k=0: 0.472, k=2: 0.454, k=5: 0.426
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 2.000/2.000 t=1 1.000/1.000 t=2 1.000/1.000 t=3 1.000/1.000 t=4 1.000/1.000 t=5 1.000/1.000 t=6 1.000/1.000 t=7 1.000/1.000 t=8 1.000/1.000 t=9 1.000/1.000
+  v2(D) law: 0:0.5000 inf:0.5000
+== 3x+1 (q = 2), functions of 10 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 0.00e+00, Delta 0.00e+00, [Sigma,Delta] 0.00e+00
+  Sigma == M^T Sigma0 M (Sigma0: psi_A -> psi_{A shifted up 1}): max |diff| = 0.0e+00
+  Delta in the word basis, largest off-grade root-sum-square mass: 0.00e+00
+  XOR flip D_k in the word basis, block t=9, off-diagonal share of root-sum-square^2: k=0: 0.458, k=2: 0.496, k=5: 0.496
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 2.000/2.000 t=1 2.000/2.000 t=2 2.000/2.000 t=3 2.000/2.000 t=4 2.000/2.000 t=5 2.000/2.000 t=6 2.000/2.000 t=7 2.000/2.000 t=8 2.000/2.000 t=9 2.000/2.000
+  v2(D) law: 0:0.5000 1:0.2500 2:0.1250 3:0.0625 4:0.0312 5:0.0156 6:0.0078 7:0.0039
+== 5x+1 (q = 2), functions of 10 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 0.00e+00, Delta 0.00e+00, [Sigma,Delta] 0.00e+00
+  Sigma == M^T Sigma0 M (Sigma0: psi_A -> psi_{A shifted up 1}): max |diff| = 0.0e+00
+  Delta in the word basis, largest off-grade root-sum-square mass: 0.00e+00
+  XOR flip D_k in the word basis, block t=9, off-diagonal share of root-sum-square^2: k=0: 0.498, k=2: 0.498, k=5: 0.488
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 2.000/2.000 t=1 3.000/3.000 t=2 2.000/2.000 t=3 2.000/2.000 t=4 2.000/2.000 t=5 2.000/2.000 t=6 2.000/2.000 t=7 2.000/2.000 t=8 2.000/2.000 t=9 2.000/2.000
+  v2(D) law: 0:0.5000 1:0.5000
+== 7x+1 (q = 2), functions of 10 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 0.00e+00, Delta 0.00e+00, [Sigma,Delta] 0.00e+00
+  Sigma == M^T Sigma0 M (Sigma0: psi_A -> psi_{A shifted up 1}): max |diff| = 0.0e+00
+  Delta in the word basis, largest off-grade root-sum-square mass: 0.00e+00
+  XOR flip D_k in the word basis, block t=9, off-diagonal share of root-sum-square^2: k=0: 0.488, k=2: 0.498, k=5: 0.499
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 2.000/2.000 t=1 2.000/2.000 t=2 2.000/2.000 t=3 2.000/2.000 t=4 2.000/2.000 t=5 2.000/2.000 t=6 2.000/2.000 t=7 2.000/2.000 t=8 2.000/2.000 t=9 2.000/2.000
+  v2(D) law: 0:0.5000 1:0.2500 2:0.1250 3:0.0625 4:0.0312 5:0.0156 6:0.0078 7:0.0039
+== 5/4 (B5) (q = 4), functions of 10 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 0.00e+00, Delta 0.00e+00, [Sigma,Delta] 0.00e+00
+  Sigma == M^T Sigma0 M (Sigma0: psi_A -> psi_{A shifted up 2}): max |diff| = 0.0e+00
+  Delta in the word basis, largest off-grade root-sum-square mass: 0.00e+00
+  XOR flip D_k in the word basis, block t=9, off-diagonal share of root-sum-square^2: k=0: 0.493, k=2: 0.467, k=5: 0.464
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 1.000/1.000 t=1 0.500/0.500 t=2 0.500/0.500 t=3 0.500/0.500 t=4 0.500/0.500 t=5 0.500/0.500 t=6 0.500/0.500 t=7 0.500/0.500 t=8 0.500/0.500 t=9 0.500/0.500
+  v2(D) law: 0:0.2500 inf:0.7500
+== 9/8 relay (q = 8), functions of 9 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 0.00e+00, Delta 0.00e+00, [Sigma,Delta] 0.00e+00
+  Sigma == M^T Sigma0 M (Sigma0: psi_A -> psi_{A shifted up 3}): max |diff| = 0.0e+00
+  Delta in the word basis, largest off-grade root-sum-square mass: 0.00e+00
+  XOR flip D_k in the word basis, block t=8, off-diagonal share of root-sum-square^2: k=0: 0.492, k=2: 0.458, k=5: 0.344
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 1.500/1.500 t=1 0.750/0.750 t=2 0.750/0.750 t=3 0.750/0.750 t=4 0.750/0.750 t=5 0.750/0.750 t=6 0.750/0.750 t=7 0.750/0.750 t=8 0.750/0.750
+  v2(D) law: 0:0.3750 inf:0.6250
+== C1 4/2 (q = 2), functions of 10 bits
+  commutator from products == direct formula: max |diff| = 0.0e+00
+  largest root-sum-square mass off the predicted grade: Sigma 2.26e+01, Delta 0.00e+00, [Sigma,Delta] 3.20e+01
+  ||[Sigma,Delta]||_F^2 per unit vector, measured/closed form: t=0 0.000/4.000 t=1 0.000/2.000 t=2 0.000/2.000 t=3 0.000/2.000 t=4 0.000/2.000 t=5 0.000/2.000 t=6 0.000/2.000 t=7 0.000/2.000 t=8 0.000/2.000 t=9 0.000/2.000
+  v2(D) law: 0:1.0000

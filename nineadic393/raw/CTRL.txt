@@ -1,0 +1,10 @@
+C1 base 4: 4^m is a {0,1} word for m <= 400: True; gcd(4, 2) = 2, so no odd denominator survives a step as a unit power: there is no p-adic clock to read
+C2 critical 3/2: 2000 odd triadic starts A/3^m (m <= 20): valuation burns 1 per step (failures 0); relay all m + 60 steps: 2000 of 2000
+   every odd integer z < 4000 relays 200 of 200 steps: True  -> the window integer always hands off to the next one: k == 0, P(k = 0) = 1
+C3 B32 ghost z = 2 (letter -1): start g + 3^-4, v_3(z_t - g) = [-4, -2, 0, 2, 4, 6]  (grows by 2 per step)
+C3 B32 ghost z = -2 (letter 1): start g + 3^-4, v_3(z_t - g) = [-4, -2, 0, 2, 4, 6]  (grows by 2 per step)
+C3 B5 ghost z = 1 (letter -1): start g + 5^-4, v_5(z_t - g) = [-4, -3, -2, -1, 0, 1]  (grows by 1 per step)
+C3 B5 ghost z = -1 (letter 1): start g + 5^-4, v_5(z_t - g) = [-4, -3, -2, -1, 0, 1]  (grows by 1 per step)
+PLANT 319 K=48 record (227 bits, relays 78 steps); real point from the depth-78 shadow, 377 certified steps:
+   z'_0 == record z_0: True;  first nonzero kick at t = 77 (expect 77), k = 1;  relay of z'_0: 78 steps
+   step-0 ancestor of z'_t (t, integer?, v_3): [(1, True, 0), (10, True, 0), (40, True, 0), (77, True, 0), (78, False, -156), (79, False, -158), (85, False, -170)]

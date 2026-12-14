@@ -1,0 +1,26 @@
+T*-champion d=1 k0=5: T_cell=6 T*=4 gaps=[3] ghost-cover=0.000 longest ghost run=(0, None)
+T_cell-champion d=1 k0=4: T_cell=12 T*=2 gaps=[1, 5] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=2 k0=53: T_cell=25 T*=11 gaps=[4, 5, 1, 5, 3] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=3 k0=149: T_cell=29 T*=27 gaps=[5, 3, 3, 7, 4] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=4 k0=8101: T_cell=39 T*=34 gaps=[3, 4, 5, 3, 7, 6, 1] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=5 k0=12152: T_cell=38 T*=33 gaps=[4, 5, 3, 7, 6, 1] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=6 k0=690773: T_cell=47 T*=41 gaps=[7, 8, 8, 3, 6, 3, 3] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=7 k0=9547742: T_cell=58 T*=56 gaps=[2, 7, 7, 3, 2, 14, 2, 3, 2, 3] ghost-cover=0.255 longest ghost run=(14, '(1001000)')
+T*-champion d=8 k0=13272845: T_cell=59 T*=55 gaps=[2, 2, 7, 4, 1, 6, 11, 2, 3, 7, 1] ghost-cover=0.000 longest ghost run=(0, None)
+T_cell-champion d=8 k0=60983717: T_cell=60 T*=55 gaps=[3, 6, 2, 4, 2, 3, 6, 2, 6, 2, 2, 5, 2] ghost-cover=0.190 longest ghost run=(11, '(10010000)')
+T*-champion d=9 k0=396683704: T_cell=75 T*=73 gaps=[2, 4, 3, 8, 1, 6, 4, 2, 2, 1, 10, 2, 2, 4, 4] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=10 k0=3097089134: T_cell=76 T*=72 gaps=[3, 3, 2, 2, 1, 5, 3, 2, 2, 3, 1, 11, 1, 5, 3, 3, 4, 1] ghost-cover=0.000 longest ghost run=(0, None)
+T_cell-champion d=10 k0=5328275054: T_cell=77 T*=71 gaps=[3, 6, 2, 4, 6, 4, 3, 2, 8, 5, 3, 1, 5, 4, 1] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=11 k0=27255143437: T_cell=93 T*=86 gaps=[2, 2, 1, 8, 2, 2, 1, 7, 3, 2, 2, 3, 7, 2, 4, 7, 9, 4, 1] ghost-cover=0.000 longest ghost run=(0, None)
+T*-champion d=12 k0=704731028141: T_cell=99 T*=95 gaps=[2, 1, 5, 2, 4, 2, 4, 3, 11, 5, 5, 6, 2, 8, 3, 3, 3, 4, 3, 1] ghost-cover=0.289 longest ghost run=(16, '(10010000)')
+T*-champion d=13 k0=8255931584461: T_cell=106 T*=97 gaps=[2, 11, 2, 5, 3, 2, 3, 1, 6, 10, 2, 4, 2, 6, 4, 2, 5, 1, 7, 2, 1] ghost-cover=0.216 longest ghost run=(11, '(1001000)')
+T*-champion d=14 k0=71693398403512: T_cell=105 T*=103 gaps=[2, 4, 5, 1, 5, 3, 3, 1, 6, 6, 3, 2, 7, 13, 4, 2, 9, 6] ghost-cover=0.000 longest ghost run=(0, None)
+T_cell-champion d=14 k0=62715017180782: T_cell=109 T*=102 gaps=[3, 10, 3, 2, 2, 3, 2, 2, 4, 1, 6, 2, 2, 9, 4, 1, 9, 6, 1, 9, 2, 1] ghost-cover=0.094 longest ghost run=(10, '(1001000)')
+T*-champion d=15 k0=119619616250377: T_cell=120 T*=116 gaps=[1, 5, 2, 3, 3, 3, 2, 3, 3, 2, 2, 4, 2, 5, 6, 2, 3, 1, 5, 2, 7, 5, 7, 1, 5, 2, 3, 1] ghost-cover=0.254 longest ghost run=(12, '(1000)')
+T*-champion d=16 k0=9850069454682037: T_cell=137 T*=126 gaps=[4, 1, 7, 3, 2, 2, 1, 5, 2, 3, 2, 3, 1, 6, 4, 4, 2, 1, 9, 4, 7, 1, 14, 4, 3, 5, 1, 5] ghost-cover=0.104 longest ghost run=(14, '(1001000)')
+named k0=14775104182023056: T_cell=136 T*=125 gaps=[1, 7, 3, 2, 2, 1, 5, 2, 3, 2, 3, 1, 6, 4, 4, 2, 1, 9, 4, 7, 1, 14, 4, 3, 5, 1, 5] ghost-cover=0.109 longest ghost run=(14, '(1001000)')
+named k0=56950096741513141: T_cell=136 T*=131 gaps=[4, 1, 6, 7, 3, 7, 2, 5, 1, 12, 12, 8, 11, 2, 2, 5, 5, 2, 3, 8, 4, 2] ghost-cover=0.000 longest ghost run=(0, None)
+
+CHAMPIONS (words with T_cell >= 61): {"words": 12, "gaps": 253, "hist": {"1": 0.1581, "2": 0.2451, "3": 0.166, "4": 0.1225, "5": 0.0988, "6": 0.0593, "7": 0.0514, "8": 0.0237, "9": 0.0751}, "mean_gap": 3.834, "ghost_cover": 0.0888, "longest_ghost_mean": 6.42, "lag1_corr": -0.1149, "heavy_pairs": 0.1411, "one_density": 0.2108}
+POPULATION (all deep cells of decades 11-14, T_cell >= THR): {"words": 1482, "gaps": 24630, "hist": {"1": 0.1173, "2": 0.2682, "3": 0.1848, "4": 0.1133, "5": 0.106, "6": 0.0655, "7": 0.0507, "8": 0.0311, "9": 0.0631}, "mean_gap": 3.878, "ghost_cover": 0.1271, "longest_ghost_mean": 7.29, "lag1_corr": -0.1196, "heavy_pairs": 0.1443, "one_density": 0.2074}
+POPULATION, gaps shuffled within each word: {"words": 1482, "gaps": 24630, "hist": {"1": 0.1173, "2": 0.2682, "3": 0.1848, "4": 0.1133, "5": 0.106, "6": 0.0655, "7": 0.0507, "8": 0.0311, "9": 0.0631}, "mean_gap": 3.878, "ghost_cover": 0.1058, "longest_ghost_mean": 6.5, "lag1_corr": -0.0276, "heavy_pairs": 0.189, "one_density": 0.2147}

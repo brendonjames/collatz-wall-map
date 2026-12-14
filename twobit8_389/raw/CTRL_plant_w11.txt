@@ -1,0 +1,6 @@
+planted weight-11 controls: K=4, 2-adic depth D=24, chain levels [(36, 36), (72, 72), (144, 144), (432, 432), (864, 864), (2592, 2592), (7776, 7776), (15552, 15552), (31104, 31104)]
+  plant11_0: a1=51 max exponent=12038728 present at levels 0..8: [True, True, True, True, True, True, True, True, True]  survivors at end: 1  OK
+  plant11_1: a1=53 max exponent=11507327 present at levels 0..8: [True, True, True, True, True, True, True, True, True]  survivors at end: 1  OK
+  plant11_2: a1=33 max exponent=11468807 present at levels 0..8: [True, True, True, True, True, True, True, True, True]  survivors at end: 1  OK
+  plant11_3: a1=35 max exponent=5176070 present at levels 0..8: [True, True, True, True, True, True, True, True, True]  survivors at end: 1  OK
+ALL PLANTS SURVIVE

@@ -1,0 +1,4 @@
+B32 L 5 LF 5 m 78 K 47 UNSAT nodes 9578488380 wall 57.208
+B32 L 5 LF 5 m 78 K 48 SAT nodes 320065363 wall 1.929
+witness w 48 digits 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 
+B32 L 5 LF 5 m 79 K 49 UNSAT nodes 27702590935 wall 169.443

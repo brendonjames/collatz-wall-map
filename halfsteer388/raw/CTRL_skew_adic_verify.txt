@@ -1,0 +1,72 @@
+  [ok] A1  flip lemma: adding D q^t leaves digits < t fixed and moves digit t by p^t D (mod q), on 3 rings  (0.005 s)
+         -> 1200 random flips, 0 failures
+  [ok] A2  bijection Z/q^n <-> {0..q-1}^n on the ceiling 3/2 (n = 14), relay 9/8 (n = 5) and 5/4 (n = 7) rings  (0.111 s)
+         -> 16384 / 32768 / 16384 distinct prefixes
+  [ok] A3  control C1: the 4/2 ring collapses (x -> 2x is always even): 2 prefixes at every length, not 2^n  (0.005 s)
+         -> prefix count 2 for n = 1..11: decoding refused
+  [ok] A4  agreement of n skew digits <=> congruence mod q^n (so transported + is an isometry and the shift stretches by exactly p/q)  (0.009 s)
+         -> 1500 pairs: agreement length = q-adic valuation of the difference
+  [ok] A5  the 3x+1 chart is a bijection too (variable slope; the shift is 3^U D, still odd): Z/2^n <-> {0,1}^n, n = 16  (0.163 s)
+         -> 65536 distinct parity words
+  [ok] B1  own bit plus the past: eps_t = b_t xor g_t(b_0..b_{t-1}); deg g_t = t on 3x+1 and 5x+1, t - 1 on the ceiling 3/2 ring (t = 2..11)  (0.031 s)
+         -> {'3x+1': [2, 3, 4, 5, 6, 7, 8, 9, 10, 11], '5x+1': [2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 'ceil': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+  [ok] B2  full degree is cheap: the ceiling halving x -> ceil(x/2) has digits = bits of -x, g_t = OR(b_0..b_{t-1}), degree t  (0.002 s)
+         -> OR has the full 2^t - 1 monomials and degree t: degree is not what makes 3x+1 hard
+  [ok] B3  carry waves: on the injective rings (3/2, 5/4) two different integers never meet, so a wave never dies; on 3x+1 orbits merge (y = 2 mod 3 has two preimages)  (0.103 s)
+         -> no meeting on 3/2 and 5/4 in 9000 wave pairs; 3x+1: T(3) = T(10) = 5
+  [ok] C1  periodic => rational, sign law: x(W) = N/(q^K - P) and every constant-slope periodic point lies in the hull [-e_max/(p - q), 0]: [-1,0], [-9,0], [-3,0]  (0.062 s)
+         -> every necklace returns to itself; extremes hit -1, -9, -3 exactly
+  [ok] C2  the converse fails in a skew ring: 1, 2, 7, 1/3, 5/7 have aperiodic strings in the ceiling 3/2 ring (orbits run off to infinity)  (0.002 s)
+         -> all five orbits exceed 10^30 after 200 steps: bounded orbit <=> eventually periodic string
+  [ok] C3  3x+1 cones: every net-expanding necklace with L <= 14 gives a negative periodic point; the integer ones all lie on the cycles of -1, -5, -17  (0.234 s)
+         -> 15 integer points, all on the three cycles through -1, -5, -17
+  [ok] C4  full B_{3,2}: the positive cycles {1} and {7, 9} are net-contracting (2^2 > 3, 2^5 > 27); B5 has positive cycles (lethal control)  (0.000 s)
+         -> B_{3,2} cycles 1 and (7, 9); B5 positive cycle minima [1, 31, 37, 61]
+  [ok] D1  the half tube survives iff its skew word is admissible: frac(K (3/2)^t) = (1/3) sum_{s >= t} eps_s (2/3)^(s - t); minimal forbidden words to length 8 are 11, 10101 and the finite family 1010^k1 (k = 2, 3, 4)  (0.007 s)
+         -> minimal forbidden: 11, 10101, 101001, 1010001, 10100001
+  [ok] D2  live classes mod 2^n = admissible words; S(n)/(3/2)^n settles near 1.551 (MEASURED, n <= 24)  (0.314 s)
+         -> S(24)/(3/2)^24 = 1.55108; residue count mod 2^12 = 201 = admissible words
+  [ok] D3  the double-convergent series: k0 + (1/3) sum_{s<T} eps_s (2/3)^s = (2/3)^T k_T exactly, so it tends to K(k0) in R and to 0 in Z_2 (k0 = 1..300, T = 64)  (0.022 s)
+         -> 300 seeds exact in R and mod 2^60
+  [ok] D4  ghost identity: for a constant-digit ghost g (x -> (3x + e)/2 fixes g = -e), 2^n (x_n - g) = 3^n (x_0 - g) along a constant word  (0.001 s)
+         -> exact on 200 seeds x 19 steps: the cell survivor is the ghost plus a (3/2)^n blow-up of the offset
+  [ok] D5  record law: depth of 2^B on the half tube is B + depth(3^B), so even cores reduce to odd cores; 2^B always rides 0^B  (0.002 s)
+         -> depth(2^B) = B + depth(3^B) for B <= 11
+  [ok] E1  3-adic mirror M_{2/3}: x -> (2x - tau)/3 is a prefix bijection on Z/3^n (n = 7)  (0.002 s)
+         -> 2187 distinct prefixes
+  [ok] E2  integers with every mirror digit in {0,1} are exactly {0, -1} (all |x| <= 20000; PROVED by contraction to {-2,-1,0,1})  (0.010 s)
+         -> exactly [-1, 0]
+  [ok] E3  the mirror runs the ceiling map backward: x(W) has word W^inf in Z_2 and (reversed W)^inf under the mirror in Z_3 (all words L <= 7)  (0.013 s)
+         -> 254 words: Z_3 word is the reversed W, repeated
+  [ok] E4  odometer 2, 6, 18, 54: trit d_k of 2^n depends only on n mod 2*3^k and the three children a_{k-1} = 0, 1, 2 carry three different d_k (k = 1..6)  (0.002 s)
+         -> exact triangular odometer through 2*3^6 = 1458
+  [ok] E5  leading-digit law of rational base 3/2 (digits {0,1,2}): every N >= 1 ends in digit 2, and N is recovered as sum d_i/2 (3/2)^i (N <= 5000)  (0.192 s)
+         -> 5000 expansions
+  [ok] F1  rigidity: among integer affine maps y -> a y + b (|a| <= 4, |b| <= 40) on the relay, only identity and the flip -14 - y conjugate both relay letters  (0.004 s)
+         -> solutions [(-1, -14), (1, 0)]
+  [ok] F2  the mirror constant -(e0 + e1)/(p - q): B5 gets -4 - y (ghosts -1 <-> -3); B_{5,2} gets -6/17 - y, which does not keep integers  (0.000 s)
+         -> B5: -4 - y; B_{5,2}: -6/17 - y
+  [ok] F3  the parity-chart shift sigma(x) = ((1 + 2e0) x + e0)/2 reproduces T on 3x+1 (x and its parity) for 5000 integers and on rationals -1, -5, -17, 76/5, 251/13  (0.029 s)
+         -> step law exact on every test point
+  [ok] F4  3x+1 has no affine mirror: no y -> a y + b (a = +-1, |b| <= 60) swaps x/2 and (3x+1)/2 on parities  (0.000 s)
+         -> no swapping map: the slopes 1/2 and 3/2 differ, so no reflection can trade them
+  [ok] F5  cycle words: -17 = 11110111000, 76/5 = 00111, 251/13 = 11101100 on 3x+1; 13 = 1110000, 17 = 1100100 on 5x+1 (control)  (0.000 s)
+         -> {'-17': '11110111000', '76/5': '00111', '251/13': '11101100', '13': '1110000', '17': '1100100'}
+  [ok] G1  infinite-range variation: -1/3 has ceiling word 1 0^inf and bits 1010...; 0 has 0^inf and bits 0000...  (0.000 s)
+         -> words differ at digit 0 only, bits at every even place
+  [ok] G2  s_min^odd(m) = least popcount of an odd residue mod 2^m with an admissible word: 1, 2, 3 first at m = 1, 4, 10; minimizers 1, 5 (or 9), 13 kin  (0.099 s)
+         -> first reached: {1: 1, 2: 4, 3: 10}; minimizers [1, 5, 13]
+  [ok] G3  the weight potential has infinite range but sup L^k 1 = max M_k: the cheapest admissible extension of any word costs at most one extra 1-bit per step (zero child always free)  (0.102 s)
+         -> every admissible node has exactly one child per digit; the 0 child is always legal
+  [ok] L1  C2 (critical 3/2 relay u -> (3u -+ 1)/2, full alphabet): every odd u >= 3 relays forever (300 steps, u < 2000)  (0.036 s)
+         -> 999 eternal odd orbits: full alphabet means no slivering
+  [ok] L2  C3 ghosts and completions: -5 + 8^K t relays >= K long steps (K <= 30, t <= 40); -5 = L^inf, -9 = l^inf  (0.003 s)
+         -> every finite depth is reachable; infinite depth only on the ghosts
+  [ok] L3  C1 base 4: 4^m has base-4 digits {0,1} for every m <= 500 (the commensurable family that every #406 tool must fail on)  (0.010 s)
+         -> 501 members
+  [ok] L4  5x+1 cycles 13 and 17: 5^3 < 2^7, so the pure cone drops them at step 7, yet their minima are 13 and 17 (the floor is load-bearing)  (0.000 s)
+         -> both are 7-step cycles with 3 odd steps
+  [ok] L5  B5 relay ring 5/4: 2^m of 4^m residues run m relay steps (m <= 8), the same 2-children slivering as B_{3,2}  (0.014 s)
+         -> exactly 2^m live classes
+VERIFY PASSED: 35 of 35 checks in 1.59 s
+exit 0

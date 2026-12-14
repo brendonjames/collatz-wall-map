@@ -1,0 +1,22 @@
+== (a) denominator law: eta = A/B (lowest terms), B = 2^a 3^b Q; denom((3/2)^t eta) = 2^{a + max(0, t - v2(A))} * 3^{max(0, b - t)} * Q ==
+  1400000 (eta, t) pairs, failures 0
+  So the odd part stays Q (after the 3s are used up), and the 2-part grows by exactly one per step once t > v2(A).
+  Lock length (offset denominator divides Q, i.e. 'parity lock') = v2(A) steps exactly; it is finite for every A != 0.
+
+== (b) ghost-locked rationals: eta = k0 + 9/19 with k0 = (-9/19 mod 2^N), the shadow of the (100) ghost ==
+  N=8: k0=13 (4 bits), eta = 256/19, v2(A) = 8, survives 9 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=16: k0=58637 (16 bits), eta = 1114112/19, v2(A) = 16, survives 17 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=24: k0=3532045 (22 bits), eta = 67108864/19, v2(A) = 26, survives 27 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=32: k0=2486560013 (32 bits), eta = 47244640256/19, v2(A) = 32, survives 33 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=40: k0=925904528653 (40 bits), eta = 17592186044416/19, v2(A) = 44, survives 45 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=48: k0=88886834750733 (47 bits), eta = 1688849860263936/19, v2(A) = 49, survives 50 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=56: k0=26547534645552397 (55 bits), eta = 504403158265495552/19, v2(A) = 56, survives 57 steps  (the brief's Q/2 + 1 bound would be 10)
+  N=64: k0=4854406335186724109 (63 bits), eta = 92233720368547758080/19, v2(A) = 64, survives 65 steps  (the brief's Q/2 + 1 bound would be 10)
+  Proof: A = 19 k0 + 9 = 0 mod 2^N, so (3/2)^t eta = 3^t (A/2^t)/19 has odd denominator 19 for t <= N, and its fractional
+  part follows the ghost's offsets 9/19 -> 4/19 -> 6/19 -> 9/19 ..., all below 1/2, so it survives at least N steps (PROVED).
+
+== same for the (1000) ghost: eta = k0 + 27/65, k0 = (-27/65 mod 2^N) ==
+  N=16: k0=22181, survives 18 steps
+  N=32: k0=2775209637, survives 34 steps
+  N=48: k0=116920374941349, survives 49 steps
+  N=64: k0=6243513378794002085, survives 66 steps

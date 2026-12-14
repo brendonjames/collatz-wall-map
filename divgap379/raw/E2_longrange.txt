@@ -1,0 +1,20 @@
+3x+1: zero-drift weight U/L = 0.63093, entropy deficit H-1 = -0.05004 bits per letter
+  record-close slices (|D|/2^L smaller than every shorter length):
+   L=  2 U=  1 |D|/2^L=2.500e-01 sign=+ expected hits per slice=1.000e+00  log2(e)=    0.00  entropy part    -0.10
+   L=  3 U=  2 |D|/2^L=1.250e-01 sign=- expected hits per slice=1.000e+00  log2(e)=    0.00  entropy part    -0.15
+   L=  8 U=  5 |D|/2^L=5.078e-02 sign=+ expected hits per slice=5.385e-01  log2(e)=   -0.89  entropy part    -0.40
+   L= 19 U= 12 |D|/2^L=1.364e-02 sign=- expected hits per slice=3.708e-01  log2(e)=   -1.43  entropy part    -0.95
+   L= 65 U= 41 |D|/2^L=1.140e-02 sign=+ expected hits per slice=1.454e-02  log2(e)=   -6.10  entropy part    -3.25
+   L= 84 U= 53 |D|/2^L=2.090e-03 sign=- expected hits per slice=2.776e-02  log2(e)=   -5.17  entropy part    -4.20
+  slope of log2(expected) after removing L^(-3/2) and the closeness factor, L=40..400: -0.05001 (entropy deficit -0.05004)
+
+5x+1: zero-drift weight U/L = 0.43068, entropy deficit H-1 = -0.01391 bits per letter
+  record-close slices (|D|/2^L smaller than every shorter length):
+   L=  2 U=  1 |D|/2^L=2.500e-01 sign=- expected hits per slice=1.000e+00  log2(e)=    0.00  entropy part    -0.03
+   L=  5 U=  2 |D|/2^L=2.188e-01 sign=+ expected hits per slice=2.857e-01  log2(e)=   -1.81  entropy part    -0.07
+   L=  7 U=  3 |D|/2^L=2.344e-02 sign=+ expected hits per slice=1.667e+00  log2(e)=    0.74  entropy part    -0.10
+   L= 65 U= 28 |D|/2^L=9.742e-03 sign=- expected hits per slice=8.413e-02  log2(e)=   -3.57  entropy part    -0.90
+   L=137 U= 59 |D|/2^L=4.318e-03 sign=+ expected hits per slice=3.097e-02  log2(e)=   -5.01  entropy part    -1.91
+   L=339 U=146 |D|/2^L=1.042e-03 sign=- expected hits per slice=4.713e-03  log2(e)=   -7.73  entropy part    -4.72
+  slope of log2(expected) after removing L^(-3/2) and the closeness factor, L=40..400: -0.01388 (entropy deficit -0.01391)
+

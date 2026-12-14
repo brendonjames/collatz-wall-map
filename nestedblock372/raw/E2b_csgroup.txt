@@ -1,0 +1,8 @@
+CS_low j=0 (bundled trits): 0.4583 0.6638 0.9450 1.3611 1.9803 2.7592 3.8463 5.4211   Lambda k>=6 mean 17.021 per trit 0.9001
+CS_low j=1 (bundled trits): 0.3095 0.4383 0.6070 0.8670 1.2710 1.8111 2.5068 3.5074   Lambda k>=6 mean 17.046 per trit 0.9004
+CS_low j=2 (bundled trits): 0.2767 0.3569 0.4216 0.5938 0.8788 1.2306 1.7210 2.1801   Lambda k>=6 mean 16.689 per trit 0.8972
+CS_low j=3 (bundled trits): - 0.2777 0.3528 0.4426 0.6430 0.8842 1.0662 1.5024   Lambda k>=6 mean 16.074 per trit 0.8916
+CS_top j=0 (bundled trits): 0.4583 0.6638 0.9450 1.3611 1.9803 2.7592 3.8463 5.4211   Lambda k>=6 mean 17.021 per trit 0.9001
+CS_top j=1 (bundled trits): 0.3108 0.4547 0.6637 0.9346 1.3298 1.8218 2.4289 3.3537   Lambda k>=6 mean 16.596 per trit 0.8963
+CS_top j=2 (bundled trits): 0.2767 0.3885 0.4754 0.6635 0.9300 1.2553 1.5503 2.1686   Lambda k>=6 mean 16.274 per trit 0.8934
+CS_top j=3 (bundled trits): - 0.2777 0.3985 0.5081 0.6524 0.8554 1.0717 1.4971   Lambda k>=6 mean 15.648 per trit 0.8876

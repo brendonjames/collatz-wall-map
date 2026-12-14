@@ -1,0 +1,2 @@
+(a) printed cold cells re-computed: 685; mismatches (Bz, Bw): 0 []
+(b) random cells: 40000; min co-weight bound (44, 848744, 51713); any below 34 off the shadow: []

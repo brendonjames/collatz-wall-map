@@ -1,0 +1,35 @@
+C0 Re-replacement and whole-pool reproduction (base 3, digits {0,1})
+  k=2 alpha=5: E_fiber=24.8920900547 E_direct=24.8920900547 relerr=4.28e-16  sum Re(S)=24.8920900547 |diff|=0.00e+00  F2=[np.float64(0.9999999999999991), np.float64(1.0000000000000004)]
+  k=3 alpha=31: E_fiber=240.3918630636 E_direct=240.3918630636 relerr=2.36e-16  sum Re(S)=240.3918630636 |diff|=0.00e+00  F2=[np.float64(1.0000000000000004), np.float64(0.9999999999999991)]
+  k=4 alpha=959: E_fiber=5757.7521625481 E_direct=5757.7521625481 relerr=3.16e-16  sum Re(S)=5757.7521625481 |diff|=0.00e+00  F2=[np.float64(0.9999999999999991), np.float64(1.0000000000000004)]
+  k=5 alpha=1000: E_fiber=40260.3084543415 E_direct=40260.3084543415 relerr=1.81e-16  sum Re(S)=40260.3084543415 |diff|=0.00e+00  F2=[np.float64(1.0000000000000004), np.float64(0.9999999999999991)]
+C1 full digits {0,1,2} (base 3): E must vanish
+  k=2 alpha=5: E=3.240e-29  BLK=5.648e-29  CS=5.804e-29  F2=[np.float64(0.0), np.float64(0.0)]
+  k=3 alpha=31: E=7.646e-28  BLK=4.137e-27  CS=4.228e-27  F2=[np.float64(0.0), np.float64(0.0)]
+  k=4 alpha=959: E=1.814e-26  BLK=3.282e-25  CS=3.339e-25  F2=[np.float64(0.0), np.float64(0.0)]
+C2 3 | alpha (non-primitive): |F|^2 = 4, E/12^k large
+  k=3 alpha=93: F2=[np.float64(4.0), np.float64(4.0)]  E/12^k=0.2992  BLK/12^k=0.4265  (unit alpha nearby: E/12^k=0.1391)
+  k=4 alpha=690: F2=[np.float64(4.0), np.float64(4.0)]  E/12^k=0.3030  BLK/12^k=0.9795  (unit alpha nearby: E/12^k=0.2311)
+  k=5 alpha=3000: F2=[np.float64(4.0), np.float64(4.0)]  E/12^k=0.3156  BLK/12^k=1.1809  (unit alpha nearby: E/12^k=0.1618)
+C3 base 5, digits {0,1}: trivial scale 20^k
+  k=2 alpha=52: E/20^k=0.2045  BLK/20^k=0.4235  CS/20^k=0.4588  BLK>=E:True  CS>=BLK:True
+  k=3 alpha=2536: E/20^k=0.3338  BLK/20^k=0.6261  CS/20^k=0.7169  BLK>=E:True  CS>=BLK:True
+  k=4 alpha=73676: E/20^k=0.3841  BLK/20^k=0.6196  CS/20^k=0.9248  BLK>=E:True  CS>=BLK:True
+  k=5 alpha=915726: E/20^k=0.3404  BLK/20^k=0.6745  CS/20^k=1.2746  BLK>=E:True  CS>=BLK:True
+C4 base 4 refusal
+  refused as required: ValueError(base is not invertible for the given modulus)
+C5 mpmath.iv enclosure at k = 4, alpha = 959 (prec 80 bits), divided by 12^4
+  CS_BLK: [0.659446464256749, 0.659446464256749] width 0.0e+00  float 0.659446464256748  inside: True
+  BLK_low r=0: [0.277669375122881, 0.277669375122881] width 0.0e+00  float 0.277669375122881  inside: True
+  BLK_low r=1: [0.304441997773598, 0.304441997773598] width 0.0e+00  float 0.304441997773598  inside: True
+  BLK_low r=2: [0.362088545663167, 0.362088545663167] width 0.0e+00  float 0.362088545663166  inside: True
+  BLK_low r=3: [0.573767183218863, 0.573767183218863] width 0.0e+00  float 0.573767183218863  inside: True
+  BLK_top r=0: [0.277669375122881, 0.277669375122881] width 0.0e+00  float 0.277669375122881  inside: True
+  BLK_top r=1: [0.329397883663127, 0.329397883663127] width 0.0e+00  float 0.329397883663127  inside: True
+  BLK_top r=2: [0.357326109597618, 0.357326109597618] width 0.0e+00  float 0.357326109597618  inside: True
+  BLK_top r=3: [0.573767183218863, 0.573767183218863] width 0.0e+00  float 0.573767183218863  inside: True
+C6 dual trace identity Tr(S^2) = Tr(K^2)
+  float relerr over all k <= 7 runs: max 3.93e-16
+  k=3 alpha=31 A0=1: exact Z[w] exponent-vector difference Tr(S^2) - Tr(K^2) has 0 nonzero coefficients (identical as formal sums)
+  k=3 alpha=31 A0=2: exact Z[w] exponent-vector difference Tr(S^2) - Tr(K^2) has 0 nonzero coefficients (identical as formal sums)
+  C6 exact: PASS

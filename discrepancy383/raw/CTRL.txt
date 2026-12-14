@@ -1,0 +1,11 @@
+C1 4/2: m = 1..4096 land in 2 depth-10 cylinders, sizes [2048, 2048]
+C2 critical odd relay X = 100: max over n in {1,5,10,20,40} of |N_n - V_n| = 1/2 (V = (X-1)/2 never decays)
+C2 critical odd relay X = 1000: max over n in {1,5,10,20,40} of |N_n - V_n| = 1/2 (V = (X-1)/2 never decays)
+C2 critical odd relay X = 10000: max over n in {1,5,10,20,40} of |N_n - V_n| = 1/2 (V = (X-1)/2 never decays)
+C2 critical odd relay X = 100000: max over n in {1,5,10,20,40} of |N_n - V_n| = 1/2 (V = (X-1)/2 never decays)
+C3 relay ghost -5: 400 digits all in {3,7}: True
+C3 relay ghost -9: 400 digits all in {3,7}: True
+C3 half tube -9/19: word 100100100100..., prefix rule 300 letters: True, -G = 0.473684210526, x0 - G = -7.049e-54
+C3 half tube 0: word 000000000000..., prefix rule 300 letters: True, -G = 0.000000000000, x0 - G = 0.000e+00
+C3 half tube -1/2: word 111111111111..., prefix rule 300 letters: False, -G = 1.000000000000, x0 - G = 5.000e-01
+C3 half tube -3/19: word 111101111001..., prefix rule 300 letters: False, -G = 0.917454531252, x0 - G = 7.596e-01

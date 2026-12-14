@@ -1,0 +1,79 @@
+== E2.1 the identity S2(My, m) = 3m - S2(y + 13, m)
+20,000 random (y, m): failures 0
+
+== E2.2 the paired 4-step relays (354): positive y in [1, 99986] vs M(y) in [-100000, -15]
+relaying >= 4 steps: 388 positive, 388 negative; mirror pairing exact: True; (exactly 4 steps: 291 positive)
+  m = 4 (the relay's own depth, pre-seam for y >= 4096): Delta S2 = S2(y) - S2(My) distribution {-3: 25, -2: 50, -1: 24, 0: 193, 1: 24, 2: 48, 3: 24}; mean mu_odd: positives -0.3720, mirrors -0.3750; share Delta S2 < 0 (y lighter): 0.255, > 0: 0.247
+  m = m*(y) + 2 (post-seam): Delta S2 = S2(y) - S2(My) distribution {-13: 2, -12: 4, -11: 9, -10: 29, -9: 24, -8: 68, -7: 57, -6: 77, -5: 48, -4: 35, -3: 22, -2: 8, -1: 4, 0: 1}; mean mu_odd: positives +0.0905, mirrors -0.4827; share Delta S2 < 0 (y lighter): 0.997, > 0: 0.000
+  pre-seam only (y >= 8^4, 372 pairs): Delta S2 at m = 4 {-3: 24, -2: 48, -1: 23, 0: 185, 1: 23, 2: 46, 3: 23}  (symmetric: mean -0.0188)
+
+== E2.3 relays of depth >= m on |y| < 2^30: mu_odd at the relay depth m vs at m = 12 (8^12 = 2^36 > 2^30, post-seam for all)
+  m= 6: classes 64; integers 262144 positive, 262142 below -14; mean mu_odd at m: -0.2708 / -0.2708; at 12: +0.0313 / -0.3021
+  m= 7: classes 128; integers 65536 positive, 65534 below -14; mean mu_odd at m: -0.2351 / -0.2351; at 12: +0.0295 / -0.3038
+  m= 8: classes 256; integers 16384 positive, 16382 below -14; mean mu_odd at m: -0.2070 / -0.2069; at 12: +0.0286 / -0.3046
+  m= 9: classes 512; integers 4096 positive, 4094 below -14; mean mu_odd at m: -0.1846 / -0.1842; at 12: +0.0282 / -0.3048
+  m=10: classes 1024; integers 1024 positive, 1022 below -14; mean mu_odd at m: -0.1664 / -0.1649; at 12: +0.0280 / -0.3041
+  m=11: classes 2048; integers 290 positive, 290 below -14; mean mu_odd at m: -0.0635 / -0.2326; at 12: +0.0251 / -0.2966
+  m=12: classes 4096; integers 77 positive, 77 below -14; mean mu_odd at m: +0.0346 / -0.2994; at 12: +0.0346 / -0.2994
+
+== E2.4 the 319 champions X vs M(X) = -14 - X vs the negative twin X - 8^(L+1) (L = relay length)
+K=44: X has 208 bits, weight 44, relay 70 steps, seam m* = 70; relay(MX) = 70; relay(twin) = 70
+   m= 10: S2(X)  14  S2(MX)  18  S2(twin)  14 | mu_odd X +0.067  MX -0.200  twin +0.067 | tilt 2^(S2(MX) - S2(X)) = 2^4
+   m= 20: S2(X)  20  S2(MX)  42  S2(twin)  20 | mu_odd X +0.333  MX -0.400  twin +0.333 | tilt 2^(S2(MX) - S2(X)) = 2^22
+   m= 40: S2(X)  31  S2(MX)  91  S2(twin)  31 | mu_odd X +0.483  MX -0.517  twin +0.483 | tilt 2^(S2(MX) - S2(X)) = 2^60
+   m= 60: S2(X)  41  S2(MX) 141  S2(twin)  41 | mu_odd X +0.544  MX -0.567  twin +0.544 | tilt 2^(S2(MX) - S2(X)) = 2^100
+   m= 69: S2(X)  43  S2(MX) 166  S2(twin)  43 | mu_odd X +0.585  MX -0.604  twin +0.585 | tilt 2^(S2(MX) - S2(X)) = 2^123
+   m= 70: S2(X)  44  S2(MX) 168  S2(twin)  44 | mu_odd X +0.581  MX -0.600  twin +0.581 | tilt 2^(S2(MX) - S2(X)) = 2^124
+   m= 71: S2(X)  44  S2(MX) 171  S2(twin)  44 | mu_odd X +0.587  MX -0.606  twin +0.587 | tilt 2^(S2(MX) - S2(X)) = 2^127
+   m= 75: S2(X)  44  S2(MX) 183  S2(twin)  56 | mu_odd X +0.609  MX -0.627  twin +0.502 | tilt 2^(S2(MX) - S2(X)) = 2^139
+   m=140: S2(X)  44  S2(MX) 378  S2(twin) 251 | mu_odd X +0.790  MX -0.800  twin -0.195 | tilt 2^(S2(MX) - S2(X)) = 2^334
+   mu_odd(X, m) > 1/3 for every m >= 21  (m / m* = 0.300); the twin X - 8^(L+1) agrees with X on every m <= L + 1
+   Xi_L(X) = 2.062907e+62 ; Xi_L(MX) = -2.062907e+62 (exactly opposite: True); Xi_L(twin) = -1.295775e+64
+K=45: X has 207 bits, weight 45, relay 72 steps, seam m* = 69; relay(MX) = 72; relay(twin) = 72
+   m= 10: S2(X)  11  S2(MX)  21  S2(twin)  11 | mu_odd X +0.267  MX -0.400  twin +0.267 | tilt 2^(S2(MX) - S2(X)) = 2^10
+   m= 20: S2(X)  20  S2(MX)  42  S2(twin)  20 | mu_odd X +0.333  MX -0.400  twin +0.333 | tilt 2^(S2(MX) - S2(X)) = 2^22
+   m= 40: S2(X)  33  S2(MX)  89  S2(twin)  33 | mu_odd X +0.450  MX -0.483  twin +0.450 | tilt 2^(S2(MX) - S2(X)) = 2^56
+   m= 60: S2(X)  41  S2(MX) 141  S2(twin)  41 | mu_odd X +0.544  MX -0.567  twin +0.544 | tilt 2^(S2(MX) - S2(X)) = 2^100
+   m= 68: S2(X)  44  S2(MX) 162  S2(twin)  44 | mu_odd X +0.569  MX -0.588  twin +0.569 | tilt 2^(S2(MX) - S2(X)) = 2^118
+   m= 69: S2(X)  45  S2(MX) 164  S2(twin)  45 | mu_odd X +0.565  MX -0.585  twin +0.565 | tilt 2^(S2(MX) - S2(X)) = 2^119
+   m= 70: S2(X)  45  S2(MX) 167  S2(twin)  45 | mu_odd X +0.571  MX -0.590  twin +0.571 | tilt 2^(S2(MX) - S2(X)) = 2^122
+   m= 72: S2(X)  45  S2(MX) 173  S2(twin)  45 | mu_odd X +0.583  MX -0.602  twin +0.583 | tilt 2^(S2(MX) - S2(X)) = 2^128
+   m= 73: S2(X)  45  S2(MX) 176  S2(twin)  45 | mu_odd X +0.589  MX -0.607  twin +0.589 | tilt 2^(S2(MX) - S2(X)) = 2^131
+   m= 77: S2(X)  45  S2(MX) 188  S2(twin)  57 | mu_odd X +0.610  MX -0.628  twin +0.506 | tilt 2^(S2(MX) - S2(X)) = 2^143
+   m=144: S2(X)  45  S2(MX) 389  S2(twin) 258 | mu_odd X +0.792  MX -0.801  twin -0.194 | tilt 2^(S2(MX) - S2(X)) = 2^344
+   mu_odd(X, m) > 1/3 for every m >= 21  (m / m* = 0.304); the twin X - 8^(L+1) agrees with X on every m <= L + 1
+   Xi_L(X) = 1.028583e+62 ; Xi_L(MX) = -1.028583e+62 (exactly opposite: True); Xi_L(twin) = -8.423955e+65
+K=46: X has 207 bits, weight 46, relay 75 steps, seam m* = 69; relay(MX) = 75; relay(twin) = 75
+   m= 10: S2(X)  16  S2(MX)  19  S2(twin)  16 | mu_odd X -0.067  MX -0.267  twin -0.067 | tilt 2^(S2(MX) - S2(X)) = 2^3
+   m= 20: S2(X)  22  S2(MX)  43  S2(twin)  22 | mu_odd X +0.267  MX -0.433  twin +0.267 | tilt 2^(S2(MX) - S2(X)) = 2^21
+   m= 40: S2(X)  31  S2(MX)  94  S2(twin)  31 | mu_odd X +0.483  MX -0.567  twin +0.483 | tilt 2^(S2(MX) - S2(X)) = 2^63
+   m= 60: S2(X)  43  S2(MX) 142  S2(twin)  43 | mu_odd X +0.522  MX -0.578  twin +0.522 | tilt 2^(S2(MX) - S2(X)) = 2^99
+   m= 68: S2(X)  45  S2(MX) 164  S2(twin)  45 | mu_odd X +0.559  MX -0.608  twin +0.559 | tilt 2^(S2(MX) - S2(X)) = 2^119
+   m= 69: S2(X)  46  S2(MX) 166  S2(twin)  46 | mu_odd X +0.556  MX -0.604  twin +0.556 | tilt 2^(S2(MX) - S2(X)) = 2^120
+   m= 70: S2(X)  46  S2(MX) 169  S2(twin)  46 | mu_odd X +0.562  MX -0.610  twin +0.562 | tilt 2^(S2(MX) - S2(X)) = 2^123
+   m= 75: S2(X)  46  S2(MX) 184  S2(twin)  46 | mu_odd X +0.591  MX -0.636  twin +0.591 | tilt 2^(S2(MX) - S2(X)) = 2^138
+   m= 76: S2(X)  46  S2(MX) 187  S2(twin)  46 | mu_odd X +0.596  MX -0.640  twin +0.596 | tilt 2^(S2(MX) - S2(X)) = 2^141
+   m= 80: S2(X)  46  S2(MX) 199  S2(twin)  58 | mu_odd X +0.617  MX -0.658  twin +0.517 | tilt 2^(S2(MX) - S2(X)) = 2^153
+   m=150: S2(X)  46  S2(MX) 409  S2(twin) 268 | mu_odd X +0.796  MX -0.818  twin -0.191 | tilt 2^(S2(MX) - S2(X)) = 2^363
+   mu_odd(X, m) > 1/3 for every m >= 24  (m / m* = 0.348); the twin X - 8^(L+1) agrees with X on every m <= L + 1
+   Xi_L(X) = 1.048527e+62 ; Xi_L(MX) = -1.048527e+62 (exactly opposite: True); Xi_L(twin) = -4.313590e+68
+K=48: X has 227 bits, weight 48, relay 78 steps, seam m* = 76; relay(MX) = 78; relay(twin) = 78
+   m= 10: S2(X)  16  S2(MX)  19  S2(twin)  16 | mu_odd X -0.067  MX -0.267  twin -0.067 | tilt 2^(S2(MX) - S2(X)) = 2^3
+   m= 20: S2(X)  22  S2(MX)  43  S2(twin)  22 | mu_odd X +0.267  MX -0.433  twin +0.267 | tilt 2^(S2(MX) - S2(X)) = 2^21
+   m= 40: S2(X)  31  S2(MX)  94  S2(twin)  31 | mu_odd X +0.483  MX -0.567  twin +0.483 | tilt 2^(S2(MX) - S2(X)) = 2^63
+   m= 60: S2(X)  43  S2(MX) 142  S2(twin)  43 | mu_odd X +0.522  MX -0.578  twin +0.522 | tilt 2^(S2(MX) - S2(X)) = 2^99
+   m= 75: S2(X)  47  S2(MX) 183  S2(twin)  47 | mu_odd X +0.582  MX -0.627  twin +0.582 | tilt 2^(S2(MX) - S2(X)) = 2^136
+   m= 76: S2(X)  48  S2(MX) 185  S2(twin)  48 | mu_odd X +0.579  MX -0.623  twin +0.579 | tilt 2^(S2(MX) - S2(X)) = 2^137
+   m= 77: S2(X)  48  S2(MX) 188  S2(twin)  48 | mu_odd X +0.584  MX -0.628  twin +0.584 | tilt 2^(S2(MX) - S2(X)) = 2^140
+   m= 78: S2(X)  48  S2(MX) 191  S2(twin)  48 | mu_odd X +0.590  MX -0.632  twin +0.590 | tilt 2^(S2(MX) - S2(X)) = 2^143
+   m= 79: S2(X)  48  S2(MX) 194  S2(twin)  48 | mu_odd X +0.595  MX -0.637  twin +0.595 | tilt 2^(S2(MX) - S2(X)) = 2^146
+   m= 83: S2(X)  48  S2(MX) 206  S2(twin)  60 | mu_odd X +0.614  MX -0.655  twin +0.518 | tilt 2^(S2(MX) - S2(X)) = 2^158
+   m=156: S2(X)  48  S2(MX) 425  S2(twin) 279 | mu_odd X +0.795  MX -0.816  twin -0.192 | tilt 2^(S2(MX) - S2(X)) = 2^377
+   mu_odd(X, m) > 1/3 for every m >= 24  (m / m* = 0.316); the twin X - 8^(L+1) agrees with X on every m <= L + 1
+   Xi_L(X) = 1.112099e+68 ; Xi_L(MX) = -1.112099e+68 (exactly opposite: True); Xi_L(twin) = -2.207447e+71
+
+== E2.5 the 3x+1 / 3x-1 dictionary under x -> -x (shortcut maps)
+T_(3x-1)(x) = -T_(3x+1)(-x) on [-10^5, 10^5]: failures 0
+3x+1 cycles from starts in [-20000, 20000]: [(-1,), (0,), (1, 2), (-10, -7, -5), (-136, '...', -17, 'len 11')]
+3x-1 cycles from starts in [-20000, 20000]: [(0,), (1,), (-2, -1), (5, 7, 10), (17, '...', 136, 'len 11')]
+negation maps the 3x+1 list onto the 3x-1 list exactly: True

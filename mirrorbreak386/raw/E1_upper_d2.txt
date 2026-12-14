@@ -1,0 +1,4 @@
+mir 1 range 10 99 closed 0 Tmax 26 overflow 0 nodes 67
+hist 0 0 22 11 12 10 10 8 3 3 1 1 1 2 1 1 0 1 0 0 0 0 0 0 1 1 1
+champion 31
+wall 0.0 s

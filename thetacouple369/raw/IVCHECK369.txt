@@ -1,0 +1,3 @@
+n = 8, mu = 2185, argmax cell [2187.53125, 2187.546875): iv cell sup <= 10421.9440052026; float engine 10421.9440156775; iv <= float: True
+n = 8, mu = 1460, argmax cell [5831.4375, 5831.453125): iv cell sup <= 9346.6824809542; float engine 9346.6824903488; iv <= float: True
+n = 8, mu = 1, argmax cell [819.59375, 819.609375): iv cell sup <= 9305.5883536361; float engine 9305.5883629900; iv <= float: True

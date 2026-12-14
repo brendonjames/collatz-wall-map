@@ -1,0 +1,9 @@
+(1) planted 0/1 numbers at padded lengths: 3000 tests, rule above the true zero count: 0, equality: 2592
+(2) padded 2^8, D = 14..300: rule above D - 4: 0; equality at D = 14..156 (143 values)
+(3) 2^8 shadow sub-class (n = 8 mod o72): bound 9 + S3(Q_e) by e = D - 13 mod 144; below 34 at 25 values of e: 0:9 1:10 2:11 3:12 4:13 5:14 6:15 7:16 8:17 9:18 10:19 11:20 12:21 13:22 14:23 15:24 16:25 17:26 18:27 19:28 20:29 21:30 22:31 23:32 24:33
+    minimum over e != 0: 10; at e = 0 the residue is 0 (the empty upper zero set, excluded by the closure in E2_degenerate.txt)
+(4) 2^20: S3 = 14; reps L=18: 14, L=36: 14, L=72: 14; lemma holds: True
+(4) 2^24: S3 = 10; reps L=18: 10, L=36: 10, L=72: 10; lemma holds: True
+(4) 2^26: S3 = 14; reps L=18: 14, L=36: 14, L=72: 14; lemma holds: True
+(4) 2^36: S3 = 18; reps L=18: 16, L=36: 18, L=72: 18; lemma holds: True
+(5) base 4, L = 12: min over even n of S4(rep(2^n mod 4^L - 1)) = 1 = the true weight 1 of 4^m: no false floor

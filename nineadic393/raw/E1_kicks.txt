@@ -1,0 +1,100 @@
+-- xi*** [122224,122225]: 23319 certified steps, 23318 kicks, D on 23119 steps
+   max |D_(t+1) - (p/q) D_t - k_t| = 1.33e-15 (float tail error)
+   kick histogram: {-3: 1288, -2: 2893, -1: 4586, 0: 5823, 1: 4567, 2: 2865, 3: 1296};  P(k = 0) = 0.2497
+   zero-runs: 4405 runs, length histogram {1: 3333, 2: 809, 3: 204, 4: 41, 5: 14, 6: 3, 8: 1}; longest 8
+   unconstrained relay length of z'_t == 1 + (zero-run from t): 23318 of 23318 steps (mismatches 0)
+   k_t = 0 <=> (n_t = 0 mod 4 on L) or (n_t = 3 mod 4 on l): 23318 of 23318
+   P(k_t = 0 | |D_t| < 1.0) = 0.2770 over 12814 steps
+   P(k_t = 0 | |D_t| < 0.25) = 0.2861 over 3139 steps
+   P(k_t = 0 | |D_t| < 0.05) = 0.2905 over 623 steps
+   20 smallest |D_t|:  t, D_t, (8/9)-depth log(4/|D|)/log(p/q), k_t..k_(t+4), relay length of z'_t (bits)
+     t =  17042  D = +1.272e-05  ceiling-depth  107.5  kicks [0, 1, 0, -3, 2]  relay 2 steps  (2913 bits)
+     t =  17043  D = +1.431e-05  ceiling-depth  106.5  kicks [1, 0, -3, 2, -1]  relay 1 steps  (2913 bits)
+     t =  13004  D = +1.357e-04  ceiling-depth   87.4  kicks [1, -2, 3, -3, 0]  relay 1 steps  (2227 bits)
+     t =   2622  D = -1.482e-04  ceiling-depth   86.6  kicks [0, -1, 0, 2, -2]  relay 2 steps  (463 bits)
+     t =   2623  D = -1.667e-04  ceiling-depth   85.6  kicks [-1, 0, 2, -2, 1]  relay 1 steps  (463 bits)
+     t =   1411  D = +2.052e-04  ceiling-depth   83.9  kicks [-2, 3, 0, -3, 0]  relay 1 steps  (257 bits)
+     t =  10448  D = -3.025e-04  ceiling-depth   80.6  kicks [1, 1, -3, 3, -2]  relay 1 steps  (1793 bits)
+     t =  21884  D = +7.793e-04  ceiling-depth   72.5  kicks [2, -3, 0, 0, 1]  relay 1 steps  (3736 bits)
+     t =  16030  D = -9.935e-04  ceiling-depth   70.5  kicks [1, -2, 1, 0, -2]  relay 1 steps  (2741 bits)
+     t =  15854  D = +1.181e-03  ceiling-depth   69.0  kicks [1, -3, 2, 0, 0]  relay 1 steps  (2711 bits)
+     t =   4687  D = +1.300e-03  ceiling-depth   68.2  kicks [1, 0, -2, 0, 2]  relay 1 steps  (814 bits)
+     t =   1526  D = -1.363e-03  ceiling-depth   67.8  kicks [0, -1, 0, 0, 1]  relay 2 steps  (277 bits)
+     t =  14075  D = +1.385e-03  ceiling-depth   67.7  kicks [2, -3, 0, 2, 0]  relay 1 steps  (2409 bits)
+     t =   1527  D = -1.533e-03  ceiling-depth   66.8  kicks [-1, 0, 0, 1, 2]  relay 1 steps  (277 bits)
+     t =     64  D = +1.628e-03  ceiling-depth   66.3  kicks [-1, 2, -2, 0, 2]  relay 1 steps  (28 bits)
+     t =   5495  D = -1.842e-03  ceiling-depth   65.2  kicks [1, -2, 2, 1, -2]  relay 1 steps  (951 bits)
+     t =  10322  D = +1.929e-03  ceiling-depth   64.8  kicks [-1, 1, -1, 1, -1]  relay 1 steps  (1771 bits)
+     t =   3476  D = +1.979e-03  ceiling-depth   64.6  kicks [-1, 2, -2, 2, -2]  relay 1 steps  (608 bits)
+     t =   9743  D = +2.112e-03  ceiling-depth   64.1  kicks [1, 0, 0, -3, 1]  relay 1 steps  (1673 bits)
+     t =  17175  D = -2.116e-03  ceiling-depth   64.1  kicks [-1, -1, 2, 0, 1]  relay 1 steps  (2936 bits)
+   (71 s)
+-- xi** [4171,4172]: 667 certified steps, 666 kicks, D on 607 steps
+   max |D_(t+1) - (p/q) D_t - k_t| = 1.11e-15 (float tail error)
+   kick histogram: {-3: 46, -2: 79, -1: 128, 0: 161, 1: 132, 2: 70, 3: 50};  P(k = 0) = 0.2417
+   zero-runs: 121 runs, length histogram {1: 88, 2: 28, 3: 3, 4: 2}; longest 4
+   unconstrained relay length of z'_t == 1 + (zero-run from t): 665 of 665 steps (mismatches 0)
+   k_t = 0 <=> (n_t = 0 mod 4 on L) or (n_t = 3 mod 4 on l): 666 of 666
+   P(k_t = 0 | |D_t| < 1.0) = 0.2751 over 349 steps
+   P(k_t = 0 | |D_t| < 0.25) = 0.2651 over 83 steps
+   P(k_t = 0 | |D_t| < 0.05) = 0.2000 over 20 steps
+   20 smallest |D_t|:  t, D_t, (8/9)-depth log(4/|D|)/log(p/q), k_t..k_(t+4), relay length of z'_t (bits)
+     t =    343  D = -8.058e-04  ceiling-depth   72.3  kicks [-1, 1, -1, 2, 0]  relay 1 steps  (71 bits)
+     t =     65  D = +1.578e-03  ceiling-depth   66.5  kicks [0, -1, 2, 1, -3]  relay 2 steps  (24 bits)
+     t =     66  D = +1.775e-03  ceiling-depth   65.5  kicks [-1, 2, 1, -3, -1]  relay 1 steps  (24 bits)
+     t =     17  D = -4.417e-03  ceiling-depth   57.8  kicks [-2, 1, 0, 3, -2]  relay 1 steps  (15 bits)
+     t =     83  D = -5.048e-03  ceiling-depth   56.7  kicks [1, 1, -1, 0, -3]  relay 1 steps  (27 bits)
+     t =     74  D = +7.464e-03  ceiling-depth   53.4  kicks [2, -2, 1, -1, 1]  relay 1 steps  (25 bits)
+     t =    472  D = +8.908e-03  ceiling-depth   51.9  kicks [-1, 1, -1, 1, 2]  relay 1 steps  (93 bits)
+     t =    352  D = -9.463e-03  ceiling-depth   51.3  kicks [-1, 1, 0, 0, -1]  relay 1 steps  (72 bits)
+     t =    251  D = +1.474e-02  ceiling-depth   47.6  kicks [1, 0, -3, 1, -1]  relay 1 steps  (55 bits)
+     t =    148  D = -1.502e-02  ceiling-depth   47.4  kicks [1, -2, 3, -3, 1]  relay 1 steps  (38 bits)
+     t =    145  D = -2.152e-02  ceiling-depth   44.4  kicks [1, -2, 1, 1, -2]  relay 1 steps  (37 bits)
+     t =      7  D = +2.530e-02  ceiling-depth   43.0  kicks [1, -2, 1, 1, -3]  relay 1 steps  (14 bits)
+     t =    402  D = -2.622e-02  ceiling-depth   42.7  kicks [-1, 1, 0, 0, -1]  relay 1 steps  (81 bits)
+     t =    559  D = -3.233e-02  ceiling-depth   40.9  kicks [2, -2, 2, -3, 2]  relay 1 steps  (108 bits)
+     t =     40  D = -3.458e-02  ceiling-depth   40.3  kicks [0, 0, -2, 3, -1]  relay 3 steps  (19 bits)
+     t =     41  D = -3.891e-02  ceiling-depth   39.3  kicks [0, -2, 3, -1, 1]  relay 2 steps  (19 bits)
+     t =     42  D = -4.377e-02  ceiling-depth   38.3  kicks [-2, 3, -1, 1, -2]  relay 1 steps  (20 bits)
+     t =    427  D = -4.639e-02  ceiling-depth   37.8  kicks [0, 0, 1, 0, 0]  relay 3 steps  (85 bits)
+     t =    117  D = -4.750e-02  ceiling-depth   37.6  kicks [-1, 1, -1, 0, 1]  relay 1 steps  (32 bits)
+     t =    451  D = -4.795e-02  ceiling-depth   37.6  kicks [-2, 1, 1, 0, 0]  relay 1 steps  (89 bits)
+   (71 s)
+-- xi_B5* [108252,108253]: 615 certified steps, 614 kicks, D on 555 steps
+   max |D_(t+1) - (p/q) D_t - k_t| = 4.44e-16 (float tail error)
+   kick histogram: {-1: 146, 0: 317, 1: 151};  P(k = 0) = 0.5163
+   zero-runs: 153 runs, length histogram {1: 77, 2: 37, 3: 17, 4: 7, 5: 6, 6: 7, 7: 1, 8: 1}; longest 8
+   unconstrained relay length of z'_t == 1 + (zero-run from t): 613 of 613 steps (mismatches 0)
+   k_t = 0 <=> (n_t even on L) or (n_t odd on l): 614 of 614
+   P(k_t = 0 | |D_t| < 1.0) = 0.5297 over 538 steps
+   P(k_t = 0 | |D_t| < 0.25) = 0.7483 over 143 steps
+   P(k_t = 0 | |D_t| < 0.05) = 0.6667 over 18 steps
+   20 smallest |D_t|:  t, D_t, (8/9)-depth log(4/|D|)/log(p/q), k_t..k_(t+4), relay length of z'_t (bits)
+     t =    151  D = -9.468e-03  ceiling-depth   24.0  kicks [0, 1, -1, -1, 1]  relay 2 steps  (66 bits)
+     t =    365  D = +1.111e-02  ceiling-depth   23.3  kicks [0, -1, 1, 0, 0]  relay 2 steps  (135 bits)
+     t =    152  D = -1.183e-02  ceiling-depth   23.0  kicks [1, -1, -1, 1, -1]  relay 1 steps  (66 bits)
+     t =    366  D = +1.388e-02  ceiling-depth   22.3  kicks [-1, 1, 0, 0, 0]  relay 1 steps  (135 bits)
+     t =    163  D = +1.984e-02  ceiling-depth   20.7  kicks [0, 0, -1, 1, 0]  relay 3 steps  (70 bits)
+     t =    445  D = -2.219e-02  ceiling-depth   20.2  kicks [0, 1, -1, 0, 0]  relay 2 steps  (160 bits)
+     t =    164  D = +2.480e-02  ceiling-depth   19.7  kicks [0, -1, 1, 0, 0]  relay 2 steps  (70 bits)
+     t =    408  D = -2.495e-02  ceiling-depth   19.6  kicks [0, -1, 1, 0, 0]  relay 2 steps  (149 bits)
+     t =    446  D = -2.774e-02  ceiling-depth   19.2  kicks [1, -1, 0, 0, 0]  relay 1 steps  (161 bits)
+     t =    165  D = +3.099e-02  ceiling-depth   18.7  kicks [-1, 1, 0, 0, 0]  relay 1 steps  (70 bits)
+     t =    409  D = -3.118e-02  ceiling-depth   18.6  kicks [-1, 1, 0, 0, 1]  relay 1 steps  (149 bits)
+     t =    277  D = +3.295e-02  ceiling-depth   18.4  kicks [0, 0, 0, 1, -1]  relay 4 steps  (106 bits)
+     t =    499  D = +4.117e-02  ceiling-depth   17.4  kicks [0, -1, 0, 1, 1]  relay 2 steps  (178 bits)
+     t =    278  D = +4.119e-02  ceiling-depth   17.4  kicks [0, 0, 1, -1, 0]  relay 3 steps  (107 bits)
+     t =    235  D = -4.427e-02  ceiling-depth   17.1  kicks [0, 0, 0, 0, 0]  relay 9 steps  (93 bits)
+     t =     40  D = -4.437e-02  ceiling-depth   17.1  kicks [-1, 1, 0, 1, 0]  relay 1 steps  (30 bits)
+     t =    293  D = -4.662e-02  ceiling-depth   16.8  kicks [0, 0, -1, 1, 0]  relay 3 steps  (112 bits)
+     t =    246  D = +4.707e-02  ceiling-depth   16.8  kicks [0, 0, 0, -1, 0]  relay 4 steps  (96 bits)
+     t =    500  D = +5.147e-02  ceiling-depth   16.4  kicks [-1, 0, 1, 1, 0]  relay 1 steps  (178 bits)
+     t =    279  D = +5.149e-02  ceiling-depth   16.4  kicks [0, 1, -1, 0, 0]  relay 2 steps  (107 bits)
+   (71 s)
+-- pooled fresh B32 phantoms: 36 survivor orbits from 120 cells, H = 260; 7164 kicks
+   kick histogram {-3: 391, -2: 837, -1: 1447, 0: 1762, 1: 1494, 2: 857, 3: 376};  P(k = 0) = 0.2460;  P(k = 0 | |D| < 0.25) = 0.3111 (1122 steps)
+   zero-run histogram {1: 1016, 2: 260, 3: 45, 4: 19, 5: 2};  relay of z' at run starts == 1 + run: 1342 of 1342
+-- pooled fresh B5 phantoms: 60 survivor orbits from 250 cells, H = 260; 11940 kicks
+   kick histogram {-1: 2998, 0: 5961, 1: 2981};  P(k = 0) = 0.4992;  P(k = 0 | |D| < 0.25) = 0.7186 (2822 steps)
+   zero-run histogram {1: 1466, 2: 715, 3: 400, 4: 175, 5: 90, 6: 18, 7: 36, 8: 6, 9: 14, 10: 5, 13: 1, 14: 4};  relay of z' at run starts == 1 + run: 2930 of 2930
+(71 s)

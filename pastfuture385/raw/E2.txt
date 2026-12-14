@@ -1,0 +1,41 @@
+== E2 over F_3: c_k = (-1)^k S_k, c_k^even = (-1)^(k-1) E_k (mod 3)
+k= 1: direct S_k = 0, E_k = 0 | closed-form S_k = 0, E_k = 0, w_k mod 9 = 1 | c_k = 0 (0), c_k^even = 0
+k= 2: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 1 (+1), c_k^even = 2
+k= 3: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 2 (-1), c_k^even = 1
+k= 4: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 1 (+1), c_k^even = 2
+k= 5: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 2 (-1), c_k^even = 1
+k= 6: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 1 (+1), c_k^even = 2
+k= 7: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 2 (-1), c_k^even = 1
+k= 8: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 1 (+1), c_k^even = 2
+k= 9: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 2 (-1), c_k^even = 1
+k=10: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 1 (+1), c_k^even = 2
+k=11: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 2 (-1), c_k^even = 1
+k=12: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 1 (+1), c_k^even = 2
+k=13: direct S_k = 1, E_k = 1 | closed-form S_k = 1, E_k = 1, w_k mod 9 = 7 | c_k = 2 (-1), c_k^even = 1
+direct sums k = 1..13: 0.26 s (largest: 2*3^12 = 1,062,882 points)
+closed form k = 2..400: S_k = E_k = 1 and w_k = 7 mod 9 except at: []
+
+== cross-check against full tensor interpolation over {0,1} x F_3^k (variables r0, a_0..a_{k-1})
+k=1: deg d_k = 2; a_(k-1) degrees present [1] (linear: True); deg g_k = -1, top monomials [] (predicted coefficient 0); even slice deg -1, tops [] (predicted 0)
+k=2: deg d_k = 3; a_(k-1) degrees present [0, 1] (linear: True); deg g_k = 3, top monomials [((1, 2), 1)] (predicted coefficient 1); even slice deg 2, tops [((2,), 2)] (predicted 2)
+k=3: deg d_k = 5; a_(k-1) degrees present [0, 1] (linear: True); deg g_k = 5, top monomials [((1, 2, 2), 2)] (predicted coefficient 2); even slice deg 4, tops [((2, 2), 1)] (predicted 1)
+k=4: deg d_k = 7; a_(k-1) degrees present [0, 1] (linear: True); deg g_k = 7, top monomials [((1, 2, 2, 2), 1)] (predicted coefficient 1); even slice deg 6, tops [((2, 2, 2), 2)] (predicted 2)
+k=5: deg d_k = 9; a_(k-1) degrees present [0, 1] (linear: True); deg g_k = 9, top monomials [((1, 2, 2, 2, 2), 2)] (predicted coefficient 2); even slice deg 8, tops [((2, 2, 2, 2), 1)] (predicted 1)
+k=6: deg d_k = 11; a_(k-1) degrees present [0, 1] (linear: True); deg g_k = 11, top monomials [((1, 2, 2, 2, 2, 2), 1)] (predicted coefficient 1); even slice deg 10, tops [((2, 2, 2, 2, 2), 2)] (predicted 2)
+k=7: deg d_k = 13; a_(k-1) degrees present [0, 1] (linear: True); deg g_k = 13, top monomials [((1, 2, 2, 2, 2, 2, 2), 2)] (predicted coefficient 2); even slice deg 12, tops [((2, 2, 2, 2, 2, 2), 1)] (predicted 1)
+
+== the F_5 twin: n = r0 + 4 sum a_j 5^j; top monomial r0^3 a_0^4 .. a_(k-2)^4
+k=1: direct top coef = 1, even-slice top coef = 0 | closed form 1, 0
+k=2: direct top coef = 3, even-slice top coef = 1 | closed form 3, 1
+k=3: direct top coef = 2, even-slice top coef = 4 | closed form 2, 4
+k=4: direct top coef = 3, even-slice top coef = 1 | closed form 3, 1
+k=5: direct top coef = 2, even-slice top coef = 4 | closed form 2, 4
+k=6: direct top coef = 3, even-slice top coef = 1 | closed form 3, 1
+k=7: direct top coef = 2, even-slice top coef = 4 | closed form 2, 4
+k=8: direct top coef = 3, even-slice top coef = 1 | closed form 3, 1
+unsigned weighted sums (sign (-1)^(k-1) stripped), closed form k = 2..300: constant (2, 4); exceptions []
+so c_k^(5) = (-1)^(k-1) * 2 and c_k^(5,even) = (-1)^(k-1) * 4 (mod 5) for every k >= 2
+k=1: top digit a_(k-1) degrees present [0, 1]; deg g_k = 3 (max 3), tops [((3,), 1)]; even slice deg -1, tops []
+k=2: top digit a_(k-1) degrees present [0, 1]; deg g_k = 7 (max 7), tops [((3, 4), 3)]; even slice deg 4, tops [((4,), 1)]
+k=3: top digit a_(k-1) degrees present [0, 1]; deg g_k = 11 (max 11), tops [((3, 4, 4), 2)]; even slice deg 8, tops [((4, 4), 4)]
+k=4: top digit a_(k-1) degrees present [0, 1]; deg g_k = 15 (max 15), tops [((3, 4, 4, 4), 3)]; even slice deg 12, tops [((4, 4, 4), 1)]

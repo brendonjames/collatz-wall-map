@@ -1,0 +1,32 @@
+real tube (5,4) snapshot t = 50049, 9393 pieces; model sample 1000000 pieces
+mean length: real 0.178819  model 0.176085
+heaviest exact atoms of the real tube, with the model mass at the same length:
+  l = 3/20           = 0.150000   real 0.0974   model 0.0972
+  l = 3/16           = 0.187500   real 0.0482   model 0.0488
+  l = 7/80           = 0.087500   real 0.0311   model 0.0311
+  l = 2/5            = 0.400000   real 0.0283   model 0.0257
+  l = 15/64          = 0.234375   real 0.0263   model 0.0246
+  l = 7/64           = 0.109375   real 0.0234   model 0.0239
+  l = 17/80          = 0.212500   real 0.0225   model 0.0234
+  l = 35/256         = 0.136719   real 0.0166   model 0.0158
+  l = 17/64          = 0.265625   real 0.0132   model 0.0114
+  l = 75/256         = 0.292969   real 0.0120   model 0.0125
+  l = 3/320          = 0.009375   real 0.0101   model 0.0091
+  l = 175/1024       = 0.170898   real 0.0092   model 0.0093
+  l = 43/320         = 0.134375   real 0.0090   model 0.0077
+  l = 1/2            = 0.500000   real 0.0080   model 0.0066
+share of pieces sitting on an atom of mass >= 0.5%: real 0.425  model 0.431
+histogram, bins [a, b) with edges shifted up by 1e-6 so lattice atoms land in the bin they visibly start:
+  [0.0000, 0.0500)  real 0.1383  model 0.1451
+  [0.0500, 0.1000)  real 0.1660  model 0.1690
+  [0.1000, 0.1500)  real 0.2461  model 0.2413
+  [0.1500, 0.2000)  real 0.1238  model 0.1265
+  [0.2000, 0.2500)  real 0.1069  model 0.1046
+  [0.2500, 0.3000)  real 0.0664  model 0.0660
+  [0.3000, 0.3500)  real 0.0322  model 0.0321
+  [0.3500, 0.4000)  real 0.0564  model 0.0533
+  [0.4000, 0.4500)  real 0.0110  model 0.0127
+  [0.4500, 0.5000)  real 0.0270  model 0.0247
+  [0.5000, 0.5500)  real 0.0055  model 0.0064
+  [0.5500, 0.6000)  real 0.0079  model 0.0065
+  [0.6000, 1.0000)  real 0.0125  model 0.0118

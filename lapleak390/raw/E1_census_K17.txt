@@ -1,0 +1,124 @@
+#### E1 exact weight tax of B_{3,2} loops.  rho = one-density of the 2-adic tape of x(W) (exact), tax = rho*Kb per lap,
+#### yield = long steps per lap / tax.  Integer x(W) (Dr = 1) pays zero tax.
+== (Kb, U) = (8, 5): D = 13, leak 0.0751874963942 bits/lap, 12 words, 0 with integer x(W), 0.0 s
+   (Dr, one-density rho) classes: (Dr=13, rho=1/2): 12
+   BEST yield  LLS: l=2, gcd=1, Dr=13, period 12, rho=1/2 -> tax 4 bits/lap, yield l/tax = 1/2 = 0.5000 long steps per weight bit  (cone saddle 4.2553: ratio 8.51x)
+   WORST yield LLS: rho=1/2, yield 0.5000
+     LLS          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     LlS          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     lLS          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     llS          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     LSL          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     LSl          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     lSL          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     lSl          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     SLL          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     SLl          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     SlL          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+     Sll          l=2 gcd(C,D)=1 Dr=13 period=12 rho=1/2 yield=0.5000
+   real-map shadow LLS x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 52 = 4.333 per lap (Kb = 8); x(W) = 319/13
+   real-map shadow LlS x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 49 = 4.083 per lap (Kb = 8); x(W) = 415/13
+   real-map shadow lLS x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 49 = 4.083 per lap (Kb = 8); x(W) = 427/13
+   real-map shadow llS x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 51 = 4.250 per lap (Kb = 8); x(W) = 523/13
+   real-map shadow LSL x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 50 = 4.167 per lap (Kb = 8); x(W) = 367/13
+   real-map shadow LSl x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 52 = 4.333 per lap (Kb = 8); x(W) = 495/13
+   real-map shadow lSL x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 50 = 4.167 per lap (Kb = 8); x(W) = 475/13
+   real-map shadow lSl x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 48 = 4.000 per lap (Kb = 8); x(W) = 603/13
+   real-map shadow SLL x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 51 = 4.250 per lap (Kb = 8); x(W) = 421/13
+   real-map shadow SLl x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 50 = 4.167 per lap (Kb = 8); x(W) = 549/13
+   real-map shadow SlL x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 48 = 4.000 per lap (Kb = 8); x(W) = 565/13
+   real-map shadow Sll x 12 laps: X = x(W) mod 2^96 + 2^99, letters match W^R: True; weight of X = 49 = 4.083 per lap (Kb = 8); x(W) = 693/13
+
+== (Kb, U) = (27, 17): D = 5077565, leak 0.0556374877403 bits/lap, 38400 words, 0 with integer x(W), 1.8 s
+   (Dr, one-density rho) classes: (Dr=14303, rho=3529/7151): 60, (Dr=14303, rho=3622/7151): 60, (Dr=71515, rho=14209/28604): 180, (Dr=71515, rho=14395/28604): 210, (Dr=1015513, rho=125096/250285): 3620, (Dr=1015513, rho=125189/250285): 3980, (Dr=5077565, rho=500477/1001140): 14810, (Dr=5077565, rho=500663/1001140): 15480
+   BEST yield  lLllLllSLH: l=8, gcd=355, Dr=14303, period 7151, rho=3529/7151 -> tax 95283/7151 bits/lap, yield l/tax = 57208/95283 = 0.6004 long steps per weight bit  (cone saddle 4.2553: ratio 7.09x)
+   WORST yield LLlllLSSlS: rho=3622/7151, yield 0.5119
+     LLLLLLLSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500663/1001140 yield=0.5184
+     LLLLLLlSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500663/1001140 yield=0.5184
+     LLLLLlLSSS   l=7 gcd(C,D)=5 Dr=1015513 period=250285 rho=125096/250285 yield=0.5187
+     LLLLLllSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500663/1001140 yield=0.5184
+     LLLLlLLSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500663/1001140 yield=0.5184
+     LLLLlLlSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500663/1001140 yield=0.5184
+     LLLLllLSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500663/1001140 yield=0.5184
+     LLLLlllSSS   l=7 gcd(C,D)=5 Dr=1015513 period=250285 rho=125096/250285 yield=0.5187
+     LLLlLLLSSS   l=7 gcd(C,D)=1 Dr=5077565 period=1001140 rho=500477/1001140 yield=0.5186
+     LLLlLLlSSS   l=7 gcd(C,D)=5 Dr=1015513 period=250285 rho=125096/250285 yield=0.5187
+   real-map shadow LLLLLLLSSS x 8 laps: X = x(W) mod 2^216 + 2^219, letters match W^R: True; weight of X = 108 = 13.500 per lap (Kb = 27); x(W) = 440179919/5077565
+   real-map shadow lLllLllSLH x 8 laps: X = x(W) mod 2^216 + 2^219, letters match W^R: True; weight of X = 108 = 13.500 per lap (Kb = 27); x(W) = 626620795/5077565
+
+#### complete small spectrum: every contracting word (2^Kb > 3^U, at least one S/L letter) with Kb <= 17
+ Kb   U     leak     words int x(W)  best yield best word                Dr      rho   min rho
+  4   2   0.8301         5        1      0.7500 LH                        7      1/3   1/3
+  5   2     1.83         9        0      0.5500 LHH                      23     4/11   4/11
+  5   3   0.2451         4        2      0.4000 LS                        5      1/2   1/2
+  6   2     2.83        14        0      0.3333 LHHH                     11      1/2   2/5
+  6   3    1.245        13        1      0.3333 LSH                      37      1/2   1/2
+  7   2     3.83        20        0      0.2449 LHHHH                   119     7/12   3/8
+  7   3    2.245        28        0      0.2857 LSHH                    101      1/2   1/2
+  7   4   0.6601        18        0      0.7302 LLH                      47     9/23   9/23
+  8   2     4.83        27        0      0.2250 LHHHHH                  247      5/9   4/9
+  8   3    3.245        50        0      0.2500 LSHHH                   229      1/2   1/2
+  8   4     1.66        49        1      0.7500 LHLH                      7      1/3   1/3
+  8   5  0.07519        12        0      0.5000 LLS                      13      1/2   1/2
+  9   2     5.83        35        0      0.2425 LHHHHHH                 503  115/251   115/251
+  9   3    4.245        80        0      0.2667 LHHHHS                  485     5/12   5/16
+  9   4     2.66       105        0      0.5309 lLHHH                   431    18/43   13/43
+  9   5    1.075        56        0      0.4444 LLSH                    269      1/2   1/2
+ 10   2     6.83        44        0      0.2000 LHHHHHHH                203      1/2   1/2
+ 10   3    5.245       119        0      0.2000 LSHHHHH                 997      1/2   1/2
+ 10   4     3.66       195        0      0.5500 LHHLHH                   23     4/11   4/11
+ 10   5    2.075       161        1      0.5000 llHHS                    71      2/5   2/5
+ 10   6   0.4902        56        2      0.6444 LLlH                    295    27/58   27/58
+ 11   2     7.83        54        0      0.1741 LHHHHHHHH              2039 532/1019   487/1019
+ 11   3    6.245       168        0      0.1926 SLHHHHHH               2021   76/161   76/161
+ 11   4     4.66       329        0      0.4106 llHHHHH                1967    31/70   31/70
+ 11   5    3.075       366        0      0.3679 LLSHHH                 1805  169/342   169/342
+ 11   6     1.49       210        0      0.5854 lLlHH                  1319  307/659   307/659
+ 12   2     8.83        65        0      0.1652 LHHHHHHHHH             4087  111/220   79/165
+ 12   3    7.245       228        0      0.1667 LSHHHHHHH              4069      1/2   1/2
+ 12   4     5.66       518        0      0.3704 LHHlHHHH               4015     9/20   1/3
+ 12   5    4.075       721        0      0.3333 LLSHHHH                3853      1/2   1/2
+ 12   6     2.49       581        1      0.8182 LlHHlH                 3367    11/36   11/36
+ 12   7   0.9053       200        0      0.5033 LllSH                  1909  224/451   224/451
+ 13   2     9.83        77        0      0.1539 LHHHHHHHHHH            8183 871/1743   124/249
+ 13   3    8.245       300        0      0.1567 lSHHHHHHHH             1633    27/55   27/55
+ 13   4     6.66       774        0      0.3172 LHHLHHHHH              8111 1967/4055   1967/4055
+ 13   5    5.075      1288        0      0.3077 LLSHHHHH               7949      1/2   1/2
+ 13   6     3.49      1337        0      0.4919 lllHHHH                7463  137/292   31/73
+ 13   7    1.905       732        0      0.4615 LLLSHH                 6005      1/2   1/2
+ 13   8   0.3203       160        0      0.7648 LHLLl                  1631    35/87   10/29
+ 14   2    10.83        90        0      0.1418 lHHHHHHHHHHH          16375  131/260   63/130
+ 14   3    9.245       385        0      0.1503 LHHHHSHHHHH            1487  353/743   353/743
+ 14   4     7.66      1110        0      0.3185 LHlHHHHHHH             2329   61/136   3/8
+ 14   5    6.075      2142        0      0.2857 LLSHHHHHH             16141      1/2   1/2
+ 14   6     4.49      2716        0      0.7143 SHHSLHlH                 31      1/5   1/5
+ 14   7    2.905      2045        1      0.4286 LLLSHHH               14197      1/2   1/2
+ 14   8     1.32       780        0      0.7302 LLHLLH                   47     9/23   9/23
+ 15   2    11.83       104        0      0.1325 lHHHHHHHHHHHH         32759  463/920   111/230
+ 15   3    10.25       484        0      0.1333 LSHHHHHHHHHH          32741      1/2   1/2
+ 15   4     8.66      1540        0      0.2690 LLHHHHHHHHH           32687 8100/16343   8100/16343
+ 15   5    7.075      3372        0      0.2667 LLSHHHHHHH            32525      1/2   1/2
+ 15   6     5.49      5040        0      0.5500 LHHLHHLHH                23     4/11   4/11
+ 15   7    3.905      4824        0      0.4211 llLSHHHH              30581 889/1872   889/1872
+ 15   8     2.32      2674        0      0.5967 LlHLHLH                 359   80/179   80/179
+ 15   9   0.7353       640        2      0.5333 LLLLSH                13085      1/2   1/2
+ 16   2    12.83       119        0      0.1236 LHHHHHHHHHHHHH        65527   91/180   973/1980
+ 16   3    11.25       598        0      0.1320 SHHHHHHHHHHHL         65509   71/150   7/15
+ 16   4     9.66      2079        0      0.2746 lHHHHlHHHHHH          65455   71/156   4/9
+ 16   5    8.075      5082        0      0.2500 LLSHHHHHHHH           65293      1/2   1/2
+ 16   6     6.49      8730        0      0.3917 llHHHLHHHH            64807    45/94   45/94
+ 16   7    4.905     10116        0      0.3909 llLHHSHHH              5759  106/221   5/12
+ 16   8     3.32      7393        1      0.7500 lLlHHLHH               2359      1/3   1/3
+ 16   9    1.735      2884        0      0.5000 LLLLSHH               45853      1/2   1/2
+ 16  10   0.1504       432        0      0.6471 LlllLH                 6487  481/996   481/996
+ 17   2    13.83       135        0      0.1181 LHHHHHHHHHHHHHH      131063 32653/65531   32653/65531
+ 17   3    12.25       728        0      0.1236 lHSHHHHHHHHHHH       131045 1039/2184   173/364
+ 17   4    10.66      2743        0      0.2388 LLHHHHHHHHHHH        130991 3457/7017   3457/7017
+ 17   5    9.075      7392        0      0.2353 LLSHHHHHHHHH         130829      1/2   1/2
+ 17   6     7.49     14322        0      0.3545 LLlHHHHHHHH          130343 32443/65171   32443/65171
+ 17   7    5.905     19440        0      0.3529 LLLSHHHHHH           128885      1/2   1/2
+ 17   8     4.32     17649        0      0.8627 LHHHllHHl                89     3/11   3/11
+ 17   9    2.735      9648        0      0.4763 lLLlHSHH               3841    41/83   41/83
+ 17  10     1.15      2632        0      0.5935 LLLLlHH               72023 956/1929   956/1929
+GLOBAL best yield for Kb <= 17: 0.8627 long steps per weight bit, word LHHHllHHl at (17, 8), Dr 89, rho 3/11
+integer periodic points found (Dr = 1), all Kb <= KMAX: listed in E1_integer_loops.txt

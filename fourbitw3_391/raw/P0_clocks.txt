@@ -1,0 +1,7 @@
+p 5 ord2 4 ord3 4 = 2^2  ord2^3/p 12.8
+p 17 ord2 8 ord3 16 = 2^4  ord2^3/p 30.12
+p 41 ord2 20 ord3 8 = 2^3  ord2^3/p 195.1
+p 193 ord2 96 ord3 16 = 2^4  ord2^3/p 4584
+p 257 ord2 16 ord3 256 = 2^8  ord2^3/p 15.94
+p 59393 ord2 232 ord3 2048 = 2^11  ord2^3/p 210.2
+p 65537 ord2 32 ord3 65536 = 2^16  ord2^3/p 0.5

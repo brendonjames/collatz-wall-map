@@ -1,0 +1,6 @@
+1003432 EXTINCT 553672 peak 7490 wall 253.79s lane_wall 254s
+916681 EXTINCT 976254 peak 20993 wall 334.61s seg 083547 seg_wall 337s
+975127 EXTINCT 1476946 peak 18572 wall 1850.41s seg 085744 seg_wall 1855s
+736825 EXTINCT 996894 peak 39216 wall 2409.84s seg 092839 seg_wall 2410s
+638527 ALIVE at 450049 (checkpoint, n=25262) stopped at wall budget; 346 pass 2 already had it alive at 500000
+588685 not pushed: started fresh after 454000's OOM, stopped at 200065 (n=11951) at wall budget; 346 pass 2 has it alive at 500000 with n=42145

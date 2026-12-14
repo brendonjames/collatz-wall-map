@@ -1,0 +1,12 @@
+K=8 [NOJ4=0] differing 0 | walk128_374 low walks: jump12 629413 jump4 568185 single 1041239 | big walks: 1888 (jump12 22319 jump4 2868 single 4119) | jump ON tier4 ON entry 127 bits
+K=8 [NOJ4=1] differing 0 | walk128_374 low walks: jump12 640868 jump4 0 single 3176519 | big walks: 1888 (jump12 22418 jump4 0 single 14403) | jump ON tier4 OFF entry 127 bits
+K=8 [V64=1] differing 0 | walk128_374 low walks: jump12 588148 jump4 538025 single 1037920 | big walks: 29119 (jump12 187030 jump4 40536 single 63544) | jump ON tier4 ON entry 63 bits
+K=8 [NOJ4=1 V64=1] differing 0 | walk128_374 low walks: jump12 599391 jump4 0 single 3055104 | big walks: 29119 (jump12 188576 jump4 0 single 207136) | jump ON tier4 OFF entry 63 bits
+K=9 [NOJ4=0] differing 0 | walk128_374 low walks: jump12 13708055 jump4 11777366 single 21419808 | big walks: 45862 (jump12 543560 jump4 67915 single 100078) | jump ON tier4 ON entry 127 bits
+K=9 [NOJ4=1] differing 0 | walk128_374 low walks: jump12 13944842 jump4 0 single 65687828 | big walks: 45862 (jump12 545889 jump4 0 single 343790) | jump ON tier4 OFF entry 127 bits
+K=9 [V64=1] differing 0 | walk128_374 low walks: jump12 12745858 jump4 11085224 single 21350784 | big walks: 666125 (jump12 4307106 jump4 917668 single 1443608) | jump ON tier4 ON entry 63 bits
+K=9 [NOJ4=1 V64=1] differing 0 | walk128_374 low walks: jump12 12977340 jump4 0 single 62913896 | big walks: 666125 (jump12 4341911 jump4 0 single 4696620) | jump ON tier4 OFF entry 63 bits
+K=10 [NOJ4=0] differing 0 | walk128_374 low walks: jump12 306833617 jump4 252240172 single 456248834 | big walks: 1128604 (jump12 13416414 jump4 1661408 single 2453693) | jump ON tier4 ON entry 127 bits
+K=10 [NOJ4=1] differing 0 | walk128_374 low walks: jump12 311895300 jump4 0 single 1404469326 | big walks: 1128604 (jump12 13472488 jump4 0 single 8426437) | jump ON tier4 OFF entry 127 bits
+K=10 [V64=1] differing 0 | walk128_374 low walks: jump12 283923755 jump4 235977868 single 454700750 | big walks: 15552086 (jump12 101235211 jump4 21307769 single 33583557) | jump ON tier4 ON entry 63 bits
+K=10 [NOJ4=1 V64=1] differing 0 | walk128_374 low walks: jump12 288855816 jump4 0 single 1339427490 | big walks: 15552086 (jump12 102021845 jump4 0 single 109375025) | jump ON tier4 OFF entry 63 bits

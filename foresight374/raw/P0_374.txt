@@ -1,0 +1,5 @@
+(a) JUMP4 affine identity: 16 residues x 64 random q (300 bits): failures 0
+    JUMP4 table r: (T^4(r), u4, REQ4) = 0:(0,0,4), 1:(1,2,1), 2:(2,2,2), 3:(2,2,1), 4:(1,1,3), 5:(1,1,3), 6:(4,2,1), 7:(13,3,0), 8:(2,1,3), 9:(17,3,1), 10:(2,1,3), 11:(20,3,0), 12:(8,2,2), 13:(8,2,2), 14:(26,3,1), 15:(80,4,0)
+(b) JUMP4 guard: 5 offset patterns over U < 12095; guarded jumps checked 185, violations 0; refusals 135, of which inside anyway 20 (14.8%)
+(c) tiered 12 -> 4 -> 1 walk vs single steps, 200,000 random cone states (z 400 bits, 127-bit window): mismatches 0; endings {'bits': 32614, 'wall': 167090, 'cap': 0}
+(d) 127-bit entry: low 127 bits of the child from the two low limbs vs full arithmetic, 100,000 random parents: failures 0

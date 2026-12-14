@@ -1,0 +1,18 @@
+7x+1 side P: L=3..30: expected integer necklaces (coin-flip model) 1.677, found 1, chance of <= found if independent: 0.500
+7x+1 side N: L=3..30: expected integer necklaces (coin-flip model) 0.879, found 0, chance of <= found if independent: 0.415
+1
+9x+1 side P: L=3..30: expected integer necklaces (coin-flip model) 0.508, found 0, chance of <= found if independent: 0.602
+9x+1 side N: L=3..30: expected integer necklaces (coin-flip model) 1.546, found 1, chance of <= found if independent: 0.543
+1
+11x+1 side P: L=3..28: expected integer necklaces (coin-flip model) 0.862, found 0, chance of <= found if independent: 0.422
+11x+1 side N: L=3..28: expected integer necklaces (coin-flip model) 0.528, found 0, chance of <= found if independent: 0.590
+0
+13x+1 side P: L=3..27: expected integer necklaces (coin-flip model) 0.538, found 0, chance of <= found if independent: 0.584
+13x+1 side N: L=3..27: expected integer necklaces (coin-flip model) 0.476, found 0, chance of <= found if independent: 0.621
+0
+15x+1 side P: L=3..25: expected integer necklaces (coin-flip model) 1.268, found 1, chance of <= found if independent: 0.638
+15x+1 side N: L=3..25: expected integer necklaces (coin-flip model) 0.251, found 0, chance of <= found if independent: 0.778
+1
+17x+1 side P: L=3..24: expected integer necklaces (coin-flip model) 0.153, found 0, chance of <= found if independent: 0.858
+17x+1 side N: L=3..24: expected integer necklaces (coin-flip model) 1.298, found 1, chance of <= found if independent: 0.628
+1

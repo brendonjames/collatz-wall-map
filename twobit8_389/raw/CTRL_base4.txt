@@ -1,0 +1,1 @@
+refused: 2 has no inverse mod 4 (base is not invertible for the given modulus); the leaf pin 2^i = (1 + T)/Q mod 4^5 cannot be formed, and the census shows why: 4^a + 4^b has base-4 digits {0,1} for every a < b

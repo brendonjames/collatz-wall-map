@@ -1,0 +1,5 @@
+x = 0 from word H (Kb=1, U=0)
+x = 1 from word S (Kb=2, U=1)
+x = 7 from word lS (Kb=5, U=3)
+x = 9 from word Sl (Kb=5, U=3)
+distinct integer periodic points: [0, 1, 7, 9]

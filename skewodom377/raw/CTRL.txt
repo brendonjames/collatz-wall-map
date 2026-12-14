@@ -1,0 +1,4 @@
+# CTRL: negative and positive integer sweeps in the ceiling chart (survival of the abstract Z-bar condition)
+x0 in [1, 200001): longest life 39 at x0 = 8101; survivors to step 400: []
+x0 in [-16777216, 0): longest life 62 at x0 = -2747123; survivors to step 400: []
+347 E2.4 ladder check (run = steps survived): 1:4, 4:12, 53:25, 149:29, 8101:39

@@ -1,0 +1,56 @@
+m=3 L=8 U=5 |D|=13 sign=+ mode=exhaustive
+words=56 r==0: 0
+distinct residues hit=12 of 13 (0.9231)
+multiplicity histogram (residues hit k times, k=0..7,>=8): 1 0 0 3 4 1 2 2 0
+p=13 divides r: 0 (0.00000 vs 1/p=0.07692)
+gcd-class histogram (bitmask over primes): 0:56 1:0
+nearest residue to 0: 1 word_bits=59
+residue deciles: 3 4 7 7 7 5 7 4 6 6
+
+m=3 L=19 U=12 |D|=7153 sign=- mode=exhaustive
+words=50388 r==0: 0
+distinct residues hit=7152 of 7153 (0.9999)
+multiplicity histogram (residues hit k times, k=0..7,>=8): 1 29 129 322 643 950 1071 1105 2903
+p=23 divides r: 2223 (0.04412 vs 1/p=0.04348)
+p=311 divides r: 152 (0.00302 vs 1/p=0.00322)
+gcd-class histogram (bitmask over primes): 0:48013 1:2223 2:152 3:0
+nearest residue to 0: 1 word_bits=168831
+residue deciles: 5193 4960 5010 5109 4976 5090 5065 5118 4927 4940
+
+m=3 L=27 U=17 |D|=5077565 sign=+ mode=exhaustive
+words=8436285 r==0: 0
+distinct residues hit=4163998 of 5077565 (0.8201)
+multiplicity histogram (residues hit k times, k=0..7,>=8): 913567 1619970 1379599 752056 295228 89465 22153 4618 909
+p=5 divides r: 1656369 (0.19634 vs 1/p=0.20000)
+p=71 divides r: 115020 (0.01363 vs 1/p=0.01408)
+p=14303 divides r: 621 (0.00007 vs 1/p=0.00007)
+gcd-class histogram (bitmask over primes): 0:6687225 1:1633473 2:92205 3:22761 4:432 5:135 6:54 7:0
+nearest residue to 0: 1 word_bits=21429055
+residue deciles: 844898 844620 843952 842208 843678 844351 843359 843082 842722 843415
+
+m=3 L=46 U=29 |D|=1738366812781 sign=+ mode=sample
+words=50000000 r==0: 0
+p=39409 divides r: 1281 (0.00003 vs 1/p=0.00003)
+p=44110909 divides r: 0 (0.00000 vs 1/p=0.00000)
+gcd-class histogram (bitmask over primes): 0:49998719 1:1281 2:0 3:0
+nearest residue to 0: 9918 word_bits=34556357271211
+residue deciles: 4997852 4999653 5000140 5000181 5000704 4997669 4998854 5000352 5000057 5004538
+
+m=5 L=7 U=3 |D|=3 sign=+ mode=exhaustive
+words=35 r==0: 14
+distinct residues hit=3 of 3 (1.0000)
+multiplicity histogram (residues hit k times, k=0..7,>=8): 0 0 0 0 0 0 0 0 3
+p=3 divides r: 14 (0.40000 vs 1/p=0.33333)
+gcd-class histogram (bitmask over primes): 0:21 1:14
+nearest residue to 0: 0 word_bits=7
+residue deciles: 14 0 0 12 0 0 9 0 0 0
+
+m=5 L=30 U=13 |D|=146961301 sign=- mode=exhaustive
+words=119759850 r==0: 0
+distinct residues hit=82567778 of 146961301 (0.5618)
+multiplicity histogram (residues hit k times, k=0..7,>=8): 64393523 53801249 21804604 5700797 1081451 158984 18740 1793 160
+p=199 divides r: 602910 (0.00503 vs 1/p=0.00503)
+p=738499 divides r: 60 (0.00000 vs 1/p=0.00000)
+gcd-class histogram (bitmask over primes): 0:119156880 1:602910 2:60 3:0
+nearest residue to 0: 1 word_bits=981936265
+residue deciles: 11983400 11983618 11984931 11977674 11971591 11968356 11964384 11962776 11975782 11987338

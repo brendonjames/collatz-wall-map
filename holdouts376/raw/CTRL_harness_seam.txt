@@ -1,0 +1,7 @@
+  [ok] greedy {2,3} cascade K=4, N=300: V_K=28, 58 super-increasing terms, binary tail 51 bits
+  [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+  [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+SELFTEST PASSED
+  [ok] K15  real-shadow bridge (335): z = y + 7 gives z -> (9z + 2 sigma)/8; z0 + sum (8/9)^(s+1) sigma_s / 4 = (8/9)^n z_n exactly; L steps land in [0, 4/9], l steps in [5/9, 1], edges attained; only 2 of 8 residues relay per step vs C2, where every odd u >= 3 relays forever  (0.077 s)
+         -> shadow identity exact on every relay below 2^14; extreme shadows hit 4/9 and 5/9 exactly; 2^m of 8^m residues relay m steps; C2: 99 odd seeds relay 200 steps
+VERIFY PASSED: 45 of 45 checks in 2.69 s

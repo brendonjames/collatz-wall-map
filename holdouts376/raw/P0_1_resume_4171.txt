@@ -1,0 +1,8 @@
+P0.1 checkpoint-resume exactness, windowtube375 B=128, cell [4171,4172]
+uninterrupted 0 -> extinction vs 0 -> checkpoint at t=100097 (block start) -> resume -> extinction
+checkpoint header: W 100097 1022 4986 128 0
+STEPS (t N exactW) uninterrupted: 226798 lines md5 e9f2d46cdda479a37d8e2a067635f3b2; joined: md5 e9f2d46cdda479a37d8e2a067635f3b2 -> IDENTICAL
+last-survivor lines: IDENTICAL
+EXTINCT 226797 peak 4986 
+LASTW t=226796 s=108 H=23a13fd7f2444acf9356dbb28fea3b16fb54fca6ca55262098425fddaebd989fe4a28bd48f613f927593f660a91b1df8be75d7e5156096b1c0e835b58d46f069573e1d77afd953d9c0fed38eee80dbe3ff6edd33f13c1a99a
+375 reference md5 for this cell: e9f2d46cdda479a37d8e2a067635f3b2

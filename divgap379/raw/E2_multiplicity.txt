@@ -1,0 +1,39 @@
+m=3 L=8 U=5 |D|=13 sign=+ mode=exhaustive
+  mean hits per residue 4.3077
+  k:                 0          1          2          3          4          5          6          7        >=8
+  observed:          1          0          0          3          4          1          2          2          0
+  random:            0          1          2          2          3          2          2          1          1
+  shuffled:          0          1          1          6          1          0          1          2          1   (same number of uniform random residues: the harness baseline)
+  empty residues: observed 1, random model 0, excess coverage -1
+
+m=3 L=19 U=12 |D|=7153 sign=- mode=exhaustive
+  mean hits per residue 7.0443
+  k:                 0          1          2          3          4          5          6          7        >=8
+  observed:          1         29        129        322        643        950       1071       1105       2903
+  random:            6         44        155        364        640        902       1059       1066       2918
+  shuffled:         10         54        165        356        643        892       1055       1019       2959   (same number of uniform random residues: the harness baseline)
+  empty residues: observed 1, random model 6, excess coverage 5
+
+m=3 L=27 U=17 |D|=5077565 sign=+ mode=exhaustive
+  mean hits per residue 1.6615
+  k:                 0          1          2          3          4          5          6          7        >=8
+  observed:     913567    1619970    1379599     752056     295228      89465      22153       4618        909
+  random:       964013    1601690    1330590     736917     306094     101714      28166       6685       1695
+  shuffled:     963645    1601092    1331904     736255     306934     101659      27945       6487       1644   (same number of uniform random residues: the harness baseline)
+  empty residues: observed 913567, random model 964013, excess coverage 50446
+
+m=5 L=7 U=3 |D|=3 sign=+ mode=exhaustive
+  mean hits per residue 11.6667
+  k:                 0          1          2          3          4          5          6          7        >=8
+  observed:          0          0          0          0          0          0          0          0          3
+  random:            0          0          0          0          0          0          0          0          3
+  shuffled:          0          0          0          0          0          0          0          0          3   (same number of uniform random residues: the harness baseline)
+  empty residues: observed 0, random model 0, excess coverage 0
+
+m=5 L=30 U=13 |D|=146961301 sign=- mode=exhaustive
+  mean hits per residue 0.8149
+  k:                 0          1          2          3          4          5          6          7        >=8
+  observed:   64393523   53801249   21804604    5700797    1081451     158984      18740       1793        160
+  random:     65056876   53015329   21601292    5867684    1195405     194829      26461       3080        345
+  empty residues: observed 64393523, random model 65056876, excess coverage 663353
+

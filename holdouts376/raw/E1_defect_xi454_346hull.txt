@@ -1,0 +1,3 @@
+xi**** (346 hull, 2226 common digits): itinerary certified 4000 steps, L fraction 0.4995
+D_0 = -1.277419400879302 error < 4.9e-205
+min dist(D_t, Z) for t < 3600: 4.077e-04 at t=3257

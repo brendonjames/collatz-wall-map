@@ -1,0 +1,7 @@
+(9,8): v(l) three-branch formula vs exact rational integration on 3004 lengths: 0 failures
+(5,4): v(l) three-branch formula vs exact rational integration on 3004 lengths: 0 failures
+(3,2): v(l) three-branch formula vs exact rational integration on 3004 lengths: 0 failures
+branch 1 at g = 1/9 equals 8w^2/81 - w^3/3 at w = 1/11: True
+B32: <nu,v> 0.00071828  <nu,l> 0.09875896  sigma*^2 = 0.00727302 (M=1000/2000/4000: 0.00728547 0.00727656 0.00727302; extrapolated 0.00727183)  h0 = 1/9  C = 2 h0/sigma*^2 = 30.559
+B5: <nu,v> 0.00299064  <nu,l> 0.15999812  sigma*^2 = 0.01869173 (M=1000/2000/4000: 0.01869406 0.01869239 0.01869173; extrapolated 0.01869151)  h0 = 1/5  C = 2 h0/sigma*^2 = 21.400
+C2: <nu,v> 0.00730384  <nu,l> 0.22222214  sigma*^2 = 0.03286731 (M=1000/2000/4000: 0.03286752 0.03286736 0.03286731; extrapolated 0.03286729)  h0 = 1/3  C = 2 h0/sigma*^2 = 20.284

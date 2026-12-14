@@ -1,0 +1,12 @@
+t   1000  pieces     25  width     3.58  shared sigma^2 0.00701  independent sigma^2 0.00667  realized (dH)^2/H 0.00003
+t   1100  pieces     26  width     3.01  shared sigma^2 0.01160  independent sigma^2 0.00675  realized (dH)^2/H 0.04690
+t   1200  pieces     17  width     1.99  shared sigma^2 0.00596  independent sigma^2 0.00719  realized (dH)^2/H 0.00367
+t   1300  pieces     37  width     4.37  shared sigma^2 0.01059  independent sigma^2 0.00705  realized (dH)^2/H 0.00739
+t   1400  pieces     41  width     3.80  shared sigma^2 0.00326  independent sigma^2 0.00669  realized (dH)^2/H 0.00664
+t 225600  pieces     65  width     5.75  shared sigma^2 0.00915  independent sigma^2 0.00714  realized (dH)^2/H 0.02805
+t 225700  pieces     51  width     4.79  shared sigma^2 0.00649  independent sigma^2 0.00708  realized (dH)^2/H 0.00141
+t 225800  pieces     61  width     5.62  shared sigma^2 0.00150  independent sigma^2 0.00658  realized (dH)^2/H 0.00295
+t 225900  pieces     27  width     2.98  shared sigma^2 0.00759  independent sigma^2 0.00717  realized (dH)^2/H 0.00076
+t 226000  pieces     39  width     4.16  shared sigma^2 0.00660  independent sigma^2 0.00662  realized (dH)^2/H 0.01304
+POOLED over 2251 snapshots: shared sigma^2 = 0.006463  independent sigma^2 = 0.006996  realized (dH)^2 per unit H = 0.006711  family drift^2 per unit H = 0.000003
+  C = 2(1/p)/sigma^2:  shared 34.38   independent 31.76   realized 33.11

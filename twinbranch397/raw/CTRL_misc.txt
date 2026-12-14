@@ -1,0 +1,6 @@
+C2: fixed points on odd |u| <= 10001: [-1, 1]; g strictly increasing on odd u: True
+C2: Xi_C2(u0) = lim (2/3)^t u_t strictly increasing on odd u0 = 3..999 (certified enclosures): True
+contractive (2, 3): fixed points [-1, 0, 1]; every |z0| <= 10^4 reaches one, max 22 steps; its identities 2^t z0 + C = 3^t z_t read backwards are 3/2 expansions
+5x+1 cycle 13: lap 5^3 + 3 = 2^7; landing-type criterion Sq(B) = 1 > 10 B/2^K = 0.2344: q > 1 predicted, q = 1.4265653
+5x+1 cycle 17: lap 5^3 + 3 = 2^7; landing-type criterion Sq(B) = 1 > 10 B/2^K = 0.2344: q > 1 predicted, q = 1.4265653
+5x+1 seed 7 prefixes (no landing, growing): q at t = 10..40: [(10, 0.6449), (20, 0.7156), (30, 0.777), (40, 0.814)]

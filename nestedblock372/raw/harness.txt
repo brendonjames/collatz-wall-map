@@ -1,0 +1,8 @@
+  [ok] prime>=5 congruence sieve (16 primes) at weight 8: KILLED_BY_ANCHOR
+  [ok] sieve with an own place (mod 8 added): OWN_PLACE_PRESENT
+  [ok] 2^24 shadow: 2^24 = sum of 10 powers of 3 with exponent 10 repeated (a true relaxed identity)
+  [ok] anchors: 2^4 = 1+3+3+9, 2^6 = 1+9+27+27, real solution 2^8 = 1+3+9+243; weight-6 anchors with n <= 8: 11
+  [ok] greedy {2,3} cascade K=4, N=300: V_K=28, 58 super-increasing terms, binary tail 51 bits
+  [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+  [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+SELFTEST PASSED

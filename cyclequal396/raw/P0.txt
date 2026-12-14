@@ -1,0 +1,36 @@
+== P0.1 + P0.2: one lap of every known cycle, reduced triple, quality
+machine | cycle (min first) | A (power of p) | K (halvings) | C_W | C_W / x0 | gcd of identity | reduced A + B = C | rad | q
+3x+1 | [1, 4, 2] (len 3) | 1 | 2 | 1 | 1 | 1 | 3 + 1 = 4 | 6 | 0.7737056145
+3x+1 negative | [-1, -2] (len 2) | 1 | 1 | 1 | -1 | 1 | 2 + 1 = 3 | 6 | 0.6131471928
+3x+1 negative | [-5, -14, -7, -20, -10] (len 5) | 2 | 3 | 5 | -1 | 5 | 8 + 1 = 9 | 6 | 1.226294386
+3x+1 negative | [-17, -50, -25, -74, -37, -110]… (len 18) | 7 | 11 | 2363 | -139 | 17 | 2048 + 139 = 2187 | 834 | 1.143327262
+3x-1 | [1, 2] (len 2) | 1 | 1 | -1 | -1 | 1 | 2 + 1 = 3 | 6 | 0.6131471928
+3x-1 | [5, 14, 7, 20, 10] (len 5) | 2 | 3 | -5 | -1 | 5 | 8 + 1 = 9 | 6 | 1.226294386
+3x-1 | [17, 50, 25, 74, 37, 110]… (len 18) | 7 | 11 | -2363 | -139 | 17 | 2048 + 139 = 2187 | 834 | 1.143327262
+5x+1 | [1, 6, 3, 16, 8, 4]… (len 7) | 2 | 5 | 7 | 7 | 1 | 25 + 7 = 32 | 70 | 0.8157560984
+5x+1 | [13, 66, 33, 166, 83, 416]… (len 10) | 3 | 7 | 39 | 3 | 13 | 125 + 3 = 128 | 30 | 1.42656533
+5x+1 | [17, 86, 43, 216, 108, 54]… (len 10) | 3 | 7 | 51 | 3 | 17 | 125 + 3 = 128 | 30 | 1.42656533
+B3,2 | [1] (len 1) | 1 | 2 | 1 | 1 | 1 | 3 + 1 = 4 | 6 | 0.7737056145
+B3,2 | [7, 9] (len 2) | 3 | 5 | 35 | 5 | 7 | 27 + 5 = 32 | 30 | 1.018975235
+B5 | [1, 2] (len 2) | 1 | 3 | 3 | 3 | 1 | 5 + 3 = 8 | 30 | 0.6113851413
+B5 | [31, 39, 49, 62] (len 4) | 3 | 7 | 93 | 3 | 31 | 125 + 3 = 128 | 30 | 1.42656533
+B5 | [37, 47, 59, 74] (len 4) | 3 | 7 | 111 | 3 | 37 | 125 + 3 = 128 | 30 | 1.42656533
+B5 | [61, 77, 97, 122] (len 4) | 3 | 7 | 183 | 3 | 61 | 125 + 3 = 128 | 30 | 1.42656533
+
+== P0.1 two-sided squeeze on the 3x+1-type machines with one odd step per p-power (3x+1, 5x+1, 3x-1 positive):
+   exact: 2^K / p^U = prod over odd x_t of (1 + h/(p x_t)); checked as a Fraction identity; then the bounds
+   3x+1 cycle 1: U=1, K=2, log(2^K/p^U) = 0.28768207; brief upper U/(p x_min) = 0.33333333 [holds]; brief lower U/(p x_max) = 0.33333333 [FAILS]; true lower U log(1 + 1/(p x_max)) = 0.28768207 [holds]
+      size squeeze B < 2^K U/(p x_min): 1 < 1.3333333 [holds]   i.e. x_min < U 2^K/(p B) = 1.3333333
+   5x+1 cycle 1: U=2, K=5, log(2^K/p^U) = 0.24686008; brief upper U/(p x_min) = 0.4 [holds]; brief lower U/(p x_max) = 0.13333333 [holds]; true lower U log(1 + 1/(p x_max)) = 0.12907704 [holds]
+      size squeeze B < 2^K U/(p x_min): 7 < 12.8 [holds]   i.e. x_min < U 2^K/(p B) = 1.8285714
+   5x+1 cycle 13: U=3, K=7, log(2^K/p^U) = 0.023716527; brief upper U/(p x_min) = 0.046153846 [holds]; brief lower U/(p x_max) = 0.0072289157 [holds]; true lower U log(1 + 1/(p x_max)) = 0.0072202201 [holds]
+      size squeeze B < 2^K U/(p x_min): 3 < 5.9076923 [holds]   i.e. x_min < U 2^K/(p B) = 25.6
+   5x+1 cycle 17: U=3, K=7, log(2^K/p^U) = 0.023716527; brief upper U/(p x_min) = 0.035294118 [holds]; brief lower U/(p x_max) = 0.013953488 [holds]; true lower U log(1 + 1/(p x_max)) = 0.013921139 [holds]
+      size squeeze B < 2^K U/(p x_min): 3 < 4.5176471 [holds]   i.e. x_min < U 2^K/(p B) = 25.6
+   3x-1 cycle 1: U=1, K=1, here p^U > 2^K and |log(2^K/p^U)| = 0.40546511 sits in [U|log(1-1/(p x_max))|, U|log(1-1/(p x_min))|] = [0.40546511, 0.40546511] [holds] (the brief's positive-cycle bounds do not apply)
+   3x-1 cycle 5: U=2, K=3, here p^U > 2^K and |log(2^K/p^U)| = 0.11778304 sits in [U|log(1-1/(p x_max))|, U|log(1-1/(p x_min))|] = [0.097580328, 0.13798574] [holds] (the brief's positive-cycle bounds do not apply)
+   3x-1 cycle 17: U=7, K=11, here p^U > 2^K and |log(2^K/p^U)| = 0.065667035 sits in [U|log(1-1/(p x_max))|, U|log(1-1/(p x_min))|] = [0.025688102, 0.13861839] [holds] (the brief's positive-cycle bounds do not apply)
+
+== Rational cycles: every word with K halvings and U odd steps closes on the rational x0 = C_W / (2^K - 3^U); same triple for all of them
+   (K, U) = (5, 3): B = 5; 6 genuine rational cycle starts, e.g. [Fraction(19, 5), Fraction(23, 5), Fraction(29, 5), Fraction(31, 5), Fraction(37, 5), Fraction(49, 5)]; triple 27 + 5 = 32, rad 30, q = 1.0189752; 19/5 present: True; 251/13 present: False
+   (K, U) = (8, 5): B = 13; 35 genuine rational cycle starts, e.g. [Fraction(211, 13), Fraction(227, 13), Fraction(251, 13), Fraction(259, 13), Fraction(283, 13), Fraction(287, 13)]; triple 243 + 13 = 256, rad 78, q = 1.2727905; 19/5 present: False; 251/13 present: True

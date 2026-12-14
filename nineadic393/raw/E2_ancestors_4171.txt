@@ -1,0 +1,45 @@
+== cell [4171, 4172]: longest relay of a legal integer z in [8c - 8, 8c + 16): 2 steps
+-- horizon T = 1000 cuts (52 surviving pieces, 0 s)
+   L =     0 (t =    999): pieces with 0 in D_t interval A =   52  A/N = 1.0000   rho(0)*sum(width) =   58.521  mean width 4.019e+00
+   L =     1 (t =    998): pieces with 0 in D_t interval A =   46  A/N = 0.8846   rho(0)*sum(width) =   52.019  mean width 3.573e+00
+   L =     2 (t =    997): pieces with 0 in D_t interval A =   44  A/N = 0.8462   rho(0)*sum(width) =   46.239  mean width 3.176e+00
+   L =     3 (t =    996): pieces with 0 in D_t interval A =   41  A/N = 0.7885   rho(0)*sum(width) =   41.101  mean width 2.823e+00
+   L =     5 (t =    994): pieces with 0 in D_t interval A =   25  A/N = 0.4808   rho(0)*sum(width) =   32.475  mean width 2.230e+00
+   L =     8 (t =    991): pieces with 0 in D_t interval A =   19  A/N = 0.3654   rho(0)*sum(width) =   22.808  mean width 1.567e+00
+   L =    10 (t =    989): pieces with 0 in D_t interval A =   16  A/N = 0.3077   rho(0)*sum(width) =   18.021  mean width 1.238e+00
+   L =    15 (t =    984): pieces with 0 in D_t interval A =    9  A/N = 0.1731   rho(0)*sum(width) =   10.001  mean width 6.869e-01
+   L =    20 (t =    979): pieces with 0 in D_t interval A =    5  A/N = 0.0962   rho(0)*sum(width) =    5.550  mean width 3.812e-01
+   L =    30 (t =    969): pieces with 0 in D_t interval A =    1  A/N = 0.0192   rho(0)*sum(width) =    1.709  mean width 1.174e-01
+   L =    40 (t =    959): pieces with 0 in D_t interval A =    0  A/N = 0.0000   rho(0)*sum(width) =    0.526  mean width 3.615e-02
+   L =    60 (t =    939): pieces with 0 in D_t interval A =    0  A/N = 0.0000   rho(0)*sum(width) =    0.050  mean width 3.428e-03
+   L =    80 (t =    919): pieces with 0 in D_t interval A =    0  A/N = 0.0000   rho(0)*sum(width) =    0.005  mean width 3.250e-04
+   L =   999 (t =      0): pieces with 0 in D_t interval A =    0  A/N = 0.0000   rho(0)*sum(width) =    0.000  mean width 0.000e+00
+-- horizon T = 10000 cuts (989 surviving pieces, 424 s)
+   L =     0 (t =   9999): pieces with 0 in D_t interval A =  989  A/N = 1.0000   rho(0)*sum(width) = 1097.909  mean width 3.965e+00
+   L =     1 (t =   9998): pieces with 0 in D_t interval A =  889  A/N = 0.8989   rho(0)*sum(width) =  975.919  mean width 3.524e+00
+   L =     2 (t =   9997): pieces with 0 in D_t interval A =  833  A/N = 0.8423   rho(0)*sum(width) =  867.484  mean width 3.133e+00
+   L =     3 (t =   9996): pieces with 0 in D_t interval A =  717  A/N = 0.7250   rho(0)*sum(width) =  771.097  mean width 2.785e+00
+   L =     5 (t =   9994): pieces with 0 in D_t interval A =  577  A/N = 0.5834   rho(0)*sum(width) =  609.262  mean width 2.200e+00
+   L =     8 (t =   9991): pieces with 0 in D_t interval A =  420  A/N = 0.4247   rho(0)*sum(width) =  427.904  mean width 1.545e+00
+   L =    10 (t =   9989): pieces with 0 in D_t interval A =  315  A/N = 0.3185   rho(0)*sum(width) =  338.097  mean width 1.221e+00
+   L =    15 (t =   9984): pieces with 0 in D_t interval A =  173  A/N = 0.1749   rho(0)*sum(width) =  187.620  mean width 6.775e-01
+   L =    20 (t =   9979): pieces with 0 in D_t interval A =  106  A/N = 0.1072   rho(0)*sum(width) =  104.116  mean width 3.760e-01
+   L =    30 (t =   9969): pieces with 0 in D_t interval A =   36  A/N = 0.0364   rho(0)*sum(width) =   32.062  mean width 1.158e-01
+   L =    40 (t =   9959): pieces with 0 in D_t interval A =   14  A/N = 0.0142   rho(0)*sum(width) =    9.873  mean width 3.565e-02
+   L =    60 (t =   9939): pieces with 0 in D_t interval A =    2  A/N = 0.0020   rho(0)*sum(width) =    0.936  mean width 3.381e-03
+   L =    80 (t =   9919): pieces with 0 in D_t interval A =    0  A/N = 0.0000   rho(0)*sum(width) =    0.089  mean width 3.206e-04
+   L =  9999 (t =      0): pieces with 0 in D_t interval A =    0  A/N = 0.0000   rho(0)*sum(width) =    0.000  mean width 0.000e+00
+== aggregate over 100 horizons (every 100 cuts): sum A / sum N  vs  rho(0) * mean width
+   L =   0: A/N = 1.0000   predicted 1.1087   (pieces counted 21845)
+   L =   1: A/N = 0.9118   predicted 0.9855   (pieces counted 21845)
+   L =   2: A/N = 0.8338   predicted 0.8760   (pieces counted 21845)
+   L =   3: A/N = 0.7432   predicted 0.7787   (pieces counted 21845)
+   L =   5: A/N = 0.5760   predicted 0.6153   (pieces counted 21845)
+   L =   8: A/N = 0.4262   predicted 0.4321   (pieces counted 21845)
+   L =  10: A/N = 0.3340   predicted 0.3414   (pieces counted 21845)
+   L =  15: A/N = 0.1833   predicted 0.1895   (pieces counted 21845)
+   L =  20: A/N = 0.1051   predicted 0.1051   (pieces counted 21845)
+   L =  30: A/N = 0.0286   predicted 0.0324   (pieces counted 21845)
+   L =  40: A/N = 0.0103   predicted 0.0100   (pieces counted 21845)
+   L =  60: A/N = 0.0009   predicted 0.0009   (pieces counted 21845)
+   L =  80: A/N = 0.0001   predicted 0.0001   (pieces counted 21845)

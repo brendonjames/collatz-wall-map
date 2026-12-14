@@ -1,0 +1,32 @@
+== C2 critical odd relay (every odd u stays odd forever), the snapshot beam with a depth cap of 300
+K = 1 seed u0 = 1: depth 300 (cap 300); K = 2 children 1 + 2^a, a = 1..299: 299 of 299 hit the cap
+beam life at K = 2 is the cap itself: infinite.  The steerer only ever reports what the rule allows.
+
+== EVEN control: T(2^B) = B + T(3^B), weight-1 zero ride
+B=1: T(2^B)=3, B+T(3^B)=3; B=5: T(2^B)=7, B+T(3^B)=7; B=10: T(2^B)=16, B+T(3^B)=16; B=50: T(2^B)=57, B+T(3^B)=57; B=100: T(2^B)=104, B+T(3^B)=104; B=200: T(2^B)=204, B+T(3^B)=204; B=500: T(2^B)=504, B+T(3^B)=504; B=1000: T(2^B)=1004, B+T(3^B)=1004
+failures over B = 0..200, 500, 1000: 0
+
+== B32 contrast: rho-weighted share of relay-tree nodes whose free child is legal (z_m = 3 or 7 mod 8)
+m =  2 rho =   1: nodes      4, free-child legal share 0.2500
+m =  2 rho = 1/2: nodes      4, free-child legal share 0.3333
+m =  2 rho = 1/4: nodes      4, free-child legal share 0.4000
+m =  4 rho =   1: nodes     16, free-child legal share 0.2500
+m =  4 rho = 1/2: nodes     16, free-child legal share 0.2889
+m =  4 rho = 1/4: nodes     16, free-child legal share 0.3628
+m =  6 rho =   1: nodes     64, free-child legal share 0.2500
+m =  6 rho = 1/2: nodes     64, free-child legal share 0.3091
+m =  6 rho = 1/4: nodes     64, free-child legal share 0.2984
+m =  8 rho =   1: nodes    256, free-child legal share 0.2422
+m =  8 rho = 1/2: nodes    256, free-child legal share 0.2258
+m =  8 rho = 1/4: nodes    256, free-child legal share 0.1899
+m = 10 rho =   1: nodes   1024, free-child legal share 0.2832
+m = 10 rho = 1/2: nodes   1024, free-child legal share 0.2455
+m = 10 rho = 1/4: nodes   1024, free-child legal share 0.1645
+m = 12 rho =   1: nodes   4096, free-child legal share 0.2527
+m = 12 rho = 1/2: nodes   4096, free-child legal share 0.2437
+m = 12 rho = 1/4: nodes   4096, free-child legal share 0.1911
+uniform coin: 2 of 8 classes relay, share 1/4 at every rho.  Half tube: share of nodes whose free child lives
+is alpha + (1 - alpha) q; P0 measures alpha, q -> 1/2, so 3/4, flat in rho at depth 40..59 (see raw/P0.txt).
+
+== ID: the one-step law from direct simulation of every odd r < 2^14 (no tree)
+m = 1..12, six rho: 72 checks, 0 failures (every node keeps at least one live child: digit 0 always legal)

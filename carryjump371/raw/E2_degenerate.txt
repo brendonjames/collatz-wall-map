@@ -1,0 +1,3 @@
+start: forced k-divisor 70607251260 (v3 = 12), forced m-divisor 1152 (v2 = 7)
+round 0: k-divisor v3 12, m-divisor v2 7, m-divisor 13015385232830221436594467577075266584092208000
+CONTRADICTION: q = 257, ord_q(2) = 16 divides k, so q | 3^m - 1, ord_q(3) = 256 (v2 = 8) must divide m, but v2(m) = 7

@@ -1,0 +1,11 @@
+K=1 lines 5 differing 0 | walk128_374 low walks: jump12 0 jump4 0 single 0 | big walks: 0 (jump12 0 jump4 0 single 0) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 0.0 M nodes/s
+K=2 lines 8 differing 0 | walk128_374 low walks: jump12 0 jump4 0 single 0 | big walks: 0 (jump12 0 jump4 0 single 0) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 0.0 M nodes/s
+K=3 lines 12 differing 0 | walk128_374 low walks: jump12 0 jump4 0 single 0 | big walks: 0 (jump12 0 jump4 0 single 0) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 0.1 M nodes/s
+K=4 lines 65 differing 0 | walk128_374 low walks: jump12 0 jump4 2 single 2 | big walks: 0 (jump12 0 jump4 0 single 0) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 0.2 M nodes/s
+K=5 lines 144 differing 0 | walk128_374 low walks: jump12 48 jump4 49 single 73 | big walks: 0 (jump12 0 jump4 0 single 0) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 5.2 M nodes/s
+K=6 lines 222 differing 0 | walk128_374 low walks: jump12 1293 jump4 1348 single 2344 | big walks: 1 (jump12 13 jump4 1 single 3) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 50.2 M nodes/s
+K=7 lines 374 differing 0 | walk128_374 low walks: jump12 29057 jump4 28081 single 51194 | big walks: 90 (jump12 1060 jump4 128 single 197) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 176.1 M nodes/s
+K=8 lines 562 differing 0 | walk128_374 low walks: jump12 629413 jump4 568185 single 1041239 | big walks: 1888 (jump12 22319 jump4 2868 single 4119) | jump ON tier4 ON entry 127 bits | wall 0.0 s  rate 355.8 M nodes/s
+K=9 lines 645 differing 0 | walk128_374 low walks: jump12 13708055 jump4 11777366 single 21419808 | big walks: 45862 (jump12 543560 jump4 67915 single 100078) | jump ON tier4 ON entry 127 bits | wall 0.4 s  rate 602.6 M nodes/s
+K=10 lines 830 differing 0 | walk128_374 low walks: jump12 306833617 jump4 252240172 single 456248834 | big walks: 1128604 (jump12 13416414 jump4 1661408 single 2453693) | jump ON tier4 ON entry 127 bits | wall 8.0 s  rate 706.6 M nodes/s
+K=11 lines 1023 differing 0 | walk128_374 low walks: jump12 7055744134 jump4 5597229043 single 10072724739 | big walks: 27918336 (jump12 332569460 jump4 40870043 single 60604161) | jump ON tier4 ON entry 127 bits | wall 172.7 s  rate 745.2 M nodes/s (reference: collatzjump345/raw/E0_K11_final_engine.txt)

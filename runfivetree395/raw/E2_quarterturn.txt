@@ -1,0 +1,52 @@
+== (1) half-turn vs quarter-turn at depth 11 (mod 2048), a = 0
+   E = 512: half-turn c = 256 (v2 8), x = (0, 0, 176): failing lenses [2048];  quarter-turn c = 128 (v2 7) witness x = (0, 0, 176): failing lenses []
+      also at depth 10 / 12 (mod 1024 / mod 4096 lens if allowed): [] / (needs 1024 | E)
+   E = 1536: half-turn c = 768 (v2 8), x = (0, 0, 176): failing lenses [2048];  quarter-turn c = 384 (v2 7) witness x = (0, 1, 224): failing lenses []
+      also at depth 10 / 12 (mod 1024 / mod 4096 lens if allowed): [] / (needs 1024 | E)
+   E = 2560: half-turn c = 1280 (v2 8), x = (0, 0, 176): failing lenses [2048];  quarter-turn c = 640 (v2 7) witness x = (0, 0, 176): failing lenses []
+      also at depth 10 / 12 (mod 1024 / mod 4096 lens if allowed): [] / (needs 1024 | E)
+   E = 7680: half-turn c = 3840 (v2 8), x = (0, 0, 176): failing lenses [2048];  quarter-turn c = 1920 (v2 7) witness x = (0, 1, 224): failing lenses []
+      also at depth 10 / 12 (mod 1024 / mod 4096 lens if allowed): [] / (needs 1024 | E)
+== (2) 2-adic immunity of the v2(c) = 7 triple: c = 128, solve sum 3^x_r (3^128 - 1) = -512 mod 2^D
+   depth D = 10: x = (0, 0, 0)  (check sum + 512 = 0 mod 2^10: True)
+   depth D = 11: x = (0, 0, 0)  (check sum + 512 = 0 mod 2^11: True)
+   depth D = 12: x = (0, 0, 0)  (check sum + 512 = 0 mod 2^12: True)
+   depth D = 14: x = (0, 0, 2)  (check sum + 512 = 0 mod 2^14: True)
+   depth D = 16: x = (0, 0, 26)  (check sum + 512 = 0 mod 2^16: True)
+   depth D = 20: x = (0, 0, 282)  (check sum + 512 = 0 mod 2^20: True)
+   depth D = 24: x = (0, 0, 4378)  (check sum + 512 = 0 mod 2^24: True)
+   depth D = 30: x = (0, 0, 119066)  (check sum + 512 = 0 mod 2^30: True)
+   depth D = 40: x = (0, 0, 329896218)  (check sum + 512 = 0 mod 2^40: True)
+== (3) kill scan for the all-c = E/4 quarter-turn family at clocks E = 512 m, m odd <= 120 (tops: 3-clock 2-part 2^8 or 2^9)
+   tops p <= 20000000 usable at 512 m, m <= 120: 25: 257(2-part 256, needs m | 1), 3329(2-part 256, needs m | 13), 7937(2-part 256, needs m | 31), 9473(2-part 256, needs m | 37), 11777(2-part 512, needs m | 23), 14081(2-part 256, needs m | 55), 17921(2-part 512, needs m | 35), 18433(2-part 512, needs m | 9), 23041(2-part 256, needs m | 45), 23297(2-part 256, needs m | 91), 26113(2-part 256, needs m | 51), 36353(2-part 512, needs m | 71), 39937(2-part 512, needs m | 39), 45569(2-part 512, needs m | 89), 51713(2-part 512, needs m | 101), 58369(2-part 512, needs m | 57), 95233(2-part 512, needs m | 93), 101377(2-part 512, needs m | 99), 112129(2-part 256, needs m | 73), 119809(2-part 512, needs m | 117), 158209(2-part 256, needs m | 103), 184577(2-part 256, needs m | 103), 583169(2-part 512, needs m | 67), 706561(2-part 512, needs m | 115), 5698817(2-part 256, needs m | 113)
+   m = 9, E = 4608: tops [257, 18433]: u-classes (mod 4608) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 13, E = 6656: tops [257, 3329]: u-classes (mod 3328) with a solution 6
+   m = 23, E = 11776: tops [257, 11777]: u-classes (mod 11776) with a solution 48
+   m = 27, E = 13824: tops [257, 18433]: u-classes (mod 4608) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 31, E = 15872: tops [257, 7937]: u-classes (mod 7936) with a solution 48
+   m = 35, E = 17920: tops [257, 17921]: u-classes (mod 17920) with a solution 54
+   m = 37, E = 18944: tops [257, 9473]: u-classes (mod 9472) with a solution 30
+   m = 39, E = 19968: tops [257, 3329, 39937]: u-classes (mod 19968) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 45, E = 23040: tops [257, 18433, 23041]: u-classes (mod 23040) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 51, E = 26112: tops [257, 26113]: u-classes (mod 4352) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 55, E = 28160: tops [257, 14081]: u-classes (mod 14080) with a solution 66
+   m = 57, E = 29184: tops [257, 58369]: u-classes (mod 29184) with a solution 78
+   m = 63, E = 32256: tops [257, 18433]: u-classes (mod 4608) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 65, E = 33280: tops [257, 3329]: u-classes (mod 3328) with a solution 6
+   m = 67, E = 34304: tops [257, 583169]: u-classes (mod 34304) with a solution 12
+   m = 69, E = 35328: tops [257, 11777]: u-classes (mod 11776) with a solution 48
+   m = 71, E = 36352: tops [257, 36353]: u-classes (mod 36352) with a solution 102
+   m = 73, E = 37376: tops [257, 112129]: u-classes (mod 18688) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 81, E = 41472: tops [257, 18433]: u-classes (mod 4608) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 89, E = 45568: tops [257, 45569]: u-classes (mod 45568) with a solution 198
+   m = 91, E = 46592: tops [257, 3329, 23297]: u-classes (mod 23296) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 93, E = 47616: tops [257, 7937, 95233]: u-classes (mod 15872) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 99, E = 50688: tops [257, 18433, 101377]: u-classes (mod 50688) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 101, E = 51712: tops [257, 51713]: u-classes (mod 51712) with a solution 216
+   m = 103, E = 52736: tops [257, 158209, 184577]: u-classes (mod 26368) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 105, E = 53760: tops [257, 17921]: u-classes (mod 17920) with a solution 54
+   m = 111, E = 56832: tops [257, 9473]: u-classes (mod 9472) with a solution 30
+   m = 113, E = 57856: tops [257, 5698817]: u-classes (mod 28928) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 115, E = 58880: tops [257, 11777, 706561]: u-classes (mod 11776) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   m = 117, E = 59904: tops [257, 3329, 18433, 39937, 119809]: u-classes (mod 59904) with a solution 0  <-- QUARTER-TURN FAMILY KILLED
+   first killing clock 512 m (m <= 120): 4608

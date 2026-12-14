@@ -1,0 +1,4 @@
+B5 k=1: sum_u P0 = sum_u M / 2 in 2/2 phases; uniform-pi step ratio (1+rho)(p0+rho p1) = 9/8
+B5 k=2: sum_u P0 = sum_u M / 2 in 8/8 phases; uniform-pi step ratio (1+rho)(p0+rho p1) = 9/8
+B5 k=3: sum_u P0 = sum_u M / 2 in 32/32 phases; uniform-pi step ratio (1+rho)(p0+rho p1) = 9/8
+B5 k=4: sum_u P0 = sum_u M / 2 in 128/128 phases; uniform-pi step ratio (1+rho)(p0+rho p1) = 9/8

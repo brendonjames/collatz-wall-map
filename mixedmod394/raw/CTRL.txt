@@ -1,0 +1,13 @@
+C1 base 4, L = 4: 4^L - 1 = 255 is odd (no 2-part sink there); min S4 over the 2^n orbit (n >= 9) = 1; the sink is 4^m itself: 2^n = 0 mod 4^m for n >= 2m, and 4^k (k >= m) are in C4 and sit IN it
+C1 base 4, L = 5: 4^L - 1 = 1023 is odd (no 2-part sink there); min S4 over the 2^n orbit (n >= 9) = 1; the sink is 4^m itself: 2^n = 0 mod 4^m for n >= 2m, and 4^k (k >= m) are in C4 and sit IN it
+C1 base 4, L = 6: 4^L - 1 = 4095 is odd (no 2-part sink there); min S4 over the 2^n orbit (n >= 9) = 1; the sink is 4^m itself: 2^n = 0 mod 4^m for n >= 2m, and 4^k (k >= m) are in C4 and sit IN it
+C1 base 4, L = 8: 4^L - 1 = 65535 is odd (no 2-part sink there); min S4 over the 2^n orbit (n >= 9) = 1; the sink is 4^m itself: 2^n = 0 mod 4^m for n >= 2m, and 4^k (k >= m) are in C4 and sit IN it
+   C4 members 4^k for k = 0..200: True -> infinitely many true solutions survive every sink; a sink is not an obstruction by itself
+anchors 1, 4, 256 at m = 13, L in {8..256}: product floor or S3 residue above their true weight: 0 times (expect 0)
+fake 3-adic roots m = 2: classes c mod 6 with 2^c mod 3^2 in C3: 2 (2^(m-1) = 2)
+fake 3-adic roots m = 4: classes c mod 54 with 2^c mod 3^4 in C3: 8 (2^(m-1) = 8)
+fake 3-adic roots m = 6: classes c mod 486 with 2^c mod 3^6 in C3: 32 (2^(m-1) = 32)
+fake 3-adic roots m = 8: classes c mod 4374 with 2^c mod 3^8 in C3: 128 (2^(m-1) = 128)
+fake 3-adic roots m = 10: classes c mod 39366 with 2^c mod 3^10 in C3: 512 (2^(m-1) = 512)
+fake 3-adic roots m = 12: classes c mod 354294 with 2^c mod 3^12 in C3: 2048 (2^(m-1) = 2048)
+plants: 3000 random N in C3 (1004 of them divisible by 512, i.e. in the L = 128 sink), floors at L = 16, 72, 128 above the true weight: 0; tight: 5047

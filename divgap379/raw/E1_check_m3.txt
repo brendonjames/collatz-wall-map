@@ -1,0 +1,7 @@
+m=3 L<= 34: positive-side words (all words, via divisor sum) = 32030267013; integer primitive words = 18
+  INT L=1 side=P word=0 x0=0 map-verified=True
+  INT L=1 side=N word=1 x0=-1 map-verified=True
+  INT L=2 side=P word=01 x0=2 map-verified=True
+  INT L=3 side=N word=011 x0=-10 map-verified=True
+  INT L=11 side=N word=00011110111 x0=-136 map-verified=True
+brute-force cross-check L=1..17, both sides, all STAT fields: mismatches = 0

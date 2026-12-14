@@ -1,0 +1,13 @@
+C1 S_closed >= S_open for n <= 300: True;  S_closed - S_open = point-only classes: True
+C4 U[0..29] = 011110000001110111000110101001;  g[0..29] = 101000001001001010000000001000
+C2a lethal (points follow g, not U): S_closed mismatches vs Build 360 on r <= 50: 48 (must be > 0); S_open still matches: True
+C2b lethal (points follow complement of U): S_closed mismatches: 48 (must be > 0)
+C2c formula [full]: mismatches on 0..300: 0
+C2c formula [drop beta2]: mismatches on 0..300: 55
+C2c formula [drop beta3]: mismatches on 0..300: 5
+C2c formula [alpha only]: mismatches on 0..300: 60
+C4 no "11" in g[0..439]: True;  symbolic: b in (1/3, 1/2] -> (3b-1)/2 in (0, 1/4] < 1/3: True
+C4 max alive point age in open-alive classes (n < 300): 2 (claim 2);  multi-point dead states: [(0, 2), (0, 3)] (claim (0,2),(0,3))
+C3 mpmath.iv c_open  = 1.5510451884476980917398850568327420638330696181178858210882586373804522644903515028498504476368 .. 1.5510451884476980917398850568327420638330696181178858210882586373804522719577479113695043480445
+C3 mpmath.iv c_closed = 3.4591830565470626238955725952317445865307756763717119273187865211407961266824622884787249787827 .. 3.4591830565470626238955725952317445865307756763717119273187865211407961433592155928553034543681
+C3 both iv endpoints start with the E2 rational 60-decimal floor: True

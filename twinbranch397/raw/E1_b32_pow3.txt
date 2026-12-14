@@ -1,0 +1,61 @@
+m = 1: lands on 1 after 3 steps; 3-bit + 5-bit = 6-bit, gcd 1; q = 1.0189752
+m = 2: lands on 7 after 1 steps; 1-bit + 5-bit = 5-bit, gcd 1; q = 0.89151928
+m = 3: lands on 9 after 4 steps; 4-bit + 8-bit = 9-bit, gcd 9; q = 1.2727905
+m = 4: lands on 9 after 8 steps; 13-bit + 16-bit = 17-bit, gcd 9; q = 1.0492974
+m = 5: lands on 1 after 14 steps; 22-bit + 24-bit = 25-bit, gcd 1; q = 1.0085524
+m = 6: lands on 1 after 15 steps; 22-bit + 24-bit = 25-bit, gcd 1; q = 1.0085524
+m = 7: lands on 1 after 26 steps; 49-bit + 51-bit = 52-bit, gcd 1; q = 0.99828632
+m = 8: lands on 1 after 27 steps; 49-bit + 51-bit = 52-bit, gcd 1; q = 0.99828632
+m = 9: lands on 7 after 15 steps; 19-bit + 24-bit = 24-bit, gcd 1; q = 1.2958555
+m = 10: lands on 9 after 18 steps; 23-bit + 27-bit = 28-bit, gcd 9; q = 1.0860529
+m = 11: lands on 9 after 29 steps; 51-bit + 54-bit = 55-bit, gcd 9; q = 1.0220862
+m = 12: lands on 7 after 25 steps; 37-bit + 43-bit = 43-bit, gcd 1; q = 1.0330187
+m = 13: lands on 7 after 36 steps; 66-bit + 70-bit = 70-bit, gcd 1; q = 0.98626678
+m = 14: lands on 1 after 40 steps; 68-bit + 70-bit = 71-bit, gcd 1; q = 1.0000992
+m = 15: lands on 9 after 37 steps; 59-bit + 65-bit = 66-bit, gcd 9; q = 1.0633109
+m = 16: lands on 7 after 39 steps; 66-bit + 70-bit = 70-bit, gcd 1; q = 0.98626678
+m = 17: lands on 9 after 39 steps; 59-bit + 65-bit = 66-bit, gcd 9; q = 1.0633109
+m = 18: lands on 1 after 58 steps; 106-bit + 108-bit = 109-bit, gcd 1; q = 1.0020547
+m = 19: lands on 1 after 42 steps; 59-bit + 62-bit = 63-bit, gcd 1; q = 1.0074597
+m = 20: lands on 1 after 43 steps; 59-bit + 62-bit = 63-bit, gcd 1; q = 1.0074597
+m = 21: lands on 7 after 58 steps; 103-bit + 108-bit = 108-bit, gcd 1; q = 1.0019969
+m = 22: lands on 7 after 59 steps; 103-bit + 108-bit = 108-bit, gcd 1; q = 1.0019969
+m = 23: lands on 1 after 46 steps; 59-bit + 62-bit = 63-bit, gcd 1; q = 1.0074597
+m = 24: lands on 9 after 59 steps; 97-bit + 100-bit = 101-bit, gcd 9; q = 1.0078554
+m = 25: lands on 7 after 62 steps; 103-bit + 108-bit = 108-bit, gcd 1; q = 1.0019969
+m = 26: lands on 1 after 76 steps; 133-bit + 135-bit = 136-bit, gcd 1; q = 1.0169374
+m = 27: lands on 1 after 77 steps; 133-bit + 135-bit = 136-bit, gcd 1; q = 1.0169374
+m = 28: lands on 1 after 78 steps; 133-bit + 135-bit = 136-bit, gcd 1; q = 1.0169374
+m = 29: lands on 1 after 79 steps; 133-bit + 135-bit = 136-bit, gcd 1; q = 1.0169374
+m = 30: lands on 7 after 91 steps; 168-bit + 173-bit = 173-bit, gcd 1; q = 0.99762165
+m = 31: lands on 7 after 92 steps; 168-bit + 173-bit = 173-bit, gcd 1; q = 0.99762165
+m = 32: lands on 9 after 85 steps; 143-bit + 149-bit = 150-bit, gcd 9; q = 1.0701986
+m = 33: lands on 9 after 86 steps; 143-bit + 149-bit = 150-bit, gcd 9; q = 1.0701986
+m = 34: lands on 9 after 87 steps; 143-bit + 149-bit = 150-bit, gcd 9; q = 1.0701986
+m = 35: lands on 9 after 88 steps; 143-bit + 149-bit = 150-bit, gcd 9; q = 1.0701986
+m = 36: lands on 1 after 122 steps; 226-bit + 233-bit = 234-bit, gcd 1; q = 1.0197866
+m = 37: lands on 9 after 90 steps; 143-bit + 149-bit = 150-bit, gcd 9; q = 1.0701986
+m = 38: lands on 7 after 99 steps; 168-bit + 173-bit = 173-bit, gcd 1; q = 0.99762165
+m = 39: lands on 1 after 120 steps; B unfactored; free lower bound q >= 0.99972968 -> unresolved
+m = 40: lands on 1 after 126 steps; 226-bit + 233-bit = 234-bit, gcd 1; q = 1.0197866
+m = 41: lands on 1 after 127 steps; 226-bit + 233-bit = 234-bit, gcd 1; q = 1.0197866
+m = 42: lands on 1 after 128 steps; 226-bit + 233-bit = 234-bit, gcd 1; q = 1.0197866
+m = 43: lands on 1 after 124 steps; B unfactored; free lower bound q >= 0.99972968 -> unresolved
+m = 44: lands on 1 after 130 steps; 226-bit + 233-bit = 234-bit, gcd 1; q = 1.0197866
+m = 45: lands on 1 after 126 steps; B unfactored; free lower bound q >= 0.99972968 -> unresolved
+m = 46: lands on 7 after 138 steps; B unfactored; free lower bound q >= 0.99876822 -> unresolved
+m = 47: lands on 1 after 128 steps; B unfactored; free lower bound q >= 0.99972968 -> unresolved
+m = 48: lands on 7 after 140 steps; B unfactored; free lower bound q >= 0.99876822 -> unresolved
+m = 49: lands on 7 after 141 steps; B unfactored; free lower bound q >= 0.99876822 -> unresolved
+m = 50: lands on 1 after 152 steps; 274-bit + 276-bit = 277-bit, gcd 1; q = 1.0192487
+m = 51: lands on 1 after 153 steps; 274-bit + 276-bit = 277-bit, gcd 1; q = 1.0192487
+m = 52: lands on 9 after 142 steps; 246-bit + 249-bit = 250-bit, gcd 9; q = 1.0026551
+m = 53: lands on 9 after 143 steps; 246-bit + 249-bit = 250-bit, gcd 9; q = 1.0026551
+m = 54: lands on 9 after 144 steps; 246-bit + 249-bit = 250-bit, gcd 9; q = 1.0026551
+m = 55: lands on 9 after 145 steps; 246-bit + 249-bit = 250-bit, gcd 9; q = 1.0026551
+m = 56: lands on 1 after 179 steps; B unfactored; free lower bound q >= 1.0020618 -> q>1 (free bound)
+m = 57: lands on 1 after 180 steps; B unfactored; free lower bound q >= 1.0020618 -> q>1 (free bound)
+m = 58: lands on 1 after 160 steps; 274-bit + 276-bit = 277-bit, gcd 1; q = 1.0192487
+m = 59: lands on 1 after 182 steps; B unfactored; free lower bound q >= 1.0020618 -> q>1 (free bound)
+m = 60: lands on 1 after 183 steps; B unfactored; free lower bound q >= 1.0020618 -> q>1 (free bound)
+tally (landing value, verdict): {(1, 'q>1'): 20, (7, 'q<1'): 6, (9, 'q>1'): 16, (1, 'q<1'): 2, (7, 'q>1'): 5, (1, 'unresolved'): 4, (7, 'unresolved'): 3, (1, 'q>1 (free bound)'): 4}

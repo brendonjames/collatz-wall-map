@@ -1,0 +1,77 @@
+theta* = 0.4880771413, mu* = 1.9318131065, log2 mu* = 0.9499555272, H(log_3 2) = H(0.6309297536) = 0.9499555272
+tilted odd-step probability (3/2)^th/mu* = 0.6309297559 vs log_3 2 = 0.6309297536
+Lambda = 1 - log2 mu* = 0.0500444728 bits per step; 1/Lambda = 19.982227 total steps per bit; kappa_cone = 1/Lambda - 1 = 18.982227
+two-stage optimum: r* = H(p)/(1 - H(p)) = 18.982227, attained at u* = v* = p, banked height h* = u* log2 3 - 1 = 0
+
+exact survival law: N_T / 2^T against (mu*/2)^T T^(-3/2):
+  T=10: N_T/2^T = 6.250000e-02, ratio to (mu*/2)^T T^-1.5 = 2.79595
+  T=20: N_T/2^T = 2.606201e-02, ratio to (mu*/2)^T T^-1.5 = 4.66499
+  T=50: N_T/2^T = 3.316689e-03, ratio to (mu*/2)^T T^-1.5 = 6.64361
+  T=100: N_T/2^T = 2.386783e-04, ratio to (mu*/2)^T T^-1.5 = 7.66129
+  T=200: N_T/2^T = 3.060424e-06, ratio to (mu*/2)^T T^-1.5 = 8.91875
+  T=400: N_T/2^T = 1.158670e-09, ratio to (mu*/2)^T T^-1.5 = 9.84022
+  T=800: N_T/2^T = 4.096331e-16, ratio to (mu*/2)^T T^-1.5 = 10.44576
+  T=1500: N_T/2^T = 4.619386e-27, ratio to (mu*/2)^T T^-1.5 = 10.61823
+
+zero-parameter record prediction for B-bit seeds (life L = steps inside the cone):
+  B=5: last L with E >= 1: 11; expected max life sum_L (1 - e^-E) = 18.18; implied R = 13.18, R/B = 2.636
+  B=6: last L with E >= 1: 17; expected max life sum_L (1 - e^-E) = 26.06; implied R = 20.06, R/B = 3.343
+  B=7: last L with E >= 1: 25; expected max life sum_L (1 - e^-E) = 35.43; implied R = 28.43, R/B = 4.061
+  B=8: last L with E >= 1: 34; expected max life sum_L (1 - e^-E) = 46.07; implied R = 38.07, R/B = 4.759
+  B=9: last L with E >= 1: 45; expected max life sum_L (1 - e^-E) = 57.83; implied R = 48.83, R/B = 5.426
+  B=10: last L with E >= 1: 58; expected max life sum_L (1 - e^-E) = 70.55; implied R = 60.55, R/B = 6.055
+  B=11: last L with E >= 1: 72; expected max life sum_L (1 - e^-E) = 84.07; implied R = 73.07, R/B = 6.643
+  B=12: last L with E >= 1: 85; expected max life sum_L (1 - e^-E) = 98.27; implied R = 86.27, R/B = 7.189
+  B=13: last L with E >= 1: 99; expected max life sum_L (1 - e^-E) = 113.00; implied R = 100.00, R/B = 7.692
+  B=14: last L with E >= 1: 115; expected max life sum_L (1 - e^-E) = 128.15; implied R = 114.15, R/B = 8.153
+  B=15: last L with E >= 1: 129; expected max life sum_L (1 - e^-E) = 143.69; implied R = 128.69, R/B = 8.579
+  B=16: last L with E >= 1: 145; expected max life sum_L (1 - e^-E) = 159.59; implied R = 143.59, R/B = 8.974
+  B=17: last L with E >= 1: 161; expected max life sum_L (1 - e^-E) = 175.81; implied R = 158.81, R/B = 9.342
+  B=18: last L with E >= 1: 179; expected max life sum_L (1 - e^-E) = 192.31; implied R = 174.31, R/B = 9.684
+  B=19: last L with E >= 1: 194; expected max life sum_L (1 - e^-E) = 209.00; implied R = 190.00, R/B = 10.000
+  B=20: last L with E >= 1: 212; expected max life sum_L (1 - e^-E) = 225.87; implied R = 205.87, R/B = 10.294
+  B=21: last L with E >= 1: 229; expected max life sum_L (1 - e^-E) = 242.94; implied R = 221.94, R/B = 10.568
+  B=22: last L with E >= 1: 245; expected max life sum_L (1 - e^-E) = 260.19; implied R = 238.19, R/B = 10.827
+  B=23: last L with E >= 1: 263; expected max life sum_L (1 - e^-E) = 277.60; implied R = 254.60, R/B = 11.070
+  B=24: last L with E >= 1: 280; expected max life sum_L (1 - e^-E) = 295.11; implied R = 271.11, R/B = 11.296
+  B=25: last L with E >= 1: 297; expected max life sum_L (1 - e^-E) = 312.72; implied R = 287.72, R/B = 11.509
+  B=26: last L with E >= 1: 315; expected max life sum_L (1 - e^-E) = 330.46; implied R = 304.46, R/B = 11.710
+  B=27: last L with E >= 1: 332; expected max life sum_L (1 - e^-E) = 348.32; implied R = 321.32, R/B = 11.901
+  B=28: last L with E >= 1: 351; expected max life sum_L (1 - e^-E) = 366.27; implied R = 338.27, R/B = 12.081
+  B=29: last L with E >= 1: 369; expected max life sum_L (1 - e^-E) = 384.28; implied R = 355.28, R/B = 12.251
+  B=30: last L with E >= 1: 388; expected max life sum_L (1 - e^-E) = 402.36; implied R = 372.36, R/B = 12.412
+  B=31: last L with E >= 1: 405; expected max life sum_L (1 - e^-E) = 420.52; implied R = 389.52, R/B = 12.565
+  B=32: last L with E >= 1: 424; expected max life sum_L (1 - e^-E) = 438.78; implied R = 406.78, R/B = 12.712
+  B=33: last L with E >= 1: 442; expected max life sum_L (1 - e^-E) = 457.10; implied R = 424.10, R/B = 12.851
+  B=34: last L with E >= 1: 461; expected max life sum_L (1 - e^-E) = 475.43; implied R = 441.43, R/B = 12.983
+  B=35: last L with E >= 1: 478; expected max life sum_L (1 - e^-E) = 493.83; implied R = 458.83, R/B = 13.110
+  B=36: last L with E >= 1: 497; expected max life sum_L (1 - e^-E) = 512.31; implied R = 476.31, R/B = 13.231
+  B=37: last L with E >= 1: 516; expected max life sum_L (1 - e^-E) = 530.87; implied R = 493.87, R/B = 13.348
+  B=38: last L with E >= 1: 534; expected max life sum_L (1 - e^-E) = 549.45; implied R = 511.45, R/B = 13.459
+  B=39: last L with E >= 1: 553; expected max life sum_L (1 - e^-E) = 568.06; implied R = 529.06, R/B = 13.566
+  B=40: last L with E >= 1: 572; expected max life sum_L (1 - e^-E) = 586.73; implied R = 546.73, R/B = 13.668
+  B=41: last L with E >= 1: 591; expected max life sum_L (1 - e^-E) = 605.43; implied R = 564.43, R/B = 13.767
+  B=42: last L with E >= 1: 608; expected max life sum_L (1 - e^-E) = 624.13; implied R = 582.13, R/B = 13.860
+  B=43: last L with E >= 1: 627; expected max life sum_L (1 - e^-E) = 642.86; implied R = 599.86, R/B = 13.950
+  B=44: last L with E >= 1: 646; expected max life sum_L (1 - e^-E) = 661.65; implied R = 617.65, R/B = 14.037
+  B=45: last L with E >= 1: 665; expected max life sum_L (1 - e^-E) = 680.48; implied R = 635.48, R/B = 14.122
+  B=46: last L with E >= 1: 684; expected max life sum_L (1 - e^-E) = 699.32; implied R = 653.32, R/B = 14.203
+  B=47: last L with E >= 1: 703; expected max life sum_L (1 - e^-E) = 718.16; implied R = 671.16, R/B = 14.280
+  B=48: last L with E >= 1: 722; expected max life sum_L (1 - e^-E) = 737.05; implied R = 689.05, R/B = 14.355
+  B=49: last L with E >= 1: 741; expected max life sum_L (1 - e^-E) = 755.99; implied R = 706.99, R/B = 14.428
+  B=50: last L with E >= 1: 760; expected max life sum_L (1 - e^-E) = 774.94; implied R = 724.94, R/B = 14.499
+  B=51: last L with E >= 1: 779; expected max life sum_L (1 - e^-E) = 793.89; implied R = 742.89, R/B = 14.566
+  B=52: last L with E >= 1: 797; expected max life sum_L (1 - e^-E) = 812.86; implied R = 760.86, R/B = 14.632
+  B=53: last L with E >= 1: 816; expected max life sum_L (1 - e^-E) = 831.88; implied R = 778.88, R/B = 14.696
+  B=54: last L with E >= 1: 835; expected max life sum_L (1 - e^-E) = 850.93; implied R = 796.93, R/B = 14.758
+  B=55: last L with E >= 1: 854; expected max life sum_L (1 - e^-E) = 869.97; implied R = 814.97, R/B = 14.818
+  B=56: last L with E >= 1: 873; expected max life sum_L (1 - e^-E) = 889.02; implied R = 833.02, R/B = 14.875
+  B=57: last L with E >= 1: 892; expected max life sum_L (1 - e^-E) = 908.10; implied R = 851.10, R/B = 14.932
+  B=58: last L with E >= 1: 911; expected max life sum_L (1 - e^-E) = 927.23; implied R = 869.23, R/B = 14.987
+  B=59: last L with E >= 1: 931; expected max life sum_L (1 - e^-E) = 946.35; implied R = 887.35, R/B = 15.040
+  B=60: last L with E >= 1: 950; expected max life sum_L (1 - e^-E) = 965.47; implied R = 905.47, R/B = 15.091
+
+B_3,2: theta* = 3.9007648343, rho = 0.5106658211, -log2 rho = 0.9695485924, c* = 1/(-log2 rho) = 1.0314078199 returns per bit (Build 299: 1.0314078199)
+  tilted letter mix H/S/L = 0.0656/0.1594/0.7751; tilted drift = 0.000000 bits per return (0 at the saddle)
+  bits consumed per return under the tilt = 2.709511; active-tape returns per bit = 0.369070; ringdown slope kappa = c* - 1/bits = 0.662338 returns per bit
+  check: per-bit exponent = -log2 rho / bits = 0.357832 ; entropy of tilted letters per bit = -0.969549

@@ -1,0 +1,45 @@
+# E2 universal merges T^r(2^r n + y + m^u) = T^r(2^r n + y): measure mu_r(m, u) = fraction of y mod 2^r
+# (nested: a merge at depth r persists at every deeper r, so mu_r is nondecreasing)
+m=3 u=0 (d=1): 0.0000 0.0000 0.1250 0.1875 0.2500 0.2812 0.3047 0.3203 0.3320 0.3428 0.3521 0.3604 0.3677 0.3741 0.3799 0.3851 0.3899 0.3943 0.3983 0.4021
+m=3 u=1 (d=3): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0156 0.0312 0.0469 0.0605 0.0742 0.0874 0.0994 0.1106 0.1209 0.1303 0.1389 0.1468 0.1541 0.1609 0.1672
+m=3 u=2 (d=9): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0078 0.0117 0.0195 0.0283 0.0356 0.0439 0.0522 0.0601 0.0680 0.0757 0.0830 0.0900 0.0967 0.1030
+m=3 u=3 (d=27): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0020 0.0059 0.0088 0.0134 0.0177 0.0222 0.0279 0.0330 0.0383 0.0440 0.0493 0.0548
+m=3 u=4 (d=81): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0012 0.0023 0.0040 0.0068 0.0092 0.0122 0.0156 0.0189 0.0226
+m=5 u=0 (d=1): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0005 0.0007 0.0013 0.0017 0.0021 0.0025 0.0028 0.0032 0.0035 0.0038
+m=5 u=1 (d=5): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0039 0.0059 0.0078 0.0078 0.0085 0.0094 0.0099 0.0106 0.0109 0.0113 0.0116 0.0118 0.0121
+m=5 u=2 (d=25): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0002 0.0005 0.0007 0.0010 0.0012 0.0014 0.0015 0.0017 0.0018
+m=5 u=3 (d=125): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0001 0.0001 0.0001 0.0001 0.0002 0.0002
+m=5 u=4 (d=625): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+m=7 u=0 (d=1): 0.0000 0.0000 0.0000 0.0625 0.0625 0.0781 0.0859 0.0898 0.0938 0.0967 0.0991 0.1008 0.1023 0.1034 0.1043 0.1050 0.1056 0.1061 0.1065 0.1068
+m=7 u=1 (d=7): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0039 0.0039 0.0059 0.0059 0.0071 0.0074 0.0079 0.0084 0.0087 0.0089 0.0092 0.0094 0.0096
+m=7 u=2 (d=49): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0001 0.0002 0.0002 0.0002 0.0002 0.0003 0.0003
+m=7 u=3 (d=343): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+m=7 u=4 (d=2401): 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+
+# value-merge without the slope condition (T^r(y) = T^r(y+d) only), for comparison at r = 20
+m=3 u=0: value-merge 0.4021, with equal slope 0.4021, value-merge but unequal slope 19
+m=3 u=1: value-merge 0.1672, with equal slope 0.1672, value-merge but unequal slope 27
+m=3 u=2: value-merge 0.1030, with equal slope 0.1030, value-merge but unequal slope 26
+m=3 u=3: value-merge 0.0548, with equal slope 0.0548, value-merge but unequal slope 25
+m=3 u=4: value-merge 0.0226, with equal slope 0.0226, value-merge but unequal slope 20
+m=5 u=0: value-merge 0.0038, with equal slope 0.0038, value-merge but unequal slope 0
+m=5 u=1: value-merge 0.0121, with equal slope 0.0121, value-merge but unequal slope 1
+m=5 u=2: value-merge 0.0018, with equal slope 0.0018, value-merge but unequal slope 0
+m=5 u=3: value-merge 0.0002, with equal slope 0.0002, value-merge but unequal slope 1
+m=5 u=4: value-merge 0.0000, with equal slope 0.0000, value-merge but unequal slope 1
+m=7 u=0: value-merge 0.1068, with equal slope 0.1068, value-merge but unequal slope 0
+m=7 u=1: value-merge 0.0096, with equal slope 0.0096, value-merge but unequal slope 1
+m=7 u=2: value-merge 0.0003, with equal slope 0.0003, value-merge but unequal slope 0
+m=7 u=3: value-merge 0.0000, with equal slope 0.0000, value-merge but unequal slope 1
+m=7 u=4: value-merge 0.0000, with equal slope 0.0000, value-merge but unequal slope 0
+
+# smallest examples (y mod 2^r, r) per (m, u): first depth at which some class merges, and the classes there
+m=3 u=0 first at r=3 (1 classes): T^3(8n+4) = T^3(8n+5) = 3n+2
+m=3 u=1 first at r=6 (1 classes): T^6(64n+10) = T^6(64n+13) = 9n+2
+m=3 u=2 first at r=7 (1 classes): T^7(128n+104) = T^7(128n+113) = 9n+8
+m=5 u=0 first at r=11 (1 classes): T^11(2048n+909) = T^11(2048n+910) = 625n+278
+m=5 u=1 first at r=8 (1 classes): T^8(256n+230) = T^8(256n+235) = 25n+23
+m=5 u=2 first at r=12 (1 classes): T^12(4096n+1056) = T^12(4096n+1081) = 125n+33
+m=7 u=0 first at r=4 (1 classes): T^4(16n+8) = T^4(16n+9) = 7n+4
+m=7 u=1 first at r=8 (1 classes): T^8(256n+160) = T^8(256n+167) = 49n+32
+m=7 u=2 first at r=14 (1 classes): T^14(16384n+9504) = T^14(16384n+9553) = 343n+200

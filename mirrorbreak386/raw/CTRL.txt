@@ -1,0 +1,21 @@
+== C1 4/2: k -> ceil(4k/2) = 2k. Does the complement -1 - k flip the parity word?
+  words with eps(-1-k) = 1 - eps(k) at all 20 steps: 0 of 4001 (the flip dies at step 1: 2(-1-k) = -2 - 2k != -1 - 2k)
+  and 3/2 for comparison: 4001 of 4001
+
+== C2 odd relay u -> (3u + sigma)/2, sigma = -1 (u = 1 mod 4), +1 (u = 3 mod 4); mirror -u. Everything lives; Xi sees the sign anyway
+  odd u in [1, 3999] living 200 steps: 2000 of 2000; odd u in [-3999, -1]: 2000 of 2000
+  Xi_60(u): [(1, 0.0), (3, 3.244541), (5, 4.866812), (7, 7.300217), (-1, -0.0), (-3, -3.244541), (-5, -4.866812), (-7, -7.300217)]; Xi_60(-u) = -Xi_60(u) on odd |u| < 400: True
+  so a mirror-odd quantity that reads the sign perfectly can sit on a system where both signs live forever: sign is not survival.
+
+== C3 ghost pairs under the mirrors
+  B32: -5 word [5, 5, 5, 5, 5, 5, 5, 5], mirror -14-(-5) = -9 word [9, 9, 9, 9, 9, 9, 9, 9]
+  ceiling: 0 word [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], mirror -1 word [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  ceiling: -9/19 word 100100100100100100, mirror -1 - (-9/19) = -10/19 word 011011011011011011, complement: True
+
+== C4 5x+1 cycles 13, 17 and the 5x-1 negative mirrors
+  5x+1 cycle through 13: [13, 33, 83, 208, 104, 52, 26]; 5x-1 cycle through -13: [-13, -33, -83, -208, -104, -52, -26]; negation matches: True
+  5x+1 cycle through 17: [17, 43, 108, 54, 27, 68, 34]; 5x-1 cycle through -17: [-17, -43, -108, -54, -27, -68, -34]; negation matches: True
+  T_(5x-1)(x) = -T_(5x+1)(-x) on [-10^4, 10^4]: failures 0
+
+== C5 harness selftest
+  exit code 0; last line: SELFTEST PASSED

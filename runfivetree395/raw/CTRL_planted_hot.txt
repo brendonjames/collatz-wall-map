@@ -1,0 +1,7 @@
+c = 85, n = 16: digits 100101000111101; path nodes AAAAAAAAAAAAAA; exact identity with 9 pinned boundaries: True; survives: True  [2s]
+c = 509, n = 15: digits 1111101011011101; path nodes AAAAAAAAAAAAAAA; exact identity with 9 pinned boundaries: True; survives: True  [2s]
+c = 2155, n = 10: digits 10110001011011; path nodes AAAAAAAAAAAAA; exact identity with 9 pinned boundaries: True; survives: True  [1s]
+c = 2375, n = 11: digits 110110010110001; path nodes AAAAAAAAAAAAAA; exact identity with 9 pinned boundaries: True; survives: True  [2s]
+c = 3125, n = 11: digits 100110110100011; path nodes AAAAAAAAAAAAAA; exact identity with 9 pinned boundaries: True; survives: True  [1s]
+c = 3581, n = 9: digits 10110011001101; path nodes AAAAAAAAAAAAA; exact identity with 9 pinned boundaries: True; survives: True  [1s]
+planted controls surviving: 6 / 6

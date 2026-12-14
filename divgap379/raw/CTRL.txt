@@ -1,0 +1,50 @@
+== P0.1 rotation invariance of D_red (proof in build379.md; numeric check) ==
+m=3: words tested 3000, rotation-invariance or identity failures 0
+m=5: words tested 3000, rotation-invariance or identity failures 0
+m=7: words tested 3000, rotation-invariance or identity failures 0
+m=4: words tested 3000, rotation-invariance or identity failures 2922
+
+== P0 premise numbers ==
+(L,U)=(8,5) D=2^L-3^U=13  C(L,U)/L=7
+(L,U)=(19,12) D=2^L-3^U=-7153  C(L,U)/L=2652
+(L,U)=(27,17) D=2^L-3^U=5077565  C(L,U)/L=312455
+(L,U)=(46,29) D=2^L-3^U=1738366812781  C(L,U)/L=38036848410
+smallest D_red>1 possible on 3x+1: D coprime to 6 so D_red>=5; on 5x+1 coprime to 10 so D_red>=3
+
+== Controls: known cycles and rational ghosts ==
+m=3 x=-1: cycle L=1 U=1 word 1 D=-1 N/D=-1 (== x: True); necklace D_red=1; side=N
+m=3 x=-5: cycle L=3 U=2 word 110 D=-1 N/D=-5 (== x: True); necklace D_red=1; side=N
+m=3 x=-17: cycle L=11 U=7 word 11110111000 D=-139 N/D=-17 (== x: True); necklace D_red=1; side=N
+m=3 x=1: cycle L=2 U=1 word 10 D=1 N/D=1 (== x: True); necklace D_red=1; side=P
+m=5 x=1: cycle L=5 U=2 word 11000 D=7 N/D=1 (== x: True); necklace D_red=1; side=P
+m=5 x=13: cycle L=7 U=3 word 1110000 D=3 N/D=13 (== x: True); necklace D_red=1; side=P
+m=5 x=17: cycle L=7 U=3 word 1100100 D=3 N/D=17 (== x: True); necklace D_red=1; side=P
+m=5 x=-1: cycle L=2 U=1 word 10 D=-1 N/D=-1 (== x: True); necklace D_red=1; side=N
+m=3 x=19/5: cycle L=5 U=3 word 11100 D=5 N/D=19/5 (== x: True); necklace D_red=5; side=P
+m=3 x=251/13: cycle L=8 U=5 word 11101100 D=13 N/D=251/13 (== x: True); necklace D_red=13; side=P
+m=3 x=5/23: cycle L=5 U=2 word 11000 D=23 N/D=5/23 (== x: True); necklace D_red=23; side=P
+m=3 x=19/101: cycle L=7 U=3 word 1110000 D=101 N/D=19/101 (== x: True); necklace D_red=101; side=P
+m=3 x=31/101: cycle L=7 U=3 word 1100100 D=101 N/D=31/101 (== x: True); necklace D_red=101; side=P
+m=3 x=76/5: cycle L=5 U=3 word 00111 D=5 N/D=76/5 (== x: True); necklace D_red=5; side=P
+
+== Same word, two rings: the conjugacy pairs (3x+1 ghost <-> 5x+1 integer) ==
+3x+1 5/23 (L=5) and 5x+1 1 (L=5): same necklace=True; D3=2^5-3^2=23, D5=2^5-5^2=7
+3x+1 19/101 (L=7) and 5x+1 13 (L=7): same necklace=True; D3=2^7-3^3=101, D5=2^7-5^3=3
+3x+1 31/101 (L=7) and 5x+1 17 (L=7): same necklace=True; D3=2^7-3^3=101, D5=2^7-5^3=3
+
+== C1: the 4/2 ring (m=4, carry-free) ==
+L=2 U=1: D=2^L-4^U=0  -> denominator vanishes: every word of weight L/2 has no x0 at all
+L=4 U=2: D=2^L-4^U=0  -> denominator vanishes: every word of weight L/2 has no x0 at all
+L=6 U=3: D=2^L-4^U=0  -> denominator vanishes: every word of weight L/2 has no x0 at all
+L=8 U=4: D=2^L-4^U=0  -> denominator vanishes: every word of weight L/2 has no x0 at all
+L=10 U=5: D=2^L-4^U=0  -> denominator vanishes: every word of weight L/2 has no x0 at all
+L=12 U=6: D=2^L-4^U=0  -> denominator vanishes: every word of weight L/2 has no x0 at all
+m=4 word 01101: D=-32 gcd(D,2)=2; D_red over rotations: [1, 2, 4] (invariance needs gcd(D,2m)=1; it breaks)
+
+== Harness self-test ==
+(a) corrupted factor (311->313) at L=19: exit code 3, stderr: factor mismatch L=19 U=12
+(b) planted hit L=12 word 000000000001: scanner says integer; exact x0=2048/4093; verified cycle=False  -> caught=True
+m=3 t=2 identical
+m=3 t=3 identical
+m=5 t=2 identical
+m=5 t=3 identical

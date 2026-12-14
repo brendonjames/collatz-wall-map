@@ -1,0 +1,92 @@
+machine N | per block t: exact trace (Tr Z_t / 2^N) vs Fix(pi_{t+1}) - Fix(pi_t); det mod 2 primes vs sgn rule; spectrum max error
+== 3/2 ceiling N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +2 rule    +2 det +1 ok spec_err 0.0e+00 nonzero 0.5000
+  t= 2 Tr    +0 rule    +0 det +1 ok spec_err 1.2e-16 nonzero 0.2500
+  t= 3 Tr    +4 rule    +4 det +1 ok spec_err 6.7e-16 nonzero 0.5000
+  t= 4 Tr    +0 rule    +0 det +1 ok spec_err 1.4e-15 nonzero 0.5000
+  t= 5 Tr    +0 rule    +0 det +1 ok spec_err 1.8e-15 nonzero 0.5000
+  t= 6 Tr    +0 rule    +0 det +1 ok spec_err 2.5e-15 nonzero 0.5000
+  t= 7 Tr    +8 rule    +8 det +1 ok spec_err 4.7e-15 nonzero 0.5000
+  t= 8 Tr    +0 rule    +0 det +1 ok spec_err 9.7e-15 nonzero 0.5000
+  t= 9 Tr    -8 rule    -8 det +1 ok spec_err 3.2e-14 nonzero 0.5000
+== 3x+1 N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +2 rule    +2 det +1 ok spec_err 0.0e+00 nonzero 0.5000
+  t= 2 Tr    +2 rule    +2 det -1 ok spec_err 2.5e-16 nonzero 1.0000
+  t= 3 Tr    +4 rule    +4 det +1 ok spec_err 6.7e-16 nonzero 1.0000
+  t= 4 Tr    +6 rule    +6 det +1 ok spec_err 6.7e-16 nonzero 1.0000
+  t= 5 Tr    +6 rule    +6 det +1 ok spec_err 2.1e-15 nonzero 1.0000
+  t= 6 Tr    +8 rule    +8 det +1 ok spec_err 3.3e-15 nonzero 1.0000
+  t= 7 Tr   +14 rule   +14 det +1 ok spec_err 3.6e-15 nonzero 1.0000
+  t= 8 Tr   +14 rule   +14 det +1 ok spec_err 5.9e-15 nonzero 1.0000
+  t= 9 Tr   +10 rule   +10 det +1 ok spec_err 2.3e-14 nonzero 1.0000
+== 5x+1 N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +0 rule    +0 det -1 ok spec_err 1.2e-16 nonzero 0.5000
+  t= 2 Tr    +0 rule    +0 det +1 ok spec_err 2.5e-16 nonzero 1.0000
+  t= 3 Tr    +0 rule    +0 det +1 ok spec_err 8.9e-16 nonzero 1.0000
+  t= 4 Tr    +0 rule    +0 det +1 ok spec_err 1.3e-15 nonzero 1.0000
+  t= 5 Tr    +0 rule    +0 det +1 ok spec_err 2.2e-15 nonzero 1.0000
+  t= 6 Tr    +0 rule    +0 det +1 ok spec_err 3.0e-15 nonzero 1.0000
+  t= 7 Tr    +0 rule    +0 det +1 ok spec_err 5.8e-15 nonzero 1.0000
+  t= 8 Tr    +0 rule    +0 det +1 ok spec_err 1.5e-14 nonzero 1.0000
+  t= 9 Tr    +0 rule    +0 det +1 ok spec_err 1.7e-14 nonzero 1.0000
+== 7x+1 N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +2 rule    +2 det +1 ok spec_err 0.0e+00 nonzero 0.5000
+  t= 2 Tr    +2 rule    +2 det -1 ok spec_err 2.5e-16 nonzero 1.0000
+  t= 3 Tr    +2 rule    +2 det +1 ok spec_err 5.7e-16 nonzero 1.0000
+  t= 4 Tr    +4 rule    +4 det +1 ok spec_err 7.8e-16 nonzero 1.0000
+  t= 5 Tr    +6 rule    +6 det +1 ok spec_err 2.4e-15 nonzero 1.0000
+  t= 6 Tr    +8 rule    +8 det +1 ok spec_err 4.0e-15 nonzero 1.0000
+  t= 7 Tr    +8 rule    +8 det +1 ok spec_err 4.0e-15 nonzero 1.0000
+  t= 8 Tr    +8 rule    +8 det +1 ok spec_err 6.9e-15 nonzero 1.0000
+  t= 9 Tr   +12 rule   +12 det +1 ok spec_err 1.3e-14 nonzero 1.0000
+== 9/8 relay N=12: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +2 rule    +2 det +1 ok spec_err 0.0e+00 nonzero 0.5000
+  t= 2 Tr    +4 rule    +4 det +1 ok spec_err 0.0e+00 nonzero 0.2500
+  t= 3 Tr    +0 rule    +0 det +1 ok spec_err 6.8e-16 nonzero 0.5000
+  t= 4 Tr    +0 rule    +0 det +1 ok spec_err 3.6e-15 nonzero 0.6250
+  t= 5 Tr    +0 rule    +0 det +1 ok spec_err 3.6e-15 nonzero 0.6562
+  t= 6 Tr    -4 rule    -4 det +1 ok spec_err 4.1e-15 nonzero 0.7812
+  t= 7 Tr    +4 rule    +4 det +1 ok spec_err 8.2e-15 nonzero 0.7627
+  t= 8 Tr    +8 rule    +8 det +1 ok spec_err 9.9e-15 nonzero 0.8120
+  t= 9 Tr    +0 rule    +0 det +1 ok spec_err 2.4e-14 nonzero 0.8794
+  t=10 Tr    +8 rule    +8 det +1 - spec_err nan nonzero 0.9066
+  t=11 Tr    +8 rule    +8 det +1 - spec_err nan nonzero 0.9227
+== 5/4 (B5) N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +2 rule    +2 det +1 ok spec_err 0.0e+00 nonzero 0.5000
+  t= 2 Tr    +2 rule    +2 det -1 ok spec_err 2.5e-16 nonzero 1.0000
+  t= 3 Tr    +2 rule    +2 det +1 ok spec_err 1.3e-15 nonzero 1.0000
+  t= 4 Tr    +0 rule    +0 det +1 ok spec_err 1.6e-15 nonzero 1.0000
+  t= 5 Tr    +4 rule    +4 det +1 ok spec_err 3.6e-15 nonzero 1.0000
+  t= 6 Tr    +2 rule    +2 det +1 ok spec_err 3.7e-15 nonzero 1.0000
+  t= 7 Tr    -2 rule    -2 det +1 ok spec_err 6.9e-15 nonzero 1.0000
+  t= 8 Tr    -2 rule    -2 det +1 ok spec_err 9.5e-15 nonzero 1.0000
+  t= 9 Tr   +10 rule   +10 det +1 ok spec_err 2.2e-14 nonzero 1.0000
+== floor wire N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +2 rule    +2 det +1 ok spec_err 0.0e+00 nonzero 0.5000
+  t= 2 Tr    +4 rule    +4 det +1 ok spec_err 0.0e+00 nonzero 0.2500
+  t= 3 Tr    +8 rule    +8 det +1 ok spec_err 0.0e+00 nonzero 0.1250
+  t= 4 Tr   +16 rule   +16 det +1 ok spec_err 0.0e+00 nonzero 0.0625
+  t= 5 Tr   +32 rule   +32 det +1 ok spec_err 0.0e+00 nonzero 0.0312
+  t= 6 Tr   +64 rule   +64 det +1 ok spec_err 0.0e+00 nonzero 0.0156
+  t= 7 Tr  +128 rule  +128 det +1 ok spec_err 0.0e+00 nonzero 0.0078
+  t= 8 Tr  +256 rule  +256 det +1 ok spec_err 0.0e+00 nonzero 0.0039
+  t= 9 Tr  +512 rule  +512 det +1 ok spec_err 0.0e+00 nonzero 0.0020
+== ceiling wire N=10: ZZ^T=4^N I True, off-bit-block entries 0, mismatches 0
+  t= 0 Tr    +1 rule    +1 det +1 ok spec_err 0.0e+00 nonzero 1.0000
+  t= 1 Tr    +0 rule    +0 det -1 ok spec_err 1.2e-16 nonzero 0.5000
+  t= 2 Tr    +0 rule    +0 det +1 ok spec_err 2.5e-16 nonzero 1.0000
+  t= 3 Tr    +0 rule    +0 det +1 ok spec_err 9.0e-16 nonzero 1.0000
+  t= 4 Tr    +0 rule    +0 det +1 ok spec_err 4.6e-16 nonzero 1.0000
+  t= 5 Tr    +0 rule    +0 det +1 ok spec_err 1.1e-15 nonzero 1.0000
+  t= 6 Tr    +0 rule    +0 det +1 ok spec_err 2.4e-15 nonzero 1.0000
+  t= 7 Tr    +0 rule    +0 det +1 ok spec_err 1.3e-15 nonzero 1.0000
+  t= 8 Tr    +0 rule    +0 det +1 ok spec_err 2.4e-15 nonzero 1.0000
+  t= 9 Tr    +0 rule    +0 det +1 ok spec_err 2.4e-15 nonzero 1.0000
+TOTAL mismatches 0

@@ -1,0 +1,11 @@
+K   5  L    136  exact prefixes ok True  step L+1 leaves cone True  true drop at step    137  (x has 40 bits, x >= 2^38: True)
+K   6  L    213  exact prefixes ok True  step L+1 leaves cone True  true drop at step    214  (x has 50 bits, x >= 2^38: True)
+K   7  L    364  exact prefixes ok True  step L+1 leaves cone True  true drop at step    365  (x has 99 bits, x >= 2^38: True)
+K   8  L    551  exact prefixes ok True  step L+1 leaves cone True  true drop at step    552  (x has 340 bits, x >= 2^38: True)
+K   9  L    633  exact prefixes ok True  step L+1 leaves cone True  true drop at step    634  (x has 441 bits, x >= 2^38: True)
+K  10  L    817  exact prefixes ok True  step L+1 leaves cone True  true drop at step    818  (x has 593 bits, x >= 2^38: True)
+K  11  L   1009  exact prefixes ok True  step L+1 leaves cone True  true drop at step   1010  (x has 519 bits, x >= 2^38: True)
+K  12  L   1241  exact prefixes ok True  step L+1 leaves cone True  true drop at step   1242  (x has 951 bits, x >= 2^38: True)
+K  13  L   1321  exact prefixes ok True  step L+1 leaves cone True  true drop at step   1322  (x has 1204 bits, x >= 2^38: True)
+K  14  L   1428  exact prefixes ok True  step L+1 leaves cone True  true drop at step   1429  (x has 1218 bits, x >= 2^38: True)
+ALL OK

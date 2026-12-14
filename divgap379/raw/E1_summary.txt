@@ -1,0 +1,12 @@
+3x+1 side P: L=3..34: expected integer necklaces (coin-flip model) 3.572, found 0, chance of <= found if independent: 0.028
+   nonzero-integer closest approach: numerator exactly 1 (the floor 1/|D|) at 23 of 32 lengths; approach is to the integer 1 (|x| just below/above 1) at 16 of 32
+   min D_red>1 per L, L>=20: [41, 103, 145, 31, 13, 119, 131, 5, 47, 53, 67, 17, 337, 125, 115]
+3x+1 side N: L=3..34: expected integer necklaces (coin-flip model) 2.106, found 2, chance of <= found if independent: 0.648
+   nonzero-integer closest approach: numerator exactly 1 (the floor 1/|D|) at 12 of 31 lengths; approach is to the integer 1 (|x| just below/above 1) at 5 of 31
+   min D_red>1 per L, L>=20: [3211, 106537, 77, 431, 2465, 2069, 5575, 376825, 3299, 352481, 193, 21667, 6559, 139, 25]
+5x+1 side P: L=3..34: expected integer necklaces (coin-flip model) 3.595, found 3, chance of <= found if independent: 0.516
+   nonzero-integer closest approach: numerator exactly 1 (the floor 1/|D|) at 19 of 32 lengths; approach is to the integer 1 (|x| just below/above 1) at 15 of 32
+   min D_red>1 per L, L>=20: [17, 9, 251, 41, 87, 2767, 521, 999, 23, 643, 93, 123, 293, 201, 333]
+5x+1 side N: L=3..34: expected integer necklaces (coin-flip model) 0.746, found 0, chance of <= found if independent: 0.474
+   nonzero-integer closest approach: numerator exactly 1 (the floor 1/|D|) at 3 of 33 lengths; approach is to the integer 1 (|x| just below/above 1) at 22 of 33
+   min D_red>1 per L, L>=20: [31, 167, 1077, 17, 11, 2759, 467, 113, 6329, 1223, 199, 41927, 6273, 359, 539]

@@ -1,0 +1,26 @@
+== C2: critical 3/2 tube {(3/2)^t x} in [0,1/3] u [2/3,1]; eternal relay points x = xi(u0)/4, odd u0 = 3..99 ==
+  48 odd u0 in 3..99: every relay point certified inside the retained set for t = 0..500 (bracketed): True (failures 0)
+
+== Ghost shadows: x(W) + delta(W) = 0 and the integer shadows k0 = x(W) mod 2^N ==
+  (100): x(W) = -9/19, delta(W) = tail/3 = 9/19, sum = 0
+     N=16: k0=58637: T* = 9, T_cell = 17
+     N=32: k0=2486560013: T* = 27, T_cell = 34
+     N=48: k0=88886834750733: T* = 42, T_cell = 50
+     N=64: k0=4854406335186724109: T* = 57, T_cell = 65
+  (1000): x(W) = -27/65, delta(W) = tail/3 = 27/65, sum = 0
+     N=16: k0=22181: T* = 16, T_cell = 18
+     N=32: k0=2775209637: T* = 28, T_cell = 34
+     N=48: k0=116920374941349: T* = 58, T_cell = 62
+     N=64: k0=6243513378794002085: T* = 64, T_cell = 66
+
+== k0 = 0 guard ==
+  refused: k0 = 0 is the trivial eternal point (all-zero word): refused
+
+== open vs closed T* on 2,000 cells (they can differ only on an exact tie tau_t = 3/2) ==
+  differences: 0
+
+== lookahead used by the exact resolver on the decade champions ==
+  k0=5328275054: T* = 71, lookahead n = 96
+  k0=27255143437: T* = 86, lookahead n = 96
+  k0=9850069454682037: T* = 126, lookahead n = 192
+  k0=56950096741513141: T* = 131, lookahead n = 192

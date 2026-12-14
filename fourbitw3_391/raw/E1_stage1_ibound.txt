@@ -1,0 +1,118 @@
+prime 65537 ord3 65536 ord2 32: 1761 of 65537 residues reachable (NF 3 PAT 1)
+prime 257 ord3 256 ord2 16: 177 of 257 residues reachable (NF 3 PAT 1)
+prime 59393 ord3 2048 ord2 232: 59393 of 59393 residues reachable (NF 3 PAT 1)
+prime 5 ord3 4 ord2 4: 5 of 5 residues reachable (NF 3 PAT 1)
+prime 17 ord3 16 ord2 8: 17 of 17 residues reachable (NF 3 PAT 1)
+prime 41 ord3 8 ord2 20: 41 of 41 residues reachable (NF 3 PAT 1)
+prime 193 ord3 16 ord2 96: 193 of 193 residues reachable (NF 3 PAT 1)
+SURVIVOR a=3753 b=18541 gamma=52567 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (448, 12247, 10591)
+    surviving exponent residues mod 13920: (448, 11287, 11551)
+    surviving exponent residues mod 13920: (3232, 3895, 5023)
+    surviving exponent residues mod 13920: (3232, 2935, 5983)
+SURVIVOR a=3753 b=52567 gamma=18541 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (448, 12247, 10591)
+    surviving exponent residues mod 13920: (448, 11287, 11551)
+    surviving exponent residues mod 13920: (3232, 3895, 5023)
+    surviving exponent residues mod 13920: (3232, 2935, 5983)
+SURVIVOR a=7021 b=40105 gamma=46167 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (10735, 7152, 1303)
+    surviving exponent residues mod 13920: (13135, 7152, 12823)
+    surviving exponent residues mod 13920: (4783, 7152, 7255)
+    surviving exponent residues mod 13920: (2383, 7152, 9655)
+SURVIVOR a=7021 b=46167 gamma=40105 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (10735, 7152, 1303)
+    surviving exponent residues mod 13920: (13135, 7152, 12823)
+    surviving exponent residues mod 13920: (4783, 7152, 7255)
+    surviving exponent residues mod 13920: (2383, 7152, 9655)
+SURVIVOR a=18007 b=48553 gamma=59501 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (6415, 1872, 7543)
+    surviving exponent residues mod 13920: (5455, 1872, 8503)
+    surviving exponent residues mod 13920: (11983, 1872, 1975)
+    surviving exponent residues mod 13920: (11023, 1872, 2935)
+SURVIVOR a=18007 b=59501 gamma=48553 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (6415, 1872, 7543)
+    surviving exponent residues mod 13920: (5455, 1872, 8503)
+    surviving exponent residues mod 13920: (11983, 1872, 1975)
+    surviving exponent residues mod 13920: (11023, 1872, 2935)
+SURVIVOR a=18541 b=52567 gamma=3753 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (448, 12247, 10591)
+    surviving exponent residues mod 13920: (448, 11287, 11551)
+    surviving exponent residues mod 13920: (3232, 3895, 5023)
+    surviving exponent residues mod 13920: (3232, 2935, 5983)
+SURVIVOR a=23401 b=34441 gamma=49563 (gamma parity 1) joint tuples 6
+    surviving exponent residues mod 13920: (903, 10804, 10783)
+    surviving exponent residues mod 13920: (11943, 10804, 13663)
+    surviving exponent residues mod 13920: (3687, 5236, 5215)
+    surviving exponent residues mod 13920: (807, 5236, 8095)
+SURVIVOR a=23401 b=49563 gamma=34441 (gamma parity 1) joint tuples 6
+    surviving exponent residues mod 13920: (903, 10804, 10783)
+    surviving exponent residues mod 13920: (11943, 10804, 13663)
+    surviving exponent residues mod 13920: (3687, 5236, 5215)
+    surviving exponent residues mod 13920: (807, 5236, 8095)
+SURVIVOR a=30551 b=34217 gamma=51053 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (7168, 13207, 2431)
+    surviving exponent residues mod 13920: (7168, 3127, 12511)
+    surviving exponent residues mod 13920: (9952, 8695, 6943)
+    surviving exponent residues mod 13920: (9952, 4855, 10783)
+SURVIVOR a=30551 b=51053 gamma=34217 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (7168, 13207, 2431)
+    surviving exponent residues mod 13920: (7168, 3127, 12511)
+    surviving exponent residues mod 13920: (9952, 8695, 6943)
+    surviving exponent residues mod 13920: (9952, 4855, 10783)
+SURVIVOR a=34217 b=51053 gamma=30551 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (7168, 13207, 2431)
+    surviving exponent residues mod 13920: (7168, 3127, 12511)
+    surviving exponent residues mod 13920: (9952, 8695, 6943)
+    surviving exponent residues mod 13920: (9952, 4855, 10783)
+SURVIVOR a=34441 b=49563 gamma=23401 (gamma parity 1) joint tuples 6
+    surviving exponent residues mod 13920: (903, 10804, 10783)
+    surviving exponent residues mod 13920: (11943, 10804, 13663)
+    surviving exponent residues mod 13920: (3687, 5236, 5215)
+    surviving exponent residues mod 13920: (807, 5236, 8095)
+SURVIVOR a=35837 b=60035 gamma=62733 (gamma parity 1) joint tuples 3
+    surviving exponent residues mod 13920: (11147, 2287, 2908)
+    surviving exponent residues mod 13920: (11, 10639, 11260)
+    surviving exponent residues mod 13920: (5579, 5071, 11260)
+SURVIVOR a=35837 b=62733 gamma=60035 (gamma parity 1) joint tuples 3
+    surviving exponent residues mod 13920: (11147, 2287, 2908)
+    surviving exponent residues mod 13920: (11, 10639, 11260)
+    surviving exponent residues mod 13920: (5579, 5071, 11260)
+SURVIVOR a=37457 b=45189 gamma=56087 (gamma parity 1) joint tuples 4
+    surviving exponent residues mod 13920: (5451, 6287, 2968)
+    surviving exponent residues mod 13920: (2667, 9071, 2968)
+    surviving exponent residues mod 13920: (13803, 11855, 5752)
+    surviving exponent residues mod 13920: (8235, 3503, 5752)
+SURVIVOR a=37457 b=56087 gamma=45189 (gamma parity 1) joint tuples 4
+    surviving exponent residues mod 13920: (5451, 6287, 2968)
+    surviving exponent residues mod 13920: (2667, 9071, 2968)
+    surviving exponent residues mod 13920: (13803, 11855, 5752)
+    surviving exponent residues mod 13920: (8235, 3503, 5752)
+SURVIVOR a=40105 b=46167 gamma=7021 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (10735, 7152, 1303)
+    surviving exponent residues mod 13920: (13135, 7152, 12823)
+    surviving exponent residues mod 13920: (4783, 7152, 7255)
+    surviving exponent residues mod 13920: (2383, 7152, 9655)
+SURVIVOR a=45189 b=56087 gamma=37457 (gamma parity 1) joint tuples 4
+    surviving exponent residues mod 13920: (5451, 6287, 2968)
+    surviving exponent residues mod 13920: (2667, 9071, 2968)
+    surviving exponent residues mod 13920: (13803, 11855, 5752)
+    surviving exponent residues mod 13920: (8235, 3503, 5752)
+SURVIVOR a=48553 b=59501 gamma=18007 (gamma parity 1) joint tuples 8
+    surviving exponent residues mod 13920: (6415, 1872, 7543)
+    surviving exponent residues mod 13920: (5455, 1872, 8503)
+    surviving exponent residues mod 13920: (11983, 1872, 1975)
+    surviving exponent residues mod 13920: (11023, 1872, 2935)
+SURVIVOR a=60035 b=62733 gamma=35837 (gamma parity 1) joint tuples 3
+    surviving exponent residues mod 13920: (11147, 2287, 2908)
+    surviving exponent residues mod 13920: (11, 10639, 11260)
+    surviving exponent residues mod 13920: (5579, 5071, 11260)
+cells 536887296 (unordered pairs of parity 1 mod 2^16), no 2-adic log 0, 411.5 s
+  killed first by 65537: 522457113
+  killed first by 257: 4407958
+  killed first by 59393: 0
+  killed first by 5: 0
+  killed first by 17: 0
+  killed first by 41: 0
+  killed first by 193: 0
+stage-1 survivors (every prime alone) 10022225; stage-2 survivors (joint over all primes) 21

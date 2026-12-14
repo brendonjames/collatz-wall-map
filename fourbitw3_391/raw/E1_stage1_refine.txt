@@ -1,0 +1,24 @@
+21 surviving cells, 7 distinct triples (a, b, c) mod 2^16
+extra primes available (3-clock = 2^s m, m <= 45; 2-clock <= 400): 66
+cell (3753, 18541, 52567): 8 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+cell (7021, 40105, 46167): 8 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+cell (18007, 48553, 59501): 8 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+cell (23401, 34441, 49563): 6 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+cell (30551, 34217, 51053): 8 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+cell (35837, 60035, 62733): 3 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+cell (37457, 45189, 56087): 4 states at MA = 2^16, MI = 13920
+   + p = 97 (2-clock 48, 3-clock 48): MA = 196608, MI = 13920, states 0
+   DEAD after primes [97]
+ALL CELLS DEAD

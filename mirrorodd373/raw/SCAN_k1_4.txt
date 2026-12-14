@@ -1,0 +1,231 @@
+mach B32 k 1 K 5 residues 32 phases 4/4
+maxD/M 1.0000000000 = 3/3 at u=20 phase n=0
+maxX/M 2.0000000000 = 6/3 at u=20 phase n=0
+maxP0/M 1.0000000000 at u=20 phase n=0
+M range [0.3750000000, 1.5000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 12 max 12 (fraction max 3.750000e-01)
+bad count X/M>=2/3: min 12 max 12 (fraction max 3.750000e-01); X/M>=1/2: max 12 (3.750000e-01)
+ghost u=-5: D/M in [0.3333333333, 0.3333333333]  X/M in [1.0000000000, 1.0000000000]
+ghost u=-9: D/M in [1.0000000000, 1.0000000000]  X/M in [2.0000000000, 2.0000000000]
+ghost u=7: D/M in [0.0000000000, 0.0000000000]  X/M in [0.0000000000, 0.0000000000]
+mach B32P k 1 K 5 residues 32 phases 4/4
+maxD/M 0.6666666667 = 2/3 at u=4 phase n=0
+maxX/M 1.3333333333 = 4/3 at u=4 phase n=0
+maxP0/M 0.6666666667 at u=4 phase n=0
+M range [0.3750000000, 1.5000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 12 max 12 (fraction max 3.750000e-01)
+bad count X/M>=2/3: min 12 max 12 (fraction max 3.750000e-01); X/M>=1/2: max 12 (3.750000e-01)
+ghost u=-5: D/M in [0.6666666667, 0.6666666667]  X/M in [1.3333333333, 1.3333333333]
+ghost u=-9: D/M in [0.3333333333, 0.3333333333]  X/M in [0.6666666667, 0.6666666667]
+ghost u=7: D/M in [0.6666666667, 0.6666666667]  X/M in [1.3333333333, 1.3333333333]
+mach B52 k 1 K 5 residues 32 phases 4/4
+maxD/M 1.0000000000 = 3/3 at u=8 phase n=0
+maxX/M 2.0000000000 = 6/3 at u=8 phase n=0
+maxP0/M 1.0000000000 at u=8 phase n=0
+M range [0.3750000000, 1.5000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 12 max 12 (fraction max 3.750000e-01)
+bad count X/M>=2/3: min 12 max 12 (fraction max 3.750000e-01); X/M>=1/2: max 12 (3.750000e-01)
+ghost u=-5: D/M in [0.0000000000, 0.0000000000]  X/M in [0.0000000000, 0.0000000000]
+ghost u=-9: D/M in [-0.6666666667, -0.6666666667]  X/M in [-0.6666666667, -0.6666666667]
+ghost u=7: D/M in [0.3333333333, 0.3333333333]  X/M in [0.6666666667, 0.6666666667]
+mach B5 k 1 K 3 residues 8 phases 2/2
+maxD/M 1.0000000000 = 3/3 at u=4 phase n=0
+maxX/M 2.0000000000 = 6/3 at u=4 phase n=0
+maxP0/M 1.0000000000 at u=4 phase n=0
+M range [0.7500000000, 1.5000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 6 max 6 (fraction max 7.500000e-01)
+bad count X/M>=2/3: min 6 max 6 (fraction max 7.500000e-01); X/M>=1/2: max 6 (7.500000e-01)
+ghost u=-5: D/M in [0.3333333333, 0.3333333333]  X/M in [0.6666666667, 0.6666666667]
+ghost u=-9: D/M in [0.6666666667, 0.6666666667]  X/M in [1.3333333333, 1.3333333333]
+ghost u=7: D/M in [0.6666666667, 0.6666666667]  X/M in [1.3333333333, 1.3333333333]
+mach B53 k 1 K 7 residues 128 phases 32/32
+maxD/M 1.0000000000 = 12/12 at u=16 phase n=3
+maxX/M 2.0000000000 = 24/12 at u=16 phase n=3
+maxP0/M 1.0000000000 at u=16 phase n=3
+M range [0.1875000000, 1.5000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 24 max 32 (fraction max 2.500000e-01)
+bad count X/M>=2/3: min 24 max 32 (fraction max 2.500000e-01); X/M>=1/2: max 32 (2.500000e-01)
+ghost u=-5: D/M in [-1.0000000000, 0.6666666667]  X/M in [-1.0000000000, 1.3333333333]
+ghost u=-9: D/M in [-0.6666666667, 1.0000000000]  X/M in [-0.6666666667, 2.0000000000]
+ghost u=7: D/M in [-1.0000000000, 0.6666666667]  X/M in [-1.0000000000, 1.3333333333]
+mach WIRE k 1 K 5 residues 32 phases 4/4
+maxD/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxX/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxP0/M -1.0000000000 at u=0 phase n=0
+M range [-0.1250000000, 0.0000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 0 max 0 (fraction max 0.000000e+00)
+bad count X/M>=2/3: min 0 max 0 (fraction max 0.000000e+00); X/M>=1/2: max 0 (0.000000e+00)
+ghost u=-5: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=-9: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=7: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+mach B32 k 2 K 8 residues 256 phases 32/32
+maxD/M 1.0000000000 = 27/27 at u=216 phase n=0
+maxX/M 2.0000000000 = 54/27 at u=216 phase n=0
+maxP0/M 1.0000000000 at u=216 phase n=0
+M range [0.1406250000, 2.2500000000] (rho=1/2 units)
+bad count D/M>=1/9: min 96 max 148 (fraction max 5.781250e-01)
+bad count X/M>=2/3: min 68 max 96 (fraction max 3.750000e-01); X/M>=1/2: max 104 (4.062500e-01)
+ghost u=-5: D/M in [0.1851851852, 0.4074074074]  X/M in [0.7777777778, 1.1111111111]
+ghost u=-9: D/M in [0.3333333333, 1.0000000000]  X/M in [1.0000000000, 2.0000000000]
+ghost u=7: D/M in [-0.2222222222, 0.5555555556]  X/M in [-0.2222222222, 1.3333333333]
+mach B32P k 2 K 8 residues 256 phases 32/32
+maxD/M 0.6666666667 = 10/15 at u=232 phase n=0
+maxX/M 1.3333333333 = 20/15 at u=232 phase n=0
+maxP0/M 0.6666666667 at u=232 phase n=0
+M range [0.1875000000, 1.8750000000] (rho=1/2 units)
+bad count D/M>=1/9: min 84 max 124 (fraction max 4.843750e-01)
+bad count X/M>=2/3: min 64 max 96 (fraction max 3.750000e-01); X/M>=1/2: max 104 (4.062500e-01)
+ghost u=-5: D/M in [0.4000000000, 0.6666666667]  X/M in [0.9333333333, 1.3333333333]
+ghost u=-9: D/M in [-0.1666666667, 0.6666666667]  X/M in [0.0000000000, 1.3333333333]
+ghost u=7: D/M in [0.4000000000, 0.6666666667]  X/M in [0.9333333333, 1.3333333333]
+mach B52 k 2 K 8 residues 256 phases 32/32
+maxD/M 1.0000000000 = 54/54 at u=13 phase n=2
+maxX/M 2.0000000000 = 108/54 at u=13 phase n=2
+maxP0/M 1.0000000000 at u=13 phase n=2
+M range [0.1406250000, 2.2500000000] (rho=1/2 units)
+bad count D/M>=1/9: min 96 max 148 (fraction max 5.781250e-01)
+bad count X/M>=2/3: min 68 max 96 (fraction max 3.750000e-01); X/M>=1/2: max 104 (4.062500e-01)
+ghost u=-5: D/M in [-1.0000000000, 0.1111111111]  X/M in [-1.0000000000, 0.3333333333]
+ghost u=-9: D/M in [-0.3333333333, 0.5000000000]  X/M in [-0.3333333333, 1.0000000000]
+ghost u=7: D/M in [-0.6666666667, 0.5000000000]  X/M in [-0.6666666667, 1.0000000000]
+mach B5 k 2 K 5 residues 32 phases 8/8
+maxD/M 1.0000000000 = 15/15 at u=22 phase n=0
+maxX/M 2.0000000000 = 30/15 at u=22 phase n=0
+maxP0/M 1.0000000000 at u=22 phase n=0
+M range [0.5625000000, 2.2500000000] (rho=1/2 units)
+bad count D/M>=1/9: min 24 max 32 (fraction max 1.000000e+00)
+bad count X/M>=2/3: min 20 max 28 (fraction max 8.750000e-01); X/M>=1/2: max 30 (9.375000e-01)
+ghost u=-5: D/M in [0.3333333333, 0.8333333333]  X/M in [0.6666666667, 1.6666666667]
+ghost u=-9: D/M in [0.8000000000, 1.0000000000]  X/M in [1.6000000000, 2.0000000000]
+ghost u=7: D/M in [0.0000000000, 0.2000000000]  X/M in [0.0000000000, 0.4000000000]
+mach B53 k 2 K 11 residues 2048 phases 512/512
+maxD/M 1.0000000000 = 54/54 at u=22 phase n=26
+maxX/M 2.0000000000 = 108/54 at u=22 phase n=26
+maxP0/M 1.0000000000 at u=22 phase n=26
+M range [0.0351562500, 2.2500000000] (rho=1/2 units)
+bad count D/M>=1/9: min 368 max 784 (fraction max 3.828125e-01)
+bad count X/M>=2/3: min 216 max 512 (fraction max 2.500000e-01); X/M>=1/2: max 512 (2.500000e-01)
+ghost u=-5: D/M in [-1.0000000000, 0.7777777778]  X/M in [-1.0000000000, 1.5555555556]
+ghost u=-9: D/M in [-1.0000000000, 0.8333333333]  X/M in [-1.0000000000, 1.6666666667]
+ghost u=7: D/M in [-0.8000000000, 0.8000000000]  X/M in [-0.8000000000, 1.6000000000]
+mach WIRE k 2 K 8 residues 256 phases 32/32
+maxD/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxX/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxP0/M -1.0000000000 at u=0 phase n=0
+M range [-0.0156250000, 0.0000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 0 max 0 (fraction max 0.000000e+00)
+bad count X/M>=2/3: min 0 max 0 (fraction max 0.000000e+00); X/M>=1/2: max 0 (0.000000e+00)
+ghost u=-5: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=-9: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=7: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+mach B32 k 3 K 11 residues 2048 phases 256/256
+maxD/M 1.0000000000 = 1188/1188 at u=219 phase n=38
+maxX/M 2.0000000000 = 2376/1188 at u=219 phase n=38
+maxP0/M 1.0000000000 at u=219 phase n=38
+M range [0.0527343750, 3.3750000000] (rho=1/2 units)
+bad count D/M>=1/9: min 564 max 1048 (fraction max 5.117188e-01)
+bad count X/M>=2/3: min 172 max 740 (fraction max 3.613281e-01); X/M>=1/2: max 816 (3.984375e-01)
+ghost u=-5: D/M in [0.1228070175, 0.4650205761]  X/M in [0.6842105263, 1.1934156379]
+ghost u=-9: D/M in [0.0101010101, 1.0000000000]  X/M in [0.5151515152, 2.0000000000]
+ghost u=7: D/M in [-0.8253968254, 0.6944444444]  X/M in [-0.7619047619, 1.5000000000]
+mach B32P k 3 K 11 residues 2048 phases 256/256
+maxD/M 0.6666666667 = 90/135 at u=432 phase n=1
+maxX/M 1.3333333333 = 180/135 at u=432 phase n=1
+maxP0/M 0.6666666667 at u=432 phase n=1
+M range [0.0937500000, 2.3437500000] (rho=1/2 units)
+bad count D/M>=1/9: min 592 max 880 (fraction max 4.296875e-01)
+bad count X/M>=2/3: min 288 max 672 (fraction max 3.281250e-01); X/M>=1/2: max 788 (3.847656e-01)
+ghost u=-5: D/M in [0.2753623188, 0.6666666667]  X/M in [0.7391304348, 1.3333333333]
+ghost u=-9: D/M in [-0.5555555556, 0.6666666667]  X/M in [-0.5333333333, 1.3333333333]
+ghost u=7: D/M in [0.2000000000, 0.6666666667]  X/M in [0.6266666667, 1.3333333333]
+mach B52 k 3 K 11 residues 2048 phases 256/256
+maxD/M 1.0000000000 = 336/336 at u=3 phase n=54
+maxX/M 2.0000000000 = 672/336 at u=3 phase n=54
+maxP0/M 1.0000000000 at u=3 phase n=54
+M range [0.0527343750, 3.3750000000] (rho=1/2 units)
+bad count D/M>=1/9: min 500 max 1184 (fraction max 5.781250e-01)
+bad count X/M>=2/3: min 160 max 688 (fraction max 3.359375e-01); X/M>=1/2: max 860 (4.199219e-01)
+ghost u=-5: D/M in [-1.0000000000, 0.7777777778]  X/M in [-1.0000000000, 1.5555555556]
+ghost u=-9: D/M in [-0.8000000000, 1.0000000000]  X/M in [-0.8000000000, 2.0000000000]
+ghost u=7: D/M in [-0.6944444444, 0.7777777778]  X/M in [-0.6944444444, 1.6666666667]
+mach B5 k 3 K 7 residues 128 phases 32/32
+maxD/M 1.0000000000 = 162/162 at u=23 phase n=10
+maxX/M 2.0000000000 = 324/162 at u=23 phase n=10
+maxP0/M 1.0000000000 at u=23 phase n=10
+M range [0.4218750000, 3.3750000000] (rho=1/2 units)
+bad count D/M>=1/9: min 104 max 128 (fraction max 1.000000e+00)
+bad count X/M>=2/3: min 86 max 122 (fraction max 9.531250e-01); X/M>=1/2: max 126 (9.843750e-01)
+ghost u=-5: D/M in [0.1666666667, 0.9583333333]  X/M in [0.3333333333, 1.9166666667]
+ghost u=-9: D/M in [0.2142857143, 0.6321839080]  X/M in [0.4285714286, 1.2643678161]
+ghost u=7: D/M in [0.1250000000, 1.0000000000]  X/M in [0.2500000000, 2.0000000000]
+mach B53 k 3 K 15 residues 32768 phases 8192/8192
+maxD/M 1.0000000000 = 2592/2592 at u=27 phase n=157
+maxX/M 2.0000000000 = 5184/2592 at u=27 phase n=157
+maxP0/M 1.0000000000 at u=27 phase n=157
+M range [0.0087890625, 2.8125000000] (rho=1/2 units)
+bad count D/M>=1/9: min 5568 max 12704 (fraction max 3.876953e-01)
+bad count X/M>=2/3: min 416 max 7216 (fraction max 2.202148e-01); X/M>=1/2: max 8552 (2.609863e-01)
+ghost u=-5: D/M in [-0.8730158730, 0.8888888889]  X/M in [-0.8730158730, 1.7777777778]
+ghost u=-9: D/M in [-0.8888888889, 0.9841269841]  X/M in [-0.8888888889, 1.9682539683]
+ghost u=7: D/M in [-0.8484848485, 1.0000000000]  X/M in [-0.8484848485, 2.0000000000]
+mach WIRE k 3 K 11 residues 2048 phases 256/256
+maxD/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxX/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxP0/M -1.0000000000 at u=0 phase n=0
+M range [-0.0019531250, 0.0000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 0 max 0 (fraction max 0.000000e+00)
+bad count X/M>=2/3: min 0 max 0 (fraction max 0.000000e+00); X/M>=1/2: max 0 (0.000000e+00)
+ghost u=-5: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=-9: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=7: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+mach B32 k 4 K 14 residues 16384 phases 2048/2048
+maxD/M 1.0000000000 = 1248/1248 at u=1 phase n=509
+maxX/M 2.0000000000 = 2496/1248 at u=1 phase n=509
+maxP0/M 1.0000000000 at u=1 phase n=509
+M range [0.0219726562, 4.6406250000] (rho=1/2 units)
+bad count D/M>=1/9: min 3176 max 7816 (fraction max 4.770508e-01)
+bad count X/M>=2/3: min 556 max 5744 (fraction max 3.505859e-01); X/M>=1/2: max 6436 (3.928223e-01)
+ghost u=-5: D/M in [0.0666666667, 0.4635108481]  X/M in [0.5425531915, 1.1814595661]
+ghost u=-9: D/M in [-0.1685823755, 1.0000000000]  X/M in [0.2222222222, 2.0000000000]
+ghost u=7: D/M in [-0.9691358025, 0.7567567568]  X/M in [-0.9691358025, 1.5255255255]
+mach B32P k 4 K 14 residues 16384 phases 2048/2048
+maxD/M 0.6666666667 = 872/1308 at u=236 phase n=149
+maxX/M 1.3333333333 = 1744/1308 at u=236 phase n=149
+maxP0/M 0.6666666667 at u=236 phase n=149
+M range [0.0571289062, 2.9296875000] (rho=1/2 units)
+bad count D/M>=1/9: min 3732 max 6920 (fraction max 4.223633e-01)
+bad count X/M>=2/3: min 1028 max 4988 (fraction max 3.044434e-01); X/M>=1/2: max 6044 (3.688965e-01)
+ghost u=-5: D/M in [0.1680911681, 0.6666666667]  X/M in [0.5327635328, 1.3333333333]
+ghost u=-9: D/M in [-0.5740740741, 0.6666666667]  X/M in [-0.5648148148, 1.3333333333]
+ghost u=7: D/M in [0.0601092896, 0.6666666667]  X/M in [0.4098360656, 1.3333333333]
+mach B52 k 4 K 14 residues 16384 phases 2048/2048
+maxD/M 1.0000000000 = 1080/1080 at u=1 phase n=309
+maxX/M 2.0000000000 = 2160/1080 at u=1 phase n=309
+maxP0/M 1.0000000000 at u=1 phase n=309
+M range [0.0263671875, 4.2187500000] (rho=1/2 units)
+bad count D/M>=1/9: min 3008 max 9432 (fraction max 5.756836e-01)
+bad count X/M>=2/3: min 600 max 5244 (fraction max 3.200684e-01); X/M>=1/2: max 6164 (3.762207e-01)
+ghost u=-5: D/M in [-0.7460317460, 0.6842105263]  X/M in [-0.7460317460, 1.4333333333]
+ghost u=-9: D/M in [-1.0000000000, 1.0000000000]  X/M in [-1.0000000000, 2.0000000000]
+ghost u=7: D/M in [-0.7358490566, 0.7843137255]  X/M in [-0.7044025157, 1.5686274510]
+mach B5 k 4 K 9 residues 512 phases 128/128
+maxD/M 1.0000000000 = 450/450 at u=40 phase n=61
+maxX/M 2.0000000000 = 900/450 at u=40 phase n=61
+maxP0/M 1.0000000000 at u=40 phase n=61
+M range [0.3515625000, 4.7812500000] (rho=1/2 units)
+bad count D/M>=1/9: min 420 max 512 (fraction max 1.000000e+00)
+bad count X/M>=2/3: min 342 max 508 (fraction max 9.921875e-01); X/M>=1/2: max 512 (1.000000e+00)
+ghost u=-5: D/M in [0.0095238095, 0.8911564626]  X/M in [0.0190476190, 1.7823129252]
+ghost u=-9: D/M in [0.0060606061, 0.7878787879]  X/M in [0.0121212121, 1.5757575758]
+ghost u=7: D/M in [0.1111111111, 0.9607843137]  X/M in [0.2222222222, 1.9215686275]
+Terminated
+mach WIRE k 4 K 14 residues 16384 phases 2048/2048
+maxD/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxX/M -1.0000000000 = -1/1 at u=0 phase n=0
+maxP0/M -1.0000000000 at u=0 phase n=0
+M range [-0.0002441406, 0.0000000000] (rho=1/2 units)
+bad count D/M>=1/9: min 0 max 0 (fraction max 0.000000e+00)
+bad count X/M>=2/3: min 0 max 0 (fraction max 0.000000e+00); X/M>=1/2: max 0 (0.000000e+00)
+ghost u=-5: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=-9: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]
+ghost u=7: D/M in [1000000000.0000000000, -1000000000.0000000000]  X/M in [1000000000.0000000000, -1000000000.0000000000]

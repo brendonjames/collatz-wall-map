@@ -1,0 +1,22 @@
+B=14: r=1 N=340 clusters=166 D=3.518 Z=+0.06 | r=5 N=117 clusters=54 D=3.393 Z=+0.92 | r=10 N=29 clusters=16 D=2.586 Z=+0.69
+B=15: r=1 N=513 clusters=250 D=3.304 Z=+0.18 | r=5 N=176 clusters=81 D=3.193 Z=+1.17 | r=10 N=39 clusters=19 D=2.590 Z=+0.12
+B=16: r=1 N=773 clusters=373 D=3.184 Z=+0.34 | r=5 N=240 clusters=110 D=3.167 Z=-0.11 | r=10 N=67 clusters=31 D=3.090 Z=+1.27
+B=17: r=1 N=1155 clusters=573 D=3.059 Z=+0.28 | r=5 N=366 clusters=180 D=3.027 Z=+0.17 | r=10 N=105 clusters=45 D=3.495 Z=+2.04
+B=18: r=1 N=1730 clusters=873 D=2.969 Z=+0.27 | r=5 N=583 clusters=289 D=3.106 Z=+1.67 | r=10 N=147 clusters=68 D=3.259 Z=+1.58 | r=20 N=4 clusters=4 D=1.000 Z=-1.21
+B=19: r=1 N=2583 clusters=1283 D=3.062 Z=+0.09 | r=5 N=848 clusters=415 D=3.172 Z=+1.12 | r=10 N=197 clusters=90 D=3.345 Z=+0.24 | r=20 N=4 clusters=3 D=1.500 Z=-2.09
+B=20: r=1 N=3828 clusters=1877 D=3.118 Z=-0.64 | r=5 N=1195 clusters=601 D=3.115 Z=-0.83 | r=10 N=284 clusters=148 D=2.852 Z=-0.38 | r=20 N=10 clusters=8 D=1.400 Z=-1.57
+B=21: r=1 N=5770 clusters=2892 D=3.027 Z=-0.43 | r=5 N=1797 clusters=891 D=3.047 Z=-0.91 | r=10 N=417 clusters=219 D=2.784 Z=-0.89 | r=20 N=17 clusters=11 D=1.941 Z=-1.52
+B=22: r=1 N=8682 clusters=4334 D=3.003 Z=-0.24 | r=5 N=2760 clusters=1360 D=3.000 Z=+0.12 | r=10 N=630 clusters=313 D=2.914 Z=-0.92 | r=20 N=28 clusters=16 D=2.643 Z=-1.45
+B=23: r=1 N=13010 clusters=6536 D=2.987 Z=-0.40 | r=5 N=4120 clusters=2047 D=2.968 Z=-0.17 | r=10 N=952 clusters=457 D=3.046 Z=-0.90 | r=20 N=44 clusters=25 D=2.455 Z=-1.51
+B=24: r=1 N=19507 clusters=9774 D=2.992 Z=-0.55 | r=5 N=6182 clusters=3070 D=2.983 Z=-0.18 | r=10 N=1423 clusters=701 D=3.018 Z=-1.24 | r=20 N=81 clusters=42 D=2.481 Z=-0.20
+B=25: r=1 N=29336 clusters=14715 D=2.987 Z=-0.23 | r=5 N=9305 clusters=4702 D=2.961 Z=+0.11 | r=10 N=2103 clusters=1047 D=3.017 Z=-2.18 | r=20 N=120 clusters=58 D=2.683 Z=-0.38 | r=30 N=6 clusters=2 D=3.000 Z=-0.38
+B=26: r=1 N=43993 clusters=22011 D=2.999 Z=-0.33 | r=5 N=13887 clusters=6993 D=2.978 Z=-0.46 | r=10 N=3257 clusters=1646 D=2.954 Z=-0.89 | r=20 N=162 clusters=78 D=3.025 Z=-1.78 | r=30 N=6 clusters=3 D=2.333 Z=-1.39
+B=27: r=1 N=66119 clusters=33142 D=2.989 Z=+0.10 | r=5 N=20705 clusters=10414 D=2.976 Z=-1.43 | r=10 N=4836 clusters=2412 D=3.009 Z=-1.80 | r=20 N=257 clusters=141 D=2.759 Z=-1.34 | r=30 N=9 clusters=7 D=1.444 Z=-1.70
+B=28: r=1 N=99073 clusters=49638 D=2.983 Z=-0.21 | r=5 N=31175 clusters=15616 D=2.980 Z=-1.09 | r=10 N=7353 clusters=3727 D=2.945 Z=-1.05 | r=20 N=383 clusters=207 D=2.723 Z=-1.77 | r=30 N=11 clusters=6 D=2.091 Z=-2.59
+B=29: r=1 N=148665 clusters=74372 D=2.989 Z=-0.11 | r=5 N=47046 clusters=23584 D=2.979 Z=-0.03 | r=10 N=11089 clusters=5531 D=2.980 Z=-0.73 | r=20 N=575 clusters=316 D=2.743 Z=-2.14 | r=30 N=19 clusters=15 D=1.421 Z=-2.76
+B=30: r=1 N=222945 clusters=111472 D=2.997 Z=-0.25 | r=5 N=70539 clusters=35287 D=2.991 Z=-0.15 | r=10 N=16750 clusters=8389 D=2.981 Z=+0.01 | r=20 N=852 clusters=464 D=2.671 Z=-2.97 | r=30 N=37 clusters=27 D=1.649 Z=-2.21
+B=31: r=1 N=334338 clusters=167099 D=2.997 Z=-0.44 | r=5 N=106023 clusters=53055 D=2.995 Z=+0.48 | r=10 N=25108 clusters=12549 D=2.991 Z=-0.09 | r=20 N=1326 clusters=694 D=2.759 Z=-2.36 | r=30 N=74 clusters=41 D=2.351 Z=-0.64
+B=32: r=1 N=502131 clusters=251033 D=2.999 Z=+0.35 | r=5 N=159170 clusters=79471 D=3.000 Z=+0.93 | r=10 N=37891 clusters=18938 D=2.975 Z=+1.07 | r=20 N=2086 clusters=1055 D=2.888 Z=-0.78 | r=30 N=104 clusters=58 D=2.519 Z=-1.42
+B=33: r=1 N=752970 clusters=376026 D=3.003 Z=+0.16 | r=5 N=238294 clusters=119167 D=2.998 Z=+0.19 | r=10 N=56917 clusters=28510 D=2.974 Z=+1.64 | r=20 N=3203 clusters=1595 D=2.924 Z=+0.35 | r=30 N=175 clusters=88 D=2.794 Z=-0.32
+B=34: r=1 N=1129354 clusters=564634 D=3.001 Z=+0.10 | r=5 N=357238 clusters=178456 D=3.002 Z=-0.10 | r=10 N=85150 clusters=42481 D=2.984 Z=+1.24 | r=20 N=4785 clusters=2356 D=2.993 Z=+0.15 | r=30 N=264 clusters=132 D=3.030 Z=-0.30
+cells 541: mean cluster index D = 2.797, mean Z^2 = 1.484 (same cells)

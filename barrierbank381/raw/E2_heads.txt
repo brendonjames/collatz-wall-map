@@ -1,0 +1,4 @@
+40 heads in top50 36
+mean head fraction in top 50: 0.682 -> shift -1.33 steps
+uniform-density prediction 2/3 -> shift -1.41 steps
+champions that are heads: 23 of 25

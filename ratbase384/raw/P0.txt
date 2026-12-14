@@ -1,0 +1,19 @@
+(p,q)=(3,2), N <= 200000: value mismatches 0; leading digits [(2, 200000)]; length decreases 0; 'internal digits < q' <=> 'on a ceil(pk/q) spine from N_last' failures 0
+(p,q)=(5,2), N <= 100000: value mismatches 0; leading digits [(2, 57159), (4, 42841)]; length decreases 0; 'internal digits < q' <=> 'on a ceil(pk/q) spine from N_last' failures 0
+(p,q)=(5,4), N <= 100000: value mismatches 0; leading digits [(4, 100000)]; length decreases 0; 'internal digits < q' <=> 'on a ceil(pk/q) spine from N_last' failures 0
+(p,q)=(4,2), N <= 100000: value mismatches 0; leading digits [(2, 100000)]; length decreases 0; 'internal digits < q' <=> 'on a ceil(pk/q) spine from N_last' failures 0
+
+   1 = 2
+   2 = 21
+   3 = 210
+   4 = 212
+   5 = 2101
+   6 = 2120
+   7 = 2122
+   8 = 21011
+   9 = 21200
+  10 = 21202
+  11 = 21221
+  12 = 210110
+least integer of length L equals k_{L-1}(1) for every L with data: True
+lengths of 8, 9, 10, 11: [5, 5, 5, 5]

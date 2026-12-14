@@ -1,0 +1,7 @@
+Unfixed rebase (BUGGY=1, the 330/346 code path) on [454000,454001], t <= 30000, against the 317 reference; 120 s and 3 GB caps
+B=1   first exact-W difference t=41     first N difference t=41     steps written 558    last step written t=558 N=894833 (317: N=19) | Segmentation fault; exit 139
+B=2   first exact-W difference t=237    first N difference t=242    steps written 3953   last step written t=3953 N=729019 (317: N=138) | exit 124
+B=3   first exact-W difference t=1087   first N difference t=1087   steps written 20792  last step written t=20792 N=78945 (317: N=2685) | exit 124
+B=5   first exact-W difference t=13091  first N difference t=13096  steps written 30000  last step written t=30000 N=3418 (317: N=3398) | ALIVE 30000 n 3418 peak 4498 wall 10.64s; exit 0
+B=7   first exact-W difference t=21281  first N difference t=21290  steps written 30000  last step written t=30000 N=3398 (317: N=3398) | ALIVE 30000 n 3398 peak 4478 wall 9.34s; exit 0
+B=16  first exact-W difference t=-      first N difference t=-      steps written 30000  last step written t=30000 N=3398 (317: N=3398) | ALIVE 30000 n 3398 peak 4478 wall 7.43s; exit 0

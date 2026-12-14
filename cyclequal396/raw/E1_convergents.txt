@@ -1,0 +1,80 @@
+partial quotients of log_3 2 (exact): [0; 1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, …]
+38 lower mediants (semiconvergents and convergents) with 3^U < 2^L and L <= 17,087,915
+U L | log2(2^L/B) | log2 of x_min bound U 2^L/(3B) | >= 2^38 ? | U >= 10,781,274 ?
+1 2 | 2.0 | 0.4150375 | no | no
+3 5 | 2.6780719 | 2.6780719 | no | no
+5 8 | 4.2995603 | 5.0365259 | no | no
+17 27 | 4.7242946 | 7.226795 | no | no
+29 46 | 5.3391303 | 8.6121488 | no | no
+41 65 | 6.4551448 | 10.227734 | no | no
+94 149 | 6.7437584 | 11.713385 | no | no
+147 233 | 7.1057843 | 12.720494 | no | no
+200 317 | 7.5914361 | 13.65033 | no | no
+253 401 | 8.3309405 | 14.728972 | no | no
+306 485 | 9.9347889 | 16.607214 | no | no
+971 1539 | 9.997721 | 18.336086 | no | no
+1636 2593 | 10.063527 | 19.154522 | no | no
+2301 3647 | 10.132482 | 19.715564 | no | no
+2966 4701 | 10.204902 | 20.154242 | no | no
+3631 5755 | 10.281153 | 20.522342 | no | no
+4296 6809 | 10.361665 | 20.84548 | no | no
+4961 7863 | 10.44694 | 21.138392 | no | no
+5626 8917 | 10.537578 | 21.410509 | no | no
+6291 9971 | 10.634299 | 21.66841 | no | no
+6956 11025 | 10.737978 | 21.917058 | no | no
+7621 12079 | 10.849694 | 22.160496 | no | no
+8286 13133 | 10.970797 | 22.402295 | no | no
+8951 14187 | 11.103012 | 22.645883 | no | no
+9616 15241 | 11.248584 | 22.894843 | no | no
+10281 16295 | 11.410518 | 23.153248 | no | no
+10946 17349 | 11.592962 | 23.426115 | no | no
+11611 18403 | 11.801873 | 23.720115 | no | no
+12276 19457 | 12.046255 | 24.044846 | no | no
+12941 20511 | 12.340664 | 24.415363 | no | no
+13606 21565 | 12.710989 | 24.857982 | no | no
+14271 22619 | 13.210507 | 25.426343 | no | no
+14936 23673 | 13.980942 | 26.262486 | no | no
+15601 24727 | 15.746144 | 28.090533 | no | no
+47468 75235 | 16.481401 | 30.431106 | no | no
+79335 125743 | 18.057868 | 32.748575 | no | no
+190537 301994 | 23.885958 | 39.840707 | yes | no
+10781274 17087915 | 26.287718 | 48.06478 | yes | yes
+window L in [2, 5): x_min bound <= 2^2.07252  < 2^38: no cycle
+window L in [5, 8): x_min bound <= 2^3.42866  < 2^38: no cycle
+window L in [8, 27): x_min bound <= 2^6.80504  < 2^38: no cycle
+window L in [27, 46): x_min bound <= 2^7.99845  < 2^38: no cycle
+window L in [46, 65): x_min bound <= 2^9.11209  < 2^38: no cycle
+window L in [65, 149): x_min bound <= 2^11.4249  < 2^38: no cycle
+window L in [149, 233): x_min bound <= 2^12.3585  < 2^38: no cycle
+window L in [233, 317): x_min bound <= 2^13.1647  < 2^38: no cycle
+window L in [317, 401): x_min bound <= 2^13.9895  < 2^38: no cycle
+window L in [401, 485): x_min bound <= 2^15.0034  < 2^38: no cycle
+window L in [485, 1539): x_min bound <= 2^18.2732  < 2^38: no cycle
+window L in [1539, 2593): x_min bound <= 2^19.0887  < 2^38: no cycle
+window L in [2593, 3647): x_min bound <= 2^19.6466  < 2^38: no cycle
+window L in [3647, 4701): x_min bound <= 2^20.0818  < 2^38: no cycle
+window L in [4701, 5755): x_min bound <= 2^20.4461  < 2^38: no cycle
+window L in [5755, 6809): x_min bound <= 2^20.765  < 2^38: no cycle
+window L in [6809, 7863): x_min bound <= 2^21.0531  < 2^38: no cycle
+window L in [7863, 8917): x_min bound <= 2^21.3199  < 2^38: no cycle
+window L in [8917, 9971): x_min bound <= 2^21.5717  < 2^38: no cycle
+window L in [9971, 11025): x_min bound <= 2^21.8134  < 2^38: no cycle
+window L in [11025, 12079): x_min bound <= 2^22.0488  < 2^38: no cycle
+window L in [12079, 13133): x_min bound <= 2^22.2812  < 2^38: no cycle
+window L in [13133, 14187): x_min bound <= 2^22.5137  < 2^38: no cycle
+window L in [14187, 15241): x_min bound <= 2^22.7493  < 2^38: no cycle
+window L in [15241, 16295): x_min bound <= 2^22.9913  < 2^38: no cycle
+window L in [16295, 17349): x_min bound <= 2^23.2437  < 2^38: no cycle
+window L in [17349, 18403): x_min bound <= 2^23.5112  < 2^38: no cycle
+window L in [18403, 19457): x_min bound <= 2^23.8005  < 2^38: no cycle
+window L in [19457, 20511): x_min bound <= 2^24.121  < 2^38: no cycle
+window L in [20511, 21565): x_min bound <= 2^24.4877  < 2^38: no cycle
+window L in [21565, 22619): x_min bound <= 2^24.9268  < 2^38: no cycle
+window L in [22619, 23673): x_min bound <= 2^25.4921  < 2^38: no cycle
+window L in [23673, 24727): x_min bound <= 2^26.3253  < 2^38: no cycle
+window L in [24727, 75235): x_min bound <= 2^29.6958  < 2^38: no cycle
+window L in [75235, 125743): x_min bound <= 2^31.1721  < 2^38: no cycle
+window L in [125743, 301994): x_min bound <= 2^34.0126  < 2^38: no cycle
+brute record-small gaps for L <= 3000: [(1, 2), (3, 5), (5, 8), (17, 27), (29, 46), (41, 65), (94, 149), (147, 233), (200, 317), (253, 401), (306, 485), (971, 1539), (1636, 2593)]
+they equal the lower mediants up to 3000: True
+first lower mediant whose x_min bound reaches 2^38: (190537, 301994)

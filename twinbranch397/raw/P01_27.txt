@@ -1,0 +1,9 @@
+27: U = 41 odd steps, K = 70 halvings; identity 3^41*27 + C = 2^70, C = 2^70 - 3^44 = 195820718533800070543  [True]
+   C = {7: 1, 41: 1, 163: 1, 9837019: 1, 425525537: 1}; rad(ABC) = 6 rad(C) = 1174924311202800423258; square part Sq(C) = C/rad(C) = 1
+   q = 1.00009918393;  rho = 3^(U+3)/2^K = 0.834133399647;  6(1 - rho) = 0.995199602119
+   exact criterion q > 1 <=> Sq(C) > 6(1 - rho): 1 > 0.9951996 -> True
+   if C were squarefree: q would be log 2^K / log(6 C) = 1.00009918393
+   brief criterion "q > 1 <=> Sq > 6": Sq = 1 -> <= 6, while q > 1
+   1/rho = prod over the 41 odd values of (1 + 1/(3x)) = 1.19884900955  [exact: True]; last odd value 5; the five smallest odd values visited [5, 23, 27, 31, 35]
+   share of log(1/rho) carried by the 8 smallest odd values: 0.732267
+   sigma (2-adically reduced curve ratio) = 5.804759834

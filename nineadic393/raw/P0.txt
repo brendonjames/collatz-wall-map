@@ -1,0 +1,24 @@
+== B32: z -> (9 z + 2 s)/8; denominators 3^m; burn 2 power(s) of 3 per step
+   5000 random legal z_0 = A/3^m (m <= 30): valuation law v(z_t) = -m + 2 t until >= 0, then integer: failures 0
+   of those relaying >= ceil(m/2) steps, z at that step is an ordinary integer: 464 (all of them); longest relay seen 7
+   positivity: starts with y = z - 7 > 0 that ever drop to y <= 0: 0
+   ghost form: z_(t+1) - g_s = (9/8)(z_t - g_s) with g_-1 = 2, g_+1 = -2 (the ghosts, centred): True
+   so |z_(t+1) - g_s| (real) = 9/8 x, |.|_3 = 1/9 x, |.|_2 = 8 x  (product of the three = 1)
+   ghost z = 2: relays 500 of 500 steps
+   ghost z = -2: relays 500 of 500 steps
+   33333 legal z = A/81 in a window: share relaying (x/8-law)  >= 1: 1.00000 (1.00000), >= 2: 0.25002 (0.25000), >= 3: 0.06255 (0.06250), >= 4: 0.01572 (0.01562), >= 5: 0.00408 (0.00391), >= 6: 0.00132 (0.00098), >= 7: 0.00024 (0.00024)
+   odd-valuation check: z = B/3 legal (500 cases): one step lands on an integer in 500 cases
+== B5: z -> (5 z + 1 s)/4; denominators 5^m; burn 1 power(s) of 5 per step
+   5000 random legal z_0 = A/5^m (m <= 30): valuation law v(z_t) = -m + 1 t until >= 0, then integer: failures 0
+   of those relaying >= ceil(m/1) steps, z at that step is an ordinary integer: 309 (all of them); longest relay seen 14
+   positivity: starts with y = z - 2 > 0 that ever drop to y <= 0: 0
+   ghost form: z_(t+1) - g_s = (5/4)(z_t - g_s) with g_-1 = 1, g_+1 = -1 (the ghosts, centred): True
+   so |z_(t+1) - g_s| (real) = 5/4 x, |.|_5 = 1/5 x, |.|_2 = 4 x  (product of the three = 1)
+   ghost z = 1: relays 500 of 500 steps
+   ghost z = -1: relays 500 of 500 steps
+   80000 legal z = A/125 in a window: share relaying (x/4-law)  >= 1: 1.00000 (1.00000), >= 2: 0.50000 (0.50000), >= 3: 0.25000 (0.25000), >= 4: 0.12505 (0.12500), >= 5: 0.06245 (0.06250), >= 6: 0.03120 (0.03125), >= 7: 0.01560 (0.01562)
+== P0.2 kick identity: D_(t+1) = (p/q) D_t + k_t,  k_t = (p z'_t + kick s_t)/q - z'_(t+1)
+   B32: kicks at interior positions (4000 cells x 2 sides x 41 positions): [-3, -2, -1, 0, 1, 2, 3];  [k = 0] == [successor of z' is legal]: True
+   B32: exact gap-edge positions (frac = 4/9 or landing on an integer; 6000 cases): kicks [-4, -3, -2, -1, 0]
+   B5: kicks at interior positions (4000 cells x 2 sides x 41 positions): [-1, 0, 1];  [k = 0] == [successor of z' is legal]: True
+   B5: exact gap-edge positions (frac = 2/5 or landing on an integer; 6000 cases): kicks [-2, -1, 0]

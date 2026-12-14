@@ -1,0 +1,204 @@
+m 1 K 0 UNSAT nodes 1 wall 0.000
+m 1 K 1 UNSAT nodes 1 wall 0.000
+m 1 K 2 SAT nodes 1 wall 0.000
+smin 1 2 witness 3
+m 2 K 2 UNSAT nodes 1 wall 0.000
+m 2 K 3 UNSAT nodes 1 wall 0.000
+m 2 K 4 SAT nodes 1 wall 0.000
+smin 2 4 witness 3 3
+m 3 K 4 SAT nodes 1 wall 0.000
+smin 3 4 witness 7 2 0
+m 4 K 4 UNSAT nodes 1 wall 0.000
+m 4 K 5 UNSAT nodes 1 wall 0.000
+m 4 K 6 SAT nodes 1 wall 0.000
+smin 4 6 witness 3 3 3 0
+m 5 K 6 SAT nodes 1 wall 0.000
+smin 5 6 witness 3 3 3 0 0
+m 6 K 6 UNSAT nodes 3 wall 0.000
+m 6 K 7 UNSAT nodes 3 wall 0.000
+m 6 K 8 SAT nodes 2 wall 0.000
+smin 6 8 witness 3 3 3 0 0 3
+m 7 K 8 SAT nodes 5 wall 0.000
+smin 7 8 witness 3 3 3 0 4 2 0
+m 8 K 8 UNSAT nodes 9 wall 0.000
+m 8 K 9 SAT nodes 9 wall 0.000
+smin 8 9 witness 3 3 3 0 4 6 0 0
+m 9 K 9 UNSAT nodes 13 wall 0.000
+m 9 K 10 SAT nodes 14 wall 0.000
+smin 9 10 witness 3 3 3 0 4 6 0 0 2
+m 10 K 10 SAT nodes 19 wall 0.000
+smin 10 10 witness 3 3 3 0 4 6 0 0 2 0
+m 11 K 10 UNSAT nodes 25 wall 0.000
+m 11 K 11 SAT nodes 34 wall 0.000
+smin 11 11 witness 3 3 3 0 4 6 0 0 2 0 2
+m 12 K 11 SAT nodes 41 wall 0.000
+smin 12 11 witness 3 3 3 0 4 6 0 0 2 0 2 0
+m 13 K 11 UNSAT nodes 45 wall 0.000
+m 13 K 12 SAT nodes 67 wall 0.000
+smin 13 12 witness 3 3 3 0 4 6 0 0 2 0 2 0 1
+m 14 K 12 UNSAT nodes 74 wall 0.000
+m 14 K 13 SAT nodes 102 wall 0.000
+smin 14 13 witness 3 3 3 0 4 6 0 0 2 0 2 4 1 0
+m 15 K 13 UNSAT nodes 117 wall 0.000
+m 15 K 14 SAT nodes 179 wall 0.000
+smin 15 14 witness 3 3 3 0 4 6 0 0 2 0 2 4 1 0 1
+m 16 K 14 SAT nodes 198 wall 0.000
+smin 16 14 witness 7 2 0 3 1 2 2 1 3 0 0 0 0 1 1 0
+m 17 K 14 UNSAT nodes 202 wall 0.000
+m 17 K 15 SAT nodes 353 wall 0.000
+smin 17 15 witness 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0
+m 18 K 15 UNSAT nodes 365 wall 0.000
+m 18 K 16 SAT nodes 597 wall 0.000
+smin 18 16 witness 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0 1
+m 19 K 16 SAT nodes 617 wall 0.004
+smin 19 16 witness 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0 1 0
+m 20 K 16 UNSAT nodes 626 wall 0.000
+m 20 K 17 SAT nodes 1110 wall 0.000
+smin 20 17 witness 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0 1 0 1
+m 21 K 17 SAT nodes 1126 wall 0.000
+smin 21 17 witness 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 2 0 0 0 0
+m 22 K 17 UNSAT nodes 1127 wall 0.000
+m 22 K 18 SAT nodes 1906 wall 0.000
+smin 22 18 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0
+m 23 K 18 SAT nodes 1907 wall 0.000
+smin 23 18 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0
+m 24 K 18 UNSAT nodes 1941 wall 0.000
+m 24 K 19 SAT nodes 3158 wall 0.000
+smin 24 19 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 1
+m 25 K 19 UNSAT nodes 3343 wall 0.000
+m 25 K 20 SAT nodes 4975 wall 0.000
+smin 25 20 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 5 0 2 0 0
+m 26 K 20 SAT nodes 5066 wall 0.000
+smin 26 20 witness 3 3 3 0 4 2 4 3 0 4 6 0 2 0 0 2 0 0 3 0 0 5 0 0 0 0
+m 27 K 20 UNSAT nodes 5605 wall 0.000
+m 27 K 21 SAT nodes 7996 wall 0.000
+smin 27 21 witness 3 3 3 0 4 2 4 3 0 4 6 0 2 0 0 2 0 0 3 0 0 5 0 0 0 0 1
+m 28 K 21 UNSAT nodes 9469 wall 0.000
+m 28 K 22 SAT nodes 12189 wall 0.000
+smin 28 22 witness 3 3 3 0 4 2 4 3 0 4 6 0 2 0 0 2 0 0 3 0 0 5 0 0 4 4 0 0
+m 29 K 22 SAT nodes 12292 wall 0.000
+smin 29 22 witness 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0
+m 30 K 22 SAT nodes 12293 wall 0.005
+smin 30 22 witness 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0
+m 31 K 22 UNSAT nodes 15892 wall 0.001
+m 31 K 23 SAT nodes 18735 wall 0.001
+smin 31 23 witness 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1
+m 32 K 23 SAT nodes 18736 wall 0.001
+smin 32 23 witness 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1 0
+m 33 K 23 UNSAT nodes 26964 wall 0.001
+m 33 K 24 SAT nodes 28004 wall 0.005
+smin 33 24 witness 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1 0 2
+m 34 K 24 UNSAT nodes 45584 wall 0.002
+m 34 K 25 SAT nodes 38568 wall 0.002
+smin 34 25 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0
+m 35 K 25 UNSAT nodes 78069 wall 0.002
+m 35 K 26 SAT nodes 56465 wall 0.002
+smin 35 26 witness 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 4 0 5 6 2 0 0 4 2 0 0 0 0 4 0 0 2 2 0 0
+m 36 K 26 SAT nodes 57315 wall 0.002
+smin 36 26 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0
+m 37 K 26 SAT nodes 57316 wall 0.002
+smin 37 26 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0
+m 38 K 26 UNSAT nodes 133269 wall 0.004
+m 38 K 27 SAT nodes 86011 wall 0.003
+smin 38 27 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1
+m 39 K 27 SAT nodes 86012 wall 0.003
+smin 39 27 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0
+m 40 K 27 SAT nodes 86013 wall 0.003
+smin 40 27 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 0
+m 41 K 27 UNSAT nodes 227264 wall 0.006
+m 41 K 28 UNSAT nodes 387736 wall 0.010
+m 41 K 29 SAT nodes 207461 wall 0.006
+smin 41 29 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 0 3
+m 42 K 29 UNSAT nodes 662093 wall 0.016
+m 42 K 30 SAT nodes 333512 wall 0.010
+smin 42 30 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 5 4 0 2 0
+m 43 K 30 SAT nodes 333525 wall 0.009
+smin 43 30 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 4 1 1 4 0 2 0 0 0 0
+m 44 K 30 UNSAT nodes 1128013 wall 0.027
+m 44 K 31 SAT nodes 89810 wall 0.005
+smin 44 31 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0
+m 45 K 31 SAT nodes 545864 wall 0.015
+smin 45 31 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 4 1 1 4 0 2 0 0 0 4 0 0
+m 46 K 31 UNSAT nodes 1920274 wall 0.045
+m 46 K 32 SAT nodes 116985 wall 0.006
+smin 46 32 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0
+m 47 K 32 SAT nodes 116986 wall 0.005
+smin 47 32 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0
+m 48 K 32 SAT nodes 904032 wall 0.023
+smin 48 32 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0
+m 49 K 32 SAT nodes 904033 wall 0.023
+smin 49 32 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0
+m 50 K 32 UNSAT nodes 3269938 wall 0.076
+m 50 K 33 SAT nodes 1516109 wall 0.037
+smin 50 33 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2
+m 51 K 33 SAT nodes 1516110 wall 0.040
+smin 51 33 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0
+m 52 K 33 UNSAT nodes 5575332 wall 0.131
+m 52 K 34 SAT nodes 2557916 wall 0.061
+smin 52 34 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2
+m 53 K 34 UNSAT nodes 9505238 wall 0.216
+m 53 K 35 SAT nodes 4339569 wall 0.100
+smin 53 35 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 4 2 0
+m 54 K 35 SAT nodes 4339570 wall 0.101
+smin 54 35 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 1 0
+m 55 K 35 UNSAT nodes 16229893 wall 0.373
+m 55 K 36 SAT nodes 7381007 wall 0.170
+smin 55 36 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 5 0 0
+m 56 K 36 SAT nodes 7381008 wall 0.168
+smin 56 36 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 5 0 0 0
+m 57 K 36 UNSAT nodes 27690970 wall 0.617
+m 57 K 37 SAT nodes 12576405 wall 0.290
+smin 57 37 witness 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 5 0 0 0 1
+m 58 K 37 UNSAT nodes 47222247 wall 1.085
+m 58 K 38 UNSAT nodes 80474183 wall 1.922
+m 58 K 39 SAT nodes 2661622 wall 0.065
+smin 58 39 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 5 0 1 0 5 0 3 0 0 0 0 1 0 0
+m 59 K 39 SAT nodes 2661623 wall 0.064
+smin 59 39 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 5 0 1 0 5 0 3 0 0 0 0 1 0 0 0
+m 60 K 39 SAT nodes 95345207 wall 2.293
+smin 60 39 witness 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0
+m 61 K 39 SAT nodes 95345209 wall 2.127
+smin 61 39 witness 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0 0
+m 62 K 39 UNSAT nodes 137067116 wall 3.103
+m 62 K 40 SAT nodes 162286969 wall 3.940
+smin 62 40 witness 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0 0 2
+m 63 K 40 UNSAT nodes 233350360 wall 5.694
+m 63 K 41 SAT nodes 276111511 wall 6.381
+smin 63 41 witness 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0 0 2 1
+m 64 K 41 SAT nodes 276111512 wall 6.315
+smin 64 41 witness 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0 4 1 0 0
+m 65 K 41 SAT nodes 318959564 wall 7.266
+smin 65 41 witness 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 0 0
+m 66 K 41 SAT nodes 318959565 wall 7.474
+smin 66 41 witness 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 0 0 0
+m 67 K 41 UNSAT nodes 397040077 wall 10.159
+m 67 K 42 SAT nodes 542385189 wall 13.094
+smin 67 42 witness 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 0 0 0 1
+m 68 K 42 UNSAT nodes 675218646 wall 16.286
+m 68 K 43 SAT nodes 240665571 wall 5.730
+smin 68 43 witness 3 3 3 0 0 7 5 2 0 1 1 4 0 0 1 4 0 0 2 1 3 4 0 2 2 0 0 6 0 0 2 3 4 0 0 0 2 0 1 0 0 0 0 0 0 0 1 0 0 1 2 1 4 0 4 0 1 4 2 0 0 2 1 0 0 0 0 0
+m 69 K 43 SAT nodes 922117219 wall 21.758
+smin 69 43 witness 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 0 0 4 1 0 0
+m 70 K 43 UNSAT nodes 1148009299 wall 27.436
+m 70 K 44 SAT nodes 1349362534 wall 31.714
+smin 70 44 witness 7 2 0 7 1 0 3 0 0 4 2 0 2 1 6 1 0 6 0 1 0 0 5 1 2 4 0 0 0 0 0 2 3 0 0 0 4 3 4 1 0 0 0 0 0 0 0 0 5 0 2 2 0 0 0 6 0 2 1 0 0 0 1 2 2 0 0 0 0 0
+m 71 K 44 UNSAT nodes 1951339630 wall 45.652
+m 71 K 45 SAT nodes 63737286 wall 1.557
+smin 71 45 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 1 0 1 0 0
+m 72 K 45 SAT nodes 2293173568 wall 53.928
+smin 72 45 witness 7 2 0 7 1 0 3 0 0 4 2 0 2 1 6 1 0 6 0 1 0 0 5 1 2 4 0 0 0 0 0 2 3 0 0 0 4 3 4 1 0 0 0 0 0 0 0 0 5 0 2 2 0 0 0 6 0 2 1 0 0 0 1 2 2 0 0 0 4 0 0 0
+m 73 K 45 UNSAT nodes 3316182898 wall 78.864
+m 73 K 46 SAT nodes 108345883 wall 2.544
+smin 73 46 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 5 0 4 0 0 0 0
+m 74 K 46 SAT nodes 108345885 wall 2.634
+smin 74 46 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 5 0 4 0 0 0 0 0
+m 75 K 46 SAT nodes 108345886 wall 2.545
+smin 75 46 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 5 0 4 0 0 0 0 0 0
+m 76 K 46 UNSAT nodes 5635538355 wall 139.304
+m 76 K 47 UNSAT nodes 9578488380 wall 237.349
+m 76 K 48 SAT nodes 313058182 wall 7.414
+smin 76 48 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 1 0 1 0 4 0 2 1 0 0
+m 77 K 48 SAT nodes 313058183 wall 7.858
+smin 77 48 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 1 0 1 0 4 0 2 1 0 0 0
+m 78 K 48 SAT nodes 313058197 wall 7.464
+smin 78 48 witness 3 7 3 3 1 5 4 0 5 1 0 0 2 1 0 0 7 0 1 0 2 0 0 0 4 1 0 2 0 0 0 4 2 0 0 0 1 1 1 0 0 0 0 0 1 0 0 2 5 1 5 1 4 0 0 0 0 4 2 2 0 0 0 0 0 0 5 0 4 0 0 0 0 4 0 2 0 0

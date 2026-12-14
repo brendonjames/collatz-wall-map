@@ -1,0 +1,11 @@
+cells on file 20832, fresh-birth [5k+2,5k+3] 20832, still unresolved []
+median 27
+x     10  P(T>x) 0.78682  x*P 7.87  (count 16391)
+x     30  P(T>x) 0.46899  x*P 14.07  (count 9770)
+x    100  P(T>x) 0.19734  x*P 19.73  (count 4111)
+x    300  P(T>x) 0.07757  x*P 23.27  (count 1616)
+x   1000  P(T>x) 0.02472  x*P 24.72  (count 515)
+x   3000  P(T>x) 0.00859  x*P 25.78  (count 179)
+x  10000  P(T>x) 0.00264  x*P 26.40  (count 55)
+x  30000  P(T>x) 0.00115  x*P 34.56  (count 24)
+x 100000  P(T>x) 0.00034  x*P 33.60  (count 7)

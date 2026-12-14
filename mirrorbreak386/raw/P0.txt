@@ -1,0 +1,33 @@
+== P0.1a the real shadow Xi under the mirror
+B32: 8190 periodic points r_W (L <= 12): mirror sends r_W to r_flip(W) and Xi to -Xi: failures 0; Xi(r_W) != 0 for 0 of them  (every periodic point has Xi = 0 exactly)
+B32: integers in [-200000, 200000] with a nonempty relay (100000): Xi_m(mirror y) = -Xi_m(y) at m = relay length: failures 0; sign of Xi_m: y >= 0 -> [#<=0, #>0] = [0, 50000]; y < mirror(0) -> [49996, 0]
+B5: 8190 periodic points r_W (L <= 12): mirror sends r_W to r_flip(W) and Xi to -Xi: failures 0; Xi(r_W) != 0 for 0 of them  (every periodic point has Xi = 0 exactly)
+B5: integers in [-200000, 200000] with a nonempty relay (200000): Xi_m(mirror y) = -Xi_m(y) at m = relay length: failures 0; sign of Xi_m: y >= 0 -> [#<=0, #>0] = [0, 100000]; y < mirror(0) -> [99998, 0]
+C2 odd relay: 8190 periodic words: word check + exact return failures 0; Xi = 0 on 8190 of 8190; mirror -u flips sigma, so Xi(-u) = -Xi(u) termwise
+Why Xi = 0 on periodic points: (p/q)^L Xi = z_L + tau_L = z_0 + tau_0 = Xi, and (p/q)^L != 1.
+Same argument: any eternal relay with Xi != 0 has |z_t| = (p/q)^t |Xi| + O(1) -> infinity. For an integer y >= 0 on B32, Xi >= y + 7 - 2 > 0.
+
+== P0.1b S_upper(r) vs S_lower(r), word-track counts, r = 0..24
+  lower [0,1/2)  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  lower (0,1/2)  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  lower [0,1/2]  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  lower (0,1/2]  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  upper (1/2,1]  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  upper (1/2,1)  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  upper [1/2,1]  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  upper [1/2,1)  : [1, 2, 3, 5, 8, 12, 18, 27, 40, 60, 90, 134, 201, 302, 452, 678, 1018, 1527, 2291, 3438, 5157, 7736, 11606, 17408, 26111]
+  lower [0,1/2) vs upper (1/2,1]: mismatches at r = []
+  lower (0,1/2) vs upper (1/2,1): mismatches at r = []
+  lower [0,1/2] vs upper [1/2,1]: mismatches at r = []
+  lower (0,1/2] vs upper [1/2,1): mismatches at r = []
+  lower (0,1/2) vs lower [0,1/2): mismatches at r = []
+  upper (1/2,1) vs upper (1/2,1]: mismatches at r = []
+flip: delta -> 1 - delta, eps -> 1 - eps sends delta' = (3/2)delta - eps/2 to itself (1 - 3/2 + 1/2 = 0), and sends
+[0,1/2) <-> (1/2,1], (0,1/2) <-> (1/2,1), [0,1/2] <-> [1/2,1], (0,1/2] <-> [1/2,1): word counts equal termwise.
+  334 engine S(r) file (first lines):
+    r  S_open(r)  S/2^r  c*(3/4)^r  ratio | S_closed(r)  (c = 1.5510451884, renewal closed form; see E1_2_spectrum.txt)
+     0        1 1.00000000 1.55104519 0.644727 | 1
+     1        2 1.00000000 1.16328389 0.859635 | 2
+     2        3 0.75000000 0.87246292 0.859635 | 4
+     3        5 0.62500000 0.65434719 0.955150 | 7
+     4        8 0.50000000 0.49076039 1.018827 | 12

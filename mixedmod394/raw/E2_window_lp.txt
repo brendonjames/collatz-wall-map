@@ -1,0 +1,27 @@
+== L = 6: M = 728, orbit of 2^n (n >= 9) has 12 residues, min S3 on it = 4
+   radius 1: feature rank 3 of 3; functions that vanish identically form a 0-dim space (telescoping terms f(a) - f(b) on windows ab: 0 dims)
+   radius 1: (A) best min over orbit of a valid lower bound = 4.000000 (min S3 on orbit 4); rational weights valid exactly: True, value 4
+      maximal valid psi: weights ['0', '1', '2']; psi == S3 on all 728 residues: True
+      (B) separation at weight w = 0..12: SSSSxxxxxxxxx   (S separable, x impossible: an orbit point has S3 <= w)
+   radius 2: feature rank 7 of 9; functions that vanish identically form a 2-dim space (telescoping terms f(a) - f(b) on windows ab: 2 dims)
+   radius 2: (A) best min over orbit of a valid lower bound = 4.000000 (min S3 on orbit 4); rational weights valid exactly: True, value 4
+      maximal valid psi: weights ['0', '-2', '0', '3', '1', '3', '2', '0', '2']; psi == S3 on all 728 residues: True
+      (B) separation at weight w = 0..12: SSSSxxxxxxxxx   (S separable, x impossible: an orbit point has S3 <= w)
+== L = 8: M = 6560, orbit of 2^n (n >= 9) has 20 residues, min S3 on it = 4
+   radius 1: feature rank 3 of 3; functions that vanish identically form a 0-dim space (telescoping terms f(a) - f(b) on windows ab: 0 dims)
+   radius 1: (A) best min over orbit of a valid lower bound = 4.000000 (min S3 on orbit 4); rational weights valid exactly: True, value 4
+      maximal valid psi: weights ['0', '1', '2']; psi == S3 on all 6560 residues: True
+      (B) separation at weight w = 0..16: SSSSxxxxxxxxxxxxx   (S separable, x impossible: an orbit point has S3 <= w)
+   radius 2: feature rank 7 of 9; functions that vanish identically form a 2-dim space (telescoping terms f(a) - f(b) on windows ab: 2 dims)
+   radius 2: (A) best min over orbit of a valid lower bound = 4.000000 (min S3 on orbit 4); rational weights valid exactly: True, value 4
+      maximal valid psi: weights ['0', '0', '0', '1', '1', '1', '2', '2', '2']; psi == S3 on all 6560 residues: True
+      (B) separation at weight w = 0..16: SSSSxxxxxxxxxxxxx   (S separable, x impossible: an orbit point has S3 <= w)
+== L = 10: M = 59048, orbit of 2^n (n >= 9) has 660 residues, min S3 on it = 4
+   radius 1: feature rank 3 of 3; functions that vanish identically form a 0-dim space (telescoping terms f(a) - f(b) on windows ab: 0 dims)
+   radius 1: (A) best min over orbit of a valid lower bound = 4.000000 (min S3 on orbit 4); rational weights valid exactly: True, value 4
+      maximal valid psi: weights ['0', '1', '2']; psi == S3 on all 59048 residues: True
+      (B) separation at weight w = 0..20: SSSSxxxxxxxxxxxxxxxxx   (S separable, x impossible: an orbit point has S3 <= w)
+   radius 2: feature rank 7 of 9; functions that vanish identically form a 2-dim space (telescoping terms f(a) - f(b) on windows ab: 2 dims)
+   radius 2: (A) best min over orbit of a valid lower bound = 4.000000 (min S3 on orbit 4); rational weights valid exactly: True, value 4
+      maximal valid psi: weights ['0', '1', '0', '0', '1', '0', '2', '3', '2']; psi == S3 on all 59048 residues: True
+      (B) separation at weight w = 0..20: SSSSxxxxxxxxxxxxxxxxx   (S separable, x impossible: an orbit point has S3 <= w)

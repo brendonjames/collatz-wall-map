@@ -1,0 +1,60 @@
+cells: 999999999
+t | P(T* > t) | P(T_cell > t) | P(T*>t)/(3/4)^t | P(T_cell>t)/(3/4)^t | ratio
+0 | 5.0000e-01 | 1.0000e+00 | 0.5000 | 1.0000 | 0.5000
+4 | 1.3468e-01 | 5.0000e-01 | 0.4257 | 1.5802 | 0.2694
+8 | 4.2087e-02 | 1.5625e-01 | 0.4204 | 1.5607 | 0.2694
+12 | 1.3334e-02 | 4.9072e-02 | 0.4209 | 1.5492 | 0.2717
+16 | 4.2163e-03 | 1.5533e-02 | 0.4207 | 1.5498 | 0.2714
+20 | 1.3343e-03 | 4.9181e-03 | 0.4207 | 1.5509 | 0.2713
+24 | 4.2224e-04 | 1.5563e-03 | 0.4208 | 1.5511 | 0.2713
+28 | 1.3362e-04 | 4.9242e-04 | 0.4209 | 1.5510 | 0.2714
+32 | 4.2148e-05 | 1.5555e-04 | 0.4196 | 1.5485 | 0.2710
+36 | 1.3311e-05 | 4.9214e-05 | 0.4188 | 1.5484 | 0.2705
+40 | 4.1300e-06 | 1.5581e-05 | 0.4107 | 1.5493 | 0.2651
+44 | 1.2670e-06 | 4.9090e-06 | 0.3982 | 1.5428 | 0.2581
+48 | 3.5600e-07 | 1.4740e-06 | 0.3536 | 1.4641 | 0.2415
+52 | 9.8000e-08 | 4.1700e-07 | 0.3076 | 1.3090 | 0.2350
+56 | 2.6000e-08 | 1.2700e-07 | 0.2580 | 1.2600 | 0.2047
+60 | 8.0000e-09 | 3.4000e-08 | 0.2509 | 1.0661 | 0.2353
+
+fitted constants (t = 15..45, slope fixed at 3/4): c_star = 0.4164, c_cell = 1.5491, ratio c_star/c_cell = 0.2688
+free fit T*: decay per step 0.74881 (3/4 = 0.75)
+free fit T_cell: decay per step 0.74989 (3/4 = 0.75)
+
+Delta = T_cell - T*: mean 3.5827; distribution 2: 0.3855, 3: 0.1889, 4: 0.1418, 5: 0.1569, 6: 0.0501, 7: 0.0418, 8: 0.0259, 9: 0.0032, 10: 0.0027, 11: 0.0023, 13: 0.0004, 14: 0.0003
+independence prediction c_star/c_cell = E[(3/4)^Delta] * (4/3)^0 ... = 0.3962  [P(T*>t) = sum_j P(Delta=j) P(T_cell > t + j)]
+
+mean Delta conditioned on T_cell (independence check):
+  T_cell in [2,5]: cells 625000000, mean Delta 2.812, share Delta=2 0.541
+  T_cell in [6,9]: cells 257812500, mean Delta 4.715, share Delta=2 0.128
+  T_cell in [10,14]: cells 89599607, mean Delta 5.190, share Delta=2 0.122
+  T_cell in [15,19]: cells 21030422, mean Delta 5.236, share Delta=2 0.124
+  T_cell in [20,29]: cells 6188132, mean Delta 5.268, share Delta=2 0.124
+  T_cell in [30,39]: cells 348572, mean Delta 5.270, share Delta=2 0.124
+  T_cell in [40,49]: cells 19682, mean Delta 5.284, share Delta=2 0.123
+  T_cell in [50,63]: cells 1072, mean Delta 5.317, share Delta=2 0.116
+
+decade ladder:
+  d=1: T*_max 4 at 5 (its T_cell 6); T_cell_max 12 at 4; same cell: False
+  d=2: T*_max 11 at 53 (its T_cell 25); T_cell_max 25 at 53; same cell: True
+  d=3: T*_max 27 at 149 (its T_cell 29); T_cell_max 29 at 149; same cell: True
+  d=4: T*_max 34 at 8101 (its T_cell 39); T_cell_max 39 at 8101; same cell: True
+  d=5: T*_max 33 at 12152 (its T_cell 38); T_cell_max 38 at 12152; same cell: True
+  d=6: T*_max 41 at 690773 (its T_cell 47); T_cell_max 47 at 690773; same cell: True
+  d=7: T*_max 56 at 9547742 (its T_cell 58); T_cell_max 58 at 9547742; same cell: True
+  d=8: T*_max 55 at 13272845 (its T_cell 59); T_cell_max 60 at 60983717; same cell: False
+  d=9: T*_max 73 at 396683704 (its T_cell 75); T_cell_max 75 at 396683704; same cell: True
+  d=10: T*_max 72 at 3097089134 (its T_cell 76); T_cell_max 77 at 5328275054; same cell: False
+  d=11: T*_max 86 at 27255143437 (its T_cell 93); T_cell_max 93 at 27255143437; same cell: True
+  d=12: T*_max 95 at 704731028141 (its T_cell 99); T_cell_max 99 at 704731028141; same cell: True
+  d=13: T*_max 97 at 8255931584461 (its T_cell 106); T_cell_max 106 at 8255931584461; same cell: True
+  d=14: T*_max 103 at 71693398403512 (its T_cell 105); T_cell_max 109 at 62715017180782; same cell: False
+  d=15: T*_max 116 at 119619616250377 (its T_cell 120); T_cell_max 120 at 119619616250377; same cell: True
+  d=16: T*_max 126 at 9850069454682037 (its T_cell 137); T_cell_max 137 at 9850069454682037; same cell: True
+  slope of tstar_max over d = 6..16: 8.000 steps per decade (log(10)/log(4/3) = 8.004)
+  slope of tcell_max over d = 6..16: 8.445 steps per decade (log(10)/log(4/3) = 8.004)
+  T_cell - T* on the T* champions, d = 3..16: [2, 5, 5, 6, 2, 4, 2, 4, 7, 4, 9, 2, 4, 11], mean 4.79
+
+deep cells (T_cell >= 10): Delta law 2: 0.1224, 3: 0.1513, 4: 0.1269, 5: 0.2133, 6: 0.0985, 7: 0.1234, 8: 0.0976, 9: 0.0174, 10: 0.0233, 11: 0.0193, 13: 0.0035, 14: 0.0024, 16: 0.0004, 17: 0.0001, 18: 0.0001, 19: 0.0001, 20: 0.0000, 21: 0.0000, 22: 0.0000, 23: 0.0000, 24: 0.0000, 25: 0.0000, 26: 0.0000, 27: 0.0000, 28: 0.0000, 29: 0.0000, 30: 0.0000, 32: 0.0000, 33: 0.0000
+deep mean Delta 5.2030; E[(3/4)^Delta | deep] = 0.2707  vs measured c_star/c_cell (t = 12..28) = 0.2714
+predicted record lag: log(c_cell/c_star)/log(4/3) = 4.54 steps

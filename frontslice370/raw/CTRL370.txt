@@ -1,0 +1,14 @@
+P0.1 L = 1: residue table vs exact integer brute force, 1800 random (z, d): 0 mismatches
+P0.1 L = 2: residue table vs exact integer brute force, 1800 random (z, d): 0 mismatches
+P0.1 L = 3: residue table vs exact integer brute force, 1800 random (z, d): 0 mismatches
+P0.1 L = 4: residue table vs exact integer brute force, 1800 random (z, d): 0 mismatches
+P0.1 L = 5: residue table vs exact integer brute force, 360 random (z, d): 0 mismatches
+P0.1 depth dependence, L = 2: residues mod 8^2 whose cost changes with the depth: 48 of 64; period 8^1 in d holds: True
+   example: x = 0: cost 2 at depth 1, cost 4 at depth 8
+P0.1 depth dependence, L = 3: residues mod 8^3 whose cost changes with the depth: 484 of 512; period 8^2 in d holds: True
+   example: x = 0: cost 2 at depth 5, cost 5 at depth 63
+P0.1 depth dependence, L = 4: residues mod 8^4 whose cost changes with the depth: 4044 of 4096; period 8^3 in d holds: True
+   example: x = 0: cost 2 at depth 73, cost 7 at depth 479
+   L = 3: mean exact cost 2.867 bits, mean depth-blind floor 1.461 bits
+   L = 4: mean exact cost 3.650 bits, mean depth-blind floor 1.478 bits
+ghosts -5, -9: residues 8^m - 5, 8^m - 9 run all-L / all-L' for m steps with weight 3m - 1, m = 2..60: True; they are the only 2 words of the top weight 3m - 1 in the full histograms m = 2..30: True

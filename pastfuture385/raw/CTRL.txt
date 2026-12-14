@@ -1,0 +1,35 @@
+== C1 commensurable collapse: multiplier not a unit mod the base
+  2/4, k=3: distinct words over Z/4^k: 8 of 64; digits used [0, 2]
+  2/4, k=5: distinct words over Z/4^k: 32 of 1024; digits used [0, 2]
+  2/4, k=6: distinct words over Z/4^k: 64 of 4096; digits used [0, 2]
+  8/16, k=2: distinct words over Z/16^k: 4 of 256; digits used [0, 8]
+  8/16, k=3: distinct words over Z/16^k: 8 of 4096; digits used [0, 8]
+  8/16, k=4: distinct words over Z/16^k: 16 of 65536; digits used [0, 8]
+
+== C2 contracting control (3/4, digits {0, 3}): a positive integer survives by landing on a fixed point
+  survivors in [-20000, 20000]: [-4, -3, 0, 1]; orbit of 1: [1, 0, 0, 0, 0] digits [3, 0, 0, 0]
+
+== C3 the same mirror machine with a digit set that is NOT the relay's: (8y - e)/9 with D = {1, 2} and D = {9}
+  D = [1, 2]: integer survivors in [-3000, 3000]: [-2, -1]  (prediction: exactly the fixed points -e, e in D, plus their D-preimages)
+  D = [9]: integer survivors in [-3000, 3000]: [-9]  (prediction: exactly the fixed points -e, e in D, plus their D-preimages)
+  D = [1, 9]: integer survivors in [-3000, 3000]: [-10, -9, -1, 0]  (prediction: exactly the fixed points -e, e in D, plus their D-preimages)
+
+== C4 the 5-adic odometer 4, 20, 100, 500, ...: exact triangular bijection, k <= 6
+  k=1: 2^n mod 5^k hits all 4 units once for n < 4: True; the 5 lifts n + 4s carry 5 distinct digits k: True
+  k=2: 2^n mod 5^k hits all 20 units once for n < 20: True; the 5 lifts n + 20s carry 5 distinct digits k: True
+  k=3: 2^n mod 5^k hits all 100 units once for n < 100: True; the 5 lifts n + 100s carry 5 distinct digits k: True
+  k=4: 2^n mod 5^k hits all 500 units once for n < 500: True; the 5 lifts n + 500s carry 5 distinct digits k: True
+  k=5: 2^n mod 5^k hits all 2500 units once for n < 2500: True; the 5 lifts n + 2500s carry 5 distinct digits k: True
+  k=6: 2^n mod 5^k hits all 12500 units once for n < 12500: True; the 5 lifts n + 12500s carry 5 distinct digits k: True
+
+== C5 the cell engine against the 383 tree sieve on [1, 10^6], T >= 38
+  sieve reports 30 cells with T >= 38; T_cell disagrees on 0; same set of cells: True
+
+== C6 blindspot harness selftest
+  exit code 0; last lines:
+      [ok] 2^24 shadow: 2^24 = sum of 10 powers of 3 with exponent 10 repeated (a true relaxed identity)
+      [ok] anchors: 2^4 = 1+3+3+9, 2^6 = 1+9+27+27, real solution 2^8 = 1+3+9+243; weight-6 anchors with n <= 8: 11
+      [ok] greedy {2,3} cascade K=4, N=300: V_K=28, 58 super-increasing terms, binary tail 51 bits
+      [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+      [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+    SELFTEST PASSED

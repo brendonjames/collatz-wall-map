@@ -1,0 +1,8 @@
+4/2 (x -> 2x)          N_t mod 2 (t=1..16): 0000000000000000   waves dead within 64 steps: 0 / 65536 = 0.0000
+floor wire x//2        N_t mod 2 (t=1..16): 0000000000000000   waves dead within 64 steps: 65536 / 65536 = 1.0000
+ceiling wire (x+1)//2  N_t mod 2 (t=1..16): 1111111111111111   waves dead within 64 steps: 65535 / 65536 = 1.0000
+3/2+ ceil(3x/2)        N_t mod 2 (t=1..16): 0000000000000000   waves dead within 64 steps: 0 / 65536 = 0.0000
+3x+1                   N_t mod 2 (t=1..16): 0111111111111111   waves dead within 64 steps: 33275 / 65536 = 0.5077
+5x+1                   N_t mod 2 (t=1..16): 1111111111111111   waves dead within 64 steps: 452 / 65536 = 0.0069
+7x+1                   N_t mod 2 (t=1..16): 0111111111111111   waves dead within 64 steps: 7073 / 65536 = 0.1079
+9x+1                   N_t mod 2 (t=1..16): 1111111111111111   waves dead within 64 steps: 141 / 65536 = 0.0022

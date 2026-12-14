@@ -1,0 +1,58 @@
+A. kernel facts and thresholds (rho = 1/2; integer units 2^(3k))
+  B32 k=1 phases=4: identity failures 0;  theta_TV(d<1/9) = 0.03000  theta_TV(X<2/3) = 0.07075  bad-ball theta (X/M>=1/2 set) = 1.389e-02, bad fraction of residues 0.375..0.375
+  B32 k=2 phases=32: identity failures 0;  theta_TV(d<1/9) = 0.01671  theta_TV(X<2/3) = 0.03888  bad-ball theta (X/M>=1/2 set) = 3.472e-03, bad fraction of residues 0.266..0.406
+  B32 k=3 phases=256: identity failures 0;  theta_TV(d<1/9) = 0.01055  theta_TV(X<2/3) = 0.02448  bad-ball theta (X/M>=1/2 set) = 8.681e-04, bad fraction of residues 0.156..0.398
+  B32 k=4 phases=2048: identity failures 0;  theta_TV(d<1/9) = 0.00704  theta_TV(X<2/3) = 0.01580  bad-ball theta (X/M>=1/2 set) = 2.984e-04, bad fraction of residues 0.120..0.393
+  B32 k=5 phases=64: identity failures 0;  theta_TV(d<1/9) = 0.01030  theta_TV(X<2/3) = 0.02235  bad-ball theta (X/M>=1/2 set) = 6.101e-04, bad fraction of residues 0.128..0.195
+  B32P k=1 phases=4: identity failures 0;  theta_TV(d<1/9) = 0.04412  theta_TV(X<2/3) = 0.10135  bad-ball theta (X/M>=1/2 set) = 2.500e-02, bad fraction of residues 0.375..0.375
+  B32P k=2 phases=32: identity failures 0;  theta_TV(d<1/9) = 0.02943  theta_TV(X<2/3) = 0.06661  bad-ball theta (X/M>=1/2 set) = 1.000e-02, bad fraction of residues 0.281..0.406
+  B32P k=3 phases=256: identity failures 0;  theta_TV(d<1/9) = 0.02074  theta_TV(X<2/3) = 0.04581  bad-ball theta (X/M>=1/2 set) = 4.000e-03, bad fraction of residues 0.225..0.385
+  B32P k=4 phases=2048: identity failures 0;  theta_TV(d<1/9) = 0.01547  theta_TV(X<2/3) = 0.03424  bad-ball theta (X/M>=1/2 set) = 2.074e-03, bad fraction of residues 0.159..0.369
+  B32P k=5 phases=64: identity failures 0;  theta_TV(d<1/9) = 0.01501  theta_TV(X<2/3) = 0.03224  bad-ball theta (X/M>=1/2 set) = 1.865e-03, bad fraction of residues 0.185..0.255
+  B52 k=1 phases=4: identity failures 0;  theta_TV(d<1/9) = 0.03000  theta_TV(X<2/3) = 0.07075  bad-ball theta (X/M>=1/2 set) = 1.389e-02, bad fraction of residues 0.375..0.375
+  B52 k=2 phases=32: identity failures 0;  theta_TV(d<1/9) = 0.01671  theta_TV(X<2/3) = 0.03888  bad-ball theta (X/M>=1/2 set) = 3.472e-03, bad fraction of residues 0.266..0.406
+  B52 k=3 phases=256: identity failures 0;  theta_TV(d<1/9) = 0.01126  theta_TV(X<2/3) = 0.02614  bad-ball theta (X/M>=1/2 set) = 1.019e-03, bad fraction of residues 0.160..0.420
+  B52 k=4 phases=2048: identity failures 0;  theta_TV(d<1/9) = 0.00870  theta_TV(X<2/3) = 0.02002  bad-ball theta (X/M>=1/2 set) = 5.095e-04, bad fraction of residues 0.108..0.376
+  B52 k=5 phases=64: identity failures 0;  theta_TV(d<1/9) = 0.01050  theta_TV(X<2/3) = 0.02311  bad-ball theta (X/M>=1/2 set) = 4.983e-04, bad fraction of residues 0.175..0.312
+B. exact identity d_m = sum pi D / sum pi M (Fractions, exact tree counts mod 2^11)
+  B32: 21/21 exact equalities (k = 1,2,3; n = 1,4,7,...; m <= 22)
+  B32P: 21/21 exact equalities (k = 1,2,3; n = 1,4,7,...; m <= 22)
+  B52: 21/21 exact equalities (k = 1,2,3; n = 1,4,7,...; m <= 22)
+C. measured total variation of z mod 2^K under the tilt, the bound, actual d, and bad-set mass (B32, B32P, B52; m <= 28)
+  B32 m=12: d=+0.02308 | k=1: TV 0.1314 (theta 0.0300) bound 0.567 kernel-d +0.02308 bad-mass 0.388 | k=2: TV 0.4350 (theta 0.0167) bound inf kernel-d +0.02308 bad-mass 0.388 | k=3: TV 0.8328 (theta 0.0106) bound inf kernel-d +0.02308 bad-mass 0.219 | k=4: TV 0.9850 (theta 0.0070) bound inf kernel-d +0.02308 bad-mass 0.263 | k=5: TV 0.9990 (theta 0.0103) bound inf kernel-d +0.02308 bad-mass 0.143
+  B32 m=16: d=+0.00751 | k=1: TV 0.0551 (theta 0.0300) bound 0.212 kernel-d +0.00751 bad-mass 0.381 | k=2: TV 0.2044 (theta 0.0167) bound 2.547 kernel-d +0.00751 bad-mass 0.275 | k=3: TV 0.5193 (theta 0.0106) bound inf kernel-d +0.00751 bad-mass 0.347 | k=4: TV 0.8563 (theta 0.0070) bound inf kernel-d +0.00751 bad-mass 0.267 | k=5: TV 0.9855 (theta 0.0103) bound inf kernel-d +0.00751 bad-mass 0.235
+  B32 m=20: d=-0.00156 | k=1: TV 0.0175 (theta 0.0300) bound 0.064 kernel-d -0.00156 bad-mass 0.371 | k=2: TV 0.0753 (theta 0.0167) bound 0.408 kernel-d -0.00156 bad-mass 0.384 | k=3: TV 0.2597 (theta 0.0106) bound inf kernel-d -0.00156 bad-mass 0.308 | k=4: TV 0.5759 (theta 0.0070) bound inf kernel-d -0.00156 bad-mass 0.227 | k=5: TV 0.8817 (theta 0.0103) bound inf kernel-d -0.00156 bad-mass 0.219
+  B32 m=24: d=+0.00251 | k=1: TV 0.0089 (theta 0.0300) bound 0.032 kernel-d +0.00251 bad-mass 0.375 | k=2: TV 0.0340 (theta 0.0167) bound 0.186 kernel-d +0.00251 bad-mass 0.267 | k=3: TV 0.1150 (theta 0.0106) bound 1.401 kernel-d +0.00251 bad-mass 0.312 | k=4: TV 0.3146 (theta 0.0070) bound inf kernel-d +0.00251 bad-mass 0.303 | k=5: TV 0.6313 (theta 0.0103) bound inf kernel-d +0.00251 bad-mass 0.271
+  B32 m=28: d=-0.00177 | k=1: TV 0.0049 (theta 0.0300) bound 0.018 kernel-d -0.00177 bad-mass 0.376 | k=2: TV 0.0155 (theta 0.0167) bound 0.068 kernel-d -0.00177 bad-mass 0.390 | k=3: TV 0.0536 (theta 0.0106) bound 0.354 kernel-d -0.00177 bad-mass 0.398 | k=4: TV 0.1569 (theta 0.0070) bound inf kernel-d -0.00177 bad-mass 0.284 | k=5: TV 0.3765 (theta 0.0103) bound inf kernel-d -0.00177 bad-mass 0.152
+  B32P m=12: d=+0.32289 | k=1: TV 0.5167 (theta 0.0441) bound 3.937 kernel-d +0.32289 bad-mass 0.621 | k=2: TV 0.7300 (theta 0.0294) bound inf kernel-d +0.32289 bad-mass 0.532 | k=3: TV 0.9051 (theta 0.0207) bound inf kernel-d +0.32289 bad-mass 0.505 | k=4: TV 0.9864 (theta 0.0155) bound inf kernel-d +0.32289 bad-mass 0.563 | k=5: TV 0.9990 (theta 0.0150) bound inf kernel-d +0.32289 bad-mass 0.483
+  B32P m=16: d=+0.27268 | k=1: TV 0.5259 (theta 0.0441) bound 4.173 kernel-d +0.27268 bad-mass 0.602 | k=2: TV 0.7041 (theta 0.0294) bound inf kernel-d +0.27268 bad-mass 0.551 | k=3: TV 0.8355 (theta 0.0207) bound inf kernel-d +0.27268 bad-mass 0.599 | k=4: TV 0.9372 (theta 0.0155) bound inf kernel-d +0.27268 bad-mass 0.406 | k=5: TV 0.9886 (theta 0.0150) bound inf kernel-d +0.27268 bad-mass 0.357
+  B32P m=20: d=+0.31470 | k=1: TV 0.4791 (theta 0.0441) bound 3.144 kernel-d +0.31470 bad-mass 0.572 | k=2: TV 0.6883 (theta 0.0294) bound inf kernel-d +0.31470 bad-mass 0.553 | k=3: TV 0.8171 (theta 0.0207) bound inf kernel-d +0.31470 bad-mass 0.506 | k=4: TV 0.9015 (theta 0.0155) bound inf kernel-d +0.31470 bad-mass 0.382 | k=5: TV 0.9598 (theta 0.0150) bound inf kernel-d +0.31470 bad-mass 0.353
+  B32P m=24: d=+0.24871 | k=1: TV 0.4883 (theta 0.0441) bound 3.316 kernel-d +0.24871 bad-mass 0.556 | k=2: TV 0.6855 (theta 0.0294) bound inf kernel-d +0.24871 bad-mass 0.445 | k=3: TV 0.7992 (theta 0.0207) bound inf kernel-d +0.24871 bad-mass 0.544 | k=4: TV 0.8857 (theta 0.0155) bound inf kernel-d +0.24871 bad-mass 0.469 | k=5: TV 0.9367 (theta 0.0150) bound inf kernel-d +0.24871 bad-mass 0.454
+  B32P m=28: d=+0.33597 | k=1: TV 0.4623 (theta 0.0441) bound 2.857 kernel-d +0.33597 bad-mass 0.617 | k=2: TV 0.6530 (theta 0.0294) bound inf kernel-d +0.33597 bad-mass 0.469 | k=3: TV 0.7938 (theta 0.0207) bound inf kernel-d +0.33597 bad-mass 0.420 | k=4: TV 0.8759 (theta 0.0155) bound inf kernel-d +0.33597 bad-mass 0.423 | k=5: TV 0.9299 (theta 0.0150) bound inf kernel-d +0.33597 bad-mass 0.318
+  B52 m=12: d=+0.01962 | k=1: TV 0.1702 (theta 0.0300) bound 0.783 kernel-d +0.01962 bad-mass 0.388 | k=2: TV 0.4033 (theta 0.0167) bound inf kernel-d +0.01962 bad-mass 0.262 | k=3: TV 0.8225 (theta 0.0113) bound inf kernel-d +0.01962 bad-mass 0.296 | k=4: TV 0.9845 (theta 0.0087) bound inf kernel-d +0.01962 bad-mass 0.249 | k=5: TV 0.9990 (theta 0.0105) bound inf kernel-d +0.01962 bad-mass 0.149
+  B52 m=16: d=+0.01745 | k=1: TV 0.0593 (theta 0.0300) bound 0.229 kernel-d +0.01745 bad-mass 0.379 | k=2: TV 0.1701 (theta 0.0167) bound 1.445 kernel-d +0.01745 bad-mass 0.374 | k=3: TV 0.4736 (theta 0.0113) bound inf kernel-d +0.01745 bad-mass 0.312 | k=4: TV 0.8443 (theta 0.0087) bound inf kernel-d +0.01745 bad-mass 0.308 | k=5: TV 0.9851 (theta 0.0105) bound inf kernel-d +0.01745 bad-mass 0.292
+  B52 m=20: d=+0.00374 | k=1: TV 0.0276 (theta 0.0300) bound 0.102 kernel-d +0.00374 bad-mass 0.375 | k=2: TV 0.0826 (theta 0.0167) bound 0.576 kernel-d +0.00374 bad-mass 0.267 | k=3: TV 0.2426 (theta 0.0113) bound inf kernel-d +0.00374 bad-mass 0.299 | k=4: TV 0.5523 (theta 0.0087) bound inf kernel-d +0.00374 bad-mass 0.321 | k=5: TV 0.8722 (theta 0.0105) bound inf kernel-d +0.00374 bad-mass 0.270
+  B52 m=24: d=-0.00124 | k=1: TV 0.0100 (theta 0.0300) bound 0.036 kernel-d -0.00124 bad-mass 0.374 | k=2: TV 0.0386 (theta 0.0167) bound 0.184 kernel-d -0.00124 bad-mass 0.343 | k=3: TV 0.1266 (theta 0.0113) bound 1.464 kernel-d -0.00124 bad-mass 0.279 | k=4: TV 0.3079 (theta 0.0087) bound inf kernel-d -0.00124 bad-mass 0.177 | k=5: TV 0.6161 (theta 0.0105) bound inf kernel-d -0.00124 bad-mass 0.129
+  B52 m=28: d=-0.00068 | k=1: TV 0.0047 (theta 0.0300) bound 0.017 kernel-d -0.00068 bad-mass 0.374 | k=2: TV 0.0189 (theta 0.0167) bound 0.106 kernel-d -0.00068 bad-mass 0.265 | k=3: TV 0.0601 (theta 0.0113) bound 0.518 kernel-d -0.00068 bad-mass 0.284 | k=4: TV 0.1612 (theta 0.0087) bound 28.185 kernel-d -0.00068 bad-mass 0.219 | k=5: TV 0.3690 (theta 0.0105) bound inf kernel-d -0.00068 bad-mass 0.203
+D. mirror on the kernel (full coin paths, Python re-implementation, k <= 3 all phases; k = 4 first 64 phases)
+  B32 mirror u -> h-14 - u, s -> 1-s: k=1: 256 paths, 0 violations of c -> 3 - c
+  B32 mirror u -> h-14 - u, s -> 1-s: k=2: 32768 paths, 0 violations of c -> 3 - c
+  B32 mirror u -> h-14 - u, s -> 1-s: k=3: 131072 paths, 0 violations of c -> 3 - c
+  B32 mirror u -> h-14 - u, s -> 1-s: k=4: 65536 paths, 0 violations of c -> 3 - c
+  B32P mirror u -> h+2 - u, s -> 1-s: k=1: 256 paths, 0 violations of c -> 3 - c
+  B32P mirror u -> h+2 - u, s -> 1-s: k=2: 32768 paths, 0 violations of c -> 3 - c
+  B32P mirror u -> h+2 - u, s -> 1-s: k=3: 131072 paths, 0 violations of c -> 3 - c
+  B32P mirror u -> h+2 - u, s -> 1-s: k=4: 65536 paths, 0 violations of c -> 3 - c
+D2. tree symmetry: counts (rho = 1) and tilted mass (rho = 1/2) at u vs mirror u' = 9^n + off - u mod 2^17
+  B32 n=8: rho=1 count mismatch 4 (of 256); rho=1/2 L1(pi - pi o mirror) = 1.4775
+  B32 n=16: rho=1 count mismatch 4 (of 65536); rho=1/2 L1(pi - pi o mirror) = 1.8388
+  B32 n=24: rho=1 count mismatch 4 (of 16777216); rho=1/2 L1(pi - pi o mirror) = 0.9054
+  B32 n=28: rho=1 count mismatch 4 (of 268435456); rho=1/2 L1(pi - pi o mirror) = 0.4801
+  B32P n=8: rho=1 count mismatch 0 (of 256); rho=1/2 L1(pi - pi o mirror) = 1.9438
+  B32P n=16: rho=1 count mismatch 0 (of 65536); rho=1/2 L1(pi - pi o mirror) = 1.9847
+  B32P n=24: rho=1 count mismatch 0 (of 16777216); rho=1/2 L1(pi - pi o mirror) = 1.9569
+  B32P n=28: rho=1 count mismatch 0 (of 268435456); rho=1/2 L1(pi - pi o mirror) = 1.9454
+  B52 n=8: no integer mirror; best reflection u -> o - u mod 2^11 (o=1601) still mismatches 160 of 256 counts
+  B52 n=16: no integer mirror; best reflection u -> o - u mod 2^11 (o=1979) still mismatches 6400 of 65536 counts
+  B52 n=24: no integer mirror; best reflection u -> o - u mod 2^11 (o=615) still mismatches 50780 of 16777216 counts
+  B52 n=28: no integer mirror; best reflection u -> o - u mod 2^11 (o=1204) still mismatches 229018 of 268435456 counts

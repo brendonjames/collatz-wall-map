@@ -1,0 +1,142 @@
+side  d  Tmax  champion  overflow
+upper  1   12  7  0
+upper  2   26  31  0
+upper  3   23  107  0
+upper  4   31  3250  0
+upper  5   40  40081  0
+upper  6   52  796747  0
+upper  7   62  2747122  0
+upper  8   59  22108321  0
+upper  9   70  938821009  0
+upper 10   78  1444101738  0
+upper 11   90  11594441674  0
+upper 12   94  521039458986  0
+upper 13   97  6634524549298  0
+upper 14  110  71509897448950  0
+upper 15  115  439517084040081  0
+upper 16  124  6190973126888191  0
+upper 17  137  79699774322057803  83
+lower  1   12  4  0
+lower  2   25  53  0
+lower  3   29  149  0
+lower  4   39  8101  0
+lower  5   38  12152  0
+lower  6   47  690773  0
+lower  7   58  9547742  0
+lower  8   60  60983717  0
+lower  9   75  396683704  0
+lower 10   77  5328275054  0
+lower 11   93  27255143437  0
+lower 12   99  704731028141  0
+lower 13  106  8255931584461  0
+lower 14  109  62715017180782  0
+lower 15  120  119619616250377  0
+
+== anatomy of the upper-tube decade champions (m = champion, k0 = -1 - m)
+d= 1  m = 7  k0 = -8  T = 12
+    m's word (upper tube) 11101110101
+    1-density of m's word 0.7273; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111011101010
+    m's surviving offset at the last alive step: m + (0.871970736168267, 0.873054581788007] (upper tube (1/2, 1])
+d= 2  m = 31  k0 = -32  T = 26
+    m's word (upper tube) 1111101101101111011011010
+    1-density of m's word 0.7200; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...110110110100
+    m's surviving offset at the last alive step: m + (0.938519759114613, 0.938522234247616] (upper tube (1/2, 1])
+d= 3  m = 107  k0 = -108  T = 23
+    m's word (upper tube) 1101101101111011011010
+    1-density of m's word 0.6818; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...110110110100
+    m's surviving offset at the last alive step: m + (0.792504187011820, 0.792512540585704] (upper tube (1/2, 1])
+d= 4  m = 3250  k0 = -3251  T = 31
+    m's word (upper tube) 011011101101101111110110111110
+    1-density of m's word 0.7333; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...101101111100
+    m's surviving offset at the last alive step: m + (0.540764903941327, 0.540766207715090] (upper tube (1/2, 1])
+d= 5  m = 40081  k0 = -40082  T = 40
+    m's word (upper tube) 101110110110111011011101111011111011110
+    1-density of m's word 0.7436; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111110111100
+    m's surviving offset at the last alive step: m + (0.715984407322244, 0.715984441236391] (upper tube (1/2, 1])
+d= 6  m = 796747  k0 = -796748  T = 52
+    m's word (upper tube) 110111111111110111011111011011011111010111111011110
+    1-density of m's word 0.8039; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111110111100
+    m's surviving offset at the last alive step: m + (0.850456844619800, 0.850456844881188] (upper tube (1/2, 1])
+d= 7  m = 2747122  k0 = -2747123  T = 62
+    m's word (upper tube) 0110110110111111101111111111011011111010111111111011110110110
+    1-density of m's word 0.7869; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111101101100
+    m's surviving offset at the last alive step: m + (0.529623100010488, 0.529623100015021] (upper tube (1/2, 1])
+d= 8  m = 22108321  k0 = -22108322  T = 59
+    m's word (upper tube) 1011011011101111011111011011101111101101111111101011111110
+    1-density of m's word 0.7759; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...010111111100
+    m's surviving offset at the last alive step: m + (0.688003122301070, 0.688003122316368] (upper tube (1/2, 1])
+d= 9  m = 938821009  k0 = -938821010  T = 70
+    m's word (upper tube) 101110111101011111111011011111110111111011011011111111111011101101011
+    1-density of m's word 0.7971; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111011010110
+    m's surviving offset at the last alive step: m + (0.725444939775325, 0.725444939775425] (upper tube (1/2, 1])
+d=10  m = 1444101738  k0 = -1444101739  T = 78
+    m's word (upper tube) 01111101011111111110111111110111111110111101110110111111011110111111011110101
+    1-density of m's word 0.8182; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...110111101010
+    m's surviving offset at the last alive step: m + (0.624242293221920, 0.624242293221922] (upper tube (1/2, 1])
+d=11  m = 11594441674  k0 = -11594441675  T = 90
+    m's word (upper tube) 01111011110111111011011011111011011111101111101111010111110111111111111110111111011111010
+    1-density of m's word 0.8090; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...110111110100
+    m's surviving offset at the last alive step: m + (0.616518714751869, 0.616518714751869] (upper tube (1/2, 1])
+d=12  m = 521039458986  k0 = -521039458987  T = 94
+    m's word (upper tube) 011111111110111111011101111111111110111111111101110111101111011011110101111110110110101111101
+    1-density of m's word 0.8172; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...101011111010
+    m's surviving offset at the last alive step: m + (0.662542662292178, 0.662542662292178] (upper tube (1/2, 1])
+d=13  m = 6634524549298  k0 = -6634524549299  T = 97
+    m's word (upper tube) 011011101111111011111010111111011111111101101110111011111111111111111111011011101101011111110101
+    1-density of m's word 0.8125; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111111101010
+    m's surviving offset at the last alive step: m + (0.547532484249282, 0.547532484249282] (upper tube (1/2, 1])
+d=14  m = 71509897448950  k0 = -71509897448951  T = 110
+    m's word (upper tube) 0101111101110110111101110110110111011011111101111011011011101101101011111011011101111011111111111101011111110
+    1-density of m's word 0.7615; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...010111111100
+    m's surviving offset at the last alive step: m + (0.502053934638104, 0.502053934638104] (upper tube (1/2, 1])
+d=15  m = 439517084040081  k0 = -439517084040082  T = 115
+    m's word (upper tube) 101110111011110111011111010111111110110101111110111011010111111011101111111111101101111111110101111111111011101011
+    1-density of m's word 0.7982; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...110111010110
+    m's surviving offset at the last alive step: m + (0.723814958898395, 0.723814958898395] (upper tube (1/2, 1])
+d=16  m = 6190973126888191  k0 = -6190973126888192  T = 124
+    m's word (upper tube) 111111110111111110111101111110111111011110110110111101110111011101110110110110111011111110110110101111111111110101111111110
+    1-density of m's word 0.8049; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...011111111100
+    m's surviving offset at the last alive step: m + (0.986608192159602, 0.986608192159602] (upper tube (1/2, 1])
+d=17  m = 79699774322057803  k0 = -79699774322057804  T = 137
+    m's word (upper tube) 1101111110101111101110110110111111111101101111111011011101101111110101111101111111111110111011011111011111011111110110110110111101111110
+    1-density of m's word 0.8015; '00' factors 0; '11' factors in k0's word 0; fatal tail of m (incl. the killing step) ...111011111100
+    m's surviving offset at the last alive step: m + (0.838896508197230, 0.838896508197230] (upper tube (1/2, 1])
+
+== ladder comparison (upper = negative k0 = -1 - m, m in [10^(d-1), 10^d))
+  d= 1: upper  12  lower  12  -> tie
+  d= 2: upper  26  lower  25  -> upper
+  d= 3: upper  23  lower  29  -> lower
+  d= 4: upper  31  lower  39  -> lower
+  d= 5: upper  40  lower  38  -> upper
+  d= 6: upper  52  lower  47  -> upper
+  d= 7: upper  62  lower  58  -> upper
+  d= 8: upper  59  lower  60  -> lower
+  d= 9: upper  70  lower  75  -> lower
+  d=10: upper  78  lower  77  -> upper
+  d=11: upper  90  lower  93  -> lower
+  d=12: upper  94  lower  99  -> lower
+  d=13: upper  97  lower 106  -> lower
+  d=14: upper 110  lower 109  -> upper
+  d=15: upper 115  lower 120  -> lower
+  d=16: upper 124  lower 137  -> lower
+  d=17: upper 137  lower 136  -> upper
+  decades won: {'upper': 7, 'lower': 9, 'tie': 1}
+  upper: least-squares slope over d = 5..17: 7.566 steps per decade (prediction log 10 / log(4/3) = 8.0039)
+  lower: least-squares slope over d = 5..17: 8.335 steps per decade (prediction log 10 / log(4/3) = 8.0039)
+
+== the lower ladder from this binary vs 334's table
+  d= 1: Tmax 12 champion 4; 321/334 value 12: match
+  d= 2: Tmax 25 champion 53; 321/334 value 25: match
+  d= 3: Tmax 29 champion 149; 321/334 value 29: match
+  d= 4: Tmax 39 champion 8101; 321/334 value 39: match
+  d= 5: Tmax 38 champion 12152; 321/334 value 38: match
+  d= 6: Tmax 47 champion 690773; 321/334 value 47: match
+  d= 7: Tmax 58 champion 9547742; 321/334 value 58: match
+  d= 8: Tmax 60 champion 60983717; 321/334 value 60: match
+  d= 9: Tmax 75 champion 396683704; 321/334 value 75: match
+  d=10: Tmax 77 champion 5328275054; 321/334 value 77: match
+  d=11: Tmax 93 champion 27255143437; 321/334 value 93: match
+  d=12: Tmax 99 champion 704731028141; 321/334 value 99: match
+  d=13: Tmax 106 champion 8255931584461; 321/334 value 106: match
+  d=14: Tmax 109 champion 62715017180782; 321/334 value 109: match
+  d=15: Tmax 120 champion 119619616250377; 321/334 value 120: match

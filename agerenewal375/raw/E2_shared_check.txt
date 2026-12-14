@@ -1,0 +1,21 @@
+shared375.py j = 0 prediction against the exact engine width, [454000,454001], B = 128 (W hex / 2^128 is the stretched width of the pieces cut at that step)
+t 20000  H = 309.871865462 (W(t+1)/lam 309.871865462)  predicted next H 310.285962112  engine W(t+2)/lam 310.285962112
+t 20500  H = 282.049017555 (W(t+1)/lam 282.049017555)  predicted next H 281.151701573  engine W(t+2)/lam 281.151701573
+t 21000  H = 253.082555160 (W(t+1)/lam 253.082555160)  predicted next H 252.982679131  engine W(t+2)/lam 252.982679131
+t 21500  H = 243.317165981 (W(t+1)/lam 243.317165981)  predicted next H 242.917231963  engine W(t+2)/lam 242.917231963
+t 22000  H = 259.213054651 (W(t+1)/lam 259.213054651)  predicted next H 260.166966309  engine W(t+2)/lam 260.166966309
+t 22500  H = 288.121167940 (W(t+1)/lam 288.121167940)  predicted next H 285.979165166  engine W(t+2)/lam 285.979165166
+t 23000  H = 329.271217843 (W(t+1)/lam 329.271217843)  predicted next H 330.309223854  engine W(t+2)/lam 330.309223854
+t 23500  H = 291.595503346 (W(t+1)/lam 291.595503346)  predicted next H 292.545773575  engine W(t+2)/lam 292.545773575
+t 24000  H = 280.679602317 (W(t+1)/lam 280.679602317)  predicted next H 279.555077664  engine W(t+2)/lam 279.555077664
+t 24500  H = 281.090519484 (W(t+1)/lam 281.090519484)  predicted next H 280.074730136  engine W(t+2)/lam 280.074730136
+t 25000  H = 327.571912444 (W(t+1)/lam 327.571912444)  predicted next H 327.622196963  engine W(t+2)/lam 327.622196963
+t 25500  H = 341.146172752 (W(t+1)/lam 341.146172752)  predicted next H 341.253413464  engine W(t+2)/lam 341.253413464
+t 26000  H = 348.414056998 (W(t+1)/lam 348.414056998)  predicted next H 347.820664515  engine W(t+2)/lam 347.820664515
+t 26500  H = 366.407232387 (W(t+1)/lam 366.407232387)  predicted next H 367.383738026  engine W(t+2)/lam 367.383738026
+t 27000  H = 377.682907167 (W(t+1)/lam 377.682907167)  predicted next H 379.978772605  engine W(t+2)/lam 379.978772605
+t 27500  H = 380.156051388 (W(t+1)/lam 380.156051388)  predicted next H 378.176353457  engine W(t+2)/lam 378.176353457
+t 28000  H = 399.351842862 (W(t+1)/lam 399.351842862)  predicted next H 399.194184762  engine W(t+2)/lam 399.194184762
+t 28500  H = 382.054015888 (W(t+1)/lam 382.054015888)  predicted next H 381.569207066  engine W(t+2)/lam 381.569207066
+t 29000  H = 433.601952706 (W(t+1)/lam 433.601952706)  predicted next H 433.589548727  engine W(t+2)/lam 433.589548727
+max |difference| 6.20e-12 over 19 snapshots
