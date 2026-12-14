@@ -1,0 +1,19 @@
+P0.1 frozen-phase integer check
+  k = 2: 324 digit-phase checks, 0 mismatches
+  k = 3: 17496 digit-phase checks, 0 mismatches
+  k = 4: 787320 digit-phase checks, 0 mismatches
+  k = 5: 972000 digit-phase checks, 0 mismatches
+  k = 6: 4082400 digit-phase checks, 0 mismatches
+  complex factor check (all A, 5 alphas each)
+  k = 2: max |full - F*part| = 6.44e-15;  fibers with |Q| varying along t: 10 of 40
+  k = 3: max |full - F*part| = 3.20e-14;  fibers with |Q| varying along t: 40 of 130
+  k = 4: max |full - F*part| = 3.61e-13;  fibers with |Q| varying along t: 130 of 400
+  k = 5: max |full - F*part| = 3.77e-12;  fibers with |Q| varying along t: 400 of 1210
+P0.2 polynomial t-expansion (exact, all A0, t, b)
+  k = 2: m=1:deg 2(k-1,ceil((2k-1)/3),floor(k/2))
+  k = 3: m=1:deg 4(floor(k/2))  m=2:deg 2(k-1,ceil((2k-1)/3))
+  k = 4: m=1:deg 6  m=2:deg 3(floor(k/2))  m=3:deg 2(k-1,ceil((2k-1)/3))
+  k = 5: m=1:deg 8  m=2:deg 4(floor(k/2))  m=3:deg 2(ceil((2k-1)/3))  m=4:deg 2(k-1)
+  k = 6: m=1:deg 10  m=2:deg 5  m=3:deg 3(floor(k/2))  m=4:deg 2(ceil((2k-1)/3))  m=5:deg 2(k-1)
+  k = 7: m=1:deg 12  m=2:deg 6  m=3:deg 4(floor(k/2))  m=4:deg 3  m=5:deg 2(ceil((2k-1)/3))  m=6:deg 2(k-1)
+  (degree = max(J1, J2), J1 = largest j with jm < 2k-1 [A^-1 part], J2 = largest j with jm < k-1 [pinned 3^k A^-2 part])

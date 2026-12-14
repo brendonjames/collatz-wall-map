@@ -1,0 +1,1 @@
+E=3840 lenses=6 primes+2adic a-residues=560: survivors 0; alive a 0; (a,a3,c1) classes 0; c1 residues 0 v2-profile; reported tuples re-checked exactly: 0 bad of 0; build 3.01s total 688.75s

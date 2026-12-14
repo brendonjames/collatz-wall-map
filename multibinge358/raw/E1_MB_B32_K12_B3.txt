@@ -1,0 +1,26 @@
+machine B32 KMAX 12 GMAX 8 BMAX 3 nodes 117165392
+# cumulative max long steps over weight <= K, by number of binges b = 1..BMAX (MB = max over b <= B)
+MB K 1 0 0 0
+MB K 2 1 1 1
+MB K 3 1 4 5
+MB K 4 3 5 7
+MB K 5 3 6 9
+MB K 6 5 9 11
+MB K 7 5 11 16
+MB K 8 7 13 17
+MB K 9 8 14 19
+MB K 10 10 18 20
+MB K 11 12 21 23
+MB K 12 13 22 25
+  K   M1   MB MB-M1  MB/M1  witness for M2 (least residue X, binge depths, gap letters)
+  2    1    1     0  1.000  X=3 binges [1] gap letters 0
+  3    1    5     4  5.000  X=65539 binges [1, 3, 1] gap letters 10
+  4    3    7     4  2.333  X=8451 binges [1, 3, 3] gap letters 4
+  5    3    9     6  3.000  X=2147485187 binges [1, 3, 5] gap letters 11
+  6    5   11     6  2.200  X=8796228354051 binges [1, 2, 8] gap letters 9
+  7    5   16    11  3.200  X=17592186388995 binges [1, 3, 12] gap letters 7
+  8    7   17    10  2.429  X=288247968338100739 binges [1, 3, 13] gap letters 7
+  9    8   19    11  2.375  X=2594090977551794691 binges [1, 3, 15] gap letters 7
+ 10   10   20    10  2.000  X=351984515293443 binges [1, 3, 16] gap letters 4
+ 11   12   23    11  1.917  X=18447096058224845059 binges [1, 3, 19] gap letters 4
+ 12   13   25    12  1.923  X=664083147302023202307 binges [1, 17, 7] gap letters 9

@@ -1,0 +1,26 @@
+== P0.1 the affine mirror M(y) = -y - (e_0 + e_1)/(p - q) on five rings
+B_3,2 relay (9/8, e = 5, 9): M(y) = -y - 14; ghosts -5, -9 swapped: True; intertwining + branch swap failures on 979 points: 0; M maps Z to Z: True
+3/2 ceiling ring (e = 0, 1): M(y) = -y - 1; ghosts 0, -1 swapped: True; intertwining + branch swap failures on 4000 points: 0; M maps Z to Z: True
+C2 critical odd relay u -> (3u -+ 1)/2: M(y) = -y + 0; ghosts 1, -1 swapped: True; intertwining + branch swap failures on 2053 points: 0; M maps Z to Z: True
+B_5 relay (5/4, e = 1, 3): M(y) = -y - 4; ghosts -1, -3 swapped: True; intertwining + branch swap failures on 1973 points: 0; M maps Z to Z: True
+B_5,2 relay (25/8, e = 1, 5): M(y) = -y - 6/17; ghosts -1/17, -5/17 swapped: True; intertwining + branch swap failures on 1033 points: 0; M maps Z to Z: False
+
+-- exhaustive search: integer pairs (a, b), |a|, |b| <= 60, intertwining up to a branch permutation on 300 test points
+B_3,2 relay (9/8, e = 5, 9): solutions [(-1, -14, 'swap'), (1, 0, 'keep')]
+3/2 ceiling ring (e = 0, 1): solutions [(-1, -1, 'swap'), (1, 0, 'keep')]
+C2 critical odd relay u -> (3u -+ 1)/2: solutions [(-1, 0, 'swap'), (1, 0, 'keep')]
+B_5 relay (5/4, e = 1, 3): solutions [(-1, -4, 'swap'), (1, 0, 'keep')]
+
+== P0.2 rigidity: shift-commuting bijections of {0,1}^N
+   (a) never-stretching ones: Phi(x)_0 depends only on x_0, so Phi(x)_t = phi(x_t): identity or flip (PROVED).
+   (b) general sliding-block rules Phi(x)_t = phi(x_t .. x_(t+w-1)), w <= 4: which are bijective on every
+       periodic orbit set Fix(sigma^P), P <= 12, AND let the first input symbol be read back from a finite
+       stretch of output (shifts pass the first test but fail the second)?
+window 1: 2 of 4 rules survive: ['flip', 'identity']
+window 2: 2 of 16 rules survive: ['flip', 'identity']
+window 3: 2 of 256 rules survive: ['flip', 'identity']
+window 4: 2 of 65536 rules survive: ['flip', 'identity']
+
+-- variable-slope maps (3x+1, 5x+1) have NO nontrivial affine mirror: a x/2 + b = (m(a x + b) + 1)/2 forces a = m a, so a = 0.
+   x -> -x conjugates 3x+1 to 3x-1 instead: checked below.
+-T_(3x+1)(x) = T_(3x-1)(-x) for x in [-5000, 5000]: failures 0

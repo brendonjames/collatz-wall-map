@@ -1,0 +1,7 @@
+{
+ "row": "345: 3x+1 weight ≤ 12 ⇒ drop within 1242 steps of T, sharp (3.0·10¹² nodes, JUMP12 engine, 0.62·10⁹ nodes/s); Emax(K) ≥ L(K) to K = 150 by certified far-bit starts, L(150) = 20,174",
+ "lesson": "A proved jump is free speed; foresight is the missing price (345, PROVED + MEASURED).** A superadditive floor makes a 12-step jump provably safe, which doubles the cone engine without changing one node. Greedy far-bit steering recovers every champion to K = 10 and gains 96% of the saddle price per bit over its parent, but pays 1.31–1.36× the saddle overall because it cannot place a bit for the sake of the next one. The K = 12 champion is the K = 11 champion plus one bit, so for one level greed was exactly right.",
+ "tallyD": "3x+1 cone to weight 12, certified far-bit starts to K = 150 (345)",
+ "closing": "the 3x+1 cone reaches weight 12 with a provably safe 12-step jump, while certified far-bit starts push the lower bound on Emax(K) to K = 150 (345).",
+ "challenge": "every x₀ ≥ 2 with binary weight ≤ 12 drops within 1242 steps, and that is sharp (Build 345: 3.0·10¹² nodes, Emax(12) = 1241); the tree grows about 23× per weight level (saddle 28.33), and explicit certified starts show Emax(K) ≥ 20,174 at K = 150 (greedy far-bit steering, about 131–136 steps per bit against the saddle's 178)."
+}

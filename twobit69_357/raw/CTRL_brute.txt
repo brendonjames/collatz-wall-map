@@ -1,0 +1,4 @@
+stage-1 brute force vs meet-in-the-middle: 122 queries, 71 brute-force hits, 0 mismatches
+lift check w=6 main: 40 level-0 survivors, 24 children by direct enumeration, engine 24
+lift check w=9 tail: 40 level-0 survivors, 40 children by direct enumeration, engine 40
+lift brute force: 0 mismatches

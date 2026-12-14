@@ -1,0 +1,19 @@
+== C1 even control: k0 = 2^B has weight 1 and survives B + O(1) digits (leading zeros are free)
+B, depth(2^B): 5: 6, 10: 15, 20: 23, 40: 43, 80: 83, 160: 163
+after B steps 2^B becomes 3^B (odd): depth(3^B) for the same B: 5: 1, 10: 5, 20: 3, 40: 3, 80: 3, 160: 3
+S2(3^B): 5: 6, 10: 9, 20: 17, 40: 28, 80: 67, 160: 124  (odd cores carry weight about 0.5 log2(3^B))
+
+== C2 full alphabet (every 3/2 word legal): Z_m(rho) over odd k0 < 2^m = rho (1 + rho)^(m-1)
+rho = 1/2, m = 5: 81/32 vs rho (1+rho)^(m-1) = 81/32: True
+rho = 1/2, m = 10: 19683/1024 vs rho (1+rho)^(m-1) = 19683/1024: True
+rho = 1/4, m = 5: 625/1024 vs rho (1+rho)^(m-1) = 625/1024: True
+rho = 1/4, m = 10: 1953125/1048576 vs rho (1+rho)^(m-1) = 1953125/1048576: True
+
+== C3 B32P ghost: the lone path r = 7 (letters (L')^inf) and its weight
+B32P: 7 -> 7 (fixed point 7: True); residue path of 7 has S2(7) = 3 forever, so it pins Z_m(rho) >= rho^3
+
+== C4 steered zero-desert slice N = 2^(3m+2) - 9 (Build 300): relay length vs m
+m = 2: N = 2^8 - 9 relays 4 steps; S2(N) = 7
+m = 4: N = 2^14 - 9 relays 6 steps; S2(N) = 13
+m = 8: N = 2^26 - 9 relays 11 steps; S2(N) = 25
+m = 16: N = 2^50 - 9 relays 19 steps; S2(N) = 49

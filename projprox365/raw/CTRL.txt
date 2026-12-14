@@ -1,0 +1,6 @@
+w = 2: 1 + u = 2^n with u a {2,3}-unit, n <= 200: [(1, 1), (2, 3)]
+w = 3: 1 + u + v = 2^n (u <= v), n <= 200: 9 solutions, largest n = 8
+   all with n >= 8: [(8, 12, 243)]
+degenerate control: 2^n + 3^e - 3^e = 2^n holds for every n, e (vanishing subsum 3^e - 3^e): height unbounded at fixed w = 3; the non-degeneracy hypothesis is what bounds heights.
+base-4 control C1: 4^m = 3*4^(m-1) + 4^(m-1) for every m, but dividing by the common 4^(m-1) every one is the point [3 : 1 : 4]: projective height log 4, bounded.
+w = 4: 1 + u + v + r = 2^n, n <= 90: 51 solutions, largest n = 12, top: [(12, 27, 1152, 2916)]

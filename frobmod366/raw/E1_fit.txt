@@ -1,0 +1,8 @@
+c2_3: last factored t=100: rho measured 4.4139, squarefree model 4.3359, seeded closed form 4.3482; mean(measured - sqfree) = +0.1749 over 100 steps (>= 0 always: squares only raise rho): min +0.0320
+c2_big0: last factored t=78: rho measured 2.6631, squarefree model 2.6456, seeded closed form 2.6486; mean(measured - sqfree) = +0.0285 over 45 steps (>= 0 always: squares only raise rho): min +0.0175
+c2_big1: last factored t=78: rho measured 2.6438, squarefree model 2.6438, seeded closed form 2.6471; mean(measured - sqfree) = +0.0036 over 41 steps (>= 0 always: squares only raise rho): min -0.0000
+b32_champ: last factored t=76: rho measured 3.3284, squarefree model 3.3143, seeded closed form 3.3285; mean(measured - sqfree) = +0.0212 over 51 steps (>= 0 always: squares only raise rho): min +0.0133
+twin_champ: last factored t=156: rho measured 3.9778, squarefree model 3.9567, seeded closed form 3.9782; mean(measured - sqfree) = +0.0233 over 72 steps (>= 0 always: squares only raise rho): min +0.0092
+c3x1_champ: last factored t=200: rho measured 5.1772, squarefree model 5.1565, seeded closed form None; mean(measured - sqfree) = +0.0721 over 161 steps (>= 0 always: squares only raise rho): min +0.0207
+c5x1_7: last factored t=100: rho measured 4.9624, squarefree model 4.9624, seeded closed form None; mean(measured - sqfree) = +0.0683 over 94 steps (>= 0 always: squares only raise rho): min -0.0000
+seeded closed form at U -> infinity: C2 4.3825, B32/TWIN 5.6947 (h0 fixed); at U = 0 it is 2 (seed-dominated). The champion is seed-dominated: U log(p^2/q) = 180.6 vs 2 h0 = 314.

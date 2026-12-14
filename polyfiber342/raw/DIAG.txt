@@ -1,0 +1,41 @@
+k=5 m=3 alpha=9761 B2/12^k=3.1362
+   D(b=b)     mass/12^k=0.1667 share=0.053 pairs=1152 <|S|>/T=1.0000 <|S|>/sqrtT=3.000
+   L(sameB0)  mass/12^k=0.0000 share=0.000 pairs=3456 <|S|>/T=0.0000 <|S|>/sqrtT=0.000
+   X_0        mass/12^k=1.6048 share=0.512 pairs=36864 <|S|>/T=0.2974 <|S|>/sqrtT=0.892
+   X_1        mass/12^k=0.8535 share=0.272 pairs=18432 <|S|>/T=0.3204 <|S|>/sqrtT=0.961
+   X_2        mass/12^k=0.3494 share=0.111 pairs=9216 <|S|>/T=0.2683 <|S|>/sqrtT=0.805
+   X_3        mass/12^k=0.1619 share=0.052 pairs=4608 <|S|>/T=0.2433 <|S|>/sqrtT=0.730
+k=6 m=4 alpha=3524 B2/12^k=6.2500
+   D(b=b)     mass/12^k=0.1667 share=0.027 pairs=6912 <|S|>/T=1.0000 <|S|>/sqrtT=3.000
+   L(sameB0)  mass/12^k=0.0000 share=0.000 pairs=20736 <|S|>/T=0.0000 <|S|>/sqrtT=0.000
+   X_0        mass/12^k=3.1971 share=0.512 pairs=442368 <|S|>/T=0.2982 <|S|>/sqrtT=0.894
+   X_1        mass/12^k=1.7090 share=0.273 pairs=221184 <|S|>/T=0.3190 <|S|>/sqrtT=0.957
+   X_2        mass/12^k=0.7294 share=0.117 pairs=110592 <|S|>/T=0.2679 <|S|>/sqrtT=0.804
+   X_3        mass/12^k=0.2858 share=0.046 pairs=55296 <|S|>/T=0.2121 <|S|>/sqrtT=0.636
+   X_4        mass/12^k=0.1619 share=0.026 pairs=27648 <|S|>/T=0.2433 <|S|>/sqrtT=0.730
+k=6 m=3 alpha=3524 B2/12^k=7.2374
+   D(b=b)     mass/12^k=0.1667 share=0.023 pairs=4608 <|S|>/T=1.0000 <|S|>/sqrtT=5.196
+   L(sameB0)  mass/12^k=0.0000 share=0.000 pairs=32256 <|S|>/T=0.0000 <|S|>/sqrtT=0.000
+   X_0        mass/12^k=3.6690 share=0.507 pairs=589824 <|S|>/T=0.1722 <|S|>/sqrtT=0.895
+   X_1        mass/12^k=1.8341 share=0.253 pairs=294912 <|S|>/T=0.1721 <|S|>/sqrtT=0.894
+   X_2        mass/12^k=0.9779 share=0.135 pairs=147456 <|S|>/T=0.1836 <|S|>/sqrtT=0.954
+   X_3        mass/12^k=0.4101 share=0.057 pairs=73728 <|S|>/T=0.1565 <|S|>/sqrtT=0.813
+   X_4        mass/12^k=0.1797 share=0.025 pairs=36864 <|S|>/T=0.1357 <|S|>/sqrtT=0.705
+k=7 m=5 alpha=796433 B2/12^k=12.4567
+   D(b=b)     mass/12^k=0.1667 share=0.013 pairs=41472 <|S|>/T=1.0000 <|S|>/sqrtT=3.000
+   L(sameB0)  mass/12^k=0.0000 share=0.000 pairs=124416 <|S|>/T=0.0000 <|S|>/sqrtT=0.000
+   X_0        mass/12^k=6.3962 share=0.513 pairs=5308416 <|S|>/T=0.2979 <|S|>/sqrtT=0.894
+   X_1        mass/12^k=3.4133 share=0.274 pairs=2654208 <|S|>/T=0.3197 <|S|>/sqrtT=0.959
+   X_2        mass/12^k=1.4445 share=0.116 pairs=1327104 <|S|>/T=0.2675 <|S|>/sqrtT=0.802
+   X_3        mass/12^k=0.5882 share=0.047 pairs=663552 <|S|>/T=0.2093 <|S|>/sqrtT=0.628
+   X_4        mass/12^k=0.2858 share=0.023 pairs=331776 <|S|>/T=0.2121 <|S|>/sqrtT=0.636
+   X_5        mass/12^k=0.1619 share=0.013 pairs=165888 <|S|>/T=0.2433 <|S|>/sqrtT=0.730
+k=7 m=4 alpha=796433 B2/12^k=14.4314
+   D(b=b)     mass/12^k=0.1667 share=0.012 pairs=27648 <|S|>/T=1.0000 <|S|>/sqrtT=5.196
+   L(sameB0)  mass/12^k=0.0000 share=0.000 pairs=193536 <|S|>/T=0.0000 <|S|>/sqrtT=0.000
+   X_0        mass/12^k=7.3139 share=0.507 pairs=7077888 <|S|>/T=0.1714 <|S|>/sqrtT=0.891
+   X_1        mass/12^k=3.6778 share=0.255 pairs=3538944 <|S|>/T=0.1727 <|S|>/sqrtT=0.898
+   X_2        mass/12^k=1.9558 share=0.136 pairs=1769472 <|S|>/T=0.1832 <|S|>/sqrtT=0.952
+   X_3        mass/12^k=0.8541 share=0.059 pairs=884736 <|S|>/T=0.1560 <|S|>/sqrtT=0.810
+   X_4        mass/12^k=0.3206 share=0.022 pairs=442368 <|S|>/T=0.1195 <|S|>/sqrtT=0.621
+   X_5        mass/12^k=0.1425 share=0.010 pairs=221184 <|S|>/T=0.1035 <|S|>/sqrtT=0.538

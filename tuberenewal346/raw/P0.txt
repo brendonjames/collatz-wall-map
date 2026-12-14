@@ -1,0 +1,8 @@
+P0.1a last-survivor xi (12007 chars) vs frozen-hull xi*** (9854 chars): agree on 9854 chars
+P0.1b orbit of xi*** (12000 digits, fixed point with 39855 fraction bits, error < 2^-64 throughout) for t = 0..234144: first visit to the gap ninth: None; closest approach to a gap edge 1.018e-06
+      ninth occupancy over all 234145 steps: 0:0.1257 1:0.1256 2:0.1249 3:0.1250 4:0.0000 5:0.1245 6:0.1222 7:0.1263 8:0.1258
+      11 segments of 20000 steps: every allowed ninth within 0.0071 of 1/8 (max deviation over all segments)
+P0.2 exact phase integrals, 6000 random rational lengths on (9,8), (5,4), (3,2): E[width] = L(1-g) failures 0, E[count] = 1 + L - g failures 0
+     (9,8): lam(1-g) = 1 (critical), split threshold g/lam = q/p^2 = 8/81 = 0.098765, stationary mean mu* = g/lam = 8/81
+     (5,4): lam(1-g) = 1 (critical), split threshold g/lam = q/p^2 = 4/25 = 0.160000, stationary mean mu* = g/lam = 4/25
+     (3,2): lam(1-g) = 1 (critical), split threshold g/lam = q/p^2 = 2/9 = 0.222222, stationary mean mu* = g/lam = 2/9

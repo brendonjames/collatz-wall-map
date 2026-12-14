@@ -1,0 +1,24 @@
+== P0.1 the ring M_2/3 on Z_3
+prefix bijection Z/3^k -> {0,1,2}^k, exhaustive k = 1..10: failures 0
+decode(encode(x)) = x mod 3^40 on 5,000 random x: failures 0
+ring axioms (assoc +, assoc x, comm +, comm x, distributive, 0, 1, negatives) on 5,000 random triples, depth 40: failures 0
+zero = 0^inf: [0, 0, 0, 0, 0, 0]...; one = T(1) = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]...
+shift law [3](x) sigma(alpha) = [2](x) alpha - [tau_0], i.e. 3 x_1 = 2 x_0 - tau_0: failures 0/5000
+x_0 = sum_(s<n) (tau_s/2)(3/2)^s + (3/2)^n x_n, n = 60, 500 random x: failures 0 (the tail (3/2)^n x_n -> 0 3-adically, blows up in the reals)
+
+== P0.2 the complete integer theorem: {W in Z : every digit of T(W) is 0 or 1} = {0, -1}
+every W in [-10^6, 10^6]: survivors of 200 digits: [-1, 0]; positive W dying later than log_(3/2) W: 0
+(death is always at digit 2; 0 is 0^inf and -1 is 1^inf)
+
+-- the same box argument for other contractive rings (p < q), digits restricted to a set D
+p/q = 2/3, D = [0, 1]: integer survivors in [-20000, 20000]: [-1, 0]  (all orbits enter |x| <= 3)
+p/q = 3/4, D = [0, 1]: integer survivors in [-20000, 20000]: [-1, 0]  (all orbits enter |x| <= 4)
+p/q = 3/4, D = [0, 3]: integer survivors in [-20000, 20000]: [-4, -3, 0, 1]  (all orbits enter |x| <= 4)
+p/q = 2/5, D = [0, 1]: integer survivors in [-20000, 20000]: [0]  (all orbits enter |x| <= 2)
+p/q = 4/5, D = [0, 1, 2]: integer survivors in [-20000, 20000]: [-2, -1, 0]  (all orbits enter |x| <= 5)
+p/q = 3/5, D = [0, 2]: integer survivors in [-20000, 20000]: [-1, 0]  (all orbits enter |x| <= 3)
+expansive control (p > q): the 9/8 relay keeps its question open; see 305/335. Here no box exists: |x_t| grows like (9/8)^t.
+
+== P0.3 periodic words in M_2/3: x(W) = -C'_W/(3^L - 2^L), C'_W = sum_j 2^(L-1-j) 3^j tau_j
+every word over {0,1,2} of length L <= 10 (88,572 words): periodic point has that word: failures 0; signs {'neg': 88562, 'zero': 10, 'pos': 0}
+so every periodic point of M_2/3 is <= 0: the sign law again, here with the contracting direction.

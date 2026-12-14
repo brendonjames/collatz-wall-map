@@ -1,0 +1,14 @@
+== E1.1 the flip identity: eps_t(-1 - k) = 1 - eps_t(k), hence delta_t(-1 - k) = 1 - delta_t(k)
+k in [-20000, 20000], 64 digits: failures 0
+so: k >= 1 in the lower half tube (every tail < 3/2) <=> -1 - k <= -2 in the upper half tube (every tail > 3/2,
+    with the complementary completion 1^inf), and negative k in the lower tube <=> -1 - k >= 0 in the upper tube.
+
+== E1.2 lower-tube depth of every integer 1 <= |k| < 2^26: positives vs negatives (= upper tube of positives)
+legal residues mod 2^26: 58750
+-- positive k = r: 58749 integers reach depth 26; top 6 (depth, k): [(59, 60983717), (58, 13272845), (57, 19909268), (57, 9547742), (56, 29863902), (56, 14321613)]
+   depth histogram (depth: count) for depth >= 40: 40: 271, 41: 201, 42: 144, 43: 107, 44: 89, 45: 53, 46: 44, 47: 33, 48: 26, 49: 17, 50: 12, 51: 7, 52: 6, 53: 3, 54: 5, 55: 3, 56: 2, 57: 2, 58: 1, 59: 1
+   best depth among |k| in [2^(o-1), 2^o): o=10: None, o=11: None, o=12: 27, o=13: 38, o=14: 37, o=15: 36, o=16: 35, o=17: 38, o=18: 38, o=19: 40, o=20: 46, o=21: 47, o=22: 46, o=23: 54, o=24: 58, o=25: 57, o=26: 59
+-- negative k = r - 2^26: 58750 integers reach depth 26; top 6 (depth, k): [(61, -2747123), (60, -4120684), (59, -6181026), (58, -9271539), (58, -22108322), (58, -29659682)]
+   depth histogram (depth: count) for depth >= 40: 40: 267, 41: 187, 42: 138, 43: 96, 44: 62, 45: 56, 46: 42, 47: 35, 48: 27, 49: 16, 50: 11, 51: 9, 52: 9, 53: 3, 54: 2, 55: 2, 56: 5, 57: 3, 58: 3, 59: 1, 60: 1, 61: 1
+   best depth among |k| in [2^(o-1), 2^o): o=10: None, o=11: None, o=12: 30, o=13: 29, o=14: 30, o=15: 34, o=16: 39, o=17: 37, o=18: 43, o=19: 41, o=20: 51, o=21: 50, o=22: 61, o=23: 59, o=24: 58, o=25: 58, o=26: 57
+depth = number of legal leading digits (321's cell depth minus 1). Integers that fail before digit 26 are not listed.

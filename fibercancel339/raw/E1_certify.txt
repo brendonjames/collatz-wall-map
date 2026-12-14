@@ -1,0 +1,43 @@
+Rigorous T_n upper bounds (q = 1): {1: 3.480231, 2: 11.346518, 3: 36.378438, 4: 116.145482, 5: 370.421912, 6: 1181.057319, 7: 3765.422072, 8: 12004.604508, 10: 121367.091115}
+tau = T_10^(1/10) <= 3.22411181;  rate per trit sqrt(tau/4) = 0.897791
+P1 affine inverse identity: 3000 random (m, j, a, A'), m <= 2j: 0 failures
+P2 fiber factorisation |G_m(beta A^-1)| = |G_j(c)| f_(m-j,mu)(theta): max rel. error 1.27e-14 over 3000 cases
+V_1 = 1.000000  (argmax beta = 1),  V_m^(1/m) = 1.00000,  2 V_m/4^m = 0.500000
+V_2 = 3.411474  (argmax beta = 1),  V_m^(1/m) = 1.84702,  2 V_m/4^m = 0.426434
+V_3 = 11.062286  (argmax beta = 1),  V_m^(1/m) = 2.22817,  2 V_m/4^m = 0.345696
+V_4 = 31.539303  (argmax beta = 28),  V_m^(1/m) = 2.36981,  2 V_m/4^m = 0.246401
+V_5 = 91.021421  (argmax beta = 28),  V_m^(1/m) = 2.46507,  2 V_m/4^m = 0.177776
+V_6 = 251.696646  (argmax beta = 271),  V_m^(1/m) = 2.51273,  2 V_m/4^m = 0.122899
+V_7 = 707.830306  (argmax beta = 271),  V_m^(1/m) = 2.55348,  2 V_m/4^m = 0.086405
+V_8 = 1910.698512  (argmax beta = 2458),  V_m^(1/m) = 2.57128,  2 V_m/4^m = 0.058310
+V_9 = 5125.467906  (argmax beta = 2458),  V_m^(1/m) = 2.58341,  2 V_m/4^m = 0.039104
+V_10 = 13540.408094  (argmax beta = 22141),  V_m^(1/m) = 2.58919,  2 V_m/4^m = 0.025826
+V_11 = 37088.700000  (argmax beta = 22114),  V_m^(1/m) = 2.60247,  2 V_m/4^m = 0.017685
+V_12 = 99366.135622  (argmax beta = 22114),  V_m^(1/m) = 2.60877,  2 V_m/4^m = 0.011845
+V_13 = 264446.746012  (argmax beta = 553555),  V_m^(1/m) = 2.61278,  2 V_m/4^m = 0.007881
+V_14 = 707739.398849  (argmax beta = 1791397),  V_m^(1/m) = 2.61727,  2 V_m/4^m = 0.005273
+V_15 = 1885438.102503  (argmax beta = 6574366),  V_m^(1/m) = 2.62036,  2 V_m/4^m = 0.003512
+P3 recursion V_m <= V_j T_(m-j) (j >= m-j), m <= 15: 56 checks, 0 violations; tightest ratio V_m/(V_j T) = 0.9802 at (m,j) = (2, 1)
+Constant: sup_(m<200) B_m/tau^m = 0.33008  (sup over m in [150,200): 0.04949; B_m <= B_(m-10) T_10 for m >= 20 makes the ratio non-increasing along each residue class mod 10, so m < 200 suffices)
+THEOREM CHECK: M_s <= 2 B_m / 4^m <= 2C (tau/4)^m, m = floor(s/2)
+  s =  2: exact M_s = 0.500000   new bound 2B_m/4^m = 0.500000   301 bound 1.294*0.857357^m = 1.109420   sound: True
+  s =  3: exact M_s = 0.469846   new bound 2B_m/4^m = 0.500000   301 bound 1.294*0.857357^m = 1.109420   sound: True
+  s =  4: exact M_s = 0.408709   new bound 2B_m/4^m = 0.426434   301 bound 1.294*0.857357^m = 0.951169   sound: True
+  s =  5: exact M_s = 0.363178   new bound 2B_m/4^m = 0.426434   301 bound 1.294*0.857357^m = 0.951169   sound: True
+  s =  6: exact M_s = 0.303363   new bound 2B_m/4^m = 0.345696   301 bound 1.294*0.857357^m = 0.815491   sound: True
+  s =  7: exact M_s = 0.277219   new bound 2B_m/4^m = 0.345696   301 bound 1.294*0.857357^m = 0.815491   sound: True
+  s =  8: exact M_s = 0.213353   new bound 2B_m/4^m = 0.246401   301 bound 1.294*0.857357^m = 0.699167   sound: True
+  s =  9: exact M_s = 0.153605   new bound 2B_m/4^m = 0.246401   301 bound 1.294*0.857357^m = 0.699167   sound: True
+  s = 10: exact M_s = 0.133447   new bound 2B_m/4^m = 0.177776   301 bound 1.294*0.857357^m = 0.599436   sound: True
+  s = 11: exact M_s = 0.107611   new bound 2B_m/4^m = 0.177776   301 bound 1.294*0.857357^m = 0.599436   sound: True
+  s = 12: exact M_s = 0.075904   new bound 2B_m/4^m = 0.122899   301 bound 1.294*0.857357^m = 0.513931   sound: True
+  s = 13: exact M_s = 0.066798   new bound 2B_m/4^m = 0.122899   301 bound 1.294*0.857357^m = 0.513931   sound: True
+  s = 14: exact M_s = 0.049262   new bound 2B_m/4^m = 0.086405   301 bound 1.294*0.857357^m = 0.440622   sound: True
+  s = 15: exact M_s = 0.041247   new bound 2B_m/4^m = 0.086405   301 bound 1.294*0.857357^m = 0.440622   sound: True
+  s = 16: exact M_s = 0.031513   new bound 2B_m/4^m = 0.058310   301 bound 1.294*0.857357^m = 0.377770   sound: True
+  m = 16: new 2B_m/4^m <= 3.056e-03   301 (0.2425 for s>=32): 2.067e-02
+  m = 20: new 2B_m/4^m <= 1.270e-03   301 (0.2425 for s>=32): 1.117e-02
+  m = 32: new 2B_m/4^m <= 9.342e-05   301 (0.2425 for s>=32): 1.762e-03
+  m = 50: new 2B_m/4^m <= 1.970e-06   301 (0.2425 for s>=32): 1.104e-04
+  m = 100: new 2B_m/4^m <= 4.092e-11   301 (0.2425 for s>=32): 5.022e-08
+  m = 200: new 2B_m/4^m <= 1.229e-19   301 (0.2425 for s>=32): 1.040e-14

@@ -1,0 +1,58 @@
+== E2.1 ghost atlas: periodic points inside each target, and positive cycles of the full maps
+half tube Zbar in M_3/2^+ (L <= 14): 69 primitive periodic words; x range [-4/19, 0]; positive: 0; integers among them: [Fraction(0, 1)]
+relay set C_8/9 in M_9/8 (digits {3,7}, L <= 10): 226 primitive periodic words; x range [-9, -5]; positive: 0; integers among them: [Fraction(-9, 1), Fraction(-5, 1)]
+relay set C_4/5 in M_5/4 (digits {1,3}, L <= 14): 2538 primitive periodic words; x range [-3, -1]; positive: 0; integers among them: [Fraction(-3, 1), Fraction(-1, 1)]
+pure cone of 3x+1 (parity chart) (all net-expanding necklaces, L <= 18, read from a rotation inside the cone): 4253 primitive periodic words; x range [-3767/139, -1]; positive: 0; integers among them: [Fraction(-17, 1), Fraction(-5, 1), Fraction(-1, 1)]
+pure cone of 5x+1 (parity chart) (all net-expanding necklaces, L <= 18, read from a rotation inside the cone): 22636 primitive periodic words; x range [-77357/12589, -1/3]; positive: 0; integers among them: [Fraction(-1, 1)]
+
+== E2.2 cycle census of the full maps (primitive necklaces up to K bits); integer cycles
+-- 3x+1 (parity chart): 31042 necklaces with K <= 18; 26789 net-contracting (2^K > P)
+   cycle [1, 2]: word DU, K = 2, P = 3, 2^K - P = 1
+   cycle [0]: word D, K = 1, P = 1, 2^K - P = 1
+   cycle [-1]: word U, K = 1, P = 3, 2^K - P = -1
+   cycle [-10, -7, -5]: word DUU, K = 3, P = 9, 2^K - P = -1
+   cycle [-136, -91, -82, -68, -61, -55, -41, -37, -34, -25, -17]: word DDDUUUUDUUU, K = 11, P = 2187, 2^K - P = -139
+   positive integer cycles: 1; negative: 3; zero: True
+-- 5x+1 (parity chart): 31042 necklaces with K <= 18; 8406 net-contracting (2^K > P)
+   cycle [1, 2, 3, 4, 8]: word DDDUU, K = 5, P = 25, 2^K - P = 7
+   cycle [13, 26, 33, 52, 83, 104, 208]: word DDDDUUU, K = 7, P = 125, 2^K - P = 3
+   cycle [17, 27, 34, 43, 54, 68, 108]: word DDUDDUU, K = 7, P = 125, 2^K - P = 3
+   cycle [0]: word D, K = 1, P = 1, 2^K - P = 1
+   cycle [-2, -1]: word DU, K = 2, P = 5, 2^K - P = -1
+   positive integer cycles: 3; negative: 1; zero: True
+-- full B_3,2 map (H, S, L, L'): 31042 necklaces with K <= 18; 30963 net-contracting (2^K > P)
+   cycle [1]: word S, K = 2, P = 3, 2^K - P = 1
+   cycle [7, 9]: word SL', K = 5, P = 27, 2^K - P = 5
+   cycle [0]: word H, K = 1, P = 1, 2^K - P = 1
+   cycle [-5]: word L, K = 3, P = 9, 2^K - P = -1
+   cycle [-9]: word L', K = 3, P = 9, 2^K - P = -1
+   positive integer cycles: 2; negative: 2; zero: True
+-- full B_5 map (H, (5y+1)/4, (5y+3)/4): 31042 necklaces with K <= 18; 28763 net-contracting (2^K > P)
+   cycle [1, 2]: word HB, K = 3, P = 5, 2^K - P = 3
+   cycle [31, 39, 49, 62]: word HAAB, K = 7, P = 125, 2^K - P = 3
+   cycle [37, 47, 59, 74]: word HBAA, K = 7, P = 125, 2^K - P = 3
+   cycle [61, 77, 97, 122]: word HBBB, K = 7, P = 125, 2^K - P = 3
+   cycle [0]: word H, K = 1, P = 1, 2^K - P = 1
+   cycle [-1]: word A, K = 2, P = 5, 2^K - P = -1
+   cycle [-3]: word B, K = 2, P = 5, 2^K - P = -1
+   positive integer cycles: 4; negative: 2; zero: True
+-- M_3/2^+ (ceil 3x/2): 8800 necklaces with K <= 16; 0 net-contracting (2^K > P)
+   cycle [0]: word 0, K = 1, P = 3, 2^K - P = -1
+   cycle [-1]: word 1, K = 1, P = 3, 2^K - P = -1
+   positive integer cycles: 0; negative: 1; zero: True
+-- M_9/8 relay ring (all 8 digits): 7764 necklaces with K <= 15; 0 net-contracting (2^K > P)
+   cycle [0]: word 0, K = 3, P = 9, 2^K - P = -1
+   cycle [-2]: word 6, K = 3, P = 9, 2^K - P = -1
+   cycle [-3]: word 5, K = 3, P = 9, 2^K - P = -1
+   cycle [-4]: word 4, K = 3, P = 9, 2^K - P = -1
+   cycle [-5]: word 3, K = 3, P = 9, 2^K - P = -1
+   cycle [-6]: word 2, K = 3, P = 9, 2^K - P = -1
+   cycle [-7]: word 1, K = 3, P = 9, 2^K - P = -1
+   cycle [-9]: word 7, K = 3, P = 9, 2^K - P = -1
+   positive integer cycles: 0; negative: 7; zero: True
+-- M_5/4 ring (all 4 digits): 11464 necklaces with K <= 16; 0 net-contracting (2^K > P)
+   cycle [0]: word 0, K = 2, P = 5, 2^K - P = -1
+   cycle [-1]: word 3, K = 2, P = 5, 2^K - P = -1
+   cycle [-2]: word 2, K = 2, P = 5, 2^K - P = -1
+   cycle [-3]: word 1, K = 2, P = 5, 2^K - P = -1
+   positive integer cycles: 0; negative: 3; zero: True

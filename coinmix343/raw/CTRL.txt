@@ -1,0 +1,19 @@
+B5 (b = 2, coin in {0,1}): ratio = (1+rho)(p0 + rho p1) < 1  <=>  p0 < (1/(1+rho) - rho)/(1 - rho)  (= 1/3 at rho = 1/2)
+  m=12: p0=0.4760 (threshold 1/3) ratio=1.1070 (9/8 = 1.125)  exact vs Z ratio: True  -> supercritical, the threshold correctly FAILS
+  m=20: p0=0.5002 (threshold 1/3) ratio=1.1252 (9/8 = 1.125)  exact vs Z ratio: True  -> supercritical, the threshold correctly FAILS
+  m=28: p0=0.4999 (threshold 1/3) ratio=1.1249 (9/8 = 1.125)  -> supercritical, the threshold correctly FAILS
+B53 (b = 4, coin in 0..7, children c, c+8): ratio = (1+rho) E[rho^S2(c)], uniform-coin value 81/128 at rho = 1/2
+  m=12: coin law=(0.113, 0.109, 0.091, 0.128, 0.148, 0.116, 0.184, 0.110) ratio=0.6129 (81/128 = 0.6328)  exact: True
+  m=16: coin law=(0.133, 0.125, 0.131, 0.099, 0.140, 0.115, 0.142, 0.114) ratio=0.6516 (81/128 = 0.6328)  exact: True
+  m=20: coin law=(0.119, 0.129, 0.126, 0.131, 0.133, 0.117, 0.122, 0.122) ratio=0.6321 (81/128 = 0.6328)
+Negative ghosts: the IMAGE -5 (resp. -9) has coin (3 - z) mod 4 = 0, but the NODE 8^m - 5 (resp. 8^m - 9) has image 9^m - 5 (9^m - 9) = 0 mod 4, coin 3
+  m = 1..32, both ghosts: image = 9^m - g and coin = 3: 64 of 64;  coin of the numbers -5, -9 themselves: 0, 0
+  so the ghost word is the free coin 0 at the 2-adic limit, but every finite node on it pays the expensive coin 3 (t = 7, cost 3)
+Free relays of length k: residues z mod 2^(3k+2) that relay k more steps with t = 0
+  k=1: 8 of 32 residues = 1/4 (4^-k = 1/4)
+  k=2: 16 of 256 residues = 1/16 (4^-k = 1/16)
+  k=3: 32 of 2048 residues = 1/64 (4^-k = 1/64)
+  k=4: 64 of 16384 residues = 1/256 (4^-k = 1/256)
+Halving wire: no odd letter, no admissible digit: the tree is empty past the root, Z_m = 0, the identity reads 0 = (1+rho) 0, X undefined (silent)
+Positive ghost B32P: summary lines are in E1 (Cesaro of 2p0 - p3 -> 2/3 from above, proved lower bound holds; z = 7 mod 256 carries 26-28% at rho = 1/2)
+harness: SELFTEST PASSED

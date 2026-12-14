@@ -1,0 +1,95 @@
+== E1.4 consecutive record seeds of the 3x+1 cone: d(x_K, x_(K+1)) = (2/3)^v, v = lowest differing bit
+K=4->5: symmetric difference [39], v = 39, first differing parity digit 39 (agree: True), d = (2/3)^39 = 1.357e-07, lives 58 -> 136
+K=5->6: symmetric difference [39, 45, 49], v = 39, first differing parity digit 39 (agree: True), d = (2/3)^39 = 1.357e-07, lives 136 -> 213
+K=6->7: symmetric difference [2, 3, 4, 6, 39, 45, 47, 49, 98], v = 2, first differing parity digit 2 (agree: True), d = (2/3)^2 = 4.444e-01, lives 213 -> 364
+K=7->8: symmetric difference [339], v = 339, first differing parity digit 339 (agree: True), d = (2/3)^339 = 2.019e-60, lives 364 -> 551
+K=8->9: symmetric difference [440], v = 440, first differing parity digit 440 (agree: True), d = (2/3)^440 = 3.310e-78, lives 551 -> 633
+K=9->10: symmetric difference [440, 530, 592], v = 440, first differing parity digit 440 (agree: True), d = (2/3)^440 = 3.310e-78, lives 633 -> 817
+K=10->11: symmetric difference [501, 509, 518, 530, 592], v = 501, first differing parity digit 501 (agree: True), d = (2/3)^501 = 6.002e-89, lives 817 -> 1009
+K=11->12: symmetric difference [950], v = 950, first differing parity digit 950 (agree: True), d = (2/3)^950 = 5.168e-168, lives 1009 -> 1241
+
+-- 345 far-bit beam champions (W = 64): v_K between consecutive champions
+K: v  5:39, 6:39, 7:2, 8:339, 9:440, 10:440, 11:516, 12:409, 13:775, 14:1051, 15:1262, 16:1051, 17:775, 18:775, 19:1283, 20:775, 21:775, 22:1501, 23:2346, 24:2316, 25:2612, 26:2556, 27:2538, 28:3058, 29:3165, 30:3279, 31:3148, 32:3564, 33:3506, 34:3819, 35:3968, 36:4091, 37:3506, 38:3506, 39:3506, 40:3649, 41:3506, 42:4584, 43:3506, 44:3649, 45:3649, 46:5421, 47:5376, 48:5088, 49:5447, 50:5904, 51:5447, 52:6090, 53:6243, 54:5955, 55:6121, 56:6565, 57:6960, 58:6960, 59:6960, 60:6960, 61:6963, 62:7543, 63:6960, 64:6565, 65:7343, 66:7514, 67:7343, 68:8335, 69:8212, 70:8212, 71:8214, 72:8214, 73:7343, 74:9105, 75:9044, 76:9316, 77:9473, 78:9528, 79:9528, 80:9618, 81:9966, 82:9959, 83:10306, 84:9959, 85:10571, 86:10697, 87:10810, 88:10569, 89:10569, 90:10569, 91:11391, 92:11323, 93:11298, 94:11298, 95:11933, 96:11298, 97:11298, 98:12302, 99:12496, 100:11298, 101:12657, 102:12864, 103:12864, 104:12529, 105:12529, 106:13019, 107:13019, 108:13186, 109:13808, 110:13945, 111:13764, 112:13764, 113:14013, 114:14391, 115:14013, 116:14013, 117:14542, 118:14907, 119:14708, 120:14722, 121:15016, 122:14542, 123:15209, 124:15591, 125:15764, 126:16049, 127:15764, 128:15687, 129:15687, 130:15687, 131:15687, 132:15773, 133:15773, 134:16548, 135:17150, 136:17240, 137:17235, 138:17235, 139:17104, 140:17344, 141:17344, 142:16883, 143:16883, 144:16883, 145:18445, 146:18539, 147:18355, 148:18727, 149:18355, 150:18445
+running min of v over later K (settling needs this -> infinity): 5:2, 6:2, 7:2, 8:339, 9:409, 10:409, 11:409, 12:409, 13:775, 14:775, 20:775, 30:3148, 40:3506, 50:5447, 60:6565, 70:7343, 80:9618, 90:10569, 100:11298, 110:13764, 120:14542, 130:15687, 140:16883, 150:18445
+
+== E1.5 a nested greedy chain: add one bit at a time at the place that lengthens the cone life most
+seed 27: chain (weight, life, new bit):
+   K= 4 life    58 bit None
+   K= 5 life   136 bit 39  d(prev, this) = (2/3)^39 = 10^-6.9; bit <= parent life: True
+   K= 6 life   202 bit 82  d(prev, this) = (2/3)^82 = 10^-14.4; bit <= parent life: True
+   K= 7 life   309 bit 172  d(prev, this) = (2/3)^172 = 10^-30.3; bit <= parent life: True
+   K= 8 life   424 bit 245  d(prev, this) = (2/3)^245 = 10^-43.1; bit <= parent life: True
+   K= 9 life   511 bit 367  d(prev, this) = (2/3)^367 = 10^-64.6; bit <= parent life: True
+   K=10 life   583 bit 484  d(prev, this) = (2/3)^484 = 10^-85.2; bit <= parent life: True
+   K=11 life   657 bit 573  d(prev, this) = (2/3)^573 = 10^-100.9; bit <= parent life: True
+   K=12 life   717 bit 546  d(prev, this) = (2/3)^546 = 10^-96.1; bit <= parent life: True
+   K=13 life   833 bit 695  d(prev, this) = (2/3)^695 = 10^-122.4; bit <= parent life: True
+   K=14 life   920 bit 729  d(prev, this) = (2/3)^729 = 10^-128.4; bit <= parent life: True
+   K=15 life   985 bit 902  d(prev, this) = (2/3)^902 = 10^-158.8; bit <= parent life: True
+   K=16 life  1042 bit 980  d(prev, this) = (2/3)^980 = 10^-172.6; bit <= parent life: True
+   K=17 life  1134 bit 1034  d(prev, this) = (2/3)^1034 = 10^-182.1; bit <= parent life: True
+   K=18 life  1188 bit 1057  d(prev, this) = (2/3)^1057 = 10^-186.1; bit <= parent life: True
+   K=19 life  1267 bit 1084  d(prev, this) = (2/3)^1084 = 10^-190.9; bit <= parent life: True
+   K=20 life  1367 bit 1258  d(prev, this) = (2/3)^1258 = 10^-221.5; bit <= parent life: True
+   K=21 life  1432 bit 1349  d(prev, this) = (2/3)^1349 = 10^-237.5; bit <= parent life: True
+   K=22 life  1494 bit 1375  d(prev, this) = (2/3)^1375 = 10^-242.1; bit <= parent life: True
+   K=23 life  1597 bit 1434  d(prev, this) = (2/3)^1434 = 10^-252.5; bit <= parent life: True
+   K=24 life  1700 bit 1572  d(prev, this) = (2/3)^1572 = 10^-276.8; bit <= parent life: True
+   K=25 life  1779 bit 1655  d(prev, this) = (2/3)^1655 = 10^-291.4; bit <= parent life: True
+   K=26 life  1830 bit 1706  d(prev, this) = (2/3)^1706 = 10^-300.4; bit <= parent life: True
+   K=27 life  1876 bit 1804  d(prev, this) = (2/3)^1804 = 10^-317.7; bit <= parent life: True
+   K=28 life  1930 bit 1832  d(prev, this) = (2/3)^1832 = 10^-322.6; bit <= parent life: True
+   K=29 life  2046 bit 1909  d(prev, this) = (2/3)^1909 = 10^-336.2; bit <= parent life: True
+   K=30 life  2147 bit 2011  d(prev, this) = (2/3)^2011 = 10^-354.1; bit <= parent life: True
+   K=31 life  2218 bit 2132  d(prev, this) = (2/3)^2132 = 10^-375.4; bit <= parent life: True
+   K=32 life  2253 bit 2210  d(prev, this) = (2/3)^2210 = 10^-389.2; bit <= parent life: True
+   K=33 life  2320 bit 2231  d(prev, this) = (2/3)^2231 = 10^-392.9; bit <= parent life: True
+   K=34 life  2353 bit 2298  d(prev, this) = (2/3)^2298 = 10^-404.7; bit <= parent life: True
+   K=35 life  2485 bit 2273  d(prev, this) = (2/3)^2273 = 10^-400.3; bit <= parent life: True
+   K=36 life  2597 bit 2471  d(prev, this) = (2/3)^2471 = 10^-435.1; bit <= parent life: True
+   K=37 life  2802 bit 2517  d(prev, this) = (2/3)^2517 = 10^-443.2; bit <= parent life: True
+   K=38 life  2909 bit 2738  d(prev, this) = (2/3)^2738 = 10^-482.1; bit <= parent life: True
+   K=39 life  3003 bit 2825  d(prev, this) = (2/3)^2825 = 10^-497.5; bit <= parent life: True
+   K=40 life  3073 bit 2989  d(prev, this) = (2/3)^2989 = 10^-526.3; bit <= parent life: True
+   final x has 2990 bits, weight 40, life from scratch 3073 (chain says 3073); every new bit sat at or before its parent's exit: True
+   new-bit positions strictly increase: False
+seed 71: chain (weight, life, new bit):
+   K= 4 life    50 bit None
+   K= 5 life   126 bit 33  d(prev, this) = (2/3)^33 = 10^-5.8; bit <= parent life: True
+   K= 6 life   179 bit 90  d(prev, this) = (2/3)^90 = 10^-15.8; bit <= parent life: True
+   K= 7 life   258 bit 162  d(prev, this) = (2/3)^162 = 10^-28.5; bit <= parent life: True
+   K= 8 life   399 bit 185  d(prev, this) = (2/3)^185 = 10^-32.6; bit <= parent life: True
+   K= 9 life   472 bit 395  d(prev, this) = (2/3)^395 = 10^-69.6; bit <= parent life: True
+   K=10 life   576 bit 433  d(prev, this) = (2/3)^433 = 10^-76.2; bit <= parent life: True
+   K=11 life   613 bit 510  d(prev, this) = (2/3)^510 = 10^-89.8; bit <= parent life: True
+   K=12 life   670 bit 597  d(prev, this) = (2/3)^597 = 10^-105.1; bit <= parent life: True
+   K=13 life   705 bit 601  d(prev, this) = (2/3)^601 = 10^-105.8; bit <= parent life: True
+   K=14 life   760 bit 606  d(prev, this) = (2/3)^606 = 10^-106.7; bit <= parent life: True
+   K=15 life   874 bit 719  d(prev, this) = (2/3)^719 = 10^-126.6; bit <= parent life: True
+   K=16 life   977 bit 822  d(prev, this) = (2/3)^822 = 10^-144.7; bit <= parent life: True
+   K=17 life  1099 bit 953  d(prev, this) = (2/3)^953 = 10^-167.8; bit <= parent life: True
+   K=18 life  1131 bit 1053  d(prev, this) = (2/3)^1053 = 10^-185.4; bit <= parent life: True
+   K=19 life  1202 bit 1111  d(prev, this) = (2/3)^1111 = 10^-195.6; bit <= parent life: True
+   K=20 life  1247 bit 1189  d(prev, this) = (2/3)^1189 = 10^-209.4; bit <= parent life: True
+   K=21 life  1291 bit 1238  d(prev, this) = (2/3)^1238 = 10^-218.0; bit <= parent life: True
+   K=22 life  1361 bit 1287  d(prev, this) = (2/3)^1287 = 10^-226.6; bit <= parent life: True
+   K=23 life  1397 bit 1357  d(prev, this) = (2/3)^1357 = 10^-239.0; bit <= parent life: True
+   K=24 life  1499 bit 1371  d(prev, this) = (2/3)^1371 = 10^-241.4; bit <= parent life: True
+   K=25 life  1619 bit 1484  d(prev, this) = (2/3)^1484 = 10^-261.3; bit <= parent life: True
+   K=26 life  1676 bit 1611  d(prev, this) = (2/3)^1611 = 10^-283.7; bit <= parent life: True
+   K=27 life  1702 bit 1654  d(prev, this) = (2/3)^1654 = 10^-291.3; bit <= parent life: True
+   K=28 life  1759 bit 1691  d(prev, this) = (2/3)^1691 = 10^-297.8; bit <= parent life: True
+   K=29 life  1817 bit 1705  d(prev, this) = (2/3)^1705 = 10^-300.2; bit <= parent life: True
+   K=30 life  1935 bit 1731  d(prev, this) = (2/3)^1731 = 10^-304.8; bit <= parent life: True
+   K=31 life  2074 bit 1872  d(prev, this) = (2/3)^1872 = 10^-329.6; bit <= parent life: True
+   K=32 life  2144 bit 2027  d(prev, this) = (2/3)^2027 = 10^-356.9; bit <= parent life: True
+   K=33 life  2245 bit 2042  d(prev, this) = (2/3)^2042 = 10^-359.6; bit <= parent life: True
+   K=34 life  2326 bit 2142  d(prev, this) = (2/3)^2142 = 10^-377.2; bit <= parent life: True
+   K=35 life  2486 bit 2250  d(prev, this) = (2/3)^2250 = 10^-396.2; bit <= parent life: True
+   K=36 life  2567 bit 2430  d(prev, this) = (2/3)^2430 = 10^-427.9; bit <= parent life: True
+   K=37 life  2596 bit 2554  d(prev, this) = (2/3)^2554 = 10^-449.7; bit <= parent life: True
+   K=38 life  2635 bit 2583  d(prev, this) = (2/3)^2583 = 10^-454.8; bit <= parent life: True
+   K=39 life  2683 bit 2634  d(prev, this) = (2/3)^2634 = 10^-463.8; bit <= parent life: True
+   K=40 life  2713 bit 2673  d(prev, this) = (2/3)^2673 = 10^-470.7; bit <= parent life: True
+   final x has 2674 bits, weight 40, life from scratch 2713 (chain says 2713); every new bit sat at or before its parent's exit: True
+   new-bit positions strictly increase: True

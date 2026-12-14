@@ -1,0 +1,24 @@
+# orbit c3x1_champ: identity p^U z0 + C_t = q^K z_t, positive coprime triple after dividing by the gcd; q_traj = log C / log rad(ABC)
+t=1: gcd g = 1, height 36 bits, q_traj = 0.533377, log rad / log(ABC) = 0.9374
+t=2: gcd g = 5, height 35 bits, q_traj = 0.532302, log rad / log(ABC) = 0.9393
+t=3: gcd g = 1, height 39 bits, q_traj = 0.524013, log rad / log(ABC) = 0.9040
+t=4: gcd g = 1, height 40 bits, q_traj = 0.527465, log rad / log(ABC) = 0.8796
+t=5: gcd g = 1, height 42 bits, q_traj = 0.531786, log rad / log(ABC) = 0.8577
+t=6: gcd g = 1, height 44 bits, q_traj = 0.543151, log rad / log(ABC) = 0.8275
+t=7: gcd g = 1, height 45 bits, q_traj = 0.553977, log rad / log(ABC) = 0.8003
+t=8: gcd g = 5, height 44 bits, q_traj = 0.624203, log rad / log(ABC) = 0.7130
+t=9: gcd g = 1, height 48 bits, q_traj = 0.561181, log rad / log(ABC) = 0.7711
+t=10: gcd g = 5, height 48 bits, q_traj = 0.585033, log rad / log(ABC) = 0.7427
+t=20: gcd g = 1, height 66 bits, q_traj = 0.608312, log rad / log(ABC) = 0.6581
+t=30: gcd g = 1, height 82 bits, q_traj = 0.654197, log rad / log(ABC) = 0.5888
+t=40: gcd g = 1, height 97 bits, q_traj = 0.719228, log rad / log(ABC) = 0.5220
+t=50: gcd g = 1, height 113 bits, q_traj = 0.734021, log rad / log(ABC) = 0.5022
+t=60: gcd g = 1, height 129 bits, q_traj = 0.754584, log rad / log(ABC) = 0.4821
+t=70: gcd g = 1, height 145 bits, q_traj = 0.771879, log rad / log(ABC) = 0.4666
+t=80: gcd g = 5, height 158 bits, q_traj = 0.798337, log rad / log(ABC) = 0.4480
+t=90: gcd g = 1, height 177 bits, q_traj = 0.798667, log rad / log(ABC) = 0.4445
+t=100: gcd g = 1, height 193 bits, q_traj = 0.799147, log rad / log(ABC) = 0.4419
+t=108: (unfactored within 15s)  height 205 bits
+t=110: gcd g = 1, height 208 bits, q_traj = 0.828180, log rad / log(ABC) = 0.4244
+t=120: gcd g = 1, height 224 bits, q_traj = 0.847920, log rad / log(ABC) = 0.4129
+SUMMARY c3x1_champ: 119 of 120 prefixes factored; q_traj max 0.848943, last 0.847920, mean of last 20 0.835815

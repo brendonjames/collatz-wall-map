@@ -1,0 +1,5 @@
+control 1 (100 true identities 2^m = 3^T + E, |E| < 3^(T-3), T up to 6000; both lenses run): never killed: 100/100
+control 2 (100 planted mod-P targets, T and m up to 2^340): residue lens consistent on 100/100 (must be 100)
+control 3 (100 off-by-small identities): killed by residues 100/100 (must be 100)
+candidate (a3, b3, a4, T) = (27, 37, 68, 91685947650752644761603913014): size window for m = a + 9: []; distance of T*log2(3) to nearest integer 0.2872; residue lens passes per m: {}; ALIVE: []  [0.00s]
+[1.0s]

@@ -1,0 +1,68 @@
+== E2 three difference operators on f = 1_D' at depth N = 16 (12 for 9/8):
+   bit:   P[f(x) != f(x XOR 2^k)]   (flip input bit k)
+   add:   P[f(x) != f(x + 2^k mod 2^N)]  (= skew translation xi -> xi (+) T(2^k))
+   digit: P[1_D(xi) != 1_D(xi with output digit k flipped)]  (flip skew digit k; q = 2 only)
+-- M_3/2+ (ceiling) (vol 0.01553)
+k=0: bit 0.0306 add 0.0307 digit 0.0103
+k=1: bit 0.0309 add 0.0308 digit 0.0173
+k=2: bit 0.0306 add 0.0307 digit 0.0196
+k=3: bit 0.0311 add 0.0306 digit 0.0172
+k=4: bit 0.0305 add 0.0305 digit 0.0178
+k=5: bit 0.0308 add 0.0305 digit 0.0190
+k=6: bit 0.0297 add 0.0297 digit 0.0188
+k=7: bit 0.0290 add 0.0292 digit 0.0191
+k=8: bit 0.0271 add 0.0271 digit 0.0190
+k=9: bit 0.0280 add 0.0286 digit 0.0186
+k=10: bit 0.0273 add 0.0273 digit 0.0190
+k=11: bit 0.0247 add 0.0249 digit 0.0186
+k=12: bit 0.0207 add 0.0207 digit 0.0165
+k=13: bit 0.0209 add 0.0203 digit 0.0157
+k=14: bit 0.0173 add 0.0173 digit 0.0173
+k=15: bit 0.0103 add 0.0103 digit 0.0103
+-- 3x+1 parity chart (vol 0.03226)
+k=0: bit 0.0645 add 0.0645 digit 0.0645
+k=1: bit 0.0645 add 0.0645 digit 0.0645
+k=2: bit 0.0544 add 0.0595 digit 0.0404
+k=3: bit 0.0580 add 0.0581 digit 0.0404
+k=4: bit 0.0510 add 0.0543 digit 0.0404
+k=5: bit 0.0485 add 0.0482 digit 0.0308
+k=6: bit 0.0457 add 0.0462 digit 0.0308
+k=7: bit 0.0424 add 0.0429 digit 0.0308
+k=8: bit 0.0364 add 0.0352 digit 0.0226
+k=9: bit 0.0319 add 0.0316 digit 0.0226
+k=10: bit 0.0302 add 0.0300 digit 0.0197
+k=11: bit 0.0263 add 0.0268 digit 0.0197
+k=12: bit 0.0223 add 0.0224 digit 0.0197
+k=13: bit 0.0145 add 0.0145 digit 0.0145
+k=14: bit 0.0145 add 0.0145 digit 0.0145
+k=15: bit 0.0145 add 0.0145 digit 0.0145
+-- 5x+1 parity chart (vol 0.23376)
+k=0: bit 0.4675 add 0.4675 digit 0.4675
+k=1: bit 0.2305 add 0.2852 digit 0.2092
+k=2: bit 0.2676 add 0.2516 digit 0.2092
+k=3: bit 0.1904 add 0.1946 digit 0.1357
+k=4: bit 0.1626 add 0.1587 digit 0.1357
+k=5: bit 0.1167 add 0.1187 digit 0.0913
+k=6: bit 0.1069 add 0.1068 digit 0.0913
+k=7: bit 0.0703 add 0.0708 digit 0.0486
+k=8: bit 0.0618 add 0.0640 digit 0.0486
+k=9: bit 0.0525 add 0.0537 digit 0.0486
+k=10: bit 0.0449 add 0.0452 digit 0.0383
+k=11: bit 0.0383 add 0.0383 digit 0.0383
+k=12: bit 0.0247 add 0.0247 digit 0.0247
+k=13: bit 0.0247 add 0.0247 digit 0.0247
+k=14: bit 0.0000 add 0.0000 digit 0.0000
+k=15: bit 0.0000 add 0.0000 digit 0.0000
+-- M_9/8 relay chart (vol 0.00391)
+k=0: bit 0.0078 add 0.0078 digit 0.0078
+k=1: bit 0.0078 add 0.0078 digit 0.0078
+k=2: bit 0.0078 add 0.0068 digit 0.0000
+k=3: bit 0.0078 add 0.0078 digit 0.0078
+k=4: bit 0.0078 add 0.0078 digit 0.0078
+k=5: bit 0.0078 add 0.0078 digit 0.0000
+k=6: bit 0.0078 add 0.0078 digit 0.0078
+k=7: bit 0.0078 add 0.0078 digit 0.0078
+k=8: bit 0.0020 add 0.0039 digit 0.0000
+k=9: bit 0.0078 add 0.0078 digit 0.0078
+k=10: bit 0.0078 add 0.0078 digit 0.0078
+k=11: bit 0.0000 add 0.0000 digit 0.0000

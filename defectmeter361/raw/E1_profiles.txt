@@ -1,0 +1,90 @@
+B32 K=44: X has 208 bits, relays m = 70 steps, stops at z_m = 5 mod 8; real tube from the depth-m shadow: EXTINCT after 128 more steps
+   (using the last survivors at +128: 1 pieces)
+   (tail error on D_t at most 2.4e-03)
+  B32 K=44 survivor piece 0: certified D_t for t < 135; relay length m = 70
+   D_0 = +4.628273e-05  (r^m = 2.626e-04; D_0 / r^m = +0.176236);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = +0.156655, D_m = -0.823764, D_(m+1) = +2.073266
+   after the stop: min |D_t| = 3.450e-02, min distance of D_t to an integer = 3.450e-02 over 64 steps
+   D histogram on (-W, W), 8 bins, t >= m: [0, 0, 11, 19, 14, 16, 5, 0]
+B32 K=45: X has 207 bits, relays m = 72 steps, stops at z_m = 4 mod 8; real tube from the depth-m shadow: EXTINCT after 1203 more steps
+   (using the last survivors at +1203: 1 pieces)
+   (tail error on D_t at most 8.5e-08)
+  B32 K=45 survivor piece 0: certified D_t for t < 1125; relay length m = 72
+   D_0 = +8.893924e-05  (r^m = 2.075e-04; D_0 / r^m = +0.428623);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = +0.380998, D_m = -1.571377, D_(m+1) = -0.767800
+   after the stop: min |D_t| = 1.134e-03, min distance of D_t to an integer = 1.134e-03 over 1052 steps
+   D histogram on (-W, W), 8 bins, t >= m: [0, 67, 207, 284, 254, 195, 45, 1]
+B32 K=46: X has 207 bits, relays m = 75 steps, stops at z_m = 3 mod 8; real tube from the depth-m shadow: EXTINCT after 261 more steps
+   (using the last survivors at +261: 1 pieces)
+   (tail error on D_t at most 9.0e-07)
+  B32 K=46 survivor piece 0: certified D_t for t < 206; relay length m = 75
+   D_0 = +2.368047e-04  (r^m = 1.457e-04; D_0 / r^m = +1.624910);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = +1.444365, D_m = -1.375090, D_(m+1) = +0.453024
+   after the stop: min |D_t| = 2.181e-02, min distance of D_t to an integer = 1.807e-02 over 130 steps
+   D histogram on (-W, W), 8 bins, t >= m: [0, 3, 35, 29, 31, 24, 9, 0]
+B32 K=47: X has 207 bits, relays m = 75 steps, stops at z_m = 3 mod 8; real tube from the depth-m shadow: EXTINCT after 261 more steps
+   (using the last survivors at +261: 1 pieces)
+   (tail error on D_t at most 9.0e-07)
+  B32 K=47 survivor piece 0: certified D_t for t < 206; relay length m = 75
+   D_0 = +2.368047e-04  (r^m = 1.457e-04; D_0 / r^m = +1.624910);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = +1.444365, D_m = -1.375090, D_(m+1) = +0.453024
+   after the stop: min |D_t| = 2.181e-02, min distance of D_t to an integer = 1.807e-02 over 130 steps
+   D histogram on (-W, W), 8 bins, t >= m: [0, 3, 35, 29, 31, 24, 9, 0]
+B32 K=48: X has 227 bits, relays m = 78 steps, stops at z_m = 7 mod 8; real tube from the depth-m shadow: ALIVE at +5000 with 620 pieces
+   (tail error on D_t at most 8.5e-08)
+  B32 K=48 survivor piece 0: certified D_t for t < 4928; relay length m = 78
+   D_0 = -5.019381e-05  (r^m = 1.024e-04; D_0 / r^m = -0.490396);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = -0.435908, D_m = +0.509604, D_(m+1) = -1.426696
+   after the stop: min |D_t| = 1.694e-03, min distance of D_t to an integer = 1.674e-04 over 4849 steps
+   D histogram on (-W, W), 8 bins, t >= m: [7, 200, 914, 1241, 1209, 1051, 224, 4]
+   (tail error on D_t at most 8.5e-08)
+  B32 K=48 survivor piece 310: certified D_t for t < 4928; relay length m = 78
+   D_0 = -5.019381e-05  (r^m = 1.024e-04; D_0 / r^m = -0.490396);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = -0.435908, D_m = +0.509604, D_(m+1) = -1.426696
+   after the stop: min |D_t| = 2.852e-04, min distance of D_t to an integer = 8.583e-05 over 4849 steps
+   D histogram on (-W, W), 8 bins, t >= m: [4, 238, 987, 1209, 1222, 972, 216, 2]
+   (tail error on D_t at most 8.5e-08)
+  B32 K=48 survivor piece 619: certified D_t for t < 4928; relay length m = 78
+   D_0 = -5.019381e-05  (r^m = 1.024e-04; D_0 / r^m = -0.490396);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = -0.435908, D_m = +0.509604, D_(m+1) = -1.426696
+   after the stop: min |D_t| = 5.601e-04, min distance of D_t to an integer = 7.540e-05 over 4849 steps
+   D histogram on (-W, W), 8 bins, t >= m: [3, 217, 966, 1178, 1209, 1033, 241, 3]
+B32 K=49: X has 227 bits, relays m = 78 steps, stops at z_m = 7 mod 8; real tube from the depth-m shadow: ALIVE at +5000 with 620 pieces
+   (tail error on D_t at most 8.5e-08)
+  B32 K=49 survivor piece 0: certified D_t for t < 4928; relay length m = 78
+   D_0 = -5.019381e-05  (r^m = 1.024e-04; D_0 / r^m = -0.490396);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = -0.435908, D_m = +0.509604, D_(m+1) = -1.426696
+   after the stop: min |D_t| = 1.694e-03, min distance of D_t to an integer = 1.674e-04 over 4849 steps
+   D histogram on (-W, W), 8 bins, t >= m: [7, 200, 914, 1241, 1209, 1051, 224, 4]
+   (tail error on D_t at most 8.5e-08)
+  B32 K=49 survivor piece 310: certified D_t for t < 4928; relay length m = 78
+   D_0 = -5.019381e-05  (r^m = 1.024e-04; D_0 / r^m = -0.490396);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = -0.435908, D_m = +0.509604, D_(m+1) = -1.426696
+   after the stop: min |D_t| = 2.852e-04, min distance of D_t to an integer = 8.583e-05 over 4849 steps
+   D histogram on (-W, W), 8 bins, t >= m: [4, 238, 987, 1209, 1222, 972, 216, 2]
+   (tail error on D_t at most 8.5e-08)
+  B32 K=49 survivor piece 619: certified D_t for t < 4928; relay length m = 78
+   D_0 = -5.019381e-05  (r^m = 1.024e-04; D_0 / r^m = -0.490396);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.0, 1.0]
+   D_(m-1) = -0.435908, D_m = +0.509604, D_(m+1) = -1.426696
+   after the stop: min |D_t| = 5.601e-04, min distance of D_t to an integer = 7.540e-05 over 4849 steps
+   D histogram on (-W, W), 8 bins, t >= m: [3, 217, 966, 1178, 1209, 1033, 241, 3]
+B5 K=26: X has 185 bits, relays m = 98 steps, stops at z_m = 2 mod 4; real tube from the depth-m shadow: EXTINCT after 63 more steps
+   (using the last survivors at +63: 1 pieces)
+   (tail error on D_t at most 2.7e-04)
+  B5 K=26 survivor piece 0: certified D_t for t < 121; relay length m = 98
+   D_0 = -3.622163e-10  (r^m = 3.183e-10; D_0 / r^m = -1.138018);  D_t/((1/r)^t D_0) at t = 0, m/2, m-1: [1.0, 1.000000305, 1.000000305]
+   D_(m-1) = -0.910415, D_m = -0.138019, D_(m+1) = -1.172523
+   after the stop: min |D_t| = 2.246e-01, min distance of D_t to an integer = 1.725e-01 over 22 steps
+   D histogram on (-W, W), 8 bins, t >= m: [0, 1, 9, 1, 8, 4, 0, 0]
+xi*** [122224,122225] (1193 decimals): certified D_t for t < 23169; relay length m = 0
+   D_0 = -0.668699
+   after the stop: min |D_t| = 1.272e-05, min distance of D_t to an integer = 1.272e-05 over 23168 steps
+   D histogram on (-W, W), 8 bins, t >= m: [24, 995, 4726, 5747, 5664, 4877, 1118, 18]
+xi** [4171,4172] (36 decimals): certified D_t for t < 517; relay length m = 0
+   D_0 = +1.672447
+   after the stop: min |D_t| = 8.058e-04, min distance of D_t to an integer = 1.776e-04 over 516 steps
+   D histogram on (-W, W), 8 bins, t >= m: [1, 27, 104, 130, 131, 104, 20, 0]
+xi_B5* [108252,108253] (60 decimals): certified D_t for t < 465; relay length m = 0
+   D_0 = -0.091603
+   after the stop: min |D_t| = 9.468e-03, min distance of D_t to an integer = 9.468e-03 over 464 steps
+   D histogram on (-W, W), 8 bins, t >= m: [0, 20, 85, 138, 106, 98, 18, 0]

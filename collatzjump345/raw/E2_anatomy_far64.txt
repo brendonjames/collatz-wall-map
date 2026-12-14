@@ -1,0 +1,19 @@
+K   5  L    136  parent life     58  back-off d   19  gain   78
+K   6  L    213  parent life     88  back-off d   39  gain  125
+K   7  L    364  parent life    148  back-off d   50  gain  216
+K   8  L    551  parent life    364  back-off d   25  gain  187
+K   9  L    633  parent life    551  back-off d  111  gain   82
+K  10  L    817  parent life    627  back-off d   35  gain  190
+K  11  L    944  parent life    759  back-off d   44  gain  185
+K  12  L   1054  parent life    879  back-off d   69  gain  175
+K  13  L   1180  parent life   1000  back-off d   47  gain  180
+K  14  L   1275  parent life   1180  back-off d  129  gain   95
+K  15  L   1412  parent life   1275  back-off d   13  gain  137
+K  16  L   1546  parent life   1405  back-off d   69  gain  141
+K 146  L  18647  parent life  18559  back-off d   20  gain   88
+K 147  L  18753  parent life  18569  back-off d  128  gain  184
+K 148  L  18891  parent life  18753  back-off d   26  gain  138
+K 149  L  19016  parent life  18813  back-off d   57  gain  203
+K 150  L  19149  parent life  18949  back-off d   72  gain  200
+K >= 20: mean back-off 52.7 (median 45, max 179), mean gain 170.8 (median 168, min 55, max 308)
+free-walk survival rate of the slack walk (+log2(3/2) or -1, fair): Lambda = 0.034688 per step, 1/Lambda = 28.83 steps

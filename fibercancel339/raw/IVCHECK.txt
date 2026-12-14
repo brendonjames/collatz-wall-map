@@ -1,0 +1,4 @@
+(a) n = 4, N = 32, all mu: float cell engine T_upper = 116.9392163040;  mpmath.iv cell bound = 116.9392161868 at mu, theta = (2, 80.46875);
+    dense grid (step 1/256) max = 115.3354667348  (a lower bound for the true sup).  grid <= iv <= float? True
+(b) n = 8, mu = 2, argmax cell [6560.5, 6560.515625): iv enclosure of the cell sup <= 12004.604496;  attained at theta = -1/2: 11919.505717
+(b) n = 10, mu = 2, argmax cell [59048.5, 59048.50390625): iv enclosure of the cell sup <= 121367.090993;  attained at theta = -1/2: 121149.236536

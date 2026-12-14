@@ -1,0 +1,32 @@
+C4 closed>=open survival tail, Q<=2000 census (same 1216587999 rationals)
+T>= 0 open  1216587999 closed  1216587999 diff 0
+T>= 1 open   608293999 closed   608294999 diff 1000
+T>= 2 open   304146999 closed   304148499 diff 1500
+T>= 3 open   152073499 closed   152074999 diff 1500
+T>= 4 open    76036749 closed    76038124 diff 1375
+T>= 5 open    38059677 closed    38060865 diff 1188
+T>= 6 open    19002290 closed    19003260 diff 970
+T>= 7 open     9565793 closed     9566561 diff 768
+T>= 8 open     4786258 closed     4786784 diff 526
+T>= 9 open     2400603 closed     2400935 diff 332
+T>=10 open     1199836 closed     1200037 diff 201
+T>=11 open      605000 closed      605118 diff 118
+T>=12 open      271861 closed      271930 diff 69
+T>=13 open      136317 closed      136354 diff 37
+T>=14 open       76714 closed       76736 diff 22
+T>=15 open       39955 closed       39968 diff 13
+T>=16 open       24712 closed       24718 diff 6
+T>=17 open       17315 closed       17318 diff 3
+T>=18 open       11227 closed       11228 diff 1
+T>=19 open        6632 closed        6632 diff 0
+T>=20 open        3552 closed        3552 diff 0
+T>=21 open        1871 closed        1871 diff 0
+T>=22 open        1015 closed        1015 diff 0
+T>=23 open         532 closed         532 diff 0
+T>=24 open         287 closed         287 diff 0
+T>=25 open         149 closed         149 diff 0
+T>=26 open          71 closed          71 diff 0
+T>=27 open          27 closed          27 diff 0
+T>=28 open           8 closed           8 diff 0
+violations 0
+C3 near-zero: champion 1/2^40 T=67; predicted ceil((40-1)*ln2/ln1.5)= 67

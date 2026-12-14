@@ -1,0 +1,42 @@
+== P0.1  two-adic parity and valuation lemma ==
+(a) v2(3^c - 1) = 1 for c odd and 2 + v2(c) for c even: checked exactly for c = 1..4000, failures 0
+(b) G1 gives 2*3^(a3-1) | a, so a is even and >= 1458; v2(2^9 (2^a - 1)) = 9 exactly; RHS = 2^(a+9) - 512 = -512 mod 2^(a+9), a + 9 >= 1467.
+    c1, c2 of opposite parity: one pair has v2 = 1, the other v2 >= 3, so v2(RHS) = 1 != 9. DEAD (PROVED).
+(c) exact count of (a3, c1, a4, c2) mod 2^14 with 3^a3(3^c1 - 1) + 3^a4(3^c2 - 1) = -512 mod 2^16: 3298534883328 of 2^56 = density 3.0000 x 2^-16
+    surviving (v2 c1, v2 c2) classes, with v2 written "odd" for odd c and 14 meaning c = 0 mod 2^14:
+      v2(c1) odd  v2(c2) odd  :  1099511627776  (0.3333 of survivors)
+      v2(c1)   1  v2(c2)   1  :  1099511627776  (0.3333 of survivors)
+      v2(c1)   2  v2(c2)   2  :  549755813888  (0.1667 of survivors)
+      v2(c1)   3  v2(c2)   3  :  274877906944  (0.0833 of survivors)
+      v2(c1)   4  v2(c2)   4  :  137438953472  (0.0417 of survivors)
+      v2(c1)   5  v2(c2)   5  :  68719476736  (0.0208 of survivors)
+      v2(c1)   6  v2(c2)   6  :  34359738368  (0.0104 of survivors)
+      v2(c1)   7  v2(c2)   8  :  8589934592  (0.0026 of survivors)
+      v2(c1)   7  v2(c2)   9  :  4294967296  (0.0013 of survivors)
+      v2(c1)   7  v2(c2)  10  :  2147483648  (0.0007 of survivors)
+      v2(c1)   7  v2(c2)  11  :  1073741824  (0.0003 of survivors)
+      v2(c1)   7  v2(c2)  12  :  536870912  (0.0002 of survivors)
+      v2(c1)   7  v2(c2)  13  :  268435456  (0.0001 of survivors)
+      v2(c1)   7  v2(c2)  14  :  268435456  (0.0001 of survivors)
+      v2(c1)   8  v2(c2)   7  :  8589934592  (0.0026 of survivors)
+      v2(c1)   9  v2(c2)   7  :  4294967296  (0.0013 of survivors)
+      v2(c1)  10  v2(c2)   7  :  2147483648  (0.0007 of survivors)
+      v2(c1)  11  v2(c2)   7  :  1073741824  (0.0003 of survivors)
+      v2(c1)  12  v2(c2)   7  :  536870912  (0.0002 of survivors)
+      v2(c1)  13  v2(c2)   7  :  268435456  (0.0001 of survivors)
+      v2(c1)  14  v2(c2)   7  :  268435456  (0.0001 of survivors)
+    opposite-parity survivors: 0   (lemma says 0)
+    both even, unequal v2: classes [(7, 8), (7, 9), (7, 10), (7, 11), (7, 12), (7, 13), (7, 14), (8, 7), (9, 7), (10, 7), (11, 7), (12, 7), (13, 7), (14, 7)]  (lemma: min(v2 c1, v2 c2) = 7 exactly)
+    both even, equal v2 = j: j in [1, 2, 3, 4, 5, 6]  (sum of two v2 = 2 + j terms can reach v2 = 9 only if j <= 6)
+    both odd: 1099511627776 survivors
+[2.1s]
+
+== P0.2  three-adic root theorem ==
+Claim: for 7 <= a3 < b3, h := 1 + (3^b3 - 3^a3)/512 lies in 1 + 3^a3 Z3 with v3(h - 1) = a3 exactly; it has a unique exponent
+alpha(a3, b3) in Z3-with-parity, alpha in 2*3^(a3-1)*Z3 (v3 = a3 - 1 exactly), and every ghost solution with fourth boundary a4 has
+a = alpha(a3, b3) mod 2*3^(a4-1), because mod 3^a4 the ghost reads 512 * 2^a = 512 + 3^b3 - 3^a3.
+planted 100 (a3, b3, a4, a) with a up to 2*3^39*10^12: exact recovery of a mod 2*3^(a4-1) and v3 = a3 - 1: 100/100; slowest 0.49 ms; total 0.02s
+  alpha(7,8) mod 2*3^59 = 7496247658347580546400952168  v3 = 6 (expect 6), parity even: True
+  alpha(7,9) mod 2*3^59 = 28105499613939694916157780102  v3 = 6 (expect 6), parity even: True
+  alpha(8,10) mod 2*3^59 = 23472069304726860776808614964  v3 = 7 (expect 7), parity even: True
+  alpha(12,30) mod 2*3^59 = 20175190401698299585061952102  v3 = 11 (expect 11), parity even: True

@@ -1,0 +1,4 @@
+deepest word: m = 105, weight S2(r_W) = 28, consumed bits K = 285, U = 180, r_W has 257 bits (>= 2^32: True)
+  all 105 prefixes: true letters, exact affine form, 3^U_t >= 2^K_t and R^t(r_W) >= r_W: OK
+  final: U = 180, K = 285, slack U log2 3 - K = 0.293250 bits; y_m / r_W = 1.225398
+  children of the deepest node inside the cone at weight <= 28: 0 (must be 0)

@@ -1,0 +1,35 @@
+C1  {7, 9} basin drain on B_{3,2}: X = 7 + 2^N
+   N weight  end  steps binges  long first y<X min slack binges per bit
+  10      4    7     15      3     5         2     -7.40         0.3000
+  20      4    1     39     10    11         2    -20.28         0.5000
+  40      4    7     77     16    20         2    -37.22         0.4000
+  80      4    7    172     45    54         2    -77.24         0.5625
+ 160      4    1    334     86    97         2   -160.27         0.5375
+ 320      4    7    677    161   201         2   -317.25         0.5031
+ 640      4    7   1303    312   380         2   -637.31         0.4875
+  the drain ends on the cycle {7, 9} (lap l S, slack -0.2451 bits per lap) or on the fixed point 1 (lap S, -0.415); either way y_t < X from step 2 on
+
+C2  positive cycles: lap word, true lap ratio, pure-cone lap slack, floor-10 cone lap slack
+  B5 cycle 31: lap LLlH, weight S2 = 5, 5^3 vs 2^7: pure-cone lap slack -0.0342 (5^U >= 2^Kb: False); floor-10 lap slack +0.1070
+  B5 cycle 37: lap lLLH, weight S2 = 3, 5^3 vs 2^7: pure-cone lap slack -0.0342 (5^U >= 2^Kb: False); floor-10 lap slack +0.1070
+  B5 cycle 61: lap lllH, weight S2 = 5, 5^3 vs 2^7: pure-cone lap slack -0.0342 (5^U >= 2^Kb: False); floor-10 lap slack +0.2180
+  5x+1 cycle 13: orbit [13, 33, 83], 5^3 vs 2^7: pure-cone lap slack -0.0342, true lap ratio exactly 1
+  5x+1 cycle 17: orbit [17, 43, 27], 5^3 vs 2^7: pure-cone lap slack -0.0342, true lap ratio exactly 1
+  every positive cycle has pure-cone lap slack < 0 (its constants c > 0 carry the rest) and is therefore NOT a pure-cone path,
+  but it IS an infinite path of any floor cone whose floor sits at or below the cycle (floor-10 slack > 0)
+
+C3  negative ghosts on B_{3,2}: L fixes -5, L' fixes -9; least residues r_k = -5 mod 2^k
+  ghost -5: letter L forever, residue weights [(30, 29), (60, 59), (120, 119), (240, 239)]  (weight grows ~ k: infinite weight, never in a capped tree)
+  ghost -9: letter l forever, residue weights [(30, 29), (60, 59), (120, 119), (240, 239)]  (weight grows ~ k: infinite weight, never in a capped tree)
+
+C4  Build 292's slow seed 16151 on B_{3,2}
+  16151 (weight 10): drops below itself at step 6, binges 1 [5], long steps 5; first prefix outside the pure cone: 6
+
+C5  B_5 floor cone E_10 (exact rationals), weight <= 5, depth cap 120
+  weight 0: nodes 1, depth-capped nodes 0
+  weight 1: nodes 1, depth-capped nodes 0
+  weight 2: nodes 4, depth-capped nodes 0
+  weight 3: nodes 123, depth-capped nodes 1, e.g. word lLLHlLLHlLLHlLLHlLLHlLLHlLLHlLLHlLLHlLLH...
+  weight 4: nodes 1769, depth-capped nodes 20, e.g. word LllLLHlLLHlLLHlLLHlLLHlLLHlLLHlLLHlLLHlL...
+  weight 5: nodes 19681, depth-capped nodes 307, e.g. word LLlHLLlHLLlHLLlHLLlHLLlHLLlHLLlHLLlHLLlH...
+  capped nodes at weight >= 3 = infinite floor-cone paths: long steps and binges both unbounded there (L_cone = B_cone = infinity)

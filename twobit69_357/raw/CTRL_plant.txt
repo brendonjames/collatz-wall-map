@@ -1,0 +1,8 @@
+  plant6_0: i0=24 a1=0 max exponent=8676078  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 32
+  plant6_1: i0=25 a1=0 max exponent=8904738  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 32
+  plant6_2: i0=24 a1=0 max exponent=11539072  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 32
+  plant6_3: i0=24 a1=0 max exponent=9777496  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 32
+  plant9_0: i0=0 a1=15 max exponent=13525654  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 128
+  plant9_1: i0=0 a1=28 max exponent=9163753  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 128
+  plant9_2: i0=0 a1=59 max exponent=11017926  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 32
+  plant9_3: i0=0 a1=39 max exponent=14369733  present at levels 0..12: [True, True, True, True, True, True, True, True, True, True, True, True, True]  survivors at end: 128

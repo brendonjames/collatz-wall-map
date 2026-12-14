@@ -1,0 +1,20 @@
+# orbit c5x1_cycle13: identity p^U z0 + C_t = q^K z_t, positive coprime triple after dividing by the gcd; q_traj = log C / log rad(ABC)
+t=1: gcd g = 1, height 7 bits, q_traj = 0.500913, log rad / log(ABC) = 1.0000
+t=2: gcd g = 1, height 9 bits, q_traj = 0.516826, log rad / log(ABC) = 0.8299
+t=3: gcd g = 13, height 8 bits, q_traj = 1.426565, log rad / log(ABC) = 0.3155
+t=4: gcd g = 1, height 14 bits, q_traj = 0.639364, log rad / log(ABC) = 0.5936
+t=5: gcd g = 1, height 16 bits, q_traj = 0.633578, log rad / log(ABC) = 0.5840
+t=6: gcd g = 13, height 15 bits, q_traj = 1.086123, log rad / log(ABC) = 0.3437
+t=7: gcd g = 1, height 21 bits, q_traj = 0.714066, log rad / log(ABC) = 0.5012
+t=8: gcd g = 1, height 23 bits, q_traj = 0.702282, log rad / log(ABC) = 0.5048
+t=9: gcd g = 13, height 22 bits, q_traj = 1.112704, log rad / log(ABC) = 0.3197
+t=10: gcd g = 1, height 28 bits, q_traj = 0.761455, log rad / log(ABC) = 0.4588
+t=12: gcd g = 13, height 29 bits, q_traj = 1.005167, log rad / log(ABC) = 0.3465
+t=15: gcd g = 13, height 36 bits, q_traj = 0.995415, log rad / log(ABC) = 0.3458
+t=18: gcd g = 13, height 43 bits, q_traj = 1.028844, log rad / log(ABC) = 0.3322
+t=20: gcd g = 1, height 51 bits, q_traj = 0.825220, log rad / log(ABC) = 0.4120
+t=21: gcd g = 13, height 50 bits, q_traj = 0.987640, log rad / log(ABC) = 0.3444
+t=24: gcd g = 13, height 57 bits, q_traj = 0.986102, log rad / log(ABC) = 0.3438
+t=27: gcd g = 13, height 64 bits, q_traj = 1.036649, log rad / log(ABC) = 0.3262
+t=30: gcd g = 13, height 71 bits, q_traj = 0.984831, log rad / log(ABC) = 0.3427
+SUMMARY c5x1_cycle13: 30 of 30 prefixes factored; q_traj max 1.426565, last 0.984831, mean of last 20 0.889532

@@ -1,0 +1,13 @@
+# orbit b32_steered: identity p^U z0 + C_t = q^K z_t, positive coprime triple after dividing by the gcd; q_traj = log C / log rad(ABC)
+t=1: gcd g = 9, height 62 bits, q_traj = 0.508197, log rad / log(ABC) = 0.9839
+t=2: gcd g = 9, height 66 bits, q_traj = 0.509768, log rad / log(ABC) = 0.9510
+t=3: gcd g = 9, height 69 bits, q_traj = 0.518959, log rad / log(ABC) = 0.9117
+t=4: gcd g = 45, height 70 bits, q_traj = 0.538862, log rad / log(ABC) = 0.8715
+t=5: gcd g = 9, height 75 bits, q_traj = 0.537471, log rad / log(ABC) = 0.8470
+t=6: gcd g = 9, height 78 bits, q_traj = 0.546415, log rad / log(ABC) = 0.8200
+t=7: gcd g = 9, height 82 bits, q_traj = 0.555075, log rad / log(ABC) = 0.7959
+t=8: gcd g = 45, height 82 bits, q_traj = 0.574688, log rad / log(ABC) = 0.7656
+t=9: gcd g = 9, height 88 bits, q_traj = 0.571499, log rad / log(ABC) = 0.7544
+t=10: gcd g = 9, height 91 bits, q_traj = 0.579267, log rad / log(ABC) = 0.7364
+t=20: gcd g = 45, height 120 bits, q_traj = 0.654861, log rad / log(ABC) = 0.6088
+SUMMARY b32_steered: 22 of 22 prefixes factored; q_traj max 0.659818, last 0.659818, mean of last 20 0.598361

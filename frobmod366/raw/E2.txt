@@ -1,0 +1,35 @@
+## E2.1 exact survivor counts: seeds z0 mod q^k whose first k steps all have an admissible letter
+B32: k=1: 2 of 8 classes survive, fraction 0.25
+B32: k=2: 4 of 64 classes survive, fraction 0.0625
+B32: k=3: 8 of 512 classes survive, fraction 0.015625
+B32: k=4: 16 of 4096 classes survive, fraction 0.00390625
+B32: k=7: 128 of 2097152 classes survive, fraction 6.10352e-05
+TWIN98: k=1: 8 of 8 classes survive, fraction 1
+TWIN98: k=2: 64 of 64 classes survive, fraction 1
+TWIN98: k=3: 512 of 512 classes survive, fraction 1
+TWIN98: k=4: 4096 of 4096 classes survive, fraction 1
+TWIN98: k=6: 262144 of 262144 classes survive, fraction 1
+C2: k=1: 2 of 2 classes survive, fraction 1
+C2: k=2: 4 of 4 classes survive, fraction 1
+C2: k=3: 8 of 8 classes survive, fraction 1
+C2: k=4: 16 of 16 classes survive, fraction 1
+C2: k=20: 1048576 of 1048576 classes survive, fraction 1
+B32 fraction = (2/8)^k = 4^-k exactly; TWIN98 and C2 fraction 1 on their domains: the alphabet fraction is the whole difference
+## E2.1b is the k-step survivor set a single coset (a lattice translate)? one step: yes; two or more: no
+B32 k=1: 2 survivors mod 8^1; smallest lattice containing their differences is 4Z; single coset: True
+B32 k=2: 4 survivors mod 8^2; smallest lattice containing their differences is 4Z; single coset: False
+B32 k=3: 8 survivors mod 8^3; smallest lattice containing their differences is 4Z; single coset: False
+B32 k=4: 16 survivors mod 8^4; smallest lattice containing their differences is 4Z; single coset: False
+B32 k=5: 32 survivors mod 8^5; smallest lattice containing their differences is 4Z; single coset: False
+k=1 survivors are exactly {z : v_2(z) = 1} = 2 + 4Z (an exact-valuation lattice condition); from k=2 on the survivors form 2^k separate cosets of 8^k Z inside 2 + 4Z
+## E2.2 the champion is a literal prefix of an eternal twin orbit
+B32 champion lives 78 steps; the twin from the same seed agrees on all of them (z_t, C_t, letter): True; twin keeps going (checked to t = 500), strictly increasing: True; first twin-only letter d = 1
+twin step increases every z in [5, 200000): True (PROVED for all z >= 4: 9z + d >= 9z - 3 > 8z)
+## E2.3 the multiplicative profile table (structural columns exact, threshold columns from E1)
+orbit | slope | legs | integral on run | slope>0 | steps | q max / tail | rho_raw max / tail | alphabet | fate
+C2 u0=3 | 3/2 | {2,3,inf} or {2,5,inf} | yes | yes | 100 | 0.929 / 0.737 | 5.365 / 4.403 | 1 of 1 (odd) | eternal, PROVED
+C2 227-bit | 3/2 | {2,3,inf} or {2,5,inf} | yes | yes | 78 | 0.565 / 0.557 | 2.663 / 2.575 | 1 of 1 (odd) | eternal, PROVED
+TWIN98 champ seed | 9/8 | {2,3,inf} or {2,5,inf} | yes | yes | 156 | 0.740 / 0.712 | 3.978 / 3.746 | 8 of 8 | eternal, PROVED
+B32 champion | 9/8 | {2,3,inf} or {2,5,inf} | yes | yes | 78 | 0.661 / 0.634 | 3.328 / 3.102 | 2 of 8 | dies at t=78
+5x+1 seed 7 | 5/2^k | {2,3,inf} or {2,5,inf} | yes | yes | 100 | 0.876 / 0.833 | 5.224 / 4.983 | full | open (looks eternal)
+3x+1 champion | 3/2^k | {2,3,inf} or {2,5,inf} | yes | yes | 200 | 0.898 / 0.882 | 5.231 / 5.121 | full | reaches 1 at odd step 445 (audit capped at 200)

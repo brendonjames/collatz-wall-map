@@ -1,0 +1,31 @@
+# Build 339 P0
+
+## P0.1(a) Build 301 L^2 pool audit
+  m = 1: Z_m(2) over all 3^m residues = 6.0000 (6^m = 6);  units only = 2.0000 (2*6^(m-1) = 2);  class u = 1 mod 3 = 1.0000 (6^(m-1) = 1)
+  m = 2: Z_m(2) over all 3^m residues = 36.0000 (6^m = 36);  units only = 12.0000 (2*6^(m-1) = 12);  class u = 1 mod 3 = 6.0000 (6^(m-1) = 6)
+  m = 3: Z_m(2) over all 3^m residues = 216.0000 (6^m = 216);  units only = 72.0000 (2*6^(m-1) = 72);  class u = 1 mod 3 = 36.0000 (6^(m-1) = 36)
+  m = 4: Z_m(2) over all 3^m residues = 1296.0000 (6^m = 1296);  units only = 432.0000 (2*6^(m-1) = 432);  class u = 1 mod 3 = 216.0000 (6^(m-1) = 216)
+  m = 5: Z_m(2) over all 3^m residues = 7776.0000 (6^m = 7776);  units only = 2592.0000 (2*6^(m-1) = 2592);  class u = 1 mod 3 = 1296.0000 (6^(m-1) = 1296)
+  m = 6: Z_m(2) over all 3^m residues = 46656.0000 (6^m = 46656);  units only = 15552.0000 (2*6^(m-1) = 15552);  class u = 1 mod 3 = 7776.0000 (6^(m-1) = 7776)
+  m = 7: Z_m(2) over all 3^m residues = 279936.0000 (6^m = 279936);  units only = 93312.0000 (2*6^(m-1) = 93312);  class u = 1 mod 3 = 46656.0000 (6^(m-1) = 46656)
+  m = 8: Z_m(2) over all 3^m residues = 1679616.0000 (6^m = 1679616);  units only = 559872.0000 (2*6^(m-1) = 559872);  class u = 1 mod 3 = 279936.0000 (6^(m-1) = 279936)
+  postnikov301.py Hsup/Z_m: w = np.arange(3**n) -> 301 sums over ALL 3^m residues, the 6^m pool (3^m points), not 2*3^(m-1) or 3^(m-1).
+  The bottom-16 exact constant (301 E3.6, V_16) already restricted to the Cantor-inverse classes; that only changed the constant (1.294 -> 0.2425).
+
+## P0.1(b) coset-fiber identity
+  200 random (m <= 8, r < m, unit alpha): identity failures 0, max rel. error 5.1e-14; Cantor sum > coset-fiber sum: 0 times
+  The w-dependence: in |G_m|^2 the pair (u, v) enters through u - v = 3^(m-r)(u_top - v_top) once the t-sum forces equal bottom trits,
+  so the shared bottom w cancels EXACTLY as an integer; the w * t cross term lives inside G_m, not in |G_m|^2. Each w-block is identical.
+
+## P0.2 gamma_r and lambda_max (sup over all units alpha mod 3^r)
+  r | |U_r| | gamma_r vs unit group 2*6^(r-1) | vs 301 pool 6^r | argmax alpha | sup lambda_max(U_r) | lambda_max(all units) | ratio
+  1 |    1 | 0.50000 | 0.16667 | 1 | 2.0000 | 3.0000 | 0.6667
+  2 |    2 | 0.48995 | 0.16332 | 1 | 6.0000 | 9.0000 | 0.6667
+  3 |    4 | 0.44844 | 0.14948 | 1 | 17.7281 | 27.0000 | 0.6566
+  4 |    8 | 0.34151 | 0.11384 | 80 | 46.5330 | 81.0000 | 0.5745
+  5 |   16 | 0.27168 | 0.09056 | 1 | 125.4154 | 243.0000 | 0.5161
+  6 |   32 | 0.20922 | 0.06974 | 1 | 313.7504 | 729.0000 | 0.4304
+  7 |   64 | 0.16105 | 0.05368 | 1 | 782.4866 | 2187.0000 | 0.3578 (lambda sampled on 400 alphas + argmax)
+  8 |  128 | 0.12334 | 0.04111 | 1 | 1929.0069 | 6561.0000 | 0.2940 (lambda sampled on 400 alphas + argmax)
+  gamma_r < 1 for every r >= 2 (and = 1/2 at r = 1 vs the unit group): the coset projection always gains, but by a factor that depends
+  only on r. It is a CONSTANT. See E1 for why it cannot move the rate, and what does.

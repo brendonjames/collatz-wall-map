@@ -1,0 +1,27 @@
+# orbit c5x1_7: identity p^U z0 + C_t = q^K z_t, positive coprime triple after dividing by the gcd; q_traj = log C / log rad(ABC)
+t=1: gcd g = 1, height 6 bits, q_traj = 0.670179, log rad / log(ABC) = 0.7490
+t=2: gcd g = 1, height 8 bits, q_traj = 0.614780, log rad / log(ABC) = 0.6745
+t=3: gcd g = 1, height 10 bits, q_traj = 0.589762, log rad / log(ABC) = 0.6591
+t=4: gcd g = 1, height 13 bits, q_traj = 0.702037, log rad / log(ABC) = 0.5343
+t=5: gcd g = 1, height 15 bits, q_traj = 0.598781, log rad / log(ABC) = 0.6133
+t=6: gcd g = 1, height 17 bits, q_traj = 0.625733, log rad / log(ABC) = 0.5785
+t=7: gcd g = 1, height 20 bits, q_traj = 0.626735, log rad / log(ABC) = 0.5714
+t=8: gcd g = 1, height 22 bits, q_traj = 0.627721, log rad / log(ABC) = 0.5659
+t=9: gcd g = 1, height 24 bits, q_traj = 0.628588, log rad / log(ABC) = 0.5615
+t=10: gcd g = 1, height 27 bits, q_traj = 0.644860, log rad / log(ABC) = 0.5445
+t=20: gcd g = 1, height 50 bits, q_traj = 0.715599, log rad / log(ABC) = 0.4786
+t=30: gcd g = 1, height 73 bits, q_traj = 0.776958, log rad / log(ABC) = 0.4370
+t=40: gcd g = 1, height 96 bits, q_traj = 0.814041, log rad / log(ABC) = 0.4152
+t=50: gcd g = 1, height 120 bits, q_traj = 0.824846, log rad / log(ABC) = 0.4087
+t=60: gcd g = 1, height 143 bits, q_traj = 0.828263, log rad / log(ABC) = 0.4062
+t=70: gcd g = 1, height 166 bits, q_traj = 0.857297, log rad / log(ABC) = 0.3920
+t=72: (unfactored within 15s)  height 171 bits
+t=77: (unfactored within 15s)  height 182 bits
+t=80: gcd g = 1, height 189 bits, q_traj = 0.832614, log rad / log(ABC) = 0.4032
+t=81: (unfactored within 15s)  height 191 bits
+t=88: (unfactored within 15s)  height 208 bits
+t=90: gcd g = 1, height 212 bits, q_traj = 0.873032, log rad / log(ABC) = 0.3842
+t=97: (unfactored within 15s)  height 229 bits
+t=99: (unfactored within 15s)  height 233 bits
+t=100: gcd g = 1, height 236 bits, q_traj = 0.829375, log rad / log(ABC) = 0.4042
+SUMMARY c5x1_7: 94 of 100 prefixes factored; q_traj max 0.875700, last 0.829375, mean of last 20 0.833173

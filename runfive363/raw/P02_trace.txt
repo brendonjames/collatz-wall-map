@@ -1,0 +1,11 @@
+Clock 768, a = 0 mod 6 (128 residues), depth-10 lens on throughout. Goal: force 128 | a.
+  primes []: survivors 130459631616, alive a-residues 128; of them not divisible by 128: 126  
+  primes [769]: survivors 214753280, alive a-residues 128; of them not divisible by 128: 126  
+  primes [769, 193]: survivors 40140800, alive a-residues 22; of them not divisible by 128: 20  
+  primes [769, 193, 97]: survivors 38961152, alive a-residues 4; of them not divisible by 128: 2  [0, 378, 384, 762]
+  primes [769, 193, 97, 13]: survivors 37355520, alive a-residues 2; of them not divisible by 128: 0  [0, 384]
+Clock 1280, a = 0 mod 128 only (10 residues), depth-10 lens on throughout. Goal: 0 survivors.
+  primes []: survivors 78643200000, alive a-residues [0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152]
+  primes [641]: survivors 185907200, alive a-residues [0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152]
+  primes [641, 257]: survivors 102400, alive a-residues [0, 128, 256, 384, 512, 640, 768, 896, 1024, 1152]
+  primes [641, 257, 17]: survivors 0, alive a-residues []

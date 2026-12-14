@@ -1,0 +1,2 @@
+2-adic lens depth 9 (mod 2^9), E = 3840: surviving tuples 29809920; a residues alive 1; sample [(0, 0, 0, 0, 0), (0, 0, 0, 1, 0), (0, 0, 0, 2, 0)]
+[35.0s]

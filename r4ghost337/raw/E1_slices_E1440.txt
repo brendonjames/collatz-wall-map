@@ -1,0 +1,15 @@
+# E = 1440; lens primes below 20000000 with both clocks dividing E: 16 [5, 7, 11, 13, 17, 19, 31, 37, 41, 61, 73, 97]...; 2-adic lens mod 2^7; [10.4s]
+a3 =  7: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 =  8: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 =  9: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 = 10: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 = 11: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 = 12: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 = 13: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 = 14: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+a3 = 15: surviving (a, a4, c2) triples mod E for c1 = 1..20: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+closed slices: 0 / 180
+control: anchor world (a = 0 exactly) for slice a3 = 7, c1 = 1: surviving (a4, c2) pairs 2 (must be > 0)
+control: anchor world (a = 0 exactly) for slice a3 = 11, c1 = 6: surviving (a4, c2) pairs 2 (must be > 0)
+control: anchor world (a = 0 exactly) for slice a3 = 15, c1 = 20: surviving (a4, c2) pairs 2 (must be > 0)
+[10.5s]

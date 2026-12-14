@@ -1,0 +1,56 @@
+== E1.4 3x+1 pure cone (3^U_t >= 2^t)
+3x+1 pure cone B= 1: seeds       1, R_max    0, R_max/B 0.000, mean R 0.00, capped at 3000: 0
+3x+1 pure cone B= 2: seeds       1, R_max    1, R_max/B 0.500, mean R 1.00, capped at 3000: 0
+3x+1 pure cone B= 3: seeds       1, R_max    3, R_max/B 1.000, mean R 3.00, capped at 3000: 0
+3x+1 pure cone B= 4: seeds       2, R_max    2, R_max/B 0.500, mean R 1.00, capped at 3000: 0
+3x+1 pure cone B= 5: seeds       2, R_max   53, R_max/B 10.600, mean R 51.50, capped at 3000: 0
+3x+1 pure cone B= 6: seeds       4, R_max   47, R_max/B 7.833, mean R 23.75, capped at 3000: 0
+3x+1 pure cone B= 7: seeds       8, R_max   43, R_max/B 6.143, mean R 18.00, capped at 3000: 0
+3x+1 pure cone B= 8: seeds      10, R_max   31, R_max/B 3.875, mean R 12.90, capped at 3000: 0
+3x+1 pure cone B= 9: seeds      19, R_max   30, R_max/B 3.333, mean R 6.84, capped at 3000: 0
+3x+1 pure cone B=10: seeds      31, R_max   70, R_max/B 7.000, mean R 10.32, capped at 3000: 0
+3x+1 pure cone B=11: seeds      64, R_max   69, R_max/B 6.273, mean R 11.05, capped at 3000: 0
+3x+1 pure cone B=12: seeds     114, R_max   67, R_max/B 5.583, mean R 9.89, capped at 3000: 0
+3x+1 pure cone B=13: seeds     182, R_max   63, R_max/B 4.846, mean R 12.49, capped at 3000: 0
+3x+1 pure cone B=14: seeds     367, R_max   90, R_max/B 6.429, mean R 11.25, capped at 3000: 0
+3x+1 pure cone B=15: seeds     652, R_max   65, R_max/B 4.333, mean R 12.08, capped at 3000: 0
+3x+1 pure cone B=16: seeds    1056, R_max  118, R_max/B 7.375, mean R 13.97, capped at 3000: 0
+3x+1 pure cone B=17: seeds    2114, R_max  106, R_max/B 6.235, mean R 12.99, capped at 3000: 0
+3x+1 pure cone B=18: seeds    3768, R_max  105, R_max/B 5.833, mean R 13.73, capped at 3000: 0
+3x+1 pure cone B=19: seeds    7495, R_max  153, R_max/B 8.053, mean R 13.07, capped at 3000: 0
+3x+1 pure cone B=20: seeds   13680, R_max  162, R_max/B 8.100, mean R 12.93, capped at 3000: 0
+3x+1 pure cone B=21: seeds   23296, R_max  202, R_max/B 9.619, mean R 14.30, capped at 3000: 0
+3x+1 pure cone B=22: seeds   46611, R_max  201, R_max/B 9.136, mean R 13.63, capped at 3000: 0
+3x+1 pure cone B=23: seeds   84403, R_max  222, R_max/B 9.652, mean R 14.15, capped at 3000: 0
+3x+1 pure cone B=24: seeds  143201, R_max  262, R_max/B 10.917, mean R 15.56, capped at 3000: 0
+
+== E1.5 5x+1 pure cone (5^U_t >= 2^t), cap 3000 ringdown steps
+5x+1 pure cone B= 1: seeds       1, R_max    3, R_max/B 3.000, mean R 3.00, capped at 3000: 0
+5x+1 pure cone B= 2: seeds       1, R_max    0, R_max/B 0.000, mean R 0.00, capped at 3000: 0
+5x+1 pure cone B= 3: seeds       2, R_max 3000, R_max/B 1000.000, mean R 1635.00, capped at 3000: 1
+5x+1 pure cone B= 4: seeds       3, R_max 3000, R_max/B 750.000, mean R 1000.67, capped at 3000: 1
+5x+1 pure cone B= 5: seeds       6, R_max 3000, R_max/B 600.000, mean R 2500.17, capped at 3000: 5
+5x+1 pure cone B= 6: seeds      10, R_max 3000, R_max/B 500.000, mean R 2400.00, capped at 3000: 8
+5x+1 pure cone B= 7: seeds      19, R_max 3000, R_max/B 428.571, mean R 2688.26, capped at 3000: 17
+5x+1 pure cone B= 8: seeds      35, R_max 3000, R_max/B 375.000, mean R 1724.49, capped at 3000: 20
+5x+1 pure cone B= 9: seeds      70, R_max 3000, R_max/B 333.333, mean R 1849.01, capped at 3000: 43
+5x+1 pure cone B=10: seeds     130, R_max 3000, R_max/B 300.000, mean R 1948.65, capped at 3000: 84
+5x+1 pure cone B=11: seeds     266, R_max 3000, R_max/B 272.727, mean R 1972.71, capped at 3000: 174
+5x+1 pure cone B=12: seeds     503, R_max 3000, R_max/B 250.000, mean R 2125.03, capped at 3000: 355
+5x+1 pure cone B=13: seeds    1008, R_max 3000, R_max/B 230.769, mean R 2186.27, capped at 3000: 732
+5x+1 pure cone B=14: seeds    1916, R_max 3000, R_max/B 214.286, mean R 2256.32, capped at 3000: 1436
+5x+1 pure cone B=15: seeds    3830, R_max 3000, R_max/B 200.000, mean R 2250.68, capped at 3000: 2863
+5x+1 pure cone B=16: seeds    7660, R_max 3000, R_max/B 187.500, mean R 2249.68, capped at 3000: 5725
+
+== E1.6 full B_3,2 map: first passage tau(y) = first t with R^t(y) < y, every y in octave N (Build 299's metric)
+octave N=10: tau_max 6 at y = 791; tau_max/log2(y) = 0.6232
+octave N=11: tau_max 11 at y = 2039; tau_max/log2(y) = 1.0006
+octave N=12: tau_max 9 at y = 3319; tau_max/log2(y) = 0.7695
+octave N=13: tau_max 9 at y = 8183; tau_max/log2(y) = 0.6924
+octave N=14: tau_max 9 at y = 10231; tau_max/log2(y) = 0.6756
+octave N=15: tau_max 9 at y = 24087; tau_max/log2(y) = 0.6183
+octave N=16: tau_max 13 at y = 45303; tau_max/log2(y) = 0.8405
+octave N=17: tau_max 11 at y = 83419; tau_max/log2(y) = 0.6729
+octave N=18: tau_max 15 at y = 213211; tau_max/log2(y) = 0.8474
+octave N=19: tau_max 15 at y = 440315; tau_max/log2(y) = 0.8001
+octave N=20: tau_max 15 at y = 1034007; tau_max/log2(y) = 0.7508

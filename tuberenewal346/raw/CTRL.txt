@@ -1,0 +1,26 @@
+== ghost refusal
+GHOST REFUSED: cell [0,1] contains xi = 0, the fixed point of x -> (p/q)x, an eternal non-orbit.
+GHOST_REFUSED xi=0
+exit 7
+== [5,6] B32
+EXTINCT 33 peak 2 wall 0.00s
+EXTINCT 33 peak 2 wall 0.00s
+== block-size invariance on [454000,454001], t <= 30000 (per-step counts)
+B=7 57f67f56166b42f3491588984393962b  -
+B=37 fd6e9f5e0058f1692e2c2f8c361e38cd  -
+B=128 fd6e9f5e0058f1692e2c2f8c361e38cd  -
+B=223 fd6e9f5e0058f1692e2c2f8c361e38cd  -
+== C2 (3,2,a=1)
+PROG t=5000 n=4 peak=4 W=1.333333 wall=0.0s
+0 3 1 4 1.333333333 2 4 1.333333333 3 4 1.333333333 4 4 1.333333333 5 4 1.333333333 
+PROG t=5000 n=1 peak=1 W=0.333333 wall=0.0s
+0 1 1 1 0.333333333 2 1 0.333333333 3 1 0.333333333 4 1 0.333333333 5 1 0.333333333 
+PROG t=5000 n=8 peak=8 W=2.666667 wall=0.0s
+0 5 1 7 2.666666667 2 8 2.666666667 3 8 2.666666667 4 8 2.666666667 5 8 2.666666667 
+== harness
+SELFTEST PASSED
+block-size check vs 317 reference: B=128 per-step counts identical to shardedtube317 for t<=21400; B=7 has one extra piece for t=21290..21317 (28 steps); per-step W at t=21290: see above
+21289 2353 0.000000000
+21290 2353 0.000000000
+21289 2353 0.000000000
+21290 2352 0.000000000

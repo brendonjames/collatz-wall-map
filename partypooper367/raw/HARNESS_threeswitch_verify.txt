@@ -1,0 +1,101 @@
+  [ok] S1  slivering, #406 base 3: exactly 2^k exponent classes mod 2*3^k, 2 of 3 lifts per node (k = 1..5)  (0.004 s)
+         -> 2, 4, 8, 16, 32 classes; every node keeps exactly 2 of 3
+  [ok] S2  slivering, base 5: exactly 2^k exponent classes mod 4*5^k, 2 of 5 lifts per node (k = 1..4)  (0.004 s)
+         -> 2, 4, 8, 16 classes; 2 of 5 per node
+  [ok] S3  slivering, B_{3,2}: residues mod 8^k running k long steps number exactly 2^k (k = 0..5)  (0.007 s)
+         -> 1, 2, 4, 8, 16, 32
+  [ok] S4  slivering, backward odd preimages: 2^k of 3^k exponent words keep every preimage off 3Z (k = 1..6, from 1, 5, 7)  (0.000 s)
+         -> 2 of 3 at every node, from three different roots
+  [ok] S5  slivering, B5: residues mod 4^k running k relay steps number exactly 2^k (k = 0..7)  (0.005 s)
+         -> 2 of 4 per node
+  [ok] D1  base-(8/9) digits: relay length = (leading {0,1} digits of Z = -(y0+5)/4) + 1, all y0 = 3 mod 4 below 2^16 + 2000 random 200-bit seeds  (0.021 s)
+         -> 18384 seeds, 0 mismatches
+  [ok] D2  ghosts: Z(-5) = 0 has all digits 0 (word L^inf), Z(-9) = 1 has all digits 1 (word l^inf)  (0.001 s)
+         -> 0^inf and 1^inf; their residues run pure single-letter words
+  [ok] D3  base-(2/3) digits of the critical 3/2 relay: Z = -(u-1)/2, d = Z mod 2 is always a legal digit, and d = 0 <=> u = 1 mod 4  (0.027 s)
+         -> full alphabet {0,1} of {0,1}: nothing is ever sliced away
+  [ok] D4  base-(4/5) digits of B5: Z = -(y+1)/2, relay length = (leading {0,1} digits) + 1 on odd y < 2^15  (0.017 s)
+         -> 16384 odd seeds, 0 mismatches
+  [ok] I1  #406: 2^n has base-3 digits in {0,1} only for n = 0, 2, 8 (n <= 3000)  (0.722 s)
+         -> [0, 2, 8]
+  [ok] I2  B_{3,2} weight tree: s_min(m) for m <= 23 from the exact tree T_<=18 equals Build 293/319  (0.005 s)
+         -> s_min(1..23) = 2 4 4 6 6 8 8 9 10 10 11 11 12 13 14 14 15 16 16 17 17 18 18
+  [ok] I3  B_{3,2} full convergence on a window: every y0 in [10, 2^17) drops below itself under the return map  (0.031 s)
+         -> max returns to drop = 13
+  [ok] I4  multi-bit #406: exactly 9 pairs 2^i + 2^j with base-3 digits {0,1} for j <= 400, largest 2^8 + 2^11  (1.162 s)
+         -> [(0, 1), (0, 3), (1, 3), (2, 3), (2, 5), (3, 5), (8, 9), (5, 10), (8, 11)]
+  [ok] I5  weight-2 identity 2^i + 2^j = 3^a + 3^b: census j <= 500 gives {10, 12, 36}; every arithmetic fact of the hand proof (Build 320)  (0.101 s)
+         -> a >= 3: 27 -> 19 -> 7;  a = 2: 7, 73 and 19, 757 -- all facts hold
+  [ok] I6  base 5: 2^n with base-5 digits {0,1} only n = 0 (n <= 3000); twin 2^i + 2^j = 5^a + 5^b only {6, 130} (j <= 400)  (0.704 s)
+         -> a >= 2 relay 41 -> 13 -> 61 facts hold
+  [ok] I7  3/2 half tube: the one-piece-per-cell engine equals a plain rational interval engine on cells 1..120 (half-open and closed); T_max on [1, 10^4) = 39 at k = 8101  (0.046 s)
+         -> engines agree; record 39 at 8101
+  [ok] C1  control C1 (commensurable base 4): 4^m = 2^(2m) has base-4 digits {0,1} for every m <= 400 -- an infinite family  (0.010 s)
+         -> no slivering possible: 2 is not a unit mod 4
+  [ok] C2  control C2 (critical 3/2 relay): every odd |u| <= 10^4 maps to an odd number; xi(u0)/4 stays in [0,1/3] u [2/3,1] mod 1 for 45 steps, u0 = 3..61  (0.023 s)
+         -> lambda*rho = 1, centred gap, and still one eternal survivor per odd integer
+  [ok] C3  control C3 (ghost completions): -5 + 8^K t runs >= K long steps for every t >= 1 (K <= 40, t <= 60) -- the polynomial runaway the ordered-ring barrier is built on; a pure L-run is exactly floor(v2(y+5)/3) <= bits/3 long  (0.018 s)
+         -> every finite depth is reachable by integers; infinite depth only by the ghosts
+  [ok] T1  impossibility 1 (ordered-ring / algebraic identity): the runaway -5 + 8^K t is affine in t for K steps; the evaluation f(q) = f(3) mod (q - 3) is a tautology for random {0,1} polynomials  (0.006 s)
+         -> both hold identically: nothing in them sees integers
+  [ok] T2  impossibility 2 (sublinear potentials): an arbitrary F of (S2, v2(y+5), v2(y+9)) at window log2(y)/160 is killed by the two-link state-collision cycle (Build 292)  (0.000 s)
+         -> KILLED_BY_GHOST_DRAIN_-5 (bucket A)
+  [ok] T3  impossibility 3 (single place / congruence sieves): a 16-prime sieve coprime to 6 is fooled by a repeated-exponent anchor at weights 4, 6, 8; the (193, 257) exact-valuation ping-pong kills the one-pair ghost  (0.053 s)
+         -> w=4: anchor n=2; w=6: anchor n=3; w=8: anchor n=3; ping-pong 193 -> 257 forces 256 | c against v2(c) = 7
+  [ok] T4  impossibility 4 (heights): super-increasing {2,3} cascades exist at every precision (Build 287), so {2,3} heights are superlinear in the number of terms  (0.005 s)
+         -> K=4: 58 terms, tail 51 bits; K=6: 73 terms, tail 237 bits
+  [ok] T5  impossibility 5 (density / spectral): the base-3 {0,1} set is equidistributed mod 8 (D = 14) and the L <-> l mirror y -> -14 - y conjugates the two letters exactly  (0.020 s)
+         -> class counts mod 8 = [2080, 2044, 2016, 2044, 2080, 2052, 2016, 2052]; mirror exact
+  [ok] T6  impossibility 6 (dense meters): 2^(3m+2) - 9 has 3 bit-runs and a single 0-bit for every m, yet relays >= m long steps  (0.002 s)
+         -> runs = 3, co-weight = 1, relay length >= m for m <= 79
+  [ok] T7  impossibility 7 (measure / width on critical tubes): the critical 3/2 tube keeps exactly 8 pieces on [4,8] for 120 steps while total width -> 0 like (2/3)^t  (0.017 s)
+         -> 8 pieces from t = 2 to 120; width 1.97e-21
+  [ok] P1  pillar 1 (ghost-proof weight): w_hand(h) for h <= 10 from the exact tree T_<=18 equals Build 319; the ghost residues weigh 3m - 1  (0.005 s)
+         -> w_hand(1..10) = 4 4 7 8 9 10 10 11 13 14
+  [ok] P2  pillar 2 (exact valuation ceilings): v2(3^n - 1) = 2 + v2(n) (n even), v3(2^n - 1) = 1 + v3(n) (n even), v2(9^n - 1) = 3 + v2(n), v5(2^n - 1) = 1 + v5(n) (4 | n)  (0.001 s)
+         -> the four lifting rules every relay proof in 302/313/320 runs on
+  [ok] P3  pillar 3 (keep the ghost phase): shifting the word sum by the ghost turns the positive problem into one where the ghost word contributes weight 0 -- residues r_W = (8^m - 5 + sum sigma_j A_mj) mod 8^m reproduce relay residues exactly (m <= 7)  (0.001 s)
+         -> subset-sum formula exact for all 2^m words, m <= 7; v2(A_mj) = 2 + 3j
+  [ok] P4  pillar 4 (linear horizon): the return-type walk (1/2: -1, 1/4: log2(3/4), 1/4: log2(9/8)) has threshold c* = 1/(-log2 rho) = 1.0314078199  (0.000 s)
+         -> c* = 1.0314078199, theta* = 3.900765
+  [ok] K1  skew ring M_{3/2} (347): chart Z/2^n -> {0,1}^n is a bijection (n = 12), transported (+, x) obey the ring axioms, [2] x sigma(a) = [3] x a + [a_0], and no positive integer is periodic  (0.066 s)
+         -> 4096/4096 distinct words; 200 random ring-axiom triples; shift law on 1366 residues; S(x) > x on Z>=1 so no positive periodic point
+  [ok] K2  periodic skew ghosts (347/349): (100)^inf decodes to -9/19 = -N/(3^L - 2^L); every word with L <= 8 has its periodic point in [-1, 0]  (0.015 s)
+         -> -9/19 has word (100)^inf (57 digits checked); 510 words, all in [-1, 0], extremes -1 = 1^inf and 0 = 0^inf hit exactly
+  [ok] K3  half tube (334/348): K(k0) = k0 + (1/3) sum eps_t (2/3)^t gives floor(K (3/2)^t) = k_t for k0 = 1..200, t <= 25; minimal forbidden words of length <= 6 are exactly 11, 10101, 101001  (0.048 s)
+         -> 200 cells, interval-exact; minimal forbidden words to length 7: 11, 10101, 101001, 1010001
+  [ok] K4  transducer degree (348/349): eps_t = b_t xor P_t(b_0..b_{t-1}); deg P_t = t on the 3x+1 chart (P_1 = 0) and t - 1 on the ceiling 3/2 ring (t = 2..10); control C1 (4/2 ring) has eps_t = 0, degree 0  (0.010 s)
+         -> 3x+1 degrees [-1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; ceiling 3/2 degrees [-1, 1, 2, 3, 4, 5, 6, 7, 8, 9] (t - 1: the complement x -> -1 - x pairs inputs); C1 degree 0
+  [ok] K5  double-convergent series (350/351): (1/3) sum eps_s (2/3)^s -> K(k0) - k0 in R and -> -k0 in Z_2 (mod 2^48); periodic ghosts have real value = 2-adic value (adelic defect 0)  (0.021 s)
+         -> 200 seeds: 2-adic sum = -k0 mod 2^48 exactly; all 126 periodic words L <= 6: real sum = 2-adic sum, so every periodic ghost shadows xi = 0
+  [ok] K6  criticality (351/352): |(q/p)^N|_inf * |(q/p)^N|_q * |(q/p)^N|_p = 1 for (3,2), (9,8), (5,4); both norms < 1 so sum (q/p)^s converges in R and in Z_q; C1 (4,2) has |1/2|_2 = 2 and diverges 2-adically  (0.001 s)
+         -> product formula exact for N <= 40 on all four pairs; (3,2), (9,8), (5,4) contract at both ends, (4,2) blows up 2-adically
+  [ok] K7  rational base 3/2, digits {0,1,2} (351/353): leading digit 2 for N = 1..2000; N with every lower digit in {0,1} is exactly the ceil(3x/2) orbit of 1; powers of 2 on it are {1, 2, 8} for the first 3000 steps  (0.081 s)
+         -> 18 values with {0,1} lower digits = orbit 1, 2, 3, 5, 8, 12, 18, 27, ...; power-of-2 hits [1, 2, 8] (COMPUTER-ASSISTED past 8)
+  [ok] K8  3-adic mirror ring M_{2/3} (353): integers whose digits under x -> (2x - tau)/3 all lie in {0,1} are exactly {0, -1} (|x| <= 3000); 2, 6, 18, 54 odometer: trit d_k of 2^n has F_3 degree 2, 3, 5, 7 for k = 1..4  (0.003 s)
+         -> {0,1}-digit integers: [-1, 0]; odometer degrees [2, 3, 5, 7] = 1 + 2(k - 1) + linear top digit
+  [ok] K9  unique ghost-midpoint mirror (354): M(y) = -y - (e0 + e1)/(p - q) is the only affine letter-swapping conjugacy (checked mod q^5); -14 - y on B_{3,2}, -1 - k on the ceiling 3/2 ring, -4 - y on B5; M(Z>0) has infinite binary weight  (0.029 s)
+         -> mirror constants [14, 1, 4]; only a = -1 survives; letters swap on every residue mod q^5; -14 - y has a 1^inf tail
+  [ok] K10  difference-ring trap (354): sigma(x) = ((1 + 2e0)x + e0)/2 and 2^L sigma^L(x) = 3^U x + C_L hold on the 3x+1 cycles -1, -5, -17 (11110111000), 76/5 (00111), 251/13 (11101100) and on the 5x+1 cycles 13, 17 -- the ring cannot see the sign  (0.000 s)
+         -> cycle words -1:1, -5:110, -17:11110111000, 76/5:00111, 251/13:11101100, 13:1110000, 17:1100100
+  [ok] K11  infinite-range variation (355): -1/3 has ceiling-ring word 1 0^inf and binary digits 1010...; flipping eps_0 alone changes the binary weight increment at every even depth m  (0.000 s)
+         -> words 1 0^inf vs 0^inf differ only at digit 0, binary strings differ at all 30 even depths < 60: var_m does not go to 0
+  [ok] K12  odd-core weight meter (349/355): 2^B has weight 1 and rides 0^B for B steps (depth >= B), while s_min^odd(m) = 1, 2, 3 first at m = 1, 4, 10 on admissible half-tube words  (0.042 s)
+         -> 2^B rides 0^B for B <= 60; s_min^odd first reaches 1, 2, 3 at m = 1, 4, 10 (4 at m = 22, Build 355)
+  [ok] K13  3x+1 cone (329): every node of T has one child per parity (1 + x exact, t <= 12); 5x+1 cycles 13, 17 have 5^3/2^7 < 1 (pure cone drops them at step 7) yet never go below 13 (floor cone E_<=13 keeps them)  (0.005 s)
+         -> two lifts always differ in eps_t; 13 and 17 are 7-step cycles with 3 odd steps (125 < 128), minimum 13 and 17
+  [ok] K14  window sums (323/336): base 6, radius 1, W = 1 -- the constraints Psi(2x) = Psi(x) have full rank 5, so Psi = 0 (near-collision 2^8 - 3^5 = 13); base 4, W = 2: x4 appends a zero digit, rank 0, every window sum survives  (0.009 s)
+         -> base 6 rank 5/5 (Psi = 0), base 4 rank 0/3 (all digit-weight sums invariant): the lethal control survives exactly where the proof says
+  [ok] K15  real-shadow bridge (335): z = y + 7 gives z -> (9z + 2 sigma)/8; z0 + sum (8/9)^(s+1) sigma_s / 4 = (8/9)^n z_n exactly; L steps land in [0, 4/9], l steps in [5/9, 1], edges attained; only 2 of 8 residues relay per step vs C2, where every odd u >= 3 relays forever  (0.071 s)
+         -> shadow identity exact on every relay below 2^14; extreme shadows hit 4/9 and 5/9 exactly; 2^m of 8^m residues relay m steps; C2: 99 odd seeds relay 200 steps
+  [ok] X1  midpoint centring: z = y+7 gives z -> (9z -+ 2)/8 on B32 (z = 2, 6 mod 8); z = y+2 gives z -> (5z -+ 1)/4 on B5 (z = 1, 3 mod 4)  (0.003 s)
+         -> both relays become symmetric +-kicks around the ghosts' midpoint (-7, -2)
+  [ok] X2  shadow theorem: |tau| <= 2 (B32), 1 (B5); a low letter forces frac(x) <= exactly 4/9 (2/5); every relay prefix shadow sits on its own side  (0.090 s)
+         -> gap edges are exactly the extreme shadows; 3000 random relay prefixes land on their own side every step
+  [ok] X3  the holdout cell [122224, 122225] of Build 317 contains no integer relay: its only anchors 122215, 122219 stop after 1 step; xi*** has defect D_0 != 0  (0.017 s)
+         -> anchors [(122215, 1), (122219, 1)]; D_0(xi***) = -0.668699: xi*** is a phantom, not an integer shadow
+  [ok] X4  the 8/9 vs 2/8 gap: given the itinerary, the real window for Z_t mod 8 has width 32/9 (3 or 4 integers), the relay keeps exactly 1; residues mod 8^m relaying m steps = 2^m  (0.007 s)
+         -> real window holds [3, 4] integers, the relay needs exactly the residue 2 (or 6); integer share of the real tube shrinks by 4 per step
+  [ok] X5  C2 lockstep: on the 3/2 relay every odd z continues (2 of 2 odd residues mod 4), and its shadow is the same exact-edge tube point; defect never opens  (0.002 s)
+         -> Archimedean side keeps 2/3, 2-adic side keeps 2/2: every integer anchor lives forever (contrast B32: 2/8)
+VERIFY PASSED: 50 of 50 checks in 3.54 s

@@ -1,0 +1,27 @@
+plant 0: (a,a3,c1,a4,c2)=(88,18,275,80,153) K has 140 digits: FOUND
+plant 1: (a,a3,c1,a4,c2)=(35,42,271,340,211) K has 263 digits: FOUND
+plant 2: (a,a3,c1,a4,c2)=(37,392,216,72,370) K has 291 digits: FOUND
+plant 3: (a,a3,c1,a4,c2)=(128,186,107,24,64) K has 140 digits: FOUND
+plant 4: (a,a3,c1,a4,c2)=(112,262,236,75,342) K has 238 digits: FOUND
+plant 5: (a,a3,c1,a4,c2)=(343,70,261,273,169) K has 211 digits: FOUND
+plant 6: (a,a3,c1,a4,c2)=(221,78,352,178,307) K has 232 digits: FOUND
+plant 7: (a,a3,c1,a4,c2)=(14,172,299,98,131) K has 225 digits: FOUND
+plant 8: (a,a3,c1,a4,c2)=(236,380,336,88,193) K has 342 digits: FOUND
+plant 9: (a,a3,c1,a4,c2)=(95,360,393,51,153) K has 360 digits: FOUND
+plant 10: (a,a3,c1,a4,c2)=(285,49,164,320,335) K has 313 digits: FOUND
+plant 11: (a,a3,c1,a4,c2)=(2,283,280,146,196) K has 269 digits: FOUND
+plant 12: (a,a3,c1,a4,c2)=(62,169,16,68,176) K has 117 digits: FOUND
+plant 13: (a,a3,c1,a4,c2)=(103,81,135,344,219) K has 269 digits: FOUND
+plant 14: (a,a3,c1,a4,c2)=(181,335,190,97,82) K has 251 digits: FOUND
+plant 15: (a,a3,c1,a4,c2)=(31,344,194,215,371) K has 280 digits: FOUND
+plant 16: (a,a3,c1,a4,c2)=(194,233,168,358,322) K has 325 digits: FOUND
+plant 17: (a,a3,c1,a4,c2)=(317,67,314,232,317) K has 262 digits: FOUND
+plant 18: (a,a3,c1,a4,c2)=(17,233,316,10,126) K has 262 digits: FOUND
+plant 19: (a,a3,c1,a4,c2)=(109,166,357,251,353) K has 289 digits: FOUND
+planted: 20/20 found
+planted 2423*2^11: runs [(0, 1), (7, 8), (11, 12), (14, 15)], K = 4376, a+9 = 12: E=3840 lenses=16 primes+2adic a-residues=1: survivors 4; alive a 1; (a,a3,c1) classes 4; c1 residues 3 v2-profile 0:1 1:1 2:1; reported tuples re-checked exactly: 0 bad of 4; probe (3,11,1,14,1) FOUND; build 4.81s total 11.16s
+  alive a: 3
+  first: (3,11,1,14,1) (3,11,4,14,3838) (3,14,1,11,1) (3,14,3838,11,4)
+planted 2423*2^13: runs [(0, 2), (7, 9), (11, 13), (14, 16)], K = 17504, a+9 = 14: E=3840 lenses=16 primes+2adic a-residues=1: survivors 4; alive a 1; (a,a3,c1) classes 4; c1 residues 3 v2-profile 0:2 1:1; reported tuples re-checked exactly: 0 bad of 4; probe (5,11,2,14,2) FOUND; build 4.93s total 11.31s
+  alive a: 5
+  first: (5,11,2,14,2) (5,11,5,14,3839) (5,14,2,11,2) (5,14,3839,11,5)

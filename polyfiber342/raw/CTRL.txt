@@ -1,0 +1,39 @@
+C1 full digits {0,1,2} in B1
+  k = 2: max_alpha E_full / 12^k = 1.62e-31  (engine reads 0);  max frozen full-digit factor |F| = 8.12e-15
+  k = 3: max_alpha E_full / 12^k = 4.34e-31  (engine reads 0);  max frozen full-digit factor |F| = 2.20e-14
+  k = 4: max_alpha E_full / 12^k = 5.80e-30  (engine reads 0);  max frozen full-digit factor |F| = 1.71e-13
+  k = 5: max_alpha E_full / 12^k = 1.02e-28  (engine reads 0);  max frozen full-digit factor |F| = 1.00e-12
+C2 3 | alpha
+  k = 2: max unit E/12^k = 0.2292;  max over 3 | alpha (alpha != 0) E/12^k = 0.6667;  at alpha = 3 the m = k column = 0.6667 vs unit value 0.3333
+  k = 3: max unit E/12^k = 0.2767;  max over 3 | alpha (alpha != 0) E/12^k = 2.6667;  at alpha = 3 the m = k column = 1.3333 vs unit value 0.6667
+  k = 4: max unit E/12^k = 0.2777;  max over 3 | alpha (alpha != 0) E/12^k = 10.6667;  at alpha = 3 the m = k column = 2.6667 vs unit value 1.3333
+  k = 5: max unit E/12^k = 0.3187;  max over 3 | alpha (alpha != 0) E/12^k = 42.6667;  at alpha = 3 the m = k column = 5.3333 vs unit value 2.6667
+  k = 6: max unit E/12^k = 0.3179;  max over 3 | alpha (alpha != 0) E/12^k = 170.6667;  at alpha = 3 the m = k column = 10.6667 vs unit value 5.3333
+  k = 7: max unit E/12^k = 0.3854;  max over 3 | alpha (alpha != 0) E/12^k = 682.6667;  at alpha = 3 the m = k column = skipped
+C3 base 5, digits {0,1}
+  k = 2, alpha = 1: E/20^k = 0.2678;  identity err max = 5.7e-14;  B2/20^k by m = 0.577 0.600  (trivial 6*40^(k-1)/20^k = 0.600)
+  k = 2, alpha = 2: E/20^k = 0.2751;  identity err max = 7.1e-14;  B2/20^k by m = 0.445 0.600  (trivial 6*40^(k-1)/20^k = 0.600)
+  k = 2, alpha = 7: E/20^k = 0.3082;  identity err max = 1.3e-13;  B2/20^k by m = 0.578 0.600  (trivial 6*40^(k-1)/20^k = 0.600)
+  k = 2: max |S| over same-B0 off-diagonal pairs (m = 1) = 1.3e-15
+  k = 3, alpha = 1: E/20^k = 0.3004;  identity err max = 7.3e-12;  B2/20^k by m = 0.988 1.016 1.200  (trivial 6*40^(k-1)/20^k = 1.200)
+  k = 3, alpha = 2: E/20^k = 0.2265;  identity err max = 1.8e-12;  B2/20^k by m = 0.872 1.005 1.200  (trivial 6*40^(k-1)/20^k = 1.200)
+  k = 3, alpha = 7: E/20^k = 0.2694;  identity err max = 2.7e-12;  B2/20^k by m = 0.896 1.019 1.200  (trivial 6*40^(k-1)/20^k = 1.200)
+  k = 3: max |S| over same-B0 off-diagonal pairs (m = 1) = 4.5e-15
+  k = 4, alpha = 1: E/20^k = 0.2536;  identity err max = 5.8e-11;  B2/20^k by m = 1.684 1.783 1.900 2.400  (trivial 6*40^(k-1)/20^k = 2.400)
+  k = 4, alpha = 2: E/20^k = 0.3180;  identity err max = 8.0e-11;  B2/20^k by m = 1.613 1.755 1.887 2.400  (trivial 6*40^(k-1)/20^k = 2.400)
+  k = 4, alpha = 7: E/20^k = 0.3046;  identity err max = 1.1e-10;  B2/20^k by m = 1.632 1.793 1.924 2.400  (trivial 6*40^(k-1)/20^k = 2.400)
+  k = 4: max |S| over same-B0 off-diagonal pairs (m = 1) = 1.9e-14
+C4 base 4
+  engine refuses: ValueError("base is not invertible for the given modulus")  -> PASS (2 is not a unit mod 4^n, the pinned 2^-1 does not exist)
+C5 interval enclosure (mpmath.iv), k = 4, worst alpha, m = 2
+  exact: float 5757.7521625481  interval [5757.7521625481, 5757.7521625481]  -> PASS
+  B2:    float 33276.6409896343  interval [33276.6409896344, 33276.6409896344]  -> PASS;  width 1.6e-23
+C6 unit-sum identity sum_{u unit mod 3^k} |G_k(u)|^2 = 2*6^(k-1)  (exact: |G|^2 summed = #{(x,x') in D_k^2 : u-sum of e(u(x-x')/3^k)} counted by unit character sums over 3-power denominators)
+  k = 1: exact sum = 2, 2*6^(k-1) = 2  PASS
+  k = 2: exact sum = 12, 2*6^(k-1) = 12  PASS
+  k = 3: exact sum = 72, 2*6^(k-1) = 72  PASS
+  k = 4: exact sum = 432, 2*6^(k-1) = 432  PASS
+  k = 5: exact sum = 2592, 2*6^(k-1) = 2592  PASS
+  k = 6: exact sum = 15552, 2*6^(k-1) = 15552  PASS
+  k = 7: exact sum = 93312, 2*6^(k-1) = 93312  PASS
+  k = 8: exact sum = None, 2*6^(k-1) = 559872  skip

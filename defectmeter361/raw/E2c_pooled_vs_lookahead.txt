@@ -1,0 +1,4 @@
+B32: pooled survivors of 120 fresh cells, n = 4590; TV(pooled, look-ahead K = 6 model) = 0.0355
+   pooled density at the two central bins 0.2657, peak bin density 0.2843
+B5: pooled survivors of 200 fresh cells, n = 11900; TV(pooled, look-ahead K = 6 model) = 0.0160
+   pooled density at the two central bins 0.4231, peak bin density 0.8218

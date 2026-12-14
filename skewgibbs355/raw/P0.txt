@@ -1,0 +1,22 @@
+== P0.1 ceiling ring: the bit b_m of T^-1(word) as a function of the skew word
+T^-1(1 0^63) mod 2^64 = 6148914691236517205 ; equals -1/3 mod 2^64: True
+its bits b_0..b_63: 1010101010101010101010101010101010101010101010101010101010101010
+T^-1(0^64) = 0: all bits 0. Bits that differ between the two at depth m: every even m (b_m = 1 at m = 0, 2, 4, ...)
+
+-- flipping the OLDEST skew digit eps_0 with the next m digits random: fraction of words where b_m changes
+m =   4: 0.7450
+m =   8: 0.6605
+m =  16: 0.6670
+m =  32: 0.6595
+m =  64: 0.6635
+m = 128: 0.6610
+no decay: the increment b_m keeps full dependence on a digit m steps in the past (var_m = |log rho| for every m).
+
+== P0.2 B_3,2 relay: flipping the oldest letter w_0 and keeping w_1..w_(m-1): does the coin c_m change?
+m =  4: coin c_m differs in 0.404 of words
+m =  8: coin c_m differs in 0.430 of words
+m = 12: coin c_m differs in 0.468 of words
+m = 16: coin c_m differs in 0.465 of words
+m = 24: coin c_m differs in 0.453 of words
+m = 32: coin c_m differs in 0.482 of words
+no decay: the oldest letter keeps moving the current coin in about 45-48% of words at every depth, so the potential has infinite range on the skew shift.

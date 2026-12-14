@@ -1,0 +1,1 @@
+n=10 a=2 T_a<=11.3465177252 attained f_n(mu=2,theta=-1/2)=121149.236415 -> threshold on level-8 class bound 10677.2174; classes surviving 1; mu survivors mod 3^10: 9 [2, 6559, 6563, 13120, 13124, 19681, 19685, 26242, 26246]

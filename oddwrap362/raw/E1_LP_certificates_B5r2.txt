@@ -1,0 +1,2 @@
+B=5 r=2 W=2 X=640: rank 20/20; max t = 121/1146556 (STRICTLY POSITIVE certificate); exact sum lambda_x a_x = 0 in all window coordinates: True; integer weights lambda_x (x = 1..640): min 121, max 184868, sum 1146556
+B=5 r=2 W=3 X=640: rank 20/20; max t = 15/1083032 (STRICTLY POSITIVE certificate); exact sum lambda_x a_x = 0 in all window coordinates: True; integer weights lambda_x (x = 1..640): min 15, max 343609, sum 1083032

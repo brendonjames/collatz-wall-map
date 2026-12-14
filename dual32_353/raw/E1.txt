@@ -1,0 +1,45 @@
+== E1.1 the shared-denominator bridge: one rational, two places, word reversed
+   r_W = -C_W/(3^L - 2^L), C_W = sum_j 3^(L-1-j) 2^j eps_j.  Claim: ceiling-ring word of r_W in Z_2 = W^inf,
+   and M_2/3 word of the SAME r_W in Z_3 = (reverse W)^inf.
+all 32766 binary words with L <= 14: 2-adic word != W^inf: 0; 3-adic word != (rev W)^inf: 0
+gcd(3^L - 2^L, 6) = 1 for every L (odd, and = -2^L mod 3): checked L <= 2000: True
+why: (2x - e)/3 is the inverse of x -> (3x + e)/2, so the 3-adic ring runs the ceiling map BACKWARD.
+backward check: for 20,000 integers x, y = ceil(3x/2) has M_2/3 digit = x mod 2 and steps back to x: failures 0
+so: integers with an all-{0,1} M_2/3 word = integers with an infinite integer past under ceil(3x/2) = {0, -1}.
+
+== E1.2 the exponent odometer: n = r0 + 2 sum a_j 3^j, d_k = trit k of 2^n
+k=1: d_k depends only on n mod 6: True; n mod 6 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=2: d_k depends only on n mod 18: True; n mod 18 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=3: d_k depends only on n mod 54: True; n mod 54 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=4: d_k depends only on n mod 162: True; n mod 162 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=5: d_k depends only on n mod 486: True; n mod 486 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=6: d_k depends only on n mod 1458: True; n mod 1458 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=7: d_k depends only on n mod 4374: True; n mod 4374 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+k=8: d_k depends only on n mod 13122: True; n mod 13122 -> (d_0..d_k) one-to-one onto units: True; every parent's 3 children get 3 different d_k: True
+
+-- polynomial degree of d_k over F_3 in the odometer digits (r0 in {0,1}; a_0..a_(k-1) in {0,1,2}); max possible 1 + 2k
+k=1: deg d_k = 2 (max 3); at r0 = 0 (even n, the only C_3-relevant half): deg 1 (max 2)
+k=2: deg d_k = 3 (max 5); at r0 = 0 (even n, the only C_3-relevant half): deg 2 (max 4)
+k=3: deg d_k = 5 (max 7); at r0 = 0 (even n, the only C_3-relevant half): deg 4 (max 6)
+k=4: deg d_k = 7 (max 9); at r0 = 0 (even n, the only C_3-relevant half): deg 6 (max 8)
+k=5: deg d_k = 9 (max 11); at r0 = 0 (even n, the only C_3-relevant half): deg 8 (max 10)
+k=6: deg d_k = 11 (max 13); at r0 = 0 (even n, the only C_3-relevant half): deg 10 (max 12)
+k=7: deg d_k = 13 (max 15); at r0 = 0 (even n, the only C_3-relevant half): deg 12 (max 14)
+k=8: deg d_k = 15 (max 17); at r0 = 0 (even n, the only C_3-relevant half): deg 14 (max 16)
+
+== E1.3 the powers-of-two census in odometer language: depth(n) = number of leading {0,1} trits of 2^n
+record depths (n, depth or ALL = every trit in {0,1}): (0, 'ALL'), (1, 0), (2, 'ALL'), (4, 1), (6, 3), (8, 'ALL'), (18, 4), (20, 7), (24, 10), (72, 11), (186, 13), (332, 15), (1134, 21), (25458, 27)
+tree volume: residues n mod 2*3^K with d_0..d_K in {0,1}: 2^K of 2*3^K (d_0 = 1 forces n even, then 2 of 3 per level)
+K= 1: 2 (= 2^K: True)
+K= 2: 4 (= 2^K: True)
+K= 3: 8 (= 2^K: True)
+K= 4: 16 (= 2^K: True)
+K= 5: 32 (= 2^K: True)
+K= 6: 64 (= 2^K: True)
+K= 7: 128 (= 2^K: True)
+K= 8: 256 (= 2^K: True)
+K= 9: 512 (= 2^K: True)
+K=10: 1024 (= 2^K: True)
+K=11: 2048 (= 2^K: True)
+K=12: 4096 (= 2^K: True)
+expected record depth among n <= X: X (1/2)(2/3)^K = 1 -> K = log_(3/2)(X/2); X = 60000 -> 25.4

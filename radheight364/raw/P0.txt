@@ -1,0 +1,47 @@
+P0.1a  2^(n+1) + 1 = 3^D (R = 1 / co-weight 0): solutions with 3^D < 2^4000:
+  [(1, 1), (3, 2)]  (2 + 1 = 3, 8 + 1 = 9)
+  rad(A B C) = 6 for every candidate, so the quality of a fake solution would be q = D log 3 / log 6 -> infinity.
+  D = 2: q would be 1.226
+  D = 10: q would be 6.131
+  D = 100: q would be 61.315
+  D = 1000: q would be 613.147
+P0.1b  fixed gap 2^j - 3^b = 5: rad(5 * 3^b * 2^j) = 30; solutions with j < 3000:
+  [(3, 1), (5, 3)]   (8 - 3, 32 - 27)
+  any gap d: rad <= 6 rad(d), so the oracle bounds j by a constant depending on d (CONDITIONAL).
+P0.1c  2^i + 2^j = 3^a + 3^b, i < j, a < b: 2^i(1 + 2^m) = 3^a(1 + 3^c). Coprime parts give 2^i = 2-part of 1 + 3^c (so i <= 2)
+       and 3^a = 3-part of 1 + 2^m (so a = 1 + v3(m) for odd m, else 0). The natural triple is 1 + 2^m = 3^a (1 + 3^c) / 2^i.
+  quality of 1 + 2^m = C on m = 1..120 (C = 1 + 2^m, rad = 2 rad(1 + 2^m)):
+    m = 3: q = 1.2263
+    m = 9: q = 1.3176
+    m = 10: q = 1.1523
+    m = 15: q = 1.0406
+    m = 21: q = 1.0287
+    m = 27: q = 1.1615
+    m = 30: q = 1.0461
+    m = 33: q = 1.0180
+    m = 39: q = 1.0152
+    m = 45: q = 1.0507
+    m = 50: q = 1.0786
+    m = 51: q = 1.0116
+    m = 55: q = 1.0468
+    m = 57: q = 1.0104
+    m = 63: q = 1.0357
+    m = 68: q = 1.0476
+    m = 69: q = 1.0086
+    m = 70: q = 1.0192
+    m = 75: q = 1.0079
+    m = 78: q = 1.0359
+    m = 81: q = 1.0706
+    m = 87: q = 1.0068
+    m = 90: q = 1.0149
+    m = 93: q = 1.0063
+    m = 99: q = 1.0224
+    m = 105: q = 1.0056
+    m = 110: q = 1.0122
+    m = 111: q = 1.0053
+    m = 117: q = 1.0189
+  max q = 1.3176 at m = 9; unfactored within 10 s: []
+P0.1d  four-term {2,3} sums with two growing gaps: grouping A = 2^i + 2^j, B = 3^a1, C = 3^a2 + 3^a3 + 3^a4 (rearranged positive).
+  The point: rad(A) ~ 2^i rad(1 + 2^m) and rad(C) ~ rad(1 + 3^x + 3^y) are both of full size, so rad(ABC) >= C^(~2) and q ~ 1/2.
+  measured on synthetic identities X = 3^a1 (1 + 3^x + 3^y) + 2^i (1 + 2^m) (a genuine 5-term {2,3} sum, any sizes):
+  40 of 40 factored: q min 0.342, mean 0.393, max 0.450  -> far below 1 (MEASURED)

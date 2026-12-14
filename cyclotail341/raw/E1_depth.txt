@@ -1,0 +1,9 @@
+W(L, k): least ternary digit sum of 2^n mod (3^L - 1) over n = 0 mod 2*3^k   [count of n-classes]
+  L = 18: k=0: W=4 [378] (n = 4 mod ord);  k=1: W=4 [126] (n = 6 mod ord);  k=2: W=12 [42] (n = 18 mod ord);  k=3: W=16 [14] (n = 594 mod ord)
+  L = 36: k=0: W=4 [132678] (n = 4 mod ord);  k=1: W=4 [44226] (n = 6 mod ord);  k=2: W=12 [14742] (n = 18 mod ord);  k=3: W=18 [4914] (n = 95688 mod ord);  k=4: W=18 [1638] (n = 169938 mod ord);  k=5: W=24 [546] (n = 157464 mod ord);  k=6: W=24 [182] (n = 157464 mod ord)
+  L = 54: k=0: W=4 [26501580] (n = 4 mod ord);  k=1: W=4 [8833860] (n = 6 mod ord);  k=2: W=12 [2944620] (n = 18 mod ord);  k=3: W=28 [981540] (n = 54 mod ord);  k=4: W=28 [327180] (n = 27717390 mod ord);  k=5: W=30 [109060] (n = 11362194 mod ord)
+  L = 72: k=6: W=36 [48427470] (n = 29528007948 mod ord);  k=7: W=36 [16142490] (n = 29528007948 mod ord);  k=8: W=38 [5380830] (n = 15545344716 mod ord);  k=9: W=38 [1793610] (n = 34701207732 mod ord);  k=10: W=38 [597870] (n = 34701207732 mod ord);  k=11: W=40 [199290] (n = 66803196582 mod ord);  k=12: W=40 [66430] (n = 66803196582 mod ord)
+
+Joint table: n = 0 mod 2*3^12, both S3(2^n mod 3^54 - 1) and S3(2^n mod 3^72 - 1) must be <= w (and 3^36 - 1 is implied by 72).
+  ord54 = 53003160, ord72 = 70607251260, lcm = 110006097463080; each 72-class lifts to 1558 classes mod lcm
+  joint floor W(54 & 72, k = 12) = 40  at n = 772875709182 mod lcm (S3_54 = 34, S3_72 = 40);  1558 lifted classes examined

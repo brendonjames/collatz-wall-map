@@ -1,0 +1,29 @@
+== C1 base-4 control x -> 2x (4/2): every 2-adic integer, rational or not, has an eventually periodic word
+x = 1: word 100000000000...
+x = 5: word 100000000000...
+x = 12345: word 100000000000...
+x = 1099511627783: word 100000000000...
+an irrational 2-adic integer like sum 2^(n^2) gets the word b_0 0 0 0 ...: periodic words no longer mean rational,
+because the chart is not a bijection (two prefixes only).
+
+== C2 critical 3/2 odd relay: u -> (3u -+ 1)/2 keeping odd; fixed points u = +1 and u = -1
+u = 1 -> 1; in w = (u-1)/2: w = 0, word 000000000000
+u = -1 -> -1; in w = (u-1)/2: w = -1, word 111111111111
+u = +1 is a POSITIVE periodic survivor (w = 0 = 0^inf, x(W) = 0 sits on the boundary of the sign law).
+odd u in [3, 20000] still odd-relaying after 60 steps: 9999 of 9999 (all of them: no slivering)
+their words are aperiodic (u_t grows), so the sign law says nothing about them: periodic classification
+cannot empty a target by itself.
+
+== C3 B_5 positive 4-cycles and 5x+1 cycles 13, 17: sign law with positive denominators
+full B_5 map (H, (5y+1)/4, (5y+3)/4): x0 = 31, word AABH, 2^K - P = 3, N = 93, x(W) = 31, returns to x0: True
+full B_5 map (H, (5y+1)/4, (5y+3)/4): x0 = 37, word BAAH, 2^K - P = 3, N = 111, x(W) = 37, returns to x0: True
+full B_5 map (H, (5y+1)/4, (5y+3)/4): x0 = 61, word BBBH, 2^K - P = 3, N = 183, x(W) = 61, returns to x0: True
+5x+1 (parity chart): x0 = 13, word UUUDDDD, 2^K - P = 3, N = 39, x(W) = 13, returns to x0: True
+5x+1 (parity chart): x0 = 17, word UUDDUDD, 2^K - P = 3, N = 51, x(W) = 17, returns to x0: True
+full B_3,2 map (H, S, L, L'): x0 = 1, word S, 2^K - P = 1, N = 1, x(W) = 1, returns to x0: True
+full B_3,2 map (H, S, L, L'): x0 = 7, word L'S, 2^K - P = 5, N = 35, x(W) = 7, returns to x0: True
+
+== C4 rational ghosts 76/5 and 251/13 (3x+1): positive rationals, positive denominators
+x0 = 76/5: word DDUUU, 2^K - P = 5, x(W) = 76/5, equal: True, returns: True
+x0 = 251/13: word UUUDUUDD, 2^K - P = 13, x(W) = 251/13, equal: True, returns: True
+x0 = 19/5: word UUUDD, 2^K - P = 5, x(W) = 19/5, equal: True, returns: True

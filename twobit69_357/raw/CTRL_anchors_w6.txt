@@ -1,0 +1,5 @@
+anchor scan: weight 6, all 0 <= i < j <= 60 (i = 0 for W = 9), relaxed representations with exact low digits
+  anchor 2^6+2^15=32832: relative exponents [5, 5, 5, 5, 5]; present [True, True, False, False, False, False, False, False]; N by level [4, 6, 7, 7, 7, 7, 8, 9]; sound (present while N <= 6): True; leaves at level 2
+  anchor 2^7+2^15=32896: relative exponents [2, 4, 8, 8, 9]; present [True, True, True, True, True, True, False]; N by level [4, 6, 7, 7, 7, 7, 8]; sound (present while N <= 7): True; leaves at level 6
+  anchor 2^8+2^17=131328: relative exponents [1, 5, 5, 7, 7]; present [True, True, True, True, True, True, True, False]; N by level [4, 6, 7, 7, 7, 7, 8, 9]; sound (present while N <= 8): True; leaves at level 7
+anchor scan done: 3 relaxed anchors, all sound: True

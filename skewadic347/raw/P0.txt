@@ -1,0 +1,57 @@
+== P0.1 axiom check p*r + e(r) = 0 mod q
+M_3/2^+ (ceiling, x->ceil(3x/2)): axiom True, p unit mod q True, e = [0, 1]
+M_3x+1 (parity chart): axiom True, p unit mod q True
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): axiom True, p unit mod q True, e = [0, 7, 6, 5, 4, 3, 2, 9]
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): axiom True, p unit mod q True, e = [0, 3, 2, 1]
+M_9/8 ceiling (e(r) = -9r mod 8): axiom True, p unit mod q True, e = [0, 7, 6, 5, 4, 3, 2, 1]
+M_4/2 commensurable control: axiom True, p unit mod q False, e = [0, 0]
+M_5x+1 (parity chart): axiom True, p unit mod q True
+
+== P0.1 digit-flip lemma, exhaustive: x in [0, q^6) (q^16 for q = 2), every t < 6 (16), every Delta in 1..q-1
+M_3/2^+ (ceiling, x->ceil(3x/2)): 1048576 flips, prefix disturbed 0, digit t unchanged 0
+M_3x+1 (parity chart): 1048576 flips, prefix disturbed 0, digit t unchanged 0
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): 11010048 flips, prefix disturbed 0, digit t unchanged 0
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): 73728 flips, prefix disturbed 0, digit t unchanged 0
+M_9/8 ceiling (e(r) = -9r mod 8): 11010048 flips, prefix disturbed 0, digit t unchanged 0
+M_5x+1 (parity chart): 1048576 flips, prefix disturbed 0, digit t unchanged 0
+
+== P0.2 decode(encode(x)) = x mod q^8, all x in [0, q^8)
+M_3/2^+ (ceiling, x->ceil(3x/2)): 256 residues, decode failures 0, distinct words 256 of 256
+M_3x+1 (parity chart): 256 residues, decode failures 0, distinct words 256 of 256
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): 16777216 residues, decode failures 0, distinct words 16777216 of 16777216
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): 65536 residues, decode failures 0, distinct words 65536 of 65536
+M_9/8 ceiling (e(r) = -9r mod 8): 16777216 residues, decode failures 0, distinct words 16777216 of 16777216
+M_5x+1 (parity chart): 256 residues, decode failures 0, distinct words 256 of 256
+
+== P0.2 extended: 3/2 rings and 5x+1 at q^20 = 2^20, and big-int reference at 256 digits
+M_3/2^+ (ceiling, x->ceil(3x/2)): 2^20 residues, decode failures 0
+M_3x+1 (parity chart): 2^20 residues, decode failures 0
+M_5x+1 (parity chart): 2^20 residues, decode failures 0
+M_3/2^+ (ceiling, x->ceil(3x/2)): 300 random |x| < 10^80, 256 digits, big-int decode failures 0
+M_3x+1 (parity chart): 300 random |x| < 10^80, 256 digits, big-int decode failures 0
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): 300 random |x| < 10^80, 256 digits, big-int decode failures 0
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): 300 random |x| < 10^80, 256 digits, big-int decode failures 0
+M_9/8 ceiling (e(r) = -9r mod 8): 300 random |x| < 10^80, 256 digits, big-int decode failures 0
+M_5x+1 (parity chart): 300 random |x| < 10^80, 256 digits, big-int decode failures 0
+
+== P0.1 commensurable collapse M_4/2: number of distinct n-digit prefixes over all x mod 2^n
+n=1: 2 distinct prefixes of 2; words: [(0,), (1,)]
+n=2: 2 distinct prefixes of 4; words: [(0, 0), (1, 0)]
+n=3: 2 distinct prefixes of 8; words: [(0, 0, 0), (1, 0, 0)]
+n=4: 2 distinct prefixes of 16; words: [(0, 0, 0, 0), (1, 0, 0, 0)]
+n=5: 2 distinct prefixes of 32; words: [(0, 0, 0, 0, 0), (1, 0, 0, 0, 0)]
+n=6: 2 distinct prefixes of 64; words: [(0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0)]
+n=7: 2 distinct prefixes of 128; words: [(0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0)]
+n=8: 2 distinct prefixes of 256; words: [(0, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0)]
+n=9: 2 distinct prefixes of 512; words: [(0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0)]
+n=10: 2 distinct prefixes of 1024; words: [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+n=11: 2 distinct prefixes of 2048; words: [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+n=12: 2 distinct prefixes of 4096; words: [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)]
+flip bit 1 of x: x_1 = 2x shifts by 4*1 = 0 mod 2, digit 1 is always 0: rank 2 at every n
+decode on M_4/2 refused: p not a unit mod q: no inverse chart
+
+== P0.1 metric: strong triangle inequality and shift stretch factor, random triples
+M_3/2^+ (ceiling, x->ceil(3x/2)): base q/p = 2/3, strong-triangle violations 0/3000, shift stretch != p/q on v>=1 pairs: 0
+M_3x+1 (parity chart): base q/p = 2/3, strong-triangle violations 0/3000, shift stretch != p/q on v>=1 pairs: 0
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): base q/p = 8/9, strong-triangle violations 0/3000, shift stretch != p/q on v>=1 pairs: 0
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): base q/p = 4/5, strong-triangle violations 0/3000, shift stretch != p/q on v>=1 pairs: 0

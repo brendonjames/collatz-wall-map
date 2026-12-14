@@ -1,0 +1,108 @@
+== E2.1 prefix counts of the target subshifts and their uniform 2-adic mass
+n | C_8/9 (2^n of 8^n) | C_4/5 (2^n of 4^n) | Zbar_3/2 (<=) | Z_3/2 (<) | Cone_3x+1
+1 | 2^1 mass 0.25 | 2^1 mass 0.5 | 2 mass 1 | 2 | 1 mass 0.5
+2 | 2^2 mass 0.0625 | 2^2 mass 0.25 | 3 mass 0.75 | 3 | 1 mass 0.25
+3 | 2^3 mass 0.0156 | 2^3 mass 0.125 | 5 mass 0.625 | 5 | 2 mass 0.25
+4 | 2^4 mass 0.00391 | 2^4 mass 0.0625 | 8 mass 0.5 | 8 | 3 mass 0.188
+5 | 2^5 mass 0.000977 | 2^5 mass 0.0312 | 12 mass 0.375 | 12 | 4 mass 0.125
+6 | 2^6 mass 0.000244 | 2^6 mass 0.0156 | 18 mass 0.281 | 18 | 8 mass 0.125
+7 | 2^7 mass 6.1e-05 | 2^7 mass 0.00781 | 27 mass 0.211 | 27 | 13 mass 0.102
+8 | 2^8 mass 1.53e-05 | 2^8 mass 0.00391 | 40 mass 0.156 | 40 | 19 mass 0.0742
+9 | 2^9 mass 3.81e-06 | 2^9 mass 0.00195 | 60 mass 0.117 | 60 | 38 mass 0.0742
+10 | 2^10 mass 9.54e-07 | 2^10 mass 0.000977 | 90 mass 0.0879 | 90 | 64 mass 0.0625
+11 | 2^11 mass 2.38e-07 | 2^11 mass 0.000488 | 134 mass 0.0654 | 134 | 128 mass 0.0625
+12 | 2^12 mass 5.96e-08 | 2^12 mass 0.000244 | 201 mass 0.0491 | 201 | 226 mass 0.0552
+13 | 2^13 mass 1.49e-08 | 2^13 mass 0.000122 | 302 mass 0.0369 | 302 | 367 mass 0.0448
+14 | 2^14 mass 3.73e-09 | 2^14 mass 6.1e-05 | 452 mass 0.0276 | 452 | 734 mass 0.0448
+15 | 2^15 mass 9.31e-10 | 2^15 mass 3.05e-05 | 678 mass 0.0207 | 678 | 1295 mass 0.0395
+16 | 2^16 mass 2.33e-10 | 2^16 mass 1.53e-05 | 1018 mass 0.0155 | 1018 | 2114 mass 0.0323
+17 | 2^17 mass 5.82e-11 | 2^17 mass 7.63e-06 | 1527 mass 0.0117 | 1527 | 4228 mass 0.0323
+18 | 2^18 mass 1.46e-11 | 2^18 mass 3.81e-06 | 2291 mass 0.00874 | 2291 | 7495 mass 0.0286
+19 | 2^19 mass 3.64e-12 | 2^19 mass 1.91e-06 | 3438 mass 0.00656 | 3438 | 14990 mass 0.0286
+20 | 2^20 mass 9.09e-13 | 2^20 mass 9.54e-07 | 5157 mass 0.00492 | 5157 | 27328 mass 0.0261
+21 | 2^21 mass 2.27e-13 | 2^21 mass 4.77e-07 | 7736 mass 0.00369 | 7736 | 46611 mass 0.0222
+22 | 2^22 mass 5.68e-14 | 2^22 mass 2.38e-07 | 11606 mass 0.00277 | 11606 | 93222 mass 0.0222
+23 | 2^23 mass 1.42e-14 | 2^23 mass 1.19e-07 | 17408 mass 0.00208 | 17408 | 168807 mass 0.0201
+24 | 2^24 mass 3.55e-15 | 2^24 mass 5.96e-08 | 26111 mass 0.00156 | 26111 | 286581 mass 0.0171
+25 | 2^25 mass 8.88e-16 | 2^25 mass 2.98e-08 | 39168 mass 0.00117 | 39168 | 573162 mass 0.0171
+26 | 2^26 mass 2.22e-16 | 2^26 mass 1.49e-08 | 58750 mass 0.000875 | 58750 | 1037374 mass 0.0155
+Cone_3x+1 n=50: count 3734259929440, mass 0.003317, per-step growth 1.87527
+Cone_3x+1 n=100: count 302560669500543257546172187, mass 0.0002387, per-step growth 1.80842
+Cone_3x+1 n=200: count 4917911213247274697935031643998322726370567793471092895, mass 3.06e-06, per-step growth 1.84433
+Cone_3x+1 n=400: count 2991976163397584332049206932845884542213698957101572273358822068486559963480621878733925829902904362475424974343, mass 1.159e-09, per-step growth 1.90081
+Zbar growth ratio at n=26: 1.49995; strict growth 1.49995
+
+== E2.2 the strict set Z_3/2 (<) is not closed: the greedy expansion of 3/2
+greedy word of 3/2: 101000001001001010000000001000000100001000000100100101000000
+truncation to 10 digits (then zeros): max tail 1.483462886755, tail_0 = 3/2 - 1.654e-02, all < 3/2: True
+truncation to 20 digits (then zeros): max tail 1.499971832930, tail_0 = 3/2 - 2.817e-05, all < 3/2: True
+truncation to 40 digits (then zeros): max tail 1.499999983047, tail_0 = 3/2 - 1.695e-08, all < 3/2: True
+truncation to 60 digits (then zeros): max tail 1.499999999995, tail_0 = 3/2 - 4.509e-12, all < 3/2: True
+each truncation lies in the strict set; they converge to the greedy word, whose tail_0 is exactly 3/2
+(the remainder recursion r -> (3/2)(r - d) keeps every later tail <= 3/4 or < 3/2, so the limit lies in the closed set only).
+
+== E2.3 least positive integer whose first n digits sit inside the target (density, made concrete)
+-- C_8/9 in M_9/8 relay
+n=1: 2 residues (= 2^n: True), least positive entry 3, log_q(least)/n = 0.528, least/4^n or 2^n = 0.750
+n=2: 4 residues (= 2^n: True), least positive entry 23, log_q(least)/n = 0.754, least/4^n or 2^n = 1.438
+n=3: 8 residues (= 2^n: True), least positive entry 23, log_q(least)/n = 0.503, least/4^n or 2^n = 0.359
+n=4: 16 residues (= 2^n: True), least positive entry 219, log_q(least)/n = 0.648, least/4^n or 2^n = 0.855
+n=5: 32 residues (= 2^n: True), least positive entry 219, log_q(least)/n = 0.518, least/4^n or 2^n = 0.214
+n=6: 64 residues (= 2^n: True), least positive entry 7703, log_q(least)/n = 0.717, least/4^n or 2^n = 1.881
+n=7: 128 residues (= 2^n: True), least positive entry 14555, log_q(least)/n = 0.659, least/4^n or 2^n = 0.888
+n=8: 256 residues (= 2^n: True), least positive entry 38651, log_q(least)/n = 0.635, least/4^n or 2^n = 0.590
+n=9: 512 residues (= 2^n: True), least positive entry 254427, log_q(least)/n = 0.665, least/4^n or 2^n = 0.971
+n=10: 1024 residues (= 2^n: True), least positive entry 794135, log_q(least)/n = 0.653, least/4^n or 2^n = 0.757
+n=11: 2048 residues (= 2^n: True), least positive entry 9182743, log_q(least)/n = 0.701, least/4^n or 2^n = 2.189
+n=12: 4096 residues (= 2^n: True), least positive entry 22180087, log_q(least)/n = 0.678, least/4^n or 2^n = 1.322
+n=13: 8192 residues (= 2^n: True), least positive entry 22180087, log_q(least)/n = 0.626, least/4^n or 2^n = 0.331
+n=14: 16384 residues (= 2^n: True), least positive entry 22180087, log_q(least)/n = 0.581, least/4^n or 2^n = 0.083
+n=15: 32768 residues (= 2^n: True), least positive entry 22180087, log_q(least)/n = 0.542, least/4^n or 2^n = 0.021
+n=16: 65536 residues (= 2^n: True), least positive entry 3566845947, log_q(least)/n = 0.661, least/4^n or 2^n = 0.830
+n=17: 131072 residues (= 2^n: True), least positive entry 3566845947, log_q(least)/n = 0.622, least/4^n or 2^n = 0.208
+n=18: 262144 residues (= 2^n: True), least positive entry 3566845947, log_q(least)/n = 0.588, least/4^n or 2^n = 0.052
+-- C_4/5 in M_5/4
+n=1: 2 residues (= 2^n: True), least positive entry 1, log_q(least)/n = 0.000, least/4^n or 2^n = 0.500
+n=2: 4 residues (= 2^n: True), least positive entry 5, log_q(least)/n = 0.580, least/4^n or 2^n = 1.250
+n=3: 8 residues (= 2^n: True), least positive entry 5, log_q(least)/n = 0.387, least/4^n or 2^n = 0.625
+n=4: 16 residues (= 2^n: True), least positive entry 23, log_q(least)/n = 0.565, least/4^n or 2^n = 1.438
+n=5: 32 residues (= 2^n: True), least positive entry 23, log_q(least)/n = 0.452, least/4^n or 2^n = 0.719
+n=6: 64 residues (= 2^n: True), least positive entry 125, log_q(least)/n = 0.580, least/4^n or 2^n = 1.953
+n=7: 128 residues (= 2^n: True), least positive entry 325, log_q(least)/n = 0.596, least/4^n or 2^n = 2.539
+n=8: 256 residues (= 2^n: True), least positive entry 325, log_q(least)/n = 0.522, least/4^n or 2^n = 1.270
+n=9: 512 residues (= 2^n: True), least positive entry 325, log_q(least)/n = 0.464, least/4^n or 2^n = 0.635
+n=10: 1024 residues (= 2^n: True), least positive entry 325, log_q(least)/n = 0.417, least/4^n or 2^n = 0.317
+n=11: 2048 residues (= 2^n: True), least positive entry 325, log_q(least)/n = 0.379, least/4^n or 2^n = 0.159
+n=12: 4096 residues (= 2^n: True), least positive entry 325, log_q(least)/n = 0.348, least/4^n or 2^n = 0.079
+n=13: 8192 residues (= 2^n: True), least positive entry 7063, log_q(least)/n = 0.492, least/4^n or 2^n = 0.862
+n=14: 16384 residues (= 2^n: True), least positive entry 46565, log_q(least)/n = 0.554, least/4^n or 2^n = 2.842
+n=15: 32768 residues (= 2^n: True), least positive entry 46565, log_q(least)/n = 0.517, least/4^n or 2^n = 1.421
+n=16: 65536 residues (= 2^n: True), least positive entry 84093, log_q(least)/n = 0.511, least/4^n or 2^n = 1.283
+n=17: 131072 residues (= 2^n: True), least positive entry 156511, log_q(least)/n = 0.508, least/4^n or 2^n = 1.194
+n=18: 262144 residues (= 2^n: True), least positive entry 244381, log_q(least)/n = 0.497, least/4^n or 2^n = 0.932
+n=19: 524288 residues (= 2^n: True), least positive entry 803813, log_q(least)/n = 0.516, least/4^n or 2^n = 1.533
+n=20: 1048576 residues (= 2^n: True), least positive entry 1573533, log_q(least)/n = 0.515, least/4^n or 2^n = 1.501
+n=21: 2097152 residues (= 2^n: True), least positive entry 7570045, log_q(least)/n = 0.544, least/4^n or 2^n = 3.610
+n=22: 4194304 residues (= 2^n: True), least positive entry 7570045, log_q(least)/n = 0.519, least/4^n or 2^n = 1.805
+-- Zbar_3/2 in M_3/2^+ (closed version) and Cone in M_3x+1: least positive entry by exhaustive word decode
+n=4: Zbar words 8, least positive 4  |  cone words 3, least x>=2 7
+n=6: Zbar words 18, least positive 4  |  cone words 8, least x>=2 7
+n=8: Zbar words 40, least positive 4  |  cone words 19, least x>=2 27
+n=10: Zbar words 90, least positive 4  |  cone words 64, least x>=2 27
+n=12: Zbar words 201, least positive 53  |  cone words 226, least x>=2 27
+n=14: Zbar words 452, least positive 53  |  cone words 734, least x>=2 27
+n=16: Zbar words 1018, least positive 53  |  cone words 2114, least x>=2 27
+n=18: Zbar words 2291, least positive 53  |  cone words 7495, least x>=2 27
+n=20: Zbar words 5157, least positive 53  |  cone words 27328, least x>=2 27
+n=22: Zbar words 11606, least positive 53  |  cone words 93222, least x>=2 27
+n=24: Zbar words 26111, least positive 53  |  cone words 286581, least x>=2 27
+
+== E2.4 how far do positive integers actually run inside each target (all x <= X)
+-- C_8/9 relay, x in [1, 2000000]: run-length histogram [1500000, 375000, 93751, 23438, 5858, 1465, 368, 86, 25, 8, 1]
+   record ladder [(1, 0), (3, 1), (23, 3), (219, 5), (7703, 6), (14555, 7), (38651, 8), (254427, 9), (794135, 10)]
+-- C_4/5, x in [1, 2000000]: run-length histogram [1000000, 500000, 250000, 125000, 62500, 31250, 15620, 7812, 3908, 1956, 978, 489, 245, 109, 60, 34, 17, 10, 7, 4, 1]
+   record ladder [(1, 1), (5, 3), (23, 5), (125, 6), (325, 12), (7063, 13), (46565, 15), (84093, 16), (156511, 17), (244381, 18), (803813, 19), (1573533, 20)]
+-- Zbar_3/2 (<=), x in [1, 200000]: prefix-length histogram [(1, 50000), (2, 25000), (3, 25000), (4, 25000), (5, 18750), (6, 14061), (7, 10938), (8, 7816), (9, 5858), (10, 4494), (11, 3272), (12, 2439), (13, 1853), (14, 1379), (15, 1029), (16, 771), (17, 586), (18, 438), (19, 335), (20, 245), (21, 164), (22, 129), (23, 104), (24, 73), (25, 63), (26, 48), (27, 33), (28, 33), (29, 20), (30, 17), (31, 16), (32, 12), (33, 8), (34, 5), (35, 4), (36, 1), (37, 2), (38, 4)]
+   record ladder [(1, 3), (4, 11), (53, 24), (149, 28), (8101, 38)]
+-- Cone_3x+1, x in [1, 2000000]: prefix-length histogram [(0, 1000000), (1, 500000), (3, 125000), (4, 125000), (6, 46875), (7, 54688), (9, 23436), (11, 14648), (12, 20752), (14, 10560), (15, 14524), (17, 7346), (19, 5066), (20, 7677), (22, 4207), (23, 6127), (25, 3255), (26, 4714), (28, 2489), (30, 1772), (31, 2803), (33, 1606), (34, 2408), (36, 1329), (38, 993), (39, 1537), (41, 816), (42, 1319), (44, 699), (45, 1081), (47, 591), (49, 406), (50, 681), (52, 409), (53, 597), (55, 344), (57, 237), (58, 391), (60, 216), (61, 365), (63, 199), (64, 299), (66, 174), (68, 151), (69, 242), (71, 143), (72, 187), (74, 121), (76, 96), (77, 141), (79, 80), (80, 137), (82, 70), (84, 48), (85, 92), (87, 53), (88, 71), (90, 44), (91, 76), (93, 52), (95, 31), (96, 56), (98, 31), (99, 55), (101, 25), (103, 19), (104, 32), (106, 16), (107, 35), (109, 21), (110, 24), (112, 11), (114, 9), (115, 23), (117, 9), (118, 9), (120, 12), (122, 7), (123, 14), (125, 6), (126, 6), (128, 7), (129, 8), (131, 7), (133, 1), (134, 11), (136, 2), (137, 5), (139, 4), (141, 1), (142, 4), (144, 5), (145, 5), (148, 4), (150, 4), (152, 3), (153, 4), (156, 2), (158, 1), (160, 1), (161, 5), (163, 2), (164, 2), (166, 1), (168, 1), (169, 1), (172, 3), (174, 1), (175, 2), (177, 2), (179, 1), (180, 1), (182, 1), (183, 2), (185, 1), (187, 1), (213, 1), (221, 1), (223, 1)]
+   record ladder [(1, 1), (3, 3), (7, 6), (27, 58), (703, 80), (10087, 104), (35655, 134), (270271, 163), (362343, 164), (381727, 172), (626331, 175), (1027431, 182), (1126015, 223)]

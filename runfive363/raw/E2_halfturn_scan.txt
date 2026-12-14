@@ -1,0 +1,237 @@
+top primes p <= 20000000 usable at clocks 256*m, m <= 400: 36
+  p=257 ord2=16 ord3=256  needs m | 1
+  p=3329 ord2=1664 ord3=3328  needs m | 13
+  p=7937 ord2=3968 ord3=7936  needs m | 31
+  p=9473 ord2=2368 ord3=9472  needs m | 37
+  p=14081 ord2=7040 ord3=14080  needs m | 55
+  p=23041 ord2=480 ord3=11520  needs m | 45
+  p=23297 ord2=11648 ord3=23296  needs m | 91
+  p=26113 ord2=13056 ord3=4352  needs m | 51
+  p=30977 ord2=1936 ord3=30976  needs m | 121
+  p=40193 ord2=20096 ord3=40192  needs m | 157
+  p=41729 ord2=2608 ord3=41728  needs m | 163
+  p=46337 ord2=23168 ord3=46336  needs m | 181
+  p=49409 ord2=12352 ord3=49408  needs m | 193
+  p=57089 ord2=28544 ord3=57088  needs m | 223
+  p=60161 ord2=30080 ord3=60160  needs m | 235
+  p=70913 ord2=17728 ord3=70912  needs m | 277
+  p=75521 ord2=7552 ord3=75520  needs m | 295
+  p=78593 ord2=9824 ord3=78592  needs m | 307
+  p=81409 ord2=10176 ord3=13568  needs m | 159
+  p=84481 ord2=21120 ord3=42240  needs m | 165
+  p=84737 ord2=42368 ord3=84736  needs m | 331
+  p=98561 ord2=9856 ord3=98560  needs m | 385
+  p=112129 ord2=9344 ord3=18688  needs m | 73
+  p=115201 ord2=225 ord3=57600  needs m | 225
+  p=118273 ord2=59136 ord3=59136  needs m | 231
+  p=133633 ord2=66816 ord3=66816  needs m | 261
+  p=158209 ord2=13184 ord3=26368  needs m | 103
+  p=176641 ord2=7360 ord3=88320  needs m | 345
+  p=183041 ord2=9152 ord3=36608  needs m | 143
+  p=184577 ord2=13184 ord3=26368  needs m | 103
+  p=211969 ord2=52992 ord3=52992  needs m | 207
+  p=576001 ord2=96000 ord3=19200  needs m | 375
+  p=592897 ord2=12352 ord3=49408  needs m | 193
+  p=1638913 ord2=37248 ord3=74496  needs m | 291
+  p=3919873 ord2=7424 ord3=81664  needs m | 319
+  p=5698817 ord2=14464 ord3=28928  needs m | 113
+m=1 E=256 top primes [257]: u-classes with a half-turn solution 255
+m=3 E=768 top primes [257]: u-classes with a half-turn solution 765
+m=5 E=1280 top primes [257]: u-classes with a half-turn solution 1275
+m=7 E=1792 top primes [257]: u-classes with a half-turn solution 1785
+m=9 E=2304 top primes [257]: u-classes with a half-turn solution 2295
+m=11 E=2816 top primes [257]: u-classes with a half-turn solution 2805
+m=13 E=3328 top primes [257, 3329]: u-classes with a half-turn solution 6
+m=15 E=3840 top primes [257]: u-classes with a half-turn solution 3825
+m=17 E=4352 top primes [257]: u-classes with a half-turn solution 4335
+m=19 E=4864 top primes [257]: u-classes with a half-turn solution 4845
+m=21 E=5376 top primes [257]: u-classes with a half-turn solution 5355
+m=23 E=5888 top primes [257]: u-classes with a half-turn solution 5865
+m=25 E=6400 top primes [257]: u-classes with a half-turn solution 6375
+m=27 E=6912 top primes [257]: u-classes with a half-turn solution 6885
+m=29 E=7424 top primes [257]: u-classes with a half-turn solution 7395
+m=31 E=7936 top primes [257, 7937]: u-classes with a half-turn solution 48
+m=33 E=8448 top primes [257]: u-classes with a half-turn solution 8415
+m=35 E=8960 top primes [257]: u-classes with a half-turn solution 8925
+m=37 E=9472 top primes [257, 9473]: u-classes with a half-turn solution 30
+m=39 E=9984 top primes [257, 3329]: u-classes with a half-turn solution 18
+m=41 E=10496 top primes [257]: u-classes with a half-turn solution 10455
+m=43 E=11008 top primes [257]: u-classes with a half-turn solution 10965
+m=45 E=11520 top primes [257, 23041]: u-classes with a half-turn solution 12
+m=47 E=12032 top primes [257]: u-classes with a half-turn solution 11985
+m=49 E=12544 top primes [257]: u-classes with a half-turn solution 12495
+m=51 E=13056 top primes [257, 26113]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=53 E=13568 top primes [257]: u-classes with a half-turn solution 13515
+m=55 E=14080 top primes [257, 14081]: u-classes with a half-turn solution 66
+m=57 E=14592 top primes [257]: u-classes with a half-turn solution 14535
+m=59 E=15104 top primes [257]: u-classes with a half-turn solution 15045
+m=61 E=15616 top primes [257]: u-classes with a half-turn solution 15555
+m=63 E=16128 top primes [257]: u-classes with a half-turn solution 16065
+m=65 E=16640 top primes [257, 3329]: u-classes with a half-turn solution 30
+m=67 E=17152 top primes [257]: u-classes with a half-turn solution 17085
+m=69 E=17664 top primes [257]: u-classes with a half-turn solution 17595
+m=71 E=18176 top primes [257]: u-classes with a half-turn solution 18105
+m=73 E=18688 top primes [257, 112129]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=75 E=19200 top primes [257]: u-classes with a half-turn solution 19125
+m=77 E=19712 top primes [257]: u-classes with a half-turn solution 19635
+m=79 E=20224 top primes [257]: u-classes with a half-turn solution 20145
+m=81 E=20736 top primes [257]: u-classes with a half-turn solution 20655
+m=83 E=21248 top primes [257]: u-classes with a half-turn solution 21165
+m=85 E=21760 top primes [257]: u-classes with a half-turn solution 21675
+m=87 E=22272 top primes [257]: u-classes with a half-turn solution 22185
+m=89 E=22784 top primes [257]: u-classes with a half-turn solution 22695
+m=91 E=23296 top primes [257, 3329, 23297]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=93 E=23808 top primes [257, 7937]: u-classes with a half-turn solution 144
+m=95 E=24320 top primes [257]: u-classes with a half-turn solution 24225
+m=97 E=24832 top primes [257]: u-classes with a half-turn solution 24735
+m=99 E=25344 top primes [257]: u-classes with a half-turn solution 25245
+m=101 E=25856 top primes [257]: u-classes with a half-turn solution 25755
+m=103 E=26368 top primes [257, 158209, 184577]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=105 E=26880 top primes [257]: u-classes with a half-turn solution 26775
+m=107 E=27392 top primes [257]: u-classes with a half-turn solution 27285
+m=109 E=27904 top primes [257]: u-classes with a half-turn solution 27795
+m=111 E=28416 top primes [257, 9473]: u-classes with a half-turn solution 90
+m=113 E=28928 top primes [257, 5698817]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=115 E=29440 top primes [257]: u-classes with a half-turn solution 29325
+m=117 E=29952 top primes [257, 3329]: u-classes with a half-turn solution 54
+m=119 E=30464 top primes [257]: u-classes with a half-turn solution 30345
+m=121 E=30976 top primes [257, 30977]: u-classes with a half-turn solution 150
+m=123 E=31488 top primes [257]: u-classes with a half-turn solution 31365
+m=125 E=32000 top primes [257]: u-classes with a half-turn solution 31875
+m=127 E=32512 top primes [257]: u-classes with a half-turn solution 32385
+m=129 E=33024 top primes [257]: u-classes with a half-turn solution 32895
+m=131 E=33536 top primes [257]: u-classes with a half-turn solution 33405
+m=133 E=34048 top primes [257]: u-classes with a half-turn solution 33915
+m=135 E=34560 top primes [257, 23041]: u-classes with a half-turn solution 36
+m=137 E=35072 top primes [257]: u-classes with a half-turn solution 34935
+m=139 E=35584 top primes [257]: u-classes with a half-turn solution 35445
+m=141 E=36096 top primes [257]: u-classes with a half-turn solution 35955
+m=143 E=36608 top primes [257, 3329, 183041]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=145 E=37120 top primes [257]: u-classes with a half-turn solution 36975
+m=147 E=37632 top primes [257]: u-classes with a half-turn solution 37485
+m=149 E=38144 top primes [257]: u-classes with a half-turn solution 37995
+m=151 E=38656 top primes [257]: u-classes with a half-turn solution 38505
+m=153 E=39168 top primes [257, 26113]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=155 E=39680 top primes [257, 7937]: u-classes with a half-turn solution 240
+m=157 E=40192 top primes [257, 40193]: u-classes with a half-turn solution 150
+m=159 E=40704 top primes [257, 81409]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=161 E=41216 top primes [257]: u-classes with a half-turn solution 41055
+m=163 E=41728 top primes [257, 41729]: u-classes with a half-turn solution 192
+m=165 E=42240 top primes [257, 14081, 84481]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=167 E=42752 top primes [257]: u-classes with a half-turn solution 42585
+m=169 E=43264 top primes [257, 3329]: u-classes with a half-turn solution 78
+m=171 E=43776 top primes [257]: u-classes with a half-turn solution 43605
+m=173 E=44288 top primes [257]: u-classes with a half-turn solution 44115
+m=175 E=44800 top primes [257]: u-classes with a half-turn solution 44625
+m=177 E=45312 top primes [257]: u-classes with a half-turn solution 45135
+m=179 E=45824 top primes [257]: u-classes with a half-turn solution 45645
+m=181 E=46336 top primes [257, 46337]: u-classes with a half-turn solution 264
+m=183 E=46848 top primes [257]: u-classes with a half-turn solution 46665
+m=185 E=47360 top primes [257, 9473]: u-classes with a half-turn solution 150
+m=187 E=47872 top primes [257]: u-classes with a half-turn solution 47685
+m=189 E=48384 top primes [257]: u-classes with a half-turn solution 48195
+m=191 E=48896 top primes [257]: u-classes with a half-turn solution 48705
+m=193 E=49408 top primes [257, 49409, 592897]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=195 E=49920 top primes [257, 3329]: u-classes with a half-turn solution 90
+m=197 E=50432 top primes [257]: u-classes with a half-turn solution 50235
+m=199 E=50944 top primes [257]: u-classes with a half-turn solution 50745
+m=201 E=51456 top primes [257]: u-classes with a half-turn solution 51255
+m=203 E=51968 top primes [257]: u-classes with a half-turn solution 51765
+m=205 E=52480 top primes [257]: u-classes with a half-turn solution 52275
+m=207 E=52992 top primes [257, 211969]: u-classes with a half-turn solution 54
+m=209 E=53504 top primes [257]: u-classes with a half-turn solution 53295
+m=211 E=54016 top primes [257]: u-classes with a half-turn solution 53805
+m=213 E=54528 top primes [257]: u-classes with a half-turn solution 54315
+m=215 E=55040 top primes [257]: u-classes with a half-turn solution 54825
+m=217 E=55552 top primes [257, 7937]: u-classes with a half-turn solution 336
+m=219 E=56064 top primes [257, 112129]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=221 E=56576 top primes [257, 3329]: u-classes with a half-turn solution 102
+m=223 E=57088 top primes [257, 57089]: u-classes with a half-turn solution 210
+m=225 E=57600 top primes [257, 23041, 115201]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=227 E=58112 top primes [257]: u-classes with a half-turn solution 57885
+m=229 E=58624 top primes [257]: u-classes with a half-turn solution 58395
+m=231 E=59136 top primes [257, 118273]: u-classes with a half-turn solution 102
+m=233 E=59648 top primes [257]: u-classes with a half-turn solution 59415
+m=235 E=60160 top primes [257, 60161]: u-classes with a half-turn solution 222
+m=237 E=60672 top primes [257]: u-classes with a half-turn solution 60435
+m=239 E=61184 top primes [257]: u-classes with a half-turn solution 60945
+m=241 E=61696 top primes [257]: u-classes with a half-turn solution 61455
+m=243 E=62208 top primes [257]: u-classes with a half-turn solution 61965
+m=245 E=62720 top primes [257]: u-classes with a half-turn solution 62475
+m=247 E=63232 top primes [257, 3329]: u-classes with a half-turn solution 114
+m=249 E=63744 top primes [257]: u-classes with a half-turn solution 63495
+m=251 E=64256 top primes [257]: u-classes with a half-turn solution 64005
+m=253 E=64768 top primes [257]: u-classes with a half-turn solution 64515
+m=255 E=65280 top primes [257, 26113]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=257 E=65792 top primes [257]: u-classes with a half-turn solution 65535
+m=259 E=66304 top primes [257, 9473]: u-classes with a half-turn solution 210
+m=261 E=66816 top primes [257, 133633]: u-classes with a half-turn solution 102
+m=263 E=67328 top primes [257]: u-classes with a half-turn solution 67065
+m=265 E=67840 top primes [257]: u-classes with a half-turn solution 67575
+m=267 E=68352 top primes [257]: u-classes with a half-turn solution 68085
+m=269 E=68864 top primes [257]: u-classes with a half-turn solution 68595
+m=271 E=69376 top primes [257]: u-classes with a half-turn solution 69105
+m=273 E=69888 top primes [257, 3329, 23297]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=275 E=70400 top primes [257, 14081]: u-classes with a half-turn solution 330
+m=277 E=70912 top primes [257, 70913]: u-classes with a half-turn solution 276
+m=279 E=71424 top primes [257, 7937]: u-classes with a half-turn solution 432
+m=281 E=71936 top primes [257]: u-classes with a half-turn solution 71655
+m=283 E=72448 top primes [257]: u-classes with a half-turn solution 72165
+m=285 E=72960 top primes [257]: u-classes with a half-turn solution 72675
+m=287 E=73472 top primes [257]: u-classes with a half-turn solution 73185
+m=289 E=73984 top primes [257]: u-classes with a half-turn solution 73695
+m=291 E=74496 top primes [257, 1638913]: u-classes with a half-turn solution 12
+m=293 E=75008 top primes [257]: u-classes with a half-turn solution 74715
+m=295 E=75520 top primes [257, 75521]: u-classes with a half-turn solution 294
+m=297 E=76032 top primes [257]: u-classes with a half-turn solution 75735
+m=299 E=76544 top primes [257, 3329]: u-classes with a half-turn solution 138
+m=301 E=77056 top primes [257]: u-classes with a half-turn solution 76755
+m=303 E=77568 top primes [257]: u-classes with a half-turn solution 77265
+m=305 E=78080 top primes [257]: u-classes with a half-turn solution 77775
+m=307 E=78592 top primes [257, 78593]: u-classes with a half-turn solution 264
+m=309 E=79104 top primes [257, 158209, 184577]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=311 E=79616 top primes [257]: u-classes with a half-turn solution 79305
+m=313 E=80128 top primes [257]: u-classes with a half-turn solution 79815
+m=315 E=80640 top primes [257, 23041]: u-classes with a half-turn solution 84
+m=317 E=81152 top primes [257]: u-classes with a half-turn solution 80835
+m=319 E=81664 top primes [257, 3919873]: u-classes with a half-turn solution 6
+m=321 E=82176 top primes [257]: u-classes with a half-turn solution 81855
+m=323 E=82688 top primes [257]: u-classes with a half-turn solution 82365
+m=325 E=83200 top primes [257, 3329]: u-classes with a half-turn solution 150
+m=327 E=83712 top primes [257]: u-classes with a half-turn solution 83385
+m=329 E=84224 top primes [257]: u-classes with a half-turn solution 83895
+m=331 E=84736 top primes [257, 84737]: u-classes with a half-turn solution 258
+m=333 E=85248 top primes [257, 9473]: u-classes with a half-turn solution 270
+m=335 E=85760 top primes [257]: u-classes with a half-turn solution 85425
+m=337 E=86272 top primes [257]: u-classes with a half-turn solution 85935
+m=339 E=86784 top primes [257, 5698817]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=341 E=87296 top primes [257, 7937]: u-classes with a half-turn solution 528
+m=343 E=87808 top primes [257]: u-classes with a half-turn solution 87465
+m=345 E=88320 top primes [257, 176641]: u-classes with a half-turn solution 180
+m=347 E=88832 top primes [257]: u-classes with a half-turn solution 88485
+m=349 E=89344 top primes [257]: u-classes with a half-turn solution 88995
+m=351 E=89856 top primes [257, 3329]: u-classes with a half-turn solution 162
+m=353 E=90368 top primes [257]: u-classes with a half-turn solution 90015
+m=355 E=90880 top primes [257]: u-classes with a half-turn solution 90525
+m=357 E=91392 top primes [257, 26113]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=359 E=91904 top primes [257]: u-classes with a half-turn solution 91545
+m=361 E=92416 top primes [257]: u-classes with a half-turn solution 92055
+m=363 E=92928 top primes [257, 30977]: u-classes with a half-turn solution 450
+m=365 E=93440 top primes [257, 112129]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=367 E=93952 top primes [257]: u-classes with a half-turn solution 93585
+m=369 E=94464 top primes [257]: u-classes with a half-turn solution 94095
+m=371 E=94976 top primes [257]: u-classes with a half-turn solution 94605
+m=373 E=95488 top primes [257]: u-classes with a half-turn solution 95115
+m=375 E=96000 top primes [257, 576001]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=377 E=96512 top primes [257, 3329]: u-classes with a half-turn solution 174
+m=379 E=97024 top primes [257]: u-classes with a half-turn solution 96645
+m=381 E=97536 top primes [257]: u-classes with a half-turn solution 97155
+m=383 E=98048 top primes [257]: u-classes with a half-turn solution 97665
+m=385 E=98560 top primes [257, 14081, 98561]: u-classes with a half-turn solution 0  <-- HALF-TURN FAMILY KILLED
+m=387 E=99072 top primes [257]: u-classes with a half-turn solution 98685
+m=389 E=99584 top primes [257]: u-classes with a half-turn solution 99195
+m=391 E=100096 top primes [257]: u-classes with a half-turn solution 99705
+m=393 E=100608 top primes [257]: u-classes with a half-turn solution 100215
+m=395 E=101120 top primes [257]: u-classes with a half-turn solution 100725
+m=397 E=101632 top primes [257]: u-classes with a half-turn solution 101235
+m=399 E=102144 top primes [257]: u-classes with a half-turn solution 101745

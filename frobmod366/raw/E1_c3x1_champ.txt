@@ -1,0 +1,30 @@
+# E1 c3x1_champ: per-step factor budget 8s
+t=  1 U=1 K=1 bits(z)=35 omega=4 radshare_z=0.9177 q=0.5334 rho_raw=2.1943 rho_red=None g=1
+t=  2 U=2 K=2 bits(z)=35 omega=2 radshare_z=0.933 q=0.5323 rho_raw=2.1912 rho_red=None g=5
+t=  3 U=3 K=4 bits(z)=35 omega=2 radshare_z=1.0 q=0.524 rho_raw=2.2672 rho_red=2.1028 g=1
+t=  4 U=4 K=5 bits(z)=35 omega=1 radshare_z=1.0 q=0.5275 rho_raw=2.3267 rho_red=2.1678 g=1
+t=  5 U=5 K=6 bits(z)=36 omega=3 radshare_z=1.0 q=0.5318 rho_raw=2.3831 rho_red=2.2291 g=1
+t= 10 U=10 K=13 bits(z)=37 omega=4 radshare_z=1.0 q=0.585 rho_raw=2.7425 rho_red=2.5933 g=5
+t= 20 U=20 K=25 bits(z)=41 omega=1 radshare_z=1.0 q=0.6083 rho_raw=3.0765 rho_red=2.9646 g=1
+t= 30 U=30 K=40 bits(z)=42 omega=2 radshare_z=1.0 q=0.6542 rho_raw=3.4293 rho_red=3.3324 g=1
+t= 40 U=40 K=61 bits(z)=36 omega=2 radshare_z=1.0 q=0.7192 rho_raw=3.8613 rho_red=3.7723 g=1
+t= 50 U=50 K=74 bits(z)=39 omega=4 radshare_z=1.0 q=0.734 rho_raw=4.0082 rho_red=3.9301 g=1
+t= 60 U=60 K=89 bits(z)=40 omega=4 radshare_z=1.0 q=0.7546 rho_raw=4.1721 rho_red=4.1016 g=1
+t= 70 U=70 K=104 bits(z)=41 omega=4 radshare_z=1.0 q=0.7719 rho_raw=4.3077 rho_red=4.2436 g=1
+t= 80 U=80 K=118 bits(z)=43 omega=4 radshare_z=1.0 q=0.7983 rho_raw=4.4841 rho_red=4.4235 g=5
+t= 90 U=90 K=134 bits(z)=43 omega=2 radshare_z=1.0 q=None rho_raw=None rho_red=None g=1
+t=100 U=100 K=146 bits(z)=47 omega=5 radshare_z=1.0 q=0.7991 rho_raw=4.543 rho_red=4.4931 g=1
+t=110 U=110 K=167 bits(z)=41 omega=1 radshare_z=1.0 q=0.8282 rho_raw=4.7281 rho_red=4.6803 g=1
+t=120 U=120 K=186 bits(z)=38 omega=5 radshare_z=1.0 q=0.8479 rho_raw=4.8594 rho_red=4.8139 g=1
+t=130 U=130 K=200 bits(z)=40 omega=2 radshare_z=1.0 q=0.8507 rho_raw=4.891 rho_red=4.8484 g=1
+t=140 U=140 K=212 bits(z)=44 omega=2 radshare_z=1.0 q=0.8477 rho_raw=4.8867 rho_red=4.8469 g=1
+t=150 U=150 K=233 bits(z)=39 omega=3 radshare_z=1.0 q=0.8693 rho_raw=5.0236 rho_red=4.9852 g=1
+t=160 U=160 K=248 bits(z)=40 omega=2 radshare_z=1.0 q=0.8732 rho_raw=5.0572 rho_red=5.0207 g=1
+t=170 U=170 K=263 bits(z)=40 omega=3 radshare_z=1.0 q=None rho_raw=None rho_red=None g=1
+t=180 U=180 K=277 bits(z)=42 omega=3 radshare_z=1.0 q=None rho_raw=None rho_red=None g=1
+t=190 U=190 K=291 bits(z)=44 omega=2 radshare_z=1.0 q=None rho_raw=None rho_red=None g=1
+t=200 U=200 K=309 bits(z)=42 omega=1 radshare_z=1.0 q=0.8881 rho_raw=5.1772 rho_red=5.1468 g=1
+SUMMARY c3x1_champ: steps 200, identity factored 161, state factored 200; kappa(final) = 0.9748; near-squarefree ceilings q* = 0.9754, rho* = 5.8524
+  q: max 0.8984, mean last 20 0.8815; rho_raw: max 5.2315, mean last 20 5.1206; rho_red available 159
+  state: omega max 6, mean 2.77; radshare_z mean 0.9921, min 0.7745
+  wall 393.2s

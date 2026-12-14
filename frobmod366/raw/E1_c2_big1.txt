@@ -1,0 +1,17 @@
+# E1 c2_big1: per-step factor budget 5s
+t=  1 U=1 K=1 bits(z)=228 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+t=  2 U=2 K=2 bits(z)=229 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+t=  3 U=3 K=3 bits(z)=229 omega=4 radshare_z=1.0 q=0.5019 rho_raw=2.0311 rho_red=None g=1
+t=  4 U=4 K=4 bits(z)=230 omega=7 radshare_z=0.9899 q=0.5051 rho_raw=2.0523 rho_red=2.0263 g=1
+t=  5 U=5 K=5 bits(z)=230 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+t= 10 U=10 K=10 bits(z)=233 omega=4 radshare_z=1.0 q=0.5091 rho_raw=2.1059 rho_red=2.0808 g=1
+t= 20 U=20 K=20 bits(z)=239 omega=2 radshare_z=1.0 q=0.5187 rho_raw=2.205 rho_red=2.1809 g=1
+t= 30 U=30 K=30 bits(z)=245 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+t= 40 U=40 K=40 bits(z)=251 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+t= 50 U=50 K=50 bits(z)=257 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+t= 60 U=60 K=60 bits(z)=263 omega=4 radshare_z=1.0 q=0.5501 rho_raw=2.5278 rho_red=2.5073 g=1
+t= 70 U=70 K=70 bits(z)=268 omega=None radshare_z=None q=None rho_raw=None rho_red=None g=1
+SUMMARY c2_big1: steps 78, identity factored 41, state factored 41; kappa(final) = 0.6309; near-squarefree ceilings q* = 0.7304, rho* = 4.3825
+  q: max 0.5614, mean last 20 0.5485; rho_raw: max 2.6438, mean last 20 2.5064; rho_red available 40
+  state: omega max 9, mean 4.15; radshare_z mean 0.9979, min 0.9814
+  wall 222.2s

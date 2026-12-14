@@ -1,0 +1,112 @@
+# Build 340 P0.2: the coin model, exact algebra
+  B32: b = 3 bits/step, 2 children.  E_coin N_m(w) = 2^m C(bm, w)/2^(bm) = C(3m, w)/4^m;  G(rho) = (1+rho)^3/4
+    zero-entropy floor c_step = 3 H^-1(2/3) = 0.521856994228 bits/step;  saddle w*/m = 3 rho/(1+rho);
+    freezing rho_f = h/(1-h) = 0.210583890039 (h = 0.173952331409);  G(rho_c) = 1 at rho_c = 2^(2/3) - 1 = 0.587401051968
+    check: log G(rho_f) = -0.812985970215264  vs  c_step log rho_f = -0.812985970215264 (equal: the two branches meet)
+    log-correction slope prediction (front of a two-child walk): (3/2)/ln(1/rho_f) = 0.962852 bits per unit ln m
+  B5: b = 2 bits/step, 2 children.  E_coin N_m(w) = 2^m C(bm, w)/2^(bm) = C(2m, w)/2^m;  G(rho) = (1+rho)^2/2
+    zero-entropy floor c_step = 2 H^-1(1/2) = 0.220055728877 bits/step;  saddle w*/m = 2 rho/(1+rho);
+    freezing rho_f = h/(1-h) = 0.123630684649 (h = 0.110027864438);  G(rho_c) = 1 at rho_c = 2^(1/2) - 1 = 0.414213562373
+    check: log G(rho_f) = -0.460016930352394  vs  c_step log rho_f = -0.460016930352394 (equal: the two branches meet)
+    log-correction slope prediction (front of a two-child walk): (3/2)/ln(1/rho_f) = 0.717547 bits per unit ln m
+
+## Truncation bound (PROVED): Z^(<=K)_m <= Z_m <= Z^(<=K)_m + (2^m - sum_(w<=K) N_m(w)) rho^(K+1)
+
+## E1.1 B32: rigorous Z_m(rho) (exact for m <= 30, truncation interval beyond).  Columns: Z_lo, rel. width, Z/G^m
+  rho = 1/16: last m with rel. width < 1e-3: 52;  m=10: 2.2833e-12 (w 0.0e+00) Z/G^m=3.8842e-07;  m=20: 1.4942e-20 (w 0.0e+00) Z/G^m=4.3239e-10;  m=26: 1.5326e-24 (w 0.0e+00) Z/G^m=6.1002e-11;  m=30: 5.2878e-27 (w 0.0e+00) Z/G^m=2.6030e-11;  m=40: 3.5045e-33 (w 1.9e-16) Z/G^m=2.9346e-12;  m=50: 2.9329e-40 (w 2.4e-06) Z/G^m=4.1779e-14;  m=60: 3.1341e-47 (w 2.3e+04) Z/G^m=7.5945e-16;  m=70: 3.5787e-53 (w 2.1e+13) Z/G^m=1.4752e-16;  m=78: 2.3896e-58 (w 7.9e+20) Z/G^m=1.5067e-17
+  rho = 1/8: last m with rel. width < 1e-3: 47;  m=10: 3.0005e-09 (w 0.0e+00) Z/G^m=9.1880e-05;  m=20: 3.3761e-15 (w 0.0e+00) Z/G^m=3.1656e-06;  m=26: 3.3273e-18 (w 0.0e+00) Z/G^m=1.5338e-06;  m=30: 4.2147e-20 (w 0.0e+00) Z/G^m=1.2102e-06;  m=40: 6.8863e-25 (w 1.1e-09) Z/G^m=6.0546e-07;  m=50: 5.4453e-30 (w 1.4e-01) Z/G^m=1.4660e-07;  m=60: 4.8599e-35 (w 1.7e+07) Z/G^m=4.0066e-08;  m=70: 1.2500e-39 (w 6.6e+14) Z/G^m=3.1556e-08;  m=78: 8.9683e-44 (w 2.4e+21) Z/G^m=8.7841e-09
+  rho = 0.18: last m with rel. width < 1e-3: 43;  m=10: 1.4665e-07 (w 0.0e+00) Z/G^m=1.0726e-03;  m=20: 2.9088e-12 (w 0.0e+00) Z/G^m=1.5560e-04;  m=26: 1.0127e-14 (w 0.0e+00) Z/G^m=1.1278e-04;  m=30: 2.6382e-16 (w 0.0e+00) Z/G^m=1.0321e-04;  m=40: 2.6173e-20 (w 2.4e-06) Z/G^m=7.4888e-05;  m=50: 2.3022e-24 (w 2.8e+01) Z/G^m=4.8177e-05;  m=60: 2.0147e-28 (w 3.3e+08) Z/G^m=3.0835e-05;  m=70: 2.3147e-32 (w 3.0e+15) Z/G^m=2.5911e-05;  m=78: 4.3699e-36 (w 4.0e+21) Z/G^m=6.0361e-06
+  rho = 0.21061: last m with rel. width < 1e-3: 41;  m=10: 8.1595e-07 (w 0.0e+00) Z/G^m=2.7678e-03;  m=20: 5.8429e-11 (w 0.0e+00) Z/G^m=6.7231e-04;  m=26: 3.6253e-13 (w 0.0e+00) Z/G^m=5.4774e-04;  m=30: 1.3280e-14 (w 0.0e+00) Z/G^m=5.1835e-04;  m=40: 3.1578e-18 (w 5.2e-05) Z/G^m=4.1810e-04;  m=50: 7.6295e-22 (w 2.2e+02) Z/G^m=3.4266e-04;  m=60: 1.7266e-25 (w 1.0e+09) Z/G^m=2.6304e-04;  m=70: 3.4434e-29 (w 5.1e+15) Z/G^m=1.7795e-04;  m=78: 9.0348e-33 (w 5.0e+21) Z/G^m=3.1160e-05
+  rho = 1/4: last m with rel. width < 1e-3: 39;  m=10: 5.5316e-06 (w 0.0e+00) Z/G^m=7.1804e-03;  m=20: 1.6693e-09 (w 0.0e+00) Z/G^m=2.8128e-03;  m=26: 2.0214e-11 (w 0.0e+00) Z/G^m=2.5132e-03;  m=30: 1.1126e-12 (w 0.0e+00) Z/G^m=2.4336e-03;  m=40: 7.5826e-16 (w 1.1e-03) Z/G^m=2.1529e-03;  m=50: 5.4885e-19 (w 1.6e+03) Z/G^m=2.0228e-03;  m=60: 3.2815e-22 (w 2.8e+09) Z/G^m=1.5699e-03;  m=70: 1.0731e-25 (w 8.7e+15) Z/G^m=6.6640e-04;  m=78: 3.7865e-29 (w 6.3e+21) Z/G^m=7.2774e-05
+  rho = 1/3: last m with rel. width < 1e-3: 36;  m=10: 1.5633e-04 (w 0.0e+00) Z/G^m=2.9273e-02;  m=20: 5.8236e-07 (w 0.0e+00) Z/G^m=2.0420e-02;  m=26: 2.4575e-08 (w 0.0e+00) Z/G^m=1.9899e-02;  m=30: 2.9959e-09 (w 0.0e+00) Z/G^m=1.9672e-02;  m=40: 1.5547e-11 (w 9.8e-02) Z/G^m=1.9116e-02;  m=50: 7.4357e-14 (w 2.1e+04) Z/G^m=1.7120e-02;  m=60: 1.6057e-16 (w 1.0e+10) Z/G^m=6.9229e-03;  m=70: 9.0627e-20 (w 1.8e+16) Z/G^m=7.3168e-04;  m=78: 4.5968e-23 (w 9.2e+21) Z/G^m=2.4404e-05
+  rho = 1/2: last m with rel. width < 1e-3: 30;  m=10: 2.6342e-02 (w 0.0e+00) Z/G^m=1.4405e-01;  m=20: 4.7093e-03 (w 0.0e+00) Z/G^m=1.4083e-01;  m=26: 1.7056e-03 (w 0.0e+00) Z/G^m=1.4135e-01;  m=30: 8.6358e-04 (w 0.0e+00) Z/G^m=1.4122e-01;  m=40: 1.4000e-04 (w 6.9e+00) Z/G^m=1.2519e-01;  m=50: 6.3189e-06 (w 1.6e+05) Z/G^m=3.0900e-02;  m=60: 3.2771e-08 (w 3.1e+10) Z/G^m=8.7632e-04;  m=70: 2.5960e-11 (w 4.0e+16) Z/G^m=3.7961e-06;  m=78: 1.7764e-14 (w 1.5e+22) Z/G^m=1.0112e-08
+
+## E1.1 B5: rigorous Z_m(rho) (exact for m <= 32, truncation interval beyond).  Columns: Z_lo, rel. width, Z/G^m
+  rho = 1/16: last m with rel. width < 1e-3: 44;  m=10: 1.9567e-05 (w 0.0e+00) Z/G^m=5.9599e-03;  m=20: 1.9370e-09 (w 0.0e+00) Z/G^m=1.7971e-04;  m=26: 6.6342e-11 (w 0.0e+00) Z/G^m=1.9031e-04;  m=30: 1.7327e-12 (w 0.0e+00) Z/G^m=4.8964e-05;  m=40: 2.0251e-15 (w 1.7e-06) Z/G^m=1.7432e-05;  m=50: 5.8710e-18 (w 5.9e-01) Z/G^m=1.5393e-05;  m=60: 8.6035e-21 (w 4.1e+05) Z/G^m=6.8707e-06;  m=70: 1.3185e-23 (w 2.8e+11) Z/G^m=3.2073e-06;  m=78: 5.6324e-26 (w 1.7e+16) Z/G^m=1.3296e-06;  m=90: 2.6180e-29 (w 1.5e+23) Z/G^m=5.9083e-07;  m=98: 4.9304e-32 (w 2.0e+28) Z/G^m=1.0798e-07
+  rho = 1/8: last m with rel. width < 1e-3: 38;  m=10: 4.0532e-04 (w 0.0e+00) Z/G^m=3.9359e-02;  m=20: 8.5404e-07 (w 0.0e+00) Z/G^m=8.0534e-03;  m=26: 6.2032e-08 (w 0.0e+00) Z/G^m=9.1089e-03;  m=30: 6.0594e-09 (w 0.0e+00) Z/G^m=5.5485e-03;  m=40: 4.8318e-11 (w 9.4e-03) Z/G^m=4.2965e-03;  m=50: 5.4548e-13 (w 8.5e+02) Z/G^m=4.7101e-03;  m=60: 4.5305e-15 (w 1.1e+08) Z/G^m=3.7988e-03;  m=70: 3.9964e-17 (w 1.2e+13) Z/G^m=3.2540e-03;  m=78: 6.7492e-19 (w 1.9e+17) Z/G^m=2.1370e-03;  m=90: 1.1746e-21 (w 4.4e+23) Z/G^m=9.0185e-04;  m=98: 3.3087e-24 (w 4.0e+28) Z/G^m=9.8788e-05
+  rho = 0.18: last m with rel. width < 1e-3: 34;  m=10: 2.2410e-03 (w 0.0e+00) Z/G^m=8.3772e-02;  m=20: 2.6193e-05 (w 0.0e+00) Z/G^m=3.6602e-02;  m=26: 3.2394e-06 (w 0.0e+00) Z/G^m=3.9754e-02;  m=30: 6.1769e-07 (w 0.0e+00) Z/G^m=3.2267e-02;  m=40: 1.5603e-08 (w 5.5e-01) Z/G^m=3.0468e-02;  m=50: 4.3377e-10 (w 2.0e+04) Z/G^m=3.1663e-02;  m=60: 9.8458e-12 (w 9.1e+08) Z/G^m=2.6867e-02;  m=70: 1.7805e-13 (w 5.2e+13) Z/G^m=1.8162e-02;  m=78: 4.8929e-15 (w 4.8e+17) Z/G^m=9.0430e-03;  m=90: 1.3061e-17 (w 7.4e+23) Z/G^m=1.8617e-03;  m=98: 4.3360e-20 (w 5.7e+28) Z/G^m=1.1198e-04
+  rho = 0.21061: last m with rel. width < 1e-3: 32;  m=10: 4.9035e-03 (w 0.0e+00) Z/G^m=1.0983e-01;  m=20: 1.2361e-04 (w 0.0e+00) Z/G^m=6.2012e-02;  m=26: 2.0347e-05 (w 0.0e+00) Z/G^m=6.5926e-02;  m=30: 5.1674e-06 (w 0.0e+00) Z/G^m=5.8065e-02;  m=40: 2.2634e-07 (w 2.6e+00) Z/G^m=5.6966e-02;  m=50: 9.9390e-09 (w 6.1e+04) Z/G^m=5.6029e-02;  m=60: 3.3445e-10 (w 1.9e+09) Z/G^m=4.2230e-02;  m=70: 7.5899e-12 (w 8.4e+13) Z/G^m=2.1466e-02;  m=78: 2.3972e-13 (w 6.8e+17) Z/G^m=8.1540e-03;  m=90: 7.2936e-16 (w 9.2e+23) Z/G^m=1.0348e-03;  m=98: 2.5731e-18 (w 6.7e+28) Z/G^m=4.3910e-05
+  rho = 1/4: last m with rel. width < 1e-3: 32;  m=10: 1.2108e-02 (w 0.0e+00) Z/G^m=1.4295e-01;  m=20: 7.2459e-04 (w 0.0e+00) Z/G^m=1.0099e-01;  m=26: 1.7154e-04 (w 0.0e+00) Z/G^m=1.0516e-01;  m=30: 5.9873e-05 (w 0.0e+00) Z/G^m=9.8522e-02;  m=40: 5.0302e-06 (w 1.2e+01) Z/G^m=9.7719e-02;  m=50: 3.7330e-07 (w 1.7e+05) Z/G^m=8.5616e-02;  m=60: 1.8010e-08 (w 3.6e+09) Z/G^m=4.8766e-02;  m=70: 4.9328e-10 (w 1.3e+14) Z/G^m=1.5768e-02;  m=78: 1.7411e-11 (w 9.6e+17) Z/G^m=4.0104e-03;  m=90: 5.9286e-14 (w 1.2e+24) Z/G^m=2.6415e-04;  m=98: 2.2204e-16 (w 7.9e+28) Z/G^m=7.1288e-06
+  rho = 1/3: last m with rel. width < 1e-3: 32;  m=10: 6.5326e-02 (w 0.0e+00) Z/G^m=2.1214e-01;  m=20: 1.8038e-02 (w 0.0e+00) Z/G^m=1.9021e-01;  m=26: 9.0451e-03 (w 0.0e+00) Z/G^m=1.9337e-01;  m=30: 5.5706e-03 (w 0.0e+00) Z/G^m=1.9076e-01;  m=40: 1.5449e-03 (w 9.3e+01) Z/G^m=1.7179e-01;  m=50: 2.5487e-04 (w 5.8e+05) Z/G^m=9.2034e-02;  m=60: 1.8600e-05 (w 8.1e+09) Z/G^m=2.1811e-02;  m=70: 6.2417e-07 (w 2.5e+14) Z/G^m=2.3767e-03;  m=78: 2.4780e-08 (w 1.6e+18) Z/G^m=2.4210e-04;  m=90: 9.6386e-11 (w 1.7e+24) Z/G^m=3.8703e-06;  m=98: 3.9341e-13 (w 1.1e+29) Z/G^m=4.0532e-08
+  rho = 1/2: last m with rel. width < 1e-3: 32;  m=10: 1.1974e+00 (w 0.0e+00) Z/G^m=3.6875e-01;  m=20: 3.8544e+00 (w 0.0e+00) Z/G^m=3.6551e-01;  m=26: 7.8370e+00 (w 0.0e+00) Z/G^m=3.6659e-01;  m=30: 1.2553e+01 (w 0.0e+00) Z/G^m=3.6660e-01;  m=40: 1.4499e+01 (w 5.6e+02) Z/G^m=1.3039e-01;  m=50: 4.7084e+00 (w 1.8e+06) Z/G^m=1.3039e-02;  m=60: 4.5829e-01 (w 1.9e+10) Z/G^m=3.9083e-04;  m=70: 1.7769e-02 (w 5.0e+14) Z/G^m=4.6665e-06;  m=78: 7.6693e-04 (w 2.9e+18) Z/G^m=7.8498e-08;  m=90: 3.3230e-06 (w 2.8e+24) Z/G^m=8.2756e-11;  m=98: 1.4901e-08 (w 1.6e+29) Z/G^m=1.4463e-13
+
+## E1.1 the rho = 1/4 drift on B3,2: Z_m/G^m = [coin mass above the frontier] x [carry factor]
+  coin-above-frontier F_m = sum_(w >= s_min(m)) C(3m,w)/4^m rho^w / G^m ;  carry factor X_m = (Z_m/G^m)/F_m
+  m =  4: Z/G^m = 1.4890e-02  F_m = 1.9405e-02  X_m = 0.7673   step: total 0.3246 = frontier 0.2266 x carry 1.4324
+  m =  8: Z/G^m = 5.7270e-03  F_m = 3.6175e-02  X_m = 0.1583   step: total 0.6649 = frontier 0.8403 x carry 0.7913
+  m = 12: Z/G^m = 5.7380e-03  F_m = 8.8913e-02  X_m = 0.0645   step: total 0.9884 = frontier 1.7490 x carry 0.5651
+  m = 16: Z/G^m = 3.8181e-03  F_m = 8.3802e-02  X_m = 0.0456   step: total 0.9414 = frontier 1.6094 x carry 0.5849
+  m = 20: Z/G^m = 2.8128e-03  F_m = 7.7239e-02  X_m = 0.0364   step: total 0.9338 = frontier 0.8505 x carry 1.0980
+  m = 24: Z/G^m = 3.0724e-03  F_m = 1.1555e-01  X_m = 0.0266   step: total 0.9960 = frontier 0.8636 x carry 1.1533
+  m = 26: Z/G^m = 2.5132e-03  F_m = 1.3573e-01  X_m = 0.0185   step: total 0.8719 = frontier 1.3611 x carry 0.6406
+  m = 30: Z/G^m = 2.4336e-03  F_m = 1.7698e-01  X_m = 0.0138   step: total 1.0655 = frontier 1.2943 x carry 0.8232
+  m = 35: Z/G^m = 2.0806e-03  F_m = 1.3691e-01  X_m = 0.0152   step: total 1.0085 = frontier 0.8832 x carry 1.1418
+  m = 39: Z/G^m = 2.1308e-03  F_m = 2.3340e-01  X_m = 0.0091   step: total 1.0434 = frontier 1.2190 x carry 0.8559
+  geometric-mean step over m in (10, 26]: total 0.9365, frontier 1.0512, carry 0.8909
+  geometric-mean step over m in (26, 39]: total 0.9874, frontier 1.0426, carry 0.9471
+
+## E1.2 B32: carry multiplier R(m,w) = N_m(w) / [C(3m,w)/4^m]
+  m = 10: s_min = 10,  E_coin N at s_min = 28.7;  R from the frontier up: 10:0.0698 11:0.134 12:0.194 13:0.333 14:0.541 15:0.804 16:1.05 17:1.3 18:1.67 19:2.15 20:2.76
+  m = 16: s_min = 14,  E_coin N at s_min = 112;  R from the frontier up: 14:0.0089 15:0.0314 16:0.0876 17:0.152 18:0.187 19:0.259 20:0.358 21:0.444 22:0.54 23:0.665 24:0.827
+  m = 20: s_min = 17,  E_coin N at s_min = 352;  R from the frontier up: 17:0.00852 18:0.0166 19:0.0565 20:0.113 21:0.153 22:0.185 23:0.232 24:0.29 25:0.359 26:0.436 27:0.523
+  m = 26: s_min = 20,  E_coin N at s_min = 440;  R from the frontier up: 20:0.00227 21:0.00741 22:0.0172 23:0.0326 24:0.0552 25:0.0826 26:0.112 27:0.143 28:0.177 29:0.214 30:0.253
+  m = 30: s_min = 22,  E_coin N at s_min = 462;  R from the frontier up: 22:0.00216 23:0.00512 24:0.00944 25:0.0176 26:0.0309 27:0.0467 28:0.0665 29:0.0889 30:0.115 31:0.142 32:0.171
+  m = 40: s_min = 27,  E_coin N at s_min = 439;  R from the frontier up: 27:0.00228 28:0.000685 29:0.00259 30:0.00577 31:0.00952 32:0.0155 33:0.0231 34:0.032 35:0.0426 36:0.0551 37:0.0689
+  m = 50: s_min = 33,  E_coin N at s_min = 1.31e+03;  R from the frontier up: 33:0.000765 34:0.00111 35:0.00342 36:0.00544 37:0.00715 38:0.0106 39:0.0146 40:0.0194 41:0.0253 42:0.0322 43:0.0402
+  m = 60: s_min = 39,  E_coin N at s_min = 3.9e+03;  R from the frontier up: 39:0.000256 40:0.00131 41:0.00279 42:0.00433 43:0.006 44:0.00806 45:0.0107 46:0.0139 47:0.0176 48:0.0219 49:0.0268
+  m = 70: s_min = 44,  E_coin N at s_min = 3.17e+03;  R from the frontier up: 44:0.00063 45:0.00128 46:0.00214 47:0.00286 48:0.00376 49:0.00497
+  m = 78: s_min = 48,  E_coin N at s_min = 2.61e+03;  R from the frontier up: 48:0.000384 49:0.000808
+  bulk (full histograms): R(m, w) at w = round(m) (the rho = 1/2 saddle) and at w = 1.5 m (the mean)
+    m = 12: R(m, m) = 0.0536   R(m, 1.5m) = 0.8005   R(m, m-3) = 0.0000   R(m, 2m) = 3.2035
+    m = 16: R(m, m) = 0.0876   R(m, 1.5m) = 0.8271   R(m, m-3) = 0.0000   R(m, 2m) = 3.7333
+    m = 20: R(m, m) = 0.1133   R(m, 1.5m) = 0.8434   R(m, m-3) = 0.0085   R(m, 2m) = 4.5060
+    m = 24: R(m, m) = 0.1093   R(m, 1.5m) = 0.8637   R(m, m-3) = 0.0248   R(m, 2m) = 5.3636
+    m = 26: R(m, m) = 0.1115   R(m, 1.5m) = 0.8720   R(m, m-3) = 0.0326   R(m, 2m) = 5.8133
+    m = 28: R(m, m) = 0.1130   R(m, 1.5m) = 0.8789   R(m, m-3) = 0.0422   R(m, 2m) = 6.2462
+    m = 30: R(m, m) = 0.1147   R(m, 1.5m) = 0.8850   R(m, m-3) = 0.0467   R(m, 2m) = 6.6850
+  s_min(m) - c_step m, m = 10..78: free fit a ln m + b: a = 1.151, b = 2.747, max residual 1.31;  slope fixed at (3/2)/ln(1/rho_f) = 0.963: b = 3.433, max residual 1.39;  linear-in-m slope of the residual 0.0286 bits/step
+  residual at the last depths: m=74: 7.38, m=75: 6.86, m=76: 8.34, m=77: 7.82, m=78: 7.30
+
+## E1.2 B5: carry multiplier R(m,w) = N_m(w) / [C(2m,w)/2^m]
+  m = 10: s_min = 4,  E_coin N at s_min = 4.73;  R from the frontier up: 4:0.211 5:0.264 6:0.185 7:0.211 8:0.504 9:0.75 10:0.826 11:1.02 12:1.45 13:1.73 14:1.9
+  m = 20: s_min = 8,  E_coin N at s_min = 73.3;  R from the frontier up: 8:0.0682 9:0.15 10:0.229 11:0.249 12:0.264 13:0.304 14:0.354 15:0.429 16:0.511 17:0.6 18:0.696
+  m = 30: s_min = 11,  E_coin N at s_min = 319;  R from the frontier up: 11:0.0658 12:0.0775 13:0.124 14:0.164 15:0.201 16:0.229 17:0.253 18:0.28 19:0.309 20:0.342 21:0.38
+  m = 40: s_min = 13,  E_coin N at s_min = 287;  R from the frontier up: 13:0.0105 14:0.0437 15:0.0678 16:0.0911 17:0.12 18:0.146 19:0.171 20:0.194 21:0.217 22:0.239 23:0.261
+  m = 60: s_min = 17,  E_coin N at s_min = 165;  R from the frontier up: 17:0.00607 18:0.0117 19:0.0241 20:0.0373 21:0.0503 22:0.0639 23:0.079 24:0.0948 25:0.111 26:0.127
+  m = 80: s_min = 22,  E_coin N at s_min = 502;  R from the frontier up: 22:0.00199 23:0.0103 24:0.0176 25:0.0243 26:0.033
+  m = 98: s_min = 26,  E_coin N at s_min = 548;  R from the frontier up: 26:0.00183
+  s_min(m) - c_step m, m = 10..98: free fit a ln m + b: a = 1.153, b = -0.468, max residual 1.04;  slope fixed at (3/2)/ln(1/rho_f) = 0.718: b = 1.204, max residual 1.63;  linear-in-m slope of the residual 0.0243 bits/step
+  residual at the last depths: m=94: 5.31, m=95: 5.09, m=96: 4.87, m=97: 4.65, m=98: 4.43
+
+## E2.1 phase diagram: f_m(rho) = (1/m) ln Z_m(rho) at the deepest tight m, vs annealed ln G and frozen c ln rho (nats/step)
+  B32 (rho_f = 0.21058):
+    rho = 0.02 : m = 57  f_m = -2.5369   annealed ln G = -1.3269   frozen c ln rho = -2.0415   coin-limit = -2.0415   gap f_m - limit = -0.4954
+    rho = 0.05 : m = 54  f_m = -1.9353   annealed ln G = -1.2399   frozen c ln rho = -1.5633   coin-limit = -1.5633   gap f_m - limit = -0.3719
+    rho = 0.08 : m = 51  f_m = -1.6295   annealed ln G = -1.1554   frozen c ln rho = -1.3181   coin-limit = -1.3181   gap f_m - limit = -0.3114
+    rho = 0.1  : m = 49  f_m = -1.4950   annealed ln G = -1.1004   frozen c ln rho = -1.2016   coin-limit = -1.2016   gap f_m - limit = -0.2934
+    rho = 0.12 : m = 47  f_m = -1.3989   annealed ln G = -1.0463   frozen c ln rho = -1.1065   coin-limit = -1.1065   gap f_m - limit = -0.2925
+    rho = 0.15 : m = 45  f_m = -1.2503   annealed ln G = -0.9670   frozen c ln rho = -0.9900   coin-limit = -0.9900   gap f_m - limit = -0.2603
+    rho = 0.18 : m = 43  f_m = -1.1208   annealed ln G = -0.8898   frozen c ln rho = -0.8949   coin-limit = -0.8949   gap f_m - limit = -0.2259
+    rho = 0.21 : m = 41  f_m = -1.0091   annealed ln G = -0.8144   frozen c ln rho = -0.8144   coin-limit = -0.8144   gap f_m - limit = -0.1947
+    rho = 0.25 : m = 39  f_m = -0.8746   annealed ln G = -0.7169   frozen c ln rho = -0.7234   coin-limit = -0.7169   gap f_m - limit = -0.1577
+    rho = 0.3  : m = 37  f_m = -0.7260   annealed ln G = -0.5992   frozen c ln rho = -0.6283   coin-limit = -0.5992   gap f_m - limit = -0.1268
+    rho = 0.35 : m = 35  f_m = -0.5904   annealed ln G = -0.4860   frozen c ln rho = -0.5479   coin-limit = -0.4860   gap f_m - limit = -0.1044
+    rho = 0.4  : m = 33  f_m = -0.4654   annealed ln G = -0.3769   frozen c ln rho = -0.4782   coin-limit = -0.3769   gap f_m - limit = -0.0885
+    rho = 0.5  : m = 30  f_m = -0.2351   annealed ln G = -0.1699   frozen c ln rho = -0.3617   coin-limit = -0.1699   gap f_m - limit = -0.0652
+    rho = 0.6  : m = 30  f_m = -0.0210   annealed ln G = +0.0237   frozen c ln rho = -0.2666   coin-limit = +0.0237   gap f_m - limit = -0.0448
+  B5 (rho_f = 0.12363):
+    rho = 0.02 : m = 53  f_m = -1.1465   annealed ln G = -0.6535   frozen c ln rho = -0.8609   coin-limit = -0.8609   gap f_m - limit = -0.2856
+    rho = 0.05 : m = 47  f_m = -0.8752   annealed ln G = -0.5956   frozen c ln rho = -0.6592   coin-limit = -0.6592   gap f_m - limit = -0.2160
+    rho = 0.08 : m = 42  f_m = -0.7466   annealed ln G = -0.5392   frozen c ln rho = -0.5558   coin-limit = -0.5558   gap f_m - limit = -0.1908
+    rho = 0.1  : m = 40  f_m = -0.6773   annealed ln G = -0.5025   frozen c ln rho = -0.5067   coin-limit = -0.5067   gap f_m - limit = -0.1706
+    rho = 0.12 : m = 38  f_m = -0.6164   annealed ln G = -0.4665   frozen c ln rho = -0.4666   coin-limit = -0.4666   gap f_m - limit = -0.1499
+    rho = 0.15 : m = 36  f_m = -0.5335   annealed ln G = -0.4136   frozen c ln rho = -0.4175   coin-limit = -0.4136   gap f_m - limit = -0.1199
+    rho = 0.18 : m = 34  f_m = -0.4614   annealed ln G = -0.3621   frozen c ln rho = -0.3774   coin-limit = -0.3621   gap f_m - limit = -0.0992
+    rho = 0.21 : m = 32  f_m = -0.4001   annealed ln G = -0.3119   frozen c ln rho = -0.3434   coin-limit = -0.3119   gap f_m - limit = -0.0882
+    rho = 0.25 : m = 32  f_m = -0.3187   annealed ln G = -0.2469   frozen c ln rho = -0.3051   coin-limit = -0.2469   gap f_m - limit = -0.0718
+    rho = 0.3  : m = 32  f_m = -0.2266   annealed ln G = -0.1684   frozen c ln rho = -0.2649   coin-limit = -0.1684   gap f_m - limit = -0.0582
+    rho = 0.35 : m = 32  f_m = -0.1418   annealed ln G = -0.0929   frozen c ln rho = -0.2310   coin-limit = -0.0929   gap f_m - limit = -0.0488
+    rho = 0.4  : m = 32  f_m = -0.0621   annealed ln G = -0.0202   frozen c ln rho = -0.2016   coin-limit = -0.0202   gap f_m - limit = -0.0419
+    rho = 0.5  : m = 32  f_m = +0.0864   annealed ln G = +0.1178   frozen c ln rho = -0.1525   coin-limit = +0.1178   gap f_m - limit = -0.0314
+    rho = 0.6  : m = 32  f_m = +0.2238   annealed ln G = +0.2469   frozen c ln rho = -0.1124   coin-limit = +0.2469   gap f_m - limit = -0.0231
+  positive ghost B3,2P (exact to m = 28): f_m(rho) = 0.02: -0.4184, 0.05: -0.3191, 0.08: -0.2676, 0.1: -0.2429, 0.12: -0.2225, 0.15: -0.1973, 0.18: -0.1763, 0.21: -0.1583, 0.25: -0.1373, 0.3: -0.1144, 0.35: -0.0937, 0.4: -0.0738, 0.5: -0.0293, 0.6: +0.0549;  ln(rho^3)/m at m = 28 for rho = 0.1: -0.2467 (-> 0)

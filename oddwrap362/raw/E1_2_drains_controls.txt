@@ -1,0 +1,12 @@
+(1) halving seeds 2^W B^N -> B^N in W steps on 3x+1, B32, B3, 5x+1 and the wire, and D_B(2^W x) >= D_B(x): failures 0  -> lambda <= 0 can never pay for a halving (PROVED)
+(2) 3x+1 drain T^W(2^W u - 1) = 3^W u - 1 with D_B not decreasing: failures 0; B32 ghost-(-5) drain 2^(3W+3) t - 5 grows over W returns: failures 0
+    B32 example W = 1: 59 -> 67  (ratio 1.1356, (9/8)^W = 1.1250)
+    B32 example W = 4: 32763 -> 52483  (ratio 1.6019, (9/8)^W = 1.6018)
+    B32 example W = 12: 549755813883 -> 2259436291843  (ratio 4.1099, (9/8)^W = 4.1099)
+    so lambda > 0 dies on 3x+1 and B32 for every odd base, every W (PROVED: the seeds grow, so D_B cannot drop)
+(3) base 3: wire certified by lambda D_B from W = 2 (2^W >= B; sampled check True); B3 sampled violations per W = 1..12 (4000 seeds each): [2640, 958, 132, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> first clean W = 4
+(3) base 5: wire certified by lambda D_B from W = 3 (2^W >= B; sampled check True); B3 sampled violations per W = 1..12 (4000 seeds each): [3336, 2257, 863, 181, 22, 0, 0, 0, 0, 0, 0, 0] -> first clean W = 6
+(3) base 7: wire certified by lambda D_B from W = 3 (2^W >= B; sampled check True); B3 sampled violations per W = 1..12 (4000 seeds each): [3544, 2852, 1677, 524, 134, 19, 0, 0, 0, 0, 0, 0] -> first clean W = 7
+(3) base 9: wire certified by lambda D_B from W = 4 (2^W >= B; sampled check True); B3 sampled violations per W = 1..12 (4000 seeds each): [3660, 3127, 2182, 1048, 288, 44, 4, 0, 0, 0, 0, 0] -> first clean W = 8
+(3) base 15: wire certified by lambda D_B from W = 4 (2^W >= B; sampled check True); B3 sampled violations per W = 1..12 (4000 seeds each): [3808, 3468, 2986, 2072, 1064, 369, 85, 12, 0, 0, 0, 0] -> first clean W = 9
+(3) 5x+1 cycle from 13: [13, 33, 83, 208, 104, 52, 26, 13] (period 7); along it every K returns to its start, so no K certifies 5x+1 at any W

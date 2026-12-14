@@ -1,0 +1,21 @@
+== C1 base 4 (4/2): the diagonal collapses onto two points of M_hat
+distinct depth-10 cylinders hit by m = 1..4096: 2 (of 4^10); sizes [2048, 2048]
+a depth-10 cylinder should hold about 4096/4^10 < 1 integers; here two cylinders hold ~2048 each: no lattice, no fundamental domain.
+
+== C2 critical 3/2 odd relay: V_n(X) never decays (target = odd u, eternal)
+X = 100: N_n(X) for n = 1, 10, 40: [50, 50, 50];  V_n(X) = (X-1)/2 = 49.5
+X = 1000: N_n(X) for n = 1, 10, 40: [500, 500, 500];  V_n(X) = (X-1)/2 = 499.5
+X = 10000: N_n(X) for n = 1, 10, 40: [5000, 5000, 5000];  V_n(X) = (X-1)/2 = 4999.5
+
+== C3 negative ghosts sit in D x (-inf, 0]
+iota(-5) in A_9/8: first 300 digits all in {3,7}: True; real coordinate -5 in [-9, -5]: True
+iota(-9) in A_9/8: first 300 digits all in {3,7}: True; real coordinate -9 in [-9, -5]: True
+iota(-9/19) in A_3/2^+: word 100100100100100100..., prefix rule holds for 300 digits: True; real coordinate <= 0
+iota(0) in A_3/2^+: word 000000000000000000..., prefix rule holds for 300 digits: True; real coordinate <= 0
+iota(-1/2) in A_3/2^+: word 111111111111111111..., prefix rule holds for 300 digits: False; real coordinate <= 0
+
+== C4 5x+1: cycles and runaways satisfy the same identity (E1.4), and real size never drops
+5x+1 from 13: min over 500 steps = 13 (never below x0: True)
+5x+1 from 17: min over 500 steps = 17 (never below x0: True)
+5x+1 from 7: min over 500 steps = 7 (never below x0: True)
+5x+1 from 9: min over 500 steps = 9 (never below x0: True)

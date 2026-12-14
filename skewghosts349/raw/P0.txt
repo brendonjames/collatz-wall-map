@@ -1,0 +1,48 @@
+== P0.1 periodic words: x(W) = N_W / (2^K - P_W), and the sign law
+M_3/2^+ (ceil 3x/2): 8800 primitive necklaces (<= 16 bits); periodic point check failures 0; x>0: 0, x<0: 8799, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+M_9/8 relay ring (all 8 digits): 1212 primitive necklaces (<= 14 bits); periodic point check failures 0; x>0: 0, x<0: 1211, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+M_5/4 ring (all 4 digits): 11464 primitive necklaces (<= 16 bits); periodic point check failures 0; x>0: 0, x<0: 11463, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+3x+1 (parity chart): 8800 primitive necklaces (<= 16 bits); periodic point check failures 0; x>0: 7551, x<0: 1248, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+5x+1 (parity chart): 8800 primitive necklaces (<= 16 bits); periodic point check failures 0; x>0: 2488, x<0: 6311, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+full B_3,2 map (H, S, L, L'): 8800 primitive necklaces (<= 16 bits); periodic point check failures 0; x>0: 8761, x<0: 38, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+full B_5 map (H, (5y+1)/4, (5y+3)/4): 8800 primitive necklaces (<= 16 bits); periodic point check failures 0; x>0: 7976, x<0: 823, x=0: 1; sign(x) != sign(2^K - P) with N>0: 0
+
+== P0.1 every periodic orbit of a constant-slope ring with e >= 0 lies in [-max e/(p-q), 0]
+M_3/2^+ (ceil 3x/2): min -1 max 0; predicted hull [-1, 0]
+M_9/8 relay ring (all 8 digits): min -9 max 0; predicted hull [-9, 0]
+M_5/4 ring (all 4 digits): min -3 max 0; predicted hull [-3, 0]
+
+== P0.1 the converse fails: rationals in Z_2 are NOT all eventually periodic in a skew ring
+M_3/2^+: x = 1: orbit leaves every bounded set (word aperiodic)
+M_3/2^+: x = 2: orbit leaves every bounded set (word aperiodic)
+M_3/2^+: x = 7: orbit leaves every bounded set (word aperiodic)
+M_3/2^+: x = 1/3: orbit leaves every bounded set (word aperiodic)
+M_3/2^+: x = -1/3: eventually periodic (preperiod 1, period 1)
+M_3/2^+: x = 5/7: orbit leaves every bounded set (word aperiodic)
+M_3/2^+: x = -9/19: eventually periodic (preperiod 0, period 3)
+M_3/2^+: x = -27/65: eventually periodic (preperiod 0, period 4)
+M_3/2^+: x = -2: orbit leaves every bounded set (word aperiodic)
+rule (PROVED): a rational x in Z_2 has an eventually periodic word <=> its real orbit stays bounded <=> it enters [-1, 0]
+
+== P0.2 one candidate per cell: eta*(k0) = k0 + (1/3) sum_t eps_t(k0) (2/3)^t, checked on Build 321's records
+k0=4: cell depth (prefix rule) 12 (closed 12), Build 321 depth 12, equal True; left end k0 + P_T = 4.219772279519269 vs 321 4.219772279519269; eternal candidate eta* dies at its own step 2
+   k0=4: own-word death (half-open) at t=2, closed at 2; Build 321 depth 12; interval from the formula [4.000000000000000, +2.222e-01); 321 printed [4.219772279519269, +2.450e-03); eta* = 4.225918004374092, eta* inside interval: False
+k0=53: cell depth (prefix rule) 25 (closed 25), Build 321 depth 25, equal True; left end k0 + P_T = 53.382975563868747 vs 321 53.382975563868747; eternal candidate eta* dies at its own step 11
+   k0=53: own-word death (half-open) at t=11, closed at 11; Build 321 depth 25; interval from the formula [53.377229080932786, +5.781e-03); 321 printed [53.382975563868747, +1.485e-05); eta* = 53.383029032549160, eta* inside interval: False
+k0=149: cell depth (prefix rule) 29 (closed 29), Build 321 depth 29, equal True; left end k0 + P_T = 149.369569923544475 vs 321 149.369569923544475; eternal candidate eta* dies at its own step 27
+   k0=149: own-word death (half-open) at t=27, closed at 27; Build 321 depth 29; interval from the formula [149.369564056562552, +8.800e-06); 321 printed [149.369569923544475, +2.933e-06); eta* = 149.369575373448754, eta* inside interval: False
+k0=8101: cell depth (prefix rule) 39 (closed 39), Build 321 depth 39, equal True; left end k0 + P_T = 8101.408765666416912 vs 321 8101.408765666416912; eternal candidate eta* dies at its own step 34
+   k0=8101: own-word death (half-open) at t=34, closed at 34; Build 321 depth 39; interval from the formula [8101.408765170422157, +5.151e-07); 321 printed [8101.408765666416912, +1.908e-08); eta* = 8101.408765861745451, eta* inside interval: False
+k0=690773: cell depth (prefix rule) 47 (closed 47), Build 321 depth 47, equal True; left end k0 + P_T = 690773.346688465215266 vs 321 690773.346688465215266; eternal candidate eta* dies at its own step 41
+   k0=690773: own-word death (half-open) at t=41, closed at 41; Build 321 depth 47; interval from the formula [690773.346688441117294, +3.015e-08); 321 printed [690773.346688465215266, +1.979e-09); eta* = 690773.346688472782262, eta* inside interval: False
+k0=9547742: cell depth (prefix rule) 58 (closed 58), Build 321 depth 58, equal True; left end k0 + P_T = 9547742.290760887786746 vs 321 9547742.290760887786746; eternal candidate eta* dies at its own step 56
+   k0=9547742: own-word death (half-open) at t=56, closed at 56; Build 321 depth 58; interval from the formula [9547742.290760887786746, +6.884e-11); 321 printed [9547742.290760887786746, +0.000e+00); eta* = 9547742.290760887786746, eta* inside interval: False
+k0=60983717: cell depth (prefix rule) 60 (closed 60), Build 321 depth 60, equal True; left end k0 + P_T = 60983717.404376856982708 vs 321 60983717.404376856982708; eternal candidate eta* dies at its own step 55
+   k0=60983717: own-word death (half-open) at t=55, closed at 55; Build 321 depth 60; interval from the formula [60983717.404376856982708, +1.033e-10); 321 printed [60983717.404376856982708, +0.000e+00); eta* = 60983717.404376856982708, eta* inside interval: False
+k0=396683704: cell depth (prefix rule) 75 (closed 75), Build 321 depth 75, equal True; left end k0 + P_T = 396683704.132673382759094 vs 321 396683704.132673382759094; eternal candidate eta* dies at its own step 73
+   k0=396683704: own-word death (half-open) at t=73, closed at 73; Build 321 depth 75; interval from the formula [396683704.132673382759094, +6.987e-14); 321 printed [396683704.132673382759094, +0.000e+00); eta* = 396683704.132673382759094, eta* inside interval: False
+k0=5328275054: cell depth (prefix rule) 77 (closed 77), Build 321 depth 77, equal True; left end k0 + P_T = 5328275054.269555091857910 vs 321 5328275054.269555091857910; eternal candidate eta* dies at its own step 71
+   k0=5328275054: own-word death (half-open) at t=71, closed at 71; Build 321 depth 77; interval from the formula [5328275054.269555091857910, +1.572e-13); 321 printed [5328275054.269555091857910, +0.000e+00); eta* = 5328275054.269555091857910, eta* inside interval: False
+
+-- rational eta: exhaustive small rationals A/B in [1, 200], B <= 40, exact real orbit
+longest half-tube life among those rationals: 15 steps at eta = 2838/19

@@ -1,0 +1,12 @@
+== P0.1 cylinder counting: #{m in [A,B] : T(m)|_n = w} vs the single residue class r_w mod q^n
+M_3/2^+ (ceiling, x->ceil(3x/2)): 1000 random boxes Cyl(w) x [A,B], n <= 14: count != residue-class count: 0; outside [floor((B-A)/q^n), floor((B-A)/q^n)+1]: 0
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): 1000 random boxes Cyl(w) x [A,B], n <= 5: count != residue-class count: 0; outside [floor((B-A)/q^n), floor((B-A)/q^n)+1]: 0
+
+== P0.2 translation x -> x+n carried to the skew side is an isometry (permutes depth-k cylinders)
+M_3/2^+ (ceiling, x->ceil(3x/2)): 200 random (n, k): image prefix depends on more than the source prefix: 0; not a bijection of the q^k cylinders: 0
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): 200 random (n, k): image prefix depends on more than the source prefix: 0; not a bijection of the q^k cylinders: 0
+so each translation moves every depth-k cylinder onto a depth-k cylinder: it preserves the uniform 2-adic mass.
+
+== P0.3 fundamental domain M_hat x [0,1): every point has exactly one translate in it
+1000 random real coordinates: translate count != 1: 0  (volume = 1 x 1 = 1)
+discreteness: two lattice points (T(m), m), (T(m'), m') have real distance |m - m'| >= 1 whenever m != m'.

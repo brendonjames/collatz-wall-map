@@ -1,0 +1,21 @@
+== C1 4/2: pi is not a bijection, M is not orthogonal
+N = 6: distinct words 2 of 64; rank of M 2; columns A with M != 0: 64
+N = 8: distinct words 2 of 256; rank of M 2; columns A with M != 0: 256
+N = 10: distinct words 2 of 1024; rank of M 2; columns A with M != 0: 1024
+
+== C2 critical 3/2 odd relay (every digit legal): D' = everything, every projection norm is 1
+N = 8: sigma_1(degree <= 2) = 1.000000, noise norm tau=1/3: 1.000000
+N = 12: sigma_1(degree <= 2) = 1.000000, noise norm tau=1/3: 1.000000
+
+== C3 ghost phases are preserved exactly, and erased at every finite depth
+M_9/8 relay chart, ghost -5: positive representative 262139 = 2^18 -5 has word digits [3] (all in (3, 7): True); psi_A(T(g)) = -1, reconstructed through M = -1
+M_9/8 relay chart, ghost -9: positive representative 262135 = 2^18 -9 has word digits [7] (all in (3, 7): True); psi_A(T(g)) = 1, reconstructed through M = 1
+M_5/4 (B5 chart), ghost -1: positive representative 65535 = 2^16 -1 has word digits [3] (all in (1, 3): True); psi_A(T(g)) = 1, reconstructed through M = 1
+every finite-depth test sees the ghost as the positive integer 2^N + g: no depth-N character statement can tell them apart.
+
+== C4 5x+1 drop-rule witnesses that never leave (13, 17, 7 within 40 steps)
+x = 13: popcount 3, survives 40 of 40 steps
+x = 17: popcount 2, survives 40 of 40 steps
+x = 7: popcount 3, survives 40 of 40 steps
+x = 9: popcount 2, survives 40 of 40 steps
+x = 11: popcount 3, survives 2 of 40 steps

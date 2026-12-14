@@ -1,0 +1,17 @@
+prime 65537 ord3 65536 ord2 32: 129 of 65537 residues reachable by 2^j(1+2^m), j, m even
+prime 257 ord3 256 ord2 16: 33 of 257 residues reachable by 2^j(1+2^m), j, m even
+prime 59393 ord3 2048 ord2 232: 6729 of 59393 residues reachable by 2^j(1+2^m), j, m even
+prime 5 ord3 4 ord2 4: 3 of 5 residues reachable by 2^j(1+2^m), j, m even
+prime 17 ord3 16 ord2 8: 9 of 17 residues reachable by 2^j(1+2^m), j, m even
+prime 41 ord3 8 ord2 20: 31 of 41 residues reachable by 2^j(1+2^m), j, m even
+prime 193 ord3 16 ord2 96: 193 of 193 residues reachable by 2^j(1+2^m), j, m even
+cells 536887296 (unordered odd pairs mod 2^16), log failures 0, 1.5 s
+  killed first by 65537: 535829122
+  killed first by 257: 914320
+  killed first by 59393: 127807
+  killed first by 5: 0
+  killed first by 17: 7243
+  killed first by 41: 0
+  killed first by 193: 0
+stage-1 survivors (every prime alone) 8804; stage-2 survivors (joint (j, m) over all primes) 0
+RESULT: every cell dies -> j <= 17 for every solution with a >= 1, j >= 4

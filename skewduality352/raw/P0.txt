@@ -1,0 +1,33 @@
+== P0.1 exact integer matrices Z = 2^N M, dense
+               machine   N  Z Z^T = 4^N I pi bijective off max-bit blocks off digit blocks corner N-1 == N
+      M_3/2+ (ceiling)   8           True         True                  0                0               -
+      M_3/2+ (ceiling)  10           True         True                  0                0               -
+      M_3/2+ (ceiling)  11           True         True                  0                0            True
+     3x+1 parity chart   8           True         True                  0                0               -
+     3x+1 parity chart  10           True         True                  0                0               -
+     3x+1 parity chart  11           True         True                  0                0            True
+     5x+1 parity chart   8           True         True                  0                0               -
+     5x+1 parity chart  10           True         True                  0                0               -
+     5x+1 parity chart  11           True         True                  0                0            True
+     M_9/8 relay chart   6           True         True                  0                0               -
+     M_9/8 relay chart   9           True         True                  0                0            True
+     M_9/8 relay chart  12           True         True                  0                0            True
+      M_5/4 (B5 chart)   8           True         True                  0                0               -
+      M_5/4 (B5 chart)  10           True         True                  0                0            True
+      M_5/4 (B5 chart)  12           True         True                  0                0            True
+                C1 4/2   8          False        False                254              254               -
+                C1 4/2  10          False        False               1022             1022               -
+
+-- corner stability across consecutive depths (N -> N + a), every machine
+M_3/2+ (ceiling): Z^(N+a)[:2^N,:2^N] == 2^a Z^(N): True  (N = 6)
+3x+1 parity chart: Z^(N+a)[:2^N,:2^N] == 2^a Z^(N): True  (N = 6)
+5x+1 parity chart: Z^(N+a)[:2^N,:2^N] == 2^a Z^(N): True  (N = 6)
+M_9/8 relay chart: Z^(N+a)[:2^N,:2^N] == 2^a Z^(N): True  (N = 6)
+M_5/4 (B5 chart): Z^(N+a)[:2^N,:2^N] == 2^a Z^(N): True  (N = 6)
+C1 4/2: Z^(N+a)[:2^N,:2^N] == 2^a Z^(N): True  (N = 6)
+
+== P0.2 rows on demand at depth 14 (q = 2 machines) and 18 (9/8): row norm 1 and block support
+M_3/2+ (ceiling), N = 14: 40 random rows; row-norm != 1: 0; support outside the row's digit block: 0
+3x+1 parity chart, N = 14: 40 random rows; row-norm != 1: 0; support outside the row's digit block: 0
+5x+1 parity chart, N = 14: 40 random rows; row-norm != 1: 0; support outside the row's digit block: 0
+M_9/8 relay chart, N = 18: 40 random rows; row-norm != 1: 0; support outside the row's digit block: 0

@@ -1,0 +1,6 @@
+# real: E = 768; lens primes [5, 7, 13, 17, 97, 193, 257, 769]; 2-adic lens mod 2^10; build 10.2s
+real ghost, a = 0 mod 6 (128 residues of a), all (a3, c1, a4, c2) mod E: surviving tuples 52224; exact re-check of found tuples True; first [(0, 0, 54, 726, 330), (0, 0, 64, 640, 320), (0, 0, 74, 554, 310), (0, 0, 96, 42, 288), (0, 0, 96, 298, 288), (0, 0, 96, 554, 288)]
+surviving a residues mod E: 2 [0, 384]
+surviving (a3 mod E, c1 mod E) classes: 16896 of 589824 (fraction 0.02865)
+  c1 residues that occur: 22; v2 profile of c1 residues: {1: 12, 5: 4, 6: 6}
+[23.0s]

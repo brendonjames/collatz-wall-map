@@ -1,0 +1,19 @@
+n = 10: w = 4; vanishing proper subsums among 30: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 20: w = 6; vanishing proper subsums among 126: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 30: w = 7; vanishing proper subsums among 254: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 50: w = 10; vanishing proper subsums among 2046: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 60: w = 12; vanishing proper subsums among 8190: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 80: w = 14; vanishing proper subsums among 32766: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 100: w = 18; vanishing proper subsums among 524286: 0
+   identity: ||X||_2 = ||X||_3 = 1, m_S = (w+1)h, m_S + h_K = +1*h exactly: True
+n = 500: w = 59; identity m_S + h_K = +1*h exactly: True
+n = 2000: w = 196; identity m_S + h_K = +1*h exactly: True
+n = 10000: w = 830; identity m_S + h_K = +1*h exactly: True
+negative control 1 + 2 + 5 = 8: identity holds? False (must be False)
+TOTAL errors: 0

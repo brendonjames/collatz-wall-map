@@ -1,0 +1,28 @@
+S1 cyclic lemma: Psi(2^W P_k(b)) - k Psi_cyc(2^W b mod* (B^L-1)) independent of k: 300/300 random (B, r, L, W, w, b)
+S2 sink: for odd B, x 2^(Wk) kills every multiple of N = (B^L-1)/2^v once Wk >= v (B <= 25, L <= 6, W in 1,2,3,5): True
+S3 coverage: smallest L = 2^t with 2^v >= 2 B^(2r-1)  [v = v2(B^L - 1)]; then B^(L-2r+1) - 1 >= N = (B^L-1)/2^v, so [1, B^(L-2r+1)) meets every class mod N
+  v2(B^(2^t) - 1) = v2(B^2 - 1) + t - 1 exactly for t <= 6 and all B listed: True
+  B =  3: r=1: L=2^1, v=3;  r=2: L=2^4, v=6;  r=3: L=2^7, v=9;  r=4: L=2^11, v=13
+  B =  5: r=1: L=2^2, v=4;  r=2: L=2^6, v=8;  r=3: L=2^11, v=13;  r=4: L=2^16, v=18
+  B =  7: r=1: L=2^1, v=4;  r=2: L=2^7, v=10;  r=3: L=2^13, v=16;  r=4: L=2^18, v=21
+  B =  9: r=1: L=2^2, v=5;  r=2: L=2^8, v=11;  r=3: L=2^14, v=17;  r=4: L=2^21, v=24
+  B = 11: r=1: L=2^3, v=5;  r=2: L=2^10, v=12;  r=3: L=2^17, v=19;  r=4: L=2^24, v=26
+  B = 13: r=1: L=2^3, v=5;  r=2: L=2^11, v=13;  r=3: L=2^18, v=20;  r=4: L=2^25, v=27
+  B = 15: r=1: L=2^1, v=5;  r=2: L=2^9, v=13;  r=3: L=2^17, v=21;  r=4: L=2^25, v=29
+  B = 21: r=1: L=2^4, v=6;  r=2: L=2^13, v=15;  r=3: L=2^21, v=23;  r=4: L=2^30, v=32
+  B = 25: r=1: L=2^3, v=6;  r=2: L=2^12, v=15;  r=3: L=2^22, v=25;  r=4: L=2^31, v=34
+  B = 27: r=1: L=2^4, v=6;  r=2: L=2^14, v=16;  r=3: L=2^23, v=25;  r=4: L=2^33, v=35
+S4 B= 3 r=1 W=1: cyclic rows at the single length L=2 give rank 2/2
+S4 B= 3 r=1 W=2: cyclic rows at the single length L=2 give rank 2/2
+S4 B= 3 r=1 W=6: cyclic rows at the single length L=2 give rank 2/2
+S4 B= 5 r=1 W=1: cyclic rows at the single length L=4 give rank 4/4
+S4 B= 5 r=1 W=4: cyclic rows at the single length L=4 give rank 4/4
+S4 B= 7 r=1 W=1: cyclic rows at the single length L=2 give rank 6/6
+S4 B= 7 r=1 W=3: cyclic rows at the single length L=2 give rank 6/6
+S4 B= 9 r=1 W=1: cyclic rows at the single length L=4 give rank 8/8
+S4 B=15 r=1 W=1: cyclic rows at the single length L=2 give rank 14/14
+S4 B=15 r=1 W=4: cyclic rows at the single length L=2 give rank 14/14
+S4 B= 3 r=2 W=1: cyclic rows at the single length L=16 give rank 6/6
+S4 B= 3 r=2 W=2: cyclic rows at the single length L=16 give rank 6/6
+S4 B= 3 r=2 W=6: cyclic rows at the single length L=16 give rank 6/6
+ALL PASS

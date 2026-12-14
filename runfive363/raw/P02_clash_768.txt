@@ -1,0 +1,14 @@
+drop 5: [7, 13, 17, 97, 193, 257, 769]: survivors 52224, alive a [0, 384] -> forces 128|a, DROPPED
+drop 7: [13, 17, 97, 193, 257, 769]: survivors 52224, alive a [0, 384] -> forces 128|a, DROPPED
+drop 13: [17, 97, 193, 257, 769]: survivors 52376, alive a [0, 378, 384, 762] -> KEPT
+drop 17: [13, 97, 193, 257, 769]: survivors 52224, alive a [0, 384] -> forces 128|a, DROPPED
+drop 769: [13, 97, 193, 257]: survivors 209728, alive a [0, 72, 96, 168, 192, 264, 288, 360, 384, 456] -> KEPT
+drop 193: [13, 97, 257, 769]: survivors 52960, alive a [0, 120, 156, 300, 324, 384, 504, 540, 684, 708] -> KEPT
+drop 97: [13, 193, 257, 769]: survivors 52736, alive a [0, 192, 384, 576] -> KEPT
+drop 257: [13, 97, 193, 769]: survivors 37355520, alive a [0, 384] -> forces 128|a, DROPPED
+768-side core: [13, 97, 193, 769]
+  minimality drop 13: survivors 38961152, alive a [0, 378, 384, 762], forces 128|a: False
+  minimality drop 97: survivors 37552128, alive a [0, 96, 192, 288, 384, 480, 576, 672], forces 128|a: False
+  minimality drop 193: survivors 37584896, alive a [0, 120, 156, 300, 324, 384, 504, 540, 684, 708], forces 128|a: False
+  minimality drop 769: survivors 149684224, alive a [0, 72, 96, 168, 192, 264, 288, 360, 384, 456], forces 128|a: False
+768-side core [13, 97, 193, 769]: survivors 37355520, alive a [0, 384]

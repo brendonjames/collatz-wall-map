@@ -1,0 +1,1 @@
+# co-weight s = 9, HOT: stages [36, 72, 144, 432], J = 4, A = 5, maxbits 59; max v3(2-clock) in pool 18 <= EFOLD 20

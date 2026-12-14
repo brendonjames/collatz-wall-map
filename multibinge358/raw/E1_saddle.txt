@@ -1,0 +1,14 @@
+== B32
+  pure single binge: max l/K = 1.916232  (K/l = 0.521857; compare c_step)
+  cone: max long steps per weight l/K = 4.25534 (K/l = 0.23500) at h,s,l = 0.4236,0.7216,4.2553; n = 5.4005; slack +0.0000
+  cone: max depth per weight n/K = 5.43972 (K/n = 0.18383) at h,s,l = 0.3525,0.8753,4.2120; long share 0.7743
+  no cone: max long steps per weight l/K = 65.98426 (K/l = 0.01516) at h,s,l = 69.2469,44.5882,65.9843; n = 179.8194; slack -76.5403
+  no cone: max depth per weight n/K = 191.06213 (K/n = 0.00523) at h,s,l = 69.9998,59.5830,61.4793; long share 0.3218
+  ratio cone l/K over pure-binge l/K = 2.2207
+== B5
+  pure single binge: max l/K = 4.544298  (K/l = 0.220056; compare c_step)
+  cone: max long steps per weight l/K = 28.39331 (K/l = 0.03522) at h,s,l = 9.1406,0.0000,28.3933; n = 37.5339; slack +0.0000
+  cone: max depth per weight n/K = 37.53391 (K/n = 0.02664) at h,s,l = 9.1406,0.0000,28.3933; long share 0.7565
+  no cone: max long steps per weight l/K = 69.99985 (K/l = 0.01429) at h,s,l = 34.4822,0.0000,69.9998; n = 104.4820; slack -11.9473
+  no cone: max depth per weight n/K = 139.99969 (K/n = 0.00714) at h,s,l = 69.9998,0.0000,69.9998; long share 0.5000
+  ratio cone l/K over pure-binge l/K = 6.2481

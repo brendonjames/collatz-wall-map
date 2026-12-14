@@ -1,0 +1,328 @@
+B=3 r=1 W= 1: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 2: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 3: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 4: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 5: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 6: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 7: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 8: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W= 9: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=10: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=11: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=12: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 4
+B=3 r=1 W=13: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=14: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=15: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 4
+B=3 r=1 W=16: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=17: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=18: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=19: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=1 W=20: rank 2/2 (mod 2^61-1), 2/2 (mod 2^89-1); FULL, last x needed 2
+B=3 r=2 W= 1: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W= 2: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 10
+B=3 r=2 W= 3: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W= 4: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W= 5: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W= 6: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 10
+B=3 r=2 W= 7: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W= 8: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W= 9: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=10: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=11: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=12: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=13: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=14: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=15: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=16: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=17: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=18: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=19: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=3 r=2 W=20: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=5 r=1 W= 1: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 2: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 3: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 4: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 5: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 6: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 7: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W= 8: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 6
+B=5 r=1 W= 9: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=10: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=11: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=12: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=13: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=14: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=15: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=16: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=17: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=18: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=19: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=1 W=20: rank 4/4 (mod 2^61-1), 4/4 (mod 2^89-1); FULL, last x needed 4
+B=5 r=2 W= 1: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 2: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 3: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 4: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 5: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 6: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 7: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 26
+B=5 r=2 W= 8: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W= 9: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=10: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=11: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=12: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=13: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=14: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=15: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=16: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=17: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=18: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=19: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=5 r=2 W=20: rank 20/20 (mod 2^61-1), 20/20 (mod 2^89-1); FULL, last x needed 24
+B=7 r=1 W= 1: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 11
+B=7 r=1 W= 2: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W= 3: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W= 4: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W= 5: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W= 6: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 11
+B=7 r=1 W= 7: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W= 8: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W= 9: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=10: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=11: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=12: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=7 r=1 W=13: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=14: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=7 r=1 W=15: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=7 r=1 W=16: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=17: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=18: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 8
+B=7 r=1 W=19: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=1 W=20: rank 6/6 (mod 2^61-1), 6/6 (mod 2^89-1); FULL, last x needed 6
+B=7 r=2 W= 1: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 74
+B=7 r=2 W= 2: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W= 3: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W= 4: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W= 5: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W= 6: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 54
+B=7 r=2 W= 7: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W= 8: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W= 9: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 51
+B=7 r=2 W=10: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=11: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=12: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=13: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=14: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=15: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=16: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=17: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=18: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=19: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=7 r=2 W=20: rank 42/42 (mod 2^61-1), 42/42 (mod 2^89-1); FULL, last x needed 48
+B=9 r=1 W= 1: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 14
+B=9 r=1 W= 2: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 14
+B=9 r=1 W= 3: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W= 4: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 14
+B=9 r=1 W= 5: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 10
+B=9 r=1 W= 6: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 11
+B=9 r=1 W= 7: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W= 8: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W= 9: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=10: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 11
+B=9 r=1 W=11: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=12: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=13: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=14: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 10
+B=9 r=1 W=15: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=16: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 10
+B=9 r=1 W=17: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=18: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=19: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=1 W=20: rank 8/8 (mod 2^61-1), 8/8 (mod 2^89-1); FULL, last x needed 8
+B=9 r=2 W= 1: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 122
+B=9 r=2 W= 2: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 122
+B=9 r=2 W= 3: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W= 4: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W= 5: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W= 6: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W= 7: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W= 8: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W= 9: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=10: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=11: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=12: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=13: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=14: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=15: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=16: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=17: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=18: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=19: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=9 r=2 W=20: rank 72/72 (mod 2^61-1), 72/72 (mod 2^89-1); FULL, last x needed 80
+B=12 r=1 W= 1: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 2: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 3: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 4: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 14
+B=12 r=1 W= 5: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 6: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 7: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 8: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W= 9: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=10: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=11: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=12: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 15
+B=12 r=1 W=13: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=14: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=15: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=16: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=17: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=18: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=19: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=1 W=20: rank 11/11 (mod 2^61-1), 11/11 (mod 2^89-1); FULL, last x needed 11
+B=12 r=2 W= 1: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 150
+B=12 r=2 W= 2: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W= 3: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W= 4: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W= 5: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W= 6: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 154
+B=12 r=2 W= 7: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W= 8: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 148
+B=12 r=2 W= 9: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=10: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=11: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=12: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=13: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 195
+B=12 r=2 W=14: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=15: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=16: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=17: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=18: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=19: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=12 r=2 W=20: rank 132/132 (mod 2^61-1), 132/132 (mod 2^89-1); FULL, last x needed 143
+B=15 r=1 W= 1: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 53
+B=15 r=1 W= 2: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 42
+B=15 r=1 W= 3: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W= 4: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W= 5: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W= 6: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 25
+B=15 r=1 W= 7: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 16
+B=15 r=1 W= 8: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 16
+B=15 r=1 W= 9: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=10: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=11: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=12: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=13: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=14: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=15: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=16: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=17: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=18: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=19: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=1 W=20: rank 14/14 (mod 2^61-1), 14/14 (mod 2^89-1); FULL, last x needed 14
+B=15 r=2 W= 1: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 788
+B=15 r=2 W= 2: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 619
+B=15 r=2 W= 3: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 244
+B=15 r=2 W= 4: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W= 5: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W= 6: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 293
+B=15 r=2 W= 7: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W= 8: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 269
+B=15 r=2 W= 9: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=10: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=11: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=12: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 245
+B=15 r=2 W=13: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=14: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=15: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=16: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=17: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=18: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=19: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=15 r=2 W=20: rank 210/210 (mod 2^61-1), 210/210 (mod 2^89-1); FULL, last x needed 224
+B=3 r=3 W= 1: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W= 2: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W= 3: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 28
+B=3 r=3 W= 4: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 31
+B=3 r=3 W= 5: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W= 6: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W= 7: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W= 8: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W= 9: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=10: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=11: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=12: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=13: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=14: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=15: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=16: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=17: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=18: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=19: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=3 r=3 W=20: rank 18/18 (mod 2^61-1), 18/18 (mod 2^89-1); FULL, last x needed 26
+B=5 r=3 W= 1: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 2: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 3: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 4: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 157
+B=5 r=3 W= 5: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 6: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 7: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 8: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W= 9: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=10: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=11: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=12: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=13: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=14: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=15: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=16: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=17: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=18: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=19: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=5 r=3 W=20: rank 100/100 (mod 2^61-1), 100/100 (mod 2^89-1); FULL, last x needed 124
+B=7 r=3 W= 1: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 515
+B=7 r=3 W= 2: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W= 3: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W= 4: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W= 5: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W= 6: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 488
+B=7 r=3 W= 7: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W= 8: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W= 9: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 544
+B=7 r=3 W=10: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=11: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=12: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=13: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=14: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=15: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=16: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=17: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=18: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=19: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=7 r=3 W=20: rank 294/294 (mod 2^61-1), 294/294 (mod 2^89-1); FULL, last x needed 342
+B=9 r=3 W= 1: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 1094
+B=9 r=3 W= 2: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 1094
+B=9 r=3 W= 3: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W= 4: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 1094
+B=9 r=3 W= 5: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W= 6: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 821
+B=9 r=3 W= 7: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W= 8: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W= 9: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=10: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=11: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=12: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=13: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=14: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=15: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=16: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=17: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=18: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=19: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=9 r=3 W=20: rank 648/648 (mod 2^61-1), 648/648 (mod 2^89-1); FULL, last x needed 728
+B=12 r=3 W= 1: rank 1584/1584 (mod 2^61-1), 1584/1584 (mod 2^89-1); FULL, last x needed 1727
+B=12 r=3 W= 2: rank 1584/1584 (mod 2^61-1), 1584/1584 (mod 2^89-1); FULL, last x needed 1727
+B=12 r=3 W= 3: rank 1584/1584 (mod 2^61-1), 1584/1584 (mod 2^89-1); FULL, last x needed 1727
+B=12 r=3 W= 4: rank 1584/1584 (mod 2^61-1), 1584/1584 (mod 2^89-1); FULL, last x needed 1727
+B=15 r=3 W= 1: rank 3150/3150 (mod 2^61-1), 3150/3150 (mod 2^89-1); FULL, last x needed 11813
+B=15 r=3 W= 2: rank 3150/3150 (mod 2^61-1), 3150/3150 (mod 2^89-1); FULL, last x needed 9282
+B=15 r=3 W= 3: rank 3150/3150 (mod 2^61-1), 3150/3150 (mod 2^89-1); FULL, last x needed 3657
+B=15 r=3 W= 4: rank 3150/3150 (mod 2^61-1), 3150/3150 (mod 2^89-1); FULL, last x needed 3374

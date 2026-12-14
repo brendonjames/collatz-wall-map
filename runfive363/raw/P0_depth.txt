@@ -1,0 +1,16 @@
+[E=768 k2=0] E=768 lenses=8 primes+none a-residues=128: survivors 4396528; alive a 4; (a,a3,c1) classes 1180878; c1 residues 768 v2-profile 0:384 1:192 2:96 3:48 4:24 5:12 6:6 7:3 8:1 9:1 99:1; reported tuples re-checked exactly: 0 bad of 20; build 0.10s total 10.80s
+  alive a: 0 378 384 762
+  first: (0,0,0,0,0) (0,0,1,1,767) (0,0,2,2,766) (0,0,3,3,765) (0,0,4,4,764) (0,0,5,5,763)
+[E=3840 k2=0, a prefiltered by the E=768 k2=0 verdict [0, 378, 384, 762]] E=3840 lenses=16 primes+none a-residues=20: survivors 29809924; alive a 2; (a,a3,c1) classes 14745604; c1 residues 3840 v2-profile 0:1920 1:960 2:480 3:240 4:120 5:60 6:30 7:15 8:7 9:4 10:2 11:1 99:1; reported tuples re-checked exactly: 0 bad of 20; build 4.90s total 127.29s
+  alive a: 0 3834
+  first: (0,0,0,0,0) (0,0,1,1,3839) (0,0,2,2,3838) (0,0,3,3,3837) (0,0,4,4,3836) (0,0,5,5,3835)
+[E=768 k2=9] E=768 lenses=8 primes+2adic a-residues=128: survivors 2575872; alive a 2; (a,a3,c1) classes 1179648; c1 residues 768 v2-profile 0:384 1:192 2:96 3:48 4:24 5:12 6:6 7:3 8:1 9:1 99:1; reported tuples re-checked exactly: 0 bad of 20; build 0.09s total 13.27s
+  alive a: 0 384
+  first: (0,0,0,0,0) (0,0,1,1,767) (0,0,2,2,766) (0,0,3,3,765) (0,0,4,4,764) (0,0,5,5,763)
+[E=3840 k2=9, a prefiltered by the E=768 k2=9 verdict [0, 384]] E=3840 lenses=16 primes+2adic a-residues=10: survivors 29809920; alive a 1; (a,a3,c1) classes 14745600; c1 residues 3840 v2-profile 0:1920 1:960 2:480 3:240 4:120 5:60 6:30 7:15 8:7 9:4 10:2 11:1 99:1; reported tuples re-checked exactly: 0 bad of 20; build 5.01s total 69.06s
+  alive a: 0
+  first: (0,0,0,0,0) (0,0,1,1,3839) (0,0,2,2,3838) (0,0,3,3,3837) (0,0,4,4,3836) (0,0,5,5,3835)
+[E=768 k2=10] E=768 lenses=8 primes+2adic a-residues=128: survivors 52224; alive a 2; (a,a3,c1) classes 33792; c1 residues 22 v2-profile 1:12 5:4 6:6; reported tuples re-checked exactly: 0 bad of 20; build 0.10s total 13.52s
+  alive a: 0 384
+  first: (0,0,54,726,330) (0,0,64,640,320) (0,0,74,554,310) (0,0,96,42,288) (0,0,182,278,202) (0,0,192,128,192)
+[E=3840 k2=10, a prefiltered by the E=768 k2=10 verdict [0, 384]] E=3840 lenses=16 primes+2adic a-residues=10: survivors 0; alive a 0; (a,a3,c1) classes 0; c1 residues 0 v2-profile; reported tuples re-checked exactly: 0 bad of 0; build 5.01s total 69.72s

@@ -1,0 +1,71 @@
+== E1.1 B_3,2 relay (M_9/8, digits {3,7}): prediction R_max/B -> 1/2
+relay B= 1: seeds        2, R_max   0, R_max/B 0.000, mean R 0.000, P(R>=1) 0.0000
+relay B= 2: seeds        4, R_max   1, R_max/B 0.500, mean R 0.250, P(R>=1) 0.2500
+relay B= 3: seeds        7, R_max   2, R_max/B 0.667, mean R 0.571, P(R>=1) 0.4286
+relay B= 4: seeds       13, R_max   1, R_max/B 0.250, mean R 0.231, P(R>=1) 0.2308
+relay B= 5: seeds       28, R_max   2, R_max/B 0.400, mean R 0.357, P(R>=1) 0.2857
+relay B= 6: seeds       56, R_max   3, R_max/B 0.500, mean R 0.321, P(R>=1) 0.2500
+relay B= 7: seeds      112, R_max   3, R_max/B 0.429, mean R 0.384, P(R>=1) 0.2946
+relay B= 8: seeds      220, R_max   3, R_max/B 0.375, mean R 0.286, P(R>=1) 0.2364
+relay B= 9: seeds      450, R_max   6, R_max/B 0.667, mean R 0.396, P(R>=1) 0.2578
+relay B=10: seeds      898, R_max   4, R_max/B 0.400, mean R 0.366, P(R>=1) 0.2762
+relay B=11: seeds     1758, R_max   8, R_max/B 0.727, mean R 0.349, P(R>=1) 0.2531
+relay B=12: seeds     3574, R_max   5, R_max/B 0.417, mean R 0.337, P(R>=1) 0.2529
+relay B=13: seeds     7157, R_max   6, R_max/B 0.462, mean R 0.330, P(R>=1) 0.2516
+relay B=14: seeds    14327, R_max   7, R_max/B 0.500, mean R 0.334, P(R>=1) 0.2505
+relay B=15: seeds    28671, R_max   8, R_max/B 0.533, mean R 0.334, P(R>=1) 0.2499
+relay B=16: seeds    57352, R_max   8, R_max/B 0.500, mean R 0.332, P(R>=1) 0.2492
+relay B=17: seeds   114711, R_max   8, R_max/B 0.471, mean R 0.334, P(R>=1) 0.2500
+relay B=18: seeds   229381, R_max   8, R_max/B 0.444, mean R 0.333, P(R>=1) 0.2501
+relay B=19: seeds   458748, R_max   9, R_max/B 0.474, mean R 0.333, P(R>=1) 0.2497
+relay B=20: seeds   917612, R_max  10, R_max/B 0.500, mean R 0.334, P(R>=1) 0.2501
+
+== E1.2 B_5 relay (M_5/4, digits {1,3}): prediction R_max/B -> 1
+B5 relay B= 1: seeds        2, R_max   0, R_max/B 0.000, mean R 0.000, P(R>=1) 0.0000
+B5 relay B= 2: seeds        4, R_max   1, R_max/B 0.500, mean R 0.250, P(R>=1) 0.2500
+B5 relay B= 3: seeds        7, R_max   2, R_max/B 0.667, mean R 0.714, P(R>=1) 0.4286
+B5 relay B= 4: seeds       13, R_max   2, R_max/B 0.500, mean R 0.462, P(R>=1) 0.3846
+B5 relay B= 5: seeds       25, R_max   7, R_max/B 1.400, mean R 2.160, P(R>=1) 0.5600
+B5 relay B= 6: seeds       49, R_max   4, R_max/B 0.667, mean R 0.571, P(R>=1) 0.3878
+B5 relay B= 7: seeds       97, R_max   6, R_max/B 0.857, mean R 0.948, P(R>=1) 0.5052
+B5 relay B= 8: seeds      193, R_max   7, R_max/B 0.875, mean R 0.948, P(R>=1) 0.4819
+B5 relay B= 9: seeds      385, R_max   9, R_max/B 1.000, mean R 1.021, P(R>=1) 0.4961
+B5 relay B=10: seeds      769, R_max   9, R_max/B 0.900, mean R 1.027, P(R>=1) 0.4980
+B5 relay B=11: seeds     1537, R_max   9, R_max/B 0.818, mean R 0.995, P(R>=1) 0.5003
+B5 relay B=12: seeds     3073, R_max  10, R_max/B 0.833, mean R 0.997, P(R>=1) 0.4985
+B5 relay B=13: seeds     6145, R_max  11, R_max/B 0.846, mean R 0.996, P(R>=1) 0.4968
+B5 relay B=14: seeds    12289, R_max  11, R_max/B 0.786, mean R 1.000, P(R>=1) 0.5009
+B5 relay B=15: seeds    24577, R_max  13, R_max/B 0.867, mean R 0.996, P(R>=1) 0.5000
+B5 relay B=16: seeds    49153, R_max  16, R_max/B 1.000, mean R 0.998, P(R>=1) 0.4999
+B5 relay B=17: seeds    98305, R_max  14, R_max/B 0.824, mean R 1.004, P(R>=1) 0.5006
+B5 relay B=18: seeds   196609, R_max  18, R_max/B 1.000, mean R 1.002, P(R>=1) 0.5000
+B5 relay B=19: seeds   393217, R_max  16, R_max/B 0.842, mean R 1.005, P(R>=1) 0.5000
+B5 relay B=20: seeds   786433, R_max  23, R_max/B 1.150, mean R 0.997, P(R>=1) 0.4993
+
+== E1.3 half tube (M_3/2^+, prefix rule): prediction R_max/B -> log(3/2)/log(4/3) = 1.4094
+half tube B= 1: seeds       1, R_max   2, R_max/B 2.000, mean R 2.000, best total depth (321 convention) 4
+half tube B= 2: seeds       1, R_max   0, R_max/B 0.000, mean R 0.000, best total depth (321 convention) 3
+half tube B= 3: seeds       3, R_max   8, R_max/B 2.667, mean R 5.667, best total depth (321 convention) 12
+half tube B= 4: seeds       4, R_max   6, R_max/B 1.500, mean R 3.750, best total depth (321 convention) 11
+half tube B= 5: seeds       5, R_max   4, R_max/B 0.800, mean R 2.400, best total depth (321 convention) 10
+half tube B= 6: seeds       7, R_max  18, R_max/B 3.000, mean R 3.429, best total depth (321 convention) 25
+half tube B= 7: seeds      12, R_max  16, R_max/B 2.286, mean R 3.667, best total depth (321 convention) 24
+half tube B= 8: seeds      20, R_max  20, R_max/B 2.500, mean R 4.100, best total depth (321 convention) 29
+half tube B= 9: seeds      33, R_max  17, R_max/B 1.889, mean R 3.455, best total depth (321 convention) 27
+half tube B=10: seeds      46, R_max  14, R_max/B 1.400, mean R 3.435, best total depth (321 convention) 25
+half tube B=11: seeds      70, R_max  12, R_max/B 1.091, mean R 2.971, best total depth (321 convention) 24
+half tube B=12: seeds     100, R_max  15, R_max/B 1.250, mean R 3.030, best total depth (321 convention) 28
+half tube B=13: seeds     149, R_max  25, R_max/B 1.923, mean R 3.168, best total depth (321 convention) 39
+half tube B=14: seeds     227, R_max  23, R_max/B 1.643, mean R 2.771, best total depth (321 convention) 38
+half tube B=15: seeds     338, R_max  21, R_max/B 1.400, mean R 3.234, best total depth (321 convention) 37
+half tube B=16: seeds     505, R_max  19, R_max/B 1.188, mean R 2.996, best total depth (321 convention) 36
+half tube B=17: seeds     754, R_max  21, R_max/B 1.235, mean R 3.056, best total depth (321 convention) 39
+half tube B=18: seeds    1136, R_max  20, R_max/B 1.111, mean R 3.121, best total depth (321 convention) 39
+half tube B=19: seeds    1708, R_max  21, R_max/B 1.105, mean R 2.874, best total depth (321 convention) 41
+half tube B=20: seeds    2574, R_max  26, R_max/B 1.300, mean R 2.922, best total depth (321 convention) 47
+half tube B=21: seeds    3908, R_max  26, R_max/B 1.238, mean R 2.959, best total depth (321 convention) 48
+half tube B=22: seeds    5836, R_max  24, R_max/B 1.091, mean R 2.992, best total depth (321 convention) 47
+half tube B=23: seeds    8726, R_max  31, R_max/B 1.348, mean R 2.962, best total depth (321 convention) 55
+half tube B=24: seeds   13101, R_max  34, R_max/B 1.417, mean R 2.972, best total depth (321 convention) 59
+half tube B=25: seeds   19661, R_max  32, R_max/B 1.280, mean R 2.973, best total depth (321 convention) 58
+half tube B=26: seeds   29414, R_max  33, R_max/B 1.269, mean R 2.980, best total depth (321 convention) 60

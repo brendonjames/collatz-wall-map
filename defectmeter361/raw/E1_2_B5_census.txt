@@ -1,0 +1,24 @@
+(a) B5 cells c = 4..2000: 1997 cells
+    anchors per cell: [(0, 32), (1, 1298), (2, 667)]; longest anchor relay 12; cells where the real tube outlives every anchor: 1997 of 1997
+    real lifetime: min 3, median 26, max 5476 at c = 77
+    deepest cells (c, T_real, longest anchor, anchors): [(77, 5476, 1, 1), (96, 5475, 4, 1), (121, 5474, 3, 1), (151, 5473, 2, 1), (189, 5472, 1, 1), (236, 5471, 1, 2), (295, 5470, 3, 1), (369, 5469, 2, 1)]
+(b) multiscale on xi in [6, 518]: real survivor density after m cuts vs integer-shadow density 2 (2/5)^m (y0 < 2^20 relaying >= m)
+    m  1: real 0.800000  (4/5)^m 0.800000  integers relaying >= m: 524288 (exact 2^(20-m) = 524288)  integer density 8.000e-01  ratio 1.000e+00  2^(1-m) 1.000e+00
+    m  2: real 0.640000  (4/5)^m 0.640000  integers relaying >= m: 262144 (exact 2^(20-m) = 262144)  integer density 3.200e-01  ratio 5.000e-01  2^(1-m) 5.000e-01
+    m  3: real 0.512000  (4/5)^m 0.512000  integers relaying >= m: 131072 (exact 2^(20-m) = 131072)  integer density 1.280e-01  ratio 2.500e-01  2^(1-m) 2.500e-01
+    m  4: real 0.409600  (4/5)^m 0.409600  integers relaying >= m: 65536 (exact 2^(20-m) = 65536)  integer density 5.120e-02  ratio 1.250e-01  2^(1-m) 1.250e-01
+    m  5: real 0.328170  (4/5)^m 0.327680  integers relaying >= m: 32768 (exact 2^(20-m) = 32768)  integer density 2.048e-02  ratio 6.241e-02  2^(1-m) 6.250e-02
+    m  6: real 0.262972  (4/5)^m 0.262144  integers relaying >= m: 16384 (exact 2^(20-m) = 16384)  integer density 8.192e-03  ratio 3.115e-02  2^(1-m) 3.125e-02
+    m  7: real 0.212023  (4/5)^m 0.209715  integers relaying >= m: 8192 (exact 2^(20-m) = 8192)  integer density 3.277e-03  ratio 1.545e-02  2^(1-m) 1.562e-02
+    m  8: real 0.171245  (4/5)^m 0.167772  integers relaying >= m: 4096 (exact 2^(20-m) = 4096)  integer density 1.311e-03  ratio 7.654e-03  2^(1-m) 7.812e-03
+    m  9: real 0.137188  (4/5)^m 0.134218  integers relaying >= m: 2048 (exact 2^(20-m) = 2048)  integer density 5.243e-04  ratio 3.822e-03  2^(1-m) 3.906e-03
+    m 10: real 0.109095  (4/5)^m 0.107374  integers relaying >= m: 1024 (exact 2^(20-m) = 1024)  integer density 2.097e-04  ratio 1.922e-03  2^(1-m) 1.953e-03
+    m 11: real 0.086625  (4/5)^m 0.085899  integers relaying >= m: 511 (exact 2^(20-m) = 512)  integer density 8.372e-05  ratio 9.665e-04  2^(1-m) 9.766e-04
+    m 12: real 0.068333  (4/5)^m 0.068719  integers relaying >= m: 254 (exact 2^(20-m) = 256)  integer density 3.329e-05  ratio 4.872e-04  2^(1-m) 4.883e-04
+(c) the record cell [108252, 108253] (xi_B5* = 108252.642333682934...)
+    anchor y0 = 108249: relays 1 steps, depth-1 shadow [108250.400000, 108252.000000], contains xi_B5*: False
+    anchor y0 = 108251: relays 1 steps, depth-1 shadow [108252.000000, 108253.600000], contains xi_B5*: True
+(d) 31, 37, 61
+    y0 = 31: relay LLl (3 steps), stops at z = 64 = 0 mod 4 (y = 62)
+    y0 = 37: relay lLL (3 steps), stops at z = 76 = 0 mod 4 (y = 74)
+    y0 = 61: relay lll (3 steps), stops at z = 124 = 0 mod 4 (y = 122)

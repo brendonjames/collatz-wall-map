@@ -1,0 +1,24 @@
+C1 planted c != 1 tails
+  L = 36, k = 6: planted c (odd, 54 bits) with c*2^n = weight-16 Y at one tail class: table min S3 = 16  (S3(Y mod M) = 16) -> ALIVE (not falsely killed)
+  L = 36, k = 6: planted c (odd, 54 bits) with c*2^n = weight-16 Y at one tail class: table min S3 = 14  (S3(Y mod M) = 14) -> ALIVE (not falsely killed)
+  L = 72, k = 12: planted c (odd, 109 bits) with c*2^n = weight-16 Y at one tail class: table min S3 = 16  (S3(Y mod M) = 16) -> ALIVE (not falsely killed)
+  L = 72, k = 12: planted c (odd, 111 bits) with c*2^n = weight-16 Y at one tail class: table min S3 = 16  (S3(Y mod M) = 16) -> ALIVE (not falsely killed)
+C2 true small solutions
+  L = 36: n = 0: 2^n mod M = 1, S3 = 1 = wt3(2^n) = 1;  v3(n) = inf;  2^n = 0 mod 2^4? False  -> outside the candidate set (2-part)
+  L = 36: n = 2: 2^n mod M = 4, S3 = 2 = wt3(2^n) = 2;  v3(n) = 0;  2^n = 0 mod 2^4? False  -> outside the candidate set (2-part)
+  L = 36: n = 8: 2^n mod M = 256, S3 = 4 = wt3(2^n) = 4;  v3(n) = 0;  2^n = 0 mod 2^4? True  -> in a shallow class
+  L = 72: n = 0: 2^n mod M = 1, S3 = 1 = wt3(2^n) = 1;  v3(n) = inf;  2^n = 0 mod 2^5? False  -> outside the candidate set (2-part)
+  L = 72: n = 2: 2^n mod M = 4, S3 = 2 = wt3(2^n) = 2;  v3(n) = 0;  2^n = 0 mod 2^5? False  -> outside the candidate set (2-part)
+  L = 72: n = 8: 2^n mod M = 256, S3 = 4 = wt3(2^n) = 4;  v3(n) = 0;  2^n = 0 mod 2^5? True  -> in a shallow class
+C3 reachability at the floor (L = 36)
+  X* = 201100220001002220000011020102200000 (S3 = 24); exponents [5, 6, 8, 10, 12, 13, 19, 20, 21, 24, 28, 29, 32, 33, 35, 41, 42, 46, 55, 56, 57, 64, 65, 71]; distinct: True; N mod M == X*: True; wt3(N) = 24  -> the fold alone cannot rule out weight 24 on this class: the floor is sharp
+C4 base-4 commensurable
+  L = 6: S4(4^m mod (4^L - 1)) over m < 300 = {1}  -> floor 1 at every depth: no information (rate 1, PASS)
+  L = 12: S4(4^m mod (4^L - 1)) over m < 300 = {1}  -> floor 1 at every depth: no information (rate 1, PASS)
+  L = 18: S4(4^m mod (4^L - 1)) over m < 300 = {1}  -> floor 1 at every depth: no information (rate 1, PASS)
+C5 relaxed anchors
+  n = 20: S3(2^n) = 14, S3(2^n mod 3^36 - 1) = 14, v3(n) = 0: carry-drop holds (True); not a deep tail class (needs v3 >= 6)
+  n = 24: S3(2^n) = 10, S3(2^n mod 3^36 - 1) = 10, v3(n) = 1: carry-drop holds (True); not a deep tail class (needs v3 >= 6)
+  n = 26: S3(2^n) = 14, S3(2^n mod 3^36 - 1) = 14, v3(n) = 0: carry-drop holds (True); not a deep tail class (needs v3 >= 6)
+  n = 36: S3(2^n) = 18, S3(2^n mod 3^36 - 1) = 18, v3(n) = 2: carry-drop holds (True); not a deep tail class (needs v3 >= 6)
+SELFTEST PASSED

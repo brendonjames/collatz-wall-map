@@ -1,0 +1,30 @@
+RAYS on B3,2: R(m, round(x m)) for slopes x
+  x = 0.6: 10:0 14:0 18:0 22:0 26:0 30:0 34:0 38:0 42:0 46:0 50:0 54:0 58:0 62:0 66:0 70:0 74:0 78:0   log-slope (2nd third -> last) +nan/step
+  x = 0.65: 10:0 14:0 18:0 22:0 26:0 30:0 34:0 38:0 42:0 46:0 50:0 54:0.000822 58:0 62:0.000266 66:0.00111 70:0.00214 74:0.00152   log-slope (2nd third -> last) +nan/step
+  x = 0.7: 10:0 14:0 18:0 22:0 26:0 30:0 34:0 38:0.000682 42:0 46:0.00216 50:0.00342 54:0.0041 58:0.0048 62:0.00393 66:0.00433 70:0.00497   log-slope (2nd third -> last) +nan/step
+  x = 0.8: 10:0 14:0 18:0 22:0.00771 26:0.00741 30:0.00944 34:0.0104 38:0.0123 42:0.0192 46:0.0193 50:0.0194 54:0.0196 58:0.0197   log-slope (2nd third -> last) +0.0305/step
+  x = 0.9: 10:0 14:0.0316 18:0.013 22:0.0342 26:0.0326 30:0.0467 34:0.0575 38:0.051 42:0.0586 46:0.0532 50:0.0592 54:0.0644   log-slope (2nd third -> last) +0.0243/step
+  x = 1.0: 10:0.0698 14:0.0711 18:0.102 22:0.11 26:0.112 30:0.115 34:0.117 38:0.119 42:0.121 46:0.123   log-slope (2nd third -> last) +0.0049/step
+  x = 1.2: 10:0.194 14:0.288 18:0.31 22:0.274 26:0.297 30:0.314 34:0.326 38:0.337   log-slope (2nd third -> last) +0.0041/step
+
+Positive ghost B3,2P (exact histograms to m = 28)
+  rho = 1/2: m=8: Z=3.9334e-01 (Z/rho^3 = 3.147), m=16: Z=4.4428e-01 (Z/rho^3 = 3.554), m=24: Z=4.6922e-01 (Z/rho^3 = 3.754), m=28: Z=4.3998e-01 (Z/rho^3 = 3.520);  min_w at m=28: 3
+  rho = 1/4: m=8: Z=2.1472e-02 (Z/rho^3 = 1.374), m=16: Z=2.1660e-02 (Z/rho^3 = 1.386), m=24: Z=2.1685e-02 (Z/rho^3 = 1.388), m=28: Z=2.1391e-02 (Z/rho^3 = 1.369);  min_w at m=28: 3
+  rho = 1/8: m=8: Z=2.2380e-03 (Z/rho^3 = 1.146), m=16: Z=2.2417e-03 (Z/rho^3 = 1.148), m=24: Z=2.2417e-03 (Z/rho^3 = 1.148), m=28: Z=2.2378e-03 (Z/rho^3 = 1.146);  min_w at m=28: 3
+  rho = 1/16: m=8: Z=2.6049e-04 (Z/rho^3 = 1.067), m=16: Z=2.6055e-04 (Z/rho^3 = 1.067), m=24: Z=2.6055e-04 (Z/rho^3 = 1.067), m=28: Z=2.6049e-04 (Z/rho^3 = 1.067);  min_w at m=28: 3
+  => Z_m >= rho^3 at every m: f_m(rho) >= 3 ln(rho)/m -> 0 (decay rate 0 at every rho: total condensation onto the ghost word).
+
+B5,2: b = 3, c_step = 0.521857, rho_f = 0.210584;  Z_m(1/2)/G^m at m = 20..26 step 2: 0.1600, 0.1608, 0.1608, 0.1606;  s_min(26) = 20 vs c_step m = 13.57
+B5,3: b = 4, c_step = 0.858007, rho_f = 0.273077;  Z_m(1/2)/G^m at m = 14..20 step 2: 0.2877, 0.2942, 0.3021, 0.2972;  s_min(20) = 23 vs c_step m = 17.16
+B5: b = 2, c_step = 0.220056, rho_f = 0.123631;  Z_m(1/2)/G^m at m = 26..32 step 2: 0.3666, 0.3667, 0.3666, 0.3666;  s_min(32) = 11 vs c_step m = 7.04
+
+Negative ghosts on B3,2 (full histograms to m = 30): weight of the all-L word r = 8^m - 5 and all-L' word r = 8^m - 9
+  m = 10: S2(8^m - 5) = 29 = 3m - 1, S2(8^m - 9) = 29 = 3m - 1;  histogram top weight 29, count there 2;  share of Z_m(1/2) from w >= 3m - 2: 7.07e-07
+  m = 20: S2(8^m - 5) = 59 = 3m - 1, S2(8^m - 9) = 59 = 3m - 1;  histogram top weight 59, count there 2;  share of Z_m(1/2) from w >= 3m - 2: 2.95e-15
+  m = 30: S2(8^m - 5) = 89 = 3m - 1, S2(8^m - 9) = 89 = 3m - 1;  histogram top weight 89, count there 2;  share of Z_m(1/2) from w >= 3m - 2: 1.50e-23
+  => the negative ghosts are the coldest words in the tree (rho^(3m-1)); they cannot freeze the low-weight side.
+
+3x+1 single spine: x odd runs exactly a = v2(x+1) consecutive (3x+1)/2 steps, so a run of >= m+1 steps <-> x = -1 mod 2^(m+1)
+  m = 4: odd r < 2^(4+2) with an odd run >= 5: residues mod 2^(4+1) = [31] (= 2^(4+1) - 1 only);  one node per depth, weight 5: Z = rho^(5), f = ln rho at every rho (frozen everywhere, zero entropy, no bulk)
+  m = 8: odd r < 2^(8+2) with an odd run >= 9: residues mod 2^(8+1) = [511] (= 2^(8+1) - 1 only);  one node per depth, weight 9: Z = rho^(9), f = ln rho at every rho (frozen everywhere, zero entropy, no bulk)
+  m = 12: odd r < 2^(12+2) with an odd run >= 13: residues mod 2^(12+1) = [8191] (= 2^(12+1) - 1 only);  one node per depth, weight 13: Z = rho^(13), f = ln rho at every rho (frozen everywhere, zero entropy, no bulk)

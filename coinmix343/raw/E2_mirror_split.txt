@@ -1,0 +1,6 @@
+B32 1_2 sup d all m 0.0757 (at m=6)  sup d m>=12 0.0231  d at 32 0.0005 q at 32 0.4999  sup q 1.000
+B32 1_4 sup d all m 0.1989 (at m=4)  sup d m>=12 0.0770  d at 32 -0.0007 q at 32 0.4814  sup q 1.000
+B32P 1_2 sup d all m 0.5681 (at m=4)  sup d m>=12 0.3655  d at 32 0.3655 q at 32 0.5940  sup q 1.000
+B32P 1_4 sup d all m 0.7920 (at m=4)  sup d m>=12 0.7734  d at 32 0.7483 q at 32 0.7641  sup q 1.000
+B52 1_2 sup d all m 0.5035 (at m=4)  sup d m>=12 0.0447  d at 32 -0.0003 q at 32 0.5005  sup q 0.875
+B52 1_4 sup d all m 0.6732 (at m=4)  sup d m>=12 0.1523  d at 32 0.0220 q at 32 0.4843  sup q 0.954

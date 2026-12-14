@@ -1,0 +1,3 @@
+# planted: E = 3840; lens primes [5, 7, 11, 13, 17, 31, 41, 61, 97, 193, 241, 257, 641, 769, 7681, 15361]; 2-adic lens mod 2^10; build 16.6s
+planted identities (K replaced so the equation is TRUE at a known tuple, a + 9 >= k): planted tuple found by the sieve 20/20
+[174.9s]

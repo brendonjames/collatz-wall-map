@@ -1,0 +1,17 @@
+anchor: 2^9 + 1 + 2(3^3 + 3^4 + 3^6 + ... + 3^11) = 531441 = 3^12 ? True
+trits of 2^8 padded to D = 12 (low first): [1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+  prime 19: 3-clock 18, 2-clock 18
+  prime 41: 3-clock 8, 2-clock 20
+  prime 193: 3-clock 16, 2-clock 96
+  prime 257: 3-clock 256, 2-clock 16
+  v2(3^u - 1) = 1 (u odd), 2 + v2(u) (u even): checked u < 4000, 0 failures
+LEMMA (PROVED).  For every D0 >= 0 and all u, v >= 1:  3^D0 (3^u - 1) != 2^9 (2^v - 1).
+  1. 2^v - 1 is odd, so v2(3^u - 1) = 9: u is even and v2(u) = 7 exactly.
+  2. 16 | u and the 3-clock of 193 is 16, so 193 | 3^u - 1, so 193 | 2^v - 1, so the 2-clock 96 divides v: 16 | v.
+  3. The 2-clock of 257 is 16, so 257 | 2^v - 1, so 257 | 3^u - 1, so the 3-clock 256 divides u: v2(u) >= 8. Contradiction.
+  (19 and 41 are not needed: the 2-adic ceiling v2(u) = 7 alone feeds 193.)  D0 never enters, so the lemma kills the off-anchor
+  lift of 2^8 padded to ANY length, i.e. for every co-weight s >= 2 at once, and the anchor 2^0, 2^2 paddings die to the 2^6 lens.
+  box check D0 < 40, u < 300: 0 solutions
+  padded anchor n = 0: zeros (1, 2, 3, 4, 5, 6, 7, 8), D = 9: identity holds? True;  2^(n+1) = 2 is 0 mod 2^6? False
+  padded anchor n = 2: zeros (2, 3, 4, 5, 6, 7, 8, 9), D = 10: identity holds? True;  2^(n+1) = 8 is 0 mod 2^6? False
+  padded anchor n = 8: zeros (3, 4, 6, 7, 8, 9, 10, 11), D = 12: identity holds? True;  2^(n+1) = 512 is 0 mod 2^6? True

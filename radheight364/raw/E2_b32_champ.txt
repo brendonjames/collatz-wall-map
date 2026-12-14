@@ -1,0 +1,40 @@
+# orbit b32_champ: identity p^U z0 + C_t = q^K z_t, positive coprime triple after dividing by the gcd; q_traj = log C / log rad(ABC)
+t=1: gcd g = 1, height 230 bits, q_traj = 0.503126, log rad / log(ABC) = 0.9888
+t=2: gcd g = 1, height 233 bits, q_traj = 0.505361, log rad / log(ABC) = 0.9759
+t=3: gcd g = 9, height 233 bits, q_traj = 0.507780, log rad / log(ABC) = 0.9696
+t=4: (unfactored within 15s)  height 239 bits
+t=5: gcd g = 1, height 242 bits, q_traj = 0.513408, log rad / log(ABC) = 0.9404
+t=6: gcd g = 1, height 246 bits, q_traj = 0.516298, log rad / log(ABC) = 0.9295
+t=7: gcd g = 9, height 246 bits, q_traj = 0.524048, log rad / log(ABC) = 0.9153
+t=8: gcd g = 1, height 252 bits, q_traj = 0.521948, log rad / log(ABC) = 0.9088
+t=9: (unfactored within 15s)  height 255 bits
+t=10: gcd g = 9, height 255 bits, q_traj = 0.527928, log rad / log(ABC) = 0.8934
+t=15: (unfactored within 15s)  height 274 bits
+t=19: (unfactored within 15s)  height 284 bits
+t=20: gcd g = 9, height 287 bits, q_traj = 0.554743, log rad / log(ABC) = 0.8123
+t=24: (unfactored within 15s)  height 303 bits
+t=26: (unfactored within 15s)  height 309 bits
+t=28: (unfactored within 15s)  height 315 bits
+t=30: gcd g = 1, height 322 bits, q_traj = 0.581333, log rad / log(ABC) = 0.7465
+t=34: (unfactored within 15s)  height 334 bits
+t=37: (unfactored within 15s)  height 344 bits
+t=40: (unfactored within 15s)  height 353 bits
+t=41: (unfactored within 15s)  height 353 bits
+t=45: (unfactored within 15s)  height 366 bits
+t=47: (unfactored within 15s)  height 372 bits
+t=50: gcd g = 1, height 385 bits, q_traj = 0.617520, log rad / log(ABC) = 0.6694
+t=52: (unfactored within 15s)  height 388 bits
+t=53: (unfactored within 15s)  height 391 bits
+t=55: (unfactored within 15s)  height 401 bits
+t=56: (unfactored within 15s)  height 401 bits
+t=59: (unfactored within 15s)  height 410 bits
+t=60: gcd g = 1, height 417 bits, q_traj = 0.636650, log rad / log(ABC) = 0.6377
+t=63: (unfactored within 15s)  height 426 bits
+t=64: (unfactored within 15s)  height 426 bits
+t=65: (unfactored within 15s)  height 429 bits
+t=68: (unfactored within 15s)  height 442 bits
+t=69: (unfactored within 15s)  height 442 bits
+t=70: (unfactored within 15s)  height 445 bits
+t=73: (unfactored within 15s)  height 458 bits
+t=77: (unfactored within 15s)  height 467 bits
+SUMMARY b32_champ: 52 of 78 prefixes factored; q_traj max 0.665058, last 0.665058, mean of last 20 0.636453

@@ -1,0 +1,38 @@
+B32 m=12 rho=1/2: X_Gibbs=0.26676 X_unif=0.252197 cov=+0.01457 (chars +0.01457);  Var(f/Ef)=12.109;  CS global=3.812  CS levelwise=3.103  phase-blind sum|FG|=1.167;  margin to 2/3: 0.4145
+B32 m=12 rho=1/4: X_Gibbs=0.26810 X_unif=0.252197 cov=+0.01590 (chars +0.01590);  Var(f/Ef)=276.863;  CS global=18.230  CS levelwise=15.370  phase-blind sum|FG|=7.610;  margin to 2/3: 0.4145
+B32 m=16 rho=1/2: X_Gibbs=0.26032 X_unif=0.249619 cov=+0.01071 (chars +0.01071);  Var(f/Ef)=29.189;  CS global=5.884  CS levelwise=4.755  phase-blind sum|FG|=1.561;  margin to 2/3: 0.4170
+B32 m=16 rho=1/4: X_Gibbs=0.10532 X_unif=0.249619 cov=-0.14430 (chars -0.14430);  Var(f/Ef)=984.519;  CS global=34.170  CS levelwise=28.840  phase-blind sum|FG|=11.646;  margin to 2/3: 0.4170
+B32 m=20 rho=1/2: X_Gibbs=0.24586 X_unif=0.250037 cov=-0.00418 (chars -0.00418);  Var(f/Ef)=77.927;  CS global=9.620  CS levelwise=7.700  phase-blind sum|FG|=1.743;  margin to 2/3: 0.4166
+    cov by level l=1..10: -0.0001 -0.0000 -0.0002 -0.0000 +0.0029 -0.0017 -0.0008 -0.0009 -0.0021 +0.0009
+    tilt L2 by level   : 0.431 0.977 2.198 2.961 5.115 7.221 9.935 11.406 11.293 9.809 ... total 77.927
+    coin L2 by level   : 0.000 0.000 0.001 0.000 0.025 0.007 0.225 0.027 0.485 0.023 ... total 1.188
+B32 m=20 rho=1/4: X_Gibbs=0.28512 X_unif=0.250037 cov=+0.03508 (chars +0.03508);  Var(f/Ef)=5621.535;  CS global=81.710  CS levelwise=68.052  phase-blind sum|FG|=18.102;  margin to 2/3: 0.4166
+B32P m=12 rho=1/2: X_Gibbs=0.77045 X_unif=0.247070 cov=+0.52338 (chars +0.52338);  Var(f/Ef)=499.128;  CS global=24.210  CS levelwise=18.879  phase-blind sum|FG|=10.989;  margin to 2/3: 0.4196
+B32P m=12 rho=1/4: X_Gibbs=1.54323 X_unif=0.247070 cov=+1.29616 (chars +1.29616);  Var(f/Ef)=2326.004;  CS global=52.263  CS levelwise=42.767  phase-blind sum|FG|=27.050;  margin to 2/3: 0.4196
+B32P m=16 rho=1/2: X_Gibbs=0.69127 X_unif=0.250290 cov=+0.44098 (chars +0.44098);  Var(f/Ef)=7190.511;  CS global=92.456  CS levelwise=70.464  phase-blind sum|FG|=23.979;  margin to 2/3: 0.4164
+B32P m=16 rho=1/4: X_Gibbs=1.45686 X_unif=0.250290 cov=+1.20657 (chars +1.20657);  Var(f/Ef)=36396.289;  CS global=208.010  CS levelwise=166.947  phase-blind sum|FG|=63.443;  margin to 2/3: 0.4164
+B32P m=20 rho=1/2: X_Gibbs=0.75840 X_unif=0.250020 cov=+0.50838 (chars +0.50838);  Var(f/Ef)=106334.669;  CS global=355.362  CS levelwise=294.220  phase-blind sum|FG|=86.832;  margin to 2/3: 0.4166
+    cov by level l=1..10: +0.0030 -0.0048 -0.0109 -0.0129 -0.0183 -0.0130 +0.0549 +0.0141 +0.1030 +0.0264
+    tilt L2 by level   : 12.952 88.847 405.087 1350.865 3473.592 7108.857 11813.102 16147.781 18306.124 17284.958 ... total 106334.669
+    coin L2 by level   : 0.000 0.000 0.001 0.001 0.024 0.006 0.122 0.019 0.341 0.026 ... total 1.188
+B32P m=20 rho=1/4: X_Gibbs=1.54488 X_unif=0.250020 cov=+1.29486 (chars +1.29486);  Var(f/Ef)=582443.581;  CS global=831.688  CS levelwise=699.910  phase-blind sum|FG|=234.362;  margin to 2/3: 0.4166
+B52 m=12 rho=1/2: X_Gibbs=0.27527 X_unif=0.242676 cov=+0.03259 (chars +0.03259);  Var(f/Ef)=6.971;  CS global=2.871  CS levelwise=2.494  phase-blind sum|FG|=0.974;  margin to 2/3: 0.4240
+B52 m=12 rho=1/4: X_Gibbs=0.27252 X_unif=0.242676 cov=+0.02985 (chars +0.02985);  Var(f/Ef)=99.927;  CS global=10.869  CS levelwise=10.364  phase-blind sum|FG|=4.890;  margin to 2/3: 0.4240
+B52 m=16 rho=1/2: X_Gibbs=0.27484 X_unif=0.250961 cov=+0.02387 (chars +0.02387);  Var(f/Ef)=29.005;  CS global=5.869  CS levelwise=5.352  phase-blind sum|FG|=1.580;  margin to 2/3: 0.4157
+B52 m=16 rho=1/4: X_Gibbs=0.29690 X_unif=0.250961 cov=+0.04593 (chars +0.04593);  Var(f/Ef)=1126.703;  CS global=36.581  CS levelwise=35.711  phase-blind sum|FG|=11.992;  margin to 2/3: 0.4157
+B52 m=20 rho=1/2: X_Gibbs=0.25408 X_unif=0.249997 cov=+0.00408 (chars +0.00408);  Var(f/Ef)=102.174;  CS global=11.016  CS levelwise=10.389  phase-blind sum|FG|=1.718;  margin to 2/3: 0.4167
+    cov by level l=1..10: +0.0000 -0.0001 +0.0006 -0.0013 -0.0037 -0.0013 +0.0034 +0.0007 +0.0033 +0.0017
+    tilt L2 by level   : 0.213 0.950 1.758 3.164 5.975 9.822 12.656 15.304 15.803 14.096 ... total 102.174
+    coin L2 by level   : 0.000 0.000 0.000 0.003 0.005 0.095 0.075 0.338 0.196 0.239 ... total 1.188
+B52 m=20 rho=1/4: X_Gibbs=0.15939 X_unif=0.249997 cov=-0.09060 (chars -0.09060);  Var(f/Ef)=13065.957;  CS global=124.573  CS levelwise=120.074  phase-blind sum|FG|=25.462;  margin to 2/3: 0.4167
+unweighted coin counts B32 m=12: [1035, 1012, 1012, 1037]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 1023, 1024, 1024, 1025);  N3 - N0 = 2
+unweighted coin counts B32 m=16: [16361, 16406, 16406, 16363]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 16383, 16384, 16384, 16385);  N3 - N0 = 2
+unweighted coin counts B32 m=20: [262185, 262102, 262102, 262187]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 262143, 262144, 262144, 262145);  N3 - N0 = 2
+unweighted coin counts B32P m=12: [1012, 1036, 1036, 1012]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 1023, 1024, 1024, 1025);  N3 - N0 = 0
+unweighted coin counts B32P m=16: [16403, 16365, 16365, 16403]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 16383, 16384, 16384, 16385);  N3 - N0 = 0
+unweighted coin counts B32P m=20: [262165, 262123, 262123, 262165]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 262143, 262144, 262144, 262145);  N3 - N0 = 0
+unweighted coin counts B52 m=12: [1013, 1022, 1029, 1032]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 1023, 1024, 1024, 1025);  N3 - N0 = 19
+unweighted coin counts B52 m=16: [16402, 16392, 16385, 16357]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 16383, 16384, 16384, 16385);  N3 - N0 = -45
+unweighted coin counts B52 m=20: [262179, 262136, 262044, 262217]   (brief: 2^(m-2) -1, 2^(m-2), 2^(m-2), 2^(m-2)+1 = 262143, 262144, 262144, 262145);  N3 - N0 = 38
+mirror B32 m=12: S2(r) from the subset-sum formula vs scanner: 0 mismatches;  S2(r_mirror) = 3m - S2(r+13): 0 mismatches;  coin c -> 3 - c off the ghost words: 0 mismatches;  max carries of r+13 = 36
+mirror B32 m=16: S2(r) from the subset-sum formula vs scanner: 0 mismatches;  S2(r_mirror) = 3m - S2(r+13): 0 mismatches;  coin c -> 3 - c off the ghost words: 0 mismatches;  max carries of r+13 = 48

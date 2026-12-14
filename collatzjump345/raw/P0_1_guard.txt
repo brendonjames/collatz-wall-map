@@ -1,0 +1,5 @@
+(a) affine jump identity: 4096 residues x 8 random q (200 bits): failures 0
+(b) superadditivity FL[a+b] >= FL[a]+FL[b], a+b <= 3000: failures 0
+    distinct offset patterns D_U(0..12) over U < 12087: 13
+(c) guard soundness over every offset pattern, all r, slack 0..11: guarded jumps checked 431561 violations 0
+(d) guard refusals 207415 of which the 12 steps would have stayed inside anyway 27086 (13.06%: these fall back to exact single steps, so nothing is lost)

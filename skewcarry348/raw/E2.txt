@@ -1,0 +1,93 @@
+== E2.1 the shift-defect cocycle omega(x, y) = S(x+y) - S(x) - S(y), and the 2-cocycle relation
+M_3/2^+ (ceiling, x->ceil(3x/2)): integer relation failures 0/5000; string-coordinate relation failures (60 digits) 0/300; defect values seen: [-1, 0]
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): integer relation failures 0/5000; string-coordinate relation failures (60 digits) 0/300; defect values seen: [-1, 0]
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): integer relation failures 0/5000; string-coordinate relation failures (60 digits) 0/300; defect values seen: [-2, -1, 0]
+M_3x+1 (parity chart): integer relation failures 0/5000; string-coordinate relation failures (60 digits) 0/300; defect values seen: unbounded
+M_5x+1 (parity chart): integer relation failures 0/5000; string-coordinate relation failures (60 digits) 0/300; defect values seen: unbounded
+omega = S(x+y) - S(x) - S(y) is the coboundary of the 1-cochain S: the relation holds for ANY map S.
+variable slope m: defect = 0 (even,even); ((m-1)/2) x (x even, y odd); ((m-1)/2) y (x odd, y even); -((m-1)/2)(x+y) - 1 (odd,odd)
+   M_3x+1 (parity chart): formula failures 0/20000
+   M_5x+1 (parity chart): formula failures 0/20000
+
+== E2.2 the periodic balance identity (2^L - p^U) x_0 = sum_t p^(U - u_(t+1)) 2^t e_t
+(u_(t+1) = odd steps among 0..t; constant-slope rings use p each step and U = L)
+M_3x+1 (parity chart): x0 = -1, L = 1, word 1, q^L - p^U = -1, lhs 1, rhs 1, equal True
+M_3x+1 (parity chart): x0 = -5, L = 3, word 110, q^L - p^U = -1, lhs 5, rhs 5, equal True
+M_3x+1 (parity chart): x0 = -17, L = 11, word 11110111000, q^L - p^U = -139, lhs 2363, rhs 2363, equal True
+M_3x+1 (parity chart): x0 = 19/5, L = 5, word 11100, q^L - p^U = 5, lhs 19, rhs 19, equal True
+M_3x+1 (parity chart): x0 = 76/5, L = 5, word 00111, q^L - p^U = 5, lhs 76, rhs 76, equal True
+M_3x+1 (parity chart): x0 = 251/13, L = 8, word 11101100, q^L - p^U = 13, lhs 251, rhs 251, equal True
+M_3x+1 (parity chart): x0 = 1, L = 2, word 10, q^L - p^U = 1, lhs 1, rhs 1, equal True
+M_3/2^+ (ceiling, x->ceil(3x/2)): x0 = -9/19, L = 3, word 100, q^L - p^U = -19, lhs 9, rhs 9, equal True
+M_3/2^+ (ceiling, x->ceil(3x/2)): x0 = -1, L = 1, word 1, q^L - p^U = -1, lhs 1, rhs 1, equal True
+M_5x+1 (parity chart): x0 = 13, L = 7, word 1110000, q^L - p^U = 3, lhs 39, rhs 39, equal True
+M_5x+1 (parity chart): x0 = 17, L = 7, word 1100100, q^L - p^U = 3, lhs 51, rhs 51, equal True
+M_5x+1 (parity chart): x0 = 1, L = 5, word 11000, q^L - p^U = 7, lhs 7, rhs 7, equal True
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): x0 = -5, L = 1, word 3, q^L - p^U = -1, lhs 5, rhs 5, equal True
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): x0 = -9, L = 1, word 7, q^L - p^U = -1, lhs 9, rhs 9, equal True
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): x0 = -3, L = 1, word 1, q^L - p^U = -1, lhs 3, rhs 3, equal True
+
+== E2.3 cycle census: every periodic word of length L <= 22, x0 = N(word)/(2^L - m^U); which are integers?
+-- M_3x+1 (parity chart): 8388606 words of length 1..22, 7286512 with 2^L > m^U; primitive integer solutions 18 (all verified by running the map: True)
+   positive integer cycles (min element, length): [(1, 2)]
+   negative integer cycles (max element, length): [(-17, 11), (-5, 3), (-1, 1)]
+   zero: [(1, 0, '0', 0, 1, True)]
+   L= 1 U= 1 2^L-m^U=          -1 word 1 x0=-1
+   L= 1 U= 0 2^L-m^U=           1 word 0 x0=0
+   L= 2 U= 1 2^L-m^U=           1 word 10 x0=1
+   L= 2 U= 1 2^L-m^U=           1 word 01 x0=2
+   L= 3 U= 2 2^L-m^U=          -1 word 011 x0=-10
+   L= 3 U= 2 2^L-m^U=          -1 word 101 x0=-7
+   L= 3 U= 2 2^L-m^U=          -1 word 110 x0=-5
+   L=11 U= 7 2^L-m^U=        -139 word 00011110111 x0=-136
+   L=11 U= 7 2^L-m^U=        -139 word 10001111011 x0=-91
+   L=11 U= 7 2^L-m^U=        -139 word 01110001111 x0=-82
+   L=11 U= 7 2^L-m^U=        -139 word 00111101110 x0=-68
+   L=11 U= 7 2^L-m^U=        -139 word 11000111101 x0=-61
+   L=11 U= 7 2^L-m^U=        -139 word 10111000111 x0=-55
+   L=11 U= 7 2^L-m^U=        -139 word 11100011110 x0=-41
+   L=11 U= 7 2^L-m^U=        -139 word 11011100011 x0=-37
+   L=11 U= 7 2^L-m^U=        -139 word 01111011100 x0=-34
+   L=11 U= 7 2^L-m^U=        -139 word 11101110001 x0=-25
+   L=11 U= 7 2^L-m^U=        -139 word 11110111000 x0=-17
+-- M_5x+1 (parity chart): 8388606 words of length 1..22, 2368164 with 2^L > m^U; primitive integer solutions 22 (all verified by running the map: True)
+   positive integer cycles (min element, length): [(1, 5), (13, 7), (17, 7)]
+   negative integer cycles (max element, length): [(-1, 2)]
+   zero: [(1, 0, '0', 0, 1, True)]
+   L= 1 U= 0 2^L-m^U=           1 word 0 x0=0
+   L= 2 U= 1 2^L-m^U=          -1 word 01 x0=-2
+   L= 2 U= 1 2^L-m^U=          -1 word 10 x0=-1
+   L= 5 U= 2 2^L-m^U=           7 word 11000 x0=1
+   L= 5 U= 2 2^L-m^U=           7 word 01100 x0=2
+   L= 5 U= 2 2^L-m^U=           7 word 10001 x0=3
+   L= 5 U= 2 2^L-m^U=           7 word 00110 x0=4
+   L= 5 U= 2 2^L-m^U=           7 word 00011 x0=8
+   L= 7 U= 3 2^L-m^U=           3 word 1110000 x0=13
+   L= 7 U= 3 2^L-m^U=           3 word 1100100 x0=17
+   L= 7 U= 3 2^L-m^U=           3 word 0111000 x0=26
+   L= 7 U= 3 2^L-m^U=           3 word 1001100 x0=27
+   L= 7 U= 3 2^L-m^U=           3 word 1100001 x0=33
+   L= 7 U= 3 2^L-m^U=           3 word 0110010 x0=34
+   L= 7 U= 3 2^L-m^U=           3 word 1001001 x0=43
+   L= 7 U= 3 2^L-m^U=           3 word 0011100 x0=52
+   L= 7 U= 3 2^L-m^U=           3 word 0100110 x0=54
+   L= 7 U= 3 2^L-m^U=           3 word 0011001 x0=68
+   L= 7 U= 3 2^L-m^U=           3 word 1000011 x0=83
+   L= 7 U= 3 2^L-m^U=           3 word 0001110 x0=104
+   L= 7 U= 3 2^L-m^U=           3 word 0010011 x0=108
+   L= 7 U= 3 2^L-m^U=           3 word 0000111 x0=208
+
+== E2.4 the shift conjugacy h = T_5^(-1) o T_3 between 3x+1 and 5x+1 on Z_2 (isometric, not additive)
+h S_3 = S_5 h mod 2^63 on 2000 random x: failures 0; h additive: fails on 2000/2000
+   h(1) mod 2^64 = 18446744073709551615  (as a signed residue -1)
+   h(2) mod 2^64 = 18446744073709551614  (as a signed residue -2)
+   h(-1) mod 2^64 = 6148914691236517205  (as a signed residue 6148914691236517205)
+   h(-5) mod 2^64 = 7595718147998050665  (as a signed residue 7595718147998050665)
+   h(13) mod 2^64 = 737869762948382059  (as a signed residue 737869762948382059)
+   h(17) mod 2^64 = 590295810358705647  (as a signed residue 590295810358705647)
+   h^-1(13) mod 2^64 = 6027154004281338647 (signed 6027154004281338647)
+   h^-1(17) mod 2^64 = 1095846182596607027 (signed 1095846182596607027)
+   h^-1(1) mod 2^64 = 2406097053092550211 (signed 2406097053092550211)
+   word of 13 under 5x+1 = 1110000; the 3x+1 point with that periodic word is 19/101
+   word of 17 under 5x+1 = 1100100; the 3x+1 point with that periodic word is 31/101
+   word of 1 under 5x+1 = 11000; the 3x+1 point with that periodic word is 5/23

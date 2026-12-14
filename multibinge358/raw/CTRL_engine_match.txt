@@ -1,0 +1,2 @@
+B32: independent Python pure-cone tree vs C tracker, weights 0..13: per-weight node counts, maxP, maxL, maxB -> 0 mismatches
+B5: independent Python pure-cone tree vs C tracker, weights 0..9: per-weight node counts, maxP, maxL, maxB -> 0 mismatches

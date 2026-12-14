@@ -1,0 +1,5 @@
+  [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+SELFTEST PASSED
+ok lines: 32
+         -> c* = 1.0314078199, theta* = 3.900765
+VERIFY PASSED: 30 of 30 checks

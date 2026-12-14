@@ -1,0 +1,49 @@
+== extreme-value check: if each post-seam step survives at rate rho, R_max ~ log_{1/rho}(N_seeds)
+-- relay: rho = 0.25, predicted mean R = rho/(1-rho) = 0.333
+B=10 N=    898 mean R 0.366  R_max   4  log_(1/rho) N =   4.91  gap -0.91
+B=11 N=   1758 mean R 0.349  R_max   8  log_(1/rho) N =   5.39  gap +2.61
+B=12 N=   3574 mean R 0.337  R_max   5  log_(1/rho) N =   5.90  gap -0.90
+B=13 N=   7157 mean R 0.330  R_max   6  log_(1/rho) N =   6.40  gap -0.40
+B=14 N=  14327 mean R 0.334  R_max   7  log_(1/rho) N =   6.90  gap +0.10
+B=15 N=  28671 mean R 0.334  R_max   8  log_(1/rho) N =   7.40  gap +0.60
+B=16 N=  57352 mean R 0.332  R_max   8  log_(1/rho) N =   7.90  gap +0.10
+B=17 N= 114711 mean R 0.334  R_max   8  log_(1/rho) N =   8.40  gap -0.40
+B=18 N= 229381 mean R 0.333  R_max   8  log_(1/rho) N =   8.90  gap -0.90
+B=19 N= 458748 mean R 0.333  R_max   9  log_(1/rho) N =   9.40  gap -0.40
+B=20 N= 917612 mean R 0.334  R_max  10  log_(1/rho) N =   9.90  gap +0.10
+least-squares slope of R_max on B (B>=10): 0.436;  mean gap R_max - log_(1/rho) N: -0.04
+seed growth per digit at the top B: N(B)/N(B-1) = 2.0003; predicted kappa = ln(growth)/ln(1/rho) = 0.5001
+-- B5 relay: rho = 0.5, predicted mean R = rho/(1-rho) = 1.000
+B=10 N=    769 mean R 1.027  R_max   9  log_(1/rho) N =   9.59  gap -0.59
+B=11 N=   1537 mean R 0.995  R_max   9  log_(1/rho) N =  10.59  gap -1.59
+B=12 N=   3073 mean R 0.997  R_max  10  log_(1/rho) N =  11.59  gap -1.59
+B=13 N=   6145 mean R 0.996  R_max  11  log_(1/rho) N =  12.59  gap -1.59
+B=14 N=  12289 mean R 1.000  R_max  11  log_(1/rho) N =  13.59  gap -2.59
+B=15 N=  24577 mean R 0.996  R_max  13  log_(1/rho) N =  14.59  gap -1.59
+B=16 N=  49153 mean R 0.998  R_max  16  log_(1/rho) N =  15.58  gap +0.42
+B=17 N=  98305 mean R 1.004  R_max  14  log_(1/rho) N =  16.58  gap -2.58
+B=18 N= 196609 mean R 1.002  R_max  18  log_(1/rho) N =  17.58  gap +0.42
+B=19 N= 393217 mean R 1.005  R_max  16  log_(1/rho) N =  18.58  gap -2.58
+B=20 N= 786433 mean R 0.997  R_max  23  log_(1/rho) N =  19.58  gap +3.42
+least-squares slope of R_max on B (B>=10): 1.209;  mean gap R_max - log_(1/rho) N: -0.95
+seed growth per digit at the top B: N(B)/N(B-1) = 2.0000; predicted kappa = ln(growth)/ln(1/rho) = 1.0000
+-- half tube: rho = 0.75, predicted mean R = rho/(1-rho) = 3.000
+B=10 N=     46 mean R 3.435  R_max  14  log_(1/rho) N =  13.31  gap +0.69
+B=11 N=     70 mean R 2.971  R_max  12  log_(1/rho) N =  14.77  gap -2.77
+B=12 N=    100 mean R 3.030  R_max  15  log_(1/rho) N =  16.01  gap -1.01
+B=13 N=    149 mean R 3.168  R_max  25  log_(1/rho) N =  17.39  gap +7.61
+B=14 N=    227 mean R 2.771  R_max  23  log_(1/rho) N =  18.86  gap +4.14
+B=15 N=    338 mean R 3.234  R_max  21  log_(1/rho) N =  20.24  gap +0.76
+B=16 N=    505 mean R 2.996  R_max  19  log_(1/rho) N =  21.64  gap -2.64
+B=17 N=    754 mean R 3.056  R_max  21  log_(1/rho) N =  23.03  gap -2.03
+B=18 N=   1136 mean R 3.121  R_max  20  log_(1/rho) N =  24.46  gap -4.46
+B=19 N=   1708 mean R 2.874  R_max  21  log_(1/rho) N =  25.87  gap -4.87
+B=20 N=   2574 mean R 2.922  R_max  26  log_(1/rho) N =  27.30  gap -1.30
+B=21 N=   3908 mean R 2.959  R_max  26  log_(1/rho) N =  28.75  gap -2.75
+B=22 N=   5836 mean R 2.992  R_max  24  log_(1/rho) N =  30.14  gap -6.14
+B=23 N=   8726 mean R 2.962  R_max  31  log_(1/rho) N =  31.54  gap -0.54
+B=24 N=  13101 mean R 2.972  R_max  34  log_(1/rho) N =  32.95  gap +1.05
+B=25 N=  19661 mean R 2.973  R_max  32  log_(1/rho) N =  34.37  gap -2.37
+B=26 N=  29414 mean R 2.980  R_max  33  log_(1/rho) N =  35.77  gap -2.77
+least-squares slope of R_max on B (B>=10): 1.150;  mean gap R_max - log_(1/rho) N: -1.14
+seed growth per digit at the top B: N(B)/N(B-1) = 1.4961; predicted kappa = ln(growth)/ln(1/rho) = 1.4003

@@ -1,0 +1,5 @@
+t in [1000, 50000): sum N(t+1) = 300878787, uniform-phase prediction 306915631.6, ratio 0.98033; per-piece-step excess (pred - actual)/N = 0.02006; W/N = 0.17608 (law q/p^2 = 0.16000, ratio 1.1005)
+t in [50000, 150000): sum N(t+1) = 1168764256, uniform-phase prediction 1192250713.8, ratio 0.98030; per-piece-step excess (pred - actual)/N = 0.02010; W/N = 0.17608 (law q/p^2 = 0.16000, ratio 1.1005)
+t in [150000, 300000): sum N(t+1) = 725621699, uniform-phase prediction 740205401.5, ratio 0.98030; per-piece-step excess (pred - actual)/N = 0.02010; W/N = 0.17607 (law q/p^2 = 0.16000, ratio 1.1004)
+t in [300000, 400000): sum N(t+1) = 222873958, uniform-phase prediction 227346362.0, ratio 0.98033; per-piece-step excess (pred - actual)/N = 0.02007; W/N = 0.17606 (law q/p^2 = 0.16000, ratio 1.1004)
+t in [1000, 400000): sum N(t+1) = 2418138700, uniform-phase prediction 2466718108.9, ratio 0.98031; per-piece-step excess (pred - actual)/N = 0.02009; W/N = 0.17607 (law q/p^2 = 0.16000, ratio 1.1005)

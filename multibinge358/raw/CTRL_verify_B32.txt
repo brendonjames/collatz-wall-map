@@ -1,0 +1,25 @@
+ LW w=10 depth  23 long  19 binges  5 r_W bits  51 weight 10 | real letters=True cone=True y_t>=X=True | X'=r+2^63 (weight 11): letters=True cone=True stay-above=True  OK
+      word lLlllSLlLlHLlLLlSllLHLL
+      binge lengths [5, 4, 5, 3, 2]
+BWW w=10 depth  22 long  18 binges  5 r_W bits  51 weight 10 | real letters=True cone=True y_t>=X=True | X'=r+2^60 (weight 11): letters=True cone=True stay-above=True  OK
+      word lLlllSLlLlHLlLLlSllLHL
+      binge lengths [5, 4, 5, 3, 1]
+ LW w=15 depth  45 long  36 binges  9 r_W bits  99 weight 15 | real letters=True cone=True y_t>=X=True | X'=r+2^123 (weight 16): letters=True cone=True stay-above=True  OK
+      word LllLLSLlLSLLllLLlLlSLLlLHLLLLlHLLLlSLSlLSHlLL
+      binge lengths [5, 3, 9, 4, 5, 4, 1, 2, 3]
+BWW w=15 depth  30 long  22 binges  9 r_W bits  72 weight 15 | real letters=True cone=True y_t>=X=True | X'=r+2^82 (weight 16): letters=True cone=True stay-above=True  OK
+      word LllLLSLlLSLSLLLSllSlLLSLSllLSl
+      binge lengths [5, 3, 1, 3, 2, 3, 1, 3, 1]
+ LW w=20 depth  67 long  53 binges 12 r_W bits 169 weight 20 | real letters=True cone=True y_t>=X=True | X'=r+2^184 (weight 21): letters=True cone=True stay-above=True  OK
+      word LllLLSLlLSLLllLLlLlSlllLLLLLHSLSlllSHlLSLSlllLllLSllSLLllHSlLllLllL
+      binge lengths [5, 3, 9, 8, 1, 3, 2, 1, 7, 2, 4, 8]
+BWW w=20 depth  53 long  40 binges 14 r_W bits 132 weight 20 | real letters=True cone=True y_t>=X=True | X'=r+2^145 (weight 21): letters=True cone=True stay-above=True  OK
+      word LllLLSLlLSLLllLLlLSLSlHLSllllLLSlSLLLSLLlSLLlSLLSLlSl
+      binge lengths [5, 3, 8, 1, 1, 1, 6, 1, 3, 3, 3, 2, 2, 1]
+ LW w=25 depth  94 long  72 binges 20 r_W bits 236 weight 25 | real letters=True cone=True y_t>=X=True | X'=r+2^255 (weight 26): letters=True cone=True stay-above=True  OK
+      word LllLlLllSLSlLllLSllLlSLllLHlSlSlllSLlSLLlHLLLlllSLLSLLllLLlLlLlSHLlLLlHLSllSSlLLlLllLlSlHLlSSl
+      binge lengths [8, 1, 5, 4, 4, 1, 1, 3, 2, 3, 6, 2, 11, 5, 1, 2, 9, 1, 2, 1]
+BWW w=25 depth  75 long  56 binges 20 r_W bits 184 weight 25 | real letters=True cone=True y_t>=X=True | X'=r+2^204 (weight 26): letters=True cone=True stay-above=True  OK
+      word LllLLSLlLSLLllLLlLlSLLlLHLLLHLLLSLSLLLlLLllSlSllSLllSllLSlSLSlLSllSLLSlSlSL
+      binge lengths [5, 3, 9, 4, 3, 3, 1, 8, 1, 2, 3, 3, 1, 1, 2, 2, 2, 1, 1, 1]
+ALL OK

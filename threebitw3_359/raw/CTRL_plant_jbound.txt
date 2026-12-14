@@ -1,0 +1,29 @@
+plant (a, b, c, j, k) = (5, 41, 97, 26, 70): j mod 13920 = 26, m mod 13920 = 44
+    stage-1 survivors (every prime alone) 1824; stage-2 survivors (joint (j, m) over all primes) 3
+    planted cell (5, 41): joint state 4 surviving (j, m) pairs -> SURVIVES (correct)
+plant (a, b, c, j, k) = (13, 29, 100001, 34, 400): j mod 13920 = 34, m mod 13920 = 366
+    stage-1 survivors (every prime alone) 12434; stage-2 survivors (joint (j, m) over all primes) 3
+    planted cell (13, 29): joint state 2 surviving (j, m) pairs -> SURVIVES (correct)
+plant (a, b, c, j, k) = (1, 3, 70001, 18, 20): j mod 13920 = 18, m mod 13920 = 2
+    stage-1 survivors (every prime alone) 7233; stage-2 survivors (joint (j, m) over all primes) 3
+    planted cell (1, 3): joint state 2 surviving (j, m) pairs -> SURVIVES (correct)
+plant (a, b, c, j, k) = (131075, 7, 9, 40, 1000): j mod 13920 = 40, m mod 13920 = 960
+    stage-1 survivors (every prime alone) 4836; stage-2 survivors (joint (j, m) over all primes) 3
+    planted cell (3, 7): joint state 2 surviving (j, m) pairs -> SURVIVES (correct)
+detail for plant (5, 41, 97, 26, 70):
+   SURVIVOR a=5 b=41 gamma=97 joint pairs 4
+       surviving (j, m) mod 13920: (11206, 5524)
+       surviving (j, m) mod 13920: (70, 13876)
+       surviving (j, m) mod 13920: (26, 44)
+       surviving (j, m) mod 13920: (2810, 8396)
+   SURVIVOR a=5 b=97 gamma=41 joint pairs 4
+       surviving (j, m) mod 13920: (11206, 5524)
+       surviving (j, m) mod 13920: (70, 13876)
+       surviving (j, m) mod 13920: (26, 44)
+       surviving (j, m) mod 13920: (2810, 8396)
+   SURVIVOR a=41 b=97 gamma=5 joint pairs 4
+       surviving (j, m) mod 13920: (11206, 5524)
+       surviving (j, m) mod 13920: (70, 13876)
+       surviving (j, m) mod 13920: (26, 44)
+       surviving (j, m) mod 13920: (2810, 8396)
+   planted cell (5, 41): joint state 4 surviving (j, m) pairs -> SURVIVES (correct)

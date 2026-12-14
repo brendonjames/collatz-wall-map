@@ -1,0 +1,9 @@
+== C1 4/2 (S(x) = 2x): carry-free
+defect nonzero on 0/5000 pairs: S is additive, omega = 0 identically
+== halving wire, floor: defect values
+floor wire defect values [0, 1] (the ordinary one-bit carry)
+ceiling wire defect values [-1, 0]
+== ghosts in the 3x+1 ring and their strings
+T(-1) = 111111111111111111111111111111111
+T(-5) = 110110110110110110110110110110110
+T(-17) = 111101110001111011100011110111000

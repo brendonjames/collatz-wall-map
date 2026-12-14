@@ -1,0 +1,3 @@
+  [ok] P4  pillar 4 (linear horizon): the return-type walk (1/2: -1, 1/4: log2(3/4), 1/4: log2(9/8)) has threshold c* = 1/(-log2 rho) = 1.0314078199
+         -> c* = 1.0314078199, theta* = 3.900765
+VERIFY PASSED: 30 of 30 checks

@@ -1,0 +1,2 @@
+anchor scan: weight 9, all 0 <= i < j <= 200 (i = 0 for W = 9), relaxed representations with exact low digits
+anchor scan done: 0 relaxed anchors, all sound: True

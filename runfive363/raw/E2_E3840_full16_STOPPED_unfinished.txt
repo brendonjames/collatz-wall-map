@@ -1,0 +1,2 @@
+# E=3840 eA=48 eB=240 EC=1280 g=80 liftB=5 liftC=16; A 8 primes (product 4565617853615), B 4 primes (product 5013041), C 5 moduli incl 2-adic (product 19903450073924608)
+# stopped by hand after ~15 min on a = 0 to free the thread; no count was produced (see build363.md E2.5)

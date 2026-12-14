@@ -1,0 +1,37 @@
+== E1b.1 point-basis reading: Pi_D and Pi_{popcount <= K} are both coordinate projections, so
+   sigma_1(Pi_D M Pi_K) is 1 if some x < 2^N with popcount(x) <= K, x >= 1, lies in D' and 0 otherwise (PROVED).
+   Table: the last N <= 40 with sigma_1 = 1, over ODD x >= 3 (x = 1 is a cycle of both parity maps, and even x
+   give the half tube free leading zeros: 2^k survives k steps for nothing). Targets: drop rule x_t >= x_0 for 3x+1 / 5x+1.
+K = 2: M_3/2+ (ceiling): 9 (x = 9); 3x+1 drop rule: 3 (x = 3); 5x+1 drop rule: >=40 (x = 5); M_9/8 relay chart: 3 (x = 3)
+K = 3: M_3/2+ (ceiling): 21 (x = 265); 3x+1 drop rule: 6 (x = 7); 5x+1 drop rule: >=40 (x = 5); M_9/8 relay chart: 3 (x = 3)
+K = 4: M_3/2+ (ceiling): 35 (x = 2097417); 3x+1 drop rule: >=40 (x = 27); 5x+1 drop rule: >=40 (x = 5); M_9/8 relay chart: 9 (x = 23)
+K = 5: M_3/2+ (ceiling): >=40 (x = 268567049); 3x+1 drop rule: >=40 (x = 27); 5x+1 drop rule: >=40 (x = 5); M_9/8 relay chart: 9 (x = 23)
+
+== E1b.2 mixed reading: Pi_D (points) against Pi_{degree <= K} (characters): sigma_1^2 = top eigenvalue of the
+   Gram matrix of the degree-<=K characters restricted to D'. Lower bound sqrt(vol D').
+M_3/2+ (ceiling), K = 1: N=4: 0.8660 (vol 0.5000), N=6: 0.7180 (vol 0.2812), N=8: 0.5510 (vol 0.1562), N=10: 0.4120 (vol 0.0879), N=12: 0.3088 (vol 0.0491), N=14: 0.2316 (vol 0.0276)
+M_3/2+ (ceiling), K = 2: N=4: 1.0000 (vol 0.5000), N=6: 0.9052 (vol 0.2812), N=8: 0.7517 (vol 0.1562), N=10: 0.5854 (vol 0.0879), N=12: 0.4458 (vol 0.0491), N=14: 0.3375 (vol 0.0276)
+M_3/2+ (ceiling), K = 3: N=4: 1.0000 (vol 0.5000), N=6: 0.9954 (vol 0.2812), N=8: 0.8988 (vol 0.1562), N=10: 0.7440 (vol 0.0879), N=12: 0.5998 (vol 0.0491), N=14: 0.4634 (vol 0.0276)
+3x+1 parity chart, K = 1: N=4: 0.7815 (vol 0.1875), N=6: 0.6691 (vol 0.1250), N=8: 0.5364 (vol 0.0742), N=10: 0.4975 (vol 0.0625), N=12: 0.4704 (vol 0.0552), N=14: 0.4277 (vol 0.0448)
+3x+1 parity chart, K = 2: N=4: 0.9609 (vol 0.1875), N=6: 0.8876 (vol 0.1250), N=8: 0.7578 (vol 0.0742), N=10: 0.7154 (vol 0.0625), N=12: 0.6836 (vol 0.0552), N=14: 0.6318 (vol 0.0448)
+3x+1 parity chart, K = 3: N=4: 1.0000 (vol 0.1875), N=6: 0.9815 (vol 0.1250), N=8: 0.9069 (vol 0.0742), N=10: 0.8728 (vol 0.0625), N=12: 0.8450 (vol 0.0552), N=14: 0.7981 (vol 0.0448)
+5x+1 parity chart, K = 1: N=4: 0.9239 (vol 0.3750), N=6: 0.8740 (vol 0.3125), N=8: 0.8304 (vol 0.2734), N=10: 0.8124 (vol 0.2598), N=12: 0.7934 (vol 0.2461), N=14: 0.7755 (vol 0.2338)
+5x+1 parity chart, K = 2: N=4: 1.0000 (vol 0.3750), N=6: 0.9834 (vol 0.3125), N=8: 0.9619 (vol 0.2734), N=10: 0.9477 (vol 0.2598), N=12: 0.9322 (vol 0.2461), N=14: 0.9168 (vol 0.2338)
+5x+1 parity chart, K = 3: N=4: 1.0000 (vol 0.3750), N=6: 1.0000 (vol 0.3125), N=8: 0.9981 (vol 0.2734), N=10: 0.9924 (vol 0.2598), N=12: 0.9836 (vol 0.2461), N=14: 0.9727 (vol 0.2338)
+M_9/8 relay chart, K = 1: N=6: 0.5000 (vol 0.0625), N=12: 0.1381 (vol 0.0039)
+M_9/8 relay chart, K = 2: N=6: 0.7071 (vol 0.0625), N=12: 0.2591 (vol 0.0039)
+M_9/8 relay chart, K = 3: N=6: 0.9354 (vol 0.0625), N=12: 0.4248 (vol 0.0039)
+M_5/4 (B5 chart), K = 1: N=4: 0.8660 (vol 0.2500), N=6: 0.6472 (vol 0.1250), N=8: 0.4605 (vol 0.0625), N=10: 0.3265 (vol 0.0312), N=12: 0.2313 (vol 0.0156), N=14: 0.1637 (vol 0.0078)
+M_5/4 (B5 chart), K = 2: N=4: 1.0000 (vol 0.2500), N=6: 0.8789 (vol 0.1250), N=8: 0.6591 (vol 0.0625), N=10: 0.4809 (vol 0.0312), N=12: 0.3575 (vol 0.0156), N=14: 0.2602 (vol 0.0078)
+M_5/4 (B5 chart), K = 3: N=4: 1.0000 (vol 0.2500), N=6: 0.9906 (vol 0.1250), N=8: 0.8632 (vol 0.0625), N=10: 0.6934 (vol 0.0312), N=12: 0.5498 (vol 0.0156), N=14: 0.4054 (vol 0.0078)
+C2 all digits, K = 1: N=4: 1.0000 (vol 1.0000), N=6: 1.0000 (vol 1.0000), N=8: 1.0000 (vol 1.0000), N=10: 1.0000 (vol 1.0000), N=12: 1.0000 (vol 1.0000), N=14: 1.0000 (vol 1.0000)
+C2 all digits, K = 2: N=4: 1.0000 (vol 1.0000), N=6: 1.0000 (vol 1.0000), N=8: 1.0000 (vol 1.0000), N=10: 1.0000 (vol 1.0000), N=12: 1.0000 (vol 1.0000), N=14: 1.0000 (vol 1.0000)
+C2 all digits, K = 3: N=4: 1.0000 (vol 1.0000), N=6: 1.0000 (vol 1.0000), N=8: 1.0000 (vol 1.0000), N=10: 1.0000 (vol 1.0000), N=12: 1.0000 (vol 1.0000), N=14: 1.0000 (vol 1.0000)
+
+== E1b.3 noise-weighted norm || 1_D' T_tau ||, tau = 1/3 (rho = 1/2) and tau = 1 (pure orthogonality)
+M_3/2+ (ceiling): N=6: tau=1/3 0.5498, tau=1 1.0000, sqrt(vol) 0.5303; N=12: tau=1/3 0.2309, tau=1 1.0000, sqrt(vol) 0.2215; N=18: tau=1/3 0.0976, tau=1 1.0000, sqrt(vol) 0.0935
+3x+1 parity chart: N=6: tau=1/3 0.4052, tau=1 1.0000, sqrt(vol) 0.3536; N=12: tau=1/3 0.2753, tau=1 1.0000, sqrt(vol) 0.2349; N=18: tau=1/3 0.2000, tau=1 1.0000, sqrt(vol) 0.1691
+5x+1 parity chart: N=6: tau=1/3 0.6019, tau=1 1.0000, sqrt(vol) 0.5590; N=12: tau=1/3 0.5369, tau=1 1.0000, sqrt(vol) 0.4961; N=18: tau=1/3 0.5177, tau=1 1.0000, sqrt(vol) 0.4778
+M_9/8 relay chart: N=6: tau=1/3 0.2946, tau=1 1.0000, sqrt(vol) 0.2500; N=12: tau=1/3 0.0786, tau=1 1.0000, sqrt(vol) 0.0625; N=18: tau=1/3 0.0201, tau=1 1.0000, sqrt(vol) 0.0156
+M_5/4 (B5 chart): N=6: tau=1/3 0.4000, tau=1 1.0000, sqrt(vol) 0.3536; N=12: tau=1/3 0.1431, tau=1 1.0000, sqrt(vol) 0.1250; N=18: tau=1/3 0.0509, tau=1 1.0000, sqrt(vol) 0.0442
+C2 all digits: N=6: tau=1/3 1.0000, tau=1 1.0000, sqrt(vol) 1.0000; N=12: tau=1/3 1.0000, tau=1 1.0000, sqrt(vol) 1.0000; N=18: tau=1/3 1.0000, tau=1 1.0000, sqrt(vol) 1.0000

@@ -1,0 +1,3 @@
+MASTER_BRIEF_278_345.md written, 445 lines; person-named labels outside backticks in the NEW text: none ; in the inherited text: none
+BLINDSPOT_CHALLENGE.md resynced to Build 345; person-named labels outside backticks: ['Collatz']
+post-fix: removed the two person-named labels from the challenge intro (3x+1-type descent; Problem #406)

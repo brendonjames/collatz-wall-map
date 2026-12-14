@@ -1,0 +1,80 @@
+278 | coldfeed278/build278.md |  28915 B | Build 278: The cold-feed slice, post-seam coalescence, and block equidistribution of E_(r+g) | PROV=30 COMP=10 MEAS=10 COND=1 HEUR=3
+279 | postnikov279/build279.md |  32464 B | Build 279: Higher-moment [label] energy, split geometry, the crossover ladder, and every odd prime base | PROV=47 COMP=11 MEAS=10 COND=6 HEUR=6
+280 | blindspot280/build280.md |  36518 B | Build 280 (blindspot): the R₀⁺ barrier, the 2-adic face of #406, and the weight ladder | PROV=42 COMP=15 MEAS=11 COND=2 HEUR=1
+281 | emptycell281/build281.md |  36658 B | Build 281: Into the Empty Cell — same-sign non-cancellation, the B₃,₂ ghost relay, and the #406 weight-6 test | PROV=41 COMP=18 MEAS=7 COND=2 HEUR=1 OPEN=11
+282 | borrowlaw282/build282.md |  35438 B | Build 282: The telescoping borrow law, the cross-base potential test, and #406 weight 8 | PROV=33 COMP=11 MEAS=6 COND=2 HEUR=2 OPEN=6
+283 | ostrowski283/build283.md |  24137 B | Build 283: The oracle stress-test and convergent coordinates along log₃2 | PROV=29 COMP=10 MEAS=1 COND=5 HEUR=5 OPEN=2
+284 | complexity284/build284.md |  28656 B | Build 284: Finite-string complexity in the empty cell: polynomial annihilators, recurrence-length floors on #406, and string complexity along orbits | PROV=12 COMP=10 MEAS=7 OPEN=1
+285 | logwindow285/build285.md |  25495 B | Build 285: The tank-weight inequality, log-log windows on B₃,₂, cyclotomic sumset ghosts, and #406 weight 10 | PROV=19 COMP=8 MEAS=4 HEUR=5 OPEN=1
+286 | mahler286/build286.md |  22368 B | Build 286: Binge-weight saturation, carry cancellation, and the (9/8)ᵗ fractional-part tube on B₃,₂ | PROV=13 COMP=6 MEAS=6 HEUR=4 OPEN=2
+287 | lens287/build287.md |  16009 B | Build 287: The superlinear {2,3} height theorem, the Pierpont lens ladder, and #406 weight 12 | PROV=6 COMP=13 MEAS=2 HEUR=5 OPEN=1
+288 | rigidity288/build288.md |  20983 B | Build 288: Joint base-2/base-3 block entropy, nonlinear potentials on B₃,₂, and the 278–288 scoreboard | PROV=19 COMP=4 MEAS=12 COND=1 HEUR=1 OPEN=7
+289 | criticaltube289/build289.md |  21370 B | Build 289: The critical tube past ξ = 512: exact extinction, the 9/8 cascade, and why the real tube dies faster than chance | PROV=18 COMP=8 MEAS=7 HEUR=6 OPEN=2
+290 | dualsqueeze290/build290.md |  17505 B | Build 290: The dual #406 squeeze: canonical triples, annihilator floors 13 (and 9), and the first co-weight ceiling | PROV=5 COMP=17 COND=1 OPEN=3
+291 | base6_291/build291.md |  21797 B | Build 291: Base 6 as a carry-free cellular automaton, block potentials on its cells, and 2ⁿ in base 6 | PROV=22 COMP=7 MEAS=7 COND=5 OPEN=4
+292 | nonhomog292/build292.md |  17504 B | Build 292: The arbitrary-F no-go on B₃,₂, and the map of the log-length windows | PROV=13 COMP=5 COND=2 OPEN=2
+293 | tubeweld293/build293.md |  15007 B | Build 293: Weight against relay length. The equivalence, the weight-capped tree to K = 44, and the tube side by side | PROV=16 COMP=6 MEAS=5 HEUR=4 OPEN=1
+294 | harness294/build294.md |   6270 B | Build 294: The blindspot harness, the five-rung challenge, and the 278–294 master brief | PROV=1 COMP=1 MEAS=1
+295 | supermart295/build295.md |  18402 B | Build 295: the age-lattice leak, B₅ vs B₅,₂, and [4096, 32768] driven to extinction | PROV=15 COMP=10 MEAS=2 HEUR=2 OPEN=2
+296 | padicsml296/build296.md |  12714 B | Build 296: one-variable p-adic interpolation on #406 and B₃,₂: roots always exist, and the handoff clock | PROV=13 COMP=7 MEAS=2 COND=1 OPEN=2
+297 | closure297/build297.md |  15093 B | Build 297: Three cracks welded shut. The lone equation dies to a 4-prime relay, weight 12 closes all the way down, and co-weight reaches s = 5 | PROV=7 COMP=14 COND=2 OPEN=5
+298 | fullcollatz298/build298.md |  16406 B | Build 298: The full 3x+1 map loses every arbitrary-F potential at sublinear windows, and base-6 block potentials die window by window (but not yet all | PROV=12 COMP=5 COND=5 OPEN=4
+299 | postseam299/build299.md |  14303 B | Build 299: The post-seam threshold on B₃,₂ sits below c = 1 out to 2³⁰, the drift model says it creeps toward 1.03, and residue potentials buy a const | PROV=9 COMP=3 MEAS=3 HEUR=4 OPEN=2
+300 | milestone300/build300.md |  17019 B | Build 300 (Milestone): Dense integers are truncated ghosts. Co-weight ≤ 1 closes except one slice, every run/NAF meter is flat at 3, and the slice's o | PROV=25 COMP=6 MEAS=2 HEUR=2 OPEN=4
+301 | postnikov301/build301.md |  15879 B | Build 301: Rung 3a cleared. A fractional power breaks the 0.9306 tie: the proved rate is now 0.925936 per trit | PROV=13 MEAS=6 COND=4 HEUR=3
+302 | carrydeficit302/build302.md |  14211 B | Build 302: Forward-doubling carries and the run-count sieve | PROV=17 COMP=7 MEAS=5 OPEN=8
+303 | excursion303/build303.md |  14868 B | Build 303: The excursion tree on B₃,₂ (from binges to full excursions) | PROV=15 COMP=5 MEAS=4 HEUR=2 OPEN=1
+304 | wronskian304/build304.md |  13050 B | Build 304: Prefix-ghost Wronskians, the gcd law and ghost heights | PROV=17 MEAS=6
+305 | walshcoin305/build305.md |  14326 B | Build 305: The relay coin as a [label] function, and relays as a base-(8/9) digit problem | PROV=15 COMP=1 MEAS=5 HEUR=2
+306 | baseswitch306/build306.md |   9897 B | Build 306: Base-switching evaluations of the #406 polynomial, and the census pushed to n ≤ 10¹¹ | PROV=12 COMP=5 MEAS=1 HEUR=3
+307 | lockstep307/build307.md |  19791 B | Build 307: the √W ledger, where the "3× lockstep" really comes from, and the tube frontier past 32,768 | PROV=16 COMP=7 MEAS=6 COND=1
+308 | mahlerfunc308/build308.md |  14678 B | Build 308: [label] generating functions, multi-bit #406, and the exponential [label] matrix | PROV=18 COMP=9 MEAS=4 OPEN=3
+309 | spectral309/build309.md |  12130 B | Build 309: the ×2ᵏ carry automata, exact thinning constants, and mod-2ᵏ equidistribution of 𝒞₃ | PROV=15 COMP=2 MEAS=1
+310 | clockchain310/build310.md |  10646 B | Build 310: the ping-pong handoff map of B₃,₂ relays | PROV=10 COMP=3 MEAS=2
+311 | cosetsieve311/build311.md |  20967 B | Build 311: The coset lens off the leash. Co-weight closes through s = 7, and #406 weight 14 closes: wt₃(2ⁿ) ≥ 16 | PROV=7 COMP=13 HEUR=1 OPEN=4
+312 | carrymix312/build312.md |  14742 B | Build 312: The carry wrap. Pure base-6 window potentials die at every W, and K_rL collapses to a cell count | PROV=14 COMP=5 MEAS=2 COND=1 OPEN=3
+313 | runthree313/build313.md |  11759 B | Build 313: Run count R = 3 is closed. Every counterexample 2ⁿ ∈ 𝒞₃ with n > 8 has at least 4 runs of 1-trits | PROV=8 COMP=6 OPEN=3
+314 | seamslice314/build314.md |  10850 B | Build 314: The seam slice 4·9ᵐ − 9 under every other filter, and the quadratic split's anti-correlation | PROV=2 COMP=6 MEAS=5 OPEN=2
+315 | cantor89_315/build315.md |   8267 B | Build 315: The relay partition function Z_m(ρ). The [label] form is exact, the triangle bound is provably dead, and Z_m really does decay like a const | PROV=11 COMP=1 MEAS=2 COND=2
+316 | tightcone316/build316.md |  19460 B | Build 316: Raising the cone floor from 64 to 2³². The tree shrinks, the cone turns pure, and every y₀ ≥ 10 of weight ≤ 25 drops within 95 returns | PROV=12 COMP=9 MEAS=6 HEUR=6 OPEN=1
+317 | holdout317/build317.md |  12300 B | Build 317: The holdout cell [122224, 122225] is still alive at t = 460,050. Its survivors are pinned to a single point ξ\*\*\* known to 50 digits, and | PROV=7 COMP=10 MEAS=3 OPEN=5
+318 | twobit318/build318.md |  11867 B | Build 318: Two-bit #406 by ternary weight. Weights 3, 5 and 7 are empty for every j, weight 4 is exactly {40, 768, 1056, 2304} whenever i ≤ 300, and t | PROV=6 COMP=12 OPEN=3
+319 | pingpongtree319/build319.md |  19575 B | Build 319: The Ping-Pong Weight Tree on B₃,₂ | PROV=6 COMP=9 MEAS=3 HEUR=2 OPEN=1
+320 | milestone320/build320.md |  15756 B | Build 320: Milestone 320. The weight-2 identity 2ⁱ + 2ʲ = 3ᵃ + 3ᵇ, closed for every exponent | PROV=13 COMP=2 OPEN=5
+321 | mahlerz321/build321.md |  19179 B | Build 321: The 2·3ᵏ slivering tower, and the 3/2 tubes on one exact engine | PROV=17 COMP=6 MEAS=3 HEUR=3 OPEN=2
+322 | xray322/build322.md |  13716 B | Build 322: The universal seam, X-rayed: one schema, seven walls, four pillars | PROV=25 COMP=10 MEAS=1 COND=1 HEUR=2 OPEN=5
+323 | invariance323/build323.md |  14740 B | Build 323: Every ×2^W-invariant base-6 window sum is zero, at every radius and every W | PROV=19 COMP=5 OPEN=6
+324 | axes324/build324.md |  17881 B | Build 324: Pushing #406's two newest axes (co-weight s = 8, run count R = 4) | PROV=8 COMP=12 COND=1 HEUR=2 OPEN=6
+325 | weight16_325/build325.md |  13609 B | Build 325: #406 weight 16 (wt₃(2ⁿ) ≥ 18), the S₃ ≤ 18 shadow census, and the 48-build master brief | PROV=3 COMP=8 MEAS=1 COND=1 HEUR=2 OPEN=1
+326 | darkunits326/build326.md |  17555 B | Build 326: Pinning the top half on Route B. The pinned pool is real, the 12^k growth is real, and the proof is not there yet | PROV=14 COMP=5 MEAS=9 COND=6 HEUR=2 OPEN=4
+327 | physpart327/build327.md |  26629 B | Build 327: The partition function in physical carry space. The coin forgets the weight, the cloud carries the mass, and no fixed look-ahead can close  | PROV=17 COMP=12 MEAS=11 COND=5 HEUR=2 OPEN=3
+328 | fastcone328/build328.md |  14753 B | Build 328: Fast-forwarding the zero-cost tails. Same tree node for node, 4.5× faster, and the all-ℕ sparse-seed drop guarantee climbs from weight 25 t | PROV=7 COMP=10 MEAS=8 HEUR=5
+329 | collatzcone329/build329.md |  21081 B | Build 329: The excursion cone on 3x+1 itself. Every x₀ ≥ 2 of binary weight ≤ 11 drops below itself within 1010 steps, and the closed-form saddle is 2 | PROV=20 COMP=14 MEAS=4 COND=2 HEUR=5
+330 | windowtube330/build330.md |  13737 B | Build 330: The windowed tube engine is bit-exact and 8× faster. [122224, 122225] is still alive past t = 1,000,000, with its survivors locked in a fro | PROV=6 COMP=11 MEAS=2 HEUR=2 OPEN=3
+331 | twobitfold331/build331.md |  15348 B | Build 331: Weight 4 is closed for every (i, j). The only two-bit values of ternary weight 4 are 40, 768, 1056 and 2304. Weight 6 is empty whenever i ≤ | PROV=11 COMP=15 MEAS=1 HEUR=1 OPEN=8
+332 | bingeexit332/build332.md |  23932 B | Build 332: A binge doesn't always pay weight, at any depth. Two binges buy only a fixed weight discount. And the record tube cell finally died at 2,36 | PROV=5 COMP=9 MEAS=9 HEUR=3
+333 | primerelay333/build333.md |  21726 B | Build 333: The three-bit weight-2 identity is closed for every exponent: 2ⁱ + 2ʲ + 2ᵏ = 3ᵃ + 3ᵇ only for 28, 82, 84, 324. On the base-5 side, w ≡ 3 mo | PROV=12 COMP=11 MEAS=1 HEUR=1 OPEN=7
+334 | halftube334/build334.md |  23470 B | Build 334: the 3/2 half tube, residue-sieved and swept to 10¹⁷ (half-open) and 10¹⁶ (closed), plus a full census of periodic phantoms | PROV=12 COMP=11 MEAS=5 COND=1 HEUR=2 OPEN=3
+335 | threeswitch335/build335.md |  22307 B | Build 335: the three-switch coupling test. The (4/9, 5/9) tube is exactly the B₃,₂ relay with integrality forgotten | PROV=19 COMP=9 MEAS=5 HEUR=2 OPEN=2
+336 | basedichotomy336/build336.md |  15903 B | Build 336: The complete base dichotomy. A ×2^W-invariant window sum vanishes in every base that isn't a power of 2, and odd bases close through the 2- | PROV=15 COMP=4 MEAS=3 COND=3 HEUR=2
+337 | r4ghost337/build337.md |  18778 B | Build 337: The R = 4 two-pair ghost has no solutions. A depth-10 two-adic lens, which G1 makes legal, kills every residue at exponent clock 3840 | PROV=11 COMP=17 MEAS=1 COND=1 OPEN=2
+338 | floors338/build338.md |  14388 B | Build 338: #406 weight 18 is closed (wt₃(2ⁿ) ≥ 20) and co-weight 9 is closed (wt₃(2ⁿ) ≤ D − 10), both COMPUTER-ASSISTED | PROV=3 COMP=12 MEAS=1 HEUR=1 OPEN=1
+339 | fibercancel339/build339.md |  22181 B | Build 339: The coset fiber above a [label] inverse is a straight line. That breaks 0.9253, and the proved rate is now 0.897791 per trit | PROV=19 COMP=3 MEAS=9 COND=2 HEUR=4
+340 | gibbsfreeze340/build340.md |  23168 B | Build 340: The cooling diagram of Z_m(ρ). The tree freezes onto its own frontier, ρ = ¼ is warm after all, and the "6% drift" was a young-tree transie | PROV=12 COMP=6 MEAS=13 HEUR=3 OPEN=1
+341 | cyclotail341/build341.md |  14922 B | Build 341: Folding 2ⁿ onto 3^L − 1 drops its digit sum by 2 per carry, and that one fact kills every deep tail up to weight 38, and squeezes every low | PROV=11 COMP=9 HEUR=3
+342 | polyfiber342/build342.md |  14424 B | Build 342: polynomial fibers of the pinned pool | PROV=7 COMP=2 MEAS=5 HEUR=2 OPEN=3
+343 | coinmix343/build343.md |  20064 B | Build 343: Tilted coin mixing, and the coin-to-coin law under the weight-tilted measure | PROV=23 MEAS=11 COND=1 OPEN=3
+344 | twoshell344/build344.md |  16856 B | Build 344: Weight 28 is exhausted, the two-shell trick is exact but not faster, and the 3.33-vs-3.55 gap is mostly the barrier's 3/(2K) correction | PROV=3 COMP=6 MEAS=8 HEUR=5
+345 | collatzjump345/build345.md |  25054 B | Build 345: the 12-step jump engine, the weight-12 census of 3x+1, and steering far bits out to weight 150 | PROV=8 COMP=5 MEAS=7 HEUR=3
+346 | tuberenewal346/build346.md |  23601 B | Build 346: the piece-length renewal law, the 454000 holdout, and the next octave of the 9/8 tube | PROV=9 COMP=8 MEAS=7 HEUR=2 OPEN=1
+347 | skewadic347/build347.md |  29003 B | Build 347: the skew-(p/q)-adic number systems, built from scratch | PROV=22 COMP=5 MEAS=4
+348 | skewcarry348/build348.md |  25933 B | Build 348: inside the skew chart. Degree laws, carry waves, and the cocycle that can't tell 3 from 5 | PROV=22 COMP=8 MEAS=5 HEUR=1 OPEN=1
+349 | skewghosts349/build349.md |  23591 B | Build 349: the periodic ghosts of the skew rings, and why the half tube's eternal candidate isn't where the records live | PROV=14 COMP=7 MEAS=1 HEUR=2 OPEN=1
+350 | ringdown350/build350.md |  20869 B | Build 350: the skew chart as a tape-fed machine, and what happens once the tape runs out | PROV=10 COMP=2 MEAS=10 HEUR=4
+351 | adelicskew351/build351.md |  18605 B | Build 351: the product space "skew ring × real line", and what it can and can't see | PROV=14 COMP=1 MEAS=4 HEUR=1 OPEN=1
+352 | skewduality352/build352.md |  18718 B | Build 352: the ±1-character matrix of the skew chart | PROV=11 COMP=1 MEAS=5
+353 | dual32_353/build353.md |  16557 B | Build 353: the 3-adic mirror ring, and the powers of two as an odometer | PROV=14 COMP=2 MEAS=4
+354 | skewgalois354/build354.md |  13706 B | Build 354: the mirrors of the skew rings, and why no symmetry can see positivity | PROV=12 COMP=4
+355 | skewgibbs355/build355.md |  14715 B | Build 355: the binary-weight potential on the skew shift. It has infinite memory, the bulk still decays at 27/32, and the worst case is still dead | PROV=10 COMP=1 MEAS=6
+INVENTORY: 78 of 78 reports present for 278-355; missing: none
+reports with no status tag at all: none

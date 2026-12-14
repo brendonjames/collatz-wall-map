@@ -1,0 +1,51 @@
+== C1 commensurable p/q = 4/2: see P0 (2^n -> 2 prefixes, decode refused)
+M_4/2, e(1)=0: axiom True, distinct 10-digit prefixes over 2^10 residues: 2
+M_4/2, e(1)=2: axiom True, distinct 10-digit prefixes over 2^10 residues: 2
+M_4/2, e(1)=4: axiom True, distinct 10-digit prefixes over 2^10 residues: 2
+
+== C2 the critical 3/2 odd relay u -> (3u -+ 1)/2 (keep odd) is M_3/2^+ in disguise
+w = (u-1)/2 satisfies w' = ceil(3w/2) for all odd |u| < 10^4: mismatches 0
+so the relay's target subshift is ALL of M_3/2^+ (both lifts kept, no slivering): every odd integer survives.
+contrast: the all-ones subshift of M_3/2^+ itself is the single point T(-1), since x_t + 1 = (3/2)^t (x_0 + 1)
+   check x = 2^12 k - 1: 12 ones then x_12 + 1 = 3^12 k: True
+
+== C3 negative ghosts and the polynomial family -5 + 8^K t
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): T(-1) = 700000000000000000000000..., orbit [-1, 0, 0, 0, 0, 0, 0, 0]
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): T(-3) = 555555555555555555555555..., orbit [-3, -3, -3, -3, -3, -3, -3, -3]
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): T(-5) = 333333333333333333333333..., orbit [-5, -5, -5, -5, -5, -5, -5, -5]
+M_9/8 relay (e(3)=5, e(7)=9, rest canonical): T(-9) = 777777777777777777777777..., orbit [-9, -9, -9, -9, -9, -9, -9, -9]
+M_9/8 ceiling (e(r) = -9r mod 8): T(-1) = 777777777777777777777777..., orbit [-1, -1, -1, -1, -1, -1, -1, -1]
+M_9/8 ceiling (e(r) = -9r mod 8): T(-3) = 555555555555555555555555..., orbit [-3, -3, -3, -3, -3, -3, -3, -3]
+M_9/8 ceiling (e(r) = -9r mod 8): T(-5) = 333333333333333333333333..., orbit [-5, -5, -5, -5, -5, -5, -5, -5]
+M_9/8 ceiling (e(r) = -9r mod 8): T(-9) = 765432106420527372570075..., orbit [-9, -10, -11, -12, -13, -14, -15, -16]
+M_3/2^+ (ceiling, x->ceil(3x/2)): T(-1) = 111111111111111111111111..., orbit [-1, -1, -1, -1, -1, -1, -1, -1]
+M_3/2^+ (ceiling, x->ceil(3x/2)): T(-3) = 100111001011001010110010..., orbit [-3, -4, -6, -9, -13, -19, -28, -42]
+M_3/2^+ (ceiling, x->ceil(3x/2)): T(-5) = 110101111100110100011101..., orbit [-5, -7, -10, -15, -22, -33, -49, -73]
+M_3/2^+ (ceiling, x->ceil(3x/2)): T(-9) = 111001011001010110010110..., orbit [-9, -13, -19, -28, -42, -63, -94, -141]
+M_3x+1 (parity chart): T(-1) = 111111111111111111111111..., orbit [-1, -1, -1, -1, -1, -1, -1, -1]
+M_3x+1 (parity chart): T(-3) = 100111111111111111111111..., orbit [-3, -4, -2, -1, -1, -1, -1, -1]
+M_3x+1 (parity chart): T(-5) = 110110110110110110110110..., orbit [-5, -7, -10, -5, -7, -10, -5, -7]
+M_3x+1 (parity chart): T(-9) = 111001011011011011011011..., orbit [-9, -13, -19, -28, -14, -7, -10, -5]
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): T(-1) = 333333333333333333333333..., orbit [-1, -1, -1, -1, -1, -1, -1, -1]
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): T(-3) = 111111111111111111111111..., orbit [-3, -3, -3, -3, -3, -3, -3, -3]
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): T(-5) = 321020122133112331013231..., orbit [-5, -6, -7, -8, -10, -12, -15, -18]
+M_5/4 (e(1)=3, e(3)=1, e(2)=2): T(-9) = 313003121202001200311013..., orbit [-9, -11, -13, -16, -20, -25, -31, -38]
+
+-- -5 + 8^K t in M_9/8 relay: number of leading {3,7} digits (it shares K digits with the ghost 3^inf)
+K=2: t=1..40 runs [2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 2, 4, 2, 2, 2, 4, 2, 2, 2, 3, 2, 2, 2, 3]; extra beyond K: mean 0.30; d(T(x), T(-5)) = (8/9)^2 = 7.901e-01
+K=4: t=1..40 runs [4, 4, 4, 5, 4, 4, 4, 5, 4, 4, 4, 5, 4, 4, 4, 5, 4, 4, 4, 5, 4, 4, 4, 5, 4, 4, 4, 6, 4, 4, 4, 6, 4, 4, 4, 5, 4, 4, 4, 5]; extra beyond K: mean 0.30; d(T(x), T(-5)) = (8/9)^4 = 6.243e-01
+K=8: t=1..40 runs [8, 8, 8, 9, 8, 8, 8, 9, 8, 8, 8, 9, 8, 8, 8, 9, 8, 8, 8, 9, 8, 8, 8, 9, 8, 8, 8, 11, 8, 8, 8, 10, 8, 8, 8, 9, 8, 8, 8, 9]; extra beyond K: mean 0.32; d(T(x), T(-5)) = (8/9)^8 = 3.897e-01
+K=16: t=1..40 runs [16, 16, 16, 17, 16, 16, 16, 17, 16, 16, 16, 17, 16, 16, 16, 17, 16, 16, 16, 17, 16, 16, 16, 17, 16, 16, 16, 21, 16, 16, 16, 18, 16, 16, 16, 17, 16, 16, 16, 17]; extra beyond K: mean 0.38; d(T(x), T(-5)) = (8/9)^16 = 1.519e-01
+K=32: t=1..40 runs [32, 32, 32, 33, 32, 32, 32, 33, 32, 32, 32, 33, 32, 32, 32, 33, 32, 32, 32, 33, 32, 32, 32, 33, 32, 32, 32, 35, 32, 32, 32, 34, 32, 32, 32, 33, 32, 32, 32, 33]; extra beyond K: mean 0.33; d(T(x), T(-5)) = (8/9)^32 = 2.307e-02
+x_K = -5 + 9^K t exactly (PROVED: each L step sends -5 + 8^j s to -5 + 9 * 8^(j-1) s)
+   checked K<20, t<30: True
+
+== C4 5x+1 parity ring: same bijection, positive cycles 13 and 17
+T5(13) = 1110000111000011100001110000..., orbit [13, 33, 83, 208, 104, 52, 26, 13, 33, 83, 208], leaves the 5-cone 5^U >= 2^t at step 7
+T5(17) = 1100100110010011001001100100..., orbit [17, 43, 108, 54, 27, 68, 34, 17, 43, 108, 54], leaves the 5-cone 5^U >= 2^t at step 7
+T5(7) = 1011011101111010101011100110..., orbit [7, 18, 9, 23, 58, 29, 73, 183, 458, 229, 573], leaves the 5-cone 5^U >= 2^t at step None
+T5(1) = 1100011000110001100011000110..., orbit [1, 3, 8, 4, 2, 1, 3, 8, 4, 2, 1], leaves the 5-cone 5^U >= 2^t at step 5
+13 and 17 are positive integers that are periodic points of the shift on M_5x+1: the ring, the shift and the
+ultrametric are built exactly as for 3x+1, so no argument made only of those three pieces can forbid positive
+periodic points in M_3x+1.  x = 7 stays in the 5-cone for 400 steps (it diverges): positive integers do live in
+the 5x+1 cone subshift.

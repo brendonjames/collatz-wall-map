@@ -1,0 +1,178 @@
+== P0.1 exact F2 normal form of eps_t(b_0..b_t), q = 2 rings, t = 0..16
+columns: t | degree | #monomials | top monomial b_0..b_t present | b_0..b_(t-1) present | eps_t xor b_t has degree
+
+-- M_3/2^+ (ceiling, x->ceil(3x/2))
+t= 0 | deg  1 |      1 monomials | b0..bt 1 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 1 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 2 | deg  1 |      3 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 2 monomials, depends on b_t: False
+t= 3 | deg  2 |      5 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 2, 4 monomials, depends on b_t: False
+t= 4 | deg  3 |      9 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 3, 8 monomials, depends on b_t: False
+t= 5 | deg  4 |     15 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 4, 14 monomials, depends on b_t: False
+t= 6 | deg  5 |     33 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 5, 32 monomials, depends on b_t: False
+t= 7 | deg  6 |     67 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 6, 66 monomials, depends on b_t: False
+t= 8 | deg  7 |    135 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 7, 134 monomials, depends on b_t: False
+t= 9 | deg  8 |    261 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 8, 260 monomials, depends on b_t: False
+t=10 | deg  9 |    501 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 9, 500 monomials, depends on b_t: False
+t=11 | deg 10 |   1027 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 10, 1026 monomials, depends on b_t: False
+t=12 | deg 11 |   2087 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 11, 2086 monomials, depends on b_t: False
+t=13 | deg 12 |   4083 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 12, 4082 monomials, depends on b_t: False
+t=14 | deg 13 |   8215 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 13, 8214 monomials, depends on b_t: False
+t=15 | deg 14 |  16335 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 14, 16334 monomials, depends on b_t: False
+t=16 | deg 15 |  32747 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 15, 32746 monomials, depends on b_t: False
+
+-- M_3x+1 (parity chart)
+t= 0 | deg  1 |      1 monomials | b0..bt 1 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 1 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 2 | deg  2 |      3 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 2, 2 monomials, depends on b_t: False
+t= 3 | deg  3 |      5 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 3, 4 monomials, depends on b_t: False
+t= 4 | deg  4 |      9 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 4, 8 monomials, depends on b_t: False
+t= 5 | deg  5 |     17 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 5, 16 monomials, depends on b_t: False
+t= 6 | deg  6 |     33 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 6, 32 monomials, depends on b_t: False
+t= 7 | deg  7 |     69 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 7, 68 monomials, depends on b_t: False
+t= 8 | deg  8 |    133 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 8, 132 monomials, depends on b_t: False
+t= 9 | deg  9 |    263 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 9, 262 monomials, depends on b_t: False
+t=10 | deg 10 |    537 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 10, 536 monomials, depends on b_t: False
+t=11 | deg 11 |   1025 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 11, 1024 monomials, depends on b_t: False
+t=12 | deg 12 |   2071 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 12, 2070 monomials, depends on b_t: False
+t=13 | deg 13 |   4089 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 13, 4088 monomials, depends on b_t: False
+t=14 | deg 14 |   8265 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 14, 8264 monomials, depends on b_t: False
+t=15 | deg 15 |  16359 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 15, 16358 monomials, depends on b_t: False
+t=16 | deg 16 |  32761 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 16, 32760 monomials, depends on b_t: False
+
+-- M_5x+1 (parity chart)
+t= 0 | deg  1 |      1 monomials | b0..bt 1 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 1 | deg  1 |      2 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: False
+t= 2 | deg  2 |      3 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 2, 2 monomials, depends on b_t: False
+t= 3 | deg  3 |      4 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 3, 3 monomials, depends on b_t: False
+t= 4 | deg  4 |      7 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 4, 6 monomials, depends on b_t: False
+t= 5 | deg  5 |     12 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 5, 11 monomials, depends on b_t: False
+t= 6 | deg  6 |     29 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 6, 28 monomials, depends on b_t: False
+t= 7 | deg  7 |     62 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 7, 61 monomials, depends on b_t: False
+t= 8 | deg  8 |    125 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 8, 124 monomials, depends on b_t: False
+t= 9 | deg  9 |    250 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 9, 249 monomials, depends on b_t: False
+t=10 | deg 10 |    513 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 10, 512 monomials, depends on b_t: False
+t=11 | deg 11 |   1048 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 11, 1047 monomials, depends on b_t: False
+t=12 | deg 12 |   2109 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 12, 2108 monomials, depends on b_t: False
+t=13 | deg 13 |   4160 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 13, 4159 monomials, depends on b_t: False
+t=14 | deg 14 |   8305 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 14, 8304 monomials, depends on b_t: False
+t=15 | deg 15 |  16562 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 15, 16561 monomials, depends on b_t: False
+t=16 | deg 16 |  32933 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 16, 32932 monomials, depends on b_t: False
+
+-- M_4/2 (e = 0: S(x) = 2x)
+t= 0 | deg  1 |      1 monomials | b0..bt 1 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 1 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 2 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 3 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 4 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 5 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 6 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 7 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 8 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t= 9 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=10 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=11 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=12 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=13 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=14 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=15 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+t=16 | deg  0 |      0 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: True
+
+-- halving wire, floor (e(1) = -1)
+t= 0 | deg  1 |      1 monomials | b0..bt 1 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 1 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 2 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 3 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 4 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 5 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 6 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 7 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 8 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 9 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=10 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=11 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=12 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=13 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=14 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=15 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t=16 | deg  1 |      1 monomials | b0..bt 0 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+
+-- halving wire, ceiling (e(1) = +1)
+t= 0 | deg  1 |      1 monomials | b0..bt 1 | b0..b(t-1) 0 | g_t = eps_t+b_t: deg 0, 0 monomials, depends on b_t: False
+t= 1 | deg  1 |      2 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 1, 1 monomials, depends on b_t: False
+t= 2 | deg  2 |      4 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 2, 3 monomials, depends on b_t: False
+t= 3 | deg  3 |      8 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 3, 7 monomials, depends on b_t: False
+t= 4 | deg  4 |     16 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 4, 15 monomials, depends on b_t: False
+t= 5 | deg  5 |     32 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 5, 31 monomials, depends on b_t: False
+t= 6 | deg  6 |     64 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 6, 63 monomials, depends on b_t: False
+t= 7 | deg  7 |    128 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 7, 127 monomials, depends on b_t: False
+t= 8 | deg  8 |    256 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 8, 255 monomials, depends on b_t: False
+t= 9 | deg  9 |    512 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 9, 511 monomials, depends on b_t: False
+t=10 | deg 10 |   1024 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 10, 1023 monomials, depends on b_t: False
+t=11 | deg 11 |   2048 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 11, 2047 monomials, depends on b_t: False
+t=12 | deg 12 |   4096 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 12, 4095 monomials, depends on b_t: False
+t=13 | deg 13 |   8192 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 13, 8191 monomials, depends on b_t: False
+t=14 | deg 14 |  16384 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 14, 16383 monomials, depends on b_t: False
+t=15 | deg 15 |  32768 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 15, 32767 monomials, depends on b_t: False
+t=16 | deg 16 |  65536 monomials | b0..bt 0 | b0..b(t-1) 1 | g_t = eps_t+b_t: deg 16, 65535 monomials, depends on b_t: False
+
+== P0.2 B_3,2 relay ring M_9/8: the three bits of eps_t over 3(t+1) input bits, t = 0..5
+-- M_9/8 relay (e(3)=5, e(7)=9, rest canonical)
+t=0 bit 0: deg  1 of 3 inputs,       1 monomials, all-inputs monomial 0
+t=0 bit 1: deg  1 of 3 inputs,       1 monomials, all-inputs monomial 0
+t=0 bit 2: deg  1 of 3 inputs,       1 monomials, all-inputs monomial 0
+t=1 bit 0: deg  2 of 6 inputs,       6 monomials, all-inputs monomial 0
+t=1 bit 1: deg  3 of 6 inputs,       8 monomials, all-inputs monomial 0
+t=1 bit 2: deg  4 of 6 inputs,      12 monomials, all-inputs monomial 0
+t=2 bit 0: deg  5 of 9 inputs,      34 monomials, all-inputs monomial 0
+t=2 bit 1: deg  6 of 9 inputs,      56 monomials, all-inputs monomial 0
+t=2 bit 2: deg  7 of 9 inputs,     106 monomials, all-inputs monomial 0
+t=3 bit 0: deg  8 of 12 inputs,     264 monomials, all-inputs monomial 0
+t=3 bit 1: deg  9 of 12 inputs,     494 monomials, all-inputs monomial 0
+t=3 bit 2: deg 10 of 12 inputs,    1008 monomials, all-inputs monomial 0
+t=4 bit 0: deg 11 of 15 inputs,    2020 monomials, all-inputs monomial 0
+t=4 bit 1: deg 12 of 15 inputs,    4108 monomials, all-inputs monomial 0
+t=4 bit 2: deg 13 of 15 inputs,    8194 monomials, all-inputs monomial 0
+t=5 bit 0: deg 14 of 18 inputs,   16666 monomials, all-inputs monomial 0
+t=5 bit 1: deg 15 of 18 inputs,   32774 monomials, all-inputs monomial 0
+t=5 bit 2: deg 16 of 18 inputs,   65368 monomials, all-inputs monomial 0
+-- M_9/8 ceiling (e(r) = -9r mod 8)
+t=0 bit 0: deg  1 of 3 inputs,       1 monomials, all-inputs monomial 0
+t=0 bit 1: deg  1 of 3 inputs,       1 monomials, all-inputs monomial 0
+t=0 bit 2: deg  1 of 3 inputs,       1 monomials, all-inputs monomial 0
+t=1 bit 0: deg  3 of 6 inputs,       7 monomials, all-inputs monomial 0
+t=1 bit 1: deg  4 of 6 inputs,       9 monomials, all-inputs monomial 0
+t=1 bit 2: deg  5 of 6 inputs,      13 monomials, all-inputs monomial 0
+t=2 bit 0: deg  6 of 9 inputs,      51 monomials, all-inputs monomial 0
+t=2 bit 1: deg  7 of 9 inputs,      65 monomials, all-inputs monomial 0
+t=2 bit 2: deg  8 of 9 inputs,      93 monomials, all-inputs monomial 0
+t=3 bit 0: deg  9 of 12 inputs,     353 monomials, all-inputs monomial 0
+t=3 bit 1: deg 10 of 12 inputs,     573 monomials, all-inputs monomial 0
+t=3 bit 2: deg 11 of 12 inputs,    1061 monomials, all-inputs monomial 0
+t=4 bit 0: deg 12 of 15 inputs,    2205 monomials, all-inputs monomial 0
+t=4 bit 1: deg 13 of 15 inputs,    4227 monomials, all-inputs monomial 0
+t=4 bit 2: deg 14 of 15 inputs,    8193 monomials, all-inputs monomial 0
+t=5 bit 0: deg 15 of 18 inputs,   17077 monomials, all-inputs monomial 0
+t=5 bit 1: deg 16 of 18 inputs,   33397 monomials, all-inputs monomial 0
+t=5 bit 2: deg 17 of 18 inputs,   65821 monomials, all-inputs monomial 0
+-- M_5/4 (e(1)=3, e(3)=1, e(2)=2)
+t=0 bit 0: deg  1 of 2 inputs,       1 monomials, all-inputs monomial 0
+t=0 bit 1: deg  1 of 2 inputs,       1 monomials, all-inputs monomial 0
+t=1 bit 0: deg  2 of 4 inputs,       3 monomials, all-inputs monomial 0
+t=1 bit 1: deg  3 of 4 inputs,       5 monomials, all-inputs monomial 0
+t=2 bit 0: deg  4 of 6 inputs,      11 monomials, all-inputs monomial 0
+t=2 bit 1: deg  5 of 6 inputs,      17 monomials, all-inputs monomial 0
+t=3 bit 0: deg  6 of 8 inputs,      41 monomials, all-inputs monomial 0
+t=3 bit 1: deg  7 of 8 inputs,      69 monomials, all-inputs monomial 0
+t=4 bit 0: deg  8 of 10 inputs,     147 monomials, all-inputs monomial 0
+t=4 bit 1: deg  9 of 10 inputs,     247 monomials, all-inputs monomial 0
+t=5 bit 0: deg 10 of 12 inputs,     567 monomials, all-inputs monomial 0
+t=5 bit 1: deg 11 of 12 inputs,    1063 monomials, all-inputs monomial 0
+t=6 bit 0: deg 12 of 14 inputs,    2151 monomials, all-inputs monomial 0
+t=6 bit 1: deg 13 of 14 inputs,    4155 monomials, all-inputs monomial 0
+t=7 bit 0: deg 14 of 16 inputs,    8247 monomials, all-inputs monomial 0
+t=7 bit 1: deg 15 of 16 inputs,   16419 monomials, all-inputs monomial 0
+
+== P0.3 parity-of-x_t identity check: eps_t xor b_t is a function of b_0..b_(t-1) only (flip lemma)
+M_3/2^+ (ceiling, x->ceil(3x/2)): rows where g_t depends on b_t: 0 of 17
+M_3x+1 (parity chart): rows where g_t depends on b_t: 0 of 17
+M_5x+1 (parity chart): rows where g_t depends on b_t: 0 of 17

@@ -1,0 +1,21 @@
+# orbit c2_u3: identity p^U z0 + C_t = q^K z_t, positive coprime triple after dividing by the gcd; q_traj = log C / log rad(ABC)
+t=1: gcd g = 1, height 4 bits, q_traj = 0.676992, log rad / log(ABC) = 0.7559
+t=2: gcd g = 1, height 5 bits, q_traj = 0.891519, log rad / log(ABC) = 0.5639
+t=3: gcd g = 1, height 7 bits, q_traj = 0.729735, log rad / log(ABC) = 0.5672
+t=4: gcd g = 1, height 9 bits, q_traj = 0.701403, log rad / log(ABC) = 0.5525
+t=5: gcd g = 1, height 10 bits, q_traj = 0.872223, log rad / log(ABC) = 0.4370
+t=6: gcd g = 1, height 12 bits, q_traj = 0.732919, log rad / log(ABC) = 0.5132
+t=7: gcd g = 1, height 13 bits, q_traj = 0.740082, log rad / log(ABC) = 0.5026
+t=8: gcd g = 1, height 15 bits, q_traj = 0.734472, log rad / log(ABC) = 0.4986
+t=9: gcd g = 1, height 16 bits, q_traj = 0.929303, log rad / log(ABC) = 0.3897
+t=10: gcd g = 1, height 18 bits, q_traj = 0.732962, log rad / log(ABC) = 0.4907
+t=20: gcd g = 1, height 34 bits, q_traj = 0.731598, log rad / log(ABC) = 0.4738
+t=30: gcd g = 1, height 50 bits, q_traj = 0.731220, log rad / log(ABC) = 0.4680
+t=40: gcd g = 1, height 66 bits, q_traj = 0.731026, log rad / log(ABC) = 0.4651
+t=50: gcd g = 1, height 81 bits, q_traj = 0.746560, log rad / log(ABC) = 0.4537
+t=60: gcd g = 1, height 97 bits, q_traj = 0.730828, log rad / log(ABC) = 0.4622
+t=70: gcd g = 1, height 113 bits, q_traj = 0.730771, log rad / log(ABC) = 0.4614
+t=80: gcd g = 1, height 129 bits, q_traj = 0.745393, log rad / log(ABC) = 0.4517
+t=90: gcd g = 1, height 145 bits, q_traj = 0.730695, log rad / log(ABC) = 0.4603
+t=100: gcd g = 1, height 161 bits, q_traj = 0.738489, log rad / log(ABC) = 0.4550
+SUMMARY c2_u3: 100 of 100 prefixes factored; q_traj max 0.929303, last 0.738489, mean of last 20 0.737032

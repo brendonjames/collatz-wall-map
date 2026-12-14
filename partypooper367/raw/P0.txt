@@ -1,0 +1,15 @@
+## P0.1a relay ceilings  log p / log(p^2/q)  and  6 log p / log(p^2/q)  (brief value in brackets)
+B32: quality 0.9491220 [0.949122]  ratio 5.694732 [5.69473]   match to quoted digits: q True, ratio True
+C2: quality 0.7304227 [0.730419]  ratio 4.382536 [4.38251]   match to quoted digits: q False, ratio False
+B5 (5/4): quality 0.8782354 [0.8783]  ratio 5.269412 [5.2697]   match to quoted digits: q False, ratio False
+## P0.1b #406 splits from radheight364/raw
+split1: n <= 64: 64 factored, mean 0.9743, median 0.9778, max 1.1371, share with q <= 1.05: 0.859; all n: max 1.1371, mean over n >= 20 0.9974
+split3: n <= 64: 64 factored, mean 0.9589, median 0.9698, max 1.2728, share with q <= 1.05: 0.938; all n: max 1.2728, mean over n >= 20 0.9927
+## P0.1c projective cancellation and the #406 threshold
+(w + 1)h - w h = h: exact (365 P0, 0 errors). #406 bits per term 1/0.315 = 3.1746; in nats 2.2005 (brief 2.20)
+365 greedy rows on disk: n = 20: w = 6 terms, n/w = 3.333 bits per term, h(X)/w = 2.310 (#406 needs 2.20); terms after 1 strictly decreasing: True  [0.0s]; n = 1000: w = 106 terms, n/w = 9.434 bits per term, h(X)/w = 6.539 (#406 needs 2.20); terms after 1 strictly decreasing: True  [0.0s]; n = 10000: w = 830 terms, n/w = 12.048 bits per term, h(X)/w = 8.351 (#406 needs 2.20); terms after 1 strictly decreasing: True  [1.1s]; n = 100000: w = 6250 terms, n/w = 16.000 bits per term, h(X)/w = 11.090 (#406 needs 2.20); terms after 1 strictly decreasing: True  [115.8s]
+## P0.1d half-tube criticality and the prefix-ghost exponent
+3^N 2^-N (2/3)^N = 1 for N < 400: True;  mu = log(9/8)/log 9 = 0.05361 (304: 0.0536; 0.0566 with q_t ~ 8^t)  < 2
+## P0.1e Build 366 numbers on disk
+twin prefix line: B32 champion lives 78 steps; the twin from the same seed agrees on all of them (z_t, C_t, letter): True; twin keeps going (checked to t = 500), strictly increasing: True; first twin-only letter d = 1
+366 fit: c2_3 rho 4.4139 floor 4.3359, c2_big0 rho 2.6631 floor 2.6456, c2_big1 rho 2.6438 floor 2.6438, b32_champ rho 3.3284 floor 3.3143, twin_champ rho 3.9778 floor 3.9567, c3x1_champ rho 5.1772 floor 5.1565, c5x1_7 rho 4.9624 floor 4.9624

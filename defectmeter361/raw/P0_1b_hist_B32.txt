@@ -1,0 +1,6 @@
+B32: 4096 relaying integers y0 < 16384, survivors after H = 30; total surviving x_m-length 59.6959
+Delta on [-4, 4] in 16 bins (density, integrates to 1):
+  0.000 0.001 0.022 0.081 0.182 0.230 0.247 0.238 0.237 0.241 0.235 0.182 0.084 0.019 0.001 0.000
+D_m on (-32/9, 32/9) in 16 bins (density):
+  0.000 0.002 0.016 0.081 0.184 0.265 0.291 0.286 0.280 0.266 0.270 0.213 0.080 0.016 0.000 0.000
+density of Delta next to 0 (two central bins): 0.2373

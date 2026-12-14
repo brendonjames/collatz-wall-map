@@ -1,0 +1,14 @@
+# E = 1536; lens primes below 20000000 with both clocks dividing E: 8 [5, 7, 13, 17, 97, 193, 257, 769]; 2-adic lens mod 2^11; [12.0s]
+a3 =  7: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 =  8: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 =  9: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 = 10: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 = 11: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 = 12: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 = 13: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 = 14: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+a3 = 15: surviving (a, a4, c2) triples mod E for c1 = 1..20: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+closed slices: 180 / 180
+control: ghost-anchor slice a3 = 7, c1 = E = 1536 (c1 = 0 mod every clock): surviving triples 0 (must be > 0)
+control: ghost-anchor slice a3 = 11, c1 = E = 1536 (c1 = 0 mod every clock): surviving triples 0 (must be > 0)
+[12.0s]

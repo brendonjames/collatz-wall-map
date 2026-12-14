@@ -1,0 +1,13 @@
+C1 5x+1 jump identity T5^12(4096q+r) = 5^u q + T5^12(r): 4096 residues x 4 random q, failures 0
+C2 5x+1 cycle min 13: pure-cone life single 6 word UUUDDD | jump 6 word UUUDDD | agree True
+C2 5x+1 cycle min 17: pure-cone life single 6 word UUDDUD | jump 6 word UUDDUD | agree True
+C3 5x+1 pure-cone life, 1 <= x < 20000, cap 3000: jump/single disagreements 0 ; longest life 3000 at x = 7
+C4 3x+1 pure-cone life, 1 <= x < 200000: jump/single disagreements 0 ; longest life 134 at x = 35655
+C5 2-adic -1                       single life  400 (bits) | jump life  400 (bits) | words equal True | residue weight at m=50,100,200,300: [50, 100, 200, 300]
+C5 2-adic -5                       single life  400 (bits) | jump life  400 (bits) | words equal True | residue weight at m=50,100,200,300: [49, 99, 199, 299]
+C5 2-adic -17                      single life  400 (bits) | jump life  400 (bits) | words equal True | residue weight at m=50,100,200,300: [49, 99, 199, 299]
+C5 2-adic 76/5                     single life    0 (cone) | jump life    0 (cone) | words equal True | residue weight at m=50,100,200,300: [25, 51, 101, 151]
+C5 2-adic 251/13                   single life    7 (cone) | jump life    7 (cone) | words equal True | residue weight at m=50,100,200,300: [27, 51, 100, 151]
+C5 2-adic 19/5 (min point of 76/5) single life    4 (cone) | jump life    4 (cone) | words equal True | residue weight at m=50,100,200,300: [27, 51, 101, 151]
+C6 B_3 odd-to-odd: T words from the jump walker split into U D^(k-1) blocks of B_3 for every odd x < 40001: mismatches 0
+C7 halving wire x -> x/2: U never grows, FL[0] = 0 < 1, so even the first step leaves the cone; REQ for the wire table = 12 > any slack, the guard never fires: tree = root only

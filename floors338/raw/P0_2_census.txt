@@ -1,0 +1,35 @@
+n <= 1000 with S3(2^n) <= 20: 31
+  n =    0  S3 =  1  lowest 2 at trit None  highest 2 at trit None  trits 1
+  n =    1  S3 =  2  lowest 2 at trit 0  highest 2 at trit 0  trits 2
+  n =    2  S3 =  2  lowest 2 at trit None  highest 2 at trit None  trits 11
+  n =    3  S3 =  4  lowest 2 at trit 0  highest 2 at trit 1  trits 22
+  n =    4  S3 =  4  lowest 2 at trit 1  highest 2 at trit 1  trits 121
+  n =    5  S3 =  4  lowest 2 at trit 0  highest 2 at trit 0  trits 1012
+  n =    6  S3 =  4  lowest 2 at trit 3  highest 2 at trit 3  trits 2101
+  n =    7  S3 =  6  lowest 2 at trit 0  highest 2 at trit 2  trits 11202
+  n =    8  S3 =  4  lowest 2 at trit None  highest 2 at trit None  trits 100111
+  n =    9  S3 =  8  lowest 2 at trit 0  highest 2 at trit 5  trits 200222
+  n =   10  S3 =  8  lowest 2 at trit 1  highest 2 at trit 2  trits 1101221
+  n =   11  S3 = 10  lowest 2 at trit 0  highest 2 at trit 6  trits 2210212
+  n =   12  S3 = 10  lowest 2 at trit 2  highest 2 at trit 6  trits 12121201
+  n =   13  S3 =  8  lowest 2 at trit 0  highest 2 at trit 6  trits 102020102
+  n =   14  S3 = 10  lowest 2 at trit 2  highest 2 at trit 8  trits 211110211
+  n =   15  S3 = 16  lowest 2 at trit 0  highest 2 at trit 7  trits 1122221122
+  n =   16  S3 = 12  lowest 2 at trit 1  highest 2 at trit 7  trits 10022220021
+  n =   17  S3 = 14  lowest 2 at trit 0  highest 2 at trit 10  trits 20122210112
+  n =   18  S3 = 12  lowest 2 at trit 4  highest 2 at trit 7  trits 111022121001
+  n =   19  S3 = 16  lowest 2 at trit 0  highest 2 at trit 11  trits 222122012002
+  n =   20  S3 = 14  lowest 2 at trit 7  highest 2 at trit 11  trits 1222021101011
+  n =   21  S3 = 18  lowest 2 at trit 0  highest 2 at trit 11  trits 10221112202022
+  n =   22  S3 = 16  lowest 2 at trit 1  highest 2 at trit 13  trits 21220002111121
+  n =   23  S3 = 12  lowest 2 at trit 0  highest 2 at trit 13  trits 120210012000012
+  n =   24  S3 = 10  lowest 2 at trit 10  highest 2 at trit 10  trits 1011120101000101
+  n =   25  S3 = 12  lowest 2 at trit 0  highest 2 at trit 15  trits 2100010202000202
+  n =   26  S3 = 14  lowest 2 at trit 10  highest 2 at trit 14  trits 11200021111001111
+  n =   27  S3 = 20  lowest 2 at trit 0  highest 2 at trit 9  trits 100100112222002222
+  n =   28  S3 = 20  lowest 2 at trit 1  highest 2 at trit 17  trits 200201002221012221
+  n =   36  S3 = 18  lowest 2 at trit 3  highest 2 at trit 22  trits 20120101011211010012001
+  n =   37  S3 = 20  lowest 2 at trit 0  highest 2 at trit 17  trits 111010202100122020101002
+max n with S3 <= 20: 37;  max n with S3 <= 18: 36
+weight-18 relaxed anchors (2^n = 1 + 17 powers of 3, e >= 1, repeats allowed): [(6, 'S3=4', 'lowest 2 at trit 3'), (8, 'S3=4', 'lowest 2 at trit None'), (10, 'S3=8', 'lowest 2 at trit 1'), (12, 'S3=10', 'lowest 2 at trit 2'), (14, 'S3=10', 'lowest 2 at trit 2'), (16, 'S3=12', 'lowest 2 at trit 1'), (18, 'S3=12', 'lowest 2 at trit 4'), (20, 'S3=14', 'lowest 2 at trit 7'), (22, 'S3=16', 'lowest 2 at trit 1'), (24, 'S3=10', 'lowest 2 at trit 10'), (26, 'S3=14', 'lowest 2 at trit 10'), (36, 'S3=18', 'lowest 2 at trit 3')]
+  of these, trits 1..6 have no 2 (can appear at a level-6 leaf): [8, 20, 24, 26]

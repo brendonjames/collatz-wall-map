@@ -1,0 +1,11 @@
+{
+ "tally": {
+  "allones": 21,
+  "dead": 22,
+  "alive": 3,
+  "small": 1
+ },
+ "folds": [],
+ "ghosts": [],
+ "open": []
+}

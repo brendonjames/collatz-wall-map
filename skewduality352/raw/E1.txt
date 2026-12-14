@@ -1,0 +1,50 @@
+== E1.1 block anatomy at N = 11 (q = 2) / 12 (9/8): per block t (sets with max index t)
+   max|M| over the block, fraction of nonzero entries, mean participation 1/sum_S M^4 per row
+-- M_3/2+ (ceiling)
+t= 0: size     1, max|M| 1.00000, nonzero 1.0000, participation      1.00 (of 1)
+t= 1: size     2, max|M| 1.00000, nonzero 0.5000, participation      1.00 (of 2)
+t= 2: size     4, max|M| 1.00000, nonzero 0.2500, participation      1.00 (of 4)
+t= 3: size     8, max|M| 0.50000, nonzero 0.5000, participation      4.00 (of 8)
+t= 4: size    16, max|M| 0.75000, nonzero 0.5000, participation      2.91 (of 16)
+t= 5: size    32, max|M| 0.62500, nonzero 0.5000, participation      6.46 (of 32)
+t= 6: size    64, max|M| 0.68750, nonzero 0.5000, participation      7.86 (of 64)
+t= 7: size   128, max|M| 0.46875, nonzero 0.5000, participation     19.07 (of 128)
+t= 8: size   256, max|M| 0.48438, nonzero 0.5000, participation     25.46 (of 256)
+t= 9: size   512, max|M| 0.41406, nonzero 0.5000, participation     45.74 (of 512)
+t=10: size  1024, max|M| 0.48047, nonzero 0.5000, participation     74.26 (of 1024)
+-- 3x+1 parity chart
+t= 0: size     1, max|M| 1.00000, nonzero 1.0000, participation      1.00 (of 1)
+t= 1: size     2, max|M| 1.00000, nonzero 0.5000, participation      1.00 (of 2)
+t= 2: size     4, max|M| 0.50000, nonzero 1.0000, participation      4.00 (of 4)
+t= 3: size     8, max|M| 0.75000, nonzero 1.0000, participation      2.91 (of 8)
+t= 4: size    16, max|M| 0.62500, nonzero 1.0000, participation      6.46 (of 16)
+t= 5: size    32, max|M| 0.56250, nonzero 1.0000, participation      9.91 (of 32)
+t= 6: size    64, max|M| 0.40625, nonzero 1.0000, participation     22.28 (of 64)
+t= 7: size   128, max|M| 0.35938, nonzero 1.0000, participation     40.26 (of 128)
+t= 8: size   256, max|M| 0.25781, nonzero 1.0000, participation     81.91 (of 256)
+t= 9: size   512, max|M| 0.19922, nonzero 1.0000, participation    152.10 (of 512)
+t=10: size  1024, max|M| 0.17773, nonzero 1.0000, participation    300.78 (of 1024)
+-- 5x+1 parity chart
+t= 0: size     1, max|M| 1.00000, nonzero 1.0000, participation      1.00 (of 1)
+t= 1: size     2, max|M| 1.00000, nonzero 0.5000, participation      1.00 (of 2)
+t= 2: size     4, max|M| 0.50000, nonzero 1.0000, participation      4.00 (of 4)
+t= 3: size     8, max|M| 0.75000, nonzero 1.0000, participation      2.91 (of 8)
+t= 4: size    16, max|M| 0.62500, nonzero 1.0000, participation      6.46 (of 16)
+t= 5: size    32, max|M| 0.43750, nonzero 1.0000, participation     12.61 (of 32)
+t= 6: size    64, max|M| 0.40625, nonzero 1.0000, participation     20.48 (of 64)
+t= 7: size   128, max|M| 0.35938, nonzero 1.0000, participation     42.65 (of 128)
+t= 8: size   256, max|M| 0.24219, nonzero 1.0000, participation     83.78 (of 256)
+t= 9: size   512, max|M| 0.19141, nonzero 1.0000, participation    166.41 (of 512)
+t=10: size  1024, max|M| 0.15430, nonzero 1.0000, participation    314.09 (of 1024)
+-- M_9/8 relay chart
+t= 0: size     7, max|M| 1.00000, nonzero 0.1429, participation      1.00 (of 7)
+t= 1: size    56, max|M| 0.50000, nonzero 0.2755, participation      7.12 (of 56)
+t= 2: size   448, max|M| 0.62500, nonzero 0.3434, participation     33.27 (of 448)
+t= 3: size  3584, max|M| 0.39844, nonzero 0.3932, participation    162.79 (of 3584)
+
+== E1.2 single-digit rows psi_{t}: the degree of the input expansion (top |S| with M != 0)
+M_3/2+ (ceiling): top degree of row {t} for t = 0..13: [1, 1, 3, 3, 5, 5, 7, 7, 9, 9, 11, 11, 13, 13]
+3x+1 parity chart: top degree of row {t} for t = 0..13: [1, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+5x+1 parity chart: top degree of row {t} for t = 0..13: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+(compare 348: digit t = bit t XOR g_t with deg g_t = t - 1 on the ceiling ring and t on 3x+1/5x+1;
+ the row's top degree is deg g_t + 1 when g_t does not already contain the top bit)

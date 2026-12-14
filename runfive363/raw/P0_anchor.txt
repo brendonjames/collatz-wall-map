@@ -1,0 +1,3 @@
+[anchor a=0 exactly, honest 2-adic side] E=3840 lenses=16 primes+2adic a-residues=1: survivors 29809920; alive a 1; (a,a3,c1) classes 14745600; c1 residues 3840 v2-profile 0:1920 1:960 2:480 3:240 4:120 5:60 6:30 7:15 8:7 9:4 10:2 11:1 99:1; reported tuples re-checked exactly: 0 bad of 20; probe (0,7,0,9,0) FOUND; build 5.01s total 10.85s
+  alive a: 0
+  first: (0,0,0,0,0) (0,0,1,1,3839) (0,0,2,2,3838) (0,0,3,3,3837) (0,0,4,4,3836) (0,0,5,5,3835)

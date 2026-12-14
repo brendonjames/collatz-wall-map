@@ -1,0 +1,25 @@
+lam = 3/2, g = 1/3, lam*(1-g) = 1, split threshold g/lam = 2/9 = 0.222222222
+M   1000  rho 0.9999980666  mu* 0.2222209333  atom at 1-g 0.02309129  (iterations 3999)
+M   2000  rho 0.9999995084  mu* 0.2222218945  atom at 1-g 0.02309089  (iterations 3999)
+M   4000  rho 0.9999998727  mu* 0.2222221374  atom at 1-g 0.02309075  (iterations 3999)
+convergence order p ~ 1.98 ; extrapolated mu* = 0.22222222 ; extrapolated rho = 0.9999999959
+density of nu (normalized to total mass 1), 18 bins of width 0.0370, plus the atom:
+  [0.0000, 0.0370)  mass 0.12644  density 3.4140
+  [0.0370, 0.0741)  mass 0.11329  density 3.0588
+  [0.0741, 0.1111)  mass 0.10234  density 2.7632
+  [0.1111, 0.1481)  mass 0.09055  density 2.4448
+  [0.1481, 0.1852)  mass 0.08077  density 2.1809
+  [0.1852, 0.2222)  mass 0.07167  density 1.9351
+  [0.2222, 0.2593)  mass 0.06349  density 1.7142
+  [0.2593, 0.2963)  mass 0.05577  density 1.5057
+  [0.2963, 0.3333)  mass 0.04890  density 1.3203
+  [0.3333, 0.3704)  mass 0.04264  density 1.1514
+  [0.3704, 0.4074)  mass 0.03706  density 1.0007
+  [0.4074, 0.4444)  mass 0.03213  density 0.8675
+  [0.4444, 0.4815)  mass 0.02743  density 0.7406
+  [0.4815, 0.5185)  mass 0.02336  density 0.6306
+  [0.5185, 0.5556)  mass 0.01972  density 0.5323
+  [0.5556, 0.5926)  mass 0.01658  density 0.4477
+  [0.5926, 0.6296)  mass 0.01364  density 0.3682
+  [0.6296, 0.6667)  mass 0.01113  density 0.3006
+  atom at 0.666667  mass 0.023091

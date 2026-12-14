@@ -1,0 +1,30 @@
+== C1 base 4 with multiplier 2 (2/4): 2 is not a unit mod 4, the chart collapses
+k=3: distinct words over Z/4^k: 8 of 64; digits used: [0, 2]
+k=5: distinct words over Z/4^k: 32 of 1024; digits used: [0, 2]
+k=6: distinct words over Z/4^k: 64 of 4096; digits used: [0, 2]
+
+== C2 full alphabet {0,1,2}: every integer is a survivor (no slivering)
+integers in [-1000, 1000] whose 100 digits lie in {0,1,2}: 2001 of 2001
+
+== C3a the 5-adic tower 4, 20, 100, 500: n = r0 + 4 sum a_j 5^j, d_k = digit k of 2^n in base 5
+k=1: depends only on n mod 20: True; 5 children -> 5 digits: True; deg over F_5 = 4 (max 7); residues with digits 0..k in {0,1}: 2
+k=2: depends only on n mod 100: True; 5 children -> 5 digits: True; deg over F_5 = 7 (max 11); residues with digits 0..k in {0,1}: 4
+k=3: depends only on n mod 500: True; 5 children -> 5 digits: True; deg over F_5 = 11 (max 15); residues with digits 0..k in {0,1}: 8
+k=4: depends only on n mod 2500: True; 5 children -> 5 digits: True; deg over F_5 = 15 (max 19); residues with digits 0..k in {0,1}: 16
+
+== C3b fake exponents: every K in the {0,1}-trit set with K = 1 mod 3 has a 3-adic exponent n^(K) with 2^n^ = K
+300 random K in the {0,1}-trit set (30 trits): every one has an exponent n mod 2*3^30 with 2^n = K mod 3^31 (asserted). smallest such n found: 576523912346 (of a range 2*3^30 = 4.118e+14)
+K = 1: exponent mod 2*3^30 = 0 (honest integer 0: True)
+K = 4: exponent mod 2*3^30 = 2 (honest integer 2: True)
+K = 256: exponent mod 2*3^30 = 8 (honest integer 8: True)
+
+== C3c planted solutions: c = K* 2^(-n_p) mod 3^D, search n <= 200000 for c 2^n with its 40 low trits in {0,1} (random hits expected: 200000 (2/3)^40 = 0.02)
+planted n_p = 22165: found [22165]
+planted n_p = 71701: found [71701]
+planted n_p = 81879: found [81879]
+
+== C4 the contracting mirror of the half tube: the 2-adic ceiling ring vs the 3-adic ring on the same integers
+x = 1: 2-adic (future) word 101100011010; 3-adic (past) word 200000000000; 3-adic death at digit 0
+x = 5: 2-adic (future) word 100011010011; 3-adic (past) word 101200000000; 3-adic death at digit 3
+x = 53: 2-adic (future) word 100001000001; 3-adic (past) word 111020212000; 3-adic death at digit 4
+x = 690773: 2-adic (future) word 100000001000; 3-adic (past) word 101211200211; 3-adic death at digit 3
