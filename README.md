@@ -4,7 +4,7 @@ An open-source map of the mathematical obstructions blocking a proof of the **3x
 
 *Maintained by Brendon James Thomson, former Pure Mathematics PhD student at the University of Toronto.*
 
-**Current state: Volume 5 (Builds 278–411).** The repository now carries the full working archive for Volume 5, with every build's report, scripts and raw output, and a 230-check executable verifier gate. Volumes 1–4 (Builds 97A–277) remain as the PDFs below.
+**Current state: Volumes 5–8 (Builds 278–543).** The repository carries the full working archive from Build 278 on, with every build's report, scripts and raw output. The clean gate at Build 542 replays every verifier through Build 541 live: 2,996/2,996 checks, archive untouched. Volumes 1–4 (Builds 97A–277) remain as the PDFs below.
 
 ---
 
@@ -17,7 +17,7 @@ This repository does **not** accept full proof claims. We only accept:
 
 ---
 
-## The Wall Map (Five Volumes, Builds 97A–411)
+## The Wall Map (Eight Volumes, Builds 97A–543)
 
 - **Volume 1 (Builds 97A–202):** [Shop Log & Statistical Graveyard](vol1-collatz-shop-log.pdf). The empirical lab log, the exact laws, and the six statistical traps that killed our false positives.
 - **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](vol2-coupling-seam-monograph.pdf). Formal structural obstructions, base-6 light-cone board dynamics, unconditional theorems, and the real half-circle shadow $Z$.
@@ -37,6 +37,12 @@ This repository does **not** accept full proof claims. We only accept:
   - the #406 floor ladder;
   - the Overlap Wall;
   - the carry-tax key.
+- **Volumes 6–8 (Builds 412–543): the same layout, one folder per build.** The campaign brief is [`harness294/MASTER_BRIEF_278_543.md`](harness294/MASTER_BRIEF_278_543.md), and the two-page tour is [`lootbox543/LOOTBOX_543.md`](lootbox543/LOOTBOX_543.md). The landmarks are:
+  - Keys 3.0 to 7.0, each with a live referee;
+  - the seam preprint in three versions ([`seampaper_v3_541/BI_ENDED_CARRY_SEAM_v3.md`](seampaper_v3_541/BI_ENDED_CARRY_SEAM_v3.md); concept DOI 10.5281/zenodo.25303789);
+  - the fifty-entry atlas ([`atlasv2_540/ATLAS_1_540.md`](atlasv2_540/ATLAS_1_540.md));
+  - the clean gate ([`cleangate542/`](cleangate542/)).
+  - Every report from 505 on is bundled in [`lootbox543/WRITEUPS_505_543.md`](lootbox543/WRITEUPS_505_543.md). Build 507's supplement zips are not in git; they can be rebuilt from these folders.
 
 ---
 
