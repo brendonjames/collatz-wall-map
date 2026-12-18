@@ -1,0 +1,114 @@
+== slice (8, 5) of 3x+1: 56 words, |D| = 13, residues hit 12, words on 0: 0
+   colliding pairs: observed 115, coin-flip expectation 118.5  (ratio 0.9708)
+   smallest swap distance of any collision: d = 3  (coin-flip expectation of collisions at d < 3: 24.23)
+    d   pairs at d (exact)   expected coll.   observed   ratio    cumulative deficit
+     1                 105             8.08          0    0.000            8.1
+     2                 210            16.15          0    0.000           24.2
+     3                 275            21.15         35    1.655           10.4
+     4                 272            20.92         28    1.338            3.3
+     5                 221            17.00         18    1.059            2.3
+     6                 158            12.15          6    0.494            8.5
+     7                 110             8.46          6    0.709           10.9
+     8                  74             5.69         12    2.108            4.6
+     9                  49             3.77          4    1.061            4.4
+    10                  30             2.31          0    0.000            6.7
+    11                  18             1.38          1    0.722            7.1
+    12                  10             0.77          5    6.500            2.8
+    13                   5             0.38          0    0.000            3.2
+    14                   2             0.15          0    0.000            3.4
+    15                   1             0.08          0    0.000            3.5
+   total collision deficit 3.5; share of it at d <= 2*dmin: 2.444
+   occupancy: mean 4.30769, variance observed 3.44379 vs random 3.97633
+   empty residues: observed 1, random model 0, predicted from the observed variance 0 (second-order formula; on the random variance it gives 0)
+   deficit in sigmas: observed -2.1 sigma; explained by the variance alone: 0.1 sigma
+
+== slice (19, 12) of 3x+1: 50388 words, |D| = 7153, residues hit 7152, words on 0: 0
+   colliding pairs: observed 175289, coin-flip expectation 177471.0  (ratio 0.9877)
+   smallest swap distance of any collision: d = 5  (coin-flip expectation of collisions at d < 5: 1722.68)
+    d   pairs at d (exact)   expected coll.   observed   ratio    cumulative deficit
+     1              222768            31.14          0    0.000           31.1
+     2             1027208           143.61          0    0.000          174.7
+     3             3241056           453.10          0    0.000          627.9
+     4             7831278          1094.82          0    0.000         1722.7
+     5            15434510          2157.77        546    0.253         3334.4
+     6            25884443          3618.68       3471    0.959         3482.1
+     7            38106102          5327.29       5062    0.950         3747.4
+     8            50457638          7054.05       6112    0.866         4689.5
+     9            61285784          8567.84       8986    1.049         4271.3
+    10            69416318          9704.50      10658    1.098         3317.8
+    11            74370076         10397.05      11829    1.138         1885.9
+    12            76289522         10665.39      10413    0.976         2138.3
+    13            75689990         10581.57      10169    0.961         2550.8
+    14            73209830         10234.84      10384    1.015         2401.7
+    15            69449136          9709.09       9832    1.013         2278.8
+    16            64909956          9074.51       8742    0.963         2611.3
+    24            29360540          4104.65       3834    0.934         2600.0
+    32            11213292          1567.63       1547    0.987         2306.1
+    40             3625616           506.87        524    1.034         2203.5
+    48              903386           126.29        110    0.871         2200.3
+    56              160213            22.40         19    0.848         2194.2
+   total collision deficit 2182.0; share of it at d <= 2*dmin: 1.521
+   occupancy: mean 7.04432, variance observed 6.43324 vs random 7.04333
+   empty residues: observed 1, random model 6, predicted from the observed variance 5 (second-order formula; on the random variance it gives 6)
+   deficit in sigmas: observed 2.1 sigma; explained by the variance alone: 0.7 sigma
+
+== slice (27, 17) of 3x+1: 8436285 words, |D| = 5077565, residues hit 4163998, words on 0: 0
+   colliding pairs: observed 6758206, coin-flip expectation 7008368.8  (ratio 0.9643)
+   smallest swap distance of any collision: d = 7  (coin-flip expectation of collisions at d < 7: 10838.73)
+    d   pairs at d (exact)   expected coll.   observed   ratio    cumulative deficit
+     1            53117350            10.46          0    0.000           10.5
+     2           345262775            68.00          0    0.000           78.5
+     3          1531740936           301.67          0    0.000          380.1
+     4          5196266053          1023.38          0    0.000         1403.5
+     5         14347319558          2825.63          0    0.000         4229.1
+     6         33560645421          6609.59          0    0.000        10838.7
+     7         68423546092         13475.66        360    0.027        23954.4
+     8        124236932195         24467.82       4522    0.185        43900.2
+     9        204361696998         40247.97      19675    0.489        64473.2
+    10        308858920379         60828.16      41010    0.674        84291.3
+    11        433987492272         85471.58      59233    0.693       110529.9
+    12        572755126453        112801.14      87210    0.773       136121.1
+    13        716285137414        141068.63     108259    0.767       168930.7
+    14        855486915525        168483.70     137983    0.819       199431.4
+    15        982500334316        193498.33     167131    0.864       225798.7
+    16       1091582857997        214981.56     205496    0.956       235284.3
+    24       1251811112001        246537.68     262112    1.063       268066.7
+    32        857968025831        168972.34     170281    1.008       261034.8
+    40        514065219995        101242.47     105509    1.042       258284.1
+    48        293558106630         57814.74      61266    1.060       239577.1
+    56        160776966751         31664.19      31533    0.996       245410.5
+   total collision deficit 250162.8; share of it at d <= 2*dmin: 0.797
+   occupancy: mean 1.66148, variance observed 1.56295 vs random 1.66148
+   empty residues: observed 913567, random model 964013, predicted from the observed variance 917669 (second-order formula; on the random variance it gives 964013)
+   deficit in sigmas: observed 73.0 sigma; explained by the variance alone: 67.1 sigma
+
+== slice (30, 13) of 5x+1: 119759850 words, |D| = 146961301, residues hit 82567778, words on 0: 0
+   colliding pairs: observed 47308830, coin-flip expectation 48796592.9  (ratio 0.9695)
+   smallest swap distance of any collision: d = 9  (coin-flip expectation of collisions at d < 9: 71239.71)
+    d   pairs at d (exact)   expected coll.   observed   ratio    cumulative deficit
+     1           882230895             6.00          0    0.000            6.0
+     2          6692786100            45.54          0    0.000           51.5
+     3         34615611225           235.54          0    0.000          287.1
+     4        136748203150           930.50          0    0.000         1217.6
+     5        438956245795          2986.88          0    0.000         4204.5
+     6       1190660628568          8101.87          0    0.000        12306.3
+     7       2804741695829         19084.90          0    0.000        31391.2
+     8       5856182726994         39848.47          0    0.000        71239.7
+     9      11014369867807         74947.42       4578    0.061       141609.1
+    10      18910166293040        128674.46      41778    0.325       228505.6
+    11      29972774724401        203950.12     128163    0.628       304292.7
+    12      44292308428214        301387.56     210886    0.700       394794.3
+    13      61557896538605        418871.47     343234    0.819       470431.7
+    14      81091286054800        551786.66     482402    0.874       539816.4
+    15     101959519354613        693784.82     615490    0.887       618111.2
+    16     123126052117374        837812.75     730482    0.872       725442.0
+    24     222799032836022       1516038.79    1509850    0.996      1265673.0
+    32     193273614343334       1315132.71    1304622    0.992      1439940.0
+    40     134549302053668        915542.40     925605    1.011      1465433.7
+    48      87117068613756        592789.18     594244    1.002      1470838.1
+    56      54656772401382        371912.69     369225    0.993      1490067.9
+   total collision deficit 1487762.9; share of it at d <= 2*dmin: 0.637
+   occupancy: mean 0.81491, variance observed 0.79466 vs random 0.81491
+   empty residues: observed 64393523, random model 65056876, predicted from the observed variance 64401595 (second-order formula; on the random variance it gives 65056876)
+   deficit in sigmas: observed 185.5 sigma; explained by the variance alone: 183.2 sigma
+

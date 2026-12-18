@@ -1,0 +1,11 @@
+refine425: E = 1, NF = 4, 4 cell triples
+prime pool: 17975 primes below 200000
+  (9701, 43589, 63331): prime 23041 (2-clock 480, 3-clock 11520; lifts 5^3 x 1^4, growth 0.0054): states 1 -> 0
+  (9701, 43589, 63331): DEAD after primes [23041]
+  (25311, 59721, 61445): prime 23041 (2-clock 480, 3-clock 11520; lifts 5^3 x 1^4, growth 0.0054): states 1 -> 0
+  (25311, 59721, 61445): DEAD after primes [23041]
+  (37661, 38467, 49197): prime 23041 (2-clock 480, 3-clock 11520; lifts 5^3 x 1^4, growth 0.0054): states 1 -> 0
+  (37661, 38467, 49197): DEAD after primes [23041]
+  (40981, 50985, 59503): prime 23041 (2-clock 480, 3-clock 11520; lifts 5^3 x 1^4, growth 0.0054): states 1 -> 0
+  (40981, 50985, 59503): DEAD after primes [23041]
+ALL DEAD: True

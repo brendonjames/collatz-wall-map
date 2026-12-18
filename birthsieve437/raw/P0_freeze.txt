@@ -1,0 +1,22 @@
+odd primes < 62 with 2 a primitive root mod p^2: [3, 5, 11, 13, 19, 29, 37, 53, 59, 61]
+ p   w_1 = (2^(p-1)-1)/p mod p   w_p = w_2 mod p^2   frozen k = 2..200   S_k (k>=2)   c_k = (-1)^k S_k   E_k (even slice)   direct-sum check
+  3      1                            7            True              1          (-1)^k * 1            1            k = 2..9: True
+  5      3                           18            True              3          (-1)^k * 3            4            k = 2..6: True
+ 11      5                           16            True              1          (-1)^k * 1            9            k = 2..4: True
+ 13      3                            3            True              9          (-1)^k * 9           12            k = 2..4: True
+ 19      3                          174            True             10          (-1)^k * 10           18            k = 2..3: True
+ 29      1                          755            True             14          (-1)^k * 14            0            k = 2..3: True
+ 37      1                         1222            True             17          (-1)^k * 17            0            k = 2..3: True
+ 53     36                          990            True             27          (-1)^k * 27            9            k = 2..2: True
+ 59      8                         2191            True             33          (-1)^k * 33           26            k = 2..2: True
+ 61     36                         2293            True              9          (-1)^k * 9           13            k = 2..2: True
+k = 1 (no freeze yet): direct S_1, E_1 for each p: 3: (0, 0), 5: (4, 0), 11: (4, 0), 13: (1, 0), 19: (18, 0), 29: (28, 0), 37: (35, 0), 53: (9, 0), 59: (29, 0), 61: (52, 0)
+full tensor interpolation (top monomial and its coefficient; predicted r0^(p-2) prod a^(p-1) with coefficient (-1)^k S):
+   p =  3, k = 4: degree 7 (max 7), top monomials [((1, 2, 2, 2), 1)]  predicted coefficient 1: True
+   p =  5, k = 3: degree 11 (max 11), top monomials [((3, 4, 4), 2)]  predicted coefficient 2: True
+   p = 11, k = 2: degree 19 (max 19), top monomials [((9, 10), 1)]  predicted coefficient 1: True
+   p = 11, k = 3: degree 29 (max 29), top monomials [((9, 10, 10), 10)]  predicted coefficient 10: True
+   p = 13, k = 2: degree 23 (max 23), top monomials [((11, 12), 9)]  predicted coefficient 9: True
+   p = 13, k = 3: degree 35 (max 35), top monomials [((11, 12, 12), 4)]  predicted coefficient 4: True
+   p = 19, k = 2: degree 35 (max 35), top monomials [((17, 18), 10)]  predicted coefficient 10: True
+   p = 29, k = 2: degree 55 (max 55), top monomials [((27, 28), 14)]  predicted coefficient 14: True

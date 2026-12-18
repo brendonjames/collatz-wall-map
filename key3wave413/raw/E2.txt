@@ -1,0 +1,61 @@
+
+================ B32 ================
+E2.1  n, TV3(nu_n), conditional bound for k = 1..4  [bound / TV3]
+  k=1: bound < bar at 14/29 depths (from n=15);  n=12: 0.1451 [2.3x], n=16: 0.0401 [1.2x], n=20: 0.0196 [1.5x], n=24: 0.0096 [1.5x], n=28: 0.0027 [2.0x]
+  k=2: bound < bar at 8/28 depths (from n=21);  n=12: 0.3396 [5.3x], n=16: 0.1511 [4.5x], n=20: 0.0695 [5.5x], n=24: 0.0272 [4.3x], n=28: 0.0131 [9.8x]
+  k=3: bound < bar at 2/27 depths (from n=27);  n=12: 0.7006 [11.0x], n=16: 0.4088 [12.3x], n=20: 0.1995 [15.7x], n=24: 0.0890 [14.2x], n=28: 0.0407 [30.7x]
+  k=4: bound < bar at 0/26 depths;  n=12: 0.8580 [13.5x], n=16: 0.7377 [22.1x], n=20: 0.4904 [38.5x], n=24: 0.2543 [40.7x], n=28: 0.1239 [93.4x]
+  ghost fibers k=1 (n=28): u_low=3: share 0.2497 (uniform 0.25), w=0 holds 0.125, cond TV 0.002; u_low=3: share 0.2497 (uniform 0.25), w=0 holds 0.125, cond TV 0.002
+  ghost fibers k=2 (n=28): u_low=27: share 0.03152 (uniform 0.03125), w=0 holds 0.123, cond TV 0.006; u_low=23: share 0.03064 (uniform 0.03125), w=0 holds 0.126, cond TV 0.013
+  ghost fibers k=3 (n=28): u_low=251: share 0.004094 (uniform 0.003906), w=0 holds 0.124, cond TV 0.058; u_low=247: share 0.003733 (uniform 0.003906), w=0 holds 0.134, cond TV 0.021
+  ghost fibers k=4 (n=28): u_low=2043: share 0.0006601 (uniform 0.0004883), w=0 holds 0.155, cond TV 0.159; u_low=2039: share 0.0003922 (uniform 0.0004883), w=0 holds 0.135, cond TV 0.072
+
+================ B52 ================
+E2.1  n, TV3(nu_n), conditional bound for k = 1..4  [bound / TV3]
+  k=1: bound < bar at 13/29 depths (from n=16);  n=12: 0.0606 [2.6x], n=16: 0.0339 [1.9x], n=20: 0.0183 [1.8x], n=24: 0.0095 [1.8x], n=28: 0.0048 [1.5x]
+  k=2: bound < bar at 7/28 depths (from n=22);  n=12: 0.2971 [12.9x], n=16: 0.1326 [7.6x], n=20: 0.0603 [5.8x], n=24: 0.0298 [5.6x], n=28: 0.0127 [4.0x]
+  k=3: bound < bar at 1/27 depths (from n=28);  n=12: 0.6838 [29.6x], n=16: 0.3766 [21.6x], n=20: 0.2017 [19.4x], n=24: 0.0954 [18.1x], n=28: 0.0440 [13.7x]
+  k=4: bound < bar at 0/26 depths;  n=12: 0.8705 [37.7x], n=16: 0.7273 [41.7x], n=20: 0.4708 [45.4x], n=24: 0.2526 [47.8x], n=28: 0.1294 [40.4x]
+  ghost fibers k=1 (n=28): u_low=3: share 0.2496 (uniform 0.25), w=0 holds 0.125, cond TV 0.003; u_low=3: share 0.2496 (uniform 0.25), w=0 holds 0.125, cond TV 0.003
+  ghost fibers k=2 (n=28): u_low=11: share 0.03094 (uniform 0.03125), w=0 holds 0.124, cond TV 0.012; u_low=15: share 0.03107 (uniform 0.03125), w=0 holds 0.126, cond TV 0.011
+  ghost fibers k=3 (n=28): u_low=75: share 0.003991 (uniform 0.003906), w=0 holds 0.118, cond TV 0.041; u_low=15: share 0.003979 (uniform 0.003906), w=0 holds 0.128, cond TV 0.038
+  ghost fibers k=4 (n=28): u_low=843: share 0.0004914 (uniform 0.0004883), w=0 holds 0.072, cond TV 0.116; u_low=1807: share 0.0005022 (uniform 0.0004883), w=0 holds 0.100, cond TV 0.143
+
+================ B32P ================
+E2.1  n, TV3(nu_n), conditional bound for k = 1..4  [bound / TV3]
+  k=1: bound < bar at 0/29 depths;  n=12: 0.5339 [1.4x], n=16: 0.5520 [1.4x], n=20: 0.4986 [1.3x], n=24: 0.4954 [1.4x], n=28: 0.5070 [1.4x]
+  k=2: bound < bar at 0/28 depths;  n=12: 0.7599 [2.0x], n=16: 0.7300 [1.8x], n=20: 0.7099 [1.9x], n=24: 0.7102 [2.0x], n=28: 0.7261 [2.1x]
+  k=3: bound < bar at 0/27 depths;  n=12: 0.8415 [2.2x], n=16: 0.8310 [2.1x], n=20: 0.8044 [2.1x], n=24: 0.8101 [2.3x], n=28: 0.8058 [2.3x]
+  k=4: bound < bar at 0/26 depths;  n=12: 0.8624 [2.2x], n=16: 0.8668 [2.2x], n=20: 0.8567 [2.3x], n=24: 0.8505 [2.4x], n=28: 0.8459 [2.4x]
+  ghost fibers k=1 (n=28): u_low=3: share 0.4479 (uniform 0.25), w=0 holds 0.025, cond TV 0.582; u_low=3: share 0.4479 (uniform 0.25), w=0 holds 0.025, cond TV 0.582
+  ghost fibers k=2 (n=28): u_low=7: share 0.2932 (uniform 0.03125), w=0 holds 0.973, cond TV 0.848; u_low=27: share 0.0103 (uniform 0.03125), w=0 holds 0.067, cond TV 0.184
+  ghost fibers k=3 (n=28): u_low=7: share 0.2754 (uniform 0.003906), w=0 holds 0.999, cond TV 0.874; u_low=251: share 0.0005826 (uniform 0.003906), w=0 holds 0.509, cond TV 0.384
+  ghost fibers k=4 (n=28): u_low=7: share 0.2671 (uniform 0.0004883), w=0 holds 1.000, cond TV 0.875; u_low=2043: share 2.801e-05 (uniform 0.0004883), w=0 holds 0.111, cond TV 0.222
+
+E2.2  energy gain kappa(k) = 8 sigma~_1^2 (worst / best phase) and per-class gains 8 sigma~_j^2 at depth-0 phase
+  B32 k=1: kappa worst 1.2346, best 1.2346;  classes j=1/7: 1.2346, j=2/6: 1.2346, j=3/5: 1.2346, j=4: 1.2346
+  B32 k=2: kappa worst 1.4134, best 1.1662;  classes j=1/7: 1.2746, j=2/6: 0.9009, j=3/5: 0.5273, j=4: 0.3726
+  B32 k=3: kappa worst 1.4206, best 0.6285;  classes j=1/7: 0.8740, j=2/6: 0.2126, j=3/5: 0.3363, j=4: 0.3914
+  B32 k=4: kappa worst 1.2538, best 0.4084;  classes j=1/7: 0.2250, j=2/6: 0.2964, j=3/5: 0.5742, j=4: 0.1667
+  B32 k=5: kappa worst 1.2362, best 0.2412;  classes j=1/7: 0.0957, j=2/6: 0.2656, j=3/5: 0.1139, j=4: 0.3414
+  B32 k=6: kappa worst 0.6360, best 0.2022;  classes j=1/7: 0.0844, j=2/6: 0.1363, j=3/5: 0.2080, j=4: 0.0717
+  B32 k=7: kappa worst 0.2011, best 0.1122;  classes j=1/7: 0.1071, j=2/6: 0.0584, j=3/5: 0.1359, j=4: 0.1279
+  B52 k=1: kappa worst 1.2346, best 1.2346;  classes j=1/7: 1.2346, j=2/6: 1.2346, j=3/5: 1.2346, j=4: 1.2346
+  B52 k=2: kappa worst 1.4134, best 1.1662;  classes j=1/7: 0.4731, j=2/6: 0.7926, j=3/5: 1.2204, j=4: 0.3726
+  B52 k=3: kappa worst 1.5123, best 0.5494;  classes j=1/7: 0.7311, j=2/6: 0.1987, j=3/5: 0.6047, j=4: 0.7473
+  B52 k=4: kappa worst 1.2673, best 0.3159;  classes j=1/7: 0.5334, j=2/6: 0.2355, j=3/5: 0.2651, j=4: 0.1873
+  B52 k=5: kappa worst 1.2503, best 0.2040;  classes j=1/7: 0.1087, j=2/6: 0.3722, j=3/5: 0.1099, j=4: 0.1688
+  B52 k=6: kappa worst 1.0558, best 0.1588;  classes j=1/7: 1.0558, j=2/6: 0.3122, j=3/5: 0.1388, j=4: 0.1012
+  B52 k=7: kappa worst 0.1893, best 0.1543;  classes j=1/7: 0.1779, j=2/6: 0.0451, j=3/5: 0.0880, j=4: 0.0638
+  B32P k=1: kappa worst 1.2346, best 1.2346;  classes j=1/7: 1.2346, j=2/6: 1.2346, j=3/5: 1.2346, j=4: 1.2346
+  B32P k=2: kappa worst 1.3060, best 0.9822;  classes j=1/7: 0.6168, j=2/6: 0.6571, j=3/5: 1.0767, j=4: 0.7113
+  B32P k=3: kappa worst 1.2958, best 0.5061;  classes j=1/7: 0.3795, j=2/6: 0.3702, j=3/5: 0.9569, j=4: 0.4930
+  B32P k=4: kappa worst 1.0942, best 0.3701;  classes j=1/7: 0.6664, j=2/6: 0.5045, j=3/5: 0.6069, j=4: 0.2858
+  B32P k=5: kappa worst 0.8260, best 0.2568;  classes j=1/7: 0.1191, j=2/6: 0.3507, j=3/5: 0.1837, j=4: 0.1637
+  B32P k=6: kappa worst 0.4230, best 0.1656;  classes j=1/7: 0.1070, j=2/6: 0.1331, j=3/5: 0.1001, j=4: 0.1656
+  B32P k=7: kappa worst 0.2936, best 0.0979;  classes j=1/7: 0.0988, j=2/6: 0.0611, j=3/5: 0.1503, j=4: 0.0965
+
+  energy-chain slack on the tree: kappa(k) C_(2+3k)(n-k+1) / E_out(n), n = 28 (1 = the chain is tight)
+  B32: k=1: 7.6, k=2: 159.6, k=3: 1753.3, k=4: 21102.6
+  B52: k=1: 3.9, k=2: 38.0, k=3: 550.2, k=4: 5395.8
+  B32P: k=1: 3.6, k=2: 34.4, k=3: 260.9, k=4: 1679.3

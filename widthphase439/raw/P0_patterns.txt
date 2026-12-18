@@ -1,0 +1,9 @@
+392 drip y(n) from its automaton vs the pattern formula: 201 of 201 agree
+collapse y(n) = [1]_n + [1]_(n-1) + [1]_(n-2) + [101]_(n-1) (no-11 identities): 600 of 600
+S_1(2/3) = 1.000000000000000  (exact value 1; truncation <= 6.6e-106)
+S_101(2/3) = 0.297311255832988
+3 - Y(2/3)/3         = 2.230227128333410
+62/27 - (2/9) S_101  = 2.230227128333410
+vs 392's 70-digit ratio 2.230227128333410099...: |diff| = 8.2e-56  (the reference string carries 55 decimals): True
+gap-2 pairs in g (positions of the first 1): first [1, 15, 52, 224, 233, 341, 513, 538, 551] ... (9 below 600); share of 1s followed by 01: 0.0750
+closed form: c_closed/c_open = 62/27 - (2/9) sum_(g_s = g_(s+2) = 1) (2/3)^(s+2)

@@ -1,0 +1,7 @@
+C1: full-lap q = 396 values [1.2263, 1.1433, 1.4266, 1.2728]: True; split identities asserted on 10 prefixes of the -17 lap
+C2: mediant list CF = brute and Q(149, 94) = 9.06924: True
+C3: Q >= Q_free on the 5 fully factored mediants: True
+C4a: 251/13 is a cycle of its word; -251/13 does not follow that word: True
+C4b: -5 split j = 2 reduced [1, 8, 9] q = 1.2263; unreduced 45/5/40 q = 1.1192; differ: True
+C4c: fake seed 11 on (3, 5, 3) never squares (d <= 12): True; real seed 11^2 | 3^14 - 2^22: True
+CONTROLS ALL PASS

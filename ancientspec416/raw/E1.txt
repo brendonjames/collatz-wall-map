@@ -1,0 +1,47 @@
+E1  N_eff(m) Pi_m(j) Delta5(m, j) = 2 Z_(m-j)(rho^2) <pi_(m-j), D_j> / Z_m(rho^2)  (kernel x squared-tilt ancestor law)
+  B32: kernel x ancestor nets vs key3lca414 exact table: 175 (m, j) points, max relative error 1.66e-15
+  B52: kernel x ancestor nets vs key3lca414 exact table: 175 (m, j) points, max relative error 3.77e-15
+  B32P: kernel x ancestor nets vs key3lca414 exact table: 175 (m, j) points, max relative error 1.33e-15
+
+  pairing bounds, per j: median over m of [bound / pair mass]; trivial bound is 31 x pair mass (|Delta5| <= 31)
+  b_pair = |Dbar| + ||pi - U||_2 ||D - Dbar||_2 ;  b_lane = |Dbar| + sum over 2-adic classes of class-wise pairing (character energy)
+  "cancel" = rms(uniform part) / rms(net): how much the uniform-reference split overstates what actually survives
+  B32  rho=1/2 j=1: b_pair/pm     1.50  b_lane/pm     1.31  (trivial 31)  median C_3j(pi)      0.167  rms net   4.61  rms uniform part   4.97
+  B32  rho=1/2 j=2: b_pair/pm     3.90  b_lane/pm     2.91  (trivial 31)  median C_3j(pi)        2.3  rms net   2.31  rms uniform part   6.92
+  B32  rho=1/2 j=3: b_pair/pm    12.14  b_lane/pm     7.71  (trivial 31)  median C_3j(pi)       19.6  rms net   1.97  rms uniform part   9.13
+  B32  rho=1/2 j=4: b_pair/pm    38.95  b_lane/pm    26.92  (trivial 31)  median C_3j(pi)        163  rms net   3.21  rms uniform part  39.64
+  B32  rho=1/2 j=5: b_pair/pm    83.99  b_lane/pm    73.13  (trivial 31)  median C_3j(pi)    1.5e+03  rms net   3.57  rms uniform part  39.22
+  B32  rho=1/2 j=6: b_pair/pm   144.62  b_lane/pm   112.67  (trivial 31)  median C_3j(pi)   1.36e+04  rms net   2.30  rms uniform part  26.94
+  B32  rho=1/2 j=7: b_pair/pm   339.21  b_lane/pm   240.16  (trivial 31)  median C_3j(pi)   1.25e+05  rms net   2.19  rms uniform part  49.79
+  B52  rho=1/2 j=1: b_pair/pm     1.42  b_lane/pm     1.31  (trivial 31)  median C_3j(pi)      0.206  rms net   3.15  rms uniform part   4.93
+  B52  rho=1/2 j=2: b_pair/pm     5.45  b_lane/pm     3.71  (trivial 31)  median C_3j(pi)       1.86  rms net   3.09  rms uniform part   3.91
+  B52  rho=1/2 j=3: b_pair/pm    11.61  b_lane/pm     8.08  (trivial 31)  median C_3j(pi)         15  rms net   3.12  rms uniform part   7.06
+  B52  rho=1/2 j=4: b_pair/pm    24.85  b_lane/pm    17.31  (trivial 31)  median C_3j(pi)        139  rms net   2.80  rms uniform part  11.87
+  B52  rho=1/2 j=5: b_pair/pm    84.42  b_lane/pm    41.31  (trivial 31)  median C_3j(pi)   1.12e+03  rms net   3.75  rms uniform part   9.43
+  B52  rho=1/2 j=6: b_pair/pm   137.74  b_lane/pm   102.91  (trivial 31)  median C_3j(pi)   8.97e+03  rms net   6.22  rms uniform part  17.67
+  B52  rho=1/2 j=7: b_pair/pm   402.83  b_lane/pm   283.54  (trivial 31)  median C_3j(pi)   7.43e+04  rms net   2.68  rms uniform part  13.47
+  B32P rho=1/2 j=1: b_pair/pm     1.35  b_lane/pm     1.01  (trivial 31)  median C_3j(pi)       3.58  rms net   0.80  rms uniform part   1.05
+  B32P rho=1/2 j=2: b_pair/pm     2.44  b_lane/pm     1.45  (trivial 31)  median C_3j(pi)       34.8  rms net   2.21  rms uniform part   2.11
+  B32P rho=1/2 j=3: b_pair/pm     7.07  b_lane/pm     4.00  (trivial 31)  median C_3j(pi)        283  rms net   1.81  rms uniform part   1.65
+  B32P rho=1/2 j=4: b_pair/pm    14.44  b_lane/pm     9.10  (trivial 31)  median C_3j(pi)   2.27e+03  rms net   1.40  rms uniform part   0.28
+  B32P rho=1/2 j=5: b_pair/pm    23.64  b_lane/pm    16.53  (trivial 31)  median C_3j(pi)   1.82e+04  rms net   0.61  rms uniform part   0.32
+  B32P rho=1/2 j=6: b_pair/pm    43.16  b_lane/pm    32.40  (trivial 31)  median C_3j(pi)   1.46e+05  rms net   0.59  rms uniform part   0.30
+  B32P rho=1/2 j=7: b_pair/pm    66.55  b_lane/pm    47.99  (trivial 31)  median C_3j(pi)   1.17e+06  rms net   0.22  rms uniform part   0.08
+  B32  rho=4/7 j=1: b_pair/pm     1.32  b_lane/pm     1.15  (trivial 31)  median C_3j(pi)     0.0698  rms net   4.84  rms uniform part   4.88
+  B32  rho=4/7 j=2: b_pair/pm     2.32  b_lane/pm     1.91  (trivial 31)  median C_3j(pi)      0.961  rms net   2.55  rms uniform part   4.82
+  B32  rho=4/7 j=3: b_pair/pm     5.73  b_lane/pm     3.62  (trivial 31)  median C_3j(pi)       9.29  rms net   2.49  rms uniform part   6.35
+  B32  rho=4/7 j=4: b_pair/pm    16.20  b_lane/pm    10.21  (trivial 31)  median C_3j(pi)         84  rms net   4.32  rms uniform part  19.91
+  B32  rho=4/7 j=5: b_pair/pm    33.05  b_lane/pm    27.99  (trivial 31)  median C_3j(pi)        754  rms net   4.76  rms uniform part  23.80
+  B32  rho=4/7 j=6: b_pair/pm    56.07  b_lane/pm    42.09  (trivial 31)  median C_3j(pi)   6.66e+03  rms net   3.21  rms uniform part  13.43
+  B52  rho=4/7 j=1: b_pair/pm     1.28  b_lane/pm     1.16  (trivial 31)  median C_3j(pi)     0.0908  rms net   3.63  rms uniform part   4.85
+  B52  rho=4/7 j=2: b_pair/pm     3.73  b_lane/pm     2.75  (trivial 31)  median C_3j(pi)      0.543  rms net   3.37  rms uniform part   3.80
+  B52  rho=4/7 j=3: b_pair/pm     6.12  b_lane/pm     4.25  (trivial 31)  median C_3j(pi)       5.23  rms net   3.76  rms uniform part   6.06
+  B52  rho=4/7 j=4: b_pair/pm    10.10  b_lane/pm     7.06  (trivial 31)  median C_3j(pi)       44.2  rms net   3.86  rms uniform part   9.21
+  B52  rho=4/7 j=5: b_pair/pm    28.94  b_lane/pm    17.91  (trivial 31)  median C_3j(pi)        379  rms net   5.14  rms uniform part   8.64
+  B52  rho=4/7 j=6: b_pair/pm    40.89  b_lane/pm    29.26  (trivial 31)  median C_3j(pi)   3.23e+03  rms net   7.26  rms uniform part  13.80
+  B32P rho=4/7 j=1: b_pair/pm     1.32  b_lane/pm     1.01  (trivial 31)  median C_3j(pi)       2.61  rms net   0.86  rms uniform part   0.86
+  B32P rho=4/7 j=2: b_pair/pm     2.40  b_lane/pm     1.42  (trivial 31)  median C_3j(pi)       26.4  rms net   2.54  rms uniform part   1.64
+  B32P rho=4/7 j=3: b_pair/pm     6.55  b_lane/pm     3.47  (trivial 31)  median C_3j(pi)        214  rms net   2.64  rms uniform part   1.60
+  B32P rho=4/7 j=4: b_pair/pm    13.12  b_lane/pm     8.67  (trivial 31)  median C_3j(pi)   1.72e+03  rms net   2.09  rms uniform part   0.41
+  B32P rho=4/7 j=5: b_pair/pm    22.80  b_lane/pm    16.52  (trivial 31)  median C_3j(pi)   1.38e+04  rms net   1.23  rms uniform part   0.47
+  B32P rho=4/7 j=6: b_pair/pm    36.99  b_lane/pm    26.19  (trivial 31)  median C_3j(pi)   1.12e+05  rms net   1.17  rms uniform part   0.54

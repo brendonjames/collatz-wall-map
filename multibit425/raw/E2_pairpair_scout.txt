@@ -1,0 +1,23 @@
+== E2 toy rung: exponents of 3 mod 2^8, precision 2^10, joint modulus 21845 (5 * 17 * 257), free tuples mod 16
+   distinct three-power sums mod 21845: 696 of 21845 (from 816 tuples)
+-- real (E = 0)
+   route G: 2097152 cells visited, 67308 quadruples survive, 0.5 s
+   route PP: 11403264 probes (696 target values x 16384 right pairs), 67308 quadruples survive, 1.6 s
+   same survivor set: True
+   prediction (pairs^2 * reach / M / 2-adic classes): 66817; observed / predicted = 1.01
+-- plant (a, c, b, d) = (5, 8, 41, 100), x = (12, 37, 70)
+   route G: 2097152 cells visited, 67329 quadruples survive, 0.4 s
+   route PP: 11403264 probes (696 target values x 16384 right pairs), 67329 quadruples survive, 1.7 s
+   same survivor set: True
+   planted quadruple (mod 2^8) found by G: True, by PP: True
+   prediction (pairs^2 * reach / M / 2-adic classes): 66817; observed / predicted = 1.01
+
+== scaling to the real rung (exponents mod 2^16, precision 2^18, M = 5*17*257*65537 = 1431655765, free tuples mod 32)
+   distinct three-power sums mod M (clock 32): 5488 (of 5984 tuples)
+   route G cell visits: 2^45 = 3.518e+13
+   route PP probes: 5488 x 2^30 = 5.893e+12, plus a 2^30-entry pair table (16 GiB at 16 bytes/entry)
+   PP / G work ratio: 0.167
+   predicted joint survivors at clock 32 (either route; this is information, not method): 1.349e+08
+   verdict: the split reorganizes the same 2^45-sized search (it cannot shrink the survivor count, which is fixed by
+   pairs^2 * reach / M / 2-adic classes); it only pays if the right pairs can be bucketed by target, i.e. if the reach set
+   at the joint modulus is tiny.  At clock 32 it is not.

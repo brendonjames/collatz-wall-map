@@ -1,0 +1,31 @@
+== (1) two-branch identity, d = 2..8, u = 0, 1, 2, random real theta
+   126 checks, max relative error 2.64e-09
+   Proof: the shifts mu 3^i mod 3^(d+1) are 2*3^i for i >= 1 whatever u is; only the i = 0 shift carries u 3^d.  Every
+   shift 2*3^i (i >= 1) is a multiple of 6, which leaves |2cos(pi x/3)| unchanged, and f(x) = |2cos(pi x/3)| f_d(x/3).  QED.
+
+== (2) rigorous caps (fast engine conv426, cells as in tsup403)
+   d   n    N   ridge T_n(2)        T_n[exact d] (max of 2 classes)   ratio     T^(1/n)    per trit   margin to 3.18809^n
+   2   3  256           36.1944           32.2615                  0.89134  3.183428   0.892108   0.9956  BELOW
+   3   4  256          115.5395          101.6956                  0.88018  3.175598   0.891010   0.9844  BELOW
+   4   5  256          368.4681          322.0482                  0.87402  3.173834   0.890763   0.9778  BELOW
+   5   6  256         1174.8043         1022.9677                  0.87076  3.174268   0.890824   0.9743  BELOW
+   6   7  256         3745.4602         3255.0298                  0.86906  3.175364   0.890978   0.9724  BELOW
+   7   8  256        11940.9355        10366.9976                  0.86819  3.176557   0.891145   0.9714  BELOW
+   8   9  256        38068.8589        33034.0044                  0.86774  3.177655   0.891299   0.9709  BELOW
+   9  10  256       121367.0911       105287.8112                  0.86752  3.178614   0.891433   0.9707  BELOW
+  10  11  256       386929.5654       335622.2485                  0.86740  3.179436   0.891549   0.9705  BELOW
+  11  12  256      1233567.3290      1069921.5116                  0.86734  3.180138   0.891647   0.9705  BELOW
+  12  13  128      3939752.4258      3416933.4510                  0.86730  3.181174   0.891792   0.9722  BELOW
+  13  14   64     12604765.1837     10931606.3776                  0.86726  3.182461   0.891973   0.9756  BELOW
+  14  15   32     40464507.4380     35095730.9106                  0.86732  3.184322   0.892233   0.9824  BELOW
+  15  16    8    133960497.8422    116394897.1765                  0.86887  3.192426   0.893368   1.0220  ABOVE
+
+   ridge alone: T_n(2)^(1/n) per row (must stay ABOVE the ceiling: the exact ridge can never be certified):
+   n=3: 3.30786, n=4: 3.27856, n=5: 3.26047, n=6: 3.24834, n=7: 3.23967, n=8: 3.23318, n=9: 3.22814, n=10: 3.22411, n=11: 3.22082, n=12: 3.21808, n=13: 3.21621, n=14: 3.21500, n=15: 3.21468, n=16: 3.22059
+   ridge above ceiling in every row: True
+
+== (3) engine lethal controls
+   flat mu = 0, n = 8: bound 65536.000066 vs 4^8 = 65536  (ratio 1.000000001; must be >= 1 and ~1)
+   regression vs 403/369 (n = 8, N = 256, mu = 2): 11940.9354718952 (target 11940.9354718952)
+   regression vs 369 (n = 8, N = 64, mu = 2185): 10421.9440156775 (target 10421.9440156775)
+   tamper: claiming "exact depth 9" with mu = 2 + 3^9 inside a 9-trit fiber gives 38271.8728626120 = the ridge 38271.8728626120: True (the defect needs the missed trit inside the fiber)

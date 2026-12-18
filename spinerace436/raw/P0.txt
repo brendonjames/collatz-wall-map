@@ -1,0 +1,35 @@
+spine to t = 200000: k_T has 116994 bits; 2.0 s
+power-of-2 hits (t, n): [(0, 0), (1, 1), (4, 3)]
+record near-misses ABOVE a power of 2: t, zeros after the top bit z_t, log-miss d = frac(t log2(3/2) + log2 K), t*d
+   t =      2  z =  0  d = 5.850e-01  t*d = 1.170
+   t =      3  z =  1  d = 3.219e-01  t*d = 0.966
+   t =      6  z =  2  d = 1.699e-01  t*d = 1.020
+   t =     11  z =  3  d = 1.293e-01  t*d = 1.422
+   t =     16  z =  4  d = 5.664e-02  t*d = 0.906
+   t =     33  z =  9  d = 1.777e-03  t*d = 0.059
+   t =    339  z = 12  d = 3.021e-04  t*d = 0.102
+   t =  13280  z = 15  d = 2.398e-05  t*d = 0.318
+   t =  60748  z = 17  d = 8.208e-06  t*d = 0.499
+   t = 140083  z = 18  d = 2.921e-06  t*d = 0.409
+record near-misses BELOW the next power of 2: t, ones after the top bit o_t, 1 - frac, t*(1 - frac)
+   t =      2  o =  1  d = 4.150e-01  t*d = 0.830
+   t =      9  o =  4  d = 4.580e-02  t*d = 0.412
+   t =     21  o =  5  d = 1.790e-02  t*d = 0.376
+   t =    180  o =  6  d = 8.735e-03  t*d = 1.572
+   t =    286  o =  8  d = 2.710e-03  t*d = 0.775
+   t =    645  o =  9  d = 1.173e-03  t*d = 0.756
+   t =   5965  o = 10  d = 6.688e-04  t*d = 3.989
+   t =   9955  o = 11  d = 2.909e-04  t*d = 2.896
+   t =  11285  o = 12  d = 1.650e-04  t*d = 1.862
+   t =  12615  o = 14  d = 3.900e-05  t*d = 0.492
+   t =  28881  o = 18  d = 2.273e-06  t*d = 0.066
+P(z >= j) measured vs log2(1 + 2^-j) (log-scale equidistribution of t log2(3/2)): 1:0.58496/0.58496 2:0.32192/0.32193 4:0.08745/0.08746 8:0.00564/0.00562 12:0.00034/0.00035 16:0.00002/0.00002
+record z over t <= 200000: 18; log2(T) = 17.61; the hit threshold at T is n_T = 116993
+  expected further hits after t = 5: sum 2^-n_t ~ 1.623e-01
+  expected further hits after t = 10: sum 2^-n_t ~ 2.138e-02
+  expected further hits after t = 20: sum 2^-n_t ~ 3.708e-04
+  expected further hits after t = 30: sum 2^-n_t ~ 6.429e-06
+  expected further hits after t = 100: sum 2^-n_t ~ 3.032e-18
+K(1) certified digits from the t = 200000 bracket: 35217 decimals (asked 36000); first 60: 1.622270502884767315956950982899324113066105562313037432185443
+agrees with 384's 122 certified digits: True
+spine word 1-density over t < 200000: 0.49937; first 40: 1011000110100110101001101001010000011010

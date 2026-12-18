@@ -1,0 +1,7 @@
+min pairwise gcd of the shadow moduli: 6  lcm = 393120
+|Z| = 11 (0, 1) e = 2: first killers {'1024': 192, 257: 64};  a = 0 control (trivial tuple survives all lenses): True
+|Z| = 12 (0, 1, 2) e = 3: first killers {'1024': 1536, 257: 510, 449: 2};  a = 0 control (trivial tuple survives all lenses): True
+|Z| = 12 (-1, -1, -1) e = 1: first killers {'1024': 1536, 257: 512};  a = 0 control (trivial tuple survives all lenses): False
+|Z| = 13 (0, 1, 2, 3) e = 4: first killers {'1024': 12288, 257: 4076, 449: 20};  a = 0 control (trivial tuple survives all lenses): True
+|Z| = 13 (-1, -1, -1, 1) e = 2: first killers {'1024': 12288, 257: 4078, 449: 18};  a = 0 control (trivial tuple survives all lenses): False
+|Z| = 13 (0, 0, 0, 0) e = 2: first killers {'1024': 12288, 257: 4096};  a = 0 control (trivial tuple survives all lenses): True

@@ -1,0 +1,5 @@
+683@i=15: 2^j - 3^Y = 62325895: no solution with 400 <= Y < q_5755 (~10^3000): True
+65@i=23: 2^j - 3^Y = 522522005: no solution with 400 <= Y < q_5755 (~10^3000): True
+log2 3: 5756 convergents, largest partial quotient 8228, brackets alternate correctly: True
+683@i=15: exact solutions with Y < 400: [(26, 14)]
+65@i=23: exact solutions with Y < 400: [(29, 15)]

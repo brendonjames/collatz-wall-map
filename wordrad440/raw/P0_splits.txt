@@ -1,0 +1,13 @@
+== P0 split-lap triples: p^u N + D C = 2^j N_j (reduced, positive), every split point j of every start
+family | cycle | L | U | full-lap q | best split q (start, j) | half-lap q (j = L//2) | share of splits with q > 1
+3x+1 | 1 | 2 | 1 | 0.7737 | 0.7737 (x = 1, j = 1, 1 + 3 = 4) | 0.7737 | 0/1
+3x+1 | -1 | 1 | 1 | 0.6131 | (one-letter lap, no split) | - | 0/0
+3x+1 | -5 | 3 | 2 | 1.2263 | 1.2263 (x = -5, j = 2, 1 + 8 = 9) | 0.5065 | 1/5
+3x+1 | -17 | 11 | 7 | 1.1433 | 1.1433 (x = -17, j = 8, 139 + 2048 = 2187) | 0.5776 | 7/103
+5x+1 | 1 | 5 | 2 | 0.8158 | 0.8158 (x = 1, j = 2, 7 + 25 = 32) | 0.8158 | 0/14
+5x+1 | 13 | 7 | 3 | 1.4266 | 1.4266 (x = 13, j = 3, 3 + 125 = 128) | 1.4266 | 10/32
+5x+1 | 17 | 7 | 3 | 1.4266 | 1.4266 (x = 17, j = 5, 3 + 125 = 128) | 0.7418 | 6/36
+3x+1 rational (8,5) | 7 cycles (B = 13) | 8 | 5 | 1.2728 | 0.5545 (x0 = 908/13, j = 6, 845 + 18387 = 19232) | half-lap: mean 0.4412 max 0.4638 | 0/36; mean split q 0.4626
+3x+1 rational (19,12) | 2652 cycles (B = -7153) | 19 | 12 | 1.2359 | 0.6687 (x0 = -18104/23, j = 18, 5144525 + 395739136 = 400883661) | half-lap: mean 0.4388 max 0.5995 | 0/40744; mean split q 0.4531
+
+reading: a split triple keeps N (the cycle's own numerator) and N_j in the radical; its quality is the size of a word-specific identity, not of the universal lap identity.

@@ -1,0 +1,6 @@
+C1: ringdown histograms vs 383 engine, B = 10..24, both relays: 0 mismatching B
+C2: DFS tank residues mod q^5 and ringdowns vs brute force over every m < q^B (relay B = 5, 6; B5 B = 8, 9): 0 mismatches
+C3a: shuffled xi*** kicks: 1 of 60 lags outside the band (null ~3)
+C3b: planted sticky chain: lag-1 correlation +0.079 vs band 0.013 -> caught
+C4: look-ahead with D shuffled against the kicks: Brier 0.1939 vs constant 0.1874 (real pairing: 0.1862 vs 0.1874) -> edge gone
+CONTROLS ALL PASS

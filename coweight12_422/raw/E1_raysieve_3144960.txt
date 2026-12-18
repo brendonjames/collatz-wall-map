@@ -1,0 +1,7 @@
+CLK = 3144960: 190 odd lenses below 3e+06 with ord_p(2) | M_ray; 45 see beyond the 393120 pins: [257, 449, 641, 1153, 2689, 3329, 3457, 4481, 4993, 7297, 7681, 8513, 9857, 10753, 15361, 23041, 23297, 26881, 32257, 49921, 57601, 64513, 78401, 85121, 96769, 103681, 138113, 145601, 161281, 174721]
+|Z| = 11, upper residues (0, 1) mod 393120, E = 2 mod 786240: 256 lifted tuples, 0 survive
+|Z| = 12, upper residues (0, 1, 2) mod 393120, E = 3 mod 786240: 2048 lifted tuples, 0 survive
+|Z| = 12, upper residues (-1, -1, -1) mod 393120, E = 1 mod 786240: 2048 lifted tuples, 0 survive
+|Z| = 13, upper residues (0, 1, 2, 3) mod 393120, E = 4 mod 786240: 16384 lifted tuples, 0 survive
+|Z| = 13, upper residues (-1, -1, -1, 1) mod 393120, E = 2 mod 786240: 16384 lifted tuples, 0 survive
+|Z| = 13, upper residues (0, 0, 0, 0) mod 393120, E = 2 mod 786240: 16384 lifted tuples, 0 survive

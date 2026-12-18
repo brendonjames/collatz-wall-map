@@ -1,0 +1,27 @@
+# Stage A: h >= 18 branch (a >= 1, h >= 3, o = 3): E = 1, NF = 4 free (h, i, j, k), ODDMASK 18 = exactly one odd or all four odd, cells odd pairs
+prime 65537 ord3 65536 ord2 32: 8193 of 65537 residues reachable (NF 4 ODDMASK 18)
+prime 257 ord3 256 ord2 16: 257 of 257 residues reachable (NF 4 ODDMASK 18)
+prime 5 ord3 4 ord2 4: 5 of 5 residues reachable (NF 4 ODDMASK 18)
+prime 17 ord3 16 ord2 8: 17 of 17 residues reachable (NF 4 ODDMASK 18)
+prime 41 ord3 8 ord2 20: 41 of 41 residues reachable (NF 4 ODDMASK 18)
+prime 193 ord3 16 ord2 96: 193 of 193 residues reachable (NF 4 ODDMASK 18)
+SURVIVOR a=9701 b=43589 gamma=63331 joint tuples 15 (mod 480) refine pairs 1
+SURVIVOR a=9701 b=63331 gamma=43589 joint tuples 15 (mod 480) refine pairs 1
+SURVIVOR a=25311 b=59721 gamma=61445 joint tuples 18 (mod 480) refine pairs 1
+SURVIVOR a=25311 b=61445 gamma=59721 joint tuples 18 (mod 480) refine pairs 1
+SURVIVOR a=37661 b=38467 gamma=49197 joint tuples 15 (mod 480) refine pairs 1
+SURVIVOR a=37661 b=49197 gamma=38467 joint tuples 15 (mod 480) refine pairs 1
+SURVIVOR a=38467 b=49197 gamma=37661 joint tuples 15 (mod 480) refine pairs 1
+SURVIVOR a=40981 b=50985 gamma=59503 joint tuples 18 (mod 480) refine pairs 1
+SURVIVOR a=40981 b=59503 gamma=50985 joint tuples 18 (mod 480) refine pairs 1
+SURVIVOR a=43589 b=63331 gamma=9701 joint tuples 15 (mod 480) refine pairs 1
+SURVIVOR a=50985 b=59503 gamma=40981 joint tuples 18 (mod 480) refine pairs 1
+SURVIVOR a=59721 b=61445 gamma=25311 joint tuples 18 (mod 480) refine pairs 1
+cells 536887296 (unordered pairs of parity 1 mod 2^16, a-step 1), no 2-adic log 0, 408.9 s
+  killed first by 65537: 469778824
+  killed first by 257: 0
+  killed first by 5: 0
+  killed first by 17: 0
+  killed first by 41: 0
+  killed first by 193: 0
+stage-1 survivors 67108472; joint survivors (clock 480) 1986 with 70926 tuples; after refine at 97 + 414721: 12

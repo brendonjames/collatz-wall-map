@@ -1,0 +1,10 @@
+C1a: census champions + top lists re-walked in Python: 282 seeds, mismatches 0
+C1b: brute-force Tmax/champion for B = 1..16 vs census: mismatches 0
+C2: t=1: count 16384, 2^16 P_t = 16384  OK
+C2: t=2: count 4096, 2^16 P_t = 4096  OK
+C2: t=3: count 1024, 2^16 P_t = 1024  OK
+C2: t=4: count 512, 2^16 P_t = 512  OK
+C2: t=5: count 192, 2^16 P_t = 192  OK
+C3: 50 random 32-bit seeds, cone-cut orbits, D=40: 50 families (null: ~50)
+C4: decade-17 sub 1 champion 14775104182023056 T* 125 T_cell 136 (380: 14775104182023056, 125, 136) OK
+CONTROLS ALL PASS

@@ -1,0 +1,17 @@
+== transfer approximation, C(x) from N_46(x)/(3/2)^46 (and depth 40 for a convergence bar)
+exact node counts (must equal 387): [3, 9, 36, 154, 477, 1409, 4255, 13017, 38972, 116442, 349547, 1050671, 3148340]
+A(0) pure coin model from the root (state x = 1/4 after the first letter): P = C(1/4) = 0.775523   C(1/2) = 1.55104520 (= c_open)
+A(1): births of weight 2: 2 (2 distinct cell states)  P = 0.613955  (depth 40: 0.613955)  exact ratio nodes(1)/(4 3^0) = 0.7500
+A(2): births of weight 3: 5 (4 distinct cell states)  P = 0.669662  (depth 40: 0.669662)  exact ratio nodes(2)/(4 3^1) = 0.7500
+A(3): births of weight 4: 29 (6 distinct cell states)  P = 1.024647  (depth 40: 1.024648)  exact ratio nodes(3)/(4 3^2) = 1.0000
+A(4): births of weight 5: 120 (9 distinct cell states)  P = 1.376872  (depth 40: 1.376872)  exact ratio nodes(4)/(4 3^3) = 1.4259
+A(5): births of weight 6: 350 (13 distinct cell states)  P = 1.415355  (depth 40: 1.415355)  exact ratio nodes(5)/(4 3^4) = 1.4722
+A(6): births of weight 7: 1067 (17 distinct cell states)  P = 1.443774  (depth 40: 1.443774)  exact ratio nodes(6)/(4 3^5) = 1.4496
+A(7): births of weight 8: 3237 (20 distinct cell states)  P = 1.464636  (depth 40: 1.464636)  exact ratio nodes(7)/(4 3^6) = 1.4592
+A(8): births of weight 9: 9806 (23 distinct cell states)  P = 1.483780  (depth 40: 1.483780)  exact ratio nodes(8)/(4 3^7) = 1.4880
+A(9): births of weight 10: 29290 (24 distinct cell states)  P = 1.484349  (depth 40: 1.484349)  exact ratio nodes(9)/(4 3^8) = 1.4850
+A(10): births of weight 11: 87496 (27 distinct cell states)  P = 1.479882  (depth 40: 1.479882)  exact ratio nodes(10)/(4 3^9) = 1.4790
+A(11): births of weight 12: 262330 (29 distinct cell states)  P = 1.480546  (depth 40: 1.480546)  exact ratio nodes(11)/(4 3^10) = 1.4799
+A(12): births of weight 13: 787609 (32 distinct cell states)  P = 1.481679  (depth 40: 1.481679)  exact ratio nodes(12)/(4 3^11) = 1.4828
+A(13): births of weight 14: 2361434 (34 distinct cell states)  P = 1.481228  (depth 40: 1.481228)  exact ratio nodes(13)/(4 3^12) = 1.4810
+387/388 target: 1.4802 (flat for K = 15..22)

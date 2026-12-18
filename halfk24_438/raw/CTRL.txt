@@ -1,0 +1,7 @@
+C1: mirror commutes and flips letters on 10001 integers: True; T(2^B u) = B + T(3^B u) on 2400 cases: failures 0
+C2: C(1/2) at n = 50: 1.5510451964 vs c_open 1.5510451884 (|diff| 8.0e-09); transfer DFS node counts = 387: True
+C3: count438 nodes(w <= 12) = 387: True; class table vs 388: 438/438; k23_438 H_max(w <= 12) = 387: True
+C4a: snapshot shifted by 3^a + 2 breaks the node counts: True ([3, 9, 30, 57, 193, 541, 1685])
+C4b: core taken as u (not 3^B u) breaks T(k0) = B + T(core) on 7 of 7 even champions (must be > 0)
+C4c: at rho = 1/4 (coin regime) the m = 40..60 rate 0.9424 is far from rho^c* = 0.8905: True
+CONTROLS ALL PASS

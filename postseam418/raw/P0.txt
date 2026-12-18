@@ -1,0 +1,12 @@
+P0.1  digit-feed identity (PROVED): write y0 = r + 8^d q with r = y0 mod 8^d.  One relay step maps y + 8^d q to step(y) + 9 8^(d-1) q
+      (same residue mod 8, same letter), so after d steps y_d = z_d + 9^d floor(y0 / 8^d), where z_d is the d-step image of the low part.
+      Post-seam: once d >= n := number of octal digits of y0, floor(y0/8^d) = 0, the remaining input digits are all 0, and every further
+      step must be a free step (y = 3 mod 4).  Hence, for every positive y0 whose relay reaches its last digit (L >= n):
+          L(y0) - n(y0) = freerun(y_n)        (EXACT identity, no inequality)
+      and by Build 417's ladder, freerun(y) <= max{K : m_K <= y} <= floor(log2(y)/1.5) for y < m_35 (~2^68).
+P0.2  size of the post-seam state (PROVED): y_(t+1) + 9 <= (9/8)(y_t + 9) for both letters, so y_n <= (9/8)^n (y0 + 9) - 9.
+      Ceiling in terms of y0:  L - n <= floor( [n log2(9/8) + log2(y0 + 9)] / 1.5 ),  n = ceil(bits(y0)/3)   (certified while y_n < 2^68).
+      Asymptotically (ladder slope 2, HEURISTIC beyond K = 34): L - n <~ (1 + log2(9/8)/3) log2(y0) / 2 = 0.528 log2(y0).
+      The brief hoped for log_8; the true ceiling is about log2(y0)/2, because free runs switch letters (Build 417 E1.2).
+P0.3  control B32P: y0 = 7 has n = 1 octal digit and relays 10000 steps (cap): overrun infinite, because 7 is a free fixed point.  CONFIRMED.
+      identity y_d = z_d + 9^d floor(y0/8^d) checked on 2421 random surviving (y0, d): 0 failures

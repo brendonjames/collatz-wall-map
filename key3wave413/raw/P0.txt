@@ -1,0 +1,112 @@
+== P0.1 top-3-bit fiber cancellation (violations / (path, residue) pairs) ==
+B32 k=1: 0 violations / 256 pairs over 8 phases   (0s)
+B32 k=2: 0 violations / 32768 pairs over 64 phases   (0s)
+B32 k=3: 0 violations / 4194304 pairs over 512 phases   (1s)
+B32 k=4: 0 violations / 3801088 pairs over 29 phases   (1s)
+B32 k=5: 0 violations / 60817408 pairs over 29 phases   (4s)
+B32 k=6: 0 violations / 973078528 pairs over 29 phases   (80s)
+B52 k=1: 0 violations / 256 pairs over 8 phases   (80s)
+B52 k=2: 0 violations / 32768 pairs over 64 phases   (80s)
+B52 k=3: 0 violations / 4194304 pairs over 512 phases   (80s)
+B52 k=4: 0 violations / 3801088 pairs over 29 phases   (80s)
+B52 k=5: 0 violations / 60817408 pairs over 29 phases   (83s)
+B52 k=6: 0 violations / 973078528 pairs over 29 phases   (160s)
+B32P k=1: 0 violations / 256 pairs over 8 phases   (160s)
+B32P k=2: 0 violations / 32768 pairs over 64 phases   (160s)
+B32P k=3: 0 violations / 4194304 pairs over 512 phases   (161s)
+B32P k=4: 0 violations / 3801088 pairs over 29 phases   (162s)
+B32P k=5: 0 violations / 60817408 pairs over 29 phases   (165s)
+B32P k=6: 0 violations / 973078528 pairs over 29 phases   (245s)
+-- negative control: shift by 2^(3k-2) (one bit lower) --
+B32 k=1: 30 violations / 32 pairs
+B32 k=2: 480 violations / 512 pairs
+B32 k=3: 7680 violations / 8192 pairs
+B32 k=4: 122880 violations / 131072 pairs
+B52 k=1: 30 violations / 32 pairs
+B52 k=2: 480 violations / 512 pairs
+B52 k=3: 7680 violations / 8192 pairs
+B52 k=4: 122880 violations / 131072 pairs
+B32P k=1: 30 violations / 32 pairs
+B32P k=2: 480 violations / 512 pairs
+B32P k=3: 7680 violations / 8192 pairs
+B32P k=4: 122880 violations / 131072 pairs
+
+
+== P0.2 exact Gram G8 = A A^T (circulant), eigenvalues a + b sqrt2, normalized sigma~ ==
+B32 k=1: sigma~_1 in [0.39284, 0.39284] over 29 phases;  sqrt(mean sigma~^2) in [0.39284, 0.39284];  CV(M) in [0.4843, 0.4843]   (0s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.39284, 0.39284, 0.39284, 0.39284, 0.39284, 0.39284, 0.39284
+B32 k=2: sigma~_1 in [0.38180, 0.42033] over 29 phases;  sqrt(mean sigma~^2) in [0.30894, 0.41343];  CV(M) in [0.6552, 0.6552]   (0s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.39915, 0.33559, 0.25674, 0.21580, 0.25674, 0.33559, 0.39915
+B32 k=3: sigma~_1 in [0.28029, 0.42140] over 29 phases;  sqrt(mean sigma~^2) in [0.23307, 0.32605];  CV(M) in [0.7259, 0.8060]   (0s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.33053, 0.16301, 0.20503, 0.22119, 0.20503, 0.16301, 0.33053
+B32 k=4: sigma~_1 in [0.22593, 0.39588] over 29 phases;  sqrt(mean sigma~^2) in [0.19345, 0.28816];  CV(M) in [0.7587, 0.8978]   (0s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.16770, 0.19249, 0.26790, 0.14437, 0.26790, 0.19249, 0.16770
+B32 k=5: sigma~_1 in [0.17363, 0.39310] over 29 phases;  sqrt(mean sigma~^2) in [0.14722, 0.27291];  CV(M) in [0.7906, 0.9354]   (1s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.10937, 0.18219, 0.11933, 0.20657, 0.11933, 0.18219, 0.10937
+B32 k=6: sigma~_1 in [0.15900, 0.28196] over 8 phases;  sqrt(mean sigma~^2) in [0.12879, 0.17453];  CV(M) in [0.8366, 0.8891]   (5s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.10269, 0.13051, 0.16123, 0.09468, 0.16123, 0.13051, 0.10269
+B32 k=7: sigma~_1 in [0.11843, 0.15855] over 3 phases;  sqrt(mean sigma~^2) in [0.10175, 0.13317];  CV(M) in [0.8666, 0.9312]   (20s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.11570, 0.08546, 0.13033, 0.12642, 0.13033, 0.08546, 0.11570
+B52 k=1: sigma~_1 in [0.39284, 0.39284] over 29 phases;  sqrt(mean sigma~^2) in [0.39284, 0.39284];  CV(M) in [0.4843, 0.4843]   (20s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.39284, 0.39284, 0.39284, 0.39284, 0.39284, 0.39284, 0.39284
+B52 k=2: sigma~_1 in [0.38180, 0.42033] over 29 phases;  sqrt(mean sigma~^2) in [0.30894, 0.41343];  CV(M) in [0.6552, 0.6552]   (20s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.24319, 0.31475, 0.39057, 0.21580, 0.39057, 0.31475, 0.24319
+B52 k=3: sigma~_1 in [0.26206, 0.43479] over 29 phases;  sqrt(mean sigma~^2) in [0.23132, 0.32779];  CV(M) in [0.7259, 0.8060]   (20s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.30230, 0.15759, 0.27493, 0.30563, 0.27493, 0.15759, 0.30230
+B52 k=4: sigma~_1 in [0.19872, 0.39801] over 29 phases;  sqrt(mean sigma~^2) in [0.17555, 0.28809];  CV(M) in [0.7576, 0.8534]   (21s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.25822, 0.17157, 0.18204, 0.15301, 0.18204, 0.17157, 0.25822
+B52 k=5: sigma~_1 in [0.15969, 0.39533] over 29 phases;  sqrt(mean sigma~^2) in [0.14525, 0.26946];  CV(M) in [0.7957, 0.9164]   (21s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.11657, 0.21568, 0.11723, 0.14527, 0.11723, 0.21568, 0.11657
+B52 k=6: sigma~_1 in [0.14091, 0.36328] over 8 phases;  sqrt(mean sigma~^2) in [0.12481, 0.23584];  CV(M) in [0.8170, 0.8867]   (24s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.36328, 0.19756, 0.13173, 0.11246, 0.13173, 0.19756, 0.36328
+B52 k=7: sigma~_1 in [0.13889, 0.15384] over 3 phases;  sqrt(mean sigma~^2) in [0.11002, 0.11431];  CV(M) in [0.8578, 0.9075]   (42s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.14913, 0.07508, 0.10487, 0.08929, 0.10487, 0.07508, 0.14913
+B32P k=1: sigma~_1 in [0.39284, 0.39284] over 29 phases;  sqrt(mean sigma~^2) in [0.39284, 0.39284];  CV(M) in [0.4843, 0.4843]   (42s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.39284, 0.39284, 0.39284, 0.39284, 0.39284, 0.39284, 0.39284
+B32P k=2: sigma~_1 in [0.35040, 0.40405] over 29 phases;  sqrt(mean sigma~^2) in [0.31089, 0.37829];  CV(M) in [0.6013, 0.6013]   (42s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.27768, 0.28659, 0.36686, 0.29818, 0.36686, 0.28659, 0.27768
+B32P k=3: sigma~_1 in [0.25151, 0.40247] over 29 phases;  sqrt(mean sigma~^2) in [0.23774, 0.33665];  CV(M) in [0.6537, 0.6934]   (42s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.21780, 0.21513, 0.34585, 0.24826, 0.34585, 0.21513, 0.21780
+B32P k=4: sigma~_1 in [0.21508, 0.36984] over 29 phases;  sqrt(mean sigma~^2) in [0.18797, 0.27555];  CV(M) in [0.6879, 0.7432]   (42s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.28862, 0.25113, 0.27542, 0.18901, 0.27542, 0.25113, 0.28862
+B32P k=5: sigma~_1 in [0.17917, 0.32133] over 29 phases;  sqrt(mean sigma~^2) in [0.15002, 0.23475];  CV(M) in [0.7118, 0.7647]   (43s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.12200, 0.20939, 0.15153, 0.14305, 0.15153, 0.20939, 0.12200
+B32P k=6: sigma~_1 in [0.14389, 0.22994] over 8 phases;  sqrt(mean sigma~^2) in [0.12290, 0.16224];  CV(M) in [0.7303, 0.7663]   (46s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.11565, 0.12898, 0.11184, 0.14389, 0.11184, 0.12898, 0.11565
+B32P k=7: sigma~_1 in [0.11064, 0.19157] over 3 phases;  sqrt(mean sigma~^2) in [0.10581, 0.15249];  CV(M) in [0.7392, 0.7759]   (62s)
+    depth-0 phase, sigma~_j for j = 1..7: 0.11113, 0.08741, 0.13705, 0.10986, 0.13705, 0.08741, 0.11113
+
+-- per-k decay of sigma~_1 (worst phase) --
+B32 sigma~_1 worst: 0.39284, 0.42033, 0.42140, 0.39588, 0.39310, 0.28196, 0.15855 | ratios: 1.0700, 1.0025, 0.9394, 0.9930, 0.7173, 0.5623
+B32 sigma~_1 best : 0.39284, 0.38180, 0.28029, 0.22593, 0.17363, 0.15900, 0.11843 | ratios: 0.9719, 0.7341, 0.8061, 0.7685, 0.9157, 0.7449
+B52 sigma~_1 worst: 0.39284, 0.42033, 0.43479, 0.39801, 0.39533, 0.36328, 0.15384 | ratios: 1.0700, 1.0344, 0.9154, 0.9933, 0.9189, 0.4235
+B52 sigma~_1 best : 0.39284, 0.38180, 0.26206, 0.19872, 0.15969, 0.14091, 0.13889 | ratios: 0.9719, 0.6864, 0.7583, 0.8036, 0.8824, 0.9857
+B32P sigma~_1 worst: 0.39284, 0.40405, 0.40247, 0.36984, 0.32133, 0.22994, 0.19157 | ratios: 1.0285, 0.9961, 0.9189, 0.8688, 0.7156, 0.8331
+B32P sigma~_1 best : 0.39284, 0.35040, 0.25151, 0.21508, 0.17917, 0.14389, 0.11064 | ratios: 0.8920, 0.7178, 0.8551, 0.8330, 0.8031, 0.7689
+
+== P0.3 character support of the bucket-character rows F_j(u) = sum_b a_u[b] e(-jb/8) ==
+B32 k=1 (N=32): j=0: 0 freqs, classes []; j=1: 4 freqs, classes [7]; j=2: 4 freqs, classes [6]; j=3: 4 freqs, classes [5]; j=4: 4 freqs, classes [4]; j=5: 4 freqs, classes [3]; j=6: 4 freqs, classes [2]; j=7: 4 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 4.692e+00 / 1.956e-15
+B32 k=2 (N=256): j=0: 0 freqs, classes []; j=1: 32 freqs, classes [7]; j=2: 32 freqs, classes [6]; j=3: 32 freqs, classes [5]; j=4: 32 freqs, classes [4]; j=5: 32 freqs, classes [3]; j=6: 32 freqs, classes [2]; j=7: 32 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 2.771e-01 / 2.853e-15
+B32 k=3 (N=2048): j=0: 0 freqs, classes []; j=1: 256 freqs, classes [7]; j=2: 256 freqs, classes [6]; j=3: 256 freqs, classes [5]; j=4: 256 freqs, classes [4]; j=5: 256 freqs, classes [3]; j=6: 256 freqs, classes [2]; j=7: 256 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 6.175e-02 / 2.169e-14
+B32 k=4 (N=16384): j=0: 0 freqs, classes []; j=1: 2048 freqs, classes [7]; j=2: 2048 freqs, classes [6]; j=3: 2048 freqs, classes [5]; j=4: 2048 freqs, classes [4]; j=5: 2048 freqs, classes [3]; j=6: 2048 freqs, classes [2]; j=7: 2048 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 4.917e-03 / 9.902e-14
+B52 k=1 (N=32): j=0: 0 freqs, classes []; j=1: 4 freqs, classes [7]; j=2: 4 freqs, classes [6]; j=3: 4 freqs, classes [5]; j=4: 4 freqs, classes [4]; j=5: 4 freqs, classes [3]; j=6: 4 freqs, classes [2]; j=7: 4 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 4.692e+00 / 1.956e-15
+B52 k=2 (N=256): j=0: 0 freqs, classes []; j=1: 32 freqs, classes [7]; j=2: 32 freqs, classes [6]; j=3: 32 freqs, classes [5]; j=4: 32 freqs, classes [4]; j=5: 32 freqs, classes [3]; j=6: 32 freqs, classes [2]; j=7: 32 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 4.422e-01 / 2.487e-15
+B52 k=3 (N=2048): j=0: 0 freqs, classes []; j=1: 256 freqs, classes [7]; j=2: 256 freqs, classes [6]; j=3: 256 freqs, classes [5]; j=4: 256 freqs, classes [4]; j=5: 256 freqs, classes [3]; j=6: 256 freqs, classes [2]; j=7: 256 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 3.164e-02 / 1.425e-14
+B52 k=4 (N=16384): j=0: 0 freqs, classes []; j=1: 2048 freqs, classes [7]; j=2: 2048 freqs, classes [6]; j=3: 2048 freqs, classes [5]; j=4: 2048 freqs, classes [4]; j=5: 2048 freqs, classes [3]; j=6: 2048 freqs, classes [2]; j=7: 2048 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 2.088e-03 / 1.148e-13
+B32P k=1 (N=32): j=0: 0 freqs, classes []; j=1: 4 freqs, classes [7]; j=2: 4 freqs, classes [6]; j=3: 4 freqs, classes [5]; j=4: 4 freqs, classes [4]; j=5: 4 freqs, classes [3]; j=6: 4 freqs, classes [2]; j=7: 4 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 4.692e+00 / 1.956e-15
+B32P k=2 (N=256): j=0: 0 freqs, classes []; j=1: 32 freqs, classes [7]; j=2: 32 freqs, classes [6]; j=3: 32 freqs, classes [5]; j=4: 32 freqs, classes [4]; j=5: 32 freqs, classes [3]; j=6: 32 freqs, classes [2]; j=7: 32 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 6.358e-01 / 2.655e-15
+B32P k=3 (N=2048): j=0: 0 freqs, classes []; j=1: 256 freqs, classes [7]; j=2: 256 freqs, classes [6]; j=3: 256 freqs, classes [5]; j=4: 256 freqs, classes [4]; j=5: 256 freqs, classes [3]; j=6: 256 freqs, classes [2]; j=7: 256 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 8.868e-02 / 2.410e-14
+B32P k=4 (N=16384): j=0: 0 freqs, classes []; j=1: 2048 freqs, classes [7]; j=2: 2048 freqs, classes [6]; j=3: 2048 freqs, classes [5]; j=4: 2048 freqs, classes [4]; j=5: 2048 freqs, classes [3]; j=6: 2048 freqs, classes [2]; j=7: 2048 freqs, classes [1]
+    smallest nonzero / largest "zero" magnitude: 9.440e-03 / 9.264e-14
+done 62s

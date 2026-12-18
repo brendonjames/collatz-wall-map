@@ -1,0 +1,21 @@
+# regression: 391 stage 1 (E = 1, NF = 3, two of three free exponents odd = ODDMASK 4, odd cells). 391 found 21 joint survivors at clock 13920, all killed by 97.
+prime 65537 ord3 65536 ord2 32: 1761 of 65537 residues reachable (NF 3 ODDMASK 4)
+prime 257 ord3 256 ord2 16: 177 of 257 residues reachable (NF 3 ODDMASK 4)
+prime 5 ord3 4 ord2 4: 5 of 5 residues reachable (NF 3 ODDMASK 4)
+prime 17 ord3 16 ord2 8: 17 of 17 residues reachable (NF 3 ODDMASK 4)
+prime 41 ord3 8 ord2 20: 41 of 41 residues reachable (NF 3 ODDMASK 4)
+prime 193 ord3 16 ord2 96: 193 of 193 residues reachable (NF 3 ODDMASK 4)
+prime 59393 ord3 2048 ord2 232: 59393 of 59393 residues reachable (NF 3 ODDMASK 4)
+cells 536887296 (unordered pairs of parity 1 mod 2^16, a-step 1), no 2-adic log 0, 8.2 s
+  killed first by 65537: 522457113
+  killed first by 257: 4407958
+  killed first by 5: 0
+  killed first by 17: 0
+  killed first by 41: 0
+  killed first by 193: 0
+  killed first by 59393: 0
+stage-1 survivors 10022225; joint survivors (clock 13920) 21 with 135 tuples; after refine at 97 + 414721: 0
+
+real	0m8.263s
+user	0m24.323s
+sys	0m0.063s

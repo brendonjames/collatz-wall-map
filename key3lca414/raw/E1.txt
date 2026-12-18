@@ -1,0 +1,96 @@
+
+================ B32 ================
+E1.1  exact identity 31/N_eff + sum_j Pi Delta5 = C5 and 1/N_eff + sum_j Pi = 1: 28/28;  C5 equals key3wave413: 28/28;  N_eff equals key3wave413: 28/28;  Pi_M(1) N_eff(M) = 4/5 exactly: 28/28
+E1.2  mean shot ratio C5 N_eff/31 over M = 16..28: 0.7425  ->  mean off-diagonal net (N_eff units): -7.983
+  split ages  1.. 1: mean net  +1.100   per M=16..28: +10.2 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 +12.9 -0.8 -0.8 -0.8 -0.8
+  split ages  2.. 2: mean net  -0.024   per M=16..28: -1.2 -1.4 -1.1 -1.2 -0.7 -1.2 -1.3 -1.3 -1.3 +3.2 +9.8 -1.2 -1.2
+  split ages  3.. 3: mean net  -0.543   per M=16..28: -2.0 +0.1 +1.5 -1.7 -1.8 +0.4 +4.8 -1.7 -1.9 +1.2 -2.1 -2.0 -1.8
+  split ages  4.. 4: mean net  +0.663   per M=16..28: -2.9 -0.5 +2.7 +6.5 -2.4 -0.6 -2.1 -1.6 +3.3 +8.1 +1.4 -1.9 -1.4
+  split ages  5.. 8: mean net  -0.258   per M=16..28: +4.6 -7.0 +2.3 +12.7 +10.4 -3.1 +0.2 -1.5 -6.5 -7.7 -4.8 -1.6 -1.4
+  split ages  9..12: mean net  -1.366   per M=16..28: +4.0 +0.7 -2.2 -8.5 -8.2 +2.5 -3.1 -3.3 +1.1 +0.1 +1.5 -0.6 -1.9
+  split ages 13..28: mean net  -7.554   per M=16..28: -21.6 -6.5 -17.4 -22.2 +4.9 -1.5 -9.0 -5.2 -6.0 -12.8 -9.5 +8.5 +0.2
+  young-split resonances (j <= 4, Delta5 > 1): (M=3,j=2: +1.84), (M=4,j=3: +1.37), (M=8,j=1: +22.01), (M=10,j=4: +1.81), (M=16,j=1: +12.78), (M=19,j=4: +2.06), (M=22,j=3: +2.63), (M=24,j=1: +16.09), (M=24,j=4: +1.32), (M=25,j=2: +2.56), (M=25,j=4: +3.21), (M=26,j=2: +7.53)
+E1.3  decay with split age (M = 20..28): rms Delta5, mean N_eff Pi, rms net per age
+  j= 1  rms|Delta5|=5.446e+00  N_eff*Pi=      0.80  rms net=4.357
+  j= 2  rms|Delta5|=2.782e+00  N_eff*Pi=      1.26  rms net=3.575
+  j= 3  rms|Delta5|=1.219e+00  N_eff*Pi=      1.84  rms net=2.250
+  j= 4  rms|Delta5|=1.279e+00  N_eff*Pi=      2.74  rms net=3.297
+  j= 5  rms|Delta5|=8.183e-01  N_eff*Pi=      4.09  rms net=3.724
+  j= 6  rms|Delta5|=3.597e-01  N_eff*Pi=      5.94  rms net=2.121
+  j= 7  rms|Delta5|=9.602e-02  N_eff*Pi=      9.02  rms net=0.894
+  j= 8  rms|Delta5|=9.007e-02  N_eff*Pi=     13.96  rms net=1.209
+  j=10  rms|Delta5|=3.055e-02  N_eff*Pi=     34.17  rms net=1.101
+  j=12  rms|Delta5|=1.837e-02  N_eff*Pi=     89.61  rms net=1.923
+  j=14  rms|Delta5|=3.520e-03  N_eff*Pi=    216.21  rms net=0.850
+  j=16  rms|Delta5|=1.274e-03  N_eff*Pi=    536.61  rms net=0.689
+  j=18  rms|Delta5|=9.395e-04  N_eff*Pi=   1401.82  rms net=1.367
+  j=20  rms|Delta5|=5.009e-04  N_eff*Pi=   3097.70  rms net=1.333
+  j=22  rms|Delta5|=3.777e-04  N_eff*Pi=   6821.65  rms net=2.807
+  j=24  rms|Delta5|=4.162e-05  N_eff*Pi=  18257.92  rms net=0.637
+  fitted per-age factor j = 6..22: |Delta5| x0.6693 per age;  N_eff*Pi x1.5657 per age;  product x1.0480  (1/1.515 = 0.6601)
+  N_eff * sum_j Pi |Delta5| by M = 10..28: 28.6 19.9 19.4 37.1 23.3 21.1 62.0 27.7 38.9 61.7 40.2 26.8 32.6 22.0 47.5 51.6 47.0 23.6 25.7
+  linear trend M = 16..28: slope -1.25 per level  (bounded or slowly growing, never tracking N_eff)
+
+================ B52 ================
+E1.1  exact identity 31/N_eff + sum_j Pi Delta5 = C5 and 1/N_eff + sum_j Pi = 1: 28/28;  C5 equals key3wave413: 28/28;  N_eff equals key3wave413: 28/28;  Pi_M(1) N_eff(M) = 4/5 exactly: 28/28
+E1.2  mean shot ratio C5 N_eff/31 over M = 16..28: 0.8978  ->  mean off-diagonal net (N_eff units): -3.169
+  split ages  1.. 1: mean net  +0.954   per M=16..28: +8.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 +12.4 -0.8 -0.8 -0.8 -0.8
+  split ages  2.. 2: mean net  +0.216   per M=16..28: -1.2 -1.2 -1.3 -1.0 -1.2 -1.3 -1.2 +3.7 -1.3 +2.6 -1.3 -1.2 +8.8
+  split ages  3.. 3: mean net  -0.177   per M=16..28: +5.2 -1.6 -2.0 -1.6 -1.7 +5.7 -0.3 -1.9 +1.2 -1.8 -2.1 +0.3 -1.7
+  split ages  4.. 4: mean net  -0.006   per M=16..28: -2.6 -0.9 +1.5 -0.1 +1.1 +1.7 -3.2 -1.7 -2.2 +5.6 +3.1 -0.1 -2.3
+  split ages  5.. 8: mean net  -0.224   per M=16..28: -0.3 -1.0 -0.7 -2.5 -2.4 +5.2 +1.0 -1.5 -4.5 -7.4 +9.1 +4.2 -2.1
+  split ages  9..12: mean net  -1.222   per M=16..28: -6.9 +1.5 -2.2 -1.0 +1.1 -1.0 -1.7 +0.3 +0.9 -0.7 -3.5 -3.3 +0.7
+  split ages 13..28: mean net  -2.709   per M=16..28: -12.5 +5.8 -6.8 +5.1 -1.4 -11.7 -3.1 -4.1 -2.1 -13.8 +10.9 -7.1 +5.6
+  young-split resonances (j <= 4, Delta5 > 1): (M=4,j=3: +1.25), (M=5,j=3: +3.38), (M=5,j=4: +2.13), (M=6,j=4: +1.74), (M=8,j=1: +7.01), (M=10,j=3: +3.86), (M=11,j=3: +2.36), (M=14,j=2: +8.68), (M=14,j=4: +1.57), (M=16,j=1: +11.01), (M=16,j=3: +2.56), (M=21,j=3: +2.70), (M=23,j=2: +2.83), (M=24,j=1: +15.48), (M=25,j=2: +2.08), (M=25,j=4: +1.96), (M=26,j=4: +1.31), (M=28,j=2: +7.12)
+E1.3  decay with split age (M = 20..28): rms Delta5, mean N_eff Pi, rms net per age
+  j= 1  rms|Delta5|=5.247e+00  N_eff*Pi=      0.80  rms net=4.197
+  j= 2  rms|Delta5|=2.769e+00  N_eff*Pi=      1.26  rms net=3.451
+  j= 3  rms|Delta5|=1.190e+00  N_eff*Pi=      1.85  rms net=2.379
+  j= 4  rms|Delta5|=1.001e+00  N_eff*Pi=      2.76  rms net=2.754
+  j= 5  rms|Delta5|=8.266e-01  N_eff*Pi=      4.31  rms net=3.373
+  j= 6  rms|Delta5|=3.628e-01  N_eff*Pi=      6.16  rms net=2.268
+  j= 7  rms|Delta5|=3.090e-01  N_eff*Pi=      9.53  rms net=2.958
+  j= 8  rms|Delta5|=1.118e-01  N_eff*Pi=     14.21  rms net=1.708
+  j=10  rms|Delta5|=5.174e-02  N_eff*Pi=     31.57  rms net=1.581
+  j=12  rms|Delta5|=1.035e-02  N_eff*Pi=     65.89  rms net=0.649
+  j=14  rms|Delta5|=6.957e-03  N_eff*Pi=    149.44  rms net=1.113
+  j=16  rms|Delta5|=5.871e-03  N_eff*Pi=    365.17  rms net=2.757
+  j=18  rms|Delta5|=2.658e-03  N_eff*Pi=    984.13  rms net=2.802
+  j=20  rms|Delta5|=2.130e-03  N_eff*Pi=   2555.06  rms net=6.169
+  j=22  rms|Delta5|=7.989e-04  N_eff*Pi=   6458.51  rms net=5.637
+  j=24  rms|Delta5|=2.811e-04  N_eff*Pi=  15580.30  rms net=4.679
+  fitted per-age factor j = 6..22: |Delta5| x0.6701 per age;  N_eff*Pi x1.5416 per age;  product x1.0330  (1/1.515 = 0.6601)
+  N_eff * sum_j Pi |Delta5| by M = 10..28: 23.5 32.7 18.1 25.9 50.8 24.1 57.4 22.0 41.1 21.6 27.6 73.6 23.9 43.9 58.8 48.9 101.9 35.6 41.6
+  linear trend M = 16..28: slope +1.82 per level  (bounded or slowly growing, never tracking N_eff)
+
+================ B32P ================
+E1.1  exact identity 31/N_eff + sum_j Pi Delta5 = C5 and 1/N_eff + sum_j Pi = 1: 28/28;  C5 equals key3wave413: 28/28;  N_eff equals key3wave413: 28/28;  Pi_M(1) N_eff(M) = 4/5 exactly: 28/28
+E1.2  mean shot ratio C5 N_eff/31 over M = 16..28: 0.9554  ->  mean off-diagonal net (N_eff units): -1.383
+  split ages  1.. 1: mean net  -0.800   per M=16..28: -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8 -0.8
+  split ages  2.. 2: mean net  +0.050   per M=16..28: -0.9 -0.9 -0.9 -0.9 -0.9 +10.6 -0.9 -0.9 -0.9 -0.9 -0.4 -0.8 -0.9
+  split ages  3.. 3: mean net  -0.025   per M=16..28: -0.8 -1.0 +0.2 +1.2 -0.8 -1.2 -1.2 +1.5 -0.8 +4.8 -0.7 -0.7 -0.8
+  split ages  4.. 4: mean net  -0.321   per M=16..28: +3.3 -0.5 -0.1 -0.8 -0.8 +0.3 -1.0 -1.6 -0.5 -0.5 -1.2 -0.3 -0.5
+  split ages  5.. 8: mean net  -0.343   per M=16..28: -0.5 +2.2 -0.3 +0.4 -0.6 -1.1 -1.0 -1.0 -0.5 -0.8 -0.4 -0.9 -0.0
+  split ages  9..12: mean net  +0.031   per M=16..28: -0.2 +0.4 +0.0 +0.1 -0.1 -0.1 +0.4 -0.3 +0.2 +0.1 -0.1 -0.2 +0.1
+  split ages 13..28: mean net  +0.026   per M=16..28: -0.1 +0.2 +0.0 -0.0 +0.0 +0.1 +0.0 +0.1 +0.1 +0.0 -0.1 -0.1 +0.0
+  young-split resonances (j <= 4, Delta5 > 1): (M=4,j=4: +4.46), (M=6,j=4: +1.44), (M=7,j=3: +1.63), (M=8,j=3: +7.44), (M=13,j=4: +1.56), (M=15,j=3: +4.33), (M=15,j=4: +1.01), (M=16,j=4: +5.32), (M=19,j=3: +1.78), (M=21,j=2: +12.42), (M=23,j=3: +2.73), (M=25,j=3: +4.60)
+E1.3  decay with split age (M = 20..28): rms Delta5, mean N_eff Pi, rms net per age
+  j= 1  rms|Delta5|=1.000e+00  N_eff*Pi=      0.80  rms net=0.800
+  j= 2  rms|Delta5|=4.236e+00  N_eff*Pi=      0.86  rms net=3.601
+  j= 3  rms|Delta5|=1.987e+00  N_eff*Pi=      0.87  rms net=1.860
+  j= 4  rms|Delta5|=8.349e-01  N_eff*Pi=      0.87  rms net=0.835
+  j= 5  rms|Delta5|=6.404e-01  N_eff*Pi=      0.82  rms net=0.559
+  j= 6  rms|Delta5|=4.257e-01  N_eff*Pi=      0.69  rms net=0.306
+  j= 7  rms|Delta5|=3.258e-01  N_eff*Pi=      0.54  rms net=0.180
+  j= 8  rms|Delta5|=2.778e-01  N_eff*Pi=      0.49  rms net=0.128
+  j=10  rms|Delta5|=1.859e-01  N_eff*Pi=      0.43  rms net=0.076
+  j=12  rms|Delta5|=1.253e-01  N_eff*Pi=      0.29  rms net=0.035
+  j=14  rms|Delta5|=8.822e-02  N_eff*Pi=      0.20  rms net=0.016
+  j=16  rms|Delta5|=7.487e-02  N_eff*Pi=      0.15  rms net=0.009
+  j=18  rms|Delta5|=4.336e-02  N_eff*Pi=      0.11  rms net=0.006
+  j=20  rms|Delta5|=5.359e-02  N_eff*Pi=      0.08  rms net=0.007
+  j=22  rms|Delta5|=1.350e-02  N_eff*Pi=      0.06  rms net=0.001
+  j=24  rms|Delta5|=1.360e-02  N_eff*Pi=      0.04  rms net=0.001
+  fitted per-age factor j = 6..22: |Delta5| x0.8265 per age;  N_eff*Pi x0.8553 per age;  product x0.7069  (1/1.515 = 0.6601)
+  N_eff * sum_j Pi |Delta5| by M = 10..28: 4.3 4.8 3.8 4.9 5.4 7.2 7.5 6.2 2.7 5.3 4.3 14.8 5.3 6.4 4.1 8.5 3.8 3.9 3.6
+  linear trend M = 16..28: slope -0.17 per level  (bounded or slowly growing, never tracking N_eff)

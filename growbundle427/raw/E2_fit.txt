@@ -1,0 +1,32 @@
+== data: 10 records, k = 3..12, alpha = 90760 family
+-- low: log norm = -1.5709 + 0.00016 k + -0.3646 j   (19 points, k >= 6, rms residual 0.0527)
+   per bundled trit: x0.6945;  per k at fixed j: x1.0002 (fixed-j base 16.973; the proved fixed-j base is sqrt(288), so b < 0 is a finite-k drift)
+   eps = 0.250: Lambda = 15.495 (per trit 0.886146);  with the drift b set to 0: 15.492 (per trit 0.886122);  vs sqrt(288) 16.971 / 16.757
+   eps = 0.333: Lambda = 15.031 (per trit 0.881670);  with the drift b set to 0: 15.028 (per trit 0.881646);  vs sqrt(288) 16.971 / 16.757
+   eps = 0.500: Lambda = 14.145 (per trit 0.872785);  with the drift b set to 0: 14.142 (per trit 0.872761);  vs sqrt(288) 16.971 / 16.757
+-- top: log norm = -1.3244 + -0.02774 k + -0.3702 j   (19 points, k >= 6, rms residual 0.0451)
+   per bundled trit: x0.6906;  per k at fixed j: x0.9726 (fixed-j base 16.506; the proved fixed-j base is sqrt(288), so b < 0 is a finite-k drift)
+   eps = 0.250: Lambda = 15.047 (per trit 0.881830);  with the drift b set to 0: 15.471 (per trit 0.885917);  vs sqrt(288) 16.971 / 16.757
+   eps = 0.333: Lambda = 14.590 (per trit 0.877308);  with the drift b set to 0: 15.001 (per trit 0.881374);  vs sqrt(288) 16.971 / 16.757
+   eps = 0.500: Lambda = 13.717 (per trit 0.868334);  with the drift b set to 0: 14.103 (per trit 0.872358);  vs sqrt(288) 16.971 / 16.757
+
+== path-wise Lambda (no model): 12 * (CS(k2, j(k2)) / CS(k1, j(k1)))^(1/(k2-k1)), first to last k on the path
+   low j = k//4     : k = 4..12: Lambda = 15.530 (per trit 0.886483)   BELOW 16.757, BELOW sqrt(288)
+   low j = k//3     : k = 3..12: Lambda = 14.919 (per trit 0.880571)   BELOW 16.757, BELOW sqrt(288)
+   low j = (k-1)//2 : k = 3..12: Lambda = 14.375 (per trit 0.875134)   BELOW 16.757, BELOW sqrt(288)
+   top j = k//4     : k = 4..12: Lambda = 15.093 (per trit 0.882275)   BELOW 16.757, BELOW sqrt(288)
+   top j = k//3     : k = 3..12: Lambda = 14.711 (per trit 0.878519)   BELOW 16.757, BELOW sqrt(288)
+   top j = (k-1)//2 : k = 3..12: Lambda = 14.139 (per trit 0.872726)   BELOW 16.757, BELOW sqrt(288)
+
+== the proved floor along growing paths (top grouping, E1 + 406): FL / sqrt(2)^(k-1) >= lambda(j, j) / (6 2^j), lambda ratio -> 0.5105
+   eps = 0.250: floor base 12.063 (per trit 0.849926) -- the floor no longer forbids going under sqrt(288) once j grows
+   eps = 0.333: floor base 10.765 (per trit 0.833959) -- the floor no longer forbids going under sqrt(288) once j grows
+   eps = 0.500: floor base 8.574 (per trit 0.802919) -- the floor no longer forbids going under sqrt(288) once j grows
+
+== the same paths on 406's TRUE worst cases (full unit sweeps, k <= 7; short paths, read as a sanity check only)
+   low j = k//4     : k = 4..7: worst-case Lambda = 17.304; alpha-90760 Lambda on the same span = 17.031
+   low j = k//3     : k = 3..7: worst-case Lambda = 15.710; alpha-90760 Lambda on the same span = 15.068
+   low j = (k-1)//2 : k = 3..7: worst-case Lambda = 14.409; alpha-90760 Lambda on the same span = 13.822
+   top j = k//4     : k = 4..7: worst-case Lambda = 16.700; alpha-90760 Lambda on the same span = 16.775
+   top j = k//3     : k = 3..7: worst-case Lambda = 15.510; alpha-90760 Lambda on the same span = 14.904
+   top j = (k-1)//2 : k = 3..7: worst-case Lambda = 14.215; alpha-90760 Lambda on the same span = 13.750

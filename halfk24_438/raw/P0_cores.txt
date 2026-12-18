@@ -1,0 +1,76 @@
+side d | k0 | T(k0) | B | T(core) | B + T(core) == T(k0) | K | 11.949 K | T(core) / K | below line | H_max(K) check
+lower  1 | 4 | 12 (ref 12) | 2 | 10 | True | 2 | 23.9 | 5.000 | True | T(core) <= H_max(2) = 10: True
+lower  2 | 53 | 25 (ref 25) | 0 | 25 | True | 4 | 47.8 | 6.250 | True | T(core) <= H_max(4) = 36: True
+lower  3 | 149 | 29 (ref 29) | 0 | 29 | True | 4 | 47.8 | 7.250 | True | T(core) <= H_max(4) = 36: True
+lower  4 | 8101 | 39 (ref 39) | 0 | 39 | True | 9 | 107.5 | 4.333 | True | T(core) <= H_max(9) = 96: True
+lower  5 | 12152 | 38 (ref 38) | 3 | 35 | True | 6 | 71.7 | 5.833 | True | T(core) <= H_max(6) = 66: True
+lower  6 | 690773 | 47 (ref 47) | 0 | 47 | True | 9 | 107.5 | 5.222 | True | T(core) <= H_max(9) = 96: True
+lower  7 | 9547742 | 58 (ref 58) | 1 | 57 | True | 14 | 167.3 | 4.071 | True | T(core) <= H_max(14) = 150: True
+lower  8 | 60983717 | 60 (ref 60) | 0 | 60 | True | 12 | 143.4 | 5.000 | True | T(core) <= H_max(12) = 127: True
+lower  9 | 396683704 | 75 (ref 75) | 3 | 72 | True | 17 | 203.1 | 4.235 | True | T(core) <= H_max(17) = 187: True
+lower 10 | 5328275054 | 77 (ref 77) | 1 | 76 | True | 16 | 191.2 | 4.750 | True | T(core) <= H_max(16) = 172: True
+lower 11 | 27255143437 | 93 (ref 93) | 0 | 93 | True | 15 | 179.2 | 6.200 | True | T(core) <= H_max(15) = 165: True
+lower 12 | 704731028141 | 99 (ref 99) | 0 | 99 | True | 19 | 227.0 | 5.211 | True | T(core) <= H_max(19) = 218: True
+lower 13 | 8255931584461 | 106 (ref 106) | 0 | 106 | True | 26 | 310.7 | 4.077 | True | 
+lower 14 | 62715017180782 | 109 (ref 109) | 1 | 108 | True | 28 | 334.6 | 3.857 | True | 
+lower 15 | 119619616250377 | 120 (ref 120) | 0 | 120 | True | 22 | 262.9 | 5.455 | True | T(core) <= H_max(22) = 253: True
+lower 16 | 9850069454682037 | 137 (ref 137) | 0 | 137 | True | 32 | 382.4 | 4.281 | True | 
+lower 17 | 14775104182023056 | 136 (ref 136) | 4 | 132 | True | 25 | 298.7 | 5.280 | True | 
+upper  1 | -8 | 12 (ref 12) | 3 | 9 | True | 3 | 35.8 | 3.000 | True | 
+upper  2 | -32 | 26 (ref 26) | 5 | 21 | True | 5 | 59.7 | 4.200 | True | 
+upper  3 | -108 | 23 (ref 23) | 2 | 21 | True | 5 | 59.7 | 4.200 | True | 
+upper  4 | -3251 | 31 (ref 31) | 0 | 31 | True | 6 | 71.7 | 5.167 | True | 
+upper  5 | -40082 | 40 (ref 40) | 1 | 39 | True | 10 | 119.5 | 3.900 | True | 
+upper  6 | -796748 | 52 (ref 52) | 2 | 50 | True | 12 | 143.4 | 4.167 | True | 
+upper  7 | -2747123 | 62 (ref 62) | 0 | 62 | True | 13 | 155.3 | 4.769 | True | 
+upper  8 | -22108322 | 59 (ref 59) | 1 | 58 | True | 13 | 155.3 | 4.462 | True | 
+upper  9 | -938821010 | 70 (ref 70) | 1 | 69 | True | 19 | 227.0 | 3.632 | True | 
+upper 10 | -1444101739 | 78 (ref 78) | 0 | 78 | True | 16 | 191.2 | 4.875 | True | 
+upper 11 | -11594441675 | 90 (ref 90) | 0 | 90 | True | 16 | 191.2 | 5.625 | True | 
+upper 12 | -521039458987 | 94 (ref 94) | 0 | 94 | True | 20 | 239.0 | 4.700 | True | 
+upper 13 | -6634524549299 | 97 (ref 97) | 0 | 97 | True | 18 | 215.1 | 5.389 | True | 
+upper 14 | -71509897448951 | 110 (ref 110) | 0 | 110 | True | 19 | 227.0 | 5.789 | True | 
+upper 15 | -439517084040082 | 115 (ref 115) | 1 | 114 | True | 22 | 262.9 | 5.182 | True | 
+upper 16 | -6190973126888192 | 124 (ref 124) | 8 | 116 | True | 28 | 334.6 | 4.143 | True | 
+upper 17 | -79699774322057804 | 137 (ref 137) | 2 | 135 | True | 30 | 358.5 | 4.500 | True | 
+
+all 34 champions: T(k0) reproduced and B + T(core) identity: True
+champions strictly below the saddle line T = 11.949 K: 34 of 34
+lower: T(core)/K min 3.857 max 7.250 mean 5.077; even champions (B >= 1): 7; max B 4
+upper: T(core)/K min 3.000 max 5.789 mean 4.571; even champions (B >= 1): 10; max B 8
+
+weight fraction of the core (K / bit length) vs the frontier density c* = 0.083687 and the fair-coin 1/2:
+  lower d 1: K =   2, bits =   4, K/bits = 0.500, T(core) = 10
+  lower d 2: K =   4, bits =   6, K/bits = 0.667, T(core) = 25
+  lower d 3: K =   4, bits =   8, K/bits = 0.500, T(core) = 29
+  lower d 4: K =   9, bits =  13, K/bits = 0.692, T(core) = 39
+  lower d 5: K =   6, bits =  16, K/bits = 0.375, T(core) = 35
+  lower d 6: K =   9, bits =  20, K/bits = 0.450, T(core) = 47
+  lower d 7: K =  14, bits =  24, K/bits = 0.583, T(core) = 57
+  lower d 8: K =  12, bits =  26, K/bits = 0.462, T(core) = 60
+  lower d 9: K =  17, bits =  31, K/bits = 0.548, T(core) = 72
+  lower d10: K =  16, bits =  33, K/bits = 0.485, T(core) = 76
+  lower d11: K =  15, bits =  35, K/bits = 0.429, T(core) = 93
+  lower d12: K =  19, bits =  40, K/bits = 0.475, T(core) = 99
+  lower d13: K =  26, bits =  43, K/bits = 0.605, T(core) = 106
+  lower d14: K =  28, bits =  47, K/bits = 0.596, T(core) = 108
+  lower d15: K =  22, bits =  47, K/bits = 0.468, T(core) = 120
+  lower d16: K =  32, bits =  54, K/bits = 0.593, T(core) = 137
+  lower d17: K =  25, bits =  57, K/bits = 0.439, T(core) = 132
+  upper d 1: K =   3, bits =   5, K/bits = 0.600, T(core) = 9
+  upper d 2: K =   5, bits =   8, K/bits = 0.625, T(core) = 21
+  upper d 3: K =   5, bits =   8, K/bits = 0.625, T(core) = 21
+  upper d 4: K =   6, bits =  12, K/bits = 0.500, T(core) = 31
+  upper d 5: K =  10, bits =  16, K/bits = 0.625, T(core) = 39
+  upper d 6: K =  12, bits =  21, K/bits = 0.571, T(core) = 50
+  upper d 7: K =  13, bits =  22, K/bits = 0.591, T(core) = 62
+  upper d 8: K =  13, bits =  25, K/bits = 0.520, T(core) = 58
+  upper d 9: K =  19, bits =  31, K/bits = 0.613, T(core) = 69
+  upper d10: K =  16, bits =  31, K/bits = 0.516, T(core) = 78
+  upper d11: K =  16, bits =  34, K/bits = 0.471, T(core) = 90
+  upper d12: K =  20, bits =  39, K/bits = 0.513, T(core) = 94
+  upper d13: K =  18, bits =  43, K/bits = 0.419, T(core) = 97
+  upper d14: K =  19, bits =  47, K/bits = 0.404, T(core) = 110
+  upper d15: K =  22, bits =  50, K/bits = 0.440, T(core) = 114
+  upper d16: K =  28, bits =  58, K/bits = 0.483, T(core) = 116
+  upper d17: K =  30, bits =  58, K/bits = 0.517, T(core) = 135

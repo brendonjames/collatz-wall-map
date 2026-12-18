@@ -1,0 +1,1 @@
+PAIR 27 12 D=133686287 ncof=1 words=15786225 candidates=75 sparse=0 min_rho_candidates=0.222222 word=HSSLlSHHSHSHSHl

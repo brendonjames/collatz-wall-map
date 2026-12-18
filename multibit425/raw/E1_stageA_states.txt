@@ -1,0 +1,8 @@
+STATE a=271845 b=1026629 c=1636195 modA=1769472 x=448,238,399,470 modX=480
+SURVIVOR a=9701 b=43589 gamma=63331 joint tuples 15 (mod 480) refine pairs 1
+STATE a=746207 b=256329 c=1568773 modA=1769472 x=35,246,282,156 modX=480
+SURVIVOR a=25311 b=59721 gamma=61445 joint tuples 18 (mod 480) refine pairs 1
+STATE a=1217309 b=169539 c=1359917 modA=1769472 x=2,343,218,476 modX=480
+SURVIVOR a=37661 b=38467 gamma=49197 joint tuples 15 (mod 480) refine pairs 1
+STATE a=1220629 b=1296169 c=256111 modA=1769472 x=198,234,179,116 modX=480
+SURVIVOR a=40981 b=50985 gamma=59503 joint tuples 18 (mod 480) refine pairs 1

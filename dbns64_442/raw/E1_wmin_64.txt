@@ -1,0 +1,10 @@
+setup units 1344 pairsums 901256 M 248832 residues 354 maxcost 4
+n 64 residue_lower_bound 3
+n 64 k 1 REFUTED nodes 1
+n 64 k 2 REFUTED nodes 1
+n 64 k 3 REFUTED nodes 1
+n 64 k 4 REFUTED nodes 1345
+n 64 k 5 REFUTED nodes 6489
+n 64 k 6 REFUTED nodes 309136
+n 64 k 7 REFUTED nodes 17276978
+n 64 k 8 CAPPED (hunt stopped by the build time cap after ~45 min wall clock; no witness, no refutation)

@@ -1,0 +1,53 @@
+E=4608 = {2: 9, 3: 2}: 14 odd lens primes < 5e+07; cofactor after stripping 1
+   p=        5  ord3=     4 = {2: 2}  ord2=     4
+   p=        7  ord3=     6 = {2: 1, 3: 1}  ord2=     3
+   p=       13  ord3=     3 = {3: 1}  ord2=    12
+   p=       17  ord3=    16 = {2: 4}  ord2=     8
+   p=       19  ord3=    18 = {2: 1, 3: 2}  ord2=    18
+   p=       37  ord3=    18 = {2: 1, 3: 2}  ord2=    36
+   p=       73  ord3=    12 = {2: 2, 3: 1}  ord2=     9
+   p=       97  ord3=    48 = {2: 4, 3: 1}  ord2=    48
+   p=      193  ord3=    16 = {2: 4}  ord2=    96
+   p=      257  ord3=   256 = {2: 8}  ord2=    16
+   p=      577  ord3=    48 = {2: 4, 3: 1}  ord2=   144
+   p=      769  ord3=    48 = {2: 4, 3: 1}  ord2=   384
+   p=     1153  ord3=   576 = {2: 6, 3: 2}  ord2=   288
+   p=    18433  ord3=  4608 = {2: 9, 3: 2}  ord2=  2304
+   2-adic lens: 3-clock mod 2^D is 2^(D-2); usable depth D with 2^(D-2) | E: D <= 11 -> mod 2048
+E=13824 = {2: 9, 3: 3}: 17 odd lens primes < 5e+07; cofactor after stripping 1
+   p=        5  ord3=     4 = {2: 2}  ord2=     4
+   p=        7  ord3=     6 = {2: 1, 3: 1}  ord2=     3
+   p=       13  ord3=     3 = {3: 1}  ord2=    12
+   p=       17  ord3=    16 = {2: 4}  ord2=     8
+   p=       19  ord3=    18 = {2: 1, 3: 2}  ord2=    18
+   p=       37  ord3=    18 = {2: 1, 3: 2}  ord2=    36
+   p=       73  ord3=    12 = {2: 2, 3: 1}  ord2=     9
+   p=       97  ord3=    48 = {2: 4, 3: 1}  ord2=    48
+   p=      109  ord3=    27 = {3: 3}  ord2=    36
+   p=      193  ord3=    16 = {2: 4}  ord2=    96
+   p=      257  ord3=   256 = {2: 8}  ord2=    16
+   p=      433  ord3=    27 = {3: 3}  ord2=    72
+   p=      577  ord3=    48 = {2: 4, 3: 1}  ord2=   144
+   p=      769  ord3=    48 = {2: 4, 3: 1}  ord2=   384
+   p=     1153  ord3=   576 = {2: 6, 3: 2}  ord2=   288
+   p=     3457  ord3=  1728 = {2: 6, 3: 3}  ord2=   576
+   p=    18433  ord3=  4608 = {2: 9, 3: 2}  ord2=  2304
+   2-adic lens: 3-clock mod 2^D is 2^(D-2); usable depth D with 2^(D-2) | E: D <= 11 -> mod 2048
+E=19968 = {2: 9, 3: 1, 13: 1}: 16 odd lens primes < 5e+07; cofactor after stripping 1
+   p=        5  ord3=     4 = {2: 2}  ord2=     4
+   p=        7  ord3=     6 = {2: 1, 3: 1}  ord2=     3
+   p=       13  ord3=     3 = {3: 1}  ord2=    12
+   p=       17  ord3=    16 = {2: 4}  ord2=     8
+   p=       53  ord3=    52 = {2: 2, 13: 1}  ord2=    52
+   p=       79  ord3=    78 = {2: 1, 3: 1, 13: 1}  ord2=    39
+   p=       97  ord3=    48 = {2: 4, 3: 1}  ord2=    48
+   p=      157  ord3=    78 = {2: 1, 3: 1, 13: 1}  ord2=    52
+   p=      193  ord3=    16 = {2: 4}  ord2=    96
+   p=      257  ord3=   256 = {2: 8}  ord2=    16
+   p=      313  ord3=    39 = {3: 1, 13: 1}  ord2=   156
+   p=      769  ord3=    48 = {2: 4, 3: 1}  ord2=   384
+   p=     1249  ord3=   208 = {2: 4, 13: 1}  ord2=   156
+   p=     3329  ord3=  3328 = {2: 8, 13: 1}  ord2=  1664
+   p=     4993  ord3=   832 = {2: 6, 13: 1}  ord2=   624
+   p=    39937  ord3= 19968 = {2: 9, 3: 1, 13: 1}  ord2=  6656
+   2-adic lens: 3-clock mod 2^D is 2^(D-2); usable depth D with 2^(D-2) | E: D <= 11 -> mod 2048

@@ -1,0 +1,4 @@
+E=13824 eA=144 eB=1728 |A|=11 |B|=4 |C|=3 MA=3297385314568744945 MC=9701951488
+a=0 Atriples(sorted)=209 count=6 witness x=(0,3464,2040) c=(10680,3456,3144) recheck=OK
+a=1152 Atriples(sorted)=9 count=15 witness x=(8784,3744,5477) c=(10368,8640,8640) recheck=OK
+TOTAL count=21 alive_a=2 of 2

@@ -1,0 +1,2 @@
+n = 100000 greedy: w = 6250, n/w = 16.000 bits/term  [20.6s; exact sum check passed]
+n = 100000 la2: w = 5958, n/w = 16.784 bits/term  [540.0s; exact sum check passed]

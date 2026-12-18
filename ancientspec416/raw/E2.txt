@@ -1,0 +1,29 @@
+E2  how many (m, j) have N_eff Pi |Delta5| certified <= B by the character-energy bound (b_lane), vs the true |net| <= B
+  B32  rho=1/2: B=1: lane 12/175, min(lane,trivial) 12/175, true 65/175  B=2: lane 25/175, min(lane,trivial) 25/175, true 123/175  B=4: lane 37/175, min(lane,trivial) 37/175, true 156/175  B=8: lane 49/175, min(lane,trivial) 49/175, true 169/175
+  B52  rho=1/2: B=1: lane 12/175, min(lane,trivial) 12/175, true 64/175  B=2: lane 22/175, min(lane,trivial) 22/175, true 120/175  B=4: lane 38/175, min(lane,trivial) 38/175, true 154/175  B=8: lane 50/175, min(lane,trivial) 50/175, true 168/175
+  B32P rho=1/2: B=1: lane 26/175, min(lane,trivial) 26/175, true 147/175  B=2: lane 51/175, min(lane,trivial) 51/175, true 168/175  B=4: lane 66/175, min(lane,trivial) 66/175, true 171/175  B=8: lane 89/175, min(lane,trivial) 89/175, true 174/175
+  B32  rho=4/7: B=1: lane 15/153, min(lane,trivial) 15/153, true 48/153  B=2: lane 29/153, min(lane,trivial) 29/153, true 82/153  B=4: lane 45/153, min(lane,trivial) 45/153, true 127/153  B=8: lane 59/153, min(lane,trivial) 59/153, true 144/153
+  B52  rho=4/7: B=1: lane 14/153, min(lane,trivial) 14/153, true 47/153  B=2: lane 29/153, min(lane,trivial) 29/153, true 80/153  B=4: lane 41/153, min(lane,trivial) 41/153, true 119/153  B=8: lane 55/153, min(lane,trivial) 55/153, true 143/153
+  B32P rho=4/7: B=1: lane 26/153, min(lane,trivial) 26/153, true 68/153  B=2: lane 48/153, min(lane,trivial) 48/153, true 137/153  B=4: lane 60/153, min(lane,trivial) 60/153, true 148/153  B=8: lane 70/153, min(lane,trivial) 70/153, true 152/153
+
+  certified pairs by age (rho = 1/2, B32, B = 4, best of lane and trivial):
+    j=1: 22/28  (pair mass at m = 28: 0.80)
+    j=2: 14/27  (pair mass at m = 28: 1.23)
+    j=3: 1/26  (pair mass at m = 28: 1.78)
+    j=4: 0/25  (pair mass at m = 28: 2.94)
+    j=5: 0/24  (pair mass at m = 28: 4.62)
+    j=6: 0/23  (pair mass at m = 28: 6.26)
+    j=7: 0/22  (pair mass at m = 28: 9.06)
+
+  resonances: every (m, j) with |net| > 4 (rho = 1/2) and its uniform-ancestor excess Dbar/Tbar at that phase
+  B32: (m=8,j=1: net +17.61, Dbar +15.0), (m=16,j=1: net +10.22, Dbar +15.0), (m=24,j=1: net +12.87, Dbar +15.0), (m=26,j=2: net +9.75, Dbar +7.39), (m=22,j=3: net +4.77, Dbar +2.71), (m=4,j=4: net -4.52, Dbar -1.0), (m=8,j=4: net -4.04, Dbar -1.0), (m=19,j=4: net +6.52, Dbar +1.96), (m=25,j=4: net +8.12, Dbar +3.35), (m=5,j=5: net -5.69, Dbar -0.81), (m=8,j=5: net -6.9, Dbar -0.61), (m=10,j=5: net -4.52, Dbar -1.0), (m=18,j=5: net +4.08, Dbar +0.94), (m=19,j=5: net +6.99, Dbar +1.66), (m=20,j=5: net +9.08, Dbar +1.64), (m=10,j=6: net +4.32, Dbar +0.06), (m=25,j=6: net -5.3, Dbar -0.89), (m=7,j=7: net -6.91, Dbar -0.22), (m=8,j=7: net +4.02, Dbar +0.23)
+     positive spikes (net > 4) sitting on a resonant phase (Dbar/Tbar > 1/2): 10/12
+  B52: (m=8,j=1: net +5.61, Dbar +15.0), (m=16,j=1: net +8.81, Dbar +15.0), (m=24,j=1: net +12.39, Dbar +15.0), (m=14,j=2: net +11.22, Dbar +7.39), (m=28,j=2: net +8.78, Dbar +7.1), (m=5,j=3: net +7.31, Dbar +3.9), (m=10,j=3: net +8.52, Dbar +3.1), (m=16,j=3: net +5.15, Dbar +2.88), (m=21,j=3: net +5.69, Dbar +2.88), (m=5,j=4: net +4.03, Dbar +3.63), (m=6,j=4: net +6.26, Dbar +2.85), (m=25,j=4: net +5.65, Dbar +1.95), (m=6,j=5: net +13.73, Dbar +1.83), (m=21,j=5: net +5.59, Dbar +1.37), (m=27,j=5: net +5.22, Dbar +1.53), (m=6,j=6: net +28.4, Dbar +0.61), (m=9,j=6: net -4.17, Dbar -0.32), (m=21,j=6: net -4.76, Dbar -0.71), (m=8,j=7: net +6.55, Dbar +0.55), (m=25,j=7: net -5.85, Dbar -0.51), (m=26,j=7: net +5.88, Dbar +0.73)
+     positive spikes (net > 4) sitting on a resonant phase (Dbar/Tbar > 1/2): 18/18
+  B32P: (m=21,j=2: net +10.55, Dbar +4.52), (m=8,j=3: net +5.88, Dbar +3.03), (m=25,j=3: net +4.81, Dbar +0.77), (m=4,j=4: net +4.75, Dbar -0.21)
+     positive spikes (net > 4) sitting on a resonant phase (Dbar/Tbar > 1/2): 3/4
+
+  shot-noise test: |net| / (pair mass x rmsD_rel(j) / sqrt(N_eff^(rho^2)(m - j))), rho = 1/2, j = 4..7
+  B32: 94 points, median ratio 0.82, rms ratio 2.17, 90th pct 3.67
+  B52: 94 points, median ratio 0.90, rms ratio 2.24, 90th pct 3.14
+  B32P: 94 points, median ratio 0.67, rms ratio 0.89, 90th pct 1.11

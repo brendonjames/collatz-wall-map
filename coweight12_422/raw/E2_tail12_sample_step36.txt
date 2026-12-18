@@ -1,0 +1,14 @@
+# co-weight s = 12, EFOLD 22, hot tail stages [36, 72, 144, 432], J 4, A 5, maxbits 59
+  j = 0 mod 432: dead base 12682504 kills {'530713': 12682504} [34.6s, 721 MB]
+  j = 36 mod 432: dead base 12682504 kills {'530713': 12682504} [34.8s, 721 MB]
+  j = 72 mod 432: dead base 12682504 kills {'530713': 12682504} [28.8s, 721 MB]
+  j = 108 mod 432: dead base 12682504 kills {'530713': 12682504} [34.7s, 721 MB]
+  j = 144 mod 432: dead base 12682504 kills {'530713': 12682504} [40.4s, 721 MB]
+  j = 180 mod 432: dead base 12682504 kills {'530713': 12682504} [34.7s, 721 MB]
+  j = 216 mod 432: dead base 12682504 kills {'530713': 12682504} [32.6s, 721 MB]
+  j = 252 mod 432: dead base 12682504 kills {'530713': 12682504} [41.5s, 721 MB]
+  j = 288 mod 432: dead base 12682504 kills {'530713': 12682504} [32.4s, 721 MB]
+  j = 324 mod 432: dead base 12682504 kills {'530713': 12682504} [37.7s, 721 MB]
+  j = 360 mod 432: dead base 12682504 kills {'530713': 12682504} [33.7s, 721 MB]
+  j = 396 mod 432: dead base 12682504 kills {'530713': 12682504} [40.5s, 721 MB]
+# 12 residues in 224s

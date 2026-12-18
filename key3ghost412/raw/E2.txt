@@ -1,0 +1,279 @@
+[B32] one-step free-child identity F[n][k][w] = FC[n+1][k-1][w]: 17640 integer identities, 0 failures
+[B32] pi_n(F_k) / 4^-k   (rows n, columns k = 1..8; uniform = 1)
+  n= 0   0.000   0.000   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 2   1.333   0.000   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.3333 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 4   1.156   0.000   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.2889 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 6   1.236   0.823   0.299   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.3091 0.0515 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 8   0.903   1.100   1.320   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.2258 0.0688 0.0138 0.0000 0.0000 0.0000 0.0000 0.0000
+  n=10   0.982   1.021   1.503   1.121   2.373   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.2455 0.0638 0.0204 0.0014 0.0000 0.0000 0.0000 0.0000
+  n=12   0.975   0.800   1.093   1.220   0.975   0.121   0.215   0.000   ghost-cyl share k=1..8: 0.2437 0.0500 0.0097 0.0006 0.0001 0.0000 0.0000 0.0000
+  n=14   0.994   0.938   1.059   0.460   0.762   0.755   0.304   0.000   ghost-cyl share k=1..8: 0.2485 0.0586 0.0088 0.0003 0.0000 0.0000 0.0000 0.0000
+  n=16   1.011   1.056   0.904   0.749   0.653   0.370   0.581   0.210   ghost-cyl share k=1..8: 0.2528 0.0660 0.0068 0.0005 0.0000 0.0000 0.0000 0.0000
+  n=18   0.966   0.931   1.019   0.940   0.673   0.382   0.257   0.294   ghost-cyl share k=1..8: 0.2416 0.0582 0.0082 0.0016 0.0000 0.0000 0.0000 0.0000
+  n=20   0.990   0.977   0.974   0.914   0.837   1.054   0.225   0.112   ghost-cyl share k=1..8: 0.2474 0.0611 0.0081 0.0010 0.0000 0.0000 0.0000 0.0000
+  n=22   1.002   0.983   1.006   1.021   0.810   0.689   0.868   0.641   ghost-cyl share k=1..8: 0.2506 0.0615 0.0081 0.0008 0.0001 0.0000 0.0000 0.0000
+  n=24   1.008   1.004   1.035   0.953   1.064   1.035   0.958   0.790   ghost-cyl share k=1..8: 0.2520 0.0627 0.0078 0.0010 0.0002 0.0000 0.0000 0.0000
+  n=25   0.995   1.010   1.005   1.040   1.128   0.942   1.024   1.166   ghost-cyl share k=1..8: 0.2488 0.0631 0.0079 0.0011 0.0001 0.0000 0.0000 0.0000
+  n=26   1.004   0.997   1.000   1.041   0.936   0.943   1.032   0.758   ghost-cyl share k=1..8: 0.2509 0.0623 0.0078 0.0009 0.0001 0.0000 0.0000 0.0000
+  n=27   0.994   0.994   1.009   0.975   0.996   1.215   1.098   0.509   ghost-cyl share k=1..8: 0.2484 0.0622 0.0080 0.0009 0.0001 0.0000 0.0000 0.0000
+  n=28   0.999   1.006   0.998   1.002   1.050   1.084   0.838   0.822   ghost-cyl share k=1..8: 0.2497 0.0629 0.0078 0.0009 0.0001 0.0000 0.0000 0.0000
+[B32] survivor boost Z_n/Z_(n+k) at n = 20 vs (32/27)^k:  k=1: 1.1874/1.1852 k=2: 1.4010/1.4047 k=3: 1.6581/1.6648 k=4: 1.9644/1.9731 k=5: 2.3235/2.3385 k=6: 2.7611/2.7715 k=7: 3.2686/3.2848 k=8: 3.8810/3.8930
+[B32] bar 1/18; landing law split at landing depth n, k-step cone F_k at depth n-k+1:  W = M-weighted cone mass, TV3 all / bulk / cone, eps* (sharp cone bar given the bulk), mean pointwise TV, share of pointwise-bad mass
+  k=1 n=10: W 0.44549 (unif-equiv  1.782x4^-k)  TV3 0.1050 bulk 0.0536 cone 0.265  eps* 0.00622 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=13: W 0.42141 (unif-equiv  1.686x4^-k)  TV3 0.0493 bulk 0.0500 cone 0.089  eps* 0.01444 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=16: W 0.44739 (unif-equiv  1.790x4^-k)  TV3 0.0334 bulk 0.0220 cone 0.048  eps* 0.04748 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=19: W 0.44075 (unif-equiv  1.763x4^-k)  TV3 0.0095 bulk 0.0071 cone 0.017  eps* 0.05900 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=22: W 0.44489 (unif-equiv  1.780x4^-k)  TV3 0.0066 bulk 0.0097 cone 0.011  eps* 0.05955 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=25: W 0.44343 (unif-equiv  1.774x4^-k)  TV3 0.0016 bulk 0.0022 cone 0.005  eps* 0.06201 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=26: W 0.44550 (unif-equiv  1.782x4^-k)  TV3 0.0021 bulk 0.0026 cone 0.002  eps* 0.06190 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=27: W 0.44250 (unif-equiv  1.770x4^-k)  TV3 0.0036 bulk 0.0030 cone 0.005  eps* 0.06228 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=28: W 0.44437 (unif-equiv  1.777x4^-k)  TV3 0.0013 bulk 0.0014 cone 0.002  eps* 0.06275 W>=eps*  meanpt 0.875 bad 1.0000
+  k=2 n=10: W 0.23502 (unif-equiv  3.760x4^-k)  TV3 0.1050 bulk 0.0320 cone 0.367  eps* 0.04016 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=13: W 0.13610 (unif-equiv  2.178x4^-k)  TV3 0.0493 bulk 0.0600 cone 0.163  eps* 0.00000 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=16: W 0.16377 (unif-equiv  2.620x4^-k)  TV3 0.0334 bulk 0.0318 cone 0.082  eps* 0.04268 W>=eps*  meanpt 0.859 bad 1.0000
+  k=2 n=19: W 0.16171 (unif-equiv  2.587x4^-k)  TV3 0.0095 bulk 0.0122 cone 0.021  eps* 0.05844 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=22: W 0.17515 (unif-equiv  2.802x4^-k)  TV3 0.0066 bulk 0.0067 cone 0.014  eps* 0.06050 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=25: W 0.17395 (unif-equiv  2.783x4^-k)  TV3 0.0016 bulk 0.0013 cone 0.008  eps* 0.06284 W>=eps*  meanpt 0.770 bad 1.0000
+  k=2 n=26: W 0.17503 (unif-equiv  2.800x4^-k)  TV3 0.0021 bulk 0.0028 cone 0.006  eps* 0.06154 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=27: W 0.17228 (unif-equiv  2.757x4^-k)  TV3 0.0036 bulk 0.0027 cone 0.009  eps* 0.06256 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=28: W 0.17201 (unif-equiv  2.752x4^-k)  TV3 0.0013 bulk 0.0012 cone 0.006  eps* 0.06239 W>=eps*  meanpt 0.752 bad 1.0000
+  k=3 n=10: W 0.09144 (unif-equiv  5.852x4^-k)  TV3 0.1050 bulk 0.0792 cone 0.545  eps* 0.00000 W>=eps*  meanpt 0.549 bad 1.0000
+  k=3 n=13: W 0.04297 (unif-equiv  2.750x4^-k)  TV3 0.0493 bulk 0.0543 cone 0.199  eps* 0.00289 W>=eps*  meanpt 0.617 bad 1.0000
+  k=3 n=16: W 0.06854 (unif-equiv  4.387x4^-k)  TV3 0.0334 bulk 0.0368 cone 0.153  eps* 0.03193 W>=eps*  meanpt 0.740 bad 1.0000
+  k=3 n=19: W 0.05538 (unif-equiv  3.544x4^-k)  TV3 0.0095 bulk 0.0097 cone 0.080  eps* 0.05809 W<eps*  meanpt 0.600 bad 1.0000
+  k=3 n=22: W 0.05811 (unif-equiv  3.719x4^-k)  TV3 0.0066 bulk 0.0060 cone 0.024  eps* 0.06000 W<eps*  meanpt 0.557 bad 1.0000
+  k=3 n=25: W 0.06773 (unif-equiv  4.335x4^-k)  TV3 0.0016 bulk 0.0024 cone 0.027  eps* 0.06261 W>=eps*  meanpt 0.657 bad 1.0000
+  k=3 n=26: W 0.06367 (unif-equiv  4.075x4^-k)  TV3 0.0021 bulk 0.0024 cone 0.022  eps* 0.06176 W>=eps*  meanpt 0.655 bad 1.0000
+  k=3 n=27: W 0.05882 (unif-equiv  3.765x4^-k)  TV3 0.0036 bulk 0.0030 cone 0.019  eps* 0.06217 W<eps*  meanpt 0.568 bad 1.0000
+  k=3 n=28: W 0.05931 (unif-equiv  3.796x4^-k)  TV3 0.0013 bulk 0.0012 cone 0.014  eps* 0.06250 W<eps*  meanpt 0.562 bad 1.0000
+  k=4 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1050 bulk 0.1050 cone nan  eps* 0.00000 W>=eps*  meanpt 0.395 bad 1.0000
+  k=4 n=13: W 0.01982 (unif-equiv  5.075x4^-k)  TV3 0.0493 bulk 0.0524 cone 0.404  eps* 0.00606 W>=eps*  meanpt 0.426 bad 1.0000
+  k=4 n=16: W 0.01410 (unif-equiv  3.610x4^-k)  TV3 0.0334 bulk 0.0356 cone 0.245  eps* 0.04294 W<eps*  meanpt 0.548 bad 1.0000
+  k=4 n=19: W 0.01479 (unif-equiv  3.786x4^-k)  TV3 0.0095 bulk 0.0093 cone 0.125  eps* 0.05937 W<eps*  meanpt 0.412 bad 1.0000
+  k=4 n=22: W 0.01744 (unif-equiv  4.464x4^-k)  TV3 0.0066 bulk 0.0074 cone 0.072  eps* 0.05986 W<eps*  meanpt 0.498 bad 1.0000
+  k=4 n=25: W 0.02481 (unif-equiv  6.351x4^-k)  TV3 0.0016 bulk 0.0033 cone 0.112  eps* 0.06226 W<eps*  meanpt 0.494 bad 1.0000
+  k=4 n=26: W 0.02393 (unif-equiv  6.125x4^-k)  TV3 0.0021 bulk 0.0025 cone 0.040  eps* 0.06176 W<eps*  meanpt 0.436 bad 1.0000
+  k=4 n=27: W 0.01940 (unif-equiv  4.967x4^-k)  TV3 0.0036 bulk 0.0033 cone 0.031  eps* 0.06178 W<eps*  meanpt 0.441 bad 1.0000
+  k=4 n=28: W 0.01991 (unif-equiv  5.098x4^-k)  TV3 0.0013 bulk 0.0012 cone 0.033  eps* 0.06248 W<eps*  meanpt 0.449 bad 1.0000
+  k=5 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1050 bulk 0.1050 cone nan  eps* 0.00000 W>=eps*  meanpt 0.364 bad 1.0000
+  k=5 n=13: W 0.01295 (unif-equiv 13.265x4^-k)  TV3 0.0493 bulk 0.0518 cone 0.473  eps* 0.00653 W>=eps*  meanpt 0.358 bad 1.0000
+  k=5 n=16: W 0.00583 (unif-equiv  5.974x4^-k)  TV3 0.0334 bulk 0.0344 cone 0.372  eps* 0.04549 W<eps*  meanpt 0.438 bad 1.0000
+  k=5 n=19: W 0.00500 (unif-equiv  5.119x4^-k)  TV3 0.0095 bulk 0.0102 cone 0.222  eps* 0.05834 W<eps*  meanpt 0.372 bad 1.0000
+  k=5 n=22: W 0.00454 (unif-equiv  4.653x4^-k)  TV3 0.0066 bulk 0.0073 cone 0.147  eps* 0.05916 W<eps*  meanpt 0.426 bad 1.0000
+  k=5 n=25: W 0.00796 (unif-equiv  8.152x4^-k)  TV3 0.0016 bulk 0.0022 cone 0.129  eps* 0.06254 W<eps*  meanpt 0.455 bad 1.0000
+  k=5 n=26: W 0.00648 (unif-equiv  6.633x4^-k)  TV3 0.0021 bulk 0.0020 cone 0.046  eps* 0.06204 W<eps*  meanpt 0.357 bad 1.0000
+  k=5 n=27: W 0.00612 (unif-equiv  6.265x4^-k)  TV3 0.0036 bulk 0.0037 cone 0.040  eps* 0.06172 W<eps*  meanpt 0.296 bad 1.0000
+  k=5 n=28: W 0.00671 (unif-equiv  6.876x4^-k)  TV3 0.0013 bulk 0.0013 cone 0.054  eps* 0.06261 W<eps*  meanpt 0.322 bad 0.9996
+  k=6 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1050 bulk 0.1050 cone nan  eps* 0.00000 W>=eps*  meanpt 0.231 bad 0.9839
+  k=6 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0493 bulk 0.0493 cone nan  eps* 0.01095 W<eps*  meanpt 0.273 bad 1.0000
+  k=6 n=16: W 0.00260 (unif-equiv 10.651x4^-k)  TV3 0.0334 bulk 0.0340 cone 0.467  eps* 0.04578 W<eps*  meanpt 0.376 bad 1.0000
+  k=6 n=19: W 0.00159 (unif-equiv  6.509x4^-k)  TV3 0.0095 bulk 0.0097 cone 0.295  eps* 0.05857 W<eps*  meanpt 0.338 bad 1.0000
+  k=6 n=22: W 0.00104 (unif-equiv  4.278x4^-k)  TV3 0.0066 bulk 0.0067 cone 0.224  eps* 0.05927 W<eps*  meanpt 0.326 bad 1.0000
+  k=6 n=25: W 0.00257 (unif-equiv 10.538x4^-k)  TV3 0.0016 bulk 0.0019 cone 0.255  eps* 0.06256 W<eps*  meanpt 0.303 bad 0.9992
+  k=6 n=26: W 0.00228 (unif-equiv  9.358x4^-k)  TV3 0.0021 bulk 0.0019 cone 0.119  eps* 0.06203 W<eps*  meanpt 0.290 bad 1.0000
+  k=6 n=27: W 0.00158 (unif-equiv  6.478x4^-k)  TV3 0.0036 bulk 0.0036 cone 0.059  eps* 0.06167 W<eps*  meanpt 0.234 bad 0.9998
+  k=6 n=28: W 0.00165 (unif-equiv  6.761x4^-k)  TV3 0.0013 bulk 0.0012 cone 0.081  eps* 0.06261 W<eps*  meanpt 0.251 bad 0.9986
+  k=7 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1050 bulk 0.1050 cone nan  eps* 0.00000 W>=eps*  meanpt 0.208 bad 1.0000
+  k=7 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0493 bulk 0.0493 cone nan  eps* 0.01095 W<eps*  meanpt 0.220 bad 1.0000
+  k=7 n=16: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0334 bulk 0.0334 cone nan  eps* 0.04644 W<eps*  meanpt 0.333 bad 1.0000
+  k=7 n=19: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0095 bulk 0.0095 cone nan  eps* 0.05863 W<eps*  meanpt 0.270 bad 1.0000
+  k=7 n=22: W 0.00037 (unif-equiv  6.054x4^-k)  TV3 0.0066 bulk 0.0067 cone 0.373  eps* 0.05928 W<eps*  meanpt 0.250 bad 0.9984
+  k=7 n=25: W 0.00069 (unif-equiv 11.240x4^-k)  TV3 0.0016 bulk 0.0019 cone 0.397  eps* 0.06272 W<eps*  meanpt 0.234 bad 0.9990
+  k=7 n=26: W 0.00018 (unif-equiv  2.940x4^-k)  TV3 0.0021 bulk 0.0020 cone 0.122  eps* 0.06197 W<eps*  meanpt 0.237 bad 0.9999
+  k=7 n=27: W 0.00017 (unif-equiv  2.754x4^-k)  TV3 0.0036 bulk 0.0036 cone 0.123  eps* 0.06166 W<eps*  meanpt 0.196 bad 0.9991
+  k=7 n=28: W 0.00055 (unif-equiv  9.030x4^-k)  TV3 0.0013 bulk 0.0013 cone 0.146  eps* 0.06259 W<eps*  meanpt 0.203 bad 0.9959
+  k=8 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1050 bulk 0.1050 cone nan  eps* 0.00000 W>=eps*  meanpt 0.166 bad 1.0000
+  k=8 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0493 bulk 0.0493 cone nan  eps* 0.01095 W<eps*  meanpt 0.187 bad 1.0000
+  k=8 n=16: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0334 bulk 0.0334 cone nan  eps* 0.04644 W<eps*  meanpt 0.252 bad 1.0000
+  k=8 n=19: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0095 bulk 0.0095 cone nan  eps* 0.05863 W<eps*  meanpt 0.237 bad 1.0000
+  k=8 n=22: W 0.00002 (unif-equiv  1.089x4^-k)  TV3 0.0066 bulk 0.0066 cone 0.542  eps* 0.05931 W<eps*  meanpt 0.205 bad 0.9972
+  k=8 n=25: W 0.00006 (unif-equiv  4.063x4^-k)  TV3 0.0016 bulk 0.0016 cone 0.439  eps* 0.06278 W<eps*  meanpt 0.190 bad 0.9960
+  k=8 n=26: W 0.00006 (unif-equiv  4.157x4^-k)  TV3 0.0021 bulk 0.0020 cone 0.264  eps* 0.06197 W<eps*  meanpt 0.196 bad 0.9996
+  k=8 n=27: W 0.00003 (unif-equiv  1.897x4^-k)  TV3 0.0036 bulk 0.0036 cone 0.203  eps* 0.06167 W<eps*  meanpt 0.169 bad 0.9963
+  k=8 n=28: W 0.00007 (unif-equiv  4.548x4^-k)  TV3 0.0013 bulk 0.0013 cone 0.312  eps* 0.06257 W<eps*  meanpt 0.172 bad 0.9917
+[B32P] one-step free-child identity F[n][k][w] = FC[n+1][k-1][w]: 17640 integer identities, 0 failures
+[B32P] pi_n(F_k) / 4^-k   (rows n, columns k = 1..8; uniform = 1)
+  n= 0   0.000   0.000   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 2   1.778   7.111  28.444 113.778 455.111 1820.444 7281.778 29127.111   ghost-cyl share k=1..8: 0.4444 0.4444 0.4444 0.4444 0.4444 0.4444 0.4444 0.4444
+  n= 4   2.404   7.211  25.640 102.560 410.241 1640.964 6563.856 26255.424   ghost-cyl share k=1..8: 0.6009 0.4507 0.4006 0.4006 0.4006 0.4006 0.4006 0.4006
+  n= 6   1.468   5.169  20.050  80.199 320.794 1283.177 5132.707 20530.829   ghost-cyl share k=1..8: 0.3670 0.3231 0.3133 0.3133 0.3133 0.3133 0.3133 0.3133
+  n= 8   1.837   5.806  20.338  81.354 325.415 1301.660 5206.641 20826.564   ghost-cyl share k=1..8: 0.4593 0.3629 0.3178 0.3178 0.3178 0.3178 0.3178 0.3178
+  n=10   1.723   5.320  20.039  78.654 314.551 1258.107 5022.619 20090.474   ghost-cyl share k=1..8: 0.4307 0.3325 0.3124 0.3066 0.3066 0.3066 0.3066 0.3066
+  n=12   1.790   5.014  19.299  76.877 305.896 1223.542 4891.182 19562.042   ghost-cyl share k=1..8: 0.4476 0.3134 0.3006 0.2998 0.2986 0.2985 0.2985 0.2985
+  n=14   1.660   5.273  18.279  72.652 289.546 1157.665 4630.637 18520.279   ghost-cyl share k=1..8: 0.4151 0.3295 0.2845 0.2831 0.2826 0.2826 0.2826 0.2826
+  n=16   1.674   5.058  18.313  72.161 288.221 1152.517 4609.727 18438.908   ghost-cyl share k=1..8: 0.4186 0.3161 0.2847 0.2814 0.2814 0.2814 0.2814 0.2814
+  n=18   1.677   4.917  18.343  71.742 286.541 1145.909 4583.566 18334.247   ghost-cyl share k=1..8: 0.4193 0.3073 0.2810 0.2798 0.2798 0.2798 0.2798 0.2798
+  n=20   1.775   4.579  17.470  69.373 277.042 1107.983 4431.612 17726.422   ghost-cyl share k=1..8: 0.4437 0.2862 0.2714 0.2705 0.2705 0.2705 0.2705 0.2705
+  n=22   1.664   4.512  17.232  66.380 262.940 1051.624 4206.395 16825.303   ghost-cyl share k=1..8: 0.4160 0.2820 0.2683 0.2590 0.2567 0.2567 0.2567 0.2567
+  n=24   1.645   4.593  17.302  68.321 273.026 1091.188 4364.674 17458.604   ghost-cyl share k=1..8: 0.4112 0.2871 0.2680 0.2666 0.2664 0.2664 0.2664 0.2664
+  n=25   1.478   4.750  17.222  68.484 273.559 1093.984 4375.818 17503.135   ghost-cyl share k=1..8: 0.3694 0.2969 0.2682 0.2671 0.2671 0.2671 0.2671 0.2671
+  n=26   1.434   4.622  17.874  70.801 281.831 1127.099 4508.024 18031.905   ghost-cyl share k=1..8: 0.3585 0.2889 0.2760 0.2752 0.2752 0.2751 0.2751 0.2751
+  n=27   1.571   4.856  18.532  73.002 291.623 1166.256 4664.903 18659.494   ghost-cyl share k=1..8: 0.3928 0.3035 0.2861 0.2848 0.2847 0.2847 0.2847 0.2847
+  n=28   1.791   4.853  18.441  72.840 291.060 1163.910 4654.934 18618.913   ghost-cyl share k=1..8: 0.4479 0.3033 0.2854 0.2842 0.2841 0.2841 0.2841 0.2841
+[B32P] survivor boost Z_n/Z_(n+k) at n = 20 vs (32/27)^k:  k=1: 0.9667/1.1852 k=2: 0.9492/1.4047 k=3: 0.9688/1.6648 k=4: 0.9849/1.9731 k=5: 0.9874/2.3385 k=6: 1.0172/2.7715 k=7: 1.0526/3.2848 k=8: 1.0503/3.8930
+[B32P] bar 1/12; landing law split at landing depth n, k-step cone F_k at depth n-k+1:  W = M-weighted cone mass, TV3 all / bulk / cone, eps* (sharp cone bar given the bulk), mean pointwise TV, share of pointwise-bad mass
+  k=1 n=10: W 0.64394 (unif-equiv  2.576x4^-k)  TV3 0.4024 bulk 0.3681 cone 0.615  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=13: W 0.66229 (unif-equiv  2.649x4^-k)  TV3 0.4045 bulk 0.2725 cone 0.593  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=16: W 0.62214 (unif-equiv  2.489x4^-k)  TV3 0.3954 bulk 0.2703 cone 0.608  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=19: W 0.63357 (unif-equiv  2.534x4^-k)  TV3 0.4391 bulk 0.2909 cone 0.573  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=22: W 0.63691 (unif-equiv  2.548x4^-k)  TV3 0.4129 bulk 0.2838 cone 0.565  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=25: W 0.57087 (unif-equiv  2.283x4^-k)  TV3 0.3952 bulk 0.3511 cone 0.659  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=26: W 0.55651 (unif-equiv  2.226x4^-k)  TV3 0.4223 bulk 0.3155 cone 0.664  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=27: W 0.58791 (unif-equiv  2.352x4^-k)  TV3 0.4500 bulk 0.2806 cone 0.621  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=28: W 0.64353 (unif-equiv  2.574x4^-k)  TV3 0.3510 bulk 0.2580 cone 0.582  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=2 n=10: W 0.60189 (unif-equiv  9.630x4^-k)  TV3 0.4024 bulk 0.2057 cone 0.719  eps* 0.00000 W>=eps*  meanpt 0.750 bad 1.0000
+  k=2 n=13: W 0.55633 (unif-equiv  8.901x4^-k)  TV3 0.4045 bulk 0.2538 cone 0.718  eps* 0.00000 W>=eps*  meanpt 0.750 bad 1.0000
+  k=2 n=16: W 0.60443 (unif-equiv  9.671x4^-k)  TV3 0.3954 bulk 0.2061 cone 0.684  eps* 0.00000 W>=eps*  meanpt 0.787 bad 1.0000
+  k=2 n=19: W 0.55705 (unif-equiv  8.913x4^-k)  TV3 0.4391 bulk 0.1893 cone 0.801  eps* 0.00000 W>=eps*  meanpt 0.833 bad 1.0000
+  k=2 n=22: W 0.63781 (unif-equiv 10.205x4^-k)  TV3 0.4129 bulk 0.1028 cone 0.680  eps* 0.00000 W>=eps*  meanpt 0.750 bad 1.0000
+  k=2 n=25: W 0.55592 (unif-equiv  8.895x4^-k)  TV3 0.3952 bulk 0.2239 cone 0.693  eps* 0.00000 W>=eps*  meanpt 0.750 bad 1.0000
+  k=2 n=26: W 0.59340 (unif-equiv  9.494x4^-k)  TV3 0.4223 bulk 0.2061 cone 0.657  eps* 0.00000 W>=eps*  meanpt 0.750 bad 1.0000
+  k=2 n=27: W 0.55925 (unif-equiv  8.948x4^-k)  TV3 0.4500 bulk 0.1348 cone 0.831  eps* 0.00000 W>=eps*  meanpt 0.845 bad 1.0000
+  k=2 n=28: W 0.54393 (unif-equiv  8.703x4^-k)  TV3 0.3510 bulk 0.2320 cone 0.704  eps* 0.00000 W>=eps*  meanpt 0.750 bad 1.0000
+  k=3 n=10: W 0.64458 (unif-equiv 41.253x4^-k)  TV3 0.4024 bulk 0.1546 cone 0.639  eps* 0.00000 W>=eps*  meanpt 0.609 bad 1.0000
+  k=3 n=13: W 0.66520 (unif-equiv 42.573x4^-k)  TV3 0.4045 bulk 0.1373 cone 0.584  eps* 0.00000 W>=eps*  meanpt 0.574 bad 1.0000
+  k=3 n=16: W 0.63381 (unif-equiv 40.564x4^-k)  TV3 0.3954 bulk 0.1571 cone 0.619  eps* 0.00000 W>=eps*  meanpt 0.638 bad 1.0000
+  k=3 n=19: W 0.59306 (unif-equiv 37.956x4^-k)  TV3 0.4391 bulk 0.2211 cone 0.731  eps* 0.00000 W>=eps*  meanpt 0.699 bad 1.0000
+  k=3 n=22: W 0.54566 (unif-equiv 34.923x4^-k)  TV3 0.4129 bulk 0.1840 cone 0.653  eps* 0.00000 W>=eps*  meanpt 0.624 bad 1.0000
+  k=3 n=25: W 0.59354 (unif-equiv 37.986x4^-k)  TV3 0.3952 bulk 0.1824 cone 0.624  eps* 0.00000 W>=eps*  meanpt 0.625 bad 1.0000
+  k=3 n=26: W 0.60976 (unif-equiv 39.024x4^-k)  TV3 0.4223 bulk 0.1721 cone 0.627  eps* 0.00000 W>=eps*  meanpt 0.644 bad 1.0000
+  k=3 n=27: W 0.61731 (unif-equiv 39.508x4^-k)  TV3 0.4500 bulk 0.0861 cone 0.739  eps* 0.00000 W>=eps*  meanpt 0.715 bad 1.0000
+  k=3 n=28: W 0.64717 (unif-equiv 41.419x4^-k)  TV3 0.3510 bulk 0.1457 cone 0.577  eps* 0.00000 W>=eps*  meanpt 0.623 bad 1.0000
+  k=4 n=10: W 0.69471 (unif-equiv 177.847x4^-k)  TV3 0.4024 bulk 0.0891 cone 0.580  eps* 0.00000 W>=eps*  meanpt 0.531 bad 1.0000
+  k=4 n=13: W 0.73677 (unif-equiv 188.614x4^-k)  TV3 0.4045 bulk 0.0847 cone 0.562  eps* 0.00000 W>=eps*  meanpt 0.531 bad 1.0000
+  k=4 n=16: W 0.67380 (unif-equiv 172.492x4^-k)  TV3 0.3954 bulk 0.1516 cone 0.566  eps* 0.00000 W>=eps*  meanpt 0.540 bad 1.0000
+  k=4 n=19: W 0.66370 (unif-equiv 169.907x4^-k)  TV3 0.4391 bulk 0.1787 cone 0.663  eps* 0.00000 W>=eps*  meanpt 0.618 bad 1.0000
+  k=4 n=22: W 0.68286 (unif-equiv 174.812x4^-k)  TV3 0.4129 bulk 0.0626 cone 0.614  eps* 0.02982 W>=eps*  meanpt 0.559 bad 1.0000
+  k=4 n=25: W 0.69030 (unif-equiv 176.717x4^-k)  TV3 0.3952 bulk 0.1084 cone 0.574  eps* 0.00000 W>=eps*  meanpt 0.565 bad 1.0000
+  k=4 n=26: W 0.65134 (unif-equiv 166.743x4^-k)  TV3 0.4223 bulk 0.1123 cone 0.621  eps* 0.00000 W>=eps*  meanpt 0.589 bad 1.0000
+  k=4 n=27: W 0.65553 (unif-equiv 167.817x4^-k)  TV3 0.4500 bulk 0.0799 cone 0.688  eps* 0.00817 W>=eps*  meanpt 0.617 bad 1.0000
+  k=4 n=28: W 0.70273 (unif-equiv 179.900x4^-k)  TV3 0.3510 bulk 0.0639 cone 0.497  eps* 0.03464 W>=eps*  meanpt 0.497 bad 1.0000
+  k=5 n=10: W 0.75559 (unif-equiv 773.724x4^-k)  TV3 0.4024 bulk 0.1314 cone 0.551  eps* 0.00000 W>=eps*  meanpt 0.513 bad 1.0000
+  k=5 n=13: W 0.77407 (unif-equiv 792.645x4^-k)  TV3 0.4045 bulk 0.1000 cone 0.539  eps* 0.00000 W>=eps*  meanpt 0.494 bad 1.0000
+  k=5 n=16: W 0.72748 (unif-equiv 744.936x4^-k)  TV3 0.3954 bulk 0.1183 cone 0.544  eps* 0.00000 W>=eps*  meanpt 0.507 bad 1.0000
+  k=5 n=19: W 0.71730 (unif-equiv 734.519x4^-k)  TV3 0.4391 bulk 0.1159 cone 0.611  eps* 0.00000 W>=eps*  meanpt 0.566 bad 1.0000
+  k=5 n=22: W 0.74408 (unif-equiv 761.937x4^-k)  TV3 0.4129 bulk 0.0767 cone 0.556  eps* 0.01206 W>=eps*  meanpt 0.504 bad 1.0000
+  k=5 n=25: W 0.71919 (unif-equiv 736.447x4^-k)  TV3 0.3952 bulk 0.0724 cone 0.555  eps* 0.02564 W>=eps*  meanpt 0.541 bad 1.0000
+  k=5 n=26: W 0.73752 (unif-equiv 755.216x4^-k)  TV3 0.4223 bulk 0.0684 cone 0.580  eps* 0.03448 W>=eps*  meanpt 0.549 bad 1.0000
+  k=5 n=27: W 0.70347 (unif-equiv 720.354x4^-k)  TV3 0.4500 bulk 0.0740 cone 0.632  eps* 0.02180 W>=eps*  meanpt 0.543 bad 1.0000
+  k=5 n=28: W 0.72720 (unif-equiv 744.656x4^-k)  TV3 0.3510 bulk 0.0889 cone 0.489  eps* 0.00000 W>=eps*  meanpt 0.455 bad 1.0000
+  k=6 n=10: W 0.83549 (unif-equiv 3422.170x4^-k)  TV3 0.4024 bulk 0.0794 cone 0.475  eps* 0.00721 W>=eps*  meanpt 0.444 bad 1.0000
+  k=6 n=13: W 0.80557 (unif-equiv 3299.603x4^-k)  TV3 0.4045 bulk 0.0702 cone 0.507  eps* 0.01926 W>=eps*  meanpt 0.458 bad 1.0000
+  k=6 n=16: W 0.80572 (unif-equiv 3300.242x4^-k)  TV3 0.3954 bulk 0.0632 cone 0.490  eps* 0.03995 W>=eps*  meanpt 0.456 bad 1.0000
+  k=6 n=19: W 0.77747 (unif-equiv 3184.526x4^-k)  TV3 0.4391 bulk 0.1261 cone 0.574  eps* 0.00000 W>=eps*  meanpt 0.544 bad 1.0000
+  k=6 n=22: W 0.78043 (unif-equiv 3196.658x4^-k)  TV3 0.4129 bulk 0.0628 cone 0.530  eps* 0.04702 W>=eps*  meanpt 0.475 bad 1.0000
+  k=6 n=25: W 0.74700 (unif-equiv 3059.712x4^-k)  TV3 0.3952 bulk 0.1015 cone 0.525  eps* 0.00000 W>=eps*  meanpt 0.479 bad 1.0000
+  k=6 n=26: W 0.76347 (unif-equiv 3127.177x4^-k)  TV3 0.4223 bulk 0.0605 cone 0.554  eps* 0.05193 W>=eps*  meanpt 0.506 bad 1.0000
+  k=6 n=27: W 0.77826 (unif-equiv 3187.769x4^-k)  TV3 0.4500 bulk 0.0317 cone 0.581  eps* 0.07826 W>=eps*  meanpt 0.511 bad 1.0000
+  k=6 n=28: W 0.75807 (unif-equiv 3105.069x4^-k)  TV3 0.3510 bulk 0.0940 cone 0.465  eps* 0.00000 W>=eps*  meanpt 0.426 bad 1.0000
+  k=7 n=10: W 0.86973 (unif-equiv 14249.722x4^-k)  TV3 0.4024 bulk 0.0789 cone 0.454  eps* 0.01048 W>=eps*  meanpt 0.418 bad 1.0000
+  k=7 n=13: W 0.83202 (unif-equiv 13631.845x4^-k)  TV3 0.4045 bulk 0.0886 cone 0.491  eps* 0.00000 W>=eps*  meanpt 0.447 bad 1.0000
+  k=7 n=16: W 0.84835 (unif-equiv 13899.319x4^-k)  TV3 0.3954 bulk 0.0649 cone 0.459  eps* 0.04229 W>=eps*  meanpt 0.431 bad 1.0000
+  k=7 n=19: W 0.79947 (unif-equiv 13098.495x4^-k)  TV3 0.4391 bulk 0.1066 cone 0.555  eps* 0.00000 W>=eps*  meanpt 0.508 bad 1.0000
+  k=7 n=22: W 0.82755 (unif-equiv 13558.620x4^-k)  TV3 0.4129 bulk 0.0395 cone 0.492  eps* 0.06014 W>=eps*  meanpt 0.444 bad 1.0000
+  k=7 n=25: W 0.79270 (unif-equiv 12987.599x4^-k)  TV3 0.3952 bulk 0.0546 cone 0.494  eps* 0.05630 W>=eps*  meanpt 0.445 bad 1.0000
+  k=7 n=26: W 0.78602 (unif-equiv 12878.234x4^-k)  TV3 0.4223 bulk 0.0441 cone 0.535  eps* 0.07162 W>=eps*  meanpt 0.485 bad 1.0000
+  k=7 n=27: W 0.79716 (unif-equiv 13060.737x4^-k)  TV3 0.4500 bulk 0.0356 cone 0.568  eps* 0.07384 W>=eps*  meanpt 0.496 bad 1.0000
+  k=7 n=28: W 0.82113 (unif-equiv 13453.408x4^-k)  TV3 0.3510 bulk 0.0289 cone 0.425  eps* 0.08480 W>=eps*  meanpt 0.387 bad 1.0000
+  k=8 n=10: W 0.90717 (unif-equiv 59452.530x4^-k)  TV3 0.4024 bulk 0.0998 cone 0.433  eps* 0.00000 W>=eps*  meanpt 0.408 bad 1.0000
+  k=8 n=13: W 0.86888 (unif-equiv 56942.737x4^-k)  TV3 0.4045 bulk 0.0641 cone 0.466  eps* 0.04003 W>=eps*  meanpt 0.428 bad 0.9980
+  k=8 n=16: W 0.87087 (unif-equiv 57073.019x4^-k)  TV3 0.3954 bulk 0.0388 cone 0.450  eps* 0.07178 W>=eps*  meanpt 0.417 bad 1.0000
+  k=8 n=19: W 0.83291 (unif-equiv 54585.314x4^-k)  TV3 0.4391 bulk 0.0867 cone 0.531  eps* 0.00000 W>=eps*  meanpt 0.488 bad 1.0000
+  k=8 n=22: W 0.84649 (unif-equiv 55475.770x4^-k)  TV3 0.4129 bulk 0.0477 cone 0.484  eps* 0.05582 W>=eps*  meanpt 0.436 bad 1.0000
+  k=8 n=25: W 0.83197 (unif-equiv 54524.014x4^-k)  TV3 0.3952 bulk 0.0815 cone 0.469  eps* 0.00443 W>=eps*  meanpt 0.427 bad 1.0000
+  k=8 n=26: W 0.82210 (unif-equiv 53877.200x4^-k)  TV3 0.4223 bulk 0.0602 cone 0.518  eps* 0.05262 W>=eps*  meanpt 0.469 bad 1.0000
+  k=8 n=27: W 0.81824 (unif-equiv 53624.045x4^-k)  TV3 0.4500 bulk 0.0351 cone 0.553  eps* 0.07426 W>=eps*  meanpt 0.487 bad 1.0000
+  k=8 n=28: W 0.83634 (unif-equiv 54810.672x4^-k)  TV3 0.3510 bulk 0.0221 cone 0.418  eps* 0.08856 W>=eps*  meanpt 0.380 bad 1.0000
+[B52] one-step free-child identity F[n][k][w] = FC[n+1][k-1][w]: 17640 integer identities, 0 failures
+[B52] pi_n(F_k) / 4^-k   (rows n, columns k = 1..8; uniform = 1)
+  n= 0   0.000   0.000   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 2   0.889   0.000   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.2222 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 4   2.213   1.135   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.5532 0.0709 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 6   0.621   0.537   0.000   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.1553 0.0336 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000
+  n= 8   0.683   0.799   1.226   0.000   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.1707 0.0500 0.0123 0.0000 0.0000 0.0000 0.0000 0.0000
+  n=10   1.063   0.546   0.385   0.502   0.000   0.000   0.000   0.000   ghost-cyl share k=1..8: 0.2659 0.0341 0.0033 0.0020 0.0000 0.0000 0.0000 0.0000
+  n=12   1.023   1.102   1.227   0.769   0.254   0.198   0.000   0.000   ghost-cyl share k=1..8: 0.2556 0.0689 0.0089 0.0006 0.0000 0.0000 0.0000 0.0000
+  n=14   1.118   1.089   1.204   1.036   2.736   0.342   0.000   0.000   ghost-cyl share k=1..8: 0.2795 0.0681 0.0075 0.0002 0.0001 0.0000 0.0000 0.0000
+  n=16   1.030   0.994   1.409   0.793   0.929   1.878   0.667   0.003   ghost-cyl share k=1..8: 0.2574 0.0621 0.0086 0.0018 0.0000 0.0000 0.0000 0.0000
+  n=18   1.030   0.963   0.892   0.835   0.463   0.363   0.414   0.175   ghost-cyl share k=1..8: 0.2576 0.0602 0.0073 0.0007 0.0001 0.0000 0.0000 0.0000
+  n=20   1.001   1.016   0.991   1.047   1.130   1.591   1.026   0.529   ghost-cyl share k=1..8: 0.2503 0.0635 0.0075 0.0008 0.0001 0.0000 0.0000 0.0000
+  n=22   0.991   0.994   0.974   1.033   0.850   0.637   0.668   1.027   ghost-cyl share k=1..8: 0.2478 0.0621 0.0076 0.0009 0.0001 0.0000 0.0000 0.0000
+  n=24   0.999   0.986   0.995   0.922   0.990   1.226   1.660   0.417   ghost-cyl share k=1..8: 0.2497 0.0616 0.0080 0.0011 0.0001 0.0000 0.0000 0.0000
+  n=25   0.997   1.003   1.017   1.052   1.230   1.091   0.947   1.520   ghost-cyl share k=1..8: 0.2493 0.0627 0.0076 0.0010 0.0001 0.0000 0.0000 0.0000
+  n=26   1.001   0.994   0.999   1.032   0.972   0.825   1.009   1.502   ghost-cyl share k=1..8: 0.2503 0.0621 0.0080 0.0009 0.0001 0.0000 0.0000 0.0000
+  n=27   0.996   0.992   1.014   0.969   0.963   0.896   1.081   0.995   ghost-cyl share k=1..8: 0.2489 0.0620 0.0078 0.0009 0.0001 0.0000 0.0000 0.0000
+  n=28   0.998   1.001   1.014   1.032   1.016   1.085   1.049   0.687   ghost-cyl share k=1..8: 0.2496 0.0625 0.0081 0.0011 0.0001 0.0000 0.0000 0.0000
+[B52] survivor boost Z_n/Z_(n+k) at n = 20 vs (32/27)^k:  k=1: 1.1830/1.1852 k=2: 1.3972/1.4047 k=3: 1.6575/1.6648 k=4: 1.9634/1.9731 k=5: 2.3285/2.3385 k=6: 2.7607/2.7715 k=7: 3.2731/3.2848 k=8: 3.8828/3.8930
+[B52] bar 1/18; landing law split at landing depth n, k-step cone F_k at depth n-k+1:  W = M-weighted cone mass, TV3 all / bulk / cone, eps* (sharp cone bar given the bulk), mean pointwise TV, share of pointwise-bad mass
+  k=1 n=10: W 0.47603 (unif-equiv  1.904x4^-k)  TV3 0.1651 bulk 0.1470 cone 0.193  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=13: W 0.45795 (unif-equiv  1.832x4^-k)  TV3 0.0587 bulk 0.0581 cone 0.094  eps* 0.00000 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=16: W 0.45258 (unif-equiv  1.810x4^-k)  TV3 0.0174 bulk 0.0236 cone 0.034  eps* 0.04763 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=19: W 0.43049 (unif-equiv  1.722x4^-k)  TV3 0.0126 bulk 0.0090 cone 0.027  eps* 0.05777 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=22: W 0.44098 (unif-equiv  1.764x4^-k)  TV3 0.0047 bulk 0.0054 cone 0.009  eps* 0.06015 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=25: W 0.44333 (unif-equiv  1.773x4^-k)  TV3 0.0025 bulk 0.0040 cone 0.006  eps* 0.06152 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=26: W 0.44505 (unif-equiv  1.780x4^-k)  TV3 0.0069 bulk 0.0087 cone 0.007  eps* 0.05981 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=27: W 0.44297 (unif-equiv  1.772x4^-k)  TV3 0.0018 bulk 0.0025 cone 0.002  eps* 0.06261 W>=eps*  meanpt 0.875 bad 1.0000
+  k=1 n=28: W 0.44394 (unif-equiv  1.776x4^-k)  TV3 0.0032 bulk 0.0034 cone 0.003  eps* 0.06183 W>=eps*  meanpt 0.875 bad 1.0000
+  k=2 n=10: W 0.16108 (unif-equiv  2.577x4^-k)  TV3 0.1651 bulk 0.1507 cone 0.325  eps* 0.00000 W>=eps*  meanpt 0.753 bad 1.0000
+  k=2 n=13: W 0.18549 (unif-equiv  2.968x4^-k)  TV3 0.0587 bulk 0.0603 cone 0.160  eps* 0.00000 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=16: W 0.17501 (unif-equiv  2.800x4^-k)  TV3 0.0174 bulk 0.0197 cone 0.081  eps* 0.05351 W>=eps*  meanpt 0.854 bad 1.0000
+  k=2 n=19: W 0.16562 (unif-equiv  2.650x4^-k)  TV3 0.0126 bulk 0.0091 cone 0.043  eps* 0.05859 W>=eps*  meanpt 0.771 bad 1.0000
+  k=2 n=22: W 0.16822 (unif-equiv  2.692x4^-k)  TV3 0.0047 bulk 0.0038 cone 0.018  eps* 0.06153 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=25: W 0.17078 (unif-equiv  2.733x4^-k)  TV3 0.0025 bulk 0.0018 cone 0.013  eps* 0.06267 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=26: W 0.17349 (unif-equiv  2.776x4^-k)  TV3 0.0069 bulk 0.0078 cone 0.012  eps* 0.06087 W>=eps*  meanpt 0.752 bad 1.0000
+  k=2 n=27: W 0.17197 (unif-equiv  2.751x4^-k)  TV3 0.0018 bulk 0.0022 cone 0.010  eps* 0.06280 W>=eps*  meanpt 0.771 bad 1.0000
+  k=2 n=28: W 0.17167 (unif-equiv  2.747x4^-k)  TV3 0.0032 bulk 0.0031 cone 0.005  eps* 0.06216 W>=eps*  meanpt 0.752 bad 1.0000
+  k=3 n=10: W 0.08199 (unif-equiv  5.247x4^-k)  TV3 0.1651 bulk 0.1520 cone 0.447  eps* 0.00000 W>=eps*  meanpt 0.611 bad 1.0000
+  k=3 n=13: W 0.04668 (unif-equiv  2.988x4^-k)  TV3 0.0587 bulk 0.0487 cone 0.317  eps* 0.00981 W>=eps*  meanpt 0.619 bad 1.0000
+  k=3 n=16: W 0.06902 (unif-equiv  4.417x4^-k)  TV3 0.0174 bulk 0.0174 cone 0.129  eps* 0.05071 W>=eps*  meanpt 0.736 bad 1.0000
+  k=3 n=19: W 0.05483 (unif-equiv  3.509x4^-k)  TV3 0.0126 bulk 0.0125 cone 0.070  eps* 0.05862 W<eps*  meanpt 0.576 bad 1.0000
+  k=3 n=22: W 0.06297 (unif-equiv  4.030x4^-k)  TV3 0.0047 bulk 0.0040 cone 0.041  eps* 0.06114 W>=eps*  meanpt 0.566 bad 1.0000
+  k=3 n=25: W 0.06789 (unif-equiv  4.345x4^-k)  TV3 0.0025 bulk 0.0019 cone 0.027  eps* 0.06217 W>=eps*  meanpt 0.639 bad 1.0000
+  k=3 n=26: W 0.05922 (unif-equiv  3.790x4^-k)  TV3 0.0069 bulk 0.0078 cone 0.023  eps* 0.06013 W<eps*  meanpt 0.562 bad 1.0000
+  k=3 n=27: W 0.06249 (unif-equiv  3.999x4^-k)  TV3 0.0018 bulk 0.0013 cone 0.023  eps* 0.06290 W<eps*  meanpt 0.574 bad 1.0000
+  k=3 n=28: W 0.06212 (unif-equiv  3.976x4^-k)  TV3 0.0032 bulk 0.0030 cone 0.009  eps* 0.06232 W<eps*  meanpt 0.737 bad 1.0000
+  k=4 n=10: W 0.03666 (unif-equiv  9.384x4^-k)  TV3 0.1651 bulk 0.1542 cone 0.641  eps* 0.00000 W>=eps*  meanpt 0.577 bad 1.0000
+  k=4 n=13: W 0.00864 (unif-equiv  2.212x4^-k)  TV3 0.0587 bulk 0.0589 cone 0.659  eps* 0.00000 W>=eps*  meanpt 0.568 bad 1.0000
+  k=4 n=16: W 0.01635 (unif-equiv  4.185x4^-k)  TV3 0.0174 bulk 0.0193 cone 0.308  eps* 0.04600 W<eps*  meanpt 0.635 bad 1.0000
+  k=4 n=19: W 0.01417 (unif-equiv  3.628x4^-k)  TV3 0.0126 bulk 0.0131 cone 0.212  eps* 0.05788 W<eps*  meanpt 0.518 bad 1.0000
+  k=4 n=22: W 0.01660 (unif-equiv  4.250x4^-k)  TV3 0.0047 bulk 0.0037 cone 0.125  eps* 0.06239 W<eps*  meanpt 0.516 bad 1.0000
+  k=4 n=25: W 0.02285 (unif-equiv  5.850x4^-k)  TV3 0.0025 bulk 0.0025 cone 0.053  eps* 0.06206 W<eps*  meanpt 0.455 bad 1.0000
+  k=4 n=26: W 0.01973 (unif-equiv  5.050x4^-k)  TV3 0.0069 bulk 0.0073 cone 0.029  eps* 0.06004 W<eps*  meanpt 0.456 bad 1.0000
+  k=4 n=27: W 0.01869 (unif-equiv  4.785x4^-k)  TV3 0.0018 bulk 0.0020 cone 0.039  eps* 0.06283 W<eps*  meanpt 0.461 bad 1.0000
+  k=4 n=28: W 0.02146 (unif-equiv  5.494x4^-k)  TV3 0.0032 bulk 0.0028 cone 0.043  eps* 0.06208 W<eps*  meanpt 0.547 bad 1.0000
+  k=5 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1651 bulk 0.1651 cone nan  eps* 0.00000 W>=eps*  meanpt 0.447 bad 1.0000
+  k=5 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0587 bulk 0.0587 cone nan  eps* 0.00000 W>=eps*  meanpt 0.376 bad 1.0000
+  k=5 n=16: W 0.00147 (unif-equiv  1.505x4^-k)  TV3 0.0174 bulk 0.0174 cone 0.435  eps* 0.04773 W<eps*  meanpt 0.447 bad 1.0000
+  k=5 n=19: W 0.00561 (unif-equiv  5.743x4^-k)  TV3 0.0126 bulk 0.0138 cone 0.415  eps* 0.05794 W<eps*  meanpt 0.389 bad 1.0000
+  k=5 n=22: W 0.00334 (unif-equiv  3.421x4^-k)  TV3 0.0047 bulk 0.0050 cone 0.092  eps* 0.06151 W<eps*  meanpt 0.321 bad 1.0000
+  k=5 n=25: W 0.00644 (unif-equiv  6.599x4^-k)  TV3 0.0025 bulk 0.0029 cone 0.116  eps* 0.06126 W<eps*  meanpt 0.399 bad 1.0000
+  k=5 n=26: W 0.00583 (unif-equiv  5.968x4^-k)  TV3 0.0069 bulk 0.0069 cone 0.068  eps* 0.06015 W<eps*  meanpt 0.405 bad 1.0000
+  k=5 n=27: W 0.00550 (unif-equiv  5.633x4^-k)  TV3 0.0018 bulk 0.0019 cone 0.098  eps* 0.06279 W<eps*  meanpt 0.342 bad 1.0000
+  k=5 n=28: W 0.00652 (unif-equiv  6.672x4^-k)  TV3 0.0032 bulk 0.0032 cone 0.056  eps* 0.06232 W<eps*  meanpt 0.401 bad 1.0000
+  k=6 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1651 bulk 0.1651 cone nan  eps* 0.00000 W>=eps*  meanpt 0.383 bad 1.0000
+  k=6 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0587 bulk 0.0587 cone nan  eps* 0.00000 W>=eps*  meanpt 0.292 bad 1.0000
+  k=6 n=16: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0174 bulk 0.0174 cone nan  eps* 0.04783 W<eps*  meanpt 0.353 bad 1.0000
+  k=6 n=19: W 0.00087 (unif-equiv  3.582x4^-k)  TV3 0.0126 bulk 0.0125 cone 0.340  eps* 0.05846 W<eps*  meanpt 0.276 bad 1.0000
+  k=6 n=22: W 0.00074 (unif-equiv  3.049x4^-k)  TV3 0.0047 bulk 0.0048 cone 0.185  eps* 0.06148 W<eps*  meanpt 0.264 bad 1.0000
+  k=6 n=25: W 0.00331 (unif-equiv 13.550x4^-k)  TV3 0.0025 bulk 0.0028 cone 0.224  eps* 0.06135 W<eps*  meanpt 0.286 bad 1.0000
+  k=6 n=26: W 0.00186 (unif-equiv  7.615x4^-k)  TV3 0.0069 bulk 0.0069 cone 0.108  eps* 0.06011 W<eps*  meanpt 0.344 bad 0.9999
+  k=6 n=27: W 0.00138 (unif-equiv  5.638x4^-k)  TV3 0.0018 bulk 0.0018 cone 0.116  eps* 0.06273 W<eps*  meanpt 0.298 bad 1.0000
+  k=6 n=28: W 0.00220 (unif-equiv  9.012x4^-k)  TV3 0.0032 bulk 0.0032 cone 0.105  eps* 0.06239 W<eps*  meanpt 0.323 bad 1.0000
+  k=7 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1651 bulk 0.1651 cone nan  eps* 0.00000 W>=eps*  meanpt 0.301 bad 1.0000
+  k=7 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0587 bulk 0.0587 cone nan  eps* 0.00000 W>=eps*  meanpt 0.222 bad 1.0000
+  k=7 n=16: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0174 bulk 0.0174 cone nan  eps* 0.04783 W<eps*  meanpt 0.290 bad 1.0000
+  k=7 n=19: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0126 bulk 0.0126 cone nan  eps* 0.05840 W<eps*  meanpt 0.217 bad 0.9996
+  k=7 n=22: W 0.00051 (unif-equiv  8.329x4^-k)  TV3 0.0047 bulk 0.0048 cone 0.267  eps* 0.06150 W<eps*  meanpt 0.212 bad 0.9992
+  k=7 n=25: W 0.00201 (unif-equiv 32.859x4^-k)  TV3 0.0025 bulk 0.0028 cone 0.383  eps* 0.06144 W<eps*  meanpt 0.239 bad 0.9999
+  k=7 n=26: W 0.00064 (unif-equiv 10.553x4^-k)  TV3 0.0069 bulk 0.0068 cone 0.227  eps* 0.06015 W<eps*  meanpt 0.315 bad 0.9992
+  k=7 n=27: W 0.00037 (unif-equiv  6.099x4^-k)  TV3 0.0018 bulk 0.0018 cone 0.233  eps* 0.06268 W<eps*  meanpt 0.232 bad 0.9998
+  k=7 n=28: W 0.00047 (unif-equiv  7.722x4^-k)  TV3 0.0032 bulk 0.0033 cone 0.143  eps* 0.06222 W<eps*  meanpt 0.248 bad 0.9981
+  k=8 n=10: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.1651 bulk 0.1651 cone nan  eps* 0.00000 W>=eps*  meanpt 0.246 bad 1.0000
+  k=8 n=13: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0587 bulk 0.0587 cone nan  eps* 0.00000 W>=eps*  meanpt 0.188 bad 1.0000
+  k=8 n=16: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0174 bulk 0.0174 cone nan  eps* 0.04783 W<eps*  meanpt 0.245 bad 1.0000
+  k=8 n=19: W 0.00000 (unif-equiv  0.000x4^-k)  TV3 0.0126 bulk 0.0126 cone nan  eps* 0.05840 W<eps*  meanpt 0.174 bad 0.9941
+  k=8 n=22: W 0.00031 (unif-equiv 20.288x4^-k)  TV3 0.0047 bulk 0.0048 cone 0.426  eps* 0.06152 W<eps*  meanpt 0.159 bad 0.9926
+  k=8 n=25: W 0.00005 (unif-equiv  3.051x4^-k)  TV3 0.0025 bulk 0.0025 cone 0.323  eps* 0.06163 W<eps*  meanpt 0.178 bad 0.9938
+  k=8 n=26: W 0.00011 (unif-equiv  7.513x4^-k)  TV3 0.0069 bulk 0.0069 cone 0.262  eps* 0.06018 W<eps*  meanpt 0.298 bad 0.9985
+  k=8 n=27: W 0.00011 (unif-equiv  7.226x4^-k)  TV3 0.0018 bulk 0.0018 cone 0.250  eps* 0.06263 W<eps*  meanpt 0.187 bad 0.9992
+  k=8 n=28: W 0.00006 (unif-equiv  3.891x4^-k)  TV3 0.0032 bulk 0.0032 cone 0.275  eps* 0.06225 W<eps*  meanpt 0.198 bad 0.9921

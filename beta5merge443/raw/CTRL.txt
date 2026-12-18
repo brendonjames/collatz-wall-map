@@ -1,0 +1,6 @@
+PASS C1a streaming U_3(t) == 402 archive for t <= 24 
+PASS C1b p = 1 total collapse: U(t) = t + 1 for t <= 20 
+PASS C2 U and per-step collision counts == brute set propagation (p = 9, 17, t <= 14) 
+PASS C3 every same-step collision is exactly one even/odd pair with x_even = p x_odd + 1 (386 collisions, 0 exceptions)
+PASS C4 fake mod-3 restriction violated (> 0) while the true mod-5 restriction holds (0) (fake violations 4749, true violations 0)
+CTRL SUMMARY: ALL PASS

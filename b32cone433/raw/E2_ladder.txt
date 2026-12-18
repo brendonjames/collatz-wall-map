@@ -1,0 +1,61 @@
+(1) decade-17 sub-ranges [sub*1e16, (sub+1)*1e16 - 1]
+ sub  ncand novf  T*max  champion                 its T_cell  exact  T_cell max  T_cell champ
+  1     74   12   125     14775104182023056    136      True    136   14775104182023056
+  2     85   11   126     22909174613599552    129      True    135   22162656273034584
+  3     64   12   126     32923779760783360    130      True    134   33243984409551876
+  4     59   12   125     49385669641175040    129      True    133   49865976614327814
+  5     67   10   131     56950096741513141    136      True    136   56950096741513141
+  6     61   15   129     65241976455161909    135      True    135   65241976455161909
+  7     65   22   128     77795275747658505    130      True    132   74798964921491721
+  8     71    9   130     85425145112269712    135      True    135   85425145112269712
+  9     62   17   128     97862964682742864    134      True    134   97862964682742864
+ decade 17 complete and exact: True
+ decade 17 T* record: 131 at 56950096741513141 (T_cell 136);  cell record 136 at 14775104182023056
+ 380's known lower bound T*(56950096741513141) = 131: record >= 131
+
+ decade  T*max  T_cell max   T*/decade step
+   1       4     12          
+   2      11     25         7
+   3      27     29        16
+   4      34     39         7
+   5      33     38        -1
+   6      41     47         8
+   7      56     58        15
+   8      55     60        -1
+   9      73     75        18
+  10      72     77        -1
+  11      86     93        14
+  12      95     99         9
+  13      97    106         2
+  14     103    109         6
+  15     116    120        13
+  16     126    137        10
+  17     131    136         5
+ slope d=6..16: T* 8.000/decade (resid sd 3.95), T_cell 8.445/decade (resid sd 3.80); free-choice 8.004
+ slope d=6..17: T* 7.976/decade (resid sd 3.75), T_cell 8.297/decade (resid sd 3.75); free-choice 8.004
+ d=6..16 line predicts T*(17) = 131.64; measured 131 (residual -0.64, line sd 3.95)
+
+(2) two-signed cell ladder (lower = positive tube, upper = mirror tube)
+ d  lower upper  max  |l-u|/2   max - log_{4/3}(N_d)   mean - log_{4/3}(N_d)
+  1    12   12    12     0.0        +4.36             +4.36
+  2    25   26    26     0.5       +10.36             +9.86
+  3    29   23    29     3.0        +5.35             +2.35
+  4    39   31    39     4.0        +7.35             +3.35
+  5    38   40    40     1.0        +0.35             -0.65
+  6    47   52    52     2.5        +4.34             +1.84
+  7    58   62    62     2.0        +6.34             +4.34
+  8    60   59    60     0.5        -3.67             -4.17
+  9    75   70    75     2.5        +3.33             +0.83
+ 10    77   78    78     0.5        -1.67             -2.17
+ 11    93   90    93     1.5        +5.32             +3.82
+ 12    99   94    99     2.5        +3.32             +0.82
+ 13   106   97   106     4.5        +2.32             -2.18
+ 14   109  110   110     0.5        -1.69             -2.19
+ 15   120  115   120     2.5        +0.31             -2.19
+ 16   137  124   137     6.5        +9.30             +2.80
+ 17   136  137   137     0.5        +1.30             +0.80
+ d=5..17 (13 decades): mean |l-u|/2 = 2.115 +- 0.491  (best-of-two shift for a (3/4)-geometric tail: 2.409)
+   (for two independent extreme draws with scale 1/ln(4/3) = 3.476: E|l-u|/2 = 2.409, sd of |l-u|/2 ~ 3.15 before the abs)
+ intercepts vs log_{4/3} N: combined (max) +2.246, single (mean of the two) +0.131, difference +2.115 (= mean |l-u|/2)
+ free fits d=5..17: max ladder 8.088/decade, a=0.96 sd 3.76;  mean ladder 7.951/decade, a=0.35 sd 2.74; level gap at d=11: +2.115
+ lower/upper residual correlation d=5..17: +0.010; sd lower 3.67, sd upper 3.75 (extreme-draw sd 4.46)

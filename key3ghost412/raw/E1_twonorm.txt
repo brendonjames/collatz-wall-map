@@ -1,0 +1,99 @@
+[B32] bar 1/18
+  k=1: delta*(0) range 0.09259..0.09259; eps*(delta=0) range 0.02747..0.02747; tree points inside the safe region: 0/29
+     n=12: eps_n 0.24368 (x4^k 0.975)  delta_n 0.2768  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.25281 (x4^k 1.011)  delta_n 0.0788  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.24742 (x4^k 0.990)  delta_n 0.0368  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.25199 (x4^k 1.008)  delta_n 0.0184  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.25089 (x4^k 1.004)  delta_n 0.0125  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.24845 (x4^k 0.994)  delta_n 0.0083  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.24973 (x4^k 0.999)  delta_n 0.0072  delta*(eps_n) 0.00000  not certified
+  k=2: delta*(0) range 0.04653..0.04693; eps*(delta=0) range 0.01857..0.02185; tree points inside the safe region: 0/28
+     n=12: eps_n 0.06585 (x4^k 1.054)  delta_n 0.7307  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.05850 (x4^k 0.936)  delta_n 0.3443  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.06136 (x4^k 0.982)  delta_n 0.1378  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.06423 (x4^k 1.028)  delta_n 0.0575  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.06312 (x4^k 1.010)  delta_n 0.0352  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.06228 (x4^k 0.997)  delta_n 0.0308  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.06215 (x4^k 0.994)  delta_n 0.0276  delta*(eps_n) 0.00000  not certified
+  k=3: delta*(0) range 0.02754..0.03858; eps*(delta=0) range 0.01499..0.02055; tree points inside the safe region: 0/27
+     n=12: eps_n 0.02348 (x4^k 1.503)  delta_n 1.5040  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.01654 (x4^k 1.059)  delta_n 0.8774  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.01592 (x4^k 1.019)  delta_n 0.4226  delta*(eps_n) 0.00447  not certified
+     n=24: eps_n 0.01572 (x4^k 1.006)  delta_n 0.1862  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.01617 (x4^k 1.035)  delta_n 0.1344  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.01571 (x4^k 1.005)  delta_n 0.1074  delta*(eps_n) 0.00843  not certified
+     n=28: eps_n 0.01563 (x4^k 1.000)  delta_n 0.0868  delta*(eps_n) 0.00955  not certified
+  k=4: delta*(0) range 0.02142..0.03512; eps*(delta=0) range 0.01292..0.01798; tree points inside the safe region: 0/26
+     n=12: eps_n 0.01120 (x4^k 2.866)  delta_n 1.9425  delta*(eps_n) 0.00850  not certified
+     n=16: eps_n 0.00267 (x4^k 0.684)  delta_n 1.5867  delta*(eps_n) 0.02187  not certified
+     n=20: eps_n 0.00445 (x4^k 1.140)  delta_n 1.0165  delta*(eps_n) 0.01987  not certified
+     n=24: eps_n 0.00360 (x4^k 0.922)  delta_n 0.5326  delta*(eps_n) 0.01869  not certified
+     n=26: eps_n 0.00401 (x4^k 1.027)  delta_n 0.3727  delta*(eps_n) 0.02051  not certified
+     n=27: eps_n 0.00372 (x4^k 0.953)  delta_n 0.3141  delta*(eps_n) 0.02557  not certified
+     n=28: eps_n 0.00406 (x4^k 1.040)  delta_n 0.2647  delta*(eps_n) 0.02311  not certified
+[B32P] bar 1/12
+  k=1: delta*(0) range 0.13889..0.13889; eps*(delta=0) range 0.04202..0.04202; tree points inside the safe region: 0/29
+     n=12: eps_n 0.44756 (x4^k 1.790)  delta_n 0.7384  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.41859 (x4^k 1.674)  delta_n 0.8872  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.44370 (x4^k 1.775)  delta_n 0.8120  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.41117 (x4^k 1.645)  delta_n 0.7712  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.35853 (x4^k 1.434)  delta_n 0.7299  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.39280 (x4^k 1.571)  delta_n 0.7395  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.44787 (x4^k 1.791)  delta_n 0.7481  delta*(eps_n) 0.00000  not certified
+  k=2: delta*(0) range 0.07115..0.07311; eps*(delta=0) range 0.03439..0.04058; tree points inside the safe region: 0/28
+     n=12: eps_n 0.32744 (x4^k 5.239)  delta_n 1.2987  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.33552 (x4^k 5.368)  delta_n 1.2779  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.34561 (x4^k 5.530)  delta_n 1.2247  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.28682 (x4^k 4.589)  delta_n 1.2206  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.29687 (x4^k 4.750)  delta_n 1.1586  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.28886 (x4^k 4.622)  delta_n 1.1465  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.30350 (x4^k 4.856)  delta_n 1.1639  delta*(eps_n) 0.00000  not certified
+  k=3: delta*(0) range 0.05201..0.06998; eps*(delta=0) range 0.02791..0.03919; tree points inside the safe region: 0/27
+     n=12: eps_n 0.31311 (x4^k 20.039)  delta_n 1.7143  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.28561 (x4^k 18.279)  delta_n 1.5737  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.28661 (x4^k 18.343)  delta_n 1.5247  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.26925 (x4^k 17.232)  delta_n 1.5174  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.27034 (x4^k 17.302)  delta_n 1.4961  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.26910 (x4^k 17.222)  delta_n 1.4905  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.27929 (x4^k 17.874)  delta_n 1.4639  delta*(eps_n) 0.00000  not certified
+  k=4: delta*(0) range 0.04427..0.06355; eps*(delta=0) range 0.02490..0.03496; tree points inside the safe region: 0/26
+     n=12: eps_n 0.30741 (x4^k 78.698)  delta_n 1.9513  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.28765 (x4^k 73.640)  delta_n 1.8264  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.27924 (x4^k 71.485)  delta_n 1.7423  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.26175 (x4^k 67.007)  delta_n 1.7180  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.26362 (x4^k 67.486)  delta_n 1.7005  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.26688 (x4^k 68.321)  delta_n 1.6919  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.26752 (x4^k 68.484)  delta_n 1.6884  delta*(eps_n) 0.00000  not certified
+[B52] bar 1/18
+  k=1: delta*(0) range 0.09259..0.09259; eps*(delta=0) range 0.02747..0.02747; tree points inside the safe region: 0/29
+     n=12: eps_n 0.25564 (x4^k 1.023)  delta_n 0.1708  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.25738 (x4^k 1.030)  delta_n 0.0831  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.25034 (x4^k 1.001)  delta_n 0.0426  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.24974 (x4^k 0.999)  delta_n 0.0207  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.25025 (x4^k 1.001)  delta_n 0.0173  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.24894 (x4^k 0.996)  delta_n 0.0105  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.24959 (x4^k 0.998)  delta_n 0.0118  delta*(eps_n) 0.00000  not certified
+  k=2: delta*(0) range 0.04653..0.04693; eps*(delta=0) range 0.01857..0.02185; tree points inside the safe region: 0/28
+     n=12: eps_n 0.04154 (x4^k 0.665)  delta_n 0.6609  delta*(eps_n) 0.00000  not certified
+     n=16: eps_n 0.06363 (x4^k 1.018)  delta_n 0.2905  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.05877 (x4^k 0.940)  delta_n 0.1373  delta*(eps_n) 0.00000  not certified
+     n=24: eps_n 0.06276 (x4^k 1.004)  delta_n 0.0650  delta*(eps_n) 0.00000  not certified
+     n=26: eps_n 0.06270 (x4^k 1.003)  delta_n 0.0415  delta*(eps_n) 0.00000  not certified
+     n=27: eps_n 0.06212 (x4^k 0.994)  delta_n 0.0379  delta*(eps_n) 0.00000  not certified
+     n=28: eps_n 0.06201 (x4^k 0.992)  delta_n 0.0267  delta*(eps_n) 0.00000  not certified
+  k=3: delta*(0) range 0.02604..0.04102; eps*(delta=0) range 0.01524..0.02055; tree points inside the safe region: 0/27
+     n=12: eps_n 0.00602 (x4^k 0.385)  delta_n 1.4440  delta*(eps_n) 0.02136  not certified
+     n=16: eps_n 0.01881 (x4^k 1.204)  delta_n 0.7728  delta*(eps_n) 0.00000  not certified
+     n=20: eps_n 0.01393 (x4^k 0.892)  delta_n 0.4248  delta*(eps_n) 0.00829  not certified
+     n=24: eps_n 0.01522 (x4^k 0.974)  delta_n 0.2023  delta*(eps_n) 0.00162  not certified
+     n=26: eps_n 0.01555 (x4^k 0.995)  delta_n 0.1340  delta*(eps_n) 0.00971  not certified
+     n=27: eps_n 0.01590 (x4^k 1.017)  delta_n 0.1202  delta*(eps_n) 0.00903  not certified
+     n=28: eps_n 0.01561 (x4^k 0.999)  delta_n 0.0935  delta*(eps_n) 0.00000  not certified
+  k=4: delta*(0) range 0.02112..0.03648; eps*(delta=0) range 0.01272..0.01800; tree points inside the safe region: 0/26
+     n=12: eps_n 0.00010 (x4^k 0.025)  delta_n 1.9413  delta*(eps_n) 0.02671  not certified
+     n=16: eps_n 0.00331 (x4^k 0.846)  delta_n 1.5467  delta*(eps_n) 0.01892  not certified
+     n=20: eps_n 0.00379 (x4^k 0.970)  delta_n 0.9647  delta*(eps_n) 0.02203  not certified
+     n=24: eps_n 0.00344 (x4^k 0.881)  delta_n 0.5256  delta*(eps_n) 0.01805  not certified
+     n=26: eps_n 0.00364 (x4^k 0.932)  delta_n 0.3771  delta*(eps_n) 0.02085  not certified
+     n=27: eps_n 0.00360 (x4^k 0.922)  delta_n 0.3226  delta*(eps_n) 0.02669  not certified
+     n=28: eps_n 0.00411 (x4^k 1.052)  delta_n 0.2722  delta*(eps_n) 0.01608  not certified

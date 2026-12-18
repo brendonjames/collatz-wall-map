@@ -1,0 +1,7 @@
+C1: floor law from the 35217-digit K vs recursion at t = 1000, 50000, 150000: 3 of 3 agree (bracket pinned)
+C2: greedy remainders in [0, 3/2) for all t = 1..199999 (r_0 = 3/2 is the start): violations 0; prefix = 430 g: True
+C3: digits of 2^n (n <= 400) rebuild 2^n with integer steps: 400 of 400
+C4a: random xi, frac(xi (3/2)^t), t < 1500: 10-bin chi-square 8.6 on 9 dof (flat); bins 159 144 166 149 163 141 154 132 158 134
+C4b: spine delta_t, same t range: chi-square vs flat 303.5 (tent law: must be large)
+C4c: planted near-miss 2^40 + 2^27 + 5: zeros after top bit = 12 (expect 12)
+CONTROLS ALL PASS

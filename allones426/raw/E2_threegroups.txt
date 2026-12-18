@@ -1,0 +1,44 @@
+== E2.1 three groups on beta = -1/2 (exact sums)
+   m    off-ridge(d<=7)   exact-depth(8<=d<m)   spine(d=m)     V_m        shares (off / exact / spine)
+   1             1.000               0.000        1.0000           1.000   1.0000 / 0.0000 / 1.0000
+   2             2.227               0.000        1.8794           2.227   1.0000 / 0.0000 / 0.8440
+   3             5.883               0.000        3.7334           5.883   1.0000 / 0.0000 / 0.6346
+   4            18.129               0.000        7.4611          18.129   1.0000 / 0.0000 / 0.4116
+   5            51.927               0.000       14.9209          51.927   1.0000 / 0.0000 / 0.2873
+   6           154.741               0.000       29.8416         154.741   1.0000 / 0.0000 / 0.1928
+   7           427.614               0.000       59.6832         427.614   1.0000 / 0.0000 / 0.1396
+   8          1134.908               0.000      119.3663        1254.274   0.9048 / 0.0000 / 0.0952
+   9          3181.994             119.333      238.7326        3540.059   0.8989 / 0.0337 / 0.0674
+  10          8858.473             645.817      477.4652        9981.755   0.8875 / 0.0647 / 0.0478
+  11         23960.284            2611.923      954.9303       27527.137   0.8704 / 0.0949 / 0.0347
+  12         66677.479            9450.499     1909.8607       78037.838   0.8544 / 0.1211 / 0.0245
+  13        174814.682           32389.533     3819.7214      211023.936   0.8284 / 0.1535 / 0.0181
+  14        467288.995          107792.315     7639.4427      582720.753   0.8019 / 0.1850 / 0.0131
+  15       1222028.596          352723.045    15278.8854     1590030.526   0.7686 / 0.2218 / 0.0096
+  16       3197609.651         1142662.429    30557.7708     4370829.850   0.7316 / 0.2614 / 0.0070
+  17       8415094.053         3306245.139    61115.5416    11782454.734   0.7142 / 0.2806 / 0.0052
+  18      22292671.833         9901089.778   122231.0832    32315992.694   0.6898 / 0.3064 / 0.0038
+
+   two-step growth (m -> m+2, square-rooted, to iron out the parity wobble):
+     m =  8: off 2.7938  exact nan  spine 2.0000  total 2.8210   (ceiling 3.18809263)
+     m =  9: off 2.7441  exact 4.6784  spine 2.0000  total 2.7885   (ceiling 3.18809263)
+     m = 10: off 2.7435  exact 3.8254  spine 2.0000  total 2.7961   (ceiling 3.18809263)
+     m = 11: off 2.7011  exact 3.5215  spine 2.0000  total 2.7688   (ceiling 3.18809263)
+     m = 12: off 2.6473  exact 3.3773  spine 2.0000  total 2.7326   (ceiling 3.18809263)
+     m = 13: off 2.6439  exact 3.3000  spine 2.0000  total 2.7450   (ceiling 3.18809263)
+     m = 14: off 2.6159  exact 3.2559  spine 2.0000  total 2.7387   (ceiling 3.18809263)
+     m = 15: off 2.6242  exact 3.0616  spine 2.0000  total 2.7222   (ceiling 3.18809263)
+     m = 16: off 2.6404  exact 2.9436  spine 2.0000  total 2.7191   (ceiling 3.18809263)
+
+== E2.2 per-depth decay of the deep groups at m = 18: mass(d+1)/mass(d), against 2/3.18809 = 0.62733
+   d=9->10: 0.6274, d=10->11: 0.6273, d=11->12: 0.6273, d=12->13: 0.6272, d=13->14: 0.6267, d=14->15: 0.6247, d=15->16: 0.6168, d=16->17: 0.5863
+   reading: each extra exact-depth trit halves the head count and multiplies the per-base mass by ~1.25 = 3.188/2.55;
+   the deep groups decay like (2/ceiling)^d, so the series over depths converges geometrically on this beta.
+
+== E2.3 the pinned spine is explicit
+   m =  6: prod_t |2cos(pi/3^t)| = 29.8416; P0 spine value 29.8416; match True; spine/2^m = 0.46628
+   m = 10: prod_t |2cos(pi/3^t)| = 477.4652; P0 spine value 477.4652; match True; spine/2^m = 0.46627
+   m = 14: prod_t |2cos(pi/3^t)| = 7639.4427; P0 spine value 7639.4427; match True; spine/2^m = 0.46627
+   m = 18: prod_t |2cos(pi/3^t)| = 122231.0832; P0 spine value 122231.0832; match True; spine/2^m = 0.46627
+   the spine grows at exactly 2 per trit (its value tends to c * 2^m, c = prod_t cos(pi/3^t) = 0.466275), far below 3.18809:
+   the all-ones base is the LEAST dangerous point of its own cylinder.  Its danger is its children, not itself.

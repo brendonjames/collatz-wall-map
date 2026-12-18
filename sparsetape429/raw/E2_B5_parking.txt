@@ -1,0 +1,28 @@
+== LW (record word per weight K)
+K= 1 depth=  1 long=  1 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=l
+K= 2 depth=  3 long=  3 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=lLl
+K= 3 depth=  4 long=  4 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=lLll
+K= 4 depth= 77 long= 59 37-laps= 18 share37=0.935 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K= 5 depth= 81 long= 62 37-laps= 18 share37=0.889 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K= 6 depth=101 long= 77 37-laps= 18 share37=0.713 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K= 7 depth=128 long= 99 37-laps= 15 share37=0.469 other-cycle-laps=0 leading-park=('37', 2, 15) prefix=LllLLHlLLHlL
+K= 8 depth=159 long=121 37-laps= 16 share37=0.403 other-cycle-laps=2 leading-park=('37', 2, 16) prefix=LllLLHlLLHlL
+K= 9 depth=180 long=137 37-laps= 15 share37=0.333 other-cycle-laps=0 leading-park=('37', 2, 15) prefix=LllLLHlLLHlL
+K=10 depth=200 long=152 37-laps=  2 share37=0.040 other-cycle-laps=0 leading-park=None prefix=LllLllLLLLLl
+K=11 depth=227 long=174 37-laps= 17 share37=0.300 other-cycle-laps=0 leading-park=('37', 2, 15) prefix=LllLLHlLLHlL
+K=12 depth=278 long=211 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=lLllllLLllLl
+K=13 depth=302 long=229 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=lLllllLLllLl
+== BWW (record word per weight K)
+K= 1 depth=  1 long=  1 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=l
+K= 2 depth=  1 long=  1 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=L
+K= 3 depth=  2 long=  2 37-laps=  0 share37=0.000 other-cycle-laps=0 leading-park=None prefix=Ll
+K= 4 depth= 75 long= 57 37-laps= 18 share37=0.960 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K= 5 depth= 81 long= 62 37-laps= 18 share37=0.889 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K= 6 depth=100 long= 76 37-laps= 18 share37=0.720 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K= 7 depth=114 long= 87 37-laps= 15 share37=0.526 other-cycle-laps=0 leading-park=('37', 2, 15) prefix=LllLLHlLLHlL
+K= 8 depth=152 long=116 37-laps= 15 share37=0.395 other-cycle-laps=0 leading-park=('37', 2, 15) prefix=LllLLHlLLHlL
+K= 9 depth=162 long=123 37-laps= 16 share37=0.395 other-cycle-laps=2 leading-park=('37', 2, 16) prefix=LllLLHlLLHlL
+K=10 depth=182 long=138 37-laps= 16 share37=0.352 other-cycle-laps=2 leading-park=('37', 2, 16) prefix=LllLLHlLLHlL
+K=11 depth=204 long=155 37-laps= 18 share37=0.353 other-cycle-laps=0 leading-park=('37', 2, 18) prefix=LllLLHlLLHlL
+K=12 depth=257 long=196 37-laps= 16 share37=0.249 other-cycle-laps=2 leading-park=('37', 2, 16) prefix=LllLLHlLLHlL
+K=13 depth=269 long=204 37-laps= 15 share37=0.223 other-cycle-laps=2 leading-park=('37', 2, 15) prefix=LllLLHlLLHlL

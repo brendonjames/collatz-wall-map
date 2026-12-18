@@ -1,0 +1,2 @@
+m 11  words with a + p <= 24 tested: 771751938  distinct rational fixed points: 1
+  0/1   (a=0, p=1)

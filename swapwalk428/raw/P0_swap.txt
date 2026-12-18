@@ -1,0 +1,2 @@
+swap lemma: 294915 swaps checked (m = 3, 5, 7; L = 2..14), 0 failures
+corollary: gcd(m^(U-j) 2^k, 2^L - m^U) = 1, so distance-1 pairs never collide mod |D| (PROVED).

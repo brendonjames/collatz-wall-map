@@ -1,0 +1,107 @@
+# P0.1 exact transfer identities  nu~_n = N_k(P^(n-k+1)) pi_(n-k+1)
+  B32   vs tree407  : 81 identities, 0 mismatches
+  B32   vs engine412: 110 identities, 0 mismatches
+  B32   vs agg      : 110 identities, 0 mismatches
+  B32P  vs tree407  : 81 identities, 0 mismatches
+  B32P  vs engine412: 110 identities, 0 mismatches
+  B32P  vs agg      : 110 identities, 0 mismatches
+  B52   vs tree407  : 81 identities, 0 mismatches
+  B52   vs engine412: 110 identities, 0 mismatches
+  B52   vs agg      : 110 identities, 0 mismatches
+# P0.1 total: 903 exact vector identities, 0 mismatches  (5s)
+
+# P0.1b uniform in -> uniform out: column sums of N_k(h) equal over b, every phase P^m (m <= 28), k = 1..5
+  B32  : 0 unequal; m(U) for k = 1..5: ['9/16', '243/512', '6561/16384', '177147/524288', '4782969/16777216']  [(27/32)^(k-1) * 9/16 = ['9/16', '243/512', '6561/16384', '177147/524288', '4782969/16777216']]
+  B32P : 0 unequal; m(U) for k = 1..5: ['9/16', '243/512', '6561/16384', '177147/524288', '4782969/16777216']  [(27/32)^(k-1) * 9/16 = ['9/16', '243/512', '6561/16384', '177147/524288', '4782969/16777216']]
+  B52  : 0 unequal; m(U) for k = 1..5: ['9/16', '243/512', '6561/16384', '177147/524288', '4782969/16777216']  [(27/32)^(k-1) * 9/16 = ['9/16', '243/512', '6561/16384', '177147/524288', '4782969/16777216']]
+
+# P0.2 the free-desert set F_k (k zero coins legal) vs the ghost cylinders G_k (z = ghost mod 2^(3k-1))
+  [B32]
+   k=1: |F_k mod 2^5| = 8 (= 2^(2+k)? True; density/4^-k = 1); 1 cylinders mod 2^2, 1 of them ghost
+      bulk = not-none     : Lambda   1.7778  max M/m(U)  1.7778  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   0.8889  max M/m(U)  0.8889  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   0.8889  max M/m(U)  0.8889  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   1.7778  max M/m(U)  1.7778  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=2: |F_k mod 2^8| = 16 (= 2^(2+k)? True; density/4^-k = 1); 2 cylinders mod 2^5, 2 of them ghost
+      bulk = not-none     : Lambda   3.1605  max M/m(U)  3.1605  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   2.1070  max M/m(U)  2.1070  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   2.1070  max M/m(U)  2.1070  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   3.1605  max M/m(U)  3.1605  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=3: |F_k mod 2^11| = 32 (= 2^(2+k)? True; density/4^-k = 1); 4 cylinders mod 2^8, 2 of them ghost
+      bulk = not-none     : Lambda   5.1504  max M/m(U)  5.1504  max pointwise TV 0.7500  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   4.3701  max M/m(U)  4.3701  max pointwise TV 0.7500  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   4.3701  max M/m(U)  4.3701  max pointwise TV 0.7500  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   5.1504  max M/m(U)  5.1504  max pointwise TV 0.7500  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   4.2140  max M/m(U)  4.2140  max pointwise TV 0.7500  share with TV>=1/18 1.0000
+   k=4: |F_k mod 2^14| = 64 (= 2^(2+k)? True; density/4^-k = 1); 8 cylinders mod 2^11, 2 of them ghost
+      bulk = not-none     : Lambda   6.8441  max M/m(U)  7.0291  max pointwise TV 0.8025  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   6.8441  max M/m(U)  7.0291  max pointwise TV 0.8025  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   6.8441  max M/m(U)  7.0291  max pointwise TV 0.8025  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   6.6591  max M/m(U)  6.9366  max pointwise TV 0.8025  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   6.1794  max M/m(U)  6.3817  max pointwise TV 0.8025  share with TV>=1/18 1.0000
+   k=5: |F_k mod 2^17| = 128 (= 2^(2+k)? True; density/4^-k = 1); 16 cylinders mod 2^14, 2 of them ghost
+      bulk = not-none     : Lambda   8.5500  max M/m(U)  9.8106  max pointwise TV 0.7918  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   8.4678  max M/m(U)  9.3721  max pointwise TV 0.7918  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   6.7140  max M/m(U)  8.8104  max pointwise TV 0.7918  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   8.5500  max M/m(U)  9.8106  max pointwise TV 0.7918  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   8.4678  max M/m(U)  9.3721  max pointwise TV 0.7918  share with TV>=1/18 1.0000
+  [B32P]
+   k=1: |F_k mod 2^5| = 8 (= 2^(2+k)? True; density/4^-k = 1); 1 cylinders mod 2^2, 1 of them ghost
+      bulk = not-none     : Lambda   1.7778  max M/m(U)  1.7778  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   0.8889  max M/m(U)  0.8889  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   0.8889  max M/m(U)  0.8889  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   1.7778  max M/m(U)  1.7778  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=2: |F_k mod 2^8| = 16 (= 2^(2+k)? True; density/4^-k = 1); 2 cylinders mod 2^5, 2 of them ghost
+      bulk = not-none     : Lambda   2.6337  max M/m(U)  2.6337  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   2.1070  max M/m(U)  2.1070  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   2.1070  max M/m(U)  2.1070  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   2.6337  max M/m(U)  2.6337  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=3: |F_k mod 2^11| = 32 (= 2^(2+k)? True; density/4^-k = 1); 4 cylinders mod 2^8, 2 of them ghost
+      bulk = not-none     : Lambda   3.9018  max M/m(U)  3.9018  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   3.9018  max M/m(U)  3.9018  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   3.2775  max M/m(U)  3.2775  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   3.9018  max M/m(U)  3.9018  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   3.9018  max M/m(U)  3.9018  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=4: |F_k mod 2^14| = 64 (= 2^(2+k)? True; density/4^-k = 1); 8 cylinders mod 2^11, 2 of them ghost
+      bulk = not-none     : Lambda   5.2718  max M/m(U)  5.3181  max pointwise TV 0.7910  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   5.2718  max M/m(U)  5.2718  max pointwise TV 0.7910  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   4.5782  max M/m(U)  5.0406  max pointwise TV 0.7910  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   5.2718  max M/m(U)  5.3181  max pointwise TV 0.7887  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   5.2718  max M/m(U)  5.2718  max pointwise TV 0.7887  share with TV>=1/18 1.0000
+   k=5: |F_k mod 2^17| = 128 (= 2^(2+k)? True; density/4^-k = 1); 16 cylinders mod 2^14, 2 of them ghost
+      bulk = not-none     : Lambda   6.5495  max M/m(U)  7.1593  max pointwise TV 0.7078  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   6.2618  max M/m(U)  7.1250  max pointwise TV 0.7078  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   5.4397  max M/m(U)  6.5906  max pointwise TV 0.7078  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   6.5495  max M/m(U)  7.1593  max pointwise TV 0.7078  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   6.2618  max M/m(U)  7.1250  max pointwise TV 0.7078  share with TV>=1/18 1.0000
+  [B52]
+   k=1: |F_k mod 2^5| = 8 (= 2^(2+k)? True; density/4^-k = 1); 1 cylinders mod 2^2, 1 of them ghost
+      bulk = not-none     : Lambda   1.7778  max M/m(U)  1.7778  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   0.8889  max M/m(U)  0.8889  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   0.8889  max M/m(U)  0.8889  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   1.7778  max M/m(U)  1.7778  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=2: |F_k mod 2^8| = 16 (= 2^(2+k)? True; density/4^-k = 1); 2 cylinders mod 2^5, 2 of them ghost
+      bulk = not-none     : Lambda   3.1605  max M/m(U)  3.1605  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   2.1070  max M/m(U)  2.1070  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   2.1070  max M/m(U)  2.1070  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   3.1605  max M/m(U)  3.1605  max pointwise TV 0.8750  share with TV>=1/18 1.0000
+   k=3: |F_k mod 2^11| = 32 (= 2^(2+k)? True; density/4^-k = 1); 4 cylinders mod 2^8, 2 of them ghost
+      bulk = not-none     : Lambda   5.1504  max M/m(U)  5.1504  max pointwise TV 0.7981  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   4.6822  max M/m(U)  4.6822  max pointwise TV 0.7981  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   4.3701  max M/m(U)  4.3701  max pointwise TV 0.7981  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   5.1504  max M/m(U)  5.1504  max pointwise TV 0.7981  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   4.6822  max M/m(U)  4.6822  max pointwise TV 0.7500  share with TV>=1/18 1.0000
+   k=4: |F_k mod 2^14| = 64 (= 2^(2+k)? True; density/4^-k = 1); 8 cylinders mod 2^11, 2 of them ghost
+      bulk = not-none     : Lambda   7.1678  max M/m(U)  7.1678  max pointwise TV 0.7720  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   6.9366  max M/m(U)  7.1216  max pointwise TV 0.7720  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   5.8268  max M/m(U)  6.1967  max pointwise TV 0.7720  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   7.1678  max M/m(U)  7.1678  max pointwise TV 0.7720  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   6.9366  max M/m(U)  7.1216  max pointwise TV 0.7659  share with TV>=1/18 1.0000
+   k=5: |F_k mod 2^17| = 128 (= 2^(2+k)? True; density/4^-k = 1); 16 cylinders mod 2^14, 2 of them ghost
+      bulk = not-none     : Lambda   9.6530  max M/m(U) 10.9684  max pointwise TV 0.7608  share with TV>=1/18 1.0000
+      bulk = not-ghost    : Lambda   9.6530  max M/m(U) 10.9684  max pointwise TV 0.7608  share with TV>=1/18 1.0000
+      bulk = not-free     : Lambda   7.5361  max M/m(U)  8.3308  max pointwise TV 0.7608  share with TV>=1/18 1.0000
+      bulk = not-inside_F : Lambda   9.6530  max M/m(U) 10.9684  max pointwise TV 0.7608  share with TV>=1/18 1.0000
+      bulk = not-switched : Lambda   9.6530  max M/m(U) 10.9684  max pointwise TV 0.7608  share with TV>=1/18 1.0000
+
+# done (68s)

@@ -1,0 +1,7 @@
+PASS C1 engine reproduces all archived 398 minima (53 values; first mismatch [])
+PASS C2 all witnesses sum to 2^n exactly; no repeated term (54 witnesses, repeats 0)
+PASS C3a residue bound c[R mod M] <= d(R) for all R < 2^16 (max cost 3, violations 0)
+PASS C3b doctored table (odd unit residues removed) is caught overclaiming (15 violations)
+PASS C4a la2 with TOP = 1 equals greedy at n = 1000, 5000 
+PASS C4b greedy w = 106 at n = 1000, 830 at n = 10000 (archived) 
+CTRL SUMMARY: ALL PASS

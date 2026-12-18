@@ -1,0 +1,1 @@
+PAIR 27 12 D=133686287 cosets=4498 words=15786225 integer_pts=0 mean_rho=0.499996 sparse(<1/5)=0 below0.0783=0 min_rho=0.222222 word=HSSLlSHHSHSHSHl C=49968847

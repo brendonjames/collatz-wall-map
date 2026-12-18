@@ -1,0 +1,396 @@
+setup units 1344 pairsums 901256 M 248832 residues 354 maxcost 4
+n 2 residue_lower_bound 1
+n 2 k 1 WITNESS nodes 1 terms 2^0*3^1 count 1 sumcheck 1
+n 3 residue_lower_bound 2
+n 3 k 1 REFUTED nodes 1
+n 3 k 2 WITNESS nodes 1 terms 2^1*3^1 2^0*3^0 count 2 sumcheck 1
+n 4 residue_lower_bound 2
+n 4 k 1 REFUTED nodes 1
+n 4 k 2 WITNESS nodes 1 terms 2^2*3^1 2^0*3^1 count 2 sumcheck 1
+n 5 residue_lower_bound 2
+n 5 k 1 REFUTED nodes 1
+n 5 k 2 WITNESS nodes 1 terms 2^0*3^3 2^2*3^0 count 2 sumcheck 1
+n 6 residue_lower_bound 2
+n 6 k 1 REFUTED nodes 1
+n 6 k 2 WITNESS nodes 1 terms 2^1*3^3 2^0*3^2 count 2 sumcheck 1
+n 7 residue_lower_bound 3
+n 7 k 1 REFUTED nodes 1
+n 7 k 2 REFUTED nodes 1
+n 7 k 3 WITNESS nodes 1 terms 2^2*3^3 2^1*3^2 2^0*3^0 count 3 sumcheck 1
+n 8 residue_lower_bound 2
+n 8 k 1 REFUTED nodes 1
+n 8 k 2 WITNESS nodes 1 terms 2^0*3^5 2^2*3^1 count 2 sumcheck 1
+n 9 residue_lower_bound 3
+n 9 k 1 REFUTED nodes 1
+n 9 k 2 REFUTED nodes 1
+n 9 k 3 WITNESS nodes 1 terms 2^1*3^5 2^3*3^1 2^0*3^0 count 3 sumcheck 1
+n 10 residue_lower_bound 3
+n 10 k 1 REFUTED nodes 1
+n 10 k 2 REFUTED nodes 1
+n 10 k 3 WITNESS nodes 1 terms 2^2*3^5 2^4*3^1 2^0*3^1 count 3 sumcheck 1
+n 11 residue_lower_bound 3
+n 11 k 1 REFUTED nodes 1
+n 11 k 2 REFUTED nodes 1
+n 11 k 3 REFUTED nodes 1
+n 11 k 4 WITNESS nodes 2 terms 2^3*3^5 2^5*3^1 2^1*3^1 2^0*3^0 count 4 sumcheck 1
+n 12 residue_lower_bound 3
+n 12 k 1 REFUTED nodes 1
+n 12 k 2 REFUTED nodes 1
+n 12 k 3 WITNESS nodes 1 terms 2^2*3^6 2^7*3^2 2^0*3^3 count 3 sumcheck 1
+n 13 residue_lower_bound 3
+n 13 k 1 REFUTED nodes 1
+n 13 k 2 REFUTED nodes 1
+n 13 k 3 REFUTED nodes 1
+n 13 k 4 WITNESS nodes 2 terms 2^5*3^5 2^7*3^1 2^0*3^3 2^2*3^0 count 4 sumcheck 1
+n 14 residue_lower_bound 3
+n 14 k 1 REFUTED nodes 1
+n 14 k 2 REFUTED nodes 1
+n 14 k 3 REFUTED nodes 1
+n 14 k 4 WITNESS nodes 2 terms 2^6*3^5 2^8*3^1 2^1*3^3 2^0*3^2 count 4 sumcheck 1
+n 15 residue_lower_bound 3
+n 15 k 1 REFUTED nodes 1
+n 15 k 2 REFUTED nodes 1
+n 15 k 3 REFUTED nodes 1
+n 15 k 4 WITNESS nodes 3 terms 2^10*3^3 2^1*3^7 2^0*3^6 2^4*3^0 count 4 sumcheck 1
+n 16 residue_lower_bound 3
+n 16 k 1 REFUTED nodes 1
+n 16 k 2 REFUTED nodes 1
+n 16 k 3 REFUTED nodes 1
+n 16 k 4 WITNESS nodes 2 terms 2^8*3^5 2^10*3^1 2^0*3^5 2^2*3^1 count 4 sumcheck 1
+n 17 residue_lower_bound 3
+n 17 k 1 REFUTED nodes 1
+n 17 k 2 REFUTED nodes 1
+n 17 k 3 REFUTED nodes 1
+n 17 k 4 REFUTED nodes 23
+n 17 k 5 WITNESS nodes 3 terms 2^9*3^5 2^0*3^8 2^0*3^4 2^2*3^1 2^0*3^0 count 5 sumcheck 1
+n 18 residue_lower_bound 3
+n 18 k 1 REFUTED nodes 1
+n 18 k 2 REFUTED nodes 1
+n 18 k 3 REFUTED nodes 1
+n 18 k 4 WITNESS nodes 2 terms 2^10*3^5 2^1*3^8 2^1*3^4 2^0*3^3 count 4 sumcheck 1
+n 19 residue_lower_bound 3
+n 19 k 1 REFUTED nodes 1
+n 19 k 2 REFUTED nodes 1
+n 19 k 3 REFUTED nodes 1
+n 19 k 4 WITNESS nodes 8 terms 2^1*3^11 2^11*3^4 2^12*3^0 2^0*3^2 count 4 sumcheck 1
+n 20 residue_lower_bound 3
+n 20 k 1 REFUTED nodes 1
+n 20 k 2 REFUTED nodes 1
+n 20 k 3 REFUTED nodes 1
+n 20 k 4 WITNESS nodes 15 terms 2^11*3^5 2^1*3^11 2^16*3^1 2^0*3^2 count 4 sumcheck 1
+n 21 residue_lower_bound 3
+n 21 k 1 REFUTED nodes 1
+n 21 k 2 REFUTED nodes 1
+n 21 k 3 REFUTED nodes 1
+n 21 k 4 REFUTED nodes 28
+n 21 k 5 WITNESS nodes 3 terms 2^13*3^5 2^4*3^8 2^10*3^0 2^1*3^5 2^0*3^2 count 5 sumcheck 1
+n 22 residue_lower_bound 3
+n 22 k 1 REFUTED nodes 1
+n 22 k 2 REFUTED nodes 1
+n 22 k 3 REFUTED nodes 1
+n 22 k 4 REFUTED nodes 29
+n 22 k 5 WITNESS nodes 3 terms 2^14*3^5 2^5*3^8 2^2*3^6 2^5*3^1 2^0*3^3 count 5 sumcheck 1
+n 23 residue_lower_bound 2
+n 23 k 1 REFUTED nodes 1
+n 23 k 2 REFUTED nodes 1
+n 23 k 3 REFUTED nodes 1
+n 23 k 4 WITNESS nodes 2 terms 2^15*3^5 2^10*3^5 2^0*3^11 2^2*3^0 count 4 sumcheck 1
+n 24 residue_lower_bound 2
+n 24 k 1 REFUTED nodes 1
+n 24 k 2 REFUTED nodes 1
+n 24 k 3 REFUTED nodes 1
+n 24 k 4 WITNESS nodes 2 terms 2^16*3^5 2^11*3^5 2^1*3^11 2^0*3^2 count 4 sumcheck 1
+n 25 residue_lower_bound 3
+n 25 k 1 REFUTED nodes 1
+n 25 k 2 REFUTED nodes 1
+n 25 k 3 REFUTED nodes 1
+n 25 k 4 REFUTED nodes 33
+n 25 k 5 WITNESS nodes 14 terms 2^17*3^5 2^12*3^5 2^2*3^11 2^1*3^2 2^0*3^0 count 5 sumcheck 1
+n 26 residue_lower_bound 3
+n 26 k 1 REFUTED nodes 1
+n 26 k 2 REFUTED nodes 1
+n 26 k 3 REFUTED nodes 1
+n 26 k 4 REFUTED nodes 34
+n 26 k 5 WITNESS nodes 14 terms 2^18*3^5 2^13*3^5 2^3*3^11 2^2*3^2 2^0*3^1 count 5 sumcheck 1
+n 27 residue_lower_bound 3
+n 27 k 1 REFUTED nodes 1
+n 27 k 2 REFUTED nodes 1
+n 27 k 3 REFUTED nodes 1
+n 27 k 4 REFUTED nodes 36
+n 27 k 5 WITNESS nodes 6 terms 2^0*3^17 2^11*3^7 2^16*3^2 2^2*3^7 2^4*3^0 count 5 sumcheck 1
+n 28 residue_lower_bound 3
+n 28 k 1 REFUTED nodes 1
+n 28 k 2 REFUTED nodes 1
+n 28 k 3 REFUTED nodes 1
+n 28 k 4 REFUTED nodes 37
+n 28 k 5 WITNESS nodes 17 terms 2^1*3^17 2^16*3^4 2^0*3^14 2^8*3^5 2^9*3^1 count 5 sumcheck 1
+n 29 residue_lower_bound 3
+n 29 k 1 REFUTED nodes 1
+n 29 k 2 REFUTED nodes 1
+n 29 k 3 REFUTED nodes 1
+n 29 k 4 REFUTED nodes 38
+n 29 k 5 WITNESS nodes 8 terms 2^2*3^17 2^24*3^0 2^5*3^10 2^0*3^13 2^14*3^1 count 5 sumcheck 1
+n 30 residue_lower_bound 3
+n 30 k 1 REFUTED nodes 1
+n 30 k 2 REFUTED nodes 1
+n 30 k 3 REFUTED nodes 1
+n 30 k 4 REFUTED nodes 39
+n 30 k 5 REFUTED nodes 1143
+n 30 k 6 WITNESS nodes 4 terms 2^3*3^17 2^11*3^9 2^15*3^2 2^9*3^3 2^2*3^5 2^0*3^3 count 6 sumcheck 1
+n 31 residue_lower_bound 3
+n 31 k 1 REFUTED nodes 1
+n 31 k 2 REFUTED nodes 1
+n 31 k 3 REFUTED nodes 1
+n 31 k 4 REFUTED nodes 40
+n 31 k 5 REFUTED nodes 1219
+n 31 k 6 WITNESS nodes 5 terms 2^4*3^17 2^12*3^9 2^8*3^7 2^0*3^10 2^1*3^5 2^6*3^0 count 6 sumcheck 1
+n 32 residue_lower_bound 3
+n 32 k 1 REFUTED nodes 1
+n 32 k 2 REFUTED nodes 1
+n 32 k 3 REFUTED nodes 1
+n 32 k 4 REFUTED nodes 42
+n 32 k 5 REFUTED nodes 1313
+n 32 k 6 WITNESS nodes 4 terms 2^5*3^17 2^13*3^9 2^17*3^2 2^0*3^10 2^0*3^5 2^0*3^1 count 6 sumcheck 1
+n 33 residue_lower_bound 3
+n 33 k 1 REFUTED nodes 1
+n 33 k 2 REFUTED nodes 1
+n 33 k 3 REFUTED nodes 1
+n 33 k 4 REFUTED nodes 43
+n 33 k 5 WITNESS nodes 732 terms 2^21*3^7 2^0*3^20 2^2*3^17 2^1*3^10 2^4*3^0 count 5 sumcheck 1
+n 34 residue_lower_bound 3
+n 34 k 1 REFUTED nodes 1
+n 34 k 2 REFUTED nodes 1
+n 34 k 3 REFUTED nodes 1
+n 34 k 4 REFUTED nodes 44
+n 34 k 5 REFUTED nodes 1475
+n 34 k 6 WITNESS nodes 4 terms 2^7*3^17 2^15*3^9 2^0*3^14 2^11*3^4 2^8*3^3 2^1*3^1 count 6 sumcheck 1
+n 35 residue_lower_bound 3
+n 35 k 1 REFUTED nodes 1
+n 35 k 2 REFUTED nodes 1
+n 35 k 3 REFUTED nodes 1
+n 35 k 4 REFUTED nodes 46
+n 35 k 5 REFUTED nodes 1578
+n 35 k 6 WITNESS nodes 104 terms 2^8*3^17 2^0*3^19 2^8*3^12 2^20*3^0 2^11*3^5 2^2*3^2 count 6 sumcheck 1
+n 36 residue_lower_bound 3
+n 36 k 1 REFUTED nodes 1
+n 36 k 2 REFUTED nodes 1
+n 36 k 3 REFUTED nodes 1
+n 36 k 4 REFUTED nodes 47
+n 36 k 5 REFUTED nodes 1658
+n 36 k 6 WITNESS nodes 4 terms 2^9*3^17 2^17*3^9 2^2*3^14 2^13*3^4 2^10*3^3 2^0*3^3 count 6 sumcheck 1
+n 37 residue_lower_bound 3
+n 37 k 1 REFUTED nodes 1
+n 37 k 2 REFUTED nodes 1
+n 37 k 3 REFUTED nodes 1
+n 37 k 4 REFUTED nodes 48
+n 37 k 5 REFUTED nodes 1765
+n 37 k 6 REFUTED nodes 58359
+n 37 k 7 WITNESS nodes 5 terms 2^10*3^17 2^18*3^9 2^3*3^14 2^14*3^4 2^11*3^3 2^1*3^3 2^0*3^0 count 7 sumcheck 1
+n 38 residue_lower_bound 3
+n 38 k 1 REFUTED nodes 1
+n 38 k 2 REFUTED nodes 1
+n 38 k 3 REFUTED nodes 1
+n 38 k 4 REFUTED nodes 49
+n 38 k 5 REFUTED nodes 1834
+n 38 k 6 REFUTED nodes 62487
+n 38 k 7 WITNESS nodes 5 terms 2^11*3^17 2^19*3^9 2^4*3^14 2^15*3^4 2^12*3^3 2^2*3^3 2^0*3^1 count 7 sumcheck 1
+n 39 residue_lower_bound 3
+n 39 k 1 REFUTED nodes 1
+n 39 k 2 REFUTED nodes 1
+n 39 k 3 REFUTED nodes 1
+n 39 k 4 REFUTED nodes 50
+n 39 k 5 REFUTED nodes 1925
+n 39 k 6 REFUTED nodes 67577
+n 39 k 7 WITNESS nodes 2169 terms 2^12*3^17 2^31*3^2 2^13*3^11 2^2*3^14 2^15*3^0 2^9*3^0 2^0*3^3 count 7 sumcheck 1
+n 40 residue_lower_bound 3
+n 40 k 1 REFUTED nodes 1
+n 40 k 2 REFUTED nodes 1
+n 40 k 3 REFUTED nodes 1
+n 40 k 4 REFUTED nodes 52
+n 40 k 5 REFUTED nodes 2042
+n 40 k 6 WITNESS nodes 5511 terms 2^24*3^10 2^33*3^2 2^0*3^22 2^16*3^7 2^9*3^1 2^1*3^5 count 6 sumcheck 1
+n 41 residue_lower_bound 3
+n 41 k 1 REFUTED nodes 1
+n 41 k 2 REFUTED nodes 1
+n 41 k 3 REFUTED nodes 1
+n 41 k 4 REFUTED nodes 53
+n 41 k 5 REFUTED nodes 2123
+n 41 k 6 REFUTED nodes 78598
+n 41 k 7 WITNESS nodes 175 terms 2^14*3^17 2^22*3^9 2^2*3^17 2^22*3^3 2^5*3^10 2^0*3^13 2^20*3^0 count 7 sumcheck 1
+n 42 residue_lower_bound 3
+n 42 k 1 REFUTED nodes 1
+n 42 k 2 REFUTED nodes 1
+n 42 k 3 REFUTED nodes 1
+n 42 k 4 REFUTED nodes 54
+n 42 k 5 REFUTED nodes 2234
+n 42 k 6 REFUTED nodes 84673
+n 42 k 7 WITNESS nodes 75 terms 2^15*3^17 2^23*3^9 2^0*3^19 2^17*3^6 2^17*3^4 2^10*3^5 2^2*3^2 count 7 sumcheck 1
+n 43 residue_lower_bound 3
+n 43 k 1 REFUTED nodes 1
+n 43 k 2 REFUTED nodes 1
+n 43 k 3 REFUTED nodes 1
+n 43 k 4 REFUTED nodes 56
+n 43 k 5 REFUTED nodes 2360
+n 43 k 6 REFUTED nodes 91630
+n 43 k 7 WITNESS nodes 184 terms 2^16*3^17 2^24*3^9 2^31*3^0 2^0*3^18 2^21*3^0 2^1*3^11 2^6*3^3 count 7 sumcheck 1
+n 44 residue_lower_bound 3
+n 44 k 1 REFUTED nodes 1
+n 44 k 2 REFUTED nodes 1
+n 44 k 3 REFUTED nodes 1
+n 44 k 4 REFUTED nodes 57
+n 44 k 5 REFUTED nodes 2453
+n 44 k 6 REFUTED nodes 97869
+n 44 k 7 WITNESS nodes 468 terms 2^17*3^17 2^25*3^9 2^19*3^8 2^10*3^13 2^21*3^0 2^0*3^11 2^2*3^0 count 7 sumcheck 1
+n 45 residue_lower_bound 3
+n 45 k 1 REFUTED nodes 1
+n 45 k 2 REFUTED nodes 1
+n 45 k 3 REFUTED nodes 1
+n 45 k 4 REFUTED nodes 58
+n 45 k 5 REFUTED nodes 2581
+n 45 k 6 REFUTED nodes 105068
+n 45 k 7 WITNESS nodes 482 terms 2^18*3^17 2^26*3^9 2^20*3^8 2^11*3^13 2^22*3^0 2^1*3^11 2^0*3^2 count 7 sumcheck 1
+n 46 residue_lower_bound 3
+n 46 k 1 REFUTED nodes 1
+n 46 k 2 REFUTED nodes 1
+n 46 k 3 REFUTED nodes 1
+n 46 k 4 REFUTED nodes 60
+n 46 k 5 REFUTED nodes 2718
+n 46 k 6 REFUTED nodes 113147
+n 46 k 7 WITNESS nodes 249 terms 2^0*3^29 2^1*3^25 2^24*3^7 2^1*3^20 2^9*3^11 2^25*3^0 2^2*3^0 count 7 sumcheck 1
+n 47 residue_lower_bound 3
+n 47 k 1 REFUTED nodes 1
+n 47 k 2 REFUTED nodes 1
+n 47 k 3 REFUTED nodes 1
+n 47 k 4 REFUTED nodes 61
+n 47 k 5 REFUTED nodes 2824
+n 47 k 6 REFUTED nodes 120565
+n 47 k 7 WITNESS nodes 257 terms 2^1*3^29 2^2*3^25 2^25*3^7 2^2*3^20 2^10*3^11 2^26*3^0 2^0*3^2 count 7 sumcheck 1
+n 48 residue_lower_bound 3
+n 48 k 1 REFUTED nodes 1
+n 48 k 2 REFUTED nodes 1
+n 48 k 3 REFUTED nodes 1
+n 48 k 4 REFUTED nodes 62
+n 48 k 5 REFUTED nodes 2964
+n 48 k 6 REFUTED nodes 129089
+n 48 k 7 WITNESS nodes 6 terms 2^2*3^29 2^3*3^25 2^31*3^4 2^0*3^19 2^6*3^12 2^16*3^5 2^7*3^2 count 7 sumcheck 1
+n 49 residue_lower_bound 3
+n 49 k 1 REFUTED nodes 1
+n 49 k 2 REFUTED nodes 1
+n 49 k 3 REFUTED nodes 1
+n 49 k 4 REFUTED nodes 63
+n 49 k 5 REFUTED nodes 3059
+n 49 k 6 REFUTED nodes 136291
+n 49 k 7 WITNESS nodes 3784852 terms 2^2*3^29 2^27*3^13 2^0*3^29 2^42*3^0 2^34*3^4 2^9*3^16 2^5*3^4 count 7 sumcheck 1
+n 50 residue_lower_bound 3
+n 50 k 1 REFUTED nodes 1
+n 50 k 2 REFUTED nodes 1
+n 50 k 3 REFUTED nodes 1
+n 50 k 4 REFUTED nodes 64
+n 50 k 5 REFUTED nodes 3185
+n 50 k 6 REFUTED nodes 144939
+n 50 k 7 WITNESS nodes 933892 terms 2^18*3^20 2^46*3^1 2^3*3^23 2^6*3^15 2^0*3^12 2^6*3^3 2^1*3^3 count 7 sumcheck 1
+n 51 residue_lower_bound 3
+n 51 k 1 REFUTED nodes 1
+n 51 k 2 REFUTED nodes 1
+n 51 k 3 REFUTED nodes 1
+n 51 k 4 REFUTED nodes 66
+n 51 k 5 REFUTED nodes 3334
+n 51 k 6 REFUTED nodes 154747
+n 51 k 7 WITNESS nodes 227765 terms 2^43*3^5 2^15*3^20 2^0*3^23 2^3*3^15 2^16*3^0 2^2*3^5 2^4*3^2 count 7 sumcheck 1
+n 52 residue_lower_bound 3
+n 52 k 1 REFUTED nodes 1
+n 52 k 2 REFUTED nodes 1
+n 52 k 3 REFUTED nodes 1
+n 52 k 4 REFUTED nodes 67
+n 52 k 5 REFUTED nodes 3441
+n 52 k 6 REFUTED nodes 163396
+n 52 k 7 WITNESS nodes 242692 terms 2^44*3^5 2^16*3^20 2^1*3^23 2^4*3^15 2^15*3^1 2^4*3^7 2^0*3^2 count 7 sumcheck 1
+n 53 residue_lower_bound 3
+n 53 k 1 REFUTED nodes 1
+n 53 k 2 REFUTED nodes 1
+n 53 k 3 REFUTED nodes 1
+n 53 k 4 REFUTED nodes 68
+n 53 k 5 REFUTED nodes 3591
+n 53 k 6 REFUTED nodes 173348
+n 53 k 7 REFUTED nodes 7957071
+n 53 k 8 WITNESS nodes 5539261 terms 2^26*3^17 2^45*3^2 2^1*3^27 2^43*3^0 2^16*3^12 2^25*3^5 2^7*3^0 2^0*3^2 count 8 sumcheck 1
+n 54 residue_lower_bound 3
+n 54 k 1 REFUTED nodes 1
+n 54 k 2 REFUTED nodes 1
+n 54 k 3 REFUTED nodes 1
+n 54 k 4 REFUTED nodes 70
+n 54 k 5 REFUTED nodes 3752
+n 54 k 6 REFUTED nodes 184725
+n 54 k 7 WITNESS nodes 227590 terms 2^27*3^17 2^34*3^9 2^2*3^29 2^0*3^29 2^31*3^4 2^9*3^16 2^5*3^4 count 7 sumcheck 1
+n 55 residue_lower_bound 3
+n 55 k 1 REFUTED nodes 1
+n 55 k 2 REFUTED nodes 1
+n 55 k 3 REFUTED nodes 1
+n 55 k 4 REFUTED nodes 71
+n 55 k 5 REFUTED nodes 3873
+n 55 k 6 REFUTED nodes 194819
+n 55 k 7 REFUTED nodes 9297369
+n 55 k 8 WITNESS nodes 7287879 terms 2^28*3^17 2^50*3^0 2^36*3^7 2^5*3^26 2^28*3^9 2^20*3^11 2^0*3^6 2^1*3^1 count 8 sumcheck 1
+n 56 residue_lower_bound 3
+n 56 k 1 REFUTED nodes 1
+n 56 k 2 REFUTED nodes 1
+n 56 k 3 REFUTED nodes 1
+n 56 k 4 REFUTED nodes 72
+n 56 k 5 REFUTED nodes 4034
+n 56 k 6 REFUTED nodes 206330
+n 56 k 7 REFUTED nodes 10042886
+n 56 k 8 WITNESS nodes 11245197 terms 2^29*3^17 2^36*3^9 2^1*3^31 2^1*3^29 2^33*3^4 2^11*3^16 2^7*3^4 2^0*3^1 count 8 sumcheck 1
+n 57 residue_lower_bound 3
+n 57 k 1 REFUTED nodes 1
+n 57 k 2 REFUTED nodes 1
+n 57 k 3 REFUTED nodes 1
+n 57 k 4 REFUTED nodes 73
+n 57 k 5 REFUTED nodes 4141
+n 57 k 6 REFUTED nodes 215938
+n 57 k 7 REFUTED nodes 10715301
+n 57 k 8 WITNESS nodes 8454931 terms 2^30*3^17 2^52*3^0 2^38*3^7 2^7*3^26 2^30*3^9 2^22*3^11 2^2*3^6 2^0*3^3 count 8 sumcheck 1
+n 58 residue_lower_bound 3
+n 58 k 1 REFUTED nodes 1
+n 58 k 2 REFUTED nodes 1
+n 58 k 3 REFUTED nodes 1
+n 58 k 4 REFUTED nodes 74
+n 58 k 5 REFUTED nodes 4281
+n 58 k 6 REFUTED nodes 227484
+n 58 k 7 REFUTED nodes 11491020
+n 58 k 8 WITNESS nodes 16008258 terms 2^50*3^5 2^22*3^20 2^7*3^23 2^10*3^15 2^4*3^12 2^2*3^8 2^0*3^7 2^5*3^1 count 8 sumcheck 1
+n 59 residue_lower_bound 3
+n 59 k 1 REFUTED nodes 1
+n 59 k 2 REFUTED nodes 1
+n 59 k 3 REFUTED nodes 1
+n 59 k 4 REFUTED nodes 76
+n 59 k 5 REFUTED nodes 4452
+n 59 k 6 REFUTED nodes 240593
+n 59 k 7 REFUTED nodes 12383872
+n 59 k 8 WITNESS nodes 17278317 terms 2^51*3^5 2^23*3^20 2^8*3^23 2^11*3^15 2^8*3^10 2^16*3^3 2^0*3^11 2^2*3^0 count 8 sumcheck 1
+n 60 residue_lower_bound 3
+n 60 k 1 REFUTED nodes 1
+n 60 k 2 REFUTED nodes 1
+n 60 k 3 REFUTED nodes 1
+n 60 k 4 REFUTED nodes 77
+n 60 k 5 REFUTED nodes 4572
+n 60 k 6 REFUTED nodes 251901
+n 60 k 7 REFUTED nodes 13197741
+n 60 k 8 WITNESS nodes 18578201 terms 2^52*3^5 2^24*3^20 2^9*3^23 2^12*3^15 2^9*3^10 2^17*3^3 2^1*3^11 2^0*3^2 count 8 sumcheck 1
+n 61 residue_lower_bound 3
+n 61 k 1 REFUTED nodes 1
+n 61 k 2 REFUTED nodes 1
+n 61 k 3 REFUTED nodes 1
+n 61 k 4 REFUTED nodes 78
+n 61 k 5 REFUTED nodes 4739
+n 61 k 6 REFUTED nodes 265086
+n 61 k 7 REFUTED nodes 14134093
+n 61 k 8 REFUTED nodes 727382972
+n 61 k 9 WITNESS nodes 108211702 terms 2^15*3^29 2^41*3^9 2^25*3^18 2^0*3^31 2^9*3^23 2^43*3^0 2^1*3^26 2^15*3^1 2^1*3^0 count 9 sumcheck 1
+n 62 residue_lower_bound 3
+n 62 k 1 REFUTED nodes 1
+n 62 k 2 REFUTED nodes 1
+n 62 k 3 REFUTED nodes 1
+n 62 k 4 REFUTED nodes 80
+n 62 k 5 REFUTED nodes 4922
+n 62 k 6 REFUTED nodes 279984
+n 62 k 7 REFUTED nodes 15195561

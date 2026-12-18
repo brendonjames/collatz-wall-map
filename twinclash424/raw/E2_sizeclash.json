@@ -1,0 +1,32 @@
+{
+ "DIG": 3000,
+ "nconv": 5756,
+ "max_partial_quotient": 8228,
+ "brackets_ok": true,
+ "fam": {
+  "683@i=15": {
+   "D": "62325895",
+   "Ymin": 400,
+   "closed_below_digits": 3000,
+   "ok": true,
+   "small_solutions": [
+    [
+     26,
+     14
+    ]
+   ]
+  },
+  "65@i=23": {
+   "D": "522522005",
+   "Ymin": 400,
+   "closed_below_digits": 3000,
+   "ok": true,
+   "small_solutions": [
+    [
+     29,
+     15
+    ]
+   ]
+  }
+ }
+}

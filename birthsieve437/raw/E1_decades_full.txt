@@ -1,0 +1,91 @@
+d1 mode 0: Tmax 12 champ 4 nodes 17 ovf 0 wall 0.01s | mode 0 pruned0 0 glued 0 phiTies 0 singles 5 wall 0.002
+d1 mode 1: Tmax 12 champ 4 nodes 13 ovf 0 wall 0.00s | mode 1 pruned0 2 glued 2 phiTies 0 singles 3 wall 0.000
+d1 mode 2: Tmax 12 champ 4 nodes 13 ovf 0 wall 0.00s | mode 2 pruned0 2 glued 2 phiTies 0 singles 3 wall 0.000
+d1   plain total count 9 (range size 9) | global records in decade (plain): [(1, 4), (4, 12)]
+d1   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 9 vs 9
+d1   IDENTITY record-legal: records True [(1, 4), (4, 12)]
+d2 mode 0: Tmax 25 champ 53 nodes 72 ovf 0 wall 0.00s | mode 0 pruned0 0 glued 0 phiTies 0 singles 19 wall 0.000
+d2 mode 1: Tmax 25 champ 53 nodes 62 ovf 0 wall 0.00s | mode 1 pruned0 10 glued 5 phiTies 0 singles 14 wall 0.000
+d2 mode 2: Tmax 25 champ 53 nodes 62 ovf 0 wall 0.00s | mode 2 pruned0 10 glued 6 phiTies 0 singles 14 wall 0.000
+d2   plain total count 90 (range size 90) | global records in decade (plain): [(53, 25)]
+d2   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 90 vs 90
+d2   IDENTITY record-legal: records True [(53, 25)]
+d3 mode 0: Tmax 29 champ 149 nodes 264 ovf 0 wall 0.00s | mode 0 pruned0 0 glued 0 phiTies 0 singles 81 wall 0.001
+d3 mode 1: Tmax 29 champ 149 nodes 231 ovf 0 wall 0.00s | mode 1 pruned0 36 glued 17 phiTies 0 singles 60 wall 0.000
+d3 mode 2: Tmax 29 champ 149 nodes 230 ovf 0 wall 0.00s | mode 2 pruned0 37 glued 17 phiTies 0 singles 59 wall 0.000
+d3   plain total count 900 (range size 900) | global records in decade (plain): [(149, 29)]
+d3   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 900 vs 900
+d3   IDENTITY record-legal: records True [(149, 29)]
+d4 mode 0: Tmax 39 champ 8101 nodes 1179 ovf 0 wall 0.00s | mode 0 pruned0 0 glued 0 phiTies 0 singles 245 wall 0.001
+d4 mode 1: Tmax 39 champ 8101 nodes 977 ovf 0 wall 0.00s | mode 1 pruned0 132 glued 66 phiTies 0 singles 166 wall 0.000
+d4 mode 2: Tmax 39 champ 8101 nodes 972 ovf 0 wall 0.00s | mode 2 pruned0 140 glued 69 phiTies 0 singles 161 wall 0.000
+d4   plain total count 9000 (range size 9000) | global records in decade (plain): [(8101, 39)]
+d4   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 9000 vs 9000
+d4   IDENTITY record-legal: records True [(8101, 39)]
+d5 mode 0: Tmax 38 champ 12152 nodes 4225 ovf 0 wall 0.00s | mode 0 pruned0 0 glued 0 phiTies 0 singles 1037 wall 0.001
+d5 mode 1: Tmax 38 champ 12152 nodes 3547 ovf 0 wall 0.00s | mode 1 pruned0 509 glued 260 phiTies 0 singles 708 wall 0.001
+d5 mode 2: Tmax 36 champ 35320 nodes 3530 ovf 0 wall 0.00s | mode 2 pruned0 534 glued 278 phiTies 0 singles 691 wall 0.001
+d5   plain total count 90000 (range size 90000) | global records in decade (plain): []
+d5   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 90000 vs 90000
+d5   IDENTITY record-legal: records True []
+d6 mode 0: Tmax 47 champ 690773 nodes 15229 ovf 0 wall 0.00s | mode 0 pruned0 0 glued 0 phiTies 0 singles 4436 wall 0.001
+d6 mode 1: Tmax 47 champ 690773 nodes 13006 ovf 0 wall 0.00s | mode 1 pruned0 1955 glued 1003 phiTies 0 singles 3037 wall 0.001
+d6 mode 2: Tmax 47 champ 690773 nodes 12924 ovf 0 wall 0.00s | mode 2 pruned0 2059 glued 1054 phiTies 0 singles 2955 wall 0.002
+d6   plain total count 900000 (range size 900000) | global records in decade (plain): [(314633, 41), (640973, 42), (690773, 47)]
+d6   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 900000 vs 900000
+d6   IDENTITY record-legal: records True [(314633, 41), (640973, 42), (690773, 47)]
+d7 mode 0: Tmax 58 champ 9547742 nodes 67773 ovf 0 wall 0.00s | mode 0 pruned0 0 glued 0 phiTies 0 singles 14014 wall 0.002
+d7 mode 1: Tmax 58 champ 9547742 nodes 56464 ovf 0 wall 0.01s | mode 1 pruned0 7657 glued 3851 phiTies 0 singles 9610 wall 0.004
+d7 mode 2: Tmax 58 champ 9547742 nodes 56227 ovf 0 wall 0.00s | mode 2 pruned0 7978 glued 4012 phiTies 0 singles 9373 wall 0.003
+d7   plain total count 9000000 (range size 9000000) | global records in decade (plain): [(1227412, 48), (4607950, 55), (9547742, 58)]
+d7   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 9000000 vs 9000000
+d7   IDENTITY record-legal: records True [(1227412, 48), (4607950, 55), (9547742, 58)]
+d8 mode 0: Tmax 60 champ 60983717 nodes 241832 ovf 0 wall 0.01s | mode 0 pruned0 0 glued 0 phiTies 0 singles 59071 wall 0.007
+d8 mode 1: Tmax 60 champ 60983717 nodes 203791 ovf 0 wall 0.01s | mode 1 pruned0 29107 glued 14549 phiTies 0 singles 40412 wall 0.009
+d8 mode 2: Tmax 60 champ 60983717 nodes 202718 ovf 0 wall 0.01s | mode 2 pruned0 30531 glued 15269 phiTies 0 singles 39339 wall 0.008
+d8   plain total count 90000000 (range size 90000000) | global records in decade (plain): [(13272845, 59), (60983717, 60)]
+d8   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 90000000 vs 90000000
+d8   IDENTITY record-legal: records True [(13272845, 59), (60983717, 60)]
+d9 mode 0: Tmax 75 champ 396683704 nodes 871797 ovf 0 wall 0.03s | mode 0 pruned0 0 glued 0 phiTies 0 singles 249363 wall 0.024
+d9 mode 1: Tmax 75 champ 396683704 nodes 744267 ovf 0 wall 0.03s | mode 1 pruned0 111873 glued 55897 phiTies 0 singles 170828 wall 0.023
+d9 mode 2: Tmax 75 champ 396683704 nodes 739714 ovf 0 wall 0.03s | mode 2 pruned0 117971 glued 58938 phiTies 0 singles 166275 wall 0.023
+d9   plain total count 900000000 (range size 900000000) | global records in decade (plain): [(119104516, 61), (283098377, 62), (396683704, 75)]
+d9   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 900000000 vs 900000000
+d9   IDENTITY record-legal: records True [(119104516, 61), (283098377, 62), (396683704, 75)]
+d10 mode 0: Tmax 77 champ 5328275054 nodes 3887706 ovf 0 wall 0.07s | mode 0 pruned0 0 glued 0 phiTies 0 singles 788815 wall 0.069
+d10 mode 1: Tmax 77 champ 5328275054 nodes 3235922 ovf 0 wall 0.08s | mode 1 pruned0 436487 glued 217676 phiTies 0 singles 540026 wall 0.082
+d10 mode 2: Tmax 77 champ 5328275054 nodes 3217815 ovf 0 wall 0.09s | mode 2 pruned0 456915 glued 228068 phiTies 0 singles 525525 wall 0.085
+d10   plain total count 9000000000 (range size 9000000000) | global records in decade (plain): [(3097089134, 76), (5328275054, 77)]
+d10   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 9000000000 vs 9000000000
+d10   IDENTITY record-legal: records True [(3097089134, 76), (5328275054, 77)]
+d11 mode 0: Tmax 93 champ 27255143437 nodes 13860653 ovf 0 wall 0.28s | mode 0 pruned0 0 glued 0 phiTies 0 singles 3327649 wall 0.281
+d11 mode 1: Tmax 93 champ 27255143437 nodes 11662981 ovf 0 wall 0.31s | mode 1 pruned0 1656665 glued 828124 phiTies 0 singles 2279744 wall 0.310
+d11 mode 2: Tmax 93 champ 27255143437 nodes 11601641 ovf 0 wall 0.30s | mode 2 pruned0 1738613 glued 869261 phiTies 0 singles 2218404 wall 0.298
+d11   plain total count 90000000000 (range size 90000000000) | global records in decade (plain): [(14007075598, 78), (27255143437, 93)]
+d11   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 90000000000 vs 90000000000
+d11   IDENTITY record-legal: records True [(14007075598, 78), (27255143437, 93)]
+d12 mode 0: Tmax 99 champ 704731028141 nodes 49899746 ovf 0 wall 1.04s | mode 0 pruned0 0 glued 0 phiTies 0 singles 14038548 wall 1.034
+d12 mode 1: Tmax 99 champ 704731028141 nodes 42536895 ovf 0 wall 1.25s | mode 1 pruned0 6353997 glued 3176788 phiTies 0 singles 9619020 wall 1.252
+d12 mode 2: Tmax 99 champ 704731028141 nodes 42277136 ovf 0 wall 1.15s | mode 2 pruned0 6700426 glued 3350153 phiTies 0 singles 9359261 wall 1.152
+d12   plain total count 900000000000 (range size 900000000000) | global records in decade (plain): [(704731028141, 99)]
+d12   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 900000000000 vs 900000000000
+d12   IDENTITY record-legal: records True [(704731028141, 99)]
+d13 mode 0: Tmax 106 champ 8255931584461 nodes 223001293 ovf 0 wall 3.42s | mode 0 pruned0 0 glued 0 phiTies 0 singles 44416044 wall 3.420
+d13 mode 1: Tmax 106 champ 8255931584461 nodes 185884759 ovf 0 wall 5.81s | mode 1 pruned0 24709700 glued 12354423 phiTies 0 singles 30434153 wall 5.812
+d13 mode 2: Tmax 106 champ 8255931584461 nodes 184412119 ovf 0 wall 5.49s | mode 2 pruned0 26023098 glued 13011186 phiTies 0 singles 29611750 wall 5.489
+d13   plain total count 9000000000000 (range size 9000000000000) | global records in decade (plain): [(2315868252496, 100), (4887107515685, 102), (7452165648805, 103), (8255931584461, 106)]
+d13   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 9000000000000 vs 9000000000000
+d13   IDENTITY record-legal: records True [(2315868252496, 100), (4887107515685, 102), (7452165648805, 103), (8255931584461, 106)]
+d14 mode 0: Tmax 109 champ 62715017180782 nodes 794272656 ovf 0 wall 16.38s | mode 0 pruned0 0 glued 0 phiTies 0 singles 187389945 wall 16.381
+d14 mode 1: Tmax 109 champ 62715017180782 nodes 667525702 ovf 0 wall 19.11s | mode 1 pruned0 94311156 glued 47154218 phiTies 0 singles 128416851 wall 19.066
+d14 mode 2: Tmax 109 champ 62715017180782 nodes 664055478 ovf 0 wall 19.58s | mode 2 pruned0 98937978 glued 49468491 phiTies 0 singles 124946627 wall 19.577
+d14   plain total count 90000000000000 (range size 90000000000000) | global records in decade (plain): [(62715017180782, 109)]
+d14   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 90000000000000 vs 90000000000000
+d14   IDENTITY record-legal: records True [(62715017180782, 109)]
+d15 mode 0: Tmax 120 champ 119619616250377 nodes 2856338322 ovf 0 wall 68.17s | mode 0 pruned0 0 glued 0 phiTies 0 singles 790563281 wall 68.167
+d15 mode 1: Tmax 120 champ 119619616250377 nodes 2431466617 ovf 0 wall 81.05s | mode 1 pruned0 361230234 glued 180611573 phiTies 0 singles 541688884 wall 80.998
+d15 mode 2: Tmax 120 champ 119619616250377 nodes 2416822325 ovf 0 wall 79.33s | mode 2 pruned0 380751260 glued 190375555 phiTies 0 singles 527044592 wall 79.285
+d15   plain total count 900000000000000 (range size 900000000000000) | global records in decade (plain): [(119619616250377, 120)]
+d15   IDENTITY range-legal: Tmax True champ True | conservation hist+pruned+glued+ovf = 900000000000000 vs 900000000000000
+d15   IDENTITY record-legal: records True [(119619616250377, 120)]
+global max after decade 15: 120

@@ -1,0 +1,24 @@
+== (a) coin-flip vs small-prime calibrated yardstick (exact DP for every prime power <= 20000 dividing D)
+   ring side  L-range   coin-flip   calibrated   found   | biggest calibrated corrections (L, U, |D|, coin, calibrated)
+    3x+1  P   3..34       3.572       0.868     0    exact part  0.431  model part  0.437 (coin on the same slices  0.438) | (8,5,13: 0.54->0.00); (5,3,5: 0.40->0.00); (3,1,5: 0.20->0.00)
+    3x+1  N   3..34       2.106       2.120     2    exact part  2.055  model part  0.065 (coin on the same slices  0.064) | (11,7,139: 0.22->1.00); (19,12,7153: 0.37->0.00); (6,4,17: 0.12->0.00)
+    5x+1  P   3..34       3.595       3.437     3    exact part  3.265  model part  0.172 (coin on the same slices  0.170) | (5,2,7: 0.29->1.00); (3,1,3: 0.33->0.00); (7,3,3: 1.67->2.00)
+    5x+1  N   3..34       0.746       0.198     0    exact part  0.086  model part  0.112 (coin on the same slices  0.111) | (9,4,113: 0.12->0.00); (4,2,9: 0.11->0.00); (3,2,17: 0.06->0.00)
+    7x+1  P   3..30       1.677       1.088     1    exact part  1.037  model part  0.052 (coin on the same slices  0.054) | (6,2,15: 0.13->0.00); (4,1,9: 0.11->0.00); (17,6,13423: 0.05->0.00)
+    7x+1  N   3..30       0.879       0.082     0    exact part  0.018  model part  0.064 (coin on the same slices  0.063) | (14,5,423: 0.34->0.00); (5,2,17: 0.12->0.00); (11,4,353: 0.08->0.00)
+    9x+1  P   3..30       0.508       0.028     0    exact part  0.017  model part  0.010 (coin on the same slices  0.010) | (4,1,7: 0.14->0.00); (7,2,47: 0.06->0.00); (5,1,23: 0.04->0.00)
+    9x+1  N   3..30       1.546       1.045     1    exact part  1.031  model part  0.014 (coin on the same slices  0.014) | (19,6,7153: 0.20->0.00); (6,2,17: 0.12->0.00); (9,3,217: 0.04->0.00)
+   11x+1  P   3..28       0.862       0.053     0    exact part  0.049  model part  0.005 (coin on the same slices  0.005) | (7,2,7: 0.43->0.00); (4,1,5: 0.20->0.00); (5,1,21: 0.05->0.00)
+   11x+1  N   3..28       0.528       0.037     0    exact part  0.027  model part  0.011 (coin on the same slices  0.011) | (3,1,3: 0.33->0.00); (10,3,307: 0.04->0.00); (6,2,57: 0.04->0.00)
+   13x+1  P   3..27       0.538       0.021     0    exact part  0.013  model part  0.009 (coin on the same slices  0.009) | (4,1,3: 0.33->0.00); (5,1,19: 0.05->0.00); (8,2,87: 0.03->0.00)
+   13x+1  N   3..27       0.476       0.016     0    exact part  0.007  model part  0.010 (coin on the same slices  0.011) | (3,1,5: 0.20->0.00); (11,3,149: 0.10->0.00); (7,2,41: 0.07->0.00)
+   15x+1  P   3..25       1.268       1.009     1    exact part  1.006  model part  0.003 (coin on the same slices  0.003) | (8,2,31: 0.10->0.00); (5,1,17: 0.06->0.00); (12,3,721: 0.02->0.00)
+   15x+1  N   3..25       0.251       0.004     0    exact part  0.001  model part  0.002 (coin on the same slices  0.003) | (3,1,7: 0.14->0.00); (7,2,97: 0.03->0.00); (6,2,161: 0.01->0.00)
+   17x+1  P   3..24       0.153       0.005     0    exact part  0.004  model part  0.001 (coin on the same slices  0.001) | (5,1,15: 0.07->0.00); (6,1,47: 0.02->0.00); (9,2,223: 0.02->0.00)
+   17x+1  N   3..24       1.298       1.007     1    exact part  1.002  model part  0.006 (coin on the same slices  0.006) | (3,1,9: 0.11->0.00); (8,2,33: 0.09->0.00); (12,3,817: 0.02->0.00)
+
+   controls pooled (everything except 3x+1 positive): coin 16.43, calibrated 10.15, found 9
+   found / coin = 0.548 (379: about 0.55);  found / calibrated = 0.886
+   controls: exact slices (|D| fully factored over primes <= 20000) carry 9.62 expected = the exact primitive count there; model slices carry 0.53 (coin-flip on the same slices: 0.54)
+   3x+1 positive: exact part 0.431, model part 0.437
+   3x+1 positive side: coin 3.572, calibrated 0.868, found 0: chance of 0 if independent = exp(-0.868) = 0.420

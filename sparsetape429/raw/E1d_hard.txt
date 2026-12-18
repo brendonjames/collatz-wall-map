@@ -1,0 +1,64 @@
+n=60 G~2^31 best_sampled_ones=13 rho=0.2167 sparse_witness=no expected_sparse_words~734
+n=72 G~2^32 best_sampled_ones=18 rho=0.2500 sparse_witness=no expected_sparse_words~249
+n=72 G~2^41 best_sampled_ones=15 rho=0.2083 sparse_witness=no expected_sparse_words~9.07e+04
+n=100 G~2^30 best_sampled_ones=20 rho=0.2000 sparse_witness=no expected_sparse_words~0.142
+n=100 G~2^32 best_sampled_ones=26 rho=0.2600 sparse_witness=no expected_sparse_words~0.35
+n=144 G~2^31 best_sampled_ones=42 rho=0.2917 sparse_witness=no expected_sparse_words~5.85e-05
+n=144 G~2^33 best_sampled_ones=36 rho=0.2500 sparse_witness=no expected_sparse_words~0.000145
+n=144 G~2^34 best_sampled_ones=32 rho=0.2222 sparse_witness=no expected_sparse_words~0.000424
+n=144 G~2^35 best_sampled_ones=47 rho=0.3264 sparse_witness=no expected_sparse_words~0.000995
+n=144 G~2^39 best_sampled_ones=47 rho=0.3264 sparse_witness=no expected_sparse_words~0.0141
+n=144 G~2^41 best_sampled_ones=44 rho=0.3056 sparse_witness=no expected_sparse_words~0.0412
+n=156 G~2^33 best_sampled_ones=49 rho=0.3141 sparse_witness=no expected_sparse_words~3.21e-05
+n=180 G~2^30 best_sampled_ones=60 rho=0.3333 sparse_witness=no expected_sparse_words~1.46e-08
+n=180 G~2^34 best_sampled_ones=57 rho=0.3167 sparse_witness=no expected_sparse_words~2.62e-07
+n=180 G~2^37 best_sampled_ones=61 rho=0.3389 sparse_witness=no expected_sparse_words~1.59e-06
+n=180 G~2^38 best_sampled_ones=63 rho=0.3500 sparse_witness=no expected_sparse_words~4.98e-06
+n=180 G~2^38 best_sampled_ones=55 rho=0.3056 sparse_witness=no expected_sparse_words~5.33e-06
+n=180 G~2^39 best_sampled_ones=58 rho=0.3222 sparse_witness=no expected_sparse_words~6.55e-06
+n=180 G~2^44 best_sampled_ones=58 rho=0.3222 sparse_witness=no expected_sparse_words~0.000269
+n=200 G~2^32 best_sampled_ones=55 rho=0.2750 sparse_witness=no expected_sparse_words~9.92e-10
+n=270 G~2^30 best_sampled_ones=100 rho=0.3704 sparse_witness=no expected_sparse_words~3.41e-16
+n=288 G~2^34 best_sampled_ones=108 rho=0.3750 sparse_witness=no expected_sparse_words~4.33e-16
+n=300 G~2^33 best_sampled_ones=114 rho=0.3800 sparse_witness=no expected_sparse_words~1.06e-17
+n=300 G~2^35 best_sampled_ones=111 rho=0.3700 sparse_witness=no expected_sparse_words~2.59e-17
+n=300 G~2^43 best_sampled_ones=113 rho=0.3767 sparse_witness=no expected_sparse_words~8.37e-15
+n=336 G~2^34 best_sampled_ones=120 rho=0.3571 sparse_witness=no expected_sparse_words~4.63e-20
+n=336 G~2^38 best_sampled_ones=128 rho=0.3810 sparse_witness=no expected_sparse_words~7.87e-19
+n=420 G~2^30 best_sampled_ones=126 rho=0.3000 sparse_witness=no expected_sparse_words~8.9e-29
+n=420 G~2^30 best_sampled_ones=161 rho=0.3833 sparse_witness=no expected_sparse_words~1.08e-28
+n=540 G~2^37 best_sampled_ones=165 rho=0.3056 sparse_witness=no expected_sparse_words~1.04e-36
+n=540 G~2^47 best_sampled_ones=219 rho=0.4056 sparse_witness=no expected_sparse_words~1.16e-33
+n=576 G~2^41 best_sampled_ones=231 rho=0.4010 sparse_witness=no expected_sparse_words~2.86e-38
+n=612 G~2^32 best_sampled_ones=240 rho=0.3922 sparse_witness=no expected_sparse_words~5.06e-44
+n=644 G~2^32 best_sampled_ones=207 rho=0.3214 sparse_witness=no expected_sparse_words~5.42e-47
+n=648 G~2^32 best_sampled_ones=261 rho=0.4028 sparse_witness=no expected_sparse_words~3.09e-47
+n=648 G~2^44 best_sampled_ones=234 rho=0.3611 sparse_witness=no expected_sparse_words~1.52e-43
+n=648 G~2^58 best_sampled_ones=268 rho=0.4136 sparse_witness=no expected_sparse_words~3.02e-39
+n=660 G~2^31 best_sampled_ones=267 rho=0.4045 sparse_witness=no expected_sparse_words~7.98e-49
+n=660 G~2^31 best_sampled_ones=187 rho=0.2833 sparse_witness=no expected_sparse_words~1.22e-48
+n=684 G~2^35 best_sampled_ones=276 rho=0.4035 sparse_witness=no expected_sparse_words~1.8e-49
+n=684 G~2^46 best_sampled_ones=283 rho=0.4137 sparse_witness=no expected_sparse_words~3.74e-46
+n=684 G~2^46 best_sampled_ones=281 rho=0.4108 sparse_witness=no expected_sparse_words~4.12e-46
+n=700 G~2^31 best_sampled_ones=289 rho=0.4129 sparse_witness=no expected_sparse_words~4.38e-52
+n=700 G~2^33 best_sampled_ones=295 rho=0.4214 sparse_witness=no expected_sparse_words~1.98e-51
+n=700 G~2^33 best_sampled_ones=290 rho=0.4143 sparse_witness=no expected_sparse_words~2.19e-51
+n=726 G~2^34 best_sampled_ones=296 rho=0.4077 sparse_witness=no expected_sparse_words~1.08e-52
+pairs leaning on hard rows: 17
+  (60, 30) [(180, 34, 57)] exact best 1/5
+  (90, 10) [(700, 31, 289)] exact best 3/10
+  (132, 66) [(726, 34, 296)] exact best 11/36
+  (156, 78) [(156, 33, 49)] exact best 11/36
+  (160, 40) [(300, 35, 111)] exact best 1/4
+  (180, 20) [(700, 31, 289)] exact best 3/10
+  (200, 40) [(420, 30, 161)] exact best 5/24
+  (200, 100) [(700, 33, 290)] exact best 3/10
+  (210, 90) [(300, 33, 114)] exact best 1/5
+  (210, 120) [(270, 30, 100)] exact best 1/5
+  (216, 135) [(648, 32, 261)] exact best 7/24
+  (228, 114) [(684, 35, 276)] exact best 11/36
+  (240, 30) [(180, 34, 57)] exact best 1/5
+  (240, 90) [(420, 30, 126)] exact best 1/5
+  (240, 100) [(660, 31, 187)] exact best 7/30
+  (245, 105) [(700, 33, 295)] exact best 2/7
+  (250, 150) [(100, 32, 26)] exact best 1/5

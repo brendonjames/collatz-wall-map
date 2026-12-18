@@ -1,0 +1,16 @@
+== E_B32_454000: snapshots 1021, mean pieces 6510
+  discrete (shared shift j/q, exact as 409): 1 + neighbour = 0.9044   (409 model 0.903); far pairs pooled -0.0119; all pairs 1+tot = 0.8925
+  kernel (continuous phase, closed form):    1 + neighbour = 0.9071
+  kernel neighbour covariance by band (share of kernel variance): bite +0.0125 (941183 pairs)  seesaw -0.2062 (3537530)  resonance +0.1008 (2167263)
+  far-pair share per snapshot: mean -0.0023, sd 0.5709
+  block-mean sd vs block size n: n=1: 0.5712 (1021 blocks), n=2: 0.3974 (510 blocks), n=4: 0.2832 (255 blocks), n=8: 0.2082 (127 blocks), n=16: 0.1533 (63 blocks), n=32: 0.1056 (31 blocks), n=64: 0.0759 (15 blocks), n=128: 0.0454 (7 blocks)
+  log-log slope -0.503  (pure 1/sqrt(N_snap) = -0.5; lag-1 autocorrelation of far share -0.030)
+  fresh-daughter lengths (pieces with an age-1 edge, stretched): 1515263 records; top: 0.078125:0.087, 0.218750:0.030, 0.025391:0.016, 0.042969:0.014, 0.060547:0.013, 0.095703:0.010, 0.359375:0.009, 0.113281:0.008, 0.130859:0.007, 0.183594:0.005, 0.201172:0.005, 0.236328:0.004
+== E_B5_108252: snapshots 1024, mean pieces 6058
+  discrete (shared shift j/q, exact as 409): 1 + neighbour = 0.9417   (409 model 0.945); far pairs pooled -0.0118; all pairs 1+tot = 0.9299
+  kernel (continuous phase, closed form):    1 + neighbour = 0.9448
+  kernel neighbour covariance by band (share of kernel variance): bite -0.0760 (1671068 pairs)  seesaw -0.2120 (2539951)  resonance +0.2328 (1991222)
+  far-pair share per snapshot: mean +0.0059, sd 0.8420
+  block-mean sd vs block size n: n=1: 0.8424 (1024 blocks), n=2: 0.6076 (512 blocks), n=4: 0.4392 (256 blocks), n=8: 0.3149 (128 blocks), n=16: 0.2277 (64 blocks), n=32: 0.1811 (32 blocks), n=64: 0.1005 (16 blocks), n=128: 0.0407 (8 blocks)
+  log-log slope -0.570  (pure 1/sqrt(N_snap) = -0.5; lag-1 autocorrelation of far share +0.045)
+  fresh-daughter lengths (pieces with an age-1 edge, stretched): 2731188 records; top: 0.187500:0.223, 0.109375:0.072, 0.500000:0.059, 0.265625:0.053, 0.011719:0.021, 0.050781:0.020, 0.089844:0.019, 0.167969:0.017, 0.207031:0.017, 0.578125:0.016, 0.285156:0.014, 0.363281:0.013

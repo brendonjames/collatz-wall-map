@@ -1,0 +1,1 @@
+PAIR 8 5 D=13 cosets=1 words=12 integer_pts=0 mean_rho=0.500000 sparse(<1/5)=0 below0.0783=0 min_rho=0.500000 word=SLL C=5

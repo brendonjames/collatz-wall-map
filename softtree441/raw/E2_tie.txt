@@ -1,0 +1,16 @@
+E2.A step law (exhaustive over the 8 residues, so PROVED): for 1 <= e <= 7, e -> e + 1 iff d(z) <= e - 4, else e stays: True
+   step-up letters per level: e=1: [-3] (1/8), e=2: [-3, -2] (2/8), e=3: [-3, -2, -1] (3/8), e=4: [-3, -2, -1, 0] (4/8), e=5: [-3, -2, -1, 0, 1] (5/8), e=6: [-3, -2, -1, 0, 1, 2] (6/8), e=7: [-3, -2, -1, 0, 1, 2, 3] (7/8)
+   for 8 <= e < 64: f(z+e) - f(z) >= e + 1 on every residue (finite check): True; and 9e/8 - 7/8 >= e + 1 for e >= 15, so it holds for every e >= 8 (PROVED)
+E2.B survivors: number of residues z0 mod 8^T with e_t <= 7 for all t <= T (exact word count): T=0: 1, T=1: 8, T=2: 64, T=3: 512, T=4: 4096, T=5: 32768, T=6: 262144, T=7: 2092112, T=8: 16595776, T=9: 130437728, T=10: 1013866624
+   closed form P(T) = sum c_e ((8 - e)/8)^T with c = [7, -21, 35, -35, 21, -7, 1]; matches the word count for every T <= 60: True
+   so the tie set has density P(T) ~ 7 (7/8)^T -> 0, but the 8-adic tie set is uncountable (stay at level 1 forever = avoid letter -3: 7^T classes, dimension log 7 / log 8 = 0.935785)
+E2.C fixed points [-4, -3, -2, -1, 0, 1, 2, 3]; pairs (z0, z0+1) with z0 in [-10^5, 3] that never escape in 3000 steps: [-4, -3, -2, -1, 0, 1, 2] (count 7)
+   these are the PROVED ties: both members fixed (Xi = 0), or both falling into the fixed block; every z0 >= 4 pair is OPEN
+E2.D sweep E2_sweep_1e7.txt: 9999997 seeds z0 >= 4; max escape 132; records [(4, 21), (12, 49), (93, 63), (1831, 78), (41485, 89), (116374, 91), (117085, 93), (121998, 103), (1081236, 104), (1758009, 129), (6553749, 132)]
+   share with escape > t, measured / exact word law: t=1: 1.000e+00/1.000e+00, t=2: 1.000e+00/1.000e+00, t=4: 1.000e+00/1.000e+00, t=8: 9.892e-01/9.892e-01, t=16: 6.344e-01/6.344e-01, t=24: 2.634e-01/2.634e-01, t=32: 9.546e-02/9.548e-02, t=48: 1.159e-02/1.150e-02, t=64: 1.385e-03/1.360e-03, t=80: 1.581e-04/1.606e-04, t=96: 2.370e-05/1.896e-05, t=112: 2.800e-06/2.239e-06, t=128: 5.000e-07/2.643e-07
+   independent-draw prediction for the max over 9999997 seeds: median about 139; observed 132
+   mean escape measured 20.7462 vs exact law sum_t P(t) = 20.7429 (escape = first t with e_t >= 8)
+E2.D sweep E2_sweep_1e9.txt: 999999997 seeds z0 >= 4; max escape 153; records [(4, 21), (12, 49), (93, 63), (1831, 78), (41485, 89), (116374, 91), (117085, 93), (121998, 103), (1081236, 104), (1758009, 129), (6553749, 132), (65709877, 138), (200924014, 149), (268102543, 153)]
+   share with escape > t, measured / exact word law: t=1: 1.000e+00/1.000e+00, t=2: 1.000e+00/1.000e+00, t=4: 1.000e+00/1.000e+00, t=8: 9.892e-01/9.892e-01, t=16: 6.344e-01/6.344e-01, t=24: 2.634e-01/2.634e-01, t=32: 9.547e-02/9.548e-02, t=48: 1.150e-02/1.150e-02, t=64: 1.360e-03/1.360e-03, t=80: 1.600e-04/1.606e-04, t=96: 1.807e-05/1.896e-05, t=112: 1.935e-06/2.239e-06, t=128: 2.090e-07/2.643e-07
+   independent-draw prediction for the max over 999999997 seeds: median about 173; observed 153
+   mean escape measured 20.7428 vs exact law sum_t P(t) = 20.7429 (escape = first t with e_t >= 8)

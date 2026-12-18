@@ -1,0 +1,34 @@
+K 1 m_K 3 nodes 1 classes 1 liftcheck 1
+K 2 m_K 23 nodes 3 classes 2 liftcheck 1
+K 3 m_K 23 nodes 5 classes 4 liftcheck 1
+K 4 m_K 219 nodes 13 classes 8 liftcheck 1
+K 5 m_K 219 nodes 21 classes 16 liftcheck 1
+K 6 m_K 7703 nodes 45 classes 32 liftcheck 1
+K 7 m_K 14555 nodes 79 classes 64 liftcheck 1
+K 8 m_K 38651 nodes 157 classes 128 liftcheck 1
+K 9 m_K 254427 nodes 229 classes 256 liftcheck 1
+K 10 m_K 794135 nodes 291 classes 512 liftcheck 1
+K 11 m_K 9182743 nodes 623 classes 1024 liftcheck 1
+K 12 m_K 22180087 nodes 797 classes 2048 liftcheck 1
+K 13 m_K 22180087 nodes 803 classes 4096 liftcheck 1
+K 14 m_K 22180087 nodes 1763 classes 8192 liftcheck 1
+K 15 m_K 22180087 nodes 2625 liftcheck 1
+K 16 m_K 3566845947 nodes 7111 liftcheck 1
+K 17 m_K 3566845947 nodes 11747 liftcheck 1
+K 18 m_K 3566845947 nodes 21933 liftcheck 1
+K 19 m_K 3566845947 nodes 26895 liftcheck 1
+K 20 m_K 834111842779 nodes 38319 liftcheck 1
+K 21 m_K 2482959132919 nodes 54445 liftcheck 1
+K 22 m_K 17124906769943 nodes 86407 liftcheck 1
+K 23 m_K 17124906769943 nodes 97245 liftcheck 1
+K 24 m_K 82365848662263 nodes 265843 liftcheck 1
+K 25 m_K 1859382208772315 nodes 585399 liftcheck 1
+K 26 m_K 10493823931150583 nodes 792367 liftcheck 1
+K 27 m_K 28470093226491671 nodes 962835 liftcheck 1
+K 28 m_K 28470093226491671 nodes 1251267 liftcheck 1
+K 29 m_K 936424219965042935 nodes 3175895 liftcheck 1
+K 30 m_K 1073703628846653915 nodes 4790483 liftcheck 1
+K 31 m_K 7042494894069038871 nodes 6566825 liftcheck 1
+K 32 m_K 8432907045565278683 nodes 11335317 liftcheck 1
+K 33 m_K 52195715671247126747 nodes 16197501 liftcheck 1
+K 34 m_K 344787631477960103675 nodes 31425561 liftcheck 1

@@ -1,0 +1,114 @@
+p = 3: 1535 states at depth t = 12; ord_p(2) = 2; 2^ord mod p^2 = 4 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (3^1 x 1): states with k >= 1: 1534; distinct c mod m: 2; lift-only prediction 2; every residue inside the lift set: True; FULL
+   m = 9 (3^2 x 1): states with k >= 2: 1532; distinct c mod m: 6; lift-only prediction 6; every residue inside the lift set: True; FULL
+   m = 15 (3^1 x 5): states with k >= 1: 1534; distinct c mod m: 10; lift-only prediction 10; every residue inside the lift set: True; FULL
+   m = 27 (3^3 x 1): states with k >= 3: 1526; distinct c mod m: 18; lift-only prediction 18; every residue inside the lift set: True; FULL
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 5: 3613 states at depth t = 12; ord_p(2) = 4; 2^ord mod p^2 = 16 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (5^0 x 3): states with k >= 1: 3612; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 5 (5^1 x 1): states with k >= 1: 3612; distinct c mod m: 4; lift-only prediction 4; every residue inside the lift set: True; FULL
+   m = 15 (5^1 x 3): states with k >= 1: 3612; distinct c mod m: 12; lift-only prediction 12; every residue inside the lift set: True; FULL
+   m = 21 (5^0 x 21): states with k >= 1: 3612; distinct c mod m: 21; lift-only prediction 21; every residue inside the lift set: True; FULL
+   m = 25 (5^2 x 1): states with k >= 2: 3608; distinct c mod m: 20; lift-only prediction 20; every residue inside the lift set: True; FULL
+   m = 125 (5^3 x 1): states with k >= 3: 3588; distinct c mod m: 97; lift-only prediction 100; every residue inside the lift set: True; coverage 0.970 (ord_(p^j)(2) = 100 > depth 12: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 7: 3327 states at depth t = 12; ord_p(2) = 3; 2^ord mod p^2 = 8 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (7^0 x 3): states with k >= 1: 3326; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 7 (7^1 x 1): states with k >= 1: 3326; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 21 (7^1 x 3): states with k >= 1: 3326; distinct c mod m: 9; lift-only prediction 9; every residue inside the lift set: True; FULL
+   m = 35 (7^1 x 5): states with k >= 1: 3326; distinct c mod m: 15; lift-only prediction 15; every residue inside the lift set: True; FULL
+   m = 49 (7^2 x 1): states with k >= 2: 3323; distinct c mod m: 18; lift-only prediction 21; every residue inside the lift set: True; coverage 0.857 (ord_(p^j)(2) = 21 > depth 12: not all powers of 2 reachable yet)
+   m = 343 (7^3 x 1): states with k >= 3: 3305; distinct c mod m: 84; lift-only prediction 147; every residue inside the lift set: True; coverage 0.571 (ord_(p^j)(2) = 147 > depth 12: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 9: 3978 states at depth t = 12; ord_p(2) = 6; 2^ord mod p^2 = 64 (1 would mean a self-square prime; then the lift could tighten)
+   m = 5 (3^0 x 5): states with k >= 1: 3977; distinct c mod m: 5; lift-only prediction 5; every residue inside the lift set: True; FULL
+   m = 9 (3^2 x 1): states with k >= 1: 3977; distinct c mod m: 6; lift-only prediction 6; every residue inside the lift set: True; FULL
+   m = 27 (3^3 x 1): states with k >= 2: 3971; distinct c mod m: 16; lift-only prediction 18; every residue inside the lift set: True; coverage 0.889 (ord_(p^j)(2) = 18 > depth 12: not all powers of 2 reachable yet)
+   m = 45 (3^2 x 5): states with k >= 1: 3977; distinct c mod m: 30; lift-only prediction 30; every residue inside the lift set: True; FULL
+   m = 81 (3^4 x 1): states with k >= 2: 3971; distinct c mod m: 42; lift-only prediction 54; every residue inside the lift set: True; coverage 0.778 (ord_(p^j)(2) = 54 > depth 12: not all powers of 2 reachable yet)
+   m = 729 (3^6 x 1): states with k >= 3: 3929; distinct c mod m: 180; lift-only prediction 486; every residue inside the lift set: True; coverage 0.370 (ord_(p^j)(2) = 486 > depth 12: not all powers of 2 reachable yet)
+p = 17: 4077 states at depth t = 12; ord_p(2) = 8; 2^ord mod p^2 = 256 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (17^0 x 3): states with k >= 1: 4076; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 9 (17^0 x 9): states with k >= 1: 4076; distinct c mod m: 9; lift-only prediction 9; every residue inside the lift set: True; FULL
+   m = 17 (17^1 x 1): states with k >= 1: 4076; distinct c mod m: 8; lift-only prediction 8; every residue inside the lift set: True; FULL
+   m = 51 (17^1 x 3): states with k >= 1: 4076; distinct c mod m: 24; lift-only prediction 24; every residue inside the lift set: True; FULL
+   m = 85 (17^1 x 5): states with k >= 1: 4076; distinct c mod m: 40; lift-only prediction 40; every residue inside the lift set: True; FULL
+   m = 289 (17^2 x 1): states with k >= 2: 4068; distinct c mod m: 58; lift-only prediction 136; every residue inside the lift set: True; coverage 0.426 (ord_(p^j)(2) = 136 > depth 12: not all powers of 2 reachable yet)
+   m = 4913 (17^3 x 1): states with k >= 3: 4010; distinct c mod m: 214; lift-only prediction 2312; every residue inside the lift set: True; coverage 0.093 (ord_(p^j)(2) = 2312 > depth 12: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 3: 19275 states at depth t = 16; ord_p(2) = 2; 2^ord mod p^2 = 4 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (3^1 x 1): states with k >= 1: 19274; distinct c mod m: 2; lift-only prediction 2; every residue inside the lift set: True; FULL
+   m = 9 (3^2 x 1): states with k >= 2: 19272; distinct c mod m: 6; lift-only prediction 6; every residue inside the lift set: True; FULL
+   m = 15 (3^1 x 5): states with k >= 1: 19274; distinct c mod m: 10; lift-only prediction 10; every residue inside the lift set: True; FULL
+   m = 27 (3^3 x 1): states with k >= 3: 19266; distinct c mod m: 18; lift-only prediction 18; every residue inside the lift set: True; FULL
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 5: 55727 states at depth t = 16; ord_p(2) = 4; 2^ord mod p^2 = 16 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (5^0 x 3): states with k >= 1: 55726; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 5 (5^1 x 1): states with k >= 1: 55726; distinct c mod m: 4; lift-only prediction 4; every residue inside the lift set: True; FULL
+   m = 15 (5^1 x 3): states with k >= 1: 55726; distinct c mod m: 12; lift-only prediction 12; every residue inside the lift set: True; FULL
+   m = 21 (5^0 x 21): states with k >= 1: 55726; distinct c mod m: 21; lift-only prediction 21; every residue inside the lift set: True; FULL
+   m = 25 (5^2 x 1): states with k >= 2: 55722; distinct c mod m: 20; lift-only prediction 20; every residue inside the lift set: True; FULL
+   m = 125 (5^3 x 1): states with k >= 3: 55702; distinct c mod m: 100; lift-only prediction 100; every residue inside the lift set: True; FULL
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 7: 52375 states at depth t = 16; ord_p(2) = 3; 2^ord mod p^2 = 8 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (7^0 x 3): states with k >= 1: 52374; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 7 (7^1 x 1): states with k >= 1: 52374; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 21 (7^1 x 3): states with k >= 1: 52374; distinct c mod m: 9; lift-only prediction 9; every residue inside the lift set: True; FULL
+   m = 35 (7^1 x 5): states with k >= 1: 52374; distinct c mod m: 15; lift-only prediction 15; every residue inside the lift set: True; FULL
+   m = 49 (7^2 x 1): states with k >= 2: 52371; distinct c mod m: 21; lift-only prediction 21; every residue inside the lift set: True; FULL
+   m = 343 (7^3 x 1): states with k >= 3: 52350; distinct c mod m: 124; lift-only prediction 147; every residue inside the lift set: True; coverage 0.844 (ord_(p^j)(2) = 147 > depth 16: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 9: 63256 states at depth t = 16; ord_p(2) = 6; 2^ord mod p^2 = 64 (1 would mean a self-square prime; then the lift could tighten)
+   m = 5 (3^0 x 5): states with k >= 1: 63255; distinct c mod m: 5; lift-only prediction 5; every residue inside the lift set: True; FULL
+   m = 9 (3^2 x 1): states with k >= 1: 63255; distinct c mod m: 6; lift-only prediction 6; every residue inside the lift set: True; FULL
+   m = 27 (3^3 x 1): states with k >= 2: 63249; distinct c mod m: 18; lift-only prediction 18; every residue inside the lift set: True; FULL
+   m = 45 (3^2 x 5): states with k >= 1: 63255; distinct c mod m: 30; lift-only prediction 30; every residue inside the lift set: True; FULL
+   m = 81 (3^4 x 1): states with k >= 2: 63249; distinct c mod m: 52; lift-only prediction 54; every residue inside the lift set: True; coverage 0.963 (ord_(p^j)(2) = 54 > depth 16: not all powers of 2 reachable yet)
+   m = 729 (3^6 x 1): states with k >= 3: 63197; distinct c mod m: 320; lift-only prediction 486; every residue inside the lift set: True; coverage 0.658 (ord_(p^j)(2) = 486 > depth 16: not all powers of 2 reachable yet)
+p = 17: 65122 states at depth t = 16; ord_p(2) = 8; 2^ord mod p^2 = 256 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (17^0 x 3): states with k >= 1: 65121; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 9 (17^0 x 9): states with k >= 1: 65121; distinct c mod m: 9; lift-only prediction 9; every residue inside the lift set: True; FULL
+   m = 17 (17^1 x 1): states with k >= 1: 65121; distinct c mod m: 8; lift-only prediction 8; every residue inside the lift set: True; FULL
+   m = 51 (17^1 x 3): states with k >= 1: 65121; distinct c mod m: 24; lift-only prediction 24; every residue inside the lift set: True; FULL
+   m = 85 (17^1 x 5): states with k >= 1: 65121; distinct c mod m: 40; lift-only prediction 40; every residue inside the lift set: True; FULL
+   m = 289 (17^2 x 1): states with k >= 2: 65113; distinct c mod m: 81; lift-only prediction 136; every residue inside the lift set: True; coverage 0.596 (ord_(p^j)(2) = 136 > depth 16: not all powers of 2 reachable yet)
+   m = 4913 (17^3 x 1): states with k >= 3: 65032; distinct c mod m: 469; lift-only prediction 2312; every residue inside the lift set: True; coverage 0.203 (ord_(p^j)(2) = 2312 > depth 16: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 3: 246912 states at depth t = 20; ord_p(2) = 2; 2^ord mod p^2 = 4 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (3^1 x 1): states with k >= 1: 246911; distinct c mod m: 2; lift-only prediction 2; every residue inside the lift set: True; FULL
+   m = 9 (3^2 x 1): states with k >= 2: 246909; distinct c mod m: 6; lift-only prediction 6; every residue inside the lift set: True; FULL
+   m = 15 (3^1 x 5): states with k >= 1: 246911; distinct c mod m: 10; lift-only prediction 10; every residue inside the lift set: True; FULL
+   m = 27 (3^3 x 1): states with k >= 3: 246903; distinct c mod m: 18; lift-only prediction 18; every residue inside the lift set: True; FULL
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 5: 867196 states at depth t = 20; ord_p(2) = 4; 2^ord mod p^2 = 16 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (5^0 x 3): states with k >= 1: 867195; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 5 (5^1 x 1): states with k >= 1: 867195; distinct c mod m: 4; lift-only prediction 4; every residue inside the lift set: True; FULL
+   m = 15 (5^1 x 3): states with k >= 1: 867195; distinct c mod m: 12; lift-only prediction 12; every residue inside the lift set: True; FULL
+   m = 21 (5^0 x 21): states with k >= 1: 867195; distinct c mod m: 21; lift-only prediction 21; every residue inside the lift set: True; FULL
+   m = 25 (5^2 x 1): states with k >= 2: 867191; distinct c mod m: 20; lift-only prediction 20; every residue inside the lift set: True; FULL
+   m = 125 (5^3 x 1): states with k >= 3: 867171; distinct c mod m: 100; lift-only prediction 100; every residue inside the lift set: True; FULL
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 7: 830573 states at depth t = 20; ord_p(2) = 3; 2^ord mod p^2 = 8 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (7^0 x 3): states with k >= 1: 830572; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 7 (7^1 x 1): states with k >= 1: 830572; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 21 (7^1 x 3): states with k >= 1: 830572; distinct c mod m: 9; lift-only prediction 9; every residue inside the lift set: True; FULL
+   m = 35 (7^1 x 5): states with k >= 1: 830572; distinct c mod m: 15; lift-only prediction 15; every residue inside the lift set: True; FULL
+   m = 49 (7^2 x 1): states with k >= 2: 830569; distinct c mod m: 21; lift-only prediction 21; every residue inside the lift set: True; FULL
+   m = 343 (7^3 x 1): states with k >= 3: 830548; distinct c mod m: 144; lift-only prediction 147; every residue inside the lift set: True; coverage 0.980 (ord_(p^j)(2) = 147 > depth 20: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds
+p = 9: 1009285 states at depth t = 20; ord_p(2) = 6; 2^ord mod p^2 = 64 (1 would mean a self-square prime; then the lift could tighten)
+   m = 5 (3^0 x 5): states with k >= 1: 1009284; distinct c mod m: 5; lift-only prediction 5; every residue inside the lift set: True; FULL
+   m = 9 (3^2 x 1): states with k >= 1: 1009284; distinct c mod m: 6; lift-only prediction 6; every residue inside the lift set: True; FULL
+   m = 27 (3^3 x 1): states with k >= 2: 1009278; distinct c mod m: 18; lift-only prediction 18; every residue inside the lift set: True; FULL
+   m = 45 (3^2 x 5): states with k >= 1: 1009284; distinct c mod m: 30; lift-only prediction 30; every residue inside the lift set: True; FULL
+   m = 81 (3^4 x 1): states with k >= 2: 1009278; distinct c mod m: 54; lift-only prediction 54; every residue inside the lift set: True; FULL
+   m = 729 (3^6 x 1): states with k >= 3: 1009224; distinct c mod m: 430; lift-only prediction 486; every residue inside the lift set: True; coverage 0.885 (ord_(p^j)(2) = 486 > depth 20: not all powers of 2 reachable yet)
+p = 17: 1041544 states at depth t = 20; ord_p(2) = 8; 2^ord mod p^2 = 256 (1 would mean a self-square prime; then the lift could tighten)
+   m = 3 (17^0 x 3): states with k >= 1: 1041543; distinct c mod m: 3; lift-only prediction 3; every residue inside the lift set: True; FULL
+   m = 9 (17^0 x 9): states with k >= 1: 1041543; distinct c mod m: 9; lift-only prediction 9; every residue inside the lift set: True; FULL
+   m = 17 (17^1 x 1): states with k >= 1: 1041543; distinct c mod m: 8; lift-only prediction 8; every residue inside the lift set: True; FULL
+   m = 51 (17^1 x 3): states with k >= 1: 1041543; distinct c mod m: 24; lift-only prediction 24; every residue inside the lift set: True; FULL
+   m = 85 (17^1 x 5): states with k >= 1: 1041543; distinct c mod m: 40; lift-only prediction 40; every residue inside the lift set: True; FULL
+   m = 289 (17^2 x 1): states with k >= 2: 1041535; distinct c mod m: 97; lift-only prediction 136; every residue inside the lift set: True; coverage 0.713 (ord_(p^j)(2) = 136 > depth 20: not all powers of 2 reachable yet)
+   m = 4913 (17^3 x 1): states with k >= 3: 1041438; distinct c mod m: 774; lift-only prediction 2312; every residue inside the lift set: True; coverage 0.335 (ord_(p^j)(2) = 2312 > depth 20: not all powers of 2 reachable yet)
+   |<2> mod p^j| = ord_p(2) p^(j-1) for j <= 4: True  => <2> mod p^j = all lifts of <2> mod p: the restriction lifts, it never compounds

@@ -1,0 +1,683 @@
+(h, i, j) = ( 1,  2,  3): lens k >= 6: certified 11, open 0, solutions [(8, [0, 3, 5])]; direct k < 6: [4]; 0.10 s
+(h, i, j) = ( 1,  2,  4): lens k >= 6: certified 11, open 0, solutions [(8, [2, 3, 5])]; direct k < 6: []; 0.01 s
+(h, i, j) = ( 1,  2,  5): lens k >= 6: certified 8, open 0, solutions []; direct k < 6: []; 0.00 s
+(h, i, j) = ( 1,  2,  6): lens k >= 7: certified 12, open 0, solutions [(8, [1, 4, 5])]; direct k < 7: []; 0.01 s
+(h, i, j) = ( 1,  2,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 1,  2,  8): lens k >= 9: certified 11, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 1,  2,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  2, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  2, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1,  2, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  2, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  2, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  2, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  2, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 1,  2, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  3,  4): lens k >= 6: certified 10, open 0, solutions [(6, [0, 2, 4])]; direct k < 6: []; 0.00 s
+(h, i, j) = ( 1,  3,  5): lens k >= 6: certified 10, open 0, solutions []; direct k < 6: []; 0.00 s
+(h, i, j) = ( 1,  3,  6): lens k >= 7: certified 16, open 0, solutions [(16, [0, 8, 10])]; direct k < 7: []; 0.00 s
+(h, i, j) = ( 1,  3,  7): lens k >= 8: certified 13, open 0, solutions []; direct k < 8: []; 0.03 s
+(h, i, j) = ( 1,  3,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 1,  3,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  3, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  3, 11): lens k >= 12: certified 13, open 0, solutions []; direct k < 12: []; 0.02 s
+(h, i, j) = ( 1,  3, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  3, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  3, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  3, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  3, 16): lens k >= 17: certified 16, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1,  3, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  4,  5): lens k >= 6: certified 8, open 0, solutions []; direct k < 6: []; 0.00 s
+(h, i, j) = ( 1,  4,  6): lens k >= 7: certified 16, open 0, solutions [(16, [2, 8, 10])]; direct k < 7: []; 0.01 s
+(h, i, j) = ( 1,  4,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 1,  4,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 1,  4,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  4, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  4, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1,  4, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  4, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  4, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  4, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  4, 16): lens k >= 17: certified 16, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 1,  4, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  5,  6): lens k >= 7: certified 10, open 0, solutions []; direct k < 7: []; 0.00 s
+(h, i, j) = ( 1,  5,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 1,  5,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 1,  5,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  5, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  5, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1,  5, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  5, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  5, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  5, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  5, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1,  5, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  6,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 1,  6,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 1,  6,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  6, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  6, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1,  6, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  6, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  6, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  6, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  6, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1,  6, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  7,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 1,  7,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  7, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  7, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 1,  7, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  7, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 1,  7, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  7, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  7, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1,  7, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  8,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 1,  8, 10): lens k >= 11: certified 12, open 0, solutions []; direct k < 11: []; 0.02 s
+(h, i, j) = ( 1,  8, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1,  8, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  8, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 1,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 1,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 1,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 1, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 1, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 1, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 1, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 1, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 1, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 1, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 1, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 1, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2,  3,  4): lens k >= 6: certified 14, open 0, solutions [(6, [1, 2, 4]), (10, [4, 5, 6])]; direct k < 6: []; 0.01 s
+(h, i, j) = ( 2,  3,  5): lens k >= 6: certified 10, open 0, solutions [(6, [0, 3, 4])]; direct k < 6: []; 0.00 s
+(h, i, j) = ( 2,  3,  6): lens k >= 7: certified 19, open 0, solutions [(8, [2, 4, 5]), (16, [1, 8, 10])]; direct k < 7: []; 0.01 s
+(h, i, j) = ( 2,  3,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 2,  3,  8): lens k >= 9: certified 11, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 2,  3,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 2,  3, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 2,  3, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 2,  3, 12): lens k >= 13: certified 15, open 0, solutions [(14, [4, 6, 9])]; direct k < 13: []; 0.01 s
+(h, i, j) = ( 2,  3, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2,  3, 14): lens k >= 15: certified 15, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 2,  3, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2,  3, 16): lens k >= 17: certified 16, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 2,  3, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2,  4,  5): lens k >= 6: certified 10, open 0, solutions [(6, [2, 3, 4])]; direct k < 6: []; 0.01 s
+(h, i, j) = ( 2,  4,  6): lens k >= 7: certified 8, open 0, solutions []; direct k < 7: []; 0.00 s
+(h, i, j) = ( 2,  4,  7): lens k >= 8: certified 15, open 0, solutions [(11, [0, 2, 7])]; direct k < 8: []; 0.01 s
+(h, i, j) = ( 2,  4,  8): lens k >= 9: certified 10, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 2,  4,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.01 s
+(h, i, j) = ( 2,  4, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 2,  4, 11): lens k >= 12: certified 13, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 2,  4, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 2,  4, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2,  4, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2,  4, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2,  4, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2,  4, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2,  5,  6): lens k >= 7: certified 18, open 0, solutions [(16, [3, 8, 10])]; direct k < 7: []; 0.01 s
+(h, i, j) = ( 2,  5,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 2,  5,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 2,  5,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 2,  5, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 2,  5, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 2,  5, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 2,  5, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2,  5, 14): lens k >= 15: certified 14, open 0, solutions []; direct k < 15: []; 0.03 s
+(h, i, j) = ( 2,  5, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2,  5, 16): lens k >= 17: certified 16, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 2,  5, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2,  6,  7): lens k >= 8: certified 11, open 0, solutions []; direct k < 8: []; 0.01 s
+(h, i, j) = ( 2,  6,  8): lens k >= 9: certified 12, open 0, solutions [(9, [3, 4, 6])]; direct k < 9: []; 0.01 s
+(h, i, j) = ( 2,  6,  9): lens k >= 10: certified 12, open 0, solutions []; direct k < 10: []; 0.01 s
+(h, i, j) = ( 2,  6, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 2,  6, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 2,  6, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 2,  6, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2,  6, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2,  6, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 2,  6, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 2,  6, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 2,  7,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 2,  7,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 2,  7, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 2,  7, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 2,  7, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 2,  7, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2,  7, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 2,  7, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2,  7, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2,  7, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2,  8,  9): lens k >= 10: certified 12, open 0, solutions []; direct k < 10: []; 0.01 s
+(h, i, j) = ( 2,  8, 10): lens k >= 11: certified 14, open 0, solutions [(13, [6, 7, 8])]; direct k < 11: []; 0.02 s
+(h, i, j) = ( 2,  8, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 2,  8, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 2,  8, 13): lens k >= 14: certified 14, open 0, solutions []; direct k < 14: []; 0.02 s
+(h, i, j) = ( 2,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 2,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 2,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 2,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 2,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 2, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 2, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 2, 10, 13): lens k >= 14: certified 14, open 0, solutions []; direct k < 14: []; 0.03 s
+(h, i, j) = ( 2, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 2, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 2, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 2, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 2, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 2, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 2, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 2, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3,  4,  5): lens k >= 6: certified 8, open 0, solutions []; direct k < 6: []; 0.01 s
+(h, i, j) = ( 3,  4,  6): lens k >= 7: certified 8, open 0, solutions []; direct k < 7: []; 0.00 s
+(h, i, j) = ( 3,  4,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 3,  4,  8): lens k >= 9: certified 13, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 3,  4,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 3,  4, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 3,  4, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 3,  4, 12): lens k >= 13: certified 13, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 3,  4, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3,  4, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3,  4, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3,  4, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3,  4, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3,  5,  6): lens k >= 7: certified 8, open 0, solutions []; direct k < 7: []; 0.00 s
+(h, i, j) = ( 3,  5,  7): lens k >= 8: certified 14, open 0, solutions [(11, [1, 3, 7])]; direct k < 8: []; 0.01 s
+(h, i, j) = ( 3,  5,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 3,  5,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.01 s
+(h, i, j) = ( 3,  5, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 3,  5, 11): lens k >= 12: certified 13, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 3,  5, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 3,  5, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 3,  5, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3,  5, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3,  5, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3,  5, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3,  6,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 3,  6,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 3,  6,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 3,  6, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 3,  6, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 3,  6, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 3,  6, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3,  6, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3,  6, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3,  6, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3,  6, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3,  7,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 3,  7,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 3,  7, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 3,  7, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 3,  7, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 3,  7, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3,  7, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3,  7, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3,  7, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3,  7, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 3,  8,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 3,  8, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 3,  8, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 3,  8, 12): lens k >= 13: certified 13, open 0, solutions []; direct k < 13: []; 0.02 s
+(h, i, j) = ( 3,  8, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 3,  9, 11): lens k >= 12: certified 13, open 0, solutions []; direct k < 12: []; 0.02 s
+(h, i, j) = ( 3,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 3,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 3, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 3, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 3, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 3, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 3, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 3, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 3, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 3, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 3, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 3, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4,  5,  6): lens k >= 7: certified 8, open 0, solutions []; direct k < 7: []; 0.00 s
+(h, i, j) = ( 4,  5,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 4,  5,  8): lens k >= 9: certified 13, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 4,  5,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 4,  5, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 4,  5, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 4,  5, 12): lens k >= 13: certified 13, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 4,  5, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4,  5, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 4,  5, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4,  5, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 4,  5, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4,  6,  7): lens k >= 8: certified 11, open 0, solutions []; direct k < 8: []; 0.01 s
+(h, i, j) = ( 4,  6,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 4,  6,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.01 s
+(h, i, j) = ( 4,  6, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 4,  6, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 4,  6, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 4,  6, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 4,  6, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 4,  6, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 4,  6, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 4,  6, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 4,  7,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 4,  7,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 4,  7, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 4,  7, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 4,  7, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 4,  7, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4,  7, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 4,  7, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4,  7, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 4,  7, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4,  8,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.01 s
+(h, i, j) = ( 4,  8, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 4,  8, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 4,  8, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 4,  8, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 4,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 4,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 4,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 4,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 4,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 4,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 4,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 4, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 4, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 4, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 4, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 4, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 4, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 4, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 4, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 4, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 4, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 4, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 4, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 4, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 4, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 4, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 4, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 4, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 4, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5,  6,  7): lens k >= 8: certified 8, open 0, solutions []; direct k < 8: []; 0.00 s
+(h, i, j) = ( 5,  6,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 5,  6,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 5,  6, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 5,  6, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 5,  6, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 5,  6, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5,  6, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5,  6, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5,  6, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5,  6, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5,  7,  8): lens k >= 9: certified 8, open 0, solutions []; direct k < 9: []; 0.00 s
+(h, i, j) = ( 5,  7,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 5,  7, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 5,  7, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 5,  7, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 5,  7, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5,  7, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5,  7, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5,  7, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5,  7, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5,  8,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 5,  8, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 5,  8, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 5,  8, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 5,  8, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 5,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 5,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 5,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 5,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 5,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 5, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 5, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 5, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 5, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 5, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 5, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 5, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 5, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6,  7,  8): lens k >= 9: certified 11, open 0, solutions []; direct k < 9: []; 0.01 s
+(h, i, j) = ( 6,  7,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 6,  7, 10): lens k >= 11: certified 9, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 6,  7, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 6,  7, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 6,  7, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 6,  7, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 6,  7, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 6,  7, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 6,  7, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6,  8,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 6,  8, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 6,  8, 11): lens k >= 12: certified 13, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 6,  8, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 6,  8, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 6,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 6,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 6,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 6,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 6,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 6,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 6,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 6,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 6,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 6,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 6,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 6, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 6, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 6, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 6, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 6, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 6, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 6, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 6, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 6, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 6, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 6, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 6, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 6, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 6, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 6, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 6, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 6, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 6, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 6, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 6, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 6, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 6, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7,  8,  9): lens k >= 10: certified 8, open 0, solutions []; direct k < 10: []; 0.00 s
+(h, i, j) = ( 7,  8, 10): lens k >= 11: certified 13, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 7,  8, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 7,  8, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 7,  8, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 7,  8, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 7,  8, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 7,  8, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 7,  8, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.00 s
+(h, i, j) = ( 7,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 7,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 7,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 7,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 7,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 7,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 7,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 7, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 7, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 7, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 7, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 7, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 7, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 7, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 7, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 7, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 7, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 7, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 7, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 7, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 7, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 7, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 7, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 7, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 7, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 7, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 7, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 7, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 7, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 7, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 8,  9, 10): lens k >= 11: certified 8, open 0, solutions []; direct k < 11: []; 0.01 s
+(h, i, j) = ( 8,  9, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.01 s
+(h, i, j) = ( 8,  9, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 8,  9, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 8,  9, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 8,  9, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 8,  9, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 8,  9, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 8, 10, 11): lens k >= 12: certified 15, open 0, solutions [(14, [1, 3, 9])]; direct k < 12: []; 0.01 s
+(h, i, j) = ( 8, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 8, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 8, 10, 14): lens k >= 15: certified 15, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 8, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 8, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 8, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 8, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 8, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 8, 11, 14): lens k >= 15: certified 15, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 8, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 8, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 8, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 8, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 8, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 8, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 8, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 8, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 8, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 8, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 8, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 8, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 8, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 8, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 8, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 8, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 8, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 8, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 9, 10, 11): lens k >= 12: certified 8, open 0, solutions []; direct k < 12: []; 0.00 s
+(h, i, j) = ( 9, 10, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.01 s
+(h, i, j) = ( 9, 10, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 9, 10, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 9, 10, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 9, 10, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = ( 9, 10, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 9, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = ( 9, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.01 s
+(h, i, j) = ( 9, 11, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 9, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 9, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 9, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 9, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = ( 9, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = ( 9, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 9, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 9, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 9, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = ( 9, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = ( 9, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 9, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = ( 9, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = ( 9, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 9, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 9, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = ( 9, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = ( 9, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (10, 11, 12): lens k >= 13: certified 8, open 0, solutions []; direct k < 13: []; 0.00 s
+(h, i, j) = (10, 11, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = (10, 11, 14): lens k >= 15: certified 15, open 0, solutions []; direct k < 15: []; 0.01 s
+(h, i, j) = (10, 11, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (10, 11, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (10, 11, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (10, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = (10, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = (10, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (10, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (10, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (10, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = (10, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (10, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (10, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (10, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (10, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (10, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (10, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (10, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = (10, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = (11, 12, 13): lens k >= 14: certified 8, open 0, solutions []; direct k < 14: []; 0.00 s
+(h, i, j) = (11, 12, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = (11, 12, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (11, 12, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.01 s
+(h, i, j) = (11, 12, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (11, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = (11, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (11, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (11, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (11, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (11, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (11, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (11, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (11, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (11, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (12, 13, 14): lens k >= 15: certified 8, open 0, solutions []; direct k < 15: []; 0.00 s
+(h, i, j) = (12, 13, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (12, 13, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (12, 13, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (12, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.01 s
+(h, i, j) = (12, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (12, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (12, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (12, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (12, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.01 s
+(h, i, j) = (13, 14, 15): lens k >= 16: certified 8, open 0, solutions []; direct k < 16: []; 0.00 s
+(h, i, j) = (13, 14, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (13, 14, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (13, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (13, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (13, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (14, 15, 16): lens k >= 17: certified 8, open 0, solutions []; direct k < 17: []; 0.00 s
+(h, i, j) = (14, 15, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (14, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+(h, i, j) = (15, 16, 17): lens k >= 18: certified 8, open 0, solutions []; direct k < 18: []; 0.00 s
+TOTAL: 680 slices, open leaves 0, solutions [(1, 2, 3, 4), (1, 2, 3, (8, [0, 3, 5])), (1, 2, 4, (8, [2, 3, 5])), (1, 2, 6, (8, [1, 4, 5])), (1, 3, 4, (6, [0, 2, 4])), (1, 3, 6, (16, [0, 8, 10])), (1, 4, 6, (16, [2, 8, 10])), (2, 3, 4, (6, [1, 2, 4])), (2, 3, 4, (10, [4, 5, 6])), (2, 3, 5, (6, [0, 3, 4])), (2, 3, 6, (8, [2, 4, 5])), (2, 3, 6, (16, [1, 8, 10])), (2, 3, 12, (14, [4, 6, 9])), (2, 4, 5, (6, [2, 3, 4])), (2, 4, 7, (11, [0, 2, 7])), (2, 5, 6, (16, [3, 8, 10])), (2, 6, 8, (9, [3, 4, 6])), (2, 8, 10, (13, [6, 7, 8])), (3, 5, 7, (11, [1, 3, 7])), (8, 10, 11, (14, [1, 3, 9]))]
+VALUES: [31, 91, 93, 109, 117, 271, 279, 327, 333, 837, 1053, 2197, 2217, 9477, 19713, 20493, 65611, 65613, 65619, 65637]
+3.0 s

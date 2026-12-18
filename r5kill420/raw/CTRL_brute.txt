@@ -1,0 +1,32 @@
+a=0 Atriples(sorted)=2868 count=1547616 witness x=(1,1,47) c=(4,18,26) recheck=OK
+a=6 Atriples(sorted)=880 count=50103 witness x=(0,26,9) c=(32,6,14) recheck=OK
+a=12 Atriples(sorted)=2868 count=763434 witness x=(2,2,26) c=(0,36,12) recheck=OK
+a=18 Atriples(sorted)=880 count=50103 witness x=(0,26,45) c=(8,6,38) recheck=OK
+TOTAL count=2411256 alive_a=4 of 4
+a=0: 1547616
+a=6: 50103
+a=12: 763434
+a=18: 50103
+total 2411256
+a=0 Atriples(sorted)=210 count=1547616 witness x=(0,0,0) c=(0,0,0) recheck=OK
+a=6 Atriples(sorted)=74 count=50103 witness x=(10,41,41) c=(10,40,10) recheck=OK
+a=12 Atriples(sorted)=210 count=763434 witness x=(0,0,0) c=(0,24,24) recheck=OK
+a=18 Atriples(sorted)=74 count=50103 witness x=(0,6,33) c=(0,14,38) recheck=OK
+a=3 Atriples(sorted)=74 count=50103 witness x=(0,7,28) c=(0,2,26) recheck=OK
+TOTAL count=2461359 alive_a=5 of 5
+a=0: 1547616
+a=6: 50103
+a=12: 763434
+a=18: 50103
+a=3: 50103
+total 2461359
+a=0 Atriples(sorted)=164 count=36645200 witness x=(0,0,0) c=(0,0,0) recheck=OK
+a=10 Atriples(sorted)=163 count=5414415 witness x=(0,0,6) c=(12,2,61) recheck=OK
+a=20 Atriples(sorted)=164 count=13986155 witness x=(0,0,32) c=(0,8,56) recheck=OK
+a=30 Atriples(sorted)=163 count=5522790 witness x=(0,0,14) c=(4,10,61) recheck=OK
+TOTAL count=61568560 alive_a=4 of 4
+a=0: 36645200
+a=10: 5414415
+a=20: 13986155
+a=30: 5522790
+total 61568560

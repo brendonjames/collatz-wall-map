@@ -1,0 +1,40 @@
+== NF 3 mask 15 CP 1 plant 5 41 97 18 25 71
+PLANT joint tuples mod 13920: 3
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 1
+SURVIVOR a=5 b=41 gamma=97 joint tuples 3 (mod 13920) refine pairs 1
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 3 tuples; after refine at 97 + 414721: 1
+== NF 3 mask 15 CP 1 plant 13 29 100001 21 34 401
+PLANT joint tuples mod 13920: 4
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 2
+SURVIVOR a=13 b=29 gamma=34465 joint tuples 4 (mod 13920) refine pairs 2
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 4 tuples; after refine at 97 + 414721: 1
+== NF 3 mask 15 CP 0 plant 2 6 70000 19 20 23
+PLANT joint tuples mod 13920: 8
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 2
+SURVIVOR a=2 b=6 gamma=4464 joint tuples 8 (mod 13920) refine pairs 2
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 8 tuples; after refine at 97 + 414721: 1
+== NF 3 mask 15 CP 0 plant 131076 8 10 40 1001 3003
+PLANT joint tuples mod 13920: 3
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 1
+SURVIVOR a=4 b=8 gamma=10 joint tuples 3 (mod 13920) refine pairs 1
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 3 tuples; after refine at 97 + 414721: 1
+== NF 2 mask 7 CP 1 plant 5 41 97 18 25
+PLANT joint tuples mod 13920: 1
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 1
+SURVIVOR a=5 b=41 gamma=97 joint tuples 1 (mod 13920) refine pairs 1
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 1 tuples; after refine at 97 + 414721: 1
+== NF 2 mask 7 CP 1 plant 13 29 100001 21 34
+PLANT joint tuples mod 13920: 1
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 1
+SURVIVOR a=13 b=29 gamma=34465 joint tuples 1 (mod 13920) refine pairs 1
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 1 tuples; after refine at 97 + 414721: 1
+== NF 2 mask 7 CP 0 plant 2 6 70000 19 20
+PLANT joint tuples mod 13920: 1
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 1
+SURVIVOR a=2 b=6 gamma=4464 joint tuples 1 (mod 13920) refine pairs 1
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 1 tuples; after refine at 97 + 414721: 1
+== NF 2 mask 7 CP 0 plant 131076 8 10 40 1001
+PLANT joint tuples mod 13920: 1
+PLANT refine (97, 414721) surviving (lift, tuple) pairs: 1
+SURVIVOR a=4 b=8 gamma=10 joint tuples 1 (mod 13920) refine pairs 1
+stage-1 survivors 1; joint survivors (clock 13920) 1 with 1 tuples; after refine at 97 + 414721: 1

@@ -1,0 +1,3 @@
+INTEGER SlSlSlSlSlSl C=0
+INTEGER lSlSlSlSlSlS C=0
+PAIR 30 18 D=686321335 cosets=4274 words=1438976 integer_pts=2 mean_rho=0.500000 sparse(<1/5)=0 below0.0783=0 min_rho=0.452381 word=SlSSLLSLSSLl C=305409134

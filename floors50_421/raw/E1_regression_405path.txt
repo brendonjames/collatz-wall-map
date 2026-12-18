@@ -1,0 +1,11 @@
+== regression: 371 stage 2 (77725 kept residues, L = 78) re-run at T = 52
+L 78 v2 3 lifts per residue 22607 residues 77725 cells 1757129075
+ per-residue min joint bound: 46:830 48:3328 50:10627 52:24810 54:24246 56:11522 58:2257 60:102 62:3
+ survivors below 52: 16360   NewMod 39790525525565592960
+== L = 108 on the 4158 cells below 50 (T = 52)
+L 108 v2 4 lifts per residue 551853 residues 4158 cells 2294604774
+ per-residue min joint bound: 56:4 58:4 60:15 62:84 64:147 66:632 68:1059 70:1172 72:793 74:227 76:20 78:1
+ survivors below 52: 0
+== L = 108 on the 12202 cells at 50-51 (T = 52)
+ per-residue min joint bound: 58:25 60:67 62:161 64:696 66:1498 68:3078 70:3497 72:2377 74:669 76:113 78:21
+ survivors below 52: 0

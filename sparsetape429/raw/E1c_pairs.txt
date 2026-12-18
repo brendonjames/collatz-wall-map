@@ -1,0 +1,17 @@
+contracting pairs Kb<=250: 19670; with some divisor of period<=1000: 16208
+pairs with an exact tape rho<1/5: 429;  rho<0.0783: 16
+pairs whose verdict leans on unsolved hard rows (no exact sparse found): 17
+density histogram (rho<1/5): [('1/10', 3), ('1/11', 10), ('1/13', 13), ('1/15', 1), ('1/18', 2), ('1/6', 88), ('1/7', 133), ('1/8', 3), ('1/9', 162), ('4/25', 4), ('7/36', 9), ('7/48', 1)]
+  (24, 12) 1/6 period 12 G 455
+  (27, 12) 1/9 period 9 G 511
+  (30, 18) 1/7 period 7 G 127
+  (36, 12) 1/9 period 9 G 511
+  (36, 18) 7/36 period 36 G 63973
+  (37, 18) 1/7 period 7 G 127
+  (44, 18) 1/7 period 7 G 127
+  (45, 12) 1/9 period 9 G 511
+  (45, 24) 1/9 period 9 G 511
+  (48, 12) 1/6 period 12 G 455
+  (48, 24) 1/6 period 12 G 455
+  (51, 18) 1/7 period 7 G 127
+sparsest overall: [(180, 108), (216, 108), (240, 150), (114, 70), (127, 70), (140, 70), (153, 70), (166, 70), (179, 70), (192, 70)] ['1/18', '1/18', '1/15', '1/13', '1/13', '1/13', '1/13', '1/13', '1/13', '1/13']

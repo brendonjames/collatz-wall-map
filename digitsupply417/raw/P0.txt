@@ -1,0 +1,12 @@
+P0.1  s_min(m) (frontslice370, m = 1..86, every witness re-run as a positive integer through m relay steps) and tau_m* (relaytree410, m <= 30):
+      identical on m = 1..30: True.  They are the same quantity: the least binary weight of a positive integer that survives m steps.
+      min tilt exponent over depth-d nodes of the key3golden415 tree equals s_min(d) for d = 1..28: True
+
+P0.2  nilpotency radius M(w) = max{m : s_min(m) <= w} (a weight-w input survives at most M(w) steps):
+      1:0  2:1  3:1  4:3  5:3  6:5  7:5  8:7  9:8  10:10  11:12  12:13  13:14  14:16  15:17  16:19  17:21  18:23  19:24  20:26  21:27  22:30  23:32  24:33  25:34  26:37  27:40  28:40  29:41  30:43  31:45  32:49  33:51  34:52  35:54  36:56  37:57  38:57  39:61  40:62  41:66  42:67  43:69  44:70  45:72  46:75  47:75  48:78  49:78  50:81  51:82  52:85
+      M(52) = 85 and s_min(86) = 53 (UNSAT certificate), so every M(w <= 52) is exact; s_min is non-decreasing (PROVED in 400).
+      steps per extra bit: w 10..20: 1.60, 20..30: 1.70, 30..40: 1.90, 40..52: 1.92   (overall M(52)/52 = 1.635)
+
+P0.3  controls: B32P y0 = 7 (weight 3, digits 7,0,0,...) is a fixed point of the free 7-branch: 1000 steps True -> M_B32P(3) = inf
+      TWIN98: every z0 = 2^k (weight 1) increases forever (9z + d > 8z for z >= 4), checked k = 2..39 x 300 steps: True -> M(1) = inf
+      B5 (full map with halving): 37 -> [47, 59, 74, 37] returns to 37: True; weight(37) = 3 -> M_full(3) = inf

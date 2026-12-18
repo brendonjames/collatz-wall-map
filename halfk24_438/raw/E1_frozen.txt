@@ -1,0 +1,63 @@
+== N[m][w], w <= 18, m up to 202
+sum_m N[m][w] = 387's nodes(w) for w = 1..10, 12, 14, 16, 18: True
+cross-check vs 388's class counts (m <= 60, w <= 18): 687 of 687 cells agree
+
+frontier s_min(m) from the table (w <= 18): first m reaching s: {1: 1, 2: 4, 3: 10, 4: 22, 5: 36, 6: 47, 7: 66, 8: 74, 9: 86, 10: 96, 11: 114, 12: 117, 13: 127, 14: 134, 15: 150, 16: 165, 17: 172, 18: 187}
+
+ rho  | window m | measured rate (Z_b/Z_a)^(1/(b-a)) | coin (3/4)(1+rho) | frozen rho^c* | top-weight share at m=b
+ 0.0156 | 20..40 | 0.68439 | 0.76172 | 0.70607 | 8.7e-19
+ 0.0156 | 40..60 | 0.78261 | 0.76172 | 0.70607 | 2.7e-15
+ 0.0156 | 60..80 | 0.68480 | 0.76172 | 0.70607 | 6.6e-12
+ 0.0156 | 40..80 | 0.73207 | 0.76172 | 0.70607 | 6.6e-12
+ 0.0312 | 20..40 | 0.73507 | 0.77344 | 0.74824 | 6.1e-15
+ 0.0312 | 40..60 | 0.80854 | 0.77344 | 0.74824 | 9.8e-12
+ 0.0312 | 60..80 | 0.73566 | 0.77344 | 0.74824 | 5.7e-09
+ 0.0312 | 40..80 | 0.77124 | 0.77344 | 0.74824 | 5.7e-09
+ 0.0625 | 20..40 | 0.79153 | 0.79688 | 0.79292 | 3.6e-11
+ 0.0625 | 40..60 | 0.83504 | 0.79688 | 0.79292 | 3.1e-08
+ 0.0625 | 60..80 | 0.79147 | 0.79688 | 0.79292 | 4.1e-06
+ 0.0625 | 40..80 | 0.81296 | 0.79688 | 0.79292 | 4.1e-06
+ 0.0833 | 20..40 | 0.81747 | 0.81250 | 0.81224 | 1.2e-09
+ 0.0833 | 40..60 | 0.84712 | 0.81250 | 0.81224 | 7.8e-07
+ 0.0833 | 60..80 | 0.81616 | 0.81250 | 0.81224 | 5.7e-05
+ 0.0833 | 40..80 | 0.83150 | 0.81250 | 0.81224 | 5.7e-05
+ 0.0800 | 20..40 | 0.81367 | 0.81000 | 0.80947 | 7.5e-10
+ 0.0800 | 40..60 | 0.84531 | 0.81000 | 0.80947 | 4.9e-07
+ 0.0800 | 60..80 | 0.81260 | 0.81000 | 0.80947 | 3.9e-05
+ 0.0800 | 40..80 | 0.82880 | 0.81000 | 0.80947 | 3.9e-05
+ 0.1000 | 20..40 | 0.83504 | 0.82500 | 0.82473 | 1.1e-08
+ 0.1000 | 40..60 | 0.85580 | 0.82500 | 0.82473 | 5.7e-06
+ 0.1000 | 60..80 | 0.83227 | 0.82500 | 0.82473 | 2.8e-04
+ 0.1000 | 40..80 | 0.84395 | 0.82500 | 0.82473 | 2.8e-04
+ 0.1250 | 20..40 | 0.85813 | 0.84375 | 0.84028 | 1.5e-07
+ 0.1250 | 40..60 | 0.86851 | 0.84375 | 0.84028 | 5.9e-05
+ 0.1250 | 60..80 | 0.85265 | 0.84375 | 0.84028 | 1.8e-03
+ 0.1250 | 40..80 | 0.86054 | 0.84375 | 0.84028 | 1.8e-03
+
+rho_f = c*/(1 - c*) = 0.0913
+
+share of Z_80(rho) held by the frontier weight s_min(80) and the next one:
+  rho = 0.0156: s_min(80) = 8, N[80][s] = 2, share 0.849, next 0.139
+  rho = 0.0312: s_min(80) = 8, N[80][s] = 2, share 0.720, next 0.236
+  rho = 0.0625: s_min(80) = 8, N[80][s] = 2, share 0.509, next 0.334
+  rho = 0.1000: s_min(80) = 8, N[80][s] = 2, share 0.317, next 0.333
+
+local decomposition over m = 40..80 at rho = 1/32: rate = rho^(Delta s / 40) * (frontier multiplicity growth)
+  mean weight under rho = 1/32: m = 40: 5.318, 60: 6.246, 80: 8.333;  slope 0.07538 per step vs c* = 0.083687
+
+frozen-edge test: measured rate vs rho^(slope of s_min over the same window)  (frontier jumps at the 'first m' values above)
+  [36,74] slope 0.0789 (1/slope 12.67) rho = 1/256: measured 0.64748  rho^slope 0.64547  rho^c* 0.62873  top-share 1.8e-18
+  [36,74] slope 0.0789 (1/slope 12.67) rho = 1/64: measured 0.72240  rho^slope 0.72012  rho^c* 0.70607  top-share 1.8e-12
+  [36,74] slope 0.0789 (1/slope 12.67) rho = 1/32: measured 0.76319  rho^slope 0.76063  rho^c* 0.74824  top-share 1.7e-09
+  [36,114] slope 0.0769 (1/slope 13.00) rho = 1/256: measured 0.64153  rho^slope 0.65276  rho^c* 0.62873  top-share 8.1e-12
+  [36,114] slope 0.0769 (1/slope 13.00) rho = 1/64: measured 0.71463  rho^slope 0.72621  rho^c* 0.70607  top-share 1.1e-07
+  [36,114] slope 0.0769 (1/slope 13.00) rho = 1/32: measured 0.75508  rho^slope 0.76598  rho^c* 0.74824  top-share 1.2e-05
+  [36,150] slope 0.0877 (1/slope 11.40) rho = 1/256: measured 0.61439  rho^slope 0.61482  rho^c* 0.62873  top-share 7.2e-05
+  [36,150] slope 0.0877 (1/slope 11.40) rho = 1/64: measured 0.69481  rho^slope 0.69433  rho^c* 0.70607  top-share 3.7e-03
+  [36,150] slope 0.0877 (1/slope 11.40) rho = 1/32: measured 0.73973  rho^slope 0.73785  rho^c* 0.74824  top-share 2.3e-02
+  [36,187] slope 0.0861 (1/slope 11.62) rho = 1/256: measured 0.61915  rho^slope 0.62039  rho^c* 0.62873  top-share 1.0e+00
+  [36,187] slope 0.0861 (1/slope 11.62) rho = 1/64: measured 0.69741  rho^slope 0.69904  rho^c* 0.70607  top-share 1.0e+00
+  [36,187] slope 0.0861 (1/slope 11.62) rho = 1/32: measured 0.73996  rho^slope 0.74202  rho^c* 0.74824  top-share 1.0e+00
+  [47,187] slope 0.0857 (1/slope 11.67) rho = 1/256: measured 0.62089  rho^slope 0.62170  rho^c* 0.62873  top-share 1.0e+00
+  [47,187] slope 0.0857 (1/slope 11.67) rho = 1/64: measured 0.69880  rho^slope 0.70014  rho^c* 0.70607  top-share 1.0e+00
+  [47,187] slope 0.0857 (1/slope 11.67) rho = 1/32: measured 0.74095  rho^slope 0.74300  rho^c* 0.74824  top-share 1.0e+00

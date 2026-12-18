@@ -1,0 +1,49 @@
+E1.1  single-letter run law (PROVED): on the 3-branch, (9y+5)/8 + 5 = 9(y+5)/8, so g = y + 5 is multiplied by 9/8 and stays on the
+      3-branch while 8 | g; likewise g = y + 9 on the 7-branch.  A run on one letter from g with v = v2(g) has length exactly floor(v/3).
+      checked on every y = 3 mod 4 below 2^20: 262144 runs, 0 exceptions
+
+E1.2  the brief's ceiling "consecutive free steps <= floor(max(v2(y+5), v2(y+9))/3)" is FALSE once the letter may switch:
+      y = 23: v2(28) = 2, v2(32) = 5, ceiling 1; actual free run 3 (23 -> 27 -> 31 -> 36).
+      violations among y = 3 mod 4 below 2^16: 2340 of 16384
+
+E1.3  the exact free-run ladder (free417.c, branch and bound, u128): m_K = least positive y with K consecutive free steps
+      K= 1  m_K =                        3  log2 =   1.58  log2/K = 1.585
+      K= 2  m_K =                       23  log2 =   4.52  log2/K = 2.262
+      K= 3  m_K =                       23  log2 =   4.52  log2/K = 1.508
+      K= 4  m_K =                      219  log2 =   7.77  log2/K = 1.944
+      K= 5  m_K =                      219  log2 =   7.77  log2/K = 1.555
+      K= 6  m_K =                     7703  log2 =  12.91  log2/K = 2.152
+      K= 7  m_K =                    14555  log2 =  13.83  log2/K = 1.976
+      K= 8  m_K =                    38651  log2 =  15.24  log2/K = 1.905
+      K= 9  m_K =                   254427  log2 =  17.96  log2/K = 1.995
+      K=10  m_K =                   794135  log2 =  19.60  log2/K = 1.960
+      K=11  m_K =                  9182743  log2 =  23.13  log2/K = 2.103
+      K=12  m_K =                 22180087  log2 =  24.40  log2/K = 2.034
+      K=13  m_K =                 22180087  log2 =  24.40  log2/K = 1.877
+      K=14  m_K =                 22180087  log2 =  24.40  log2/K = 1.743
+      K=15  m_K =                 22180087  log2 =  24.40  log2/K = 1.627
+      K=16  m_K =               3566845947  log2 =  31.73  log2/K = 1.983
+      K=17  m_K =               3566845947  log2 =  31.73  log2/K = 1.867
+      K=18  m_K =               3566845947  log2 =  31.73  log2/K = 1.763
+      K=19  m_K =               3566845947  log2 =  31.73  log2/K = 1.670
+      K=20  m_K =             834111842779  log2 =  39.60  log2/K = 1.980
+      K=21  m_K =            2482959132919  log2 =  41.18  log2/K = 1.961
+      K=22  m_K =           17124906769943  log2 =  43.96  log2/K = 1.998
+      K=23  m_K =           17124906769943  log2 =  43.96  log2/K = 1.911
+      K=24  m_K =           82365848662263  log2 =  46.23  log2/K = 1.926
+      K=25  m_K =         1859382208772315  log2 =  50.72  log2/K = 2.029
+      K=26  m_K =        10493823931150583  log2 =  53.22  log2/K = 2.047
+      K=27  m_K =        28470093226491671  log2 =  54.66  log2/K = 2.024
+      K=28  m_K =        28470093226491671  log2 =  54.66  log2/K = 1.952
+      K=29  m_K =       936424219965042935  log2 =  59.70  log2/K = 2.059
+      K=30  m_K =      1073703628846653915  log2 =  59.90  log2/K = 1.997
+      K=31  m_K =      7042494894069038871  log2 =  62.61  log2/K = 2.020
+      K=32  m_K =      8432907045565278683  log2 =  62.87  log2/K = 1.965
+      K=33  m_K =     52195715671247126747  log2 =  65.50  log2/K = 1.985
+      K=34  m_K =    344787631477960103675  log2 =  68.22  log2/K = 2.007
+      every K <= 34 has m_K >= 2^(1.5 K) (tight at K = 3: 23 >= 22.6): True.  Consequence (COMPUTER-ASSISTED):
+      every positive y < m_35 runs at most floor(log2(y)/1.5) consecutive free steps.
+      least-squares log2 m_K = 2.017 K + -1.16; the counting model (2^(K-1) classes among 2^(3K-1) residues) says slope 2.
+      |F_K mod 2^(3K-1)| = 2^(K-1) for K = 1..14: True (every class lifts to exactly 2 of 8)
+      control B32P: m_K = [3, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7] -> 7 for every K >= 2 (the positive ghost is free forever)
+      brute force over y < 2^22 reproduces m_K for every K it reaches: True

@@ -1,0 +1,7 @@
+C1: engine = 392 automaton for S_open and S_closed, n <= 30: True
+C2: memo-free brute force = engine on 12 of 12 (width/ratio, open/closed) cases
+C3: pattern formula = 392 drip (n <= 200) and 62/27 - (2/9) S_101 = 392 ratio to 54 decimals: True
+C4a: off-resonance nudges (13/27 + 1e-6, 1/2 - 1e-6) give closed = open: True
+C4b: planted memo key mod q^(r-1) changes the closed counts: True
+C4c: dropping beta3 breaks agreement with the automaton (3 positions): True
+CONTROLS ALL PASS

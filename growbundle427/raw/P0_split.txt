@@ -1,0 +1,31 @@
+== (1) the split identity J = sum_c omega_c I^W(alpha D_c), random alpha, A0 = 1, 2
+   32 checks, max relative error 2.57e-15; sum_t W = 3^(k-h) 6^(h-1) exactly in every case
+
+== (2)-(3) kappa_k = max over alpha (mod 3^h) and unit delta of |I^W_alpha(delta)| / sum W; rigorous bound rho_k <= 2^(k-h) kappa_k
+   k  h   kappa_k     2^(k-h) kappa_k   406 measured rho_k   unweighted max|I|/3^(k-1)   secs
+   3  2   0.614362      1.228724         0.606             0.509004             0
+   4  3   0.518982      1.037964         0.504             0.316380             0
+   5  3   0.419226      1.676905         0.409             0.188641             0
+   6  4   0.322161      1.288644         0.347             0.117359             0
+   7  4   0.262155      2.097239         0.293             0.075975             0
+   8  5   0.203151      1.625210         0.227             0.043551             0
+   9  5   0.171267      2.740278         0.205             0.025487             1
+  10  6   0.131132      2.098119         0.164             0.015316             9
+  11  6   0.113650      3.636812         0.158             0.009130             32
+  12  7   0.086553      2.769695         0.119             0.005168             314
+
+== (4) where a clean proof breaks: Cauchy-Schwarz on kappa (PROVED inequality)
+   |I^W| <= sqrt(sum_w W^2) sqrt(sum_w |z-sum|^2), sum W^2 = 3^(k-h) 18^(h-1) per class (only the diagonal survives),
+   sum |z-sum|^2 <= (3^h / P)(P^2 - 1)/4.  For k = 2h - 1 this gives 2^(k-h) kappa <= 1.5 * sqrt(2)^(h-1): GROWS.
+   The l1 cost 4^(k-h) of expanding the high factors is 2^(k-h) relative to 6^(k-h); square-root cancellation in the
+   weighted inverse sum must beat 2^-(k-h) ~ 0.707^k, and Cauchy-Schwarz only certifies 0.707^h.  The measured kappa does.
+   k =  3: CS bound on 2^(k-h) kappa = 3.6515   vs computed 1.2287
+   k =  4: CS bound on 2^(k-h) kappa = 4.4721   vs computed 1.0380
+   k =  5: CS bound on 2^(k-h) kappa = 8.9938   vs computed 1.6769
+   k =  6: CS bound on 2^(k-h) kappa = 11.0151   vs computed 1.2886
+   k =  7: CS bound on 2^(k-h) kappa = 22.0437   vs computed 2.0972
+   k =  8: CS bound on 2^(k-h) kappa = 26.9979   vs computed 1.6252
+   k =  9: CS bound on 2^(k-h) kappa = 53.9995   vs computed 2.7403
+   k = 10: CS bound on 2^(k-h) kappa = 66.1357   vs computed 2.0981
+   k = 11: CS bound on 2^(k-h) kappa = 132.2723   vs computed 3.6368
+   k = 12: CS bound on 2^(k-h) kappa = 161.9998   vs computed 2.7697

@@ -1,0 +1,1 @@
+PAIR 36 12 D=68718945295 ncof=6 words=2354211644 candidates=1544012 sparse=0 min_rho_candidates=0.250000 word=SHHSSSHSHSHHHHHHSHLHSHHL

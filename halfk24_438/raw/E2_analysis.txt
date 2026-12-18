@@ -1,0 +1,14 @@
+== E2a K = 23 capped audit: K 23 closed 0 split 8 tasks 4255 completed 922 stem_tasks 70 stem_completed 70 deadline 1020 wall 1029.5
+  weight 21: ints 1494124119 nodes 4482410304 best cell depth 233 champion bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 202 203 216
+  weight 22: ints 4482410304 nodes 13447555541 best cell depth 253 champion bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 215 221
+  weight 23: ints 13447555541 nodes 40342420620 best cell depth 258 champion bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 215 221 252
+  fraction of the weight-22 layer covered: 13447555541 / 61934488325 = 0.2171
+
+== E2b lookahead beam vs plain T beam (388)
+ W | plain slope30 | plain L(150) | lookahead slope30 | lookahead L(150) | lookahead hits 387 H_max K<=22
+ 1024 | 11.147 | 1660 | 11.093 | 1674 | 22/22
+ 4096 | 11.130 | 1674 | 11.308 | 1702 | 22/22
+ 16384 | 11.315 | 1702 | 11.608 | 1724 | 22/22
+ 388 plain W = 65536: slope30 11.608, L(150) 1724
+witness re-check (odd, popcount K, cell depth by the independent big-integer walk): 132 of 132
+K = 23 lower bound from the lookahead beams: 258

@@ -1,0 +1,53 @@
+P0.1  immediate siblings: y0 = z + c h, y1 = y0 + 4h (h = P^d = 1 mod 8, so y1 = y0 + 4 mod 8: opposite branches)
+  B32: formula mismatches 0 / 65536;  y0=3: ((9h+1)/2) mod 4 = [1],  y0=7: ((9h-1)/2) mod 4 = [0];  mod-32 collisions only at y0 = [7] and d mod 8 = [7]
+      y0=3: diff mod 32 by d mod 8 = 0:5, 1:9, 2:13, 3:17, 4:21, 5:25, 6:29, 7:1
+      y0=7: diff mod 32 by d mod 8 = 0:4, 1:8, 2:12, 3:16, 4:20, 5:24, 6:28, 7:0
+  B52: formula mismatches 0 / 65536;  y0=3: ((25h-1)/2) mod 4 = [0],  y0=7: ((25h+1)/2) mod 4 = [1];  mod-32 collisions only at y0 = [3] and d mod 8 = [7]
+      y0=3: diff mod 32 by d mod 8 = 0:12, 1:24, 2:4, 3:16, 4:28, 5:8, 6:20, 7:0
+      y0=7: diff mod 32 by d mod 8 = 0:13, 1:25, 2:5, 3:17, 4:29, 5:9, 6:21, 7:1
+  B32P: formula mismatches 0 / 65536;  y0=3: ((9h-3)/2) mod 4 = [3],  y0=7: ((9h+3)/2) mod 4 = [2];  mod-32 collisions only at y0 = [] and d mod 8 = []
+      y0=3: diff mod 32 by d mod 8 = 0:3, 1:7, 2:11, 3:15, 4:19, 5:23, 6:27, 7:31
+      y0=7: diff mod 32 by d mod 8 = 0:6, 1:10, 2:14, 3:18, 4:22, 5:26, 6:30, 7:2
+
+P0.2  j-step sibling kernel
+  B32: top-bit invariance (u -> u + 2^(3j) x, h -> h + 2^(5+3j) x), j = 1..4: 0 violations / 336960 kernel entries;  sharpness (flip bit 3j - 1, 14 phases): entries changed j=1..4 = {1: 16, 2: 136, 3: 2320, 4: 27264}
+  B52: top-bit invariance (u -> u + 2^(3j) x, h -> h + 2^(5+3j) x), j = 1..4: 0 violations / 336960 kernel entries;  sharpness (flip bit 3j - 1, 14 phases): entries changed j=1..4 = {1: 16, 2: 192, 3: 2176, 4: 18200}
+  B32P: top-bit invariance (u -> u + 2^(3j) x, h -> h + 2^(5+3j) x), j = 1..4: 0 violations / 336960 kernel entries;  sharpness (flip bit 3j - 1, 14 phases): entries changed j=1..4 = {1: 0, 2: 64, 3: 1048, 4: 33880}
+  ---- B32: uniform-ancestor collision excess Dbar5(j; d)
+    j=1: all 32 phase classes: Dbar5 takes 2 values, min -1 max 15;  pair-mass-averaged over these phases = 1 = 1;  #phases with Dbar5 = -1: 28/32
+          tree phases d = 0..27: -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +15.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +15.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +15.000 -1.000 -1.000 -1.000 -1.000
+    j=2: all 256 phase classes: Dbar5 takes 9 values, min -1 max 15.786;  pair-mass-averaged over these phases = 0 = 0;  #phases with Dbar5 = -1: 212/256
+          tree phases d = 0..27: -1.000 +3.052 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -0.669 -1.000 -1.000 -1.000 -1.000 +2.225 +7.393 -1.000 -1.000 -1.000
+    j=3: all 2048 phase classes: Dbar5 takes 190 values, min -1 max 15.671;  pair-mass-averaged over these phases = 0 = 0;  #phases with Dbar5 = -1: 1148/2048
+          tree phases d = 0..27: -1.000 -0.612 -0.607 -1.000 +1.557 -1.000 -1.000 -1.000 -0.355 -1.000 -1.000 -1.000 -1.000 -1.000 +0.138 +0.810 -0.993 -1.000 +0.226 +2.713 -1.000 -1.000 +0.771 -1.000 -1.000 -1.000 -0.804 -0.493
+    j=4: tree phases d = 0..27: Dbar5 takes 25 values, min -1 max 3.3501;  pair-mass-averaged over these phases = 101351093/714713067 = 0.14181;  #phases with Dbar5 = -1: 4/28
+          tree phases d = 0..27: -1.000 +0.466 +0.928 -1.000 -1.000 +0.764 +1.536 -0.669 -0.773 +0.045 -0.527 +0.862 -1.000 -0.089 +1.106 +1.963 -0.852 -0.301 -0.747 -0.420 +1.508 +3.350 +0.402 -0.591 -0.442 -0.542 +1.050 +0.703
+    j=5: tree phases d = 0..27: Dbar5 takes 27 values, min -1 max 1.6614;  pair-mass-averaged over these phases = -27742995283/519644366163 = -0.053388;  #phases with Dbar5 = -1: 2/28
+          tree phases d = 0..27: -0.807 -0.702 -0.052 -0.612 +0.053 -1.000 +0.339 +0.035 -0.083 +0.080 -0.658 +0.364 +0.119 +0.938 +1.661 +1.637 -0.657 -0.191 -0.414 -1.000 -0.725 -0.648 -0.305 -0.136 +0.154 +0.212 -0.221 +0.778
+  ---- B52: uniform-ancestor collision excess Dbar5(j; d)
+    j=1: all 32 phase classes: Dbar5 takes 2 values, min -1 max 15;  pair-mass-averaged over these phases = 1 = 1;  #phases with Dbar5 = -1: 28/32
+          tree phases d = 0..27: -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +15.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +15.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +15.000 -1.000 -1.000 -1.000 -1.000
+    j=2: all 256 phase classes: Dbar5 takes 10 values, min -1 max 15.786;  pair-mass-averaged over these phases = 0 = 0;  #phases with Dbar5 = -1: 212/256
+          tree phases d = 0..27: -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +7.393 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +3.052 -1.000 +2.225 -1.000 -1.000 +7.103 -1.000
+    j=3: all 2048 phase classes: Dbar5 takes 185 values, min -1 max 12.714;  pair-mass-averaged over these phases = 0 = 0;  #phases with Dbar5 = -1: 1156/2048
+          tree phases d = 0..27: -1.000 +0.565 +3.904 +0.524 +1.808 -1.000 -1.000 +3.097 +2.587 -1.000 +0.099 -1.000 +0.120 +2.882 -1.000 -1.000 -1.000 -1.000 +2.885 -0.024 -1.000 +0.774 -1.000 -1.000 -0.003 -1.000 -1.000 -1.000
+    j=4: tree phases d = 0..27: Dbar5 takes 23 values, min -1 max 3.6347;  pair-mass-averaged over these phases = 25475251/1419774669 = 0.017943;  #phases with Dbar5 = -1: 6/28
+          tree phases d = 0..27: -0.643 +3.635 +2.846 -0.889 +0.027 +0.762 -0.621 -1.000 -0.535 -1.000 +1.412 -0.343 -1.000 -0.589 +0.740 -0.128 +0.556 +0.695 -1.000 -0.660 -0.675 +1.948 +1.258 -0.016 -1.000 -0.720 -0.969 -1.000
+    j=5: tree phases d = 0..27: Dbar5 takes 28 values, min -0.95099 max 1.8314;  pair-mass-averaged over these phases = -13123503145/260681497209 = -0.050343;  #phases with Dbar5 = -1: 0/28
+          tree phases d = 0..27: +0.621 +1.831 -0.052 +0.400 +0.214 +0.127 +0.134 -0.492 -0.703 -0.866 -0.461 +0.012 -0.241 -0.738 -0.633 -0.606 +1.367 +0.190 -0.674 -0.951 -0.779 +0.108 +1.534 -0.271 +0.522 -0.776 +0.154 +0.109
+  ---- B32P: uniform-ancestor collision excess Dbar5(j; d)
+    j=1: all 32 phase classes: Dbar5 takes 1 values, min -1 max -1;  pair-mass-averaged over these phases = -1 = -1;  #phases with Dbar5 = -1: 32/32
+          tree phases d = 0..27: -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000
+    j=2: all 256 phase classes: Dbar5 takes 9 values, min -1 max 12.848;  pair-mass-averaged over these phases = 0 = 0;  #phases with Dbar5 = -1: 208/256
+          tree phases d = 0..27: -1.000 -1.000 -1.000 -1.000 -1.000 +1.246 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000 +4.520 -1.000 -1.000 -1.000 -1.000 +5.924 -1.000 -1.000 -1.000
+    j=3: all 2048 phase classes: Dbar5 takes 202 values, min -1 max 12.495;  pair-mass-averaged over these phases = 0 = 0;  #phases with Dbar5 = -1: 1080/2048
+          tree phases d = 0..27: -1.000 -1.000 -1.000 -1.000 -0.751 +3.029 -0.972 -1.000 +0.230 +1.506 -1.000 -1.000 +1.128 -1.000 -1.000 +2.630 +1.287 -1.000 -1.000 -0.195 +4.555 -1.000 +0.775 -1.000 -1.000 -1.000 -1.000 -1.000
+    j=4: tree phases d = 0..27: Dbar5 takes 24 values, min -1 max 3.5225;  pair-mass-averaged over these phases = -101774299/633208347 = -0.16073;  #phases with Dbar5 = -1: 5/28
+          tree phases d = 0..27: -0.211 -0.574 +1.034 -0.980 -1.000 -0.804 -0.758 -0.561 -1.000 -0.193 -0.679 +0.683 +1.124 -0.288 +0.168 -0.701 -0.610 -0.673 -0.230 -1.000 -0.741 +0.539 -1.000 -0.387 -1.000 -0.227 +1.794 +3.522
+    j=5: tree phases d = 0..27: Dbar5 takes 28 values, min -1 max 1.2986;  pair-mass-averaged over these phases = -1438189877/19183442037 = -0.07497;  #phases with Dbar5 = -1: 1/28
+          tree phases d = 0..27: -0.377 -0.223 -0.027 -0.024 -0.360 -0.177 -0.666 +0.057 -0.062 -0.185 +0.324 -0.333 +0.078 -0.882 +1.058 +1.299 -0.725 -0.456 +0.136 -0.016 -1.000 -0.279 -0.541 -0.029 +0.145 +0.560 +0.196 +0.253
+
+P0.3  Delta5(m, j) on the real tree = sibling kernel averaged against the rho = 1/4 ancestor law mod 2^(3j)
+  B32: 106 exact matches, 0 mismatches (pair mass and colliding mass, j = 1..4, M = j..28)
+  B52: 106 exact matches, 0 mismatches (pair mass and colliding mass, j = 1..4, M = j..28)
+  B32P: 106 exact matches, 0 mismatches (pair mass and colliding mass, j = 1..4, M = j..28)

@@ -1,0 +1,12 @@
+(i) T(-4-z) = -4-T(z) for all odd |z|<=4001: True
+    fixed points: T(-1) = -1  T(-3) = -3
+B=1: legal 2 = 2^B True; odd tanks 0 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 1 tank 2 (=5^B-3 True), m=4^B-1 tape 3 tank 4 (=5^B-1 True)
+B=2: legal 4 = 2^B True; odd tanks 1 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 11 tank 22 (=5^B-3 True), m=4^B-1 tape 33 tank 24 (=5^B-1 True)
+B=3: legal 8 = 2^B True; odd tanks 3 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 111 tank 122 (=5^B-3 True), m=4^B-1 tape 333 tank 124 (=5^B-1 True)
+B=4: legal 16 = 2^B True; odd tanks 7 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 1111 tank 622 (=5^B-3 True), m=4^B-1 tape 3333 tank 624 (=5^B-1 True)
+B=5: legal 32 = 2^B True; odd tanks 15 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 11111 tank 3122 (=5^B-3 True), m=4^B-1 tape 33333 tank 3124 (=5^B-1 True)
+B=6: legal 64 = 2^B True; odd tanks 31 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 111111 tank 15622 (=5^B-3 True), m=4^B-1 tape 333333 tank 15624 (=5^B-1 True)
+B=7: legal 128 = 2^B True; odd tanks 63 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 1111111 tank 78122 (=5^B-3 True), m=4^B-1 tape 3333333 tank 78124 (=5^B-1 True)
+B=8: legal 256 = 2^B True; odd tanks 127 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 11111111 tank 390622 (=5^B-3 True), m=4^B-1 tape 33333333 tank 390624 (=5^B-1 True)
+B=9: legal 512 = 2^B True; odd tanks 255 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 111111111 tank 1953122 (=5^B-3 True), m=4^B-1 tape 333333333 tank 1953124 (=5^B-1 True)
+B=10: legal 1024 = 2^B True; odd tanks 511 = 2^(B-1)-1 True; pairing exact True; exceptional: m=4^B-3 tape 1111111111 tank 9765622 (=5^B-3 True), m=4^B-1 tape 3333333333 tank 9765624 (=5^B-1 True)

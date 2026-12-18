@@ -1,0 +1,649 @@
+MACH B32 k 1 depth 0 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32 k 1 depth 5 K 5 h 9 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32 k 1 depth 13 K 5 h 9 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32 k 1 depth 20 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32 k 1 depth 28 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32 k 2 depth 0 K 8 h 1 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 126 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 47952 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 126 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 39312 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 126 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 39312 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 126 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 36240 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 126 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24720 sM 2000
+MACH B32 k 2 depth 5 K 8 h 169 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B32 k 2 depth 13 K 8 h 233 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B32 k 2 depth 20 K 8 h 33 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B32 k 2 depth 28 K 8 h 97 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B32 k 3 depth 0 K 11 h 1 sumM 209952
+SET all cnt 2048 Mmax 528 Mmin 10 lamnum 8448 gq 460 gm 42 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1899792 sM 209952
+SET not_ghost cnt 2032 Mmax 448 Mmin 10 lamnum 7168 gq 460 gm 42 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1829456 sM 203136
+SET not_free cnt 2016 Mmax 448 Mmin 10 lamnum 7168 gq 460 gm 42 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1764688 sM 196992
+SET not_Mge2 cnt 1824 Mmax 192 Mmin 10 lamnum 3072 gq 460 gm 42 bad18 1824 bad8 1824 bad4 1824 bad2 1824 sQ 1312336 sM 146880
+SET not_Mge1.5 cnt 1648 Mmax 144 Mmin 10 lamnum 2304 gq 460 gm 42 bad18 1648 bad8 1648 bad4 1648 bad2 1648 sQ 1039888 sM 117344
+MACH B32 k 3 depth 5 K 11 h 1705 sumM 209952
+SET all cnt 2048 Mmax 480 Mmin 15 lamnum 7680 gq 2272 gm 200 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1866096 sM 209952
+SET not_ghost cnt 2032 Mmax 416 Mmin 15 lamnum 6400 gq 2272 gm 200 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1804016 sM 203616
+SET not_free cnt 2016 Mmax 352 Mmin 15 lamnum 5632 gq 2272 gm 200 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1738480 sM 197088
+SET not_Mge2 cnt 1824 Mmax 200 Mmin 15 lamnum 3136 gq 2272 gm 200 bad18 1824 bad8 1824 bad4 1824 bad2 1824 sQ 1317424 sM 149920
+SET not_Mge1.5 cnt 1712 Mmax 152 Mmin 15 lamnum 2432 gq 1136 gm 100 bad18 1712 bad8 1712 bad4 1712 bad2 1712 sQ 1131568 sM 129952
+MACH B32 k 3 depth 13 K 11 h 2025 sumM 209952
+SET all cnt 2048 Mmax 480 Mmin 15 lamnum 7680 gq 804 gm 67 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2214720 sM 209952
+SET not_ghost cnt 2032 Mmax 416 Mmin 15 lamnum 6656 gq 804 gm 67 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2147520 sM 203616
+SET not_free cnt 2016 Mmax 352 Mmin 15 lamnum 5632 gq 804 gm 67 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 2075840 sM 197088
+SET not_Mge2 cnt 1824 Mmax 200 Mmin 15 lamnum 3200 gq 804 gm 67 bad18 1824 bad8 1824 bad4 1824 bad2 1824 sQ 1579520 sM 149920
+SET not_Mge1.5 cnt 1712 Mmax 152 Mmin 15 lamnum 2432 gq 804 gm 67 bad18 1712 bad8 1712 bad4 1712 bad2 1712 sQ 1364992 sM 129952
+MACH B32 k 3 depth 20 K 11 h 33 sumM 209952
+SET all cnt 2048 Mmax 480 Mmin 14 lamnum 7680 gq 868 gm 78 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1870416 sM 209952
+SET not_ghost cnt 2032 Mmax 408 Mmin 14 lamnum 6528 gq 868 gm 78 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1808336 sM 203616
+SET not_free cnt 2016 Mmax 352 Mmin 14 lamnum 5632 gq 868 gm 78 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1743568 sM 197280
+SET not_Mge2 cnt 1864 Mmax 204 Mmin 14 lamnum 3264 gq 868 gm 78 bad18 1864 bad8 1864 bad4 1864 bad2 1864 sQ 1397392 sM 158080
+SET not_Mge1.5 cnt 1640 Mmax 152 Mmin 14 lamnum 2432 gq 868 gm 78 bad18 1640 bad8 1640 bad4 1640 bad2 1640 sQ 1036560 sM 118752
+MACH B32 k 3 depth 28 K 11 h 1889 sumM 209952
+SET all cnt 2048 Mmax 480 Mmin 14 lamnum 7680 gq 768 gm 64 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2114208 sM 209952
+SET not_ghost cnt 2032 Mmax 408 Mmin 14 lamnum 6528 gq 768 gm 64 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2050080 sM 203616
+SET not_free cnt 2016 Mmax 352 Mmin 14 lamnum 5632 gq 768 gm 64 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1978144 sM 197280
+SET not_Mge2 cnt 1864 Mmax 204 Mmin 14 lamnum 3264 gq 768 gm 64 bad18 1864 bad8 1864 bad4 1864 bad2 1864 sQ 1588448 sM 158080
+SET not_Mge1.5 cnt 1640 Mmax 152 Mmin 14 lamnum 2432 gq 768 gm 64 bad18 1640 bad8 1640 bad4 1640 bad2 1640 sQ 1173600 sM 118752
+MACH B32 k 4 depth 0 K 14 h 1 sumM 11337408
+SET all cnt 16384 Mmax 4864 Mmin 46 lamnum 75776 gq 7950 gm 705 bad18 16384 bad8 4096 bad4 16384 bad2 16384 sQ 82167552 sM 11337408
+SET not_ghost cnt 16368 Mmax 4864 Mmin 46 lamnum 75776 gq 7950 gm 705 bad18 16368 bad8 4080 bad4 16368 bad2 16368 sQ 81586496 sM 11276448
+SET not_free cnt 16320 Mmax 4864 Mmin 46 lamnum 75776 gq 7950 gm 705 bad18 16320 bad8 4032 bad4 16320 bad2 16320 sQ 80017984 sM 11111456
+SET not_Mge2 cnt 14752 Mmax 1376 Mmin 46 lamnum 19968 gq 7950 gm 705 bad18 14752 bad8 3472 bad4 14752 bad2 14752 sQ 56690048 sM 8001216
+SET not_Mge1.5 cnt 13384 Mmax 1024 Mmin 46 lamnum 14440 gq 7950 gm 705 bad18 13384 bad8 3040 bad4 13384 bad2 13384 sQ 44664512 sM 6351648
+MACH B32 k 4 depth 5 K 14 h 9897 sumM 11337408
+SET all cnt 16384 Mmax 4608 Mmin 66 lamnum 73728 gq 21264 gm 1656 bad18 16384 bad8 14848 bad4 16384 bad2 16384 sQ 108072288 sM 11337408
+SET not_ghost cnt 16368 Mmax 4416 Mmin 66 lamnum 68416 gq 21264 gm 1656 bad18 16368 bad8 14832 bad4 16368 bad2 16368 sQ 107475040 sM 11279680
+SET not_free cnt 16320 Mmax 3264 Mmin 66 lamnum 51200 gq 21264 gm 1656 bad18 16320 bad8 14784 bad4 16320 bad2 16320 sQ 105510240 sM 11095744
+SET not_Mge2 cnt 14768 Mmax 1380 Mmin 66 lamnum 22048 gq 10632 gm 828 bad18 14768 bad8 13328 bad4 14768 bad2 14768 sQ 76981920 sM 8189088
+SET not_Mge1.5 cnt 13160 Mmax 1032 Mmin 66 lamnum 16448 gq 10632 gm 828 bad18 13160 bad8 11824 bad4 13160 bad2 13160 sQ 58899808 sM 6304320
+MACH B32 k 4 depth 13 K 14 h 16361 sumM 11337408
+SET all cnt 16384 Mmax 5056 Mmin 58 lamnum 78848 gq 42336 gm 3408 bad18 16384 bad8 14464 bad4 16384 bad2 16384 sQ 99787536 sM 11337408
+SET not_ghost cnt 16368 Mmax 4320 Mmin 58 lamnum 68096 gq 42336 gm 3408 bad18 16368 bad8 14448 bad4 16368 bad2 16368 sQ 99203728 sM 11276544
+SET not_free cnt 16320 Mmax 3840 Mmin 58 lamnum 61440 gq 21168 gm 1704 bad18 16320 bad8 14400 bad4 16320 bad2 16320 sQ 97277072 sM 11094080
+SET not_Mge2 cnt 14744 Mmax 1376 Mmin 58 lamnum 22016 gq 10584 gm 852 bad18 14744 bad8 13040 bad4 14744 bad2 14744 sQ 69938192 sM 8052992
+SET not_Mge1.5 cnt 13240 Mmax 1024 Mmin 58 lamnum 16384 gq 10584 gm 852 bad18 13240 bad8 11664 bad4 13240 bad2 13240 sQ 53720656 sM 6249344
+MACH B32 k 4 depth 20 K 14 h 10273 sumM 11337408
+SET all cnt 16384 Mmax 4224 Mmin 76 lamnum 65536 gq 8928 gm 840 bad18 16384 bad8 4128 bad4 16384 bad2 16384 sQ 81579744 sM 11337408
+SET not_ghost cnt 16368 Mmax 3968 Mmin 76 lamnum 60416 gq 8928 gm 840 bad18 16368 bad8 4112 bad4 16368 bad2 16368 sQ 81080032 sM 11282112
+SET not_free cnt 16320 Mmax 3520 Mmin 76 lamnum 43904 gq 8928 gm 840 bad18 16320 bad8 4064 bad4 16320 bad2 16320 sQ 79501792 sM 11109696
+SET not_Mge2 cnt 14792 Mmax 1376 Mmin 76 lamnum 20992 gq 8928 gm 840 bad18 14792 bad8 3552 bad4 14792 bad2 14792 sQ 58723104 sM 8281632
+SET not_Mge1.5 cnt 13296 Mmax 1024 Mmin 76 lamnum 15808 gq 8928 gm 840 bad18 13296 bad8 3080 bad4 13296 bad2 13296 sQ 45788320 sM 6526432
+MACH B32 k 4 depth 28 K 14 h 10081 sumM 11337408
+SET all cnt 16384 Mmax 4640 Mmin 64 lamnum 65536 gq 18768 gm 1708 bad18 16384 bad8 4128 bad4 16384 bad2 16384 sQ 83317824 sM 11337408
+SET not_ghost cnt 16368 Mmax 4192 Mmin 64 lamnum 60288 gq 18768 gm 1708 bad18 16368 bad8 4112 bad4 16368 bad2 16368 sQ 82796864 sM 11278912
+SET not_free cnt 16320 Mmax 3584 Mmin 64 lamnum 46080 gq 18768 gm 1708 bad18 16320 bad8 4072 bad4 16320 bad2 16320 sQ 81186880 sM 11103360
+SET not_Mge2 cnt 14864 Mmax 1376 Mmin 64 lamnum 21248 gq 9384 gm 854 bad18 14864 bad8 3568 bad4 14864 bad2 14864 sQ 60261440 sM 8331648
+SET not_Mge1.5 cnt 13232 Mmax 1024 Mmin 64 lamnum 16192 gq 9384 gm 854 bad18 13232 bad8 3056 bad4 13232 bad2 13232 sQ 45699328 sM 6367584
+MACH B32 k 5 depth 0 K 17 h 1 sumM 612220032
+SET all cnt 131072 Mmax 43136 Mmin 268 lamnum 512000 gq 18656 gm 1864 bad18 131072 bad8 3648 bad4 93152 bad2 129728 sQ 3098060064 sM 612220032
+SET not_ghost cnt 131056 Mmax 41152 Mmin 268 lamnum 479232 gq 18656 gm 1864 bad18 131056 bad8 3640 bad4 93136 bad2 129712 sQ 3094004640 sM 611679840
+SET not_free cnt 130944 Mmax 41152 Mmin 268 lamnum 403456 gq 18656 gm 1864 bad18 130944 bad8 3544 bad4 93024 bad2 129600 sQ 3065194400 sM 608328416
+SET not_Mge2 cnt 117304 Mmax 9320 Mmin 268 lamnum 126656 gq 18656 gm 1864 bad18 117304 bad8 2792 bad4 82688 bad2 116048 sQ 2086621280 sM 422231136
+SET not_Mge1.5 cnt 106432 Mmax 7000 Mmin 268 lamnum 97152 gq 18656 gm 1864 bad18 106432 bad8 2024 bad4 74192 bad2 105392 sQ 1628582496 sM 334712928
+MACH B32 k 5 depth 5 K 17 h 59049 sumM 612220032
+SET all cnt 131072 Mmax 45824 Mmin 312 lamnum 603648 gq 64240 gm 5320 bad18 131072 bad8 19232 bad4 128448 bad2 131072 sQ 4219692768 sM 612220032
+SET not_ghost cnt 131056 Mmax 43776 Mmin 312 lamnum 603648 gq 64240 gm 5320 bad18 131056 bad8 19224 bad4 128432 bad2 131056 sQ 4215363808 sM 611683200
+SET not_free cnt 130944 Mmax 33408 Mmin 312 lamnum 472064 gq 64240 gm 5320 bad18 130944 bad8 19144 bad4 128320 bad2 130944 sQ 4180301024 sM 607818624
+SET not_Mge2 cnt 117944 Mmax 9312 Mmin 312 lamnum 141232 gq 64240 gm 5320 bad18 117944 bad8 16296 bad4 115416 bad2 117944 sQ 2929951456 sM 434417216
+SET not_Mge1.5 cnt 106440 Mmax 6984 Mmin 312 lamnum 101536 gq 64240 gm 5320 bad18 106440 bad8 14176 bad4 104088 bad2 106440 sQ 2291956640 sM 342194816
+MACH B32 k 5 depth 13 K 17 h 32745 sumM 612220032
+SET all cnt 131072 Mmax 44672 Mmin 272 lamnum 610816 gq 127008 gm 10736 bad18 131072 bad8 16448 bad4 131072 bad2 131072 sQ 4339235520 sM 612220032
+SET not_ghost cnt 131056 Mmax 41024 Mmin 272 lamnum 610816 gq 127008 gm 10736 bad18 131056 bad8 16440 bad4 131056 bad2 131056 sQ 4334770368 sM 611690880
+SET not_free cnt 130944 Mmax 37888 Mmin 272 lamnum 527360 gq 127008 gm 10736 bad18 130944 bad8 16344 bad4 130944 bad2 130944 sQ 4300053184 sM 608027008
+SET not_Mge2 cnt 117392 Mmax 9328 Mmin 272 lamnum 146176 gq 63504 gm 5368 bad18 117392 bad8 13288 bad4 117392 bad2 117392 sQ 2952377664 sM 424324800
+SET not_Mge1.5 cnt 106448 Mmax 6976 Mmin 272 lamnum 107008 gq 63504 gm 5368 bad18 106448 bad8 11168 bad4 106448 bad2 106448 sQ 2319217152 sM 336060576
+MACH B32 k 5 depth 20 K 17 h 124961 sumM 612220032
+SET all cnt 131072 Mmax 39936 Mmin 368 lamnum 638976 gq 172896 gm 13648 bad18 131072 bad8 131072 bad4 131072 bad2 131072 sQ 6298687440 sM 612220032
+SET not_ghost cnt 131056 Mmax 39552 Mmin 368 lamnum 632832 gq 172896 gm 13648 bad18 131056 bad8 131056 bad4 131056 bad2 131056 sQ 6293442512 sM 611726976
+SET not_free cnt 130944 Mmax 31360 Mmin 368 lamnum 501760 gq 172896 gm 13648 bad18 130944 bad8 130944 bad4 130944 bad2 130944 sQ 6252932560 sM 607956864
+SET not_Mge2 cnt 117648 Mmax 9328 Mmin 368 lamnum 149248 gq 86448 gm 6824 bad18 117648 bad8 117648 bad4 117648 bad2 117648 sQ 4456975888 sM 434691936
+SET not_Mge1.5 cnt 106912 Mmax 7004 Mmin 368 lamnum 112064 gq 86448 gm 6824 bad18 106912 bad8 106912 bad4 106912 bad2 106912 sQ 3574365520 sM 348733408
+MACH B32 k 5 depth 28 K 17 h 108385 sumM 612220032
+SET all cnt 131072 Mmax 41312 Mmin 316 lamnum 579072 gq 84248 gm 7028 bad18 131072 bad8 14016 bad4 117216 bad2 131040 sQ 3900410928 sM 612220032
+SET not_ghost cnt 131056 Mmax 40320 Mmin 316 lamnum 562688 gq 84248 gm 7028 bad18 131056 bad8 14000 bad4 117200 bad2 131024 sQ 3895802160 sM 611703040
+SET not_free cnt 130944 Mmax 33792 Mmin 316 lamnum 405760 gq 84248 gm 7028 bad18 130944 bad8 13912 bad4 117088 bad2 130912 sQ 3860837424 sM 607948928
+SET not_Mge2 cnt 117568 Mmax 9328 Mmin 316 lamnum 140176 gq 84248 gm 7028 bad18 117568 bad8 10632 bad4 104368 bad2 117544 sQ 2639439280 sM 430526528
+SET not_Mge1.5 cnt 106296 Mmax 7000 Mmin 316 lamnum 105472 gq 41496 gm 3828 bad18 106296 bad8 9232 bad4 93744 bad2 106272 sQ 2062816560 sM 340368640
+MACH B32 k 6 depth 0 K 20 h 1 sumM 33059881728
+SET all cnt 1048576 Mmax 379904 Mmin 1452 lamnum 4218880 gq 560208 gm 59436 bad18 1048288 bad8 4576 bad4 486016 bad2 991936 sQ 138824038224 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 316672 Mmin 1452 lamnum 3924992 gq 560208 gm 59436 bad18 1048272 bad8 4568 bad4 486000 bad2 991920 sQ 138789761936 sM 33055310816
+SET not_free cnt 1048320 Mmax 316672 Mmin 1452 lamnum 3821568 gq 560208 gm 59436 bad18 1048032 bad8 4464 bad4 485760 bad2 991680 sQ 138297789840 sM 32992610912
+SET not_Mge2 cnt 937960 Mmax 63040 Mmin 1452 lamnum 842240 gq 560208 gm 59436 bad18 937672 bad8 2960 bad4 418896 bad2 884736 sQ 91351113808 sM 22659105088
+SET not_Mge1.5 cnt 851008 Mmax 47280 Mmin 1452 lamnum 612032 gq 144528 gm 15740 bad18 850728 bad8 2368 bad4 369608 bad2 800792 sQ 71139963744 sM 17936687064
+MACH B32 k 6 depth 5 K 20 h 59049 sumM 33059881728
+SET all cnt 1048576 Mmax 401280 Mmin 1616 lamnum 5515776 gq 884832 gm 92624 bad18 1046880 bad8 3040 bad4 489408 bad2 939840 sQ 141254483472 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 389504 Mmin 1616 lamnum 5515776 gq 884832 gm 92624 bad18 1046864 bad8 3032 bad4 489392 bad2 939824 sQ 141214941200 sM 33055189504
+SET not_free cnt 1048320 Mmax 377088 Mmin 1616 lamnum 5472256 gq 884832 gm 92624 bad18 1046624 bad8 2968 bad4 489152 bad2 939584 sQ 140699279888 sM 32985660928
+SET not_Mge2 cnt 941112 Mmax 63056 Mmin 1616 lamnum 959744 gq 442416 gm 46312 bad18 939504 bad8 1480 bad4 420904 bad2 838528 sQ 92780117072 sM 23077458976
+SET not_Mge1.5 cnt 852536 Mmax 47272 Mmin 1616 lamnum 725248 gq 442416 gm 46312 bad18 851000 bad8 1016 bad4 371248 bad2 755912 sQ 71938991504 sM 18277676480
+MACH B32 k 6 depth 13 K 20 h 163817 sumM 33059881728
+SET all cnt 1048576 Mmax 356480 Mmin 1312 lamnum 5408768 gq 513344 gm 47920 bad18 1048576 bad8 47264 bad4 1043648 bad2 1048576 sQ 215474371344 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 356480 Mmin 1312 lamnum 5408768 gq 513344 gm 47920 bad18 1048560 bad8 47248 bad4 1043632 bad2 1048560 sQ 215433546512 sM 33055557888
+SET not_free cnt 1048320 Mmax 356480 Mmin 1312 lamnum 5408768 gq 513344 gm 47920 bad18 1048320 bad8 47008 bad4 1043392 bad2 1048320 sQ 214826895632 sM 32990910720
+SET not_Mge2 cnt 937208 Mmax 63056 Mmin 1312 lamnum 987136 gq 513344 gm 47920 bad18 937208 bad8 34928 bad4 932648 bad2 937208 sQ 144012800400 sM 22463969504
+SET not_Mge1.5 cnt 851824 Mmax 47280 Mmin 1312 lamnum 742656 gq 262592 gm 25488 bad18 851824 bad8 30800 bad4 847528 bad2 851824 sQ 113733422544 sM 17826438624
+MACH B32 k 6 depth 20 K 20 h 1042465 sumM 33059881728
+SET all cnt 1048576 Mmax 433408 Mmin 1496 lamnum 5854720 gq 1027776 gm 84128 bad18 1047936 bad8 18080 bad4 669696 bad2 1025120 sQ 160430475024 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 415520 Mmin 1496 lamnum 5854720 gq 1027776 gm 84128 bad18 1047920 bad8 18072 bad4 669680 bad2 1025104 sQ 160388893456 sM 33055068416
+SET not_free cnt 1048320 Mmax 318464 Mmin 1496 lamnum 4130816 gq 1027776 gm 84128 bad18 1047680 bad8 17928 bad4 669440 bad2 1024864 sQ 159764265488 sM 32978884096
+SET not_Mge2 cnt 937952 Mmax 63040 Mmin 1496 lamnum 940672 gq 513888 gm 42064 bad18 937320 bad8 12696 bad4 582384 bad2 915528 sQ 104439661072 sM 22586312000
+SET not_Mge1.5 cnt 850664 Mmax 47280 Mmin 1496 lamnum 711936 gq 513888 gm 42064 bad18 850088 bad8 10416 bad4 519416 bad2 829480 sQ 81138434704 sM 17846524592
+MACH B32 k 6 depth 28 K 20 h 894817 sumM 33059881728
+SET all cnt 1048576 Mmax 399424 Mmin 1772 lamnum 5086208 gq 1019072 gm 92704 bad18 1048032 bad8 10112 bad4 507840 bad2 1002720 sQ 142918511328 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 385728 Mmin 1772 lamnum 5086208 gq 1019072 gm 92704 bad18 1048016 bad8 10104 bad4 507824 bad2 1002704 sQ 142883343072 sM 33055203072
+SET not_free cnt 1048320 Mmax 303616 Mmin 1772 lamnum 3469312 gq 1019072 gm 92704 bad18 1047776 bad8 9984 bad4 507584 bad2 1002464 sQ 142309627360 sM 32983297792
+SET not_Mge2 cnt 941248 Mmax 63040 Mmin 1772 lamnum 933632 gq 509536 gm 46352 bad18 940736 bad8 6832 bad4 440424 bad2 898352 sQ 95651312736 sM 23096515648
+SET not_Mge1.5 cnt 851976 Mmax 47280 Mmin 1772 lamnum 685568 gq 509536 gm 46352 bad18 851536 bad8 5968 bad4 390824 bad2 811864 sQ 74616345632 sM 18251629776
+MACH B32 k 7 depth 0 K 23 h 1 sumM 1785233613312
+SET all cnt 8388608 Mmax 3390976 Mmin 8768 lamnum 36364288 gq 5401136 gm 557172 bad18 8387040 bad8 6880 bad4 2509120 bad2 7994016 sQ 6641476243776 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 2957824 Mmin 8768 lamnum 32399360 gq 5401136 gm 557172 bad18 8387024 bad8 6872 bad4 2509104 bad2 7994000 sQ 6641189143936 sM 1785193842400
+SET not_free cnt 8388096 Mmax 2957824 Mmin 8768 lamnum 28716032 gq 5401136 gm 557172 bad18 8386528 bad8 6704 bad4 2508608 bad2 7993504 sQ 6632753612160 sM 1784072542048
+SET not_Mge2 cnt 7500184 Mmax 425600 Mmin 8768 lamnum 5572608 gq 1348160 gm 142096 bad18 7498736 bad8 3544 bad4 2109176 bad2 7128304 sQ 4359259675584 sM 1218434286976
+SET not_Mge1.5 cnt 6813576 Mmax 319216 Mmin 8768 lamnum 4109056 gq 1348160 gm 142096 bad18 6812160 bad8 2784 bad4 1853496 bad2 6464152 sQ 3411659871056 sM 966458735048
+MACH B32 k 7 depth 5 K 23 h 59049 sumM 1785233613312
+SET all cnt 8388608 Mmax 3099392 Mmin 10112 lamnum 37392384 gq 4984192 gm 509600 bad18 8386944 bad8 9216 bad4 3836128 bad2 8119552 sQ 7318972068336 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3023232 Mmin 10112 lamnum 37392384 gq 4984192 gm 509600 bad18 8386928 bad8 9208 bad4 3836112 bad2 8119536 sQ 7318720676336 sM 1785195842048
+SET not_free cnt 8388096 Mmax 2967808 Mmin 10112 lamnum 37392384 gq 4984192 gm 509600 bad18 8386432 bad8 9040 bad4 3835616 bad2 8119040 sQ 7310176457712 sM 1784038412800
+SET not_Mge2 cnt 7531384 Mmax 425632 Mmin 10112 lamnum 6119952 gq 2821952 gm 298032 bad18 7529880 bad8 4776 bad4 3326064 bad2 7278024 sQ 4926410869296 sM 1244515717984
+SET not_Mge1.5 cnt 6826408 Mmax 319200 Mmin 10112 lamnum 4491008 gq 2821952 gm 298032 bad18 6825032 bad8 3720 bad4 2951904 bad2 6589648 sQ 3856646918192 sM 986151290208
+MACH B32 k 7 depth 13 K 23 h 163817 sumM 1785233613312
+SET all cnt 8388608 Mmax 3332096 Mmin 6576 lamnum 37892096 gq 5826688 gm 599648 bad18 8388608 bad8 21760 bad4 4235488 bad2 8365120 sQ 7769357512128 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3332096 Mmin 6576 lamnum 37892096 gq 5826688 gm 599648 bad18 8388592 bad8 21744 bad4 4235472 bad2 8365104 sQ 7769055528384 sM 1785197763584
+SET not_free cnt 8388096 Mmax 3332096 Mmin 6576 lamnum 37049344 gq 5826688 gm 599648 bad18 8388096 bad8 21424 bad4 4234976 bad2 8364608 sQ 7759722772416 sM 1784056727552
+SET not_Mge2 cnt 7485344 Mmax 425632 Mmin 6576 lamnum 6086912 gq 2954432 gm 314576 bad18 7485344 bad8 12288 bad4 3677536 bad2 7463920 sQ 5031852286272 sM 1193449530976
+SET not_Mge1.5 cnt 6806904 Mmax 319224 Mmin 6576 lamnum 4736512 gq 2954432 gm 314576 bad18 6806904 bad8 8272 bad4 3293920 bad2 6786976 sQ 3938107327360 sM 944639815424
+MACH B32 k 7 depth 20 K 23 h 2091041 sumM 1785233613312
+SET all cnt 8388608 Mmax 4037120 Mmin 8240 lamnum 39942400 gq 20226048 gm 1911296 bad18 8387680 bad8 20672 bad4 2651392 bad2 8052000 sQ 6748975637712 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3912896 Mmin 8240 lamnum 39942400 gq 20226048 gm 1911296 bad18 8387664 bad8 20664 bad4 2651376 bad2 8051984 sQ 6748691858640 sM 1785189712384
+SET not_free cnt 8388096 Mmax 3561984 Mmin 8240 lamnum 33893376 gq 10113024 gm 955648 bad18 8387168 bad8 20568 bad4 2650880 bad2 8051488 sQ 6739492358864 sM 1783842689536
+SET not_Mge2 cnt 7497112 Mmax 425616 Mmin 8240 lamnum 5872640 gq 3284864 gm 320416 bad18 7496288 bad8 15176 bad4 2242184 bad2 7179808 sQ 4396201451856 sM 1207351385856
+SET not_Mge1.5 cnt 6818536 Mmax 319216 Mmin 8240 lamnum 4381568 gq 2667520 gm 263296 bad18 6817832 bad8 11824 bad4 1988992 bad2 6522552 sQ 3455092657552 sM 958574014720
+MACH B32 k 7 depth 28 K 23 h 1943393 sumM 1785233613312
+SET all cnt 8388608 Mmax 3440512 Mmin 10684 lamnum 35540608 gq 7042400 gm 775504 bad18 8365760 bad8 1824 bad4 1613120 bad2 7172736 sQ 5894756693280 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3349760 Mmin 10684 lamnum 35540608 gq 7042400 gm 775504 bad18 8365744 bad8 1816 bad4 1613104 bad2 7172720 sQ 5894507956000 sM 1785193681152
+SET not_free cnt 8388096 Mmax 2993280 Mmin 10684 lamnum 33189888 gq 7042400 gm 775504 bad18 8365248 bad8 1712 bad4 1612608 bad2 7172224 sQ 5886144489504 sM 1783946966528
+SET not_Mge2 cnt 7525680 Mmax 425632 Mmin 10684 lamnum 5944320 gq 3521200 gm 387752 bad18 7503904 bad8 584 bad4 1319784 bad2 6384096 sQ 3897129432672 sM 1239556116160
+SET not_Mge1.5 cnt 6820312 Mmax 319200 Mmin 10684 lamnum 4326400 gq 1992472 gm 228468 bad18 6799776 bad8 472 bad4 1143768 bad2 5759680 sQ 3036650706336 sM 980836974592
+MACH B32 k 8 depth 0 K 26 h 1 sumM 96402615118848
+SET all cnt 67108864 Mmax 29682688 Mmin 56816 lamnum 268808192 gq 37278288 gm 4057516 bad18 66820256 bad8 2912 bad4 5191872 bad2 49428992 sQ 267356426526864 sM 96402615118848
+SET not_ghost cnt 67108848 Mmax 27042816 Mmin 56816 lamnum 267575296 gq 37278288 gm 4057516 bad18 66820240 bad8 2904 bad4 5191856 bad2 49428976 sQ 267354430271696 sM 96402272293600
+SET not_free cnt 67107840 Mmax 27042816 Mmin 56816 lamnum 223117312 gq 37278288 gm 4057516 bad18 66819232 bad8 2808 bad4 5190848 bad2 49427968 sQ 267221673209552 sM 96383102221920
+SET not_Mge2 cnt 59982608 Mmax 2872992 Mmin 56816 lamnum 36176704 gq 9303744 gm 1034384 bad18 59710624 bad8 1304 bad4 4030344 bad2 43558616 sQ 173826147637216 sM 65575941370008
+SET not_Mge1.5 cnt 54497424 Mmax 2154752 Mmin 56816 lamnum 26755840 gq 9303744 gm 1034384 bad18 54242288 bad8 824 bad4 3430912 bad2 39238072 sQ 135909901031872 sM 51998471896472
+MACH B32P k 1 depth 0 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32P k 1 depth 5 K 5 h 9 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32P k 1 depth 13 K 5 h 9 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32P k 1 depth 20 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32P k 1 depth 28 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B32P k 2 depth 0 K 8 h 1 sumM 3888
+SET all cnt 256 Mmax 40 Mmin 4 lamnum 640 gq 72 gm 6 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46656 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 72 gm 6 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_free cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 72 gm 6 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_Mge2 cnt 232 Mmax 24 Mmin 4 lamnum 384 gq 72 gm 6 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35904 sM 2992
+SET not_Mge1.5 cnt 216 Mmax 20 Mmin 4 lamnum 320 gq 72 gm 6 bad18 216 bad8 216 bad4 216 bad2 216 sQ 31296 sM 2608
+MACH B32P k 2 depth 5 K 8 h 169 sumM 3888
+SET all cnt 256 Mmax 40 Mmin 4 lamnum 640 gq 120 gm 10 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46656 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 120 gm 10 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_free cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 120 gm 10 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_Mge2 cnt 232 Mmax 24 Mmin 4 lamnum 384 gq 120 gm 10 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35904 sM 2992
+SET not_Mge1.5 cnt 216 Mmax 20 Mmin 4 lamnum 320 gq 120 gm 10 bad18 216 bad8 216 bad4 216 bad2 216 sQ 31296 sM 2608
+MACH B32P k 2 depth 13 K 8 h 233 sumM 3888
+SET all cnt 256 Mmax 40 Mmin 4 lamnum 640 gq 120 gm 10 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46656 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 120 gm 10 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_free cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 120 gm 10 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_Mge2 cnt 232 Mmax 24 Mmin 4 lamnum 384 gq 120 gm 10 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35904 sM 2992
+SET not_Mge1.5 cnt 216 Mmax 20 Mmin 4 lamnum 320 gq 120 gm 10 bad18 216 bad8 216 bad4 216 bad2 216 sQ 31296 sM 2608
+MACH B32P k 2 depth 20 K 8 h 33 sumM 3888
+SET all cnt 256 Mmax 40 Mmin 4 lamnum 640 gq 72 gm 6 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46656 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 72 gm 6 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_free cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 72 gm 6 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_Mge2 cnt 232 Mmax 24 Mmin 4 lamnum 384 gq 72 gm 6 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35904 sM 2992
+SET not_Mge1.5 cnt 216 Mmax 20 Mmin 4 lamnum 320 gq 72 gm 6 bad18 216 bad8 216 bad4 216 bad2 216 sQ 31296 sM 2608
+MACH B32P k 2 depth 28 K 8 h 97 sumM 3888
+SET all cnt 256 Mmax 40 Mmin 4 lamnum 640 gq 72 gm 6 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46656 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 72 gm 6 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_free cnt 240 Mmax 32 Mmin 4 lamnum 512 gq 72 gm 6 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38976 sM 3248
+SET not_Mge2 cnt 232 Mmax 24 Mmin 4 lamnum 384 gq 72 gm 6 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35904 sM 2992
+SET not_Mge1.5 cnt 216 Mmax 20 Mmin 4 lamnum 320 gq 72 gm 6 bad18 216 bad8 216 bad4 216 bad2 216 sQ 31296 sM 2608
+MACH B32P k 3 depth 0 K 11 h 1 sumM 209952
+SET all cnt 2048 Mmax 400 Mmin 20 lamnum 6400 gq 1048 gm 90 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2105856 sM 209952
+SET not_ghost cnt 2032 Mmax 368 Mmin 20 lamnum 5888 gq 1048 gm 90 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2040320 sM 203872
+SET not_free cnt 2016 Mmax 320 Mmin 20 lamnum 5120 gq 1048 gm 90 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1977856 sM 197984
+SET not_Mge2 cnt 1864 Mmax 200 Mmin 20 lamnum 3200 gq 1048 gm 90 bad18 1864 bad8 1864 bad4 1864 bad2 1864 sQ 1624576 sM 161888
+SET not_Mge1.5 cnt 1680 Mmax 152 Mmin 20 lamnum 2432 gq 1048 gm 90 bad18 1680 bad8 1680 bad4 1680 bad2 1680 sQ 1277696 sM 128832
+MACH B32P k 3 depth 5 K 11 h 1705 sumM 209952
+SET all cnt 2048 Mmax 384 Mmin 21 lamnum 6144 gq 1712 gm 148 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2163168 sM 209952
+SET not_ghost cnt 2032 Mmax 384 Mmin 21 lamnum 6144 gq 1712 gm 148 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2100704 sM 204064
+SET not_free cnt 2016 Mmax 304 Mmin 21 lamnum 4864 gq 1712 gm 148 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 2036192 sM 198176
+SET not_Mge2 cnt 1872 Mmax 192 Mmin 21 lamnum 3072 gq 1712 gm 148 bad18 1872 bad8 1872 bad4 1872 bad2 1872 sQ 1685984 sM 163680
+SET not_Mge1.5 cnt 1680 Mmax 152 Mmin 21 lamnum 2432 gq 1712 gm 148 bad18 1680 bad8 1680 bad4 1680 bad2 1680 sQ 1322464 sM 129248
+MACH B32P k 3 depth 13 K 11 h 2025 sumM 209952
+SET all cnt 2048 Mmax 384 Mmin 21 lamnum 6144 gq 464 gm 44 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1893456 sM 209952
+SET not_ghost cnt 2032 Mmax 384 Mmin 21 lamnum 6144 gq 464 gm 44 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1835088 sM 204064
+SET not_free cnt 2016 Mmax 304 Mmin 21 lamnum 4864 gq 464 gm 44 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1776720 sM 198176
+SET not_Mge2 cnt 1872 Mmax 192 Mmin 21 lamnum 3072 gq 464 gm 44 bad18 1872 bad8 1872 bad4 1872 bad2 1872 sQ 1469776 sM 163680
+SET not_Mge1.5 cnt 1680 Mmax 152 Mmin 21 lamnum 2432 gq 464 gm 44 bad18 1680 bad8 1680 bad4 1680 bad2 1680 sQ 1149008 sM 129248
+MACH B32P k 3 depth 20 K 11 h 33 sumM 209952
+SET all cnt 2048 Mmax 384 Mmin 18 lamnum 6144 gq 3712 gm 352 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1895184 sM 209952
+SET not_ghost cnt 2032 Mmax 368 Mmin 18 lamnum 5632 gq 464 gm 44 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1836816 sM 204064
+SET not_free cnt 2016 Mmax 304 Mmin 18 lamnum 4864 gq 464 gm 44 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1778448 sM 198176
+SET not_Mge2 cnt 1872 Mmax 192 Mmin 18 lamnum 3072 gq 464 gm 44 bad18 1872 bad8 1872 bad4 1872 bad2 1872 sQ 1466384 sM 163168
+SET not_Mge1.5 cnt 1688 Mmax 152 Mmin 18 lamnum 2432 gq 464 gm 44 bad18 1688 bad8 1688 bad4 1688 bad2 1688 sQ 1159696 sM 130400
+MACH B32P k 3 depth 28 K 11 h 1889 sumM 209952
+SET all cnt 2048 Mmax 384 Mmin 18 lamnum 6144 gq 856 gm 74 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2149344 sM 209952
+SET not_ghost cnt 2032 Mmax 368 Mmin 18 lamnum 5888 gq 856 gm 74 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2084832 sM 204064
+SET not_free cnt 2016 Mmax 304 Mmin 18 lamnum 4864 gq 856 gm 74 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 2022368 sM 198176
+SET not_Mge2 cnt 1872 Mmax 192 Mmin 18 lamnum 3072 gq 856 gm 74 bad18 1872 bad8 1872 bad4 1872 bad2 1872 sQ 1668576 sM 163168
+SET not_Mge1.5 cnt 1688 Mmax 152 Mmin 18 lamnum 2432 gq 856 gm 74 bad18 1688 bad8 1688 bad4 1688 bad2 1688 sQ 1324512 sM 130400
+MACH B32P k 4 depth 0 K 14 h 1 sumM 11337408
+SET all cnt 16384 Mmax 3680 Mmin 104 lamnum 57856 gq 3316 gm 262 bad18 16384 bad8 16384 bad4 16384 bad2 16384 sQ 109077696 sM 11337408
+SET not_ghost cnt 16368 Mmax 3616 Mmin 104 lamnum 57088 gq 3316 gm 262 bad18 16368 bad8 16368 bad4 16368 bad2 16368 sQ 108477760 sM 11282560
+SET not_free cnt 16320 Mmax 2944 Mmin 104 lamnum 45056 gq 3316 gm 262 bad18 16320 bad8 16320 bad4 16320 bad2 16320 sQ 106678336 sM 11119616
+SET not_Mge2 cnt 15032 Mmax 1376 Mmin 104 lamnum 22016 gq 3316 gm 262 bad18 15032 bad8 15032 bad4 15032 bad2 15032 sQ 83347072 sM 8766048
+SET not_Mge1.5 cnt 13512 Mmax 1032 Mmin 104 lamnum 16512 gq 3316 gm 262 bad18 13512 bad8 13512 bad4 13512 bad2 13512 sQ 65940992 sM 6944928
+MACH B32P k 4 depth 5 K 14 h 9897 sumM 11337408
+SET all cnt 16384 Mmax 3648 Mmin 102 lamnum 58368 gq 9208 gm 772 bad18 16384 bad8 16384 bad4 16384 bad2 16384 sQ 117176832 sM 11337408
+SET not_ghost cnt 16368 Mmax 3648 Mmin 102 lamnum 58368 gq 9208 gm 772 bad18 16368 bad8 16368 bad4 16368 bad2 16368 sQ 116600576 sM 11283904
+SET not_free cnt 16320 Mmax 3008 Mmin 102 lamnum 48128 gq 9208 gm 772 bad18 16320 bad8 16320 bad4 16320 bad2 16320 sQ 114882560 sM 11124672
+SET not_Mge2 cnt 14864 Mmax 1376 Mmin 102 lamnum 22016 gq 9208 gm 772 bad18 14864 bad8 14864 bad4 14864 bad2 14864 sQ 87466624 sM 8512512
+SET not_Mge1.5 cnt 13432 Mmax 1032 Mmin 102 lamnum 16512 gq 9208 gm 772 bad18 13432 bad8 13432 bad4 13432 bad2 13432 sQ 70318208 sM 6835392
+MACH B32P k 4 depth 13 K 14 h 16361 sumM 11337408
+SET all cnt 16384 Mmax 3552 Mmin 112 lamnum 52736 gq 34688 gm 3136 bad18 16384 bad8 7968 bad4 16384 bad2 16384 sQ 93684096 sM 11337408
+SET not_ghost cnt 16368 Mmax 3552 Mmin 112 lamnum 52736 gq 34688 gm 3136 bad18 16368 bad8 7952 bad4 16368 bad2 16368 sQ 93169024 sM 11285184
+SET not_free cnt 16320 Mmax 2896 Mmin 112 lamnum 43520 gq 17344 gm 1568 bad18 16320 bad8 7904 bad4 16320 bad2 16320 sQ 91609216 sM 11125824
+SET not_Mge2 cnt 14912 Mmax 1376 Mmin 112 lamnum 20992 gq 8672 gm 784 bad18 14912 bad8 6904 bad4 14912 bad2 14912 sQ 69943680 sM 8638848
+SET not_Mge1.5 cnt 13464 Mmax 1032 Mmin 112 lamnum 15504 gq 8672 gm 784 bad18 13464 bad8 6224 bad4 13464 bad2 13464 sQ 56118144 sM 6938144
+MACH B32P k 4 depth 20 K 14 h 10273 sumM 11337408
+SET all cnt 16384 Mmax 3488 Mmin 92 lamnum 50688 gq 4096 gm 416 bad18 16384 bad8 7968 bad4 16384 bad2 16384 sQ 91123632 sM 11337408
+SET not_ghost cnt 16368 Mmax 3488 Mmin 92 lamnum 50176 gq 4096 gm 416 bad18 16368 bad8 7952 bad4 16368 bad2 16368 sQ 90628528 sM 11285056
+SET not_free cnt 16320 Mmax 2720 Mmin 92 lamnum 40224 gq 4096 gm 416 bad18 16320 bad8 7904 bad4 16320 bad2 16320 sQ 89192880 sM 11127872
+SET not_Mge2 cnt 15008 Mmax 1376 Mmin 92 lamnum 21248 gq 4096 gm 416 bad18 15008 bad8 7024 bad4 15008 bad2 15008 sQ 69472944 sM 8753280
+SET not_Mge1.5 cnt 13416 Mmax 1032 Mmin 92 lamnum 15488 gq 4096 gm 416 bad18 13416 bad8 6176 bad4 13416 bad2 13416 sQ 54365488 sM 6875552
+MACH B32P k 4 depth 28 K 14 h 10081 sumM 11337408
+SET all cnt 16384 Mmax 3392 Mmin 96 lamnum 53888 gq 15264 gm 1304 bad18 16384 bad8 16384 bad4 16384 bad2 16384 sQ 111451104 sM 11337408
+SET not_ghost cnt 16368 Mmax 3392 Mmin 96 lamnum 53888 gq 15264 gm 1304 bad18 16368 bad8 16368 bad4 16368 bad2 16368 sQ 110888928 sM 11285440
+SET not_free cnt 16320 Mmax 2848 Mmin 96 lamnum 45568 gq 15264 gm 1304 bad18 16320 bad8 16320 bad4 16320 bad2 16320 sQ 109191136 sM 11128768
+SET not_Mge2 cnt 14952 Mmax 1376 Mmin 96 lamnum 22016 gq 15264 gm 1304 bad18 14952 bad8 14952 bad4 14952 bad2 14952 sQ 84619744 sM 8680448
+SET not_Mge1.5 cnt 13384 Mmax 1032 Mmin 96 lamnum 16512 gq 7632 gm 652 bad18 13384 bad8 13384 bad4 13384 bad2 13384 sQ 66662240 sM 6838784
+MACH B32P k 5 depth 0 K 17 h 1 sumM 612220032
+SET all cnt 131072 Mmax 33440 Mmin 524 lamnum 489472 gq 32224 gm 3560 bad18 131072 bad8 2208 bad4 111616 bad2 130976 sQ 3455513568 sM 612220032
+SET not_ghost cnt 131056 Mmax 32800 Mmin 524 lamnum 436096 gq 32224 gm 3560 bad18 131056 bad8 2200 bad4 111600 bad2 130960 sQ 3451263840 sM 611707712
+SET not_free cnt 130944 Mmax 30784 Mmin 524 lamnum 406528 gq 32224 gm 3560 bad18 130944 bad8 2152 bad4 111488 bad2 130848 sQ 3424933728 sM 608334784
+SET not_Mge2 cnt 119200 Mmax 9328 Mmin 524 lamnum 129920 gq 32224 gm 3560 bad18 119200 bad8 1592 bad4 100336 bad2 119104 sQ 2501008608 sM 458655808
+SET not_Mge1.5 cnt 107176 Mmax 6992 Mmin 524 lamnum 97280 gq 32224 gm 3560 bad18 107176 bad8 1088 bad4 89560 bad2 107088 sQ 1936832832 sM 361447120
+MACH B32P k 5 depth 5 K 17 h 59049 sumM 612220032
+SET all cnt 131072 Mmax 32384 Mmin 536 lamnum 430080 gq 59328 gm 6544 bad18 131072 bad8 1376 bad4 106880 bad2 130400 sQ 3297406032 sM 612220032
+SET not_ghost cnt 131056 Mmax 32384 Mmin 536 lamnum 430080 gq 59328 gm 6544 bad18 131056 bad8 1368 bad4 106864 bad2 130384 sQ 3293571920 sM 611746304
+SET not_free cnt 130944 Mmax 28672 Mmin 536 lamnum 360448 gq 59328 gm 6544 bad18 130944 bad8 1320 bad4 106752 bad2 130272 sQ 3267337808 sM 608456832
+SET not_Mge2 cnt 119168 Mmax 9312 Mmin 536 lamnum 133120 gq 59328 gm 6544 bad18 119168 bad8 992 bad4 96072 bad2 118512 sQ 2392945744 sM 457287712
+SET not_Mge1.5 cnt 106824 Mmax 6992 Mmin 536 lamnum 104384 gq 59328 gm 6544 bad18 106824 bad8 592 bad4 85568 bad2 106200 sQ 1843552528 sM 358116160
+MACH B32P k 5 depth 13 K 17 h 32745 sumM 612220032
+SET all cnt 131072 Mmax 30848 Mmin 644 lamnum 426112 gq 281088 gm 28032 bad18 131072 bad8 4032 bad4 102848 bad2 130464 sQ 3293245296 sM 612220032
+SET not_ghost cnt 131056 Mmax 30848 Mmin 644 lamnum 426112 gq 281088 gm 28032 bad18 131056 bad8 4024 bad4 102832 bad2 130448 sQ 3289314160 sM 611760256
+SET not_free cnt 130944 Mmax 26272 Mmin 644 lamnum 348672 gq 140544 gm 14016 bad18 130944 bad8 3968 bad4 102720 bad2 130336 sQ 3261177200 sM 608473728
+SET not_Mge2 cnt 119696 Mmax 9328 Mmin 644 lamnum 127744 gq 70272 gm 7008 bad18 119696 bad8 3120 bad4 92560 bad2 119088 sQ 2417438448 sM 466867648
+SET not_Mge1.5 cnt 106880 Mmax 6992 Mmin 644 lamnum 93824 gq 35136 gm 3504 bad18 106880 bad8 2080 bad4 81672 bad2 106328 sQ 1839278768 sM 363940128
+MACH B32P k 5 depth 20 K 17 h 124961 sumM 612220032
+SET all cnt 131072 Mmax 32832 Mmin 472 lamnum 423936 gq 69016 gm 6452 bad18 131072 bad8 11744 bad4 127488 bad2 131072 sQ 3976628976 sM 612220032
+SET not_ghost cnt 131056 Mmax 32832 Mmin 472 lamnum 423936 gq 69016 gm 6452 bad18 131056 bad8 11728 bad4 127472 bad2 131056 sQ 3972560368 sM 611765248
+SET not_free cnt 130944 Mmax 26560 Mmin 472 lamnum 357056 gq 69016 gm 6452 bad18 130944 bad8 11648 bad4 127360 bad2 130944 sQ 3943865584 sM 608522880
+SET not_Mge2 cnt 119320 Mmax 9328 Mmin 472 lamnum 137728 gq 69016 gm 6452 bad18 119320 bad8 9360 bad4 115888 bad2 119320 sQ 2929228976 sM 461945568
+SET not_Mge1.5 cnt 107120 Mmax 7000 Mmin 472 lamnum 102080 gq 69016 gm 6452 bad18 107120 bad8 7400 bad4 103952 bad2 107120 sQ 2278683952 sM 364040768
+MACH B32P k 5 depth 28 K 17 h 108385 sumM 612220032
+SET all cnt 131072 Mmax 33280 Mmin 468 lamnum 467968 gq 158912 gm 14032 bad18 131072 bad8 18592 bad4 126336 bad2 131072 sQ 4066214976 sM 612220032
+SET not_ghost cnt 131056 Mmax 33280 Mmin 468 lamnum 467968 gq 158912 gm 14032 bad18 131056 bad8 18576 bad4 126320 bad2 131056 sQ 4061897792 sM 611762816
+SET not_free cnt 130944 Mmax 27968 Mmin 468 lamnum 397824 gq 158912 gm 14032 bad18 130944 bad8 18496 bad4 126208 bad2 130944 sQ 4032106048 sM 608495488
+SET not_Mge2 cnt 118984 Mmax 9328 Mmin 468 lamnum 145664 gq 79456 gm 7016 bad18 118984 bad8 15448 bad4 114344 bad2 118984 sQ 2947869760 sM 456292032
+SET not_Mge1.5 cnt 107144 Mmax 6992 Mmin 468 lamnum 105920 gq 39728 gm 3508 bad18 107144 bad8 12760 bad4 102736 bad2 107144 sQ 2298685632 sM 361163168
+MACH B32P k 6 depth 0 K 20 h 1 sumM 33059881728
+SET all cnt 1048576 Mmax 300448 Mmin 3112 lamnum 3624064 gq 551060 gm 65666 bad18 1048512 bad8 160 bad4 499520 bad2 1025856 sQ 138807634320 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 284160 Mmin 3112 lamnum 3515136 gq 551060 gm 65666 bad18 1048496 bad8 152 bad4 499504 bad2 1025840 sQ 138776476432 sM 33055376832
+SET not_free cnt 1048320 Mmax 266560 Mmin 3112 lamnum 2866560 gq 551060 gm 65666 bad18 1048256 bad8 144 bad4 499264 bad2 1025600 sQ 138339156240 sM 32994166336
+SET not_Mge2 cnt 951152 Mmax 63040 Mmin 3112 lamnum 811168 gq 275530 gm 32833 bad18 951088 bad8 48 bad4 434280 bad2 929344 sQ 98514813872 sM 24456558448
+SET not_Mge1.5 cnt 859456 Mmax 47280 Mmin 3112 lamnum 597248 gq 275530 gm 32833 bad18 859400 bad8 24 bad4 381904 bad2 839120 sQ 77559992720 sM 19477934432
+MACH B32P k 6 depth 5 K 20 h 59049 sumM 33059881728
+SET all cnt 1048576 Mmax 286848 Mmin 3120 lamnum 3694080 gq 1031552 gm 117472 bad18 1048544 bad8 1728 bad4 702144 bad2 1041088 sQ 155219730912 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 286848 Mmin 3120 lamnum 3694080 gq 1031552 gm 117472 bad18 1048528 bad8 1728 bad4 702128 bad2 1041072 sQ 155190767584 sM 33055782912
+SET not_free cnt 1048320 Mmax 243072 Mmin 3120 lamnum 2859264 gq 1031552 gm 117472 bad18 1048288 bad8 1648 bad4 701888 bad2 1040832 sQ 154735792608 sM 32995662592
+SET not_Mge2 cnt 951192 Mmax 63056 Mmin 3120 lamnum 845568 gq 515776 gm 58736 bad18 951160 bad8 1088 bad4 624992 bad2 944072 sQ 111354580192 sM 24460756608
+SET not_Mge1.5 cnt 856592 Mmax 47280 Mmin 3120 lamnum 628544 gq 257888 gm 29368 bad18 856560 bad8 696 bad4 554816 bad2 849896 sQ 86968176160 sM 19334821408
+MACH B32P k 6 depth 13 K 20 h 163817 sumM 33059881728
+SET all cnt 1048576 Mmax 269760 Mmin 3952 lamnum 3797504 gq 953600 gm 106688 bad18 1048576 bad8 12704 bad4 1033600 bad2 1048576 sQ 199287524880 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 269760 Mmin 3952 lamnum 3797504 gq 953600 gm 106688 bad18 1048560 bad8 12704 bad4 1033584 bad2 1048560 sQ 199255748112 sM 33055872768
+SET not_free cnt 1048320 Mmax 226176 Mmin 3952 lamnum 2969600 gq 953600 gm 106688 bad18 1048320 bad8 12560 bad4 1033344 bad2 1048320 sQ 198772522512 sM 32996396288
+SET not_Mge2 cnt 955128 Mmax 63056 Mmin 3952 lamnum 928768 gq 476800 gm 53344 bad18 955128 bad8 8512 bad4 940776 bad2 955128 sQ 147507114896 sM 24971017216
+SET not_Mge1.5 cnt 859872 Mmax 47280 Mmin 3952 lamnum 693248 gq 238400 gm 26672 bad18 859872 bad8 6920 bad4 846384 bad2 859872 sQ 116201676112 sM 19805522880
+MACH B32P k 6 depth 20 K 20 h 1042465 sumM 33059881728
+SET all cnt 1048576 Mmax 285376 Mmin 2944 lamnum 3754240 gq 910784 gm 97936 bad18 1048576 bad8 10528 bad4 804096 bad2 1046272 sQ 175047686784 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 285376 Mmin 2944 lamnum 3754240 gq 910784 gm 97936 bad18 1048560 bad8 10512 bad4 804080 bad2 1046256 sQ 175014143616 sM 33055975936
+SET not_free cnt 1048320 Mmax 247040 Mmin 2944 lamnum 3414528 gq 910784 gm 97936 bad18 1048320 bad8 10384 bad4 803840 bad2 1046016 sQ 174528900224 sM 32995680768
+SET not_Mge2 cnt 951968 Mmax 63056 Mmin 2944 lamnum 936832 gq 455392 gm 48968 bad18 951968 bad8 6280 bad4 716984 bad2 949712 sQ 124834414400 sM 24626197184
+SET not_Mge1.5 cnt 859240 Mmax 47280 Mmin 2944 lamnum 682496 gq 227696 gm 24484 bad18 859240 bad8 4432 bad4 638448 bad2 857096 sQ 97817803264 sM 19609148576
+MACH B32P k 6 depth 28 K 20 h 894817 sumM 33059881728
+SET all cnt 1048576 Mmax 278272 Mmin 2720 lamnum 3483648 gq 953088 gm 113984 bad18 1047296 bad8 736 bad4 504352 bad2 1002016 sQ 138703842720 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 278272 Mmin 2720 lamnum 3465216 gq 953088 gm 113984 bad18 1047280 bad8 736 bad4 504336 bad2 1002000 sQ 138673138592 sM 33055788544
+SET not_free cnt 1048320 Mmax 273920 Mmin 2720 lamnum 2783488 gq 953088 gm 113984 bad18 1047040 bad8 656 bad4 504096 bad2 1001760 sQ 138217275808 sM 32995457280
+SET not_Mge2 cnt 949896 Mmax 63056 Mmin 2720 lamnum 858624 gq 476544 gm 56992 bad18 948672 bad8 376 bad4 439648 bad2 905328 sQ 97805360672 sM 24315742464
+SET not_Mge1.5 cnt 858712 Mmax 47280 Mmin 2720 lamnum 617984 gq 238272 gm 28496 bad18 857536 bad8 120 bad4 388688 bad2 816776 sQ 76981105312 sM 19369894304
+MACH B32P k 7 depth 0 K 23 h 1 sumM 1785233613312
+SET all cnt 8388608 Mmax 2515392 Mmin 18816 lamnum 30130176 gq 2112768 gm 262848 bad18 8387328 bad8 64 bad4 3256800 bad2 8114496 sQ 6996931095024 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 2398528 Mmin 18816 lamnum 30130176 gq 2112768 gm 262848 bad18 8387312 bad8 64 bad4 3256784 bad2 8114480 sQ 6996711096048 sM 1785197279424
+SET not_free cnt 8388096 Mmax 2230976 Mmin 18816 lamnum 25829376 gq 2112768 gm 262848 bad18 8386816 bad8 56 bad4 3256288 bad2 8113984 sQ 6989273424368 sM 1784153207616
+SET not_Mge2 cnt 7609824 Mmax 425632 Mmin 18816 lamnum 5508864 gq 2112768 gm 262848 bad18 7608552 bad8 8 bad4 2813256 bad2 7348240 sQ 4975064093456 sM 1317736911680
+SET not_Mge1.5 cnt 6869464 Mmax 319216 Mmin 18816 lamnum 4224512 gq 2112768 gm 262848 bad18 6868272 bad8 8 bad4 2471456 bad2 6626240 sQ 3905423226032 sM 1046451939248
+MACH B32P k 7 depth 5 K 23 h 59049 sumM 1785233613312
+SET all cnt 8388608 Mmax 2344960 Mmin 18392 lamnum 31502336 gq 4684608 gm 494944 bad18 8388480 bad8 16320 bad4 5590784 bad2 8353696 sQ 8262549566352 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 2344960 Mmin 18392 lamnum 31502336 gq 4684608 gm 494944 bad18 8388464 bad8 16312 bad4 5590768 bad2 8353680 sQ 8262286829456 sM 1785199646208
+SET not_free cnt 8388096 Mmax 1932544 Mmin 18392 lamnum 25264128 gq 4684608 gm 494944 bad18 8387968 bad8 16040 bad4 5590272 bad2 8353184 sQ 8253723859856 sM 1784160518656
+SET not_Mge2 cnt 7606664 Mmax 425632 Mmin 18392 lamnum 5904896 gq 2342304 gm 247472 bad18 7606552 bad8 8464 bad4 4996704 bad2 7574184 sQ 5938882015888 sM 1315982206848
+SET not_Mge1.5 cnt 6856248 Mmax 319216 Mmin 18392 lamnum 4496896 gq 2342304 gm 247472 bad18 6856160 bad8 7472 bad4 4466096 bad2 6826504 sQ 4657447476368 sM 1041146702272
+MACH B32P k 7 depth 13 K 23 h 163817 sumM 1785233613312
+SET all cnt 8388608 Mmax 2269184 Mmin 22832 lamnum 32261120 gq 21261824 gm 2058496 bad18 8388608 bad8 100928 bad4 7059136 bad2 8384320 sQ 9547675995312 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 2269184 Mmin 22832 lamnum 32261120 gq 21261824 gm 2058496 bad18 8388592 bad8 100912 bad4 7059120 bad2 8384304 sQ 9547384175792 sM 1785200540160
+SET not_free cnt 8388096 Mmax 2029696 Mmin 22832 lamnum 28030976 gq 2657728 gm 257312 bad18 8388096 bad8 100568 bad4 7058624 bad2 8383808 sQ 9538467595440 sM 1784164109312
+SET not_Mge2 cnt 7637112 Mmax 425632 Mmin 22832 lamnum 6311168 gq 2657728 gm 257312 bad18 7637112 bad8 66200 bad4 6366008 bad2 7633040 sQ 6945450297776 sM 1341927986240
+SET not_Mge1.5 cnt 6876088 Mmax 319216 Mmin 22832 lamnum 4765824 gq 2657728 gm 257312 bad18 6876088 bad8 51504 bad4 5695592 bad2 6872280 sQ 5437445569904 sM 1063196940960
+MACH B32P k 7 depth 20 K 23 h 2091041 sumM 1785233613312
+SET all cnt 8388608 Mmax 2323200 Mmin 17264 lamnum 31856640 gq 20472192 gm 2093984 bad18 8388448 bad8 30048 bad4 5464896 bad2 8326944 sQ 8333925982416 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 2323200 Mmin 17264 lamnum 31856640 gq 20472192 gm 2093984 bad18 8388432 bad8 30032 bad4 5464880 bad2 8326928 sQ 8333650909392 sM 1785200803328
+SET not_free cnt 8388096 Mmax 2221056 Mmin 17264 lamnum 27988992 gq 10236096 gm 1046992 bad18 8387936 bad8 29696 bad4 5464384 bad2 8326432 sQ 8324812406992 sM 1784144096256
+SET not_Mge2 cnt 7618512 Mmax 425632 Mmin 17264 lamnum 6111744 gq 2559024 gm 261748 bad18 7618352 bad8 17408 bad4 4865544 bad2 7559096 sQ 5987199046608 sM 1326095789728
+SET not_Mge1.5 cnt 6871120 Mmax 319224 Mmin 17264 lamnum 4496128 gq 2559024 gm 261748 bad18 6870968 bad8 13352 bad4 4337648 bad2 6815600 sQ 4699305555216 sM 1052580776896
+MACH B32P k 7 depth 28 K 23 h 1943393 sumM 1785233613312
+SET all cnt 8388608 Mmax 2270464 Mmin 16504 lamnum 27451392 gq 16298496 gm 2082048 bad18 8388192 bad8 0 bad4 1916192 bad2 7961824 sQ 6300827995248 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 2270464 Mmin 16504 lamnum 27451392 gq 16298496 gm 2082048 bad18 8388176 bad8 0 bad4 1916176 bad2 7961808 sQ 6300592801904 sM 1785200251904
+SET not_free cnt 8388096 Mmax 2147456 Mmin 16504 lamnum 22337536 gq 8149248 gm 1041024 bad18 8387680 bad8 0 bad4 1915680 bad2 7961312 sQ 6293241548912 sM 1784154396160
+SET not_Mge2 cnt 7597824 Mmax 425632 Mmin 16504 lamnum 5034496 gq 2037312 gm 260256 bad18 7597416 bad8 0 bad4 1595632 bad2 7191328 sQ 4443745065264 sM 1308720757664
+SET not_Mge1.5 cnt 6863160 Mmax 319216 Mmin 16504 lamnum 3905792 gq 2037312 gm 260256 bad18 6862784 bad8 0 bad4 1372880 bad2 6484864 sQ 3484322364272 sM 1039780832672
+MACH B32P k 8 depth 0 K 26 h 1 sumM 96402615118848
+SET all cnt 67108864 Mmax 20685312 Mmin 115616 lamnum 237302784 gq 18552832 gm 1970944 bad18 67021248 bad8 6496 bad4 11800960 bad2 59004448 sQ 316018588926672 sM 96402615118848
+SET not_ghost cnt 67108848 Mmax 20064128 Mmin 115616 lamnum 237302784 gq 18552832 gm 1970944 bad18 67021232 bad8 6496 bad4 11800944 bad2 59004432 sQ 316016732381136 sM 96402314044608
+SET not_free cnt 67107840 Mmax 17838016 Mmin 115616 lamnum 198552576 gq 18552832 gm 1970944 bad18 67020224 bad8 6328 bad4 11799936 bad2 59003424 sQ 315887587592656 sM 96384722132544
+SET not_Mge2 cnt 60856456 Mmax 2872960 Mmin 115616 lamnum 35232768 gq 18552832 gm 1970944 bad18 60772352 bad8 3280 bad4 9739872 bad2 53159800 sQ 222795017278640 sM 70970540322976
+SET not_Mge1.5 cnt 54952736 Mmax 2154752 Mmin 115616 lamnum 28563456 gq 18552832 gm 1970944 bad18 54874024 bad8 1848 bad4 8366376 bad2 47801256 sQ 174427068201904 sM 56369137333248
+MACH B52 k 1 depth 0 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B52 k 1 depth 5 K 5 h 25 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B52 k 1 depth 13 K 5 h 25 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B52 k 1 depth 20 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B52 k 1 depth 28 K 5 h 1 sumM 72
+SET all cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_ghost cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_free cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+SET not_Mge2 cnt 32 Mmax 4 Mmin 1 lamnum 64 gq 14 gm 1 bad18 32 bad8 32 bad4 32 bad2 32 sQ 1008 sM 72
+SET not_Mge1.5 cnt 24 Mmax 2 Mmin 1 lamnum 32 gq 14 gm 1 bad18 24 bad8 24 bad4 24 bad2 24 sQ 560 sM 40
+MACH B52 k 2 depth 0 K 8 h 1 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B52 k 2 depth 5 K 8 h 249 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B52 k 2 depth 13 K 8 h 185 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B52 k 2 depth 20 K 8 h 97 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B52 k 2 depth 28 K 8 h 33 sumM 3888
+SET all cnt 256 Mmax 48 Mmin 3 lamnum 768 gq 110 gm 9 bad18 256 bad8 256 bad4 256 bad2 256 sQ 46800 sM 3888
+SET not_ghost cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_free cnt 240 Mmax 32 Mmin 3 lamnum 512 gq 110 gm 9 bad18 240 bad8 240 bad4 240 bad2 240 sQ 38672 sM 3216
+SET not_Mge2 cnt 232 Mmax 24 Mmin 3 lamnum 384 gq 110 gm 9 bad18 232 bad8 232 bad4 232 bad2 232 sQ 35600 sM 2960
+SET not_Mge1.5 cnt 192 Mmax 18 Mmin 3 lamnum 288 gq 110 gm 9 bad18 192 bad8 192 bad4 192 bad2 192 sQ 24080 sM 2000
+MACH B52 k 3 depth 0 K 11 h 1 sumM 209952
+SET all cnt 2048 Mmax 448 Mmin 12 lamnum 7168 gq 228 gm 19 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2103120 sM 209952
+SET not_ghost cnt 2032 Mmax 408 Mmin 12 lamnum 6528 gq 228 gm 19 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2031440 sM 203808
+SET not_free cnt 2016 Mmax 384 Mmin 12 lamnum 6144 gq 228 gm 19 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1962576 sM 197472
+SET not_Mge2 cnt 1872 Mmax 204 Mmin 12 lamnum 3264 gq 228 gm 19 bad18 1872 bad8 1872 bad4 1872 bad2 1872 sQ 1586512 sM 160224
+SET not_Mge1.5 cnt 1640 Mmax 152 Mmin 12 lamnum 2432 gq 228 gm 19 bad18 1640 bad8 1640 bad4 1640 bad2 1640 sQ 1180752 sM 118880
+MACH B52 k 3 depth 5 K 11 h 761 sumM 209952
+SET all cnt 2048 Mmax 432 Mmin 12 lamnum 6912 gq 2464 gm 216 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2092320 sM 209952
+SET not_ghost cnt 2032 Mmax 416 Mmin 12 lamnum 6656 gq 2464 gm 216 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2029600 sM 203808
+SET not_free cnt 2016 Mmax 400 Mmin 12 lamnum 6272 gq 2464 gm 216 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1964576 sM 197664
+SET not_Mge2 cnt 1840 Mmax 200 Mmin 12 lamnum 3136 gq 1232 gm 108 bad18 1840 bad8 1840 bad4 1840 bad2 1840 sQ 1519904 sM 153696
+SET not_Mge1.5 cnt 1664 Mmax 144 Mmin 12 lamnum 2304 gq 1232 gm 108 bad18 1664 bad8 1664 bad4 1664 bad2 1664 sQ 1207328 sM 121952
+MACH B52 k 3 depth 13 K 11 h 1209 sumM 209952
+SET all cnt 2048 Mmax 432 Mmin 12 lamnum 6912 gq 380 gm 33 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1990800 sM 209952
+SET not_ghost cnt 2032 Mmax 416 Mmin 12 lamnum 6656 gq 380 gm 33 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1923216 sM 203808
+SET not_free cnt 2016 Mmax 400 Mmin 12 lamnum 6400 gq 380 gm 33 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1856144 sM 197664
+SET not_Mge2 cnt 1840 Mmax 200 Mmin 12 lamnum 3200 gq 380 gm 33 bad18 1840 bad8 1840 bad4 1840 bad2 1840 sQ 1426320 sM 153696
+SET not_Mge1.5 cnt 1664 Mmax 144 Mmin 12 lamnum 2304 gq 380 gm 33 bad18 1664 bad8 1664 bad4 1664 bad2 1664 sQ 1134736 sM 121952
+MACH B52 k 3 depth 20 K 11 h 1377 sumM 209952
+SET all cnt 2048 Mmax 512 Mmin 11 lamnum 8192 gq 2376 gm 198 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 1902672 sM 209952
+SET not_ghost cnt 2032 Mmax 480 Mmin 11 lamnum 7680 gq 2376 gm 198 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 1840976 sM 203424
+SET not_free cnt 2016 Mmax 352 Mmin 11 lamnum 5632 gq 2376 gm 198 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 1764560 sM 196416
+SET not_Mge2 cnt 1840 Mmax 198 Mmin 11 lamnum 3168 gq 2376 gm 198 bad18 1840 bad8 1840 bad4 1840 bad2 1840 sQ 1349584 sM 150432
+SET not_Mge1.5 cnt 1688 Mmax 152 Mmin 11 lamnum 2432 gq 1188 gm 99 bad18 1688 bad8 1688 bad4 1688 bad2 1688 sQ 1104208 sM 123840
+MACH B52 k 3 depth 28 K 11 h 1313 sumM 209952
+SET all cnt 2048 Mmax 512 Mmin 11 lamnum 8192 gq 1536 gm 128 bad18 2048 bad8 2048 bad4 2048 bad2 2048 sQ 2453904 sM 209952
+SET not_ghost cnt 2032 Mmax 480 Mmin 11 lamnum 7680 gq 1536 gm 128 bad18 2032 bad8 2032 bad4 2032 bad2 2032 sQ 2376592 sM 203424
+SET not_free cnt 2016 Mmax 352 Mmin 11 lamnum 5632 gq 1536 gm 128 bad18 2016 bad8 2016 bad4 2016 bad2 2016 sQ 2298128 sM 196416
+SET not_Mge2 cnt 1840 Mmax 198 Mmin 11 lamnum 3168 gq 1536 gm 128 bad18 1840 bad8 1840 bad4 1840 bad2 1840 sQ 1761936 sM 150432
+SET not_Mge1.5 cnt 1688 Mmax 152 Mmin 11 lamnum 2432 gq 1536 gm 128 bad18 1688 bad8 1688 bad4 1688 bad2 1688 sQ 1450512 sM 123840
+MACH B52 k 4 depth 0 K 14 h 1 sumM 11337408
+SET all cnt 16384 Mmax 4416 Mmin 56 lamnum 62720 gq 8152 gm 660 bad18 16384 bad8 3712 bad4 16384 bad2 16384 sQ 80054064 sM 11337408
+SET not_ghost cnt 16368 Mmax 4048 Mmin 56 lamnum 62720 gq 8152 gm 660 bad18 16368 bad8 3704 bad4 16368 bad2 16368 sQ 79516720 sM 11280960
+SET not_free cnt 16320 Mmax 3520 Mmin 56 lamnum 47360 gq 8152 gm 660 bad18 16320 bad8 3656 bad4 16320 bad2 16320 sQ 77920816 sM 11108032
+SET not_Mge2 cnt 14760 Mmax 1380 Mmin 56 lamnum 20816 gq 8152 gm 660 bad18 14760 bad8 3176 bad4 14760 bad2 14760 sQ 56826416 sM 8190528
+SET not_Mge1.5 cnt 13208 Mmax 1024 Mmin 56 lamnum 15872 gq 8152 gm 660 bad18 13208 bad8 2808 bad4 13208 bad2 13208 sQ 43503152 sM 6342464
+MACH B52 k 4 depth 5 K 14 h 761 sumM 11337408
+SET all cnt 16384 Mmax 4096 Mmin 58 lamnum 65536 gq 21568 gm 1760 bad18 16384 bad8 16384 bad4 16384 bad2 16384 sQ 117571968 sM 11337408
+SET not_ghost cnt 16368 Mmax 4096 Mmin 58 lamnum 65536 gq 21568 gm 1760 bad18 16368 bad8 16368 bad4 16368 bad2 16368 sQ 116954496 sM 11281856
+SET not_free cnt 16320 Mmax 3200 Mmin 58 lamnum 51200 gq 21568 gm 1760 bad18 16320 bad8 16320 bad4 16320 bad2 16320 sQ 115128192 sM 11114304
+SET not_Mge2 cnt 14712 Mmax 1376 Mmin 58 lamnum 22016 gq 10784 gm 880 bad18 14712 bad8 14712 bad4 14712 bad2 14712 sQ 83965312 sM 8153920
+SET not_Mge1.5 cnt 13176 Mmax 1024 Mmin 58 lamnum 16384 gq 10784 gm 880 bad18 13176 bad8 13176 bad4 13176 bad2 13176 sQ 65278592 sM 6351520
+MACH B52 k 4 depth 13 K 14 h 13497 sumM 11337408
+SET all cnt 16384 Mmax 4080 Mmin 60 lamnum 65280 gq 11952 gm 936 bad18 16384 bad8 16384 bad4 16384 bad2 16384 sQ 115593120 sM 11337408
+SET not_ghost cnt 16368 Mmax 4080 Mmin 60 lamnum 65024 gq 11952 gm 936 bad18 16368 bad8 16368 bad4 16368 bad2 16368 sQ 114968480 sM 11280960
+SET not_free cnt 16320 Mmax 3552 Mmin 60 lamnum 56832 gq 11952 gm 936 bad18 16320 bad8 16320 bad4 16320 bad2 16320 sQ 113155488 sM 11112512
+SET not_Mge2 cnt 14800 Mmax 1368 Mmin 60 lamnum 21888 gq 11952 gm 936 bad18 14800 bad8 14800 bad4 14800 bad2 14800 sQ 83055264 sM 8229952
+SET not_Mge1.5 cnt 13424 Mmax 1024 Mmin 60 lamnum 16384 gq 11952 gm 936 bad18 13424 bad8 13424 bad4 13424 bad2 13424 sQ 66187808 sM 6571360
+MACH B52 k 4 depth 20 K 14 h 13665 sumM 11337408
+SET all cnt 16384 Mmax 4928 Mmin 50 lamnum 76800 gq 15608 gm 1412 bad18 16384 bad8 4864 bad4 16384 bad2 16384 sQ 86544288 sM 11337408
+SET not_ghost cnt 16368 Mmax 4928 Mmin 50 lamnum 76800 gq 15608 gm 1412 bad18 16368 bad8 4856 bad4 16368 bad2 16368 sQ 86038560 sM 11280512
+SET not_free cnt 16320 Mmax 4160 Mmin 50 lamnum 64512 gq 15608 gm 1412 bad18 16320 bad8 4808 bad4 16320 bad2 16320 sQ 84352672 sM 11099104
+SET not_Mge2 cnt 14784 Mmax 1376 Mmin 50 lamnum 21248 gq 7804 gm 706 bad18 14784 bad8 4096 bad4 14784 bad2 14784 sQ 60171872 sM 8068768
+SET not_Mge1.5 cnt 13192 Mmax 1024 Mmin 50 lamnum 15808 gq 7804 gm 706 bad18 13192 bad8 3608 bad4 13192 bad2 13192 sQ 45768480 sM 6184640
+MACH B52 k 4 depth 28 K 14 h 3361 sumM 11337408
+SET all cnt 16384 Mmax 4864 Mmin 48 lamnum 73728 gq 19024 gm 1772 bad18 16384 bad8 4064 bad4 16384 bad2 16384 sQ 86556960 sM 11337408
+SET not_ghost cnt 16368 Mmax 4864 Mmin 48 lamnum 73728 gq 19024 gm 1772 bad18 16368 bad8 4048 bad4 16368 bad2 16368 sQ 85981344 sM 11279616
+SET not_free cnt 16320 Mmax 4288 Mmin 48 lamnum 59392 gq 19024 gm 1772 bad18 16320 bad8 4016 bad4 16320 bad2 16320 sQ 84395936 sM 11098240
+SET not_Mge2 cnt 14744 Mmax 1360 Mmin 48 lamnum 21504 gq 9512 gm 886 bad18 14744 bad8 3416 bad4 14744 bad2 14744 sQ 60301216 sM 8018432
+SET not_Mge1.5 cnt 13184 Mmax 1036 Mmin 48 lamnum 16352 gq 9512 gm 886 bad18 13184 bad8 2984 bad4 13184 bad2 13184 sQ 46164640 sM 6165376
+MACH B52 k 5 depth 0 K 17 h 1 sumM 612220032
+SET all cnt 131072 Mmax 42304 Mmin 284 lamnum 569344 gq 60704 gm 5688 bad18 131072 bad8 5600 bad4 86048 bad2 128896 sQ 3152798352 sM 612220032
+SET not_ghost cnt 131056 Mmax 40448 Mmin 284 lamnum 569344 gq 60704 gm 5688 bad18 131056 bad8 5592 bad4 86032 bad2 128880 sQ 3148192400 sM 611699584
+SET not_free cnt 130944 Mmax 37760 Mmin 284 lamnum 449536 gq 60704 gm 5688 bad18 130944 bad8 5504 bad4 85920 bad2 128768 sQ 3117378192 sM 608159104
+SET not_Mge2 cnt 117528 Mmax 9312 Mmin 284 lamnum 137600 gq 60704 gm 5688 bad18 117528 bad8 4200 bad4 75192 bad2 115432 sQ 2113556432 sM 430824736
+SET not_Mge1.5 cnt 106432 Mmax 7000 Mmin 284 lamnum 102656 gq 60704 gm 5688 bad18 106432 bad8 3208 bad4 67048 bad2 104408 sQ 1649440208 sM 341749632
+MACH B52 k 5 depth 5 K 17 h 66297 sumM 612220032
+SET all cnt 131072 Mmax 45504 Mmin 234 lamnum 565888 gq 55136 gm 5328 bad18 131072 bad8 3232 bad4 114368 bad2 131072 sQ 3319652016 sM 612220032
+SET not_ghost cnt 131056 Mmax 44928 Mmin 234 lamnum 559104 gq 55136 gm 5328 bad18 131056 bad8 3224 bad4 114352 bad2 131056 sQ 3315300528 sM 611683200
+SET not_free cnt 130944 Mmax 33024 Mmin 234 lamnum 364288 gq 55136 gm 5328 bad18 130944 bad8 3184 bad4 114240 bad2 130944 sQ 3285056688 sM 607873920
+SET not_Mge2 cnt 117440 Mmax 9312 Mmin 234 lamnum 122176 gq 55136 gm 5328 bad18 117440 bad8 2640 bad4 101944 bad2 117440 sQ 2245278512 sM 424759872
+SET not_Mge1.5 cnt 106608 Mmax 6984 Mmin 234 lamnum 91776 gq 55136 gm 5328 bad18 106608 bad8 2040 bad4 92264 bad2 106608 sQ 1774069744 sM 337673344
+MACH B52 k 5 depth 13 K 17 h 79033 sumM 612220032
+SET all cnt 131072 Mmax 42672 Mmin 288 lamnum 620288 gq 56960 gm 5824 bad18 131072 bad8 3808 bad4 99712 bad2 130592 sQ 3278138400 sM 612220032
+SET not_ghost cnt 131056 Mmax 42656 Mmin 288 lamnum 614912 gq 56960 gm 5824 bad18 131056 bad8 3800 bad4 99696 bad2 130576 sQ 3273745696 sM 611682048
+SET not_free cnt 130944 Mmax 36864 Mmin 288 lamnum 425984 gq 56960 gm 5824 bad18 130944 bad8 3712 bad4 99584 bad2 130464 sQ 3242237728 sM 607971456
+SET not_Mge2 cnt 117888 Mmax 9312 Mmin 288 lamnum 122784 gq 56960 gm 5824 bad18 117888 bad8 2800 bad4 88248 bad2 117424 sQ 2229762976 sM 433004928
+SET not_Mge1.5 cnt 106824 Mmax 6976 Mmin 288 lamnum 100352 gq 56960 gm 5824 bad18 106824 bad8 2240 bad4 79376 bad2 106440 sQ 1748403424 sM 343492320
+MACH B52 k 5 depth 20 K 17 h 128353 sumM 612220032
+SET all cnt 131072 Mmax 42624 Mmin 284 lamnum 581376 gq 182936 gm 15028 bad18 131072 bad8 36512 bad4 131072 bad2 131072 sQ 4510294416 sM 612220032
+SET not_ghost cnt 131056 Mmax 42624 Mmin 284 lamnum 578560 gq 182936 gm 15028 bad18 131056 bad8 36496 bad4 131056 bad2 131056 sQ 4505482640 sM 611730048
+SET not_free cnt 130944 Mmax 36480 Mmin 284 lamnum 502272 gq 182936 gm 15028 bad18 130944 bad8 36400 bad4 130944 bad2 130944 sQ 4471156112 sM 608099648
+SET not_Mge2 cnt 117544 Mmax 9336 Mmin 284 lamnum 144640 gq 91468 gm 7514 bad18 117544 bad8 31176 bad4 117544 bad2 117544 sQ 3087270032 sM 426465888
+SET not_Mge1.5 cnt 106232 Mmax 6992 Mmin 284 lamnum 107264 gq 61312 gm 5184 bad18 106232 bad8 27392 bad4 106232 bad2 106232 sQ 2412319952 sM 335609984
+MACH B52 k 5 depth 28 K 17 h 68897 sumM 612220032
+SET all cnt 131072 Mmax 40960 Mmin 288 lamnum 591872 gq 83784 gm 7260 bad18 131072 bad8 25952 bad4 123488 bad2 130944 sQ 4244006304 sM 612220032
+SET not_ghost cnt 131056 Mmax 40960 Mmin 288 lamnum 581632 gq 83784 gm 7260 bad18 131056 bad8 25936 bad4 123472 bad2 130928 sQ 4239340192 sM 611727872
+SET not_free cnt 130944 Mmax 34688 Mmin 288 lamnum 516096 gq 83784 gm 7260 bad18 130944 bad8 25856 bad4 123360 bad2 130816 sQ 4206363808 sM 608137984
+SET not_Mge2 cnt 117464 Mmax 9336 Mmin 288 lamnum 146944 gq 83784 gm 7260 bad18 117464 bad8 21800 bad4 110304 bad2 117336 sQ 2891679840 sM 425959360
+SET not_Mge1.5 cnt 105984 Mmax 7000 Mmin 288 lamnum 110208 gq 55496 gm 5020 bad18 105984 bad8 19320 bad4 99232 bad2 105864 sQ 2245106688 sM 333510256
+MACH B52 k 6 depth 0 K 20 h 1 sumM 33059881728
+SET all cnt 1048576 Mmax 377088 Mmin 1568 lamnum 5935104 gq 802944 gm 69856 bad18 1048576 bad8 872064 bad4 1048576 bad2 1048576 sQ 290414235312 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 370944 Mmin 1568 lamnum 5869568 gq 802944 gm 69856 bad18 1048560 bad8 872048 bad4 1048560 bad2 1048560 sQ 290368691888 sM 33055387392
+SET not_free cnt 1048320 Mmax 302592 Mmin 1568 lamnum 4841472 gq 802944 gm 69856 bad18 1048320 bad8 871808 bad4 1048320 bad2 1048320 sQ 289689657008 sM 32989115136
+SET not_Mge2 cnt 941232 Mmax 63040 Mmin 1568 lamnum 1008640 gq 414592 gm 36128 bad18 941232 bad8 778456 bad4 941232 bad2 941232 sQ 201352333872 sM 23176481120
+SET not_Mge1.5 cnt 852592 Mmax 47288 Mmin 1568 lamnum 756224 gq 414592 gm 36128 bad18 852592 bad8 702592 bad4 852592 bad2 852592 sQ 159004691376 sM 18359958336
+MACH B52 k 6 depth 5 K 20 h 328441 sumM 33059881728
+SET all cnt 1048576 Mmax 385664 Mmin 1342 lamnum 5015552 gq 936064 gm 86880 bad18 1048576 bad8 77248 bad4 996416 bad2 1048576 sQ 205143043104 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 385664 Mmin 1342 lamnum 5000576 gq 936064 gm 86880 bad18 1048560 bad8 77240 bad4 996400 bad2 1048560 sQ 205105339424 sM 33055416064
+SET not_free cnt 1048320 Mmax 333568 Mmin 1342 lamnum 4881024 gq 936064 gm 86880 bad18 1048320 bad8 77080 bad4 996160 bad2 1048320 sQ 204498247712 sM 32985259776
+SET not_Mge2 cnt 939560 Mmax 63040 Mmin 1342 lamnum 972800 gq 468032 gm 43440 bad18 939560 bad8 60784 bad4 889960 bad2 939560 sQ 137757529504 sM 22790093312
+SET not_Mge1.5 cnt 852504 Mmax 47280 Mmin 1342 lamnum 727552 gq 468032 gm 43440 bad18 852504 bad8 51232 bad4 805792 bad2 852504 sQ 108176375200 sM 18055230176
+MACH B52 k 6 depth 13 K 20 h 210105 sumM 33059881728
+SET all cnt 1048576 Mmax 358784 Mmin 1584 lamnum 5002752 gq 145472 gm 14304 bad18 1048576 bad8 35264 bad4 857472 bad2 1047456 sQ 181406943360 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 358784 Mmin 1584 lamnum 5002752 gq 145472 gm 14304 bad18 1048560 bad8 35248 bad4 857456 bad2 1047440 sQ 181367086208 sM 33055370752
+SET not_free cnt 1048320 Mmax 298080 Mmin 1584 lamnum 4198400 gq 145472 gm 14304 bad18 1048320 bad8 35024 bad4 857216 bad2 1047200 sQ 180771131008 sM 32988443648
+SET not_Mge2 cnt 941928 Mmax 63056 Mmin 1584 lamnum 909312 gq 145472 gm 14304 bad18 941928 bad8 25296 bad4 760368 bad2 940832 sQ 122345901824 sM 23191921472
+SET not_Mge1.5 cnt 854152 Mmax 47280 Mmin 1584 lamnum 677120 gq 145472 gm 14304 bad18 854152 bad8 20992 bad4 683936 bad2 853080 sQ 95842196160 sM 18412674848
+MACH B52 k 6 depth 20 K 20 h 652641 sumM 33059881728
+SET all cnt 1048576 Mmax 413568 Mmin 1528 lamnum 5186688 gq 1849856 gm 185728 bad18 1048576 bad8 5440 bad4 595712 bad2 1026496 sQ 151013715984 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 413568 Mmin 1528 lamnum 5186688 gq 1849856 gm 185728 bad18 1048560 bad8 5432 bad4 595696 bad2 1026480 sQ 150976165904 sM 33055241984
+SET not_free cnt 1048320 Mmax 338688 Mmin 1528 lamnum 3683264 gq 1849856 gm 185728 bad18 1048320 bad8 5344 bad4 595456 bad2 1026240 sQ 150422800144 sM 32984075136
+SET not_Mge2 cnt 939096 Mmax 63040 Mmin 1528 lamnum 878336 gq 462464 gm 46432 bad18 939096 bad8 3096 bad4 517576 bad2 917960 sQ 99008692048 sM 22689191712
+SET not_Mge1.5 cnt 850288 Mmax 47280 Mmin 1528 lamnum 683008 gq 462464 gm 46432 bad18 850288 bad8 2240 bad4 459032 bad2 830464 sQ 76594026048 sM 17861945720
+MACH B52 k 6 depth 28 K 20 h 593185 sumM 33059881728
+SET all cnt 1048576 Mmax 394752 Mmin 1600 lamnum 5265664 gq 873760 gm 90224 bad18 1048416 bad8 5536 bad4 557696 bad2 1012064 sQ 146363902272 sM 33059881728
+SET not_ghost cnt 1048560 Mmax 394752 Mmin 1600 lamnum 5265664 gq 873760 gm 90224 bad18 1048400 bad8 5528 bad4 557680 bad2 1012048 sQ 146329126720 sM 33055405056
+SET not_free cnt 1048320 Mmax 302336 Mmin 1600 lamnum 3715072 gq 873760 gm 90224 bad18 1048160 bad8 5424 bad4 557440 bad2 1011808 sQ 145778704192 sM 32985992960
+SET not_Mge2 cnt 939120 Mmax 63044 Mmin 1600 lamnum 927232 gq 436880 gm 45112 bad18 938968 bad8 3032 bad4 486616 bad2 904816 sQ 97062436288 sM 22793780192
+SET not_Mge1.5 cnt 850056 Mmax 47288 Mmin 1600 lamnum 687104 gq 436880 gm 45112 bad18 849904 bad8 2456 bad4 431704 bad2 818000 sQ 75288634912 sM 17943624320
+MACH B52 k 7 depth 0 K 23 h 1 sumM 1785233613312
+SET all cnt 8388608 Mmax 3717888 Mmin 7056 lamnum 46870528 gq 4800000 gm 462592 bad18 8355904 bad8 8128 bad4 1971584 bad2 6935104 sQ 6125988969792 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3717888 Mmin 7056 lamnum 46870528 gq 4800000 gm 462592 bad18 8355888 bad8 8120 bad4 1971568 bad2 6935088 sQ 6125749675328 sM 1785193143808
+SET not_free cnt 8388096 Mmax 3040512 Mmin 7056 lamnum 34297856 gq 4800000 gm 462592 bad18 8355392 bad8 7928 bad4 1971072 bad2 6934592 sQ 6116496899392 sM 1783895153152
+SET not_Mge2 cnt 7498704 Mmax 425600 Mmin 7056 lamnum 5625088 gq 1188032 gm 116784 bad18 7467688 bad8 4392 bad4 1619160 bad2 6132264 sQ 3911820906944 sM 1210091189184
+SET not_Mge1.5 cnt 6816456 Mmax 319216 Mmin 7056 lamnum 4419072 gq 1188032 gm 116784 bad18 6786968 bad8 3632 bad4 1408920 bad2 5537064 sQ 3046255016768 sM 959968804992
+MACH B52 k 7 depth 5 K 23 h 1377017 sumM 1785233613312
+SET all cnt 8388608 Mmax 3358080 Mmin 7466 lamnum 33202176 gq 8071296 gm 736192 bad18 8384832 bad8 9568 bad4 1610880 bad2 7470592 sQ 6025865627232 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3358080 Mmin 7466 lamnum 33202176 gq 8071296 gm 736192 bad18 8384816 bad8 9560 bad4 1610864 bad2 7470576 sQ 6025616418400 sM 1785195831808
+SET not_free cnt 8388096 Mmax 3041920 Mmin 7466 lamnum 29656576 gq 8071296 gm 736192 bad18 8384320 bad8 9400 bad4 1610368 bad2 7470080 sQ 6017120876640 sM 1783961897984
+SET not_Mge2 cnt 7502432 Mmax 425600 Mmin 7466 lamnum 5508096 gq 2017824 gm 184048 bad18 7498824 bad8 5280 bad4 1305872 bad2 6633304 sQ 3913484364640 sM 1217443954912
+SET not_Mge1.5 cnt 6811936 Mmax 319224 Mmin 7466 lamnum 4155744 gq 2017824 gm 184048 bad18 6808496 bad8 4544 bad4 1127984 bad2 5994240 sQ 3051963149152 sM 964645100192
+MACH B52 k 7 depth 13 K 23 h 210105 sumM 1785233613312
+SET all cnt 8388608 Mmax 3098912 Mmin 9664 lamnum 35438592 gq 2070272 gm 201088 bad18 8371968 bad8 8416 bad4 1953728 bad2 7304544 sQ 6245160378048 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3095552 Mmin 9664 lamnum 35438592 gq 2070272 gm 201088 bad18 8371952 bad8 8408 bad4 1953712 bad2 7304528 sQ 6244876494016 sM 1785195344128
+SET not_free cnt 8388096 Mmax 2433952 Mmin 9664 lamnum 27906048 gq 2070272 gm 201088 bad18 8371456 bad8 8224 bad4 1953216 bad2 7304032 sQ 6235824646848 sM 1784002199040
+SET not_Mge2 cnt 7529160 Mmax 425632 Mmin 9664 lamnum 5739264 gq 2070272 gm 201088 bad18 7513160 bad8 4544 bad4 1589480 bad2 6500048 sQ 4107096100544 sM 1244042118016
+SET not_Mge1.5 cnt 6828688 Mmax 319216 Mmin 9664 lamnum 4476928 gq 2070272 gm 201088 bad18 6813640 bad8 3864 bad4 1383648 bad2 5863520 sQ 3201425324928 sM 987012748288
+MACH B52 k 7 depth 20 K 23 h 3798369 sumM 1785233613312
+SET all cnt 8388608 Mmax 3456512 Mmin 9320 lamnum 44875776 gq 12164864 gm 1183040 bad18 8380800 bad8 41472 bad4 5811072 bad2 8029760 sQ 9096586712784 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3456512 Mmin 9320 lamnum 44875776 gq 12164864 gm 1183040 bad18 8380784 bad8 41464 bad4 5811056 bad2 8029744 sQ 9096292071120 sM 1785194443264
+SET not_free cnt 8388096 Mmax 2800384 Mmin 9320 lamnum 40001536 gq 12164864 gm 1183040 bad18 8380288 bad8 41288 bad4 5810560 bad2 8029248 sQ 9087328212944 sM 1783987472512
+SET not_Mge2 cnt 7506264 Mmax 425632 Mmin 9320 lamnum 6578432 gq 3075968 gm 303520 bad18 7498760 bad8 29312 bad4 5144160 bad2 7170304 sQ 6087579748976 sM 1218939680640
+SET not_Mge1.5 cnt 6806880 Mmax 319216 Mmin 9320 lamnum 4950016 gq 3075968 gm 303520 bad18 6799824 bad8 22416 bad4 4636720 bad2 6493200 sQ 4770816333456 sM 962376153048
+MACH B52 k 7 depth 28 K 23 h 4787489 sumM 1785233613312
+SET all cnt 8388608 Mmax 3163136 Mmin 9500 lamnum 37975232 gq 5780096 gm 572640 bad18 8382816 bad8 14464 bad4 2288288 bad2 7676448 sQ 6496909576848 sM 1785233613312
+SET not_ghost cnt 8388592 Mmax 3163136 Mmin 9500 lamnum 37975232 gq 5780096 gm 572640 bad18 8382800 bad8 14456 bad4 2288272 bad2 7676432 sQ 6496609587856 sM 1785196629504
+SET not_free cnt 8388096 Mmax 3082240 Mmin 9500 lamnum 30269440 gq 5780096 gm 572640 bad18 8382304 bad8 14272 bad4 2287776 bad2 7675936 sQ 6487521985168 sM 1783999063552
+SET not_Mge2 cnt 7502664 Mmax 425600 Mmin 9500 lamnum 5724672 gq 3127904 gm 316072 bad18 7497224 bad8 8240 bad4 1905800 bad2 6831264 sQ 4232572049104 sM 1221466808224
+SET not_Mge1.5 cnt 6801800 Mmax 319200 Mmin 9500 lamnum 4639616 gq 3127904 gm 316072 bad18 6796616 bad8 5392 bad4 1664688 bad2 6174032 sQ 3289971369616 sM 964470673040
+MACH B52 k 8 depth 0 K 26 h 1 sumM 96402615118848
+SET all cnt 67108864 Mmax 30321664 Mmin 43952 lamnum 319729664 gq 39815808 gm 3757792 bad18 67086080 bad8 27904 bad4 10687328 bad2 60964384 sQ 317101246160688 sM 96402615118848
+SET not_ghost cnt 67108848 Mmax 30321664 Mmin 43952 lamnum 319729664 gq 39815808 gm 3757792 bad18 67086064 bad8 27896 bad4 10687312 bad2 60964368 sQ 317099124117296 sM 96402300048384
+SET not_free cnt 67107840 Mmax 30060032 Mmin 43952 lamnum 293294592 gq 39815808 gm 3757792 bad18 67085056 bad8 27632 bad4 10686304 bad2 60963360 sQ 316957732548400 sM 96381886592000
+SET not_Mge2 cnt 59974728 Mmax 2872992 Mmin 43952 lamnum 40858112 gq 19869248 gm 1926448 bad18 59953480 bad8 15584 bad4 8662000 bad2 54193528 sQ 205203431326128 sM 65089225018144
+SET not_Mge1.5 cnt 54559168 Mmax 2154752 Mmin 43952 lamnum 31190016 gq 19869248 gm 1926448 bad18 54539464 bad8 10824 bad4 7528208 bad2 49148248 sQ 160907929821360 sM 51684846264480
+DONE

@@ -1,0 +1,11 @@
+PASS C1a free bound q_free <= q on fully factored 3^b, b <= 60 with B < 2^110 (19 seeds, violations 0)
+PASS C1b free count on 3^b, b <= 300, equals the archived 259 (got 259)
+PASS C2a step law holds for the true alphabet {-3..4} 
+PASS C2b step law (as stated) FAILS for the mis-centred alphabet {-4..3} 
+PASS C2c mean escape = 8 (1 + 1/2 + ... + 1/7) exactly (= 726/35 = 20.742857)
+PASS C3a drift identity exact on odd seeds 3..2999 
+PASS C3b identity breaks when the final factor is dropped (negative control) 
+PASS C4a C sweep histogram == Python histogram on [4, 20000] 
+PASS C4b fixed block [-4, 3]: all 7 neighbour pairs never escape (C reports 7 capped at 400 steps) (capped 7)
+PASS C4c archived 397 maximum 63 at z0 = 93 on [4, 500] reproduced 
+CTRL SUMMARY: ALL PASS

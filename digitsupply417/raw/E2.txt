@@ -1,0 +1,21 @@
+E2  k-step digit supply.  For an image z at depth d (phase h = 9^d), minimize over the 2^k digit words (t = c or c+4 each step)
+    (a) the number of nonzero digits and (b) the binary weight.  Exact dynamic program over all residues z mod 2^(3k+2).
+  d0= 0 k=1: share with 0 forced nonzero digits 0.250000 (4^-k = 0.250000)  mean forced nonzero 0.750  max 1  | min weight: mean 1.000 (1.000/step)  max 2
+  d0= 0 k=2: share with 0 forced nonzero digits 0.062500 (4^-k = 0.062500)  mean forced nonzero 1.406  max 2  | min weight: mean 2.000 (1.000/step)  max 4
+  d0= 0 k=3: share with 0 forced nonzero digits 0.015625 (4^-k = 0.015625)  mean forced nonzero 2.000  max 3  | min weight: mean 2.922 (0.974/step)  max 6
+  d0= 0 k=4: share with 0 forced nonzero digits 0.003906 (4^-k = 0.003906)  mean forced nonzero 2.494  max 4  | min weight: mean 3.701 (0.925/step)  max 8
+  d0= 0 k=5: share with 0 forced nonzero digits 0.000977 (4^-k = 0.000977)  mean forced nonzero 2.911  max 4  | min weight: mean 4.409 (0.882/step)  max 9
+  d0= 0 k=6: share with 0 forced nonzero digits 0.000244 (4^-k = 0.000244)  mean forced nonzero 3.349  max 5  | min weight: mean 5.075 (0.846/step)  max 10
+  d0= 0 k=7: share with 0 forced nonzero digits 0.000061 (4^-k = 0.000061)  mean forced nonzero 3.802  max 5  | min weight: mean 5.704 (0.815/step)  max 11
+  d0= 0 k=8: share with 0 forced nonzero digits 0.000015 (4^-k = 0.000015)  mean forced nonzero 4.253  max 6  | min weight: mean 6.335 (0.792/step)  max 12
+  d0=13 k=1: share with 0 forced nonzero digits 0.250000 (4^-k = 0.250000)  mean forced nonzero 0.750  max 1  | min weight: mean 1.000 (1.000/step)  max 2
+  d0=13 k=2: share with 0 forced nonzero digits 0.062500 (4^-k = 0.062500)  mean forced nonzero 1.406  max 2  | min weight: mean 2.000 (1.000/step)  max 4
+  d0=13 k=3: share with 0 forced nonzero digits 0.015625 (4^-k = 0.015625)  mean forced nonzero 1.930  max 3  | min weight: mean 2.750 (0.917/step)  max 5
+  d0=13 k=4: share with 0 forced nonzero digits 0.003906 (4^-k = 0.003906)  mean forced nonzero 2.508  max 4  | min weight: mean 3.623 (0.906/step)  max 7
+  d0=13 k=5: share with 0 forced nonzero digits 0.000977 (4^-k = 0.000977)  mean forced nonzero 2.972  max 4  | min weight: mean 4.446 (0.889/step)  max 9
+  d0=13 k=6: share with 0 forced nonzero digits 0.000244 (4^-k = 0.000244)  mean forced nonzero 3.451  max 5  | min weight: mean 5.176 (0.863/step)  max 10
+  d0=13 k=7: share with 0 forced nonzero digits 0.000061 (4^-k = 0.000061)  mean forced nonzero 3.928  max 6  | min weight: mean 5.871 (0.839/step)  max 12
+  d0=13 k=8: share with 0 forced nonzero digits 0.000015 (4^-k = 0.000015)  mean forced nonzero 4.366  max 7  | min weight: mean 6.506 (0.813/step)  max 13
+
+  Reading: the worst residue is forced to pay at most `max` nonzero digits in k steps, and a 4^-k share pays nothing (the free cylinders).
+  The typical cheapest continuation costs about the mean per step; this is the lookahead floor that s_min climbs above.

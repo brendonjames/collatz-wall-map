@@ -1,0 +1,34 @@
+(1) 2-adic bits of a/D vs walk r->r/2 mod D from r=-a: 97092 (a,D) pairs, D<400, mismatches 0
+(2) odd D in [3,131073]: 65536 denominators, bound violations 0
+(3) equality cases (D+1)^m = 2^n: [(3, 2, 1, 1), (7, 3, 1, 1), (15, 4, 1, 1), (31, 5, 1, 1), (63, 6, 1, 1), (127, 7, 1, 1), (255, 8, 1, 1), (511, 9, 1, 1), (1023, 10, 1, 1), (2047, 11, 1, 1), (4095, 12, 1, 1), (8191, 13, 1, 1), (16383, 14, 1, 1), (32767, 15, 1, 1), (65535, 16, 1, 1), (131071, 17, 1, 1)]
+    all of the form 2^k-1, coset of 1: True
+(4) bound alone: rho<0.0783 needs log2(D+1) > 1/0.0783 = 12.7714, D >= 6991
+    thinnest tape with D < 8191: rho = 0.083333 at (D,ord,ones,r) = (4095, 12, 1, 1)
+    first D with a coset of rho < 0.0783: (8191, 13, 1, 1)  rho = 0.076923
+(5) denominators with a reduced coset of rho < 1/5: 62 (of 65536)
+    rho=0.05882 D=131071 ord=17 ones=1 r=1
+    rho=0.06250 D=65535 ord=16 ones=1 r=1
+    rho=0.06667 D=32767 ord=15 ones=1 r=1
+    rho=0.07143 D=16383 ord=14 ones=1 r=1
+    rho=0.07692 D=8191 ord=13 ones=1 r=1
+    rho=0.08333 D=4095 ord=12 ones=1 r=1
+    rho=0.09091 D=2047 ord=11 ones=1 r=1
+    rho=0.10000 D=1023 ord=10 ones=1 r=1
+    rho=0.10000 D=31775 ord=20 ones=2 r=1
+    rho=0.11111 D=511 ord=9 ones=1 r=1
+    rho=0.11111 D=29127 ord=18 ones=2 r=1
+    rho=0.11111 D=87381 ord=18 ones=2 r=1
+    rho=0.12500 D=255 ord=8 ones=1 r=1
+    rho=0.12500 D=3855 ord=16 ones=2 r=1
+    rho=0.12500 D=13107 ord=16 ones=2 r=1
+    rho=0.12500 D=21845 ord=16 ones=2 r=1
+    rho=0.12500 D=61455 ord=24 ones=3 r=1
+    rho=0.13333 D=30783 ord=30 ones=4 r=1
+    rho=0.13636 D=60787 ord=22 ones=3 r=1
+    rho=0.14286 D=127 ord=7 ones=1 r=1
+    rho=0.14286 D=5461 ord=14 ones=2 r=1
+    rho=0.14286 D=42799 ord=21 ones=3 r=1
+    rho=0.15000 D=19065 ord=20 ones=3 r=7
+    rho=0.15000 D=25575 ord=20 ones=3 r=1
+    rho=0.15000 D=41943 ord=20 ones=3 r=1
+    of those, D not of form 2^k-1: 50; sparsest such: [(0.1, 31775, 20, 2, 1), (0.1111111111111111, 29127, 18, 2, 1), (0.1111111111111111, 87381, 18, 2, 1), (0.125, 3855, 16, 2, 1), (0.125, 13107, 16, 2, 1), (0.125, 21845, 16, 2, 1), (0.125, 61455, 24, 3, 1), (0.13333333333333333, 30783, 30, 4, 1)]

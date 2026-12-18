@@ -1,0 +1,32 @@
+P0.1  Z_(n+1)/Z_n = (1+rho)(p0 + rho(p1+p2) + rho^2 p3) with p1+p2 = 1-p0-p3  ==  rho(1+rho) + (1-rho^2)(p0 - rho p3): difference simplifies to 0
+  uniform coins: rho(1+rho) + (1-rho^2)(1-rho)/4 = (rho + 1)**3/4  = mu(rho) = (1+rho)^3/4
+  mu(rho) < 1  iff  rho < rho_c = 2^(2/3) - 1 = 0.587401051968
+  g_eff(s) = (1+s)^6 / (4(1+s^2)^3) = 1 at s = 0.324657244734262 (the only root in (0,1)); g_eff(s) > 1 iff s > s0.
+  golden window: g_eff(rho^2) > 1 and mu(rho) < 1  <=>  rho in (0.5697870170, 0.5874010520)
+  equivalently (1+s)^2 = 2^(2/3)(1+s^2) at the edge.  Queue said (0.56970, 0.58740): CONFIRMED.
+
+  the four test tilts:
+   rho=1/2   =0.50000  mu=0.84375  g_eff(rho)=1.458  g_eff(rho^2)=0.795084  g_eff(rho^4)=0.3555  outside window
+   rho=9/16  =0.56250  mu=0.953674  g_eff(rho)=1.59474  g_eff(rho^2)=0.977165  g_eff(rho^4)=0.4301  outside window
+   rho=4/7   =0.57143  mu=0.970117  g_eff(rho)=1.61271  g_eff(rho^2)=1.00518  g_eff(rho^4)=0.4438  INSIDE window
+   rho=11/19 =0.57895  mu=0.984108  g_eff(rho)=1.62752  g_eff(rho^2)=1.02911  g_eff(rho^4)=0.4561  INSIDE window
+
+P0.2  phase-free landing table x^(sig)(b) = [g(c'(b)) + sig g(c'(b+1))]/(1+sig), g(c) = [c=0] - sig[c=3]
+  B32: c'(b) = [3, 2, 2, 1, 1, 0, 0, 3];  x(b) = [-rho/(rho + 1), 0, 0, 0, rho/(rho + 1), 1, 1 - rho, -rho];  uniform mean = 1/4 - rho/4
+  B52: c'(b) = [1, 1, 0, 0, 3, 3, 2, 2];  x(b) = [0, rho/(rho + 1), 1, 1 - rho, -rho, -rho/(rho + 1), 0, 0];  uniform mean = 1/4 - rho/4
+  B32P: c'(b) = [3, 0, 2, 3, 1, 2, 0, 1];  x(b) = [0, 1/(rho + 1), -rho**2/(rho + 1), -rho/(rho + 1), 0, rho/(rho + 1), 1/(rho + 1), -rho**2/(rho + 1)];  uniform mean = 1/4 - rho/4
+
+  sharp Z-contraction bar theta3(rho) = (X*(rho) - E_U x)/(max x - min x), X* = (1 - rho - rho^2)/(1 - rho^2):
+   B32  rho=1/2  : theta3 = 5/36 = 0.13889;  k1 constants kappa = 5/9, CV^2 = 19/81;  C5 bar C* >= 0.049729;  N_eff growth bar delta* in [0.07516614, 0.07516614]
+   B32  rho=9/16 : theta3 = 759/17500 = 0.043371;  k1 constants kappa = 337/625, CV^2 = 63651/390625;  C5 bar C* >= 0.0060695;  N_eff growth bar delta* in [0.1095233, 0.1095233]
+   B32  rho=4/7  : theta3 = 41/1452 = 0.028237;  k1 constants kappa = 65/121, CV^2 = 2259/14641;  C5 bar C* >= 0.0026523;  N_eff growth bar delta* in [0.1149823, 0.1149823]
+   B32  rho=11/19: theta3 = 109/7200 = 0.015139;  k1 constants kappa = 241/450, CV^2 = 7456/50625;  C5 bar C* >= 0.000782;  N_eff growth bar delta* in [0.1197084, 0.1197084]
+   B52  rho=1/2  : theta3 = 5/36 = 0.13889;  k1 constants kappa = 5/9, CV^2 = 19/81;  C5 bar C* >= 0.049729;  N_eff growth bar delta* in [0.07516614, 0.07516614]
+   B52  rho=9/16 : theta3 = 759/17500 = 0.043371;  k1 constants kappa = 337/625, CV^2 = 63651/390625;  C5 bar C* >= 0.0060695;  N_eff growth bar delta* in [0.1095233, 0.1095233]
+   B52  rho=4/7  : theta3 = 41/1452 = 0.028237;  k1 constants kappa = 65/121, CV^2 = 2259/14641;  C5 bar C* >= 0.0026523;  N_eff growth bar delta* in [0.1149823, 0.1149823]
+   B52  rho=11/19: theta3 = 109/7200 = 0.015139;  k1 constants kappa = 241/450, CV^2 = 7456/50625;  C5 bar C* >= 0.000782;  N_eff growth bar delta* in [0.1197084, 0.1197084]
+   B32P rho=1/2  : theta3 = 5/24 = 0.20833;  k1 constants kappa = 5/9, CV^2 = 19/81;  C5 bar C* >= 0.10072;  N_eff growth bar delta* in [0.1042837, 0.1042837]
+   B32P rho=9/16 : theta3 = 759/11200 = 0.067768;  k1 constants kappa = 337/625, CV^2 = 63651/390625;  C5 bar C* >= 0.014307;  N_eff growth bar delta* in [0.125, 0.125]
+   B32P rho=4/7  : theta3 = 41/924 = 0.044372;  k1 constants kappa = 65/121, CV^2 = 2259/14641;  C5 bar C* >= 0.0064008;  N_eff growth bar delta* in [0.125, 0.125]
+   B32P rho=11/19: theta3 = 109/4560 = 0.023904;  k1 constants kappa = 241/450, CV^2 = 7456/50625;  C5 bar C* >= 0.0019256;  N_eff growth bar delta* in [0.125, 0.125]
+  (rho = 1/2: theta3 = 5/36 and kappa = 5/9, CV^2 = 19/81, delta* = 0.075166: Builds 407, 413, 414 reproduced.)

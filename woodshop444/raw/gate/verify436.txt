@@ -1,0 +1,15 @@
+[PASS] P0: hits only t = 0, 1, 4 to t = 200,000
+[PASS] P0: record misses z = 18 (t = 140,083), o = 18 (t = 28,881)
+[PASS] P0: P(z >= j) = log2(1 + 2^-j)
+[PASS] P0: K to 35,217 decimals, agrees with 384
+[PASS] P0 live (t = 3000): hits and K digits reproduce
+[PASS] E1.1: exit at letter 3, delta_0 = 0.6223
+[PASS] E1.2: tent law and allowed band (0 violations)
+[PASS] E1.3: half-tube stay tail 0.757
+[PASS] E1.4: reversal law matches
+[PASS] E2: spine digits = own word; stored 7.69M-digit run
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build436.md
+
+13/13 checks passed

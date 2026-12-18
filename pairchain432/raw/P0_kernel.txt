@@ -1,0 +1,19 @@
+== B32: p=9 q=8 lambda=9/8; bite band ||S|| < b = 8/81 = 0.09877; resonance S mod 1 > 73/81 ; s_flip = (1-b)/lambda = 584/729 = 0.80110
+   check: integral of f over one period = -1/81000000 (midpoint sum; exact value 0)
+   sisters  5/72, 5/72: signs by age 1..21: ------------++++---++   first positive age = 13   footprint at birth lambda(lL+lR)+1/q = 0.2812
+   sisters  5/72, 7/36: signs by age 1..17: ---------++++-++-   first positive age = 10   footprint at birth lambda(lL+lR)+1/q = 0.4219
+   sisters  5/72,23/72: signs by age 1..15: ------+++---++-   first positive age = 7   footprint at birth lambda(lL+lR)+1/q = 0.5625
+   sisters  5/72,  4/9: signs by age 1..13: ----++----++-   first positive age = 5   footprint at birth lambda(lL+lR)+1/q = 0.7031
+   sisters  7/36, 7/36: signs by age 1..15: -------++++----   first positive age = 8   footprint at birth lambda(lL+lR)+1/q = 0.5625
+   sisters  7/36,23/72: signs by age 1..13: -----++++-+++   first positive age = 6   footprint at birth lambda(lL+lR)+1/q = 0.7031
+   sisters  7/36,  4/9: signs by age 1..11: ----++--+++   first positive age = 5   footprint at birth lambda(lL+lR)+1/q = 0.8438
+   sisters 23/72,23/72: signs by age 1..11: ----++++---   first positive age = 5   footprint at birth lambda(lL+lR)+1/q = 0.8438
+   sisters 23/72,  4/9: signs by age 1..10: ---+++-++-   first positive age = 4   footprint at birth lambda(lL+lR)+1/q = 0.9844
+   sisters   4/9,  4/9: signs by age 1..9: --+++----   first positive age = 3   footprint at birth lambda(lL+lR)+1/q = 1.1250
+   thin pair (lengths -> 0): space crosses into resonance at age 18
+== B5: p=5 q=4 lambda=5/4; bite band ||S|| < b = 4/25 = 0.16000; resonance S mod 1 > 21/25 ; s_flip = (1-b)/lambda = 84/125 = 0.67200
+   check: integral of f over one period = 0 (midpoint sum; exact value 0)
+   sisters  3/20, 3/20: signs by age 1..8: ---++--+   first positive age = 4   footprint at birth lambda(lL+lR)+1/q = 0.6250
+   sisters  3/20,  2/5: signs by age 1..6: -++++-   first positive age = 2   footprint at birth lambda(lL+lR)+1/q = 0.9375
+   sisters   2/5,  2/5: signs by age 1..4: 0++-   first positive age = 2   footprint at birth lambda(lL+lR)+1/q = 1.2500
+   thin pair (lengths -> 0): space crosses into resonance at age 7

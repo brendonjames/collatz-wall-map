@@ -1,0 +1,19 @@
+mod 8191: ord(3)=910; 3^U lands in <2> exactly for U = [70, 140]... ; 3^70 = 2^10
+(114, 70) rho=1/13 sparseG=268378115 words=2^78.6 D=2^113.8 expected landings=0.00655
+(127, 70) rho=1/13 sparseG=8191 words=2^110.0 D=2^127.0 expected landings=0.0618
+(140, 70) rho=1/13 sparseG=6397171 words=2^131.4 D=2^140.0 expected landings=1.64e+04
+(153, 70) rho=1/13 sparseG=188393 words=2^148.0 D=2^153.0 expected landings=5.78e+03
+(166, 70) rho=1/13 sparseG=40955 words=2^161.6 D=2^166.0 expected landings=1.96e+03
+(179, 70) rho=1/13 sparseG=3530321 words=2^173.3 D=2^179.0 expected landings=6.58e+04
+(180, 108) rho=1/18 sparseG=2545165805 words=2^135.0 D=2^180.0 expected landings=7.19e-05
+(192, 70) rho=1/13 sparseG=2055941 words=2^183.4 D=2^192.0 expected landings=5.43e+03
+(205, 70) rho=1/13 sparseG=5709127 words=2^192.5 D=2^205.0 expected landings=987
+(216, 108) rho=1/18 sparseG=2545165805 words=2^204.7 D=2^216.0 expected landings=9.97e+05
+(218, 70) rho=1/13 sparseG=286685 words=2^200.7 D=2^218.0 expected landings=1.76
+(228, 140) rho=1/13 sparseG=268378115 words=2^160.1 D=2^228.0 expected landings=1.01e-12
+(231, 70) rho=1/13 sparseG=53675623 words=2^208.2 D=2^231.0 expected landings=7.12
+(240, 150) rho=1/15 sparseG=458836301 words=2^157.3 D=2^239.7 expected landings=7.47e-17
+(241, 140) rho=1/13 sparseG=57337 words=2^195.7 D=2^241.0 expected landings=1.29e-09
+(244, 70) rho=1/13 sparseG=2023177 words=2^215.0 D=2^244.0 expected landings=0.00384
+total expected landings over the 16 pairs: 1.09e+06
+all 429 sparse pairs: total expected landings (upper, lcm of sparse G) 9.53e+23; top: [(5.487996020662736e+23, (96, 36)), (2.6343609374485945e+23, (180, 72)), (1.4061099135314862e+23, (192, 72)), (4.211074042201121e+19, (120, 48)), (2.086162695655888e+18, (216, 72)), (1.9103761619247547e+18, (234, 108)), (1.7326230122151196e+18, (240, 96)), (1.1717024679803889e+18, (204, 96))]

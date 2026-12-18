@@ -1,0 +1,2 @@
+INTEGER SSSSSSSSSSSS C=0
+PAIR 24 12 D=16245775 cosets=22184 words=1305745 integer_pts=1 mean_rho=0.499872 sparse(<1/5)=0 below0.0783=0 min_rho=0.277778 word=HLHLlHLHSlHS C=1774635

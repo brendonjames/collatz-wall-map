@@ -1,0 +1,659 @@
+{
+ "B32": {
+  "transfer": {
+   "tree407": [
+    81,
+    0
+   ],
+   "engine412": [
+    110,
+    0
+   ],
+   "agg": [
+    110,
+    0
+   ]
+  },
+  "P0.2": {
+   "1": {
+    "size_F": 8,
+    "dens_ratio": "1",
+    "cylinders": 1,
+    "ghost_cyl": 1,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "16/9",
+      "gmax": "7/8",
+      "Mmax": "16/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "8/9",
+      "gmax": "7/8",
+      "Mmax": "8/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "8/9",
+      "gmax": "7/8",
+      "Mmax": "8/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "16/9",
+      "gmax": "7/8",
+      "Mmax": "16/9",
+      "Mmin": "16/9",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "2": {
+    "size_F": 16,
+    "dens_ratio": "1",
+    "cylinders": 2,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "256/81",
+      "gmax": "7/8",
+      "Mmax": "256/81",
+      "Mmin": "16/81",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "512/243",
+      "gmax": "7/8",
+      "Mmax": "512/243",
+      "Mmin": "16/81",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "512/243",
+      "gmax": "7/8",
+      "Mmax": "512/243",
+      "Mmin": "16/81",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "256/81",
+      "gmax": "7/8",
+      "Mmax": "256/81",
+      "Mmin": "64/27",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "3": {
+    "size_F": 32,
+    "dens_ratio": "1",
+    "cylinders": 4,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "11264/2187",
+      "gmax": "3/4",
+      "Mmax": "11264/2187",
+      "Mmin": "640/6561",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "28672/6561",
+      "gmax": "3/4",
+      "Mmax": "28672/6561",
+      "Mmin": "640/6561",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "28672/6561",
+      "gmax": "3/4",
+      "Mmax": "28672/6561",
+      "Mmin": "640/6561",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "11264/2187",
+      "gmax": "3/4",
+      "Mmax": "11264/2187",
+      "Mmin": "6656/2187",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "1024/243",
+      "gmax": "3/4",
+      "Mmax": "1024/243",
+      "Mmin": "7168/2187",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "4": {
+    "size_F": 64,
+    "dens_ratio": "1",
+    "cylinders": 8,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "1212416/177147",
+      "gmax": "443/552",
+      "Mmax": "1245184/177147",
+      "Mmin": "11776/177147",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "1212416/177147",
+      "gmax": "443/552",
+      "Mmax": "1245184/177147",
+      "Mmin": "11776/177147",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "1212416/177147",
+      "gmax": "443/552",
+      "Mmax": "1245184/177147",
+      "Mmin": "11776/177147",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "131072/19683",
+      "gmax": "443/552",
+      "Mmax": "409600/59049",
+      "Mmin": "667648/177147",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "1094656/177147",
+      "gmax": "443/552",
+      "Mmax": "376832/59049",
+      "Mmin": "253952/59049",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "5": {
+    "size_F": 128,
+    "dens_ratio": "1",
+    "cylinders": 16,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "13631488/1594323",
+      "gmax": "5403/6824",
+      "Mmax": "46923776/4782969",
+      "Mmin": "274432/4782969",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "13500416/1594323",
+      "gmax": "5403/6824",
+      "Mmax": "4980736/531441",
+      "Mmin": "274432/4782969",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "32112640/4782969",
+      "gmax": "5403/6824",
+      "Mmax": "42139648/4782969",
+      "Mmin": "274432/4782969",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "13631488/1594323",
+      "gmax": "5403/6824",
+      "Mmax": "46923776/4782969",
+      "Mmin": "21790720/4782969",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "13500416/1594323",
+      "gmax": "5403/6824",
+      "Mmax": "4980736/531441",
+      "Mmin": "917504/177147",
+      "frac_bad": "1"
+     }
+    }
+   }
+  }
+ },
+ "B32P": {
+  "transfer": {
+   "tree407": [
+    81,
+    0
+   ],
+   "engine412": [
+    110,
+    0
+   ],
+   "agg": [
+    110,
+    0
+   ]
+  },
+  "P0.2": {
+   "1": {
+    "size_F": 8,
+    "dens_ratio": "1",
+    "cylinders": 1,
+    "ghost_cyl": 1,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "16/9",
+      "gmax": "7/8",
+      "Mmax": "16/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "8/9",
+      "gmax": "7/8",
+      "Mmax": "8/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "8/9",
+      "gmax": "7/8",
+      "Mmax": "8/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "16/9",
+      "gmax": "7/8",
+      "Mmax": "16/9",
+      "Mmin": "16/9",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "2": {
+    "size_F": 16,
+    "dens_ratio": "1",
+    "cylinders": 2,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "640/243",
+      "gmax": "7/8",
+      "Mmax": "640/243",
+      "Mmin": "64/243",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "512/243",
+      "gmax": "7/8",
+      "Mmax": "512/243",
+      "Mmin": "64/243",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "512/243",
+      "gmax": "7/8",
+      "Mmax": "512/243",
+      "Mmin": "64/243",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "640/243",
+      "gmax": "7/8",
+      "Mmax": "640/243",
+      "Mmin": "640/243",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "3": {
+    "size_F": 32,
+    "dens_ratio": "1",
+    "cylinders": 4,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "25600/6561",
+      "gmax": "7/8",
+      "Mmax": "25600/6561",
+      "Mmin": "128/729",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "25600/6561",
+      "gmax": "7/8",
+      "Mmax": "25600/6561",
+      "Mmin": "128/729",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "7168/2187",
+      "gmax": "7/8",
+      "Mmax": "7168/2187",
+      "Mmin": "128/729",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "25600/6561",
+      "gmax": "7/8",
+      "Mmax": "25600/6561",
+      "Mmin": "22528/6561",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "25600/6561",
+      "gmax": "7/8",
+      "Mmax": "25600/6561",
+      "Mmin": "22528/6561",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "4": {
+    "size_F": 64,
+    "dens_ratio": "1",
+    "cylinders": 8,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "311296/59049",
+      "gmax": "829/1048",
+      "Mmax": "942080/177147",
+      "Mmin": "23552/177147",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "311296/59049",
+      "gmax": "829/1048",
+      "Mmax": "311296/59049",
+      "Mmin": "23552/177147",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "90112/19683",
+      "gmax": "829/1048",
+      "Mmax": "892928/177147",
+      "Mmin": "23552/177147",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "311296/59049",
+      "gmax": "1243/1576",
+      "Mmax": "942080/177147",
+      "Mmin": "782336/177147",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "311296/59049",
+      "gmax": "1243/1576",
+      "Mmax": "311296/59049",
+      "Mmin": "782336/177147",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "5": {
+    "size_F": 128,
+    "dens_ratio": "1",
+    "cylinders": 16,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "31326208/4782969",
+      "gmax": "2483/3508",
+      "Mmax": "34242560/4782969",
+      "Mmin": "53248/531441",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "29949952/4782969",
+      "gmax": "2483/3508",
+      "Mmax": "34078720/4782969",
+      "Mmin": "53248/531441",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "26017792/4782969",
+      "gmax": "2483/3508",
+      "Mmax": "31522816/4782969",
+      "Mmin": "53248/531441",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "31326208/4782969",
+      "gmax": "2483/3508",
+      "Mmax": "34242560/4782969",
+      "Mmin": "26427392/4782969",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "29949952/4782969",
+      "gmax": "2483/3508",
+      "Mmax": "34078720/4782969",
+      "Mmin": "26427392/4782969",
+      "frac_bad": "1"
+     }
+    }
+   }
+  }
+ },
+ "B52": {
+  "transfer": {
+   "tree407": [
+    81,
+    0
+   ],
+   "engine412": [
+    110,
+    0
+   ],
+   "agg": [
+    110,
+    0
+   ]
+  },
+  "P0.2": {
+   "1": {
+    "size_F": 8,
+    "dens_ratio": "1",
+    "cylinders": 1,
+    "ghost_cyl": 1,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "16/9",
+      "gmax": "7/8",
+      "Mmax": "16/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "8/9",
+      "gmax": "7/8",
+      "Mmax": "8/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "8/9",
+      "gmax": "7/8",
+      "Mmax": "8/9",
+      "Mmin": "4/9",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "16/9",
+      "gmax": "7/8",
+      "Mmax": "16/9",
+      "Mmin": "16/9",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "2": {
+    "size_F": 16,
+    "dens_ratio": "1",
+    "cylinders": 2,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "256/81",
+      "gmax": "7/8",
+      "Mmax": "256/81",
+      "Mmin": "16/81",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "512/243",
+      "gmax": "7/8",
+      "Mmax": "512/243",
+      "Mmin": "16/81",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "512/243",
+      "gmax": "7/8",
+      "Mmax": "512/243",
+      "Mmin": "16/81",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "256/81",
+      "gmax": "7/8",
+      "Mmax": "256/81",
+      "Mmin": "64/27",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "3": {
+    "size_F": 32,
+    "dens_ratio": "1",
+    "cylinders": 4,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "11264/2187",
+      "gmax": "83/104",
+      "Mmax": "11264/2187",
+      "Mmin": "640/6561",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "10240/2187",
+      "gmax": "83/104",
+      "Mmax": "10240/2187",
+      "Mmin": "640/6561",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "28672/6561",
+      "gmax": "83/104",
+      "Mmax": "28672/6561",
+      "Mmin": "640/6561",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "11264/2187",
+      "gmax": "83/104",
+      "Mmax": "11264/2187",
+      "Mmin": "19456/6561",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "10240/2187",
+      "gmax": "3/4",
+      "Mmax": "10240/2187",
+      "Mmin": "7168/2187",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "4": {
+    "size_F": 64,
+    "dens_ratio": "1",
+    "cylinders": 8,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "1269760/177147",
+      "gmax": "1019/1320",
+      "Mmax": "1269760/177147",
+      "Mmin": "4096/59049",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "409600/59049",
+      "gmax": "1019/1320",
+      "Mmax": "1261568/177147",
+      "Mmin": "4096/59049",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "114688/19683",
+      "gmax": "1019/1320",
+      "Mmax": "1097728/177147",
+      "Mmin": "4096/59049",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "1269760/177147",
+      "gmax": "1019/1320",
+      "Mmax": "1269760/177147",
+      "Mmin": "225280/59049",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "409600/59049",
+      "gmax": "337/440",
+      "Mmax": "1261568/177147",
+      "Mmin": "237568/59049",
+      "frac_bad": "1"
+     }
+    }
+   },
+   "5": {
+    "size_F": 128,
+    "dens_ratio": "1",
+    "cylinders": 16,
+    "ghost_cyl": 2,
+    "worst_over_phases": {
+     "none": {
+      "Lambda": "46170112/4782969",
+      "gmax": "1759/2312",
+      "Mmax": "52461568/4782969",
+      "Mmin": "206848/4782969",
+      "frac_bad": "1"
+     },
+     "ghost": {
+      "Lambda": "46170112/4782969",
+      "gmax": "1759/2312",
+      "Mmax": "52461568/4782969",
+      "Mmin": "206848/4782969",
+      "frac_bad": "1"
+     },
+     "free": {
+      "Lambda": "36044800/4782969",
+      "gmax": "1759/2312",
+      "Mmax": "39845888/4782969",
+      "Mmin": "206848/4782969",
+      "frac_bad": "1"
+     },
+     "inside_F": {
+      "Lambda": "46170112/4782969",
+      "gmax": "1759/2312",
+      "Mmax": "52461568/4782969",
+      "Mmin": "21446656/4782969",
+      "frac_bad": "1"
+     },
+     "switched": {
+      "Lambda": "46170112/4782969",
+      "gmax": "1759/2312",
+      "Mmax": "52461568/4782969",
+      "Mmin": "2424832/531441",
+      "frac_bad": "1"
+     }
+    }
+   }
+  }
+ }
+}

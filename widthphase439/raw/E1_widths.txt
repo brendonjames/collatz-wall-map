@@ -1,0 +1,32 @@
+== E1 width sweep, base 3/2, tube [0, w) vs [0, w]
+ w | N | S_open(N) | S_closed(N) | ratio at N-8, N-6, ..., N | open growth (last 6) | type
+ 1/3 | 40 | 1 | 41 | 33.00000 35.00000 37.00000 39.00000 41.00000 | 1.0000 | degenerate: open is one word
+ 2/5 | 40 | 182666 | 182666 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.3328 | closed = open
+ 35/81 | 40 | 571388 | 788673 | 1.38025 1.38027 1.38027 1.38027 1.38028 | 1.3803 | resonant
+ 4/9 | 40 | 1668438 | 1668438 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.4151 | closed = open
+ 12/25 | 40 | 5736961 | 5736961 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.4656 | closed = open
+ 13/27 | 40 | 5736961 | 8407924 | 1.46557 1.46557 1.46557 1.46557 1.46557 | 1.4656 | resonant
+ 1/2 | 40 | 17150425 | 38249323 | 2.23023 2.23023 2.23023 2.23022 2.23023 | 1.5000 | resonant
+ 0.52 | 30 | 1944924 | 1944924 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.5723 | closed = open
+ 5/9 | 30 | 8972477 | 14774126 | 1.64603 1.64637 1.64650 1.64657 1.64661 | 1.6685 | resonant
+ 0.56 | 26 | 2630575 | 2630575 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.7033 | closed = open
+ 7/12 | 22 | 1124114 | 1124114 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.8313 | closed = open
+ 3/5 | 22 | 1651658 | 1651658 | 1.00000 1.00000 1.00000 1.00000 1.00000 | 1.8878 | closed = open
+ 2/3 | 18 | 176220 | 207196 | 1.15220 1.16625 1.17376 1.17711 1.17578 | 1.9505 | resonant
+
+== (a) resonance law S_closed(n) = S_open(n) + sum_{t<n} E(t), 1/3 < w < 1/2
+  w = 13/27: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): [(2, 1), (3, 1), (4, 1), (5, 2)]
+  w = 35/81: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): [(3, 1), (4, 1), (5, 1), (6, 1)]
+  w = 12/25: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): []
+  w = 2/5: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): []
+  w = 4/9: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): []
+  w = 0.45: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): []
+  w = 0.4: window DP = engine S_open: True; prediction = engine S_closed: True; first resonance hits E(t): []
+
+== (b) open words containing '11' (n = 14), and the bound (3w - 1)/2 vs 1/3
+  w = 1/2: (3w-1)/2 = 0.2500 <= 1/3;  first-'11' words found up to n = 14: 0
+  w = 0.55: (3w-1)/2 = 0.3250 <= 1/3;  first-'11' words found up to n = 14: 538
+  w = 5/9: (3w-1)/2 = 0.3333 <= 1/3;  first-'11' words found up to n = 14: 546
+  w = 0.56: (3w-1)/2 = 0.3400 > 1/3;  first-'11' words found up to n = 14: 592
+  w = 3/5: (3w-1)/2 = 0.4000 > 1/3;  first-'11' words found up to n = 14: 609
+  w = 2/3: (3w-1)/2 = 0.5000 > 1/3;  first-'11' words found up to n = 14: 609

@@ -1,0 +1,6 @@
+C1: C u128 engine vs Python big-int engine, Fix(pi_n) n <= 32, five machines: 0 mismatches
+C2: tree vs brute-force chart scan (N = 8, 12, 16) and Fix = 1 + sum O_j (n <= 16), m in 3, 7, 11, 19, 5: 0 mismatches
+C3a: explicit M = H Q H (N = 8), Tr((M_t)^k) by matrix powers vs rule, t < 8, k <= 12, m in 3, 7, 5: 0 mismatches; largest off-block entry 0.0e+00
+C3b: Per_k by iterating the permutation (N = 12) vs cycle formula, k <= 12: 0 mismatches
+C4: rational lines self-encoding to 200 bits for m = 3, 7, 15, 31, 63: [True, True, True, True, True]; negative control 1/5 under 3x+1: False
+CONTROLS ALL PASS

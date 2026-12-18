@@ -1,0 +1,12 @@
+K 1 m_K 3 nodes 1 classes 1 liftcheck 1
+K 2 m_K 7 nodes 3 classes 2 liftcheck 1
+K 3 m_K 7 nodes 5 classes 4 liftcheck 1
+K 4 m_K 7 nodes 7 classes 8 liftcheck 1
+K 5 m_K 7 nodes 9 classes 16 liftcheck 1
+K 6 m_K 7 nodes 11 classes 32 liftcheck 1
+K 7 m_K 7 nodes 13 classes 64 liftcheck 1
+K 8 m_K 7 nodes 15 classes 128 liftcheck 1
+K 9 m_K 7 nodes 17 classes 256 liftcheck 1
+K 10 m_K 7 nodes 19 classes 512 liftcheck 1
+K 11 m_K 7 nodes 21 classes 1024 liftcheck 1
+K 12 m_K 7 nodes 23 classes 2048 liftcheck 1

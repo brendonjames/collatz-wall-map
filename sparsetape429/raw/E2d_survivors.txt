@@ -1,0 +1,17 @@
+(114, 70) rho=1/13 ceiling l_max/(rho Kb) = 3.9912 <= 4.2553: DEAD (PROVED)
+(127, 70) rho=1/13 ceiling l_max/(rho Kb) = 3.5827 <= 4.2553: DEAD (PROVED)
+(140, 70) rho=1/13 ceiling l_max/(rho Kb) = 3.2500 <= 4.2553: DEAD (PROVED)
+(153, 70) rho=1/13 ceiling l_max/(rho Kb) = 2.9739 <= 4.2553: DEAD (PROVED)
+(166, 70) rho=1/13 ceiling l_max/(rho Kb) = 2.7410 <= 4.2553: DEAD (PROVED)
+(179, 70) rho=1/13 ceiling l_max/(rho Kb) = 2.5419 <= 4.2553: DEAD (PROVED)
+(180, 108) rho=1/18 ceiling 5.4000: survives the ceiling. sparse residues by weight/36: {1: 0, 2: 36}; words able to beat saddle: 2^135.0; expected saddle-beating loops 1e-12
+(192, 70) rho=1/13 ceiling l_max/(rho Kb) = 2.3698 <= 4.2553: DEAD (PROVED)
+(205, 70) rho=1/13 ceiling l_max/(rho Kb) = 2.2195 <= 4.2553: DEAD (PROVED)
+(216, 108) rho=1/18 ceiling 4.5000: survives the ceiling. sparse residues by weight/36: {1: 0, 2: 36}; words able to beat saddle: 2^174.7; expected saddle-beating loops 1.32e-11
+(218, 70) rho=1/13 ceiling l_max/(rho Kb) = 2.0872 <= 4.2553: DEAD (PROVED)
+(228, 140) rho=1/13 ceiling l_max/(rho Kb) = 3.9912 <= 4.2553: DEAD (PROVED)
+(231, 70) rho=1/13 ceiling l_max/(rho Kb) = 1.9697 <= 4.2553: DEAD (PROVED)
+(240, 150) rho=1/15 ceiling 4.6875: survives the ceiling. sparse residues by weight/15: {1: 15}; words able to beat saddle: 2^154.9; expected saddle-beating loops 4.67e-25
+(241, 140) rho=1/13 ceiling l_max/(rho Kb) = 3.7759 <= 4.2553: DEAD (PROVED)
+(244, 70) rho=1/13 ceiling l_max/(rho Kb) = 1.8648 <= 4.2553: DEAD (PROVED)
+TOTAL expected saddle-beating loops, Kb<=250 (HEURISTIC): 1.42e-11

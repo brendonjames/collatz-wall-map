@@ -1,0 +1,7 @@
+C1: chain T == cell-walk T on h < 2^16: 65535 of 65535; exact S_j over one full residue system mod 2^20: 19 of 19 j agree
+C2: j-step glue law (R < H_j) vs direct T(h) == T(F^j h) + j: 240000 of 240000 agree
+C3: mode 0 histogram == brute on [1000,99999]: True; mode 1 Tmax/champ (39, 8101) == brute (39, 8101) and conservation: True; mode 2 records == brute records (5 records): True
+C4a: illegal prune of x = 1 mod 3 changes the champion in 2 of 7 decades (must be > 0)
+C4b: threshold 2/3 in place of 3/4 disagrees with the parent law on 881 integers (must be > 0); 3/4 agrees on all
+C4c: c_open from the headroom chain alone: S_120 (4/3)^120 = 1.5510451884 vs 1.5510451884 (|diff| 4.8e-11)
+CONTROLS ALL PASS

@@ -1,0 +1,21 @@
+stems 53, children 12045
+L1                           within-stem R2 = 0.6730  (+0.0000 over L1)  coefs/L1 = 
+L1+Hpeak                     within-stem R2 = 0.8075  (+0.1345 over L1)  coefs/L1 = Hpeak:5.322
+L1+Hmean                     within-stem R2 = 0.8172  (+0.1442 over L1)  coefs/L1 = Hmean:9.531
+L1+A10                       within-stem R2 = 0.7303  (+0.0573 over L1)  coefs/L1 = A10:0.123
+L1+Hmean+A10                 within-stem R2 = 0.8212  (+0.1482 over L1)  coefs/L1 = Hmean:11.133, A10:-0.044
+L1+Hpeak+Hmean               within-stem R2 = 0.8184  (+0.1454 over L1)  coefs/L1 = Hpeak:1.416, Hmean:7.223
+L1+Hpeak+A10                 within-stem R2 = 0.8077  (+0.1347 over L1)  coefs/L1 = Hpeak:5.480, A10:-0.008
+L1+Hpeak+Hmean+A10           within-stem R2 = 0.8221  (+0.1492 over L1)  coefs/L1 = Hpeak:1.267, Hmean:9.015, A10:-0.043
+L1+Hpeak+gate[h(b1)>=hcut]: best hcut=4  R2=0.8093  gate worth 11.00 steps
+   L1+Hmean+gate hcut=5: R2=0.8195 gate 11.25
+   L1+Hmean+gate hcut=10: R2=0.8172 gate 1.22
+   L1+Hmean+gate hcut=12: R2=0.8172 gate -0.96
+   L1+Hmean+gate hcut=14: R2=0.8175 gate -4.57
+   L1+Hmean+gate hcut=15: R2=0.8177 gate -5.82
+   L1+Hmean+gate hcut=16: R2=0.8181 gate -8.50
+   L1+Hmean+gate hcut=18: R2=0.8182 gate -10.54
+partial corr(L2, Hpeak | L1) = 0.641
+partial corr(L2, Hmean | L1) = 0.664
+partial corr(L2, A10 | L1) = 0.419
+partial corr(L2, hland | L1) = 0.585
