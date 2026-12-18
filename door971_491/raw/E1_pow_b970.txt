@@ -1,0 +1,13 @@
+seeds 3^b, b = 0..970: 54 distinct landing pairs
+  pair (0, 0) eps = 0.000000e+00 seeds b in [0, 0] (1)
+  pair (306, 485) eps = 1.474779e-03 seeds b in [62, 65] (4)
+  pair (2448, 3880) eps = 1.179823e-02 seeds b in [520, 564] (9)
+  pair (593, 940) eps = 1.172371e-01 seeds b in [110, 129] (10)
+  pair (3200, 5072) eps = 1.199977e-01 seeds b in [637, 677] (35)
+  pair (528, 837) eps = 1.397996e-01 seeds b in [81, 118] (20)
+  pair (2417, 3831) eps = 1.456358e-01 seeds b in [470, 532] (40)
+  pair (1752, 2777) eps = 1.456987e-01 seeds b in [355, 414] (43)
+pairs with N = 971: []
+pairs with K = 1539: []
+seeds landing on (971, 1539): []
+exact identity at b = 62: pair (306, 485), door 341, 3^N * P == 2^K: True

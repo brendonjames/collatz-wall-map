@@ -1,0 +1,7 @@
+run | L(150) | slope K=50..150 | slope K=100..150 | slope K=125..150
+W=32768 (431) [E1_W32768_h.txt] | 23203 | 160.8 | 161.4 | 159.6
+W=65536 (468) [E1_W65536_peak_cap0.txt] | 23264 | 160.8 | 162.2 | 161.1
+W=65536 (497 streaming rerun) [E1_W65536_stream.txt] | 23264 | 160.8 | 162.2 | 161.1
+W=131072 (497) [E1_W131072_peak.txt] | 23379 | 161.8 | 160.8 | 161.2
+new floors from W=131072: 79 levels, K = 42..150
+gain over previous best: min 2, max 276, at K=150: 115

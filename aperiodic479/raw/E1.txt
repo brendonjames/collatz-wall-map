@@ -1,0 +1,20 @@
+B32: min element slope log2 r_(1) ~ 1.870 K +0.33;  bulk min gap slope log2 ~ 1.457 K +0.24 (cube prediction log2(8/3) = 1.415)
+   min gap overall: 8:4 12:4 16:4 20:4 23:4  (the pair of integer-ghost shadows M-|e|)
+   mean r_(i)/(i 4^K), K = 16..23, i = 1..16: 0.46 0.48 0.54 0.66 0.66 0.67 0.68 0.75 0.75 0.83 0.87 0.86 0.89 0.91 0.89 0.87
+   mean count below 2^(2K+c), c = -2..4, K = 12..23: 0.83 1.33 1.92 3.42 5.42 10.17 18.00   (uniform: 0.25 0.5 1 2 4 8 16)
+   smallest bulk gaps repeat (K = 23): 4@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1
+p5p1: min element slope log2 r_(1) ~ 1.870 K +0.33;  bulk min gap slope log2 ~ 1.457 K +0.24 (cube prediction log2(8/3) = 1.415)
+   min gap overall: 8:4 12:4 16:4 20:4 23:4  (the pair of integer-ghost shadows M-|e|)
+   mean r_(i)/(i 4^K), K = 16..23, i = 1..16: 0.46 0.48 0.54 0.66 0.66 0.67 0.68 0.75 0.75 0.83 0.87 0.86 0.89 0.91 0.89 0.87
+   mean count below 2^(2K+c), c = -2..4, K = 12..23: 0.83 1.33 1.92 3.42 5.42 10.17 18.00   (uniform: 0.25 0.5 1 2 4 8 16)
+   smallest bulk gaps repeat (K = 23): 4@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1 21792143612@1
+gap12: min element slope log2 r_(1) ~ 1.725 K +2.58;  bulk min gap slope log2 ~ 1.438 K +0.47 (cube prediction log2(8/3) = 1.415)
+   min gap overall: 8:12 12:12 16:12 20:12 23:12  (the pair of integer-ghost shadows M-|e|)
+   mean r_(i)/(i 4^K), K = 16..23, i = 1..16: 0.30 0.53 0.54 0.55 0.55 0.60 0.60 0.67 0.78 0.77 0.76 0.80 0.82 0.83 0.83 0.84
+   mean count below 2^(2K+c), c = -2..4, K = 12..23: 1.00 1.33 2.25 3.33 6.17 9.67 18.58   (uniform: 0.25 0.5 1 2 4 8 16)
+   smallest bulk gaps repeat (K = 23): 12@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1
+B32P: min element slope log2 r_(1) ~ 0.000 K +2.81;  bulk min gap slope log2 ~ 1.438 K +0.47 (cube prediction log2(8/3) = 1.415)
+   min gap overall: 8:4256 12:447820 16:7292084 20:321492236 23:18755680948  (the pair of integer-ghost shadows M-|e|)
+   mean r_(i)/(i 4^K), K = 16..23, i = 1..16: 0.00 0.15 0.35 0.41 0.44 0.46 0.51 0.52 0.60 0.70 0.70 0.70 0.74 0.76 0.77 0.78
+   mean count below 2^(2K+c), c = -2..4, K = 12..23: 2.00 2.33 3.25 4.33 7.17 10.67 19.58   (uniform: 0.25 0.5 1 2 4 8 16)
+   smallest bulk gaps repeat (K = 23): 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1 18755680948@1

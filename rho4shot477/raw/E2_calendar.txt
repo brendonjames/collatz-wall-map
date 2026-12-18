@@ -1,0 +1,13 @@
+Build 477 E2: exact integer calendar (weights 2^(3j-S) as integers; sums over all u mod 2^(3j))
+B32   j=2: order    256  period     64 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 8 = 12.5%  never-collide 53  max Dbar/Tbar 15.786  matches 446: True
+B32   j=3: order   2048  period    512 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 122 = 23.8%  never-collide 287  max Dbar/Tbar 15.671  matches 446: True
+B32   j=4: order  16384  period   4096 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 967 = 23.6%  never-collide 810  max Dbar/Tbar 15.375  matches 446: True
+B32   j=5: order 131072  period  32768 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 5830 = 17.8%  never-collide 1008  max Dbar/Tbar 14.903
+B52   j=2: order    256  period     64 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 9 = 14.1%  never-collide 53  max Dbar/Tbar 15.786  matches 446: True
+B52   j=3: order   2048  period    512 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 121 = 23.6%  never-collide 289  max Dbar/Tbar 12.714  matches 446: True
+B52   j=4: order  16384  period   4096 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 1015 = 24.8%  never-collide 847  max Dbar/Tbar 9.230  matches 446: True
+B52   j=5: order 131072  period  32768 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 6105 = 18.6%  never-collide 1080  max Dbar/Tbar 8.642
+B32P  j=2: order    256  period     64 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 10 = 15.6%  never-collide 52  max Dbar/Tbar 12.848  matches 446: True
+B32P  j=3: order   2048  period    512 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 125 = 24.4%  never-collide 270  max Dbar/Tbar 12.495  matches 446: True
+B32P  j=4: order  16384  period   4096 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 969 = 23.7%  never-collide 675  max Dbar/Tbar 11.467  matches 446: True
+B32P  j=5: order 131072  period  32768 (= 8^j: True)  sum of Dbar over one period = 0 (exactly 0: True)  resonant 5846 = 17.8%  never-collide 770  max Dbar/Tbar 10.372

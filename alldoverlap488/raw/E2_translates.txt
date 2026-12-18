@@ -1,0 +1,9 @@
+d1 = 7, u = 1, translate k = +1: first copy slid, second copy NOT slid  ->  sup F / lam_+^(d+1) <= 0.970415
+d1 = 7, u = 1, translate k = -1: first copy slid, second copy slid  ->  sup F / lam_+^(d+1) <= 0.820941
+d1 = 7, u = 2, translate k = +1: first copy slid, second copy slid  ->  sup F / lam_+^(d+1) <= 0.820941
+d1 = 7, u = 2, translate k = -1: first copy slid, second copy NOT slid  ->  sup F / lam_+^(d+1) <= 0.970415
+d1 = 13, u = 1, translate k = +1: first copy slid, second copy NOT slid  ->  sup F / lam_+^(d+1) <= 0.970372
+d1 = 13, u = 1, translate k = -1: first copy slid, second copy slid  ->  sup F / lam_+^(d+1) <= 0.820904
+d1 = 13, u = 2, translate k = +1: first copy slid, second copy slid  ->  sup F / lam_+^(d+1) <= 0.820904
+d1 = 13, u = 2, translate k = -1: first copy slid, second copy NOT slid  ->  sup F / lam_+^(d+1) <= 0.970372
+These hold for every d >= d1 (beta_d <= lam_+^(d - d1) beta_d1 and the slide constant is valid for d >= 7).

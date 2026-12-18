@@ -1,0 +1,21 @@
+s=143 mir=0 done at 45 s
+s=143 mir=1 done at 102 s
+s=230 mir=0 done at 157 s
+s=230 mir=1 done at 213 s
+s=317 mir=0 done at 269 s
+s=317 mir=1 done at 325 s
+s=404 mir=0 done at 378 s
+s=404 mir=1 done at 436 s
+s=491 mir=0 done at 489 s
+s=491 mir=1 done at 544 s
+s=578 mir=0 done at 595 s
+s=578 mir=1 done at 650 s
+s=665 mir=0 done at 707 s
+s=665 mir=1 done at 760 s
+s=752 mir=0 done at 813 s
+s=752 mir=1 done at 870 s
+s=839 mir=0 done at 926 s
+s=839 mir=1 done at 979 s
+s=926 mir=0 done at 1035 s
+BUDGET STOP before s=926 mir=1
+ALLDONE

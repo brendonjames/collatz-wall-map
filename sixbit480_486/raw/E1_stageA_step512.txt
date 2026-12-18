@@ -1,0 +1,18 @@
+prime 65537: 2-clock 32, 3-clock 65536, 5-term reach (mask 9) 27905 / 65537
+prime 257: 2-clock 16, 3-clock 256, 5-term reach (mask 9) 257 / 257
+prime 5: 2-clock 4, 3-clock 4, 5-term reach (mask 9) 5 / 5
+prime 17: 2-clock 8, 3-clock 16, 5-term reach (mask 9) 17 / 17
+prime 41: 2-clock 20, 3-clock 8, 5-term reach (mask 9) 41 / 41
+prime 193: 2-clock 96, 3-clock 16, 5-term reach (mask 9) 193 / 193
+joint MITM: 528 left multisets x hash of 5984 right multisets (table 32768)
+CELL e=6145,14893,40575 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=6145,40575,14893 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=31745,33131,37025 tuples480 170 pairs97x414721 2 pairs23041 0
+CELL e=31745,34977,18795 tuples480 85 pairs97x414721 1 pairs23041 0
+CELL e=31745,37025,33131 tuples480 170 pairs97x414721 2 pairs23041 0
+CELL e=39937,51915,4161 tuples480 170 pairs97x414721 2 pairs23041 0
+CELL e=50177,56367,21245 tuples480 74 pairs97x414721 1 pairs23041 0
+W 3 NF 5 T 18 MASK 9 CP 1 STEP 512: cells 1064960, no 2-adic log 0, 0.3 s
+  killed alone by 65537:611752 257:0 5:0 17:0 41:0 193:0
+  stage-1 survivors 453208; joint clock-32 cells 107 (116 multisets); clock-160 cells 107 (8582 tuples); clock-480 cells 90 (10622 tuples)
+  after 97 + 414721: 7 cells (10 lift-tuple pairs); after 23041: 0 cells (0 states)

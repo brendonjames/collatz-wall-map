@@ -1,0 +1,16 @@
+[PASS] V1 the gate verdict line reads PASSED  (CLEAN GATE: 1258 / 1258 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x3 -> PASSED  (395 s))
+[PASS] V2 real tree after the gate: 0 changed, 0 new, 0 missing  (changed 0, new 0, missing 0)
+[PASS] V3 no new bytecode anywhere in the real tree  (103 pre-existing .pyc entries, 0 new)
+[PASS] V4 every suite green inside the copy  (62/62 suites)
+[PASS] V5 live check total equals the expected total, and is above 1,000  (1258 / 1258)
+[PASS] V6 the two in-copy fault injections turned their suites red
+[PASS] V7 the scratch copy was byte-identical to the snapshot before the suites ran  (copied 7654 files in 74 s; content byte-identical to the snapshot: True)
+[PASS] V8 300 random archive files (folders up to 471) still hash to their pre-gate SHA-256  (300 re-hashed, 0 differ)
+[PASS] V9 the snapshot covers the whole archive (>= 7,000 files, SHA-256 hex on every row)  (7651 rows)
+[PASS] V10 control: an untouched tree compares clean
+[PASS] V11 lethal control: a one-byte overwrite (same size) is caught
+[PASS] V12 lethal control: a timestamp-only touch is caught
+[PASS] V13 lethal control: a new .pyc and a deleted file are both caught
+[PASS] V14 lethal control: --inner on a tree without the copy marker refuses before running any suite  (rc 1)
+[FAIL] V15 the scratch root /tmp/cg472 was removed after the gate
+VERIFY 472: 14/15

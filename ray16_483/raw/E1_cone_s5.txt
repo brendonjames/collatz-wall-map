@@ -1,0 +1,6 @@
+L = 72: K 62 bits (11 key primes), 11 lenses; s = 5 (|Z| <= 14): key candidates 5, lens survivors 5, OFF exact ray 0; survivors == the 5 reverse-carry families: True  [0s]  (L 72 s 5: A 1215450 B 72 lookups 10368 hits 14)
+L = 84: K 56 bits (9 key primes), 13 lenses; s = 5 (|Z| <= 14): key candidates 5, lens survivors 5, OFF exact ray 0; survivors == the 5 reverse-carry families: True  [0s]  (L 84 s 5: A 2225895 B 84 lookups 14112 hits 14)
+L = 96: K 34 bits (6 key primes), 13 lenses; s = 5 (|Z| <= 14): key candidates 5, lens survivors 5, OFF exact ray 0; survivors == the 5 reverse-carry families: True  [1s]  (L 96 s 5: A 3764376 B 96 lookups 18432 hits 14)
+L = 108: K 61 bits (10 key primes), 13 lenses; s = 5 (|Z| <= 14): key candidates 5, lens survivors 5, OFF exact ray 0; survivors == the 5 reverse-carry families: True  [0s]  (L 108 s 5: A 5989005 B 108 lookups 23328 hits 14)
+L = 120: K 56 bits (10 key primes), 17 lenses; s = 5 (|Z| <= 14): key candidates 5, lens survivors 5, OFF exact ray 0; survivors == the 5 reverse-carry families: True  [1s]  (L 120 s 5: A 9078630 B 120 lookups 28800 hits 14)
+L = 144: K 62 bits (11 key primes), 16 lenses; s = 5 (|Z| <= 14): key candidates 5, lens survivors 5, OFF exact ray 0; survivors == the 5 reverse-carry families: True  [2s]  (L 144 s 5: A 18671940 B 144 lookups 41472 hits 14)

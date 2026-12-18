@@ -1,0 +1,44 @@
+Build 477 E1: split sum_a cross_a by the depth of the common ancestor x of the ancestor pair: trunk (x at depth <= r0) vs deep bulk
+pooled over the m >= 16 points (j <= 6), in units of the pooled shot term; trunk part also given signed (it is a finite exact sum)
+
+== B32_1-2: all ages: sum|cross|/shot^2 = 2.697, signed +1.041
+   r0 = 0: deep bulk sum|cross| = 1.722 (signed +0.320); trunk exact signed +0.720 (|.| 0.975); worst single point deep sum|cross|/shot^2 = 6.417
+   r0 = 2: deep bulk sum|cross| = 1.460 (signed +0.174); trunk exact signed +0.866 (|.| 1.238); worst single point deep sum|cross|/shot^2 = 5.799
+   r0 = 4: deep bulk sum|cross| = 1.001 (signed +0.063); trunk exact signed +0.978 (|.| 1.697); worst single point deep sum|cross|/shot^2 = 3.405
+   r0 = 6: deep bulk sum|cross| = 0.768 (signed -0.049); trunk exact signed +1.089 (|.| 1.929); worst single point deep sum|cross|/shot^2 = 2.628
+   r0 = 8: deep bulk sum|cross| = 0.594 (signed -0.098); trunk exact signed +1.139 (|.| 2.104); worst single point deep sum|cross|/shot^2 = 2.412
+
+== B32_4-7: all ages: sum|cross|/shot^2 = 2.257, signed +0.173
+   r0 = 0: deep bulk sum|cross| = 1.668 (signed -0.183); trunk exact signed +0.356 (|.| 0.589); worst single point deep sum|cross|/shot^2 = 7.576
+   r0 = 2: deep bulk sum|cross| = 1.459 (signed -0.207); trunk exact signed +0.380 (|.| 0.798); worst single point deep sum|cross|/shot^2 = 6.442
+   r0 = 4: deep bulk sum|cross| = 1.051 (signed -0.164); trunk exact signed +0.336 (|.| 1.206); worst single point deep sum|cross|/shot^2 = 3.270
+   r0 = 6: deep bulk sum|cross| = 0.819 (signed -0.245); trunk exact signed +0.418 (|.| 1.438); worst single point deep sum|cross|/shot^2 = 2.878
+   r0 = 8: deep bulk sum|cross| = 0.586 (signed -0.240); trunk exact signed +0.412 (|.| 1.671); worst single point deep sum|cross|/shot^2 = 2.404
+
+== B52_1-2: all ages: sum|cross|/shot^2 = 3.366, signed +0.671
+   r0 = 0: deep bulk sum|cross| = 2.766 (signed +0.478); trunk exact signed +0.193 (|.| 0.600); worst single point deep sum|cross|/shot^2 = 5.386
+   r0 = 2: deep bulk sum|cross| = 1.883 (signed +0.215); trunk exact signed +0.455 (|.| 1.483); worst single point deep sum|cross|/shot^2 = 4.356
+   r0 = 4: deep bulk sum|cross| = 1.136 (signed +0.617); trunk exact signed +0.054 (|.| 2.230); worst single point deep sum|cross|/shot^2 = 2.789
+   r0 = 6: deep bulk sum|cross| = 0.546 (signed +0.167); trunk exact signed +0.504 (|.| 2.820); worst single point deep sum|cross|/shot^2 = 1.810
+   r0 = 8: deep bulk sum|cross| = 0.427 (signed +0.093); trunk exact signed +0.578 (|.| 2.939); worst single point deep sum|cross|/shot^2 = 1.774
+
+== B52_4-7: all ages: sum|cross|/shot^2 = 3.294, signed +0.414
+   r0 = 0: deep bulk sum|cross| = 2.742 (signed +0.358); trunk exact signed +0.056 (|.| 0.552); worst single point deep sum|cross|/shot^2 = 6.047
+   r0 = 2: deep bulk sum|cross| = 1.919 (signed +0.125); trunk exact signed +0.289 (|.| 1.375); worst single point deep sum|cross|/shot^2 = 5.027
+   r0 = 4: deep bulk sum|cross| = 1.104 (signed +0.515); trunk exact signed -0.100 (|.| 2.190); worst single point deep sum|cross|/shot^2 = 2.899
+   r0 = 6: deep bulk sum|cross| = 0.584 (signed +0.118); trunk exact signed +0.296 (|.| 2.710); worst single point deep sum|cross|/shot^2 = 2.026
+   r0 = 8: deep bulk sum|cross| = 0.409 (signed +0.040); trunk exact signed +0.374 (|.| 2.885); worst single point deep sum|cross|/shot^2 = 1.813
+
+== B32P_1-2: all ages: sum|cross|/shot^2 = 0.051, signed -0.020
+   r0 = 0: deep bulk sum|cross| = 0.051 (signed -0.020); trunk exact signed -0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 0.863
+   r0 = 2: deep bulk sum|cross| = 0.051 (signed -0.020); trunk exact signed +0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 0.863
+   r0 = 4: deep bulk sum|cross| = 0.051 (signed -0.020); trunk exact signed +0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 0.863
+   r0 = 6: deep bulk sum|cross| = 0.051 (signed -0.020); trunk exact signed -0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 0.863
+   r0 = 8: deep bulk sum|cross| = 0.051 (signed -0.020); trunk exact signed -0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 0.863
+
+== B32P_4-7: all ages: sum|cross|/shot^2 = 0.094, signed -0.023
+   r0 = 0: deep bulk sum|cross| = 0.094 (signed -0.022); trunk exact signed -0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 1.234
+   r0 = 2: deep bulk sum|cross| = 0.094 (signed -0.023); trunk exact signed +0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 1.234
+   r0 = 4: deep bulk sum|cross| = 0.094 (signed -0.023); trunk exact signed +0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 1.234
+   r0 = 6: deep bulk sum|cross| = 0.094 (signed -0.022); trunk exact signed -0.000 (|.| 0.000); worst single point deep sum|cross|/shot^2 = 1.234
+   r0 = 8: deep bulk sum|cross| = 0.093 (signed -0.022); trunk exact signed -0.001 (|.| 0.001); worst single point deep sum|cross|/shot^2 = 1.234

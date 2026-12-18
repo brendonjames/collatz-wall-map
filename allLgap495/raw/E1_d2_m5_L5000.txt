@@ -1,0 +1,55 @@
+m = 5: floor/ceil slices with 9 <= L <= 5000: 9984  (20.0 s)
+  killed by the size lemma alone: 7142 (0.715)
+  in the close strip |D| <= m^(U-1) + 2^(L-2): 2842; exact residue check clean: 2842
+  candidates (d = 2 not excluded): none
+  strip slices (L, U), first 60: (9,4) (11,5) (12,5) (14,6) (16,7) (18,8) (19,8) (21,9) (23,10) (25,11) (26,11) (28,12) (30,13) (32,14) (33,14) (35,15) (37,16) (39,17) (40,17) (42,18) (44,19) (46,20) (47,20) (49,21) (51,22) (53,23) (54,23) (56,24) (58,25) (60,26) (61,26) (63,27) (65,28) (67,29) (68,29) (70,30) (72,31) (74,32) (76,33) (77,33) (79,34) (81,35) (83,36) (84,36) (86,37) (88,38) (90,39) (91,39) (93,40) (95,41) (97,42) (98,42) (100,43) (102,44) (104,45) (105,45) (107,46) (109,47) (111,48) (112,48)
+  L in [9, 108]: 200 slices, size-killed share 0.715
+  L in [109, 208]: 200 slices, size-killed share 0.715
+  L in [209, 308]: 200 slices, size-killed share 0.715
+  L in [309, 408]: 200 slices, size-killed share 0.715
+  L in [409, 508]: 200 slices, size-killed share 0.715
+  L in [509, 608]: 200 slices, size-killed share 0.715
+  L in [609, 708]: 200 slices, size-killed share 0.715
+  L in [709, 808]: 200 slices, size-killed share 0.715
+  L in [809, 908]: 200 slices, size-killed share 0.715
+  L in [909, 1008]: 200 slices, size-killed share 0.715
+  L in [1009, 1108]: 200 slices, size-killed share 0.715
+  L in [1109, 1208]: 200 slices, size-killed share 0.715
+  L in [1209, 1308]: 200 slices, size-killed share 0.720
+  L in [1309, 1408]: 200 slices, size-killed share 0.715
+  L in [1409, 1508]: 200 slices, size-killed share 0.715
+  L in [1509, 1608]: 200 slices, size-killed share 0.715
+  L in [1609, 1708]: 200 slices, size-killed share 0.715
+  L in [1709, 1808]: 200 slices, size-killed share 0.715
+  L in [1809, 1908]: 200 slices, size-killed share 0.715
+  L in [1909, 2008]: 200 slices, size-killed share 0.715
+  L in [2009, 2108]: 200 slices, size-killed share 0.715
+  L in [2109, 2208]: 200 slices, size-killed share 0.715
+  L in [2209, 2308]: 200 slices, size-killed share 0.715
+  L in [2309, 2408]: 200 slices, size-killed share 0.715
+  L in [2409, 2508]: 200 slices, size-killed share 0.715
+  L in [2509, 2608]: 200 slices, size-killed share 0.715
+  L in [2609, 2708]: 200 slices, size-killed share 0.715
+  L in [2709, 2808]: 200 slices, size-killed share 0.720
+  L in [2809, 2908]: 200 slices, size-killed share 0.715
+  L in [2909, 3008]: 200 slices, size-killed share 0.715
+  L in [3009, 3108]: 200 slices, size-killed share 0.715
+  L in [3109, 3208]: 200 slices, size-killed share 0.715
+  L in [3209, 3308]: 200 slices, size-killed share 0.715
+  L in [3309, 3408]: 200 slices, size-killed share 0.715
+  L in [3409, 3508]: 200 slices, size-killed share 0.715
+  L in [3509, 3608]: 200 slices, size-killed share 0.715
+  L in [3609, 3708]: 200 slices, size-killed share 0.715
+  L in [3709, 3808]: 200 slices, size-killed share 0.715
+  L in [3809, 3908]: 200 slices, size-killed share 0.715
+  L in [3909, 4008]: 200 slices, size-killed share 0.715
+  L in [4009, 4108]: 200 slices, size-killed share 0.715
+  L in [4109, 4208]: 200 slices, size-killed share 0.715
+  L in [4209, 4308]: 200 slices, size-killed share 0.720
+  L in [4309, 4408]: 200 slices, size-killed share 0.715
+  L in [4409, 4508]: 200 slices, size-killed share 0.715
+  L in [4509, 4608]: 200 slices, size-killed share 0.715
+  L in [4609, 4708]: 200 slices, size-killed share 0.715
+  L in [4709, 4808]: 200 slices, size-killed share 0.715
+  L in [4809, 4908]: 200 slices, size-killed share 0.715
+  L in [4909, 5000]: 184 slices, size-killed share 0.717

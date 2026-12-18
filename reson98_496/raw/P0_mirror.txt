@@ -1,0 +1,34 @@
+PASS 9/8: T(c - z) = c - T(z), c = -14, letters swapped, |z| <= 20000
+PASS 9/8: fixed points (-5, -9), mirror swaps them
+PASS 5/4: T(c - z) = c - T(z), c = -4, letters swapped, |z| <= 20000
+PASS 5/4: fixed points (-3, -1), mirror swaps them
+PASS 7/4: T(c - z) = c - T(z), c = -4, letters swapped, |z| <= 20000
+PASS 7/4: fixed points (-3, -1), mirror swaps them
+PASS 7/4: fixed points -3, -1 force (f(1), f(3)) = [(4, 6)]
+PASS 7/4: mirror equation f(1) + f(3) = 7 - 3c/4 holds at c = -4
+PASS lethal: 7/4 with f(r) = r + 1 has no mirror (found [])
+PASS 9/8: generic tapes pair m <-> q^B + c - m, C <-> p^B + c - C (every tape, B = 2..14)
+PASS 9/8: the two constant tapes are the edge tapes, tanks p^B + e for the fixed points e
+PASS 9/8: mod-4 mirror law, B = 2..14
+PASS 9/8: general-M law for M = 8, 12, 16, 25, 49, 81, B = 2..14
+PASS 5/4: generic tapes pair m <-> q^B + c - m, C <-> p^B + c - C (every tape, B = 2..14)
+PASS 5/4: the two constant tapes are the edge tapes, tanks p^B + e for the fixed points e
+PASS 5/4: mod-4 mirror law, B = 2..14
+PASS 5/4: general-M law for M = 8, 12, 16, 25, 49, 81, B = 2..14
+PASS 7/4: generic tapes pair m <-> q^B + c - m, C <-> p^B + c - C (every tape, B = 2..14)
+PASS 7/4: the two constant tapes are the edge tapes, tanks p^B + e for the fixed points e
+PASS 7/4: mod-4 mirror law, B = 2..14
+PASS 7/4: general-M law for M = 8, 12, 16, 25, 49, 81, B = 2..14
+PASS 9/8: brute force over every m < q^B (B <= 6) equals the DFS tapes
+PASS 5/4: brute force over every m < q^B (B <= 9) equals the DFS tapes
+PASS 7/4: brute force over every m < q^B (B <= 9) equals the DFS tapes
+closed forms (n0, n1, n2, n3) = 2^(B-2) + ... :
+  9/8, every B >= 2:     (x + 1, -x, -x, x - 1)      x = n0 - 2^(B-2) - 1      free channel: (+,-,-,+)
+  5/4, every B >= 1:     (y + 1, y, -y, -y - 1)      y = n1 - 2^(B-2)          free channel: (+,+,-,-)
+  7/4, B even:           (y + 1, y, -y, -y - 1)      y = n1 - 2^(B-2)          free channel: (+,+,-,-)
+  7/4, B odd:            (y + 1, -y - 1, -y, y)      y = n3 - 2^(B-2)          free channel: (+,-,-,+)
+  odd tanks n1 + n3 = 2^(B-1) - 1 on 5/4 (every B) and on 7/4 (every B); on 9/8 n1 + n3 = 2^(B-1) - 1 as well
+PASS 9/8: odd-tank count = 2^(B-1) - 1, B = 2..14
+PASS 5/4: odd-tank count = 2^(B-1) - 1, B = 2..14
+PASS 7/4: odd-tank count = 2^(B-1) - 1, B = 2..14
+ALL P0 CHECKS PASS

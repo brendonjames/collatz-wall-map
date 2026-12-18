@@ -1,0 +1,32 @@
+seeds 3^b, b = 0..15600: 150 distinct landing pairs (48 s)
+rung j= 0 (306, 485) eps=+1.4748e-03 landing seeds: [62, 63, 64, 65] doors [341]
+rung j= 1 (971, 1539) eps=+1.4118e-03 landing seeds: none
+rung j= 2 (1636, 2593) eps=+1.3488e-03 landing seeds: none
+rung j= 3 (2301, 3647) eps=+1.2858e-03 landing seeds: none
+rung j= 4 (2966, 4701) eps=+1.2229e-03 landing seeds: none
+rung j= 5 (3631, 5755) eps=+1.1599e-03 landing seeds: none
+rung j= 6 (4296, 6809) eps=+1.0969e-03 landing seeds: none
+rung j= 7 (4961, 7863) eps=+1.0339e-03 landing seeds: none
+rung j= 8 (5626, 8917) eps=+9.7094e-04 landing seeds: none
+rung j= 9 (6291, 9971) eps=+9.0796e-04 landing seeds: none
+rung j=10 (6956, 11025) eps=+8.4498e-04 landing seeds: none
+rung j=11 (7621, 12079) eps=+7.8200e-04 landing seeds: none
+rung j=12 (8286, 13133) eps=+7.1902e-04 landing seeds: none
+rung j=13 (8951, 14187) eps=+6.5604e-04 landing seeds: none
+rung j=14 (9616, 15241) eps=+5.9307e-04 landing seeds: none
+rung j=15 (10281, 16295) eps=+5.3009e-04 landing seeds: none
+rung j=16 (10946, 17349) eps=+4.6711e-04 landing seeds: none
+rung j=17 (11611, 18403) eps=+4.0413e-04 landing seeds: none
+rung j=18 (12276, 19457) eps=+3.4115e-04 landing seeds: none
+rung j=19 (12941, 20511) eps=+2.7817e-04 landing seeds: none
+rung j=20 (13606, 21565) eps=+2.1519e-04 landing seeds: none
+rung j=21 (14271, 22619) eps=+1.5221e-04 landing seeds: none
+rung j=22 (14936, 23673) eps=+8.9229e-05 landing seeds: none
+rung j=23 (15601, 24727) eps=+2.6249e-05 landing seeds: none
+rung j=24 (16266, 25781) eps=-3.6730e-05 landing seeds: none
+rung j=25 (16931, 26835) eps=-9.9710e-05 landing seeds: none
+rung j=26 (17596, 27889) eps=-1.6269e-04 landing seeds: none
+rung j=27 (18261, 28943) eps=-2.2567e-04 landing seeds: none
+rung j=28 (18926, 29997) eps=-2.8865e-04 landing seeds: none
+rung j=29 (19591, 31051) eps=-3.5163e-04 landing seeds: none
+all landing pairs with eps < 0.0015: [(0, 0), (306, 485)]

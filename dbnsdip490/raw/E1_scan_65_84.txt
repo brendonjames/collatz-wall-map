@@ -1,0 +1,120 @@
+setup n 65 units 1386 pairsums 958320 M 248832 residues 358 maxcost 4
+n 65 residue_lower_bound 3
+n 65 k 7 REFUTED nodes 18500509 (5.3 s)
+n 65 k 8 CAPPED nodes 216338376 (40.0 s wall cap)
+n 65 k 9 WITNESS nodes 15889 (0.0 s) terms 2^0*3^41 2^30*3^18 2^6*3^29 2^26*3^13 2^30*3^7 2^4*3^22 2^2*3^13 2^20*3^0 2^9*3^2 count 9 sumcheck 1
+setup n 66 units 1428 pairsums 1017378 M 248832 residues 361 maxcost 4
+n 66 residue_lower_bound 3
+n 66 k 7 REFUTED nodes 19650896 (12.2 s)
+n 66 k 8 CAPPED nodes 161069356 (40.0 s wall cap)
+n 66 k 9 WITNESS nodes 52 (0.0 s) terms 2^58*3^5 2^30*3^20 2^15*3^23 2^18*3^15 2^12*3^12 2^0*3^14 2^7*3^9 2^8*3^1 2^1*3^1 count 9 sumcheck 1
+setup n 67 units 1471 pairsums 1079622 M 248832 residues 364 maxcost 4
+n 67 residue_lower_bound 3
+n 67 k 7 REFUTED nodes 20974001 (5.2 s)
+n 67 k 8 CAPPED nodes 259323991 (40.0 s wall cap)
+n 67 k 9 WITNESS nodes 30587551 (6.5 s) terms 2^2*3^41 2^32*3^18 2^21*3^20 2^46*3^4 2^3*3^31 2^28*3^11 2^0*3^27 2^5*3^15 2^24*3^0 count 9 sumcheck 1
+setup n 68 units 1514 pairsums 1143780 M 248832 residues 366 maxcost 4
+n 68 residue_lower_bound 3
+n 68 k 7 REFUTED nodes 22150936 (9.9 s)
+n 68 k 8 CAPPED nodes 195791274 (40.0 s wall cap)
+n 68 k 9 WITNESS nodes 54 (0.0 s) terms 2^60*3^5 2^32*3^20 2^17*3^23 2^20*3^15 2^14*3^12 2^2*3^14 2^9*3^9 2^10*3^1 2^0*3^3 count 9 sumcheck 1
+setup n 69 units 1558 pairsums 1211318 M 248832 residues 369 maxcost 4
+n 69 residue_lower_bound 3
+n 69 k 7 REFUTED nodes 23507690 (7.6 s)
+n 69 k 8 CAPPED nodes 232289784 (40.0 s wall cap)
+n 69 k 9 CAPPED nodes 274636386 (40.0 s wall cap)
+n 69 k 10 WITNESS nodes 174 (0.0 s) terms 2^61*3^5 2^33*3^20 2^18*3^23 2^21*3^15 2^15*3^12 2^13*3^8 2^22*3^0 2^3*3^10 2^2*3^7 2^0*3^7 count 10 sumcheck 1
+setup n 70 units 1603 pairsums 1282321 M 248832 residues 372 maxcost 4
+n 70 residue_lower_bound 3
+n 70 k 7 REFUTED nodes 25052146 (11.3 s)
+n 70 k 8 CAPPED nodes 192082230 (40.0 s wall cap)
+n 70 k 9 WITNESS nodes 103044053 (35.6 s) terms 2^24*3^29 2^44*3^13 2^52*3^5 2^20*3^21 2^39*3^9 2^23*3^17 2^5*3^26 2^0*3^6 2^1*3^1 count 9 sumcheck 1
+setup n 71 units 1648 pairsums 1355444 M 248832 residues 375 maxcost 4
+n 71 residue_lower_bound 3
+n 71 k 7 REFUTED nodes 26445542 (9.2 s)
+n 71 k 8 CAPPED nodes 224607610 (40.0 s wall cap)
+n 71 k 9 CAPPED nodes 265157538 (40.0 s wall cap)
+n 71 k 10 WITNESS nodes 69 (0.0 s) terms 2^63*3^5 2^35*3^20 2^20*3^23 2^23*3^15 2^17*3^12 2^4*3^15 2^2*3^12 2^13*3^5 2^0*3^7 2^8*3^0 count 10 sumcheck 1
+setup n 72 units 1694 pairsums 1432248 M 248832 residues 378 maxcost 4
+n 72 residue_lower_bound 3
+n 72 k 7 REFUTED nodes 28034376 (18.8 s)
+n 72 k 8 CAPPED nodes 167253254 (40.0 s wall cap)
+n 72 k 9 WITNESS nodes 22333262 (12.7 s) terms 2^26*3^29 2^8*3^37 2^1*3^37 2^54*3^3 2^20*3^17 2^36*3^6 2^0*3^22 2^10*3^11 2^18*3^5 count 9 sumcheck 1
+setup n 73 units 1741 pairsums 1512776 M 248832 residues 381 maxcost 4
+n 73 residue_lower_bound 3
+n 73 k 7 REFUTED nodes 29814956 (12.2 s)
+n 73 k 8 CAPPED nodes 209931505 (40.0 s wall cap)
+n 73 k 9 CAPPED nodes 248844706 (40.0 s wall cap)
+n 73 k 10 WITNESS nodes 45 (0.0 s) terms 2^65*3^5 2^37*3^20 2^22*3^23 2^25*3^15 2^19*3^12 2^6*3^15 2^0*3^15 2^2*3^12 2^8*3^1 2^4*3^0 count 10 sumcheck 1
+setup n 74 units 1788 pairsums 1595671 M 248832 residues 384 maxcost 4
+n 74 residue_lower_bound 3
+n 74 k 7 REFUTED nodes 31433487 (17.0 s)
+n 74 k 8 CAPPED nodes 191797483 (40.0 s wall cap)
+n 74 k 9 CAPPED nodes 239376495 (40.0 s wall cap)
+n 74 k 10 WITNESS nodes 28539 (0.0 s) terms 2^66*3^5 2^38*3^20 2^23*3^23 2^26*3^15 2^15*3^15 2^30*3^4 2^0*3^19 2^28*3^1 2^10*3^5 2^2*3^2 count 10 sumcheck 1
+setup n 75 units 1836 pairsums 1682562 M 248832 residues 387 maxcost 4
+n 75 residue_lower_bound 3
+n 75 k 7 REFUTED nodes 33286394 (11.3 s)
+n 75 k 8 CAPPED nodes 230918832 (40.0 s wall cap)
+n 75 k 9 CAPPED nodes 263523194 (40.0 s wall cap)
+n 75 k 10 WITNESS nodes 86877089 (26.0 s) terms 2^10*3^41 2^40*3^18 2^54*3^5 2^45*3^8 2^49*3^1 2^0*3^30 2^1*3^25 2^38*3^0 2^33*3^1 2^9*3^13 count 10 sumcheck 1
+setup n 76 units 1884 pairsums 1771824 M 248832 residues 389 maxcost 4
+n 76 residue_lower_bound 3
+n 76 k 7 REFUTED nodes 34926400 (21.3 s)
+n 76 k 8 CAPPED nodes 184431849 (40.0 s wall cap)
+n 76 k 9 CAPPED nodes 222119808 (40.0 s wall cap)
+n 76 k 10 WITNESS nodes 85988429 (38.1 s) terms 2^30*3^29 2^12*3^37 2^23*3^26 2^31*3^18 2^6*3^31 2^40*3^3 2^25*3^12 2^29*3^1 2^2*3^18 2^0*3^3 count 10 sumcheck 1
+setup n 77 units 1933 pairsums 1865294 M 248832 residues 392 maxcost 4
+n 77 residue_lower_bound 3
+n 77 k 7 REFUTED nodes 36802636 (17.9 s)
+n 77 k 8 CAPPED nodes 200875948 (40.0 s wall cap)
+n 77 k 9 CAPPED nodes 236799876 (40.0 s wall cap)
+n 77 k 10 CAPPED nodes 267308803 (40.0 s wall cap)
+n 77 k 11 WITNESS nodes 49 (0.0 s) terms 2^69*3^5 2^41*3^20 2^26*3^23 2^29*3^15 2^23*3^12 2^10*3^15 2^1*3^17 2^0*3^14 2^15*3^2 2^10*3^5 2^8*3^0 count 11 sumcheck 1
+setup n 78 units 1983 pairsums 1963077 M 248832 residues 395 maxcost 4
+n 78 residue_lower_bound 3
+n 78 k 7 REFUTED nodes 38930987 (28.4 s)
+n 78 k 8 CAPPED nodes 175872559 (40.0 s wall cap)
+n 78 k 9 CAPPED nodes 198116163 (40.0 s wall cap)
+n 78 k 10 WITNESS nodes 31 (0.0 s) terms 2^70*3^5 2^42*3^20 2^27*3^23 2^30*3^15 2^24*3^12 2^11*3^15 2^2*3^17 2^17*3^4 2^12*3^2 2^0*3^5 count 10 sumcheck 1
+setup n 79 units 2033 pairsums 2063453 M 248832 residues 398 maxcost 4
+n 79 residue_lower_bound 3
+n 79 k 7 REFUTED nodes 40836881 (22.9 s)
+n 79 k 8 CAPPED nodes 194190919 (40.0 s wall cap)
+n 79 k 9 CAPPED nodes 232393991 (40.0 s wall cap)
+n 79 k 10 CAPPED nodes 253903883 (40.0 s wall cap)
+n 79 k 11 WITNESS nodes 35 (0.0 s) terms 2^71*3^5 2^43*3^20 2^28*3^23 2^31*3^15 2^25*3^12 2^12*3^15 2^3*3^17 2^18*3^4 2^13*3^2 2^1*3^5 2^0*3^0 count 11 sumcheck 1
+setup n 80 units 2084 pairsums 2168376 M 248832 residues 401 maxcost 4
+n 80 residue_lower_bound 3
+n 80 k 7 REFUTED nodes 43010750 (32.4 s)
+n 80 k 8 CAPPED nodes 179375619 (40.0 s wall cap)
+n 80 k 9 CAPPED nodes 209325436 (40.0 s wall cap)
+n 80 k 10 WITNESS nodes 99133026 (52.5 s) terms 2^5*3^47 2^18*3^38 2^2*3^44 2^17*3^30 2^9*3^28 2^0*3^33 2^11*3^20 2^14*3^9 2^26*3^1 2^3*3^15 count 10 sumcheck 1
+setup n 81 units 2136 pairsums 2277925 M 248832 residues 404 maxcost 4
+n 81 residue_lower_bound 3
+n 81 k 7 REFUTED nodes 45460009 (24.3 s)
+n 81 k 8 CAPPED nodes 204807413 (40.0 s wall cap)
+n 81 k 9 CAPPED nodes 237969977 (40.0 s wall cap)
+n 81 k 10 CAPPED nodes 268011088 (40.0 s wall cap)
+n 81 k 11 WITNESS nodes 243533 (0.1 s) terms 2^73*3^5 2^45*3^20 2^30*3^23 2^33*3^15 2^46*3^0 2^29*3^7 2^10*3^15 2^0*3^21 2^21*3^3 2^7*3^11 2^2*3^5 count 11 sumcheck 1
+setup n 82 units 2188 pairsums 2390315 M 248832 residues 407 maxcost 4
+n 82 residue_lower_bound 3
+n 82 k 7 REFUTED nodes 47656628 (35.8 s)
+n 82 k 8 CAPPED nodes 183380750 (40.0 s wall cap)
+n 82 k 9 CAPPED nodes 211690208 (40.0 s wall cap)
+n 82 k 10 CAPPED nodes 235505232 (40.0 s wall cap)
+n 82 k 11 WITNESS nodes 483 (0.0 s) terms 2^74*3^5 2^46*3^20 2^31*3^23 2^34*3^15 2^28*3^12 2^15*3^15 2^28*3^3 2^0*3^19 2^23*3^1 2^10*3^5 2^2*3^2 count 11 sumcheck 1
+setup n 83 units 2241 pairsums 2507601 M 248832 residues 410 maxcost 4
+n 83 residue_lower_bound 3
+n 83 k 7 REFUTED nodes 50153821 (27.1 s)
+n 83 k 8 CAPPED nodes 202293258 (40.0 s wall cap)
+n 83 k 9 CAPPED nodes 237907471 (40.0 s wall cap)
+n 83 k 10 CAPPED nodes 265916834 (40.0 s wall cap)
+n 83 k 11 WITNESS nodes 8895567 (2.9 s) terms 2^75*3^5 2^47*3^20 2^32*3^23 2^35*3^15 2^33*3^9 2^26*3^13 2^2*3^26 2^17*3^11 2^32*3^1 2^6*3^0 2^0*3^3 count 11 sumcheck 1
+setup n 84 units 2294 pairsums 2627762 M 248832 residues 412 maxcost 4
+n 84 residue_lower_bound 3
+n 84 k 7 REFUTED nodes 52340119 (51.0 s)
+n 84 k 8 CAPPED nodes 173326771 (40.0 s wall cap)
+n 84 k 9 CAPPED nodes 202787490 (40.0 s wall cap)
+n 84 k 10 CAPPED nodes 223660393 (40.0 s wall cap)
+n 84 k 11 WITNESS nodes 271 (0.0 s) terms 2^76*3^5 2^48*3^20 2^33*3^23 2^36*3^15 2^30*3^12 2^17*3^15 2^0*3^22 2^1*3^19 2^14*3^7 2^4*3^9 2^9*3^2 count 11 sumcheck 1

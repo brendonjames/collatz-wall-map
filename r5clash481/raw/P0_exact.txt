@@ -1,0 +1,9 @@
+(1) least signed ternary weight = balanced-ternary digit count, all n < 3^8 with weight <= 6, against brute force over signed sums of powers <= 3^9: True
+    residue-class cost c_t (free carry out) agrees with brute-force least weight over lifts, t = 6: True
+(2) C kernel vs exact big integers, k = 1..400 (a <= 583200): top digits within 1, bottom residue exact, c40 matches Python, full weight >= top + bottom and >= 7: True (least full weight 594)
+(3) v3(N) = 1 + v3(a) and v2(N) = 9 exactly, a = 1458k, k < 60: True
+    min-x pin: v3(sum) = min x_r unless all three x_r are equal (then v3(sum) > min x_r), exhaustive x < 4, c <= 4: True
+    size pin 2*3^(M-1) <= RHS < 3^(M+1), M = max(x_r + c_r), exhaustive small cases: True
+(4) for a = 2*3^(s-1)*m: U = N/3^s mod 3^t takes every unit class exactly once as m runs over units mod 3^t (s = 2..4, t = 3..5): True
+    share of unit classes mod 3^t with least weight <= 6 (= share of a = 0 mod 1458 NOT killed by the 3^t window, any v3(a)):
+    t=5: 1  t=10: 0.35  t=15: 0.0174  t=20: 0.000381  t=25: 5.48e-06  t=30: 6.14e-08  t=40: 4.89e-12  t=50: 2.7e-16  t=60: 1.19e-20

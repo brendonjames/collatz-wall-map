@@ -1,0 +1,28 @@
+9/8 sig_even vs dist to Z         : B = 14..36, Spearman +0.059, one-sided permutation p (rho this low) = 0.6074
+9/8 sig_even vs dist to a/k, k<=4 : B = 14..36, Spearman -0.141, one-sided permutation p (rho this low) = 0.2626
+9/8 sig_odd  vs dist to Z         : B = 14..36, Spearman -0.035, one-sided permutation p (rho this low) = 0.4376
+9/8 sig_odd  vs dist to a/k, k<=4 : B = 14..36, Spearman -0.045, one-sided permutation p (rho this low) = 0.4166
+9/8 H2       vs dist to Z         : B = 14..36, Spearman -0.238, one-sided permutation p (rho this low) = 0.1371
+9/8 H2       vs dist to a/k, k<=4 : B = 14..36, Spearman +0.146, one-sided permutation p (rho this low) = 0.7473
+9/8 loudest boxes (sig_even): B=18 sig 3.77 (p/q)^B=8.3319 ||.||=0.3319; B=19 sig 3.69 (p/q)^B=9.3734 ||.||=0.3734; B=20 sig 3.54 (p/q)^B=10.5451 ||.||=0.4549; B=25 sig 2.64 (p/q)^B=19.0026 ||.||=0.0026
+9/8 nearest-integer boxes: B=25 ||.||=0.0026 sig 2.64 H2 16.52; B=23 ||.||=0.0144 sig 0.15 H2 0.11; B=27 ||.||=0.0502 sig 0.93 H2 0.91; B=28 ||.||=0.0564 sig 0.10 H2 0.14
+5/4 sig_even vs dist to Z         : B = 14..36, Spearman +0.280, one-sided permutation p (rho this low) = 0.9013
+5/4 sig_even vs dist to a/k, k<=4 : B = 14..36, Spearman +0.146, one-sided permutation p (rho this low) = 0.7518
+5/4 sig_odd  vs dist to Z         : B = 14..36, Spearman +0.405, one-sided permutation p (rho this low) = 0.9731
+5/4 sig_odd  vs dist to a/k, k<=4 : B = 14..36, Spearman -0.069, one-sided permutation p (rho this low) = 0.3760
+5/4 H2       vs dist to Z         : B = 14..36, Spearman +0.346, one-sided permutation p (rho this low) = 0.9477
+5/4 H2       vs dist to a/k, k<=4 : B = 14..36, Spearman +0.147, one-sided permutation p (rho this low) = 0.7460
+5/4 loudest boxes (sig_even): B=22 sig 5.26 (p/q)^B=135.5253 ||.||=0.4747; B=14 sig 1.62 (p/q)^B=22.7374 ||.||=0.2626; B=16 sig 1.61 (p/q)^B=35.5271 ||.||=0.4729; B=20 sig 1.22 (p/q)^B=86.7362 ||.||=0.2638
+5/4 nearest-integer boxes: B=28 ||.||=0.0121 sig 0.05 H2 0.09; B=26 ||.||=0.1278 sig 0.44 H2 0.14; B=34 ||.||=0.1523 sig 0.07 H2 0.11; B=32 ||.||=0.1774 sig 0.09 H2 0.03
+7/4 sig_even vs dist to Z         : B = 14..36, Spearman +0.358, one-sided permutation p (rho this low) = 0.9530
+7/4 sig_even vs dist to a/k, k<=4 : B = 14..36, Spearman +0.018, one-sided permutation p (rho this low) = 0.5361
+7/4 sig_odd  vs dist to Z         : B = 14..36, Spearman +0.338, one-sided permutation p (rho this low) = 0.9432
+7/4 sig_odd  vs dist to a/k, k<=4 : B = 14..36, Spearman +0.005, one-sided permutation p (rho this low) = 0.5110
+7/4 H2       vs dist to Z         : B = 14..36, Spearman +0.186, one-sided permutation p (rho this low) = 0.8054
+7/4 H2       vs dist to a/k, k<=4 : B = 14..36, Spearman -0.264, one-sided permutation p (rho this low) = 0.1133
+7/4 loudest boxes (sig_even): B=28 sig 1.89 (p/q)^B=6383595.5486 ||.||=0.4514; B=17 sig 1.58 (p/q)^B=13540.8781 ||.||=0.1219; B=22 sig 1.00 (p/q)^B=222247.5955 ||.||=0.4045; B=15 sig 0.76 (p/q)^B=4421.5112 ||.||=0.4888
+7/4 nearest-integer boxes: B=19 ||.||=0.0609 sig 0.10 H2 0.60; B=34 ||.||=0.0770 sig 0.12 H2 0.03; B=27 ||.||=0.1151 sig 0.17 H2 0.07; B=17 ||.||=0.1219 sig 1.58 H2 1.57
+9/8 control: Spearman(sig_even, B) = -0.580; median sig_even B<=24: 0.661, B>=25: 0.122
+5/4 control: Spearman(sig_even, B) = -0.623; median sig_even B<=24: 0.514, B>=25: 0.104
+7/4 control: Spearman(sig_even, B) = -0.630; median sig_even B<=24: 0.520, B>=25: 0.150
+POOLED sig_even vs dist to Z over all three machines (69 boxes): Spearman +0.206, p = 0.9574

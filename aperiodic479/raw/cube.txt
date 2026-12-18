@@ -1,0 +1,11 @@
+Build 479 cube law: F_K = { r_0 + sum_j eps_j D_j mod 2^(3K-1) : eps in {0,1}^(K-1) },  D_j = -(e7-e3) 8^j 9^-(j+1)
+  B32 (+5,+9): cube set == F_K for K = 2..12: 11/11;  sum_j D_j = -(e7-e3) mod 8^(K-1): True;  classes of -e3 and -e7 both in F_K: True
+  gap12 (+5,+17): cube set == F_K for K = 2..12: 11/11;  sum_j D_j = -(e7-e3) mod 8^(K-1): True;  classes of -e3 and -e7 both in F_K: True
+  (+5,+1): cube set == F_K for K = 2..12: 11/11;  sum_j D_j = -(e7-e3) mod 8^(K-1): True;  classes of -e3 and -e7 both in F_K: True
+  B32P (+5,-7): cube set == F_K for K = 2..12: 11/11;  sum_j D_j = -(e7-e3) mod 8^(K-1): True;  classes of -e3 and -e7 both in F_K: True
+
+Ghost lattice identity on K-letter words: least u in [0, 8^K) following w for K steps; check 9^K u + C_w = 8^K u_K, u = y*_w mod 8^K, y*_w in hull
+  B32 (+5,+9): identity + least-rep formula hold on 4094/4094 words (K <= 11); every y*_w in [min(-e), max(-e)]: True
+  gap12 (+5,+17): identity + least-rep formula hold on 4094/4094 words (K <= 11); every y*_w in [min(-e), max(-e)]: True
+  (+5,+1): identity + least-rep formula hold on 4094/4094 words (K <= 11); every y*_w in [min(-e), max(-e)]: True
+  B32P (+5,-7): identity + least-rep formula hold on 4094/4094 words (K <= 11); every y*_w in [min(-e), max(-e)]: True

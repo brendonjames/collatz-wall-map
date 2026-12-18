@@ -1,0 +1,5 @@
+scanned p = 1 mod 1024 below 1000000000000
+
+real	0m31.819s
+user	2m6.611s
+sys	0m0.004s

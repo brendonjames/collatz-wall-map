@@ -1,0 +1,10 @@
+B5 N=32 step 0: states 21, growth 2.2500, step factor 1.00000, dropped (double swallow / no closure) 0.00e+00
+B5 N=32 step 5: states 60640, growth 1.0608, step factor 0.85879, dropped (double swallow / no closure) 7.39e-04
+B5 N=32 step 10: states 79414, growth 1.0095, step factor 0.90021, dropped (double swallow / no closure) 2.64e-03
+B5 N=32 step 15: states 79613, growth 0.9956, step factor 0.91516, dropped (double swallow / no closure) 3.33e-03
+B5 N=32 step 20: states 79614, growth 0.9908, step factor 0.91697, dropped (double swallow / no closure) 3.50e-03
+B5 N=32 step 25: states 79614, growth 0.9890, step factor 0.91719, dropped (double swallow / no closure) 3.54e-03
+B5 N=32 step 30: states 79614, growth 0.9883, step factor 0.91723, dropped (double swallow / no closure) 3.55e-03
+B5 N=32 step 35: states 79614, growth 0.9880, step factor 0.91724, dropped (double swallow / no closure) 3.55e-03
+B5 N=32 step 39: states 79614, growth 0.9879, step factor 0.91725, dropped (double swallow / no closure) 3.55e-03
+B5 (p, q, a) = (5, 4, 2), N = 32, SC = 1.0: FAMILY FACTOR (mean of last 20 steps) = 0.91720 (spread 2.7e-04); growth 0.98868; states 79614; dropped weight per step 3.54e-03

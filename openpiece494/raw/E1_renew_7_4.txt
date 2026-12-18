@@ -1,0 +1,6 @@
+p/q = 7/4, w = 1/2, depth K = 10  (0.1 s)
+first returns f(k): 1:2 2:1 3:2 4:8 5:19 6:55 7:154 8:453 9:1322 10:3874
+still unfinished U(k): 1:2 2:7 3:22 4:66 5:202 6:607 7:1798 8:5339 9:15828 10:46826
+certificate sum f(k) (2/q)^k = 12.791016  (> 1: open growth > q/2 PROVED)  exact = 6549/512
+renewal growth lower bound lambda_* in [3.342820, 3.342820]  (q/2 = 2.0)
+block-concatenation counts C(n) (a lower bound for S_open(n)): 2 5 14 45 149 504 1718 5900 20341 70295

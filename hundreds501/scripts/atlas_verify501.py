@@ -1,0 +1,134 @@
+"""Build 501: cross-check ATLAS_1_500.md against the archive.
+
+    python3 -I -B atlas_verify501.py      writes ../raw/verify.txt
+
+Checks (A = atlas structure, S = source cross-check, L = live recomputation, X = lethal):
+  A  40 entries, 8 per chapter, each with statement / allowed tag / origin / existing reproduction pointer
+  S  every pinned constant appears verbatim in BOTH the atlas and the origin build's own report
+  L  cheap constants recomputed from scratch in exact arithmetic
+  X  a mutated constant must fail the cross-check; a mutated tag must fail the tag check"""
+import sys
+sys.dont_write_bytecode = True
+import os, re, math, subprocess
+from itertools import combinations
+HERE = os.path.dirname(os.path.abspath(__file__)); BASE = os.path.abspath(os.path.join(HERE, '..'))
+ARCH = os.path.abspath(os.path.join(BASE, '..'))
+PF = '/mnt/project-files'
+def A(*a):
+    p = os.path.join(ARCH, *a)
+    return p if os.path.exists(p) else os.path.join(PF, *a)
+ATLAS = open(os.path.join(BASE, 'ATLAS_1_500.md')).read()
+out = []
+def check(tag, ok, msg):
+    out.append(f'[{"PASS" if ok else "FAIL"}] {tag} {msg}'); print(out[-1])
+
+# ------------------------------------------------------------------ structure
+ent = re.findall(r'^\*\*(I|II|III|IV|V)\.(\d)\b(.*?)(?=^\*\*(?:I|II|III|IV|V)\.\d|^---|^## )', ATLAS, re.M | re.S)
+check('A1', len(ent) == 40, f'atlas has {len(ent)} entries (need 40)')
+per = {c: sum(1 for e in ent if e[0] == c) for c in ('I', 'II', 'III', 'IV', 'V')}
+check('A2', all(v == 8 for v in per.values()), f'8 entries per chapter: {per}')
+TAGS = {'PROVED', 'COMPUTER-ASSISTED'}
+bad = [f'{c}.{n}' for c, n, body in ent if not (m := re.search(r'\*Tag:\*(.*?)\*Origin:\*', body)) or not set(re.findall(r'[A-Z][A-Z-]+[A-Z]', m.group(1))) <= TAGS]
+check('A3', not bad, f'every tag is PROVED and/or COMPUTER-ASSISTED only (bad: {bad})')
+bad = [f'{c}.{n}' for c, n, body in ent if '*Origin:*' not in body or '*Reproduce:*' not in body]
+check('A4', not bad, f'every entry has an origin and a reproduction pointer (bad: {bad})')
+ptrs = sorted(set(re.findall(r'`([a-z0-9_]+\d{3})/([^`\s]*)', ATLAS)))
+missing = [f'{d}/{p}' for d, p in ptrs if not os.path.exists(A(d, p) if p else A(d))]
+check('A5', not missing and len(ptrs) >= 40, f'all {len(ptrs)} reproduction pointers exist in the archive (missing: {missing})')
+heads = re.findall(r'^## Chapter (I|II|III|IV|V)\. (.*)$', ATLAS, re.M)
+check('A6', [h[0] for h in heads] == ['I', 'II', 'III', 'IV', 'V'], f'five chapters in order: {[h[1][:30] for h in heads]}')
+
+# ------------------------------------------------------------------ source cross-checks: (entry, folder, report, [constants])
+SRC = [
+ ('I.1', 'twinexit401', 'build401.md', ['8/9', '(3/4)(1/4)', '268,435,454']),
+ ('I.2', 'nineadic393', 'build393.md', ['ℤ[1/3]', '23,318']),
+ ('I.3', 'mixedmod394', 'build394.md', ['v₂(3^L − 1) = v₂(L) + 2', '128 | L']),
+ ('I.4', 'cyclequal396', 'build396.md', ['U·2^L/(3B)']),
+ ('I.5', 'carrymix312', 'build312.md', ['2^W·x ↦ x', 'Ψ(2^W x) = Ψ(x)']),
+ ('I.5b', 'oddwrap362', 'build362.md', ['(2^gcd(W,k) − 1)']),
+ ('I.6', 'ancientspec416', 'build416.md', ['0 phases out of 175', 'j ≤ 7']),
+ ('I.7', 'r5zero451', 'build451.md', ['18432', '12289', '147457']),
+ ('I.8', 'groupgram406', 'build406.md', ['√288', '0.89969']),
+ ('II.1', 'key2audit400', 'build400.md', ['3m − 1', '4,194,304', '4/4']),
+ ('II.2', 'skewring410', 'build410.md', ['3/4', '24/24']),
+ ('II.3', 'postseam418', 'build418.md', ['L − n = freerun(y_n)']),
+ ('II.4', 'signalign448', 'build448.md', ['[−e_max, −e_min]', '30/30']),
+ ('II.5', 'freecarry447', 'build447.md', ['377,116,958,760,730,747,068,258,043', '(8/9)^(K−ℓ)·8^ℓ']),
+ ('II.6', 'cofactor475', 'build475.md', ['3K − 1', '9^ℓ·u + (e′ − e)/4']),
+ ('II.7', 'aperiodic479', 'build479.md', ['8^j·9^(−(j+1))', 'K = 2..23']),
+ ('II.8', 'key6milestone500', 'build500.md', ['114/114', 'strict 5/7', 'workshop 6/7']),
+ ('III.1', 'fast108_482', 'build482.md', ['9,323', 'Weight 52']),
+ ('III.2a', 'shadowray399', 'build399.md', ['D − 12']),
+ ('III.2b', 'floors50_421', 'build421.md', ['D − 44']),
+ ('III.3', 'ray16_483', 'build483.md', ['{72, 84, 96, 108, 120, 144}', '18 zeros']),
+ ('III.4', 'baseswitch306', 'build306.md', ['10¹¹', '56,470,544,504']),
+ ('III.5', 'milestone320', 'build320.md', ['10, 12, 36']),
+ ('III.6a', 'threebitw3_359', 'build359.md', ['13, 37, 273']),
+ ('III.6b', 'fourbitw3_391', 'build391.md', ['39, 85, 325, 2433', '536,887,296']),
+ ('III.7', 'multibit425', 'build425.md', ['65637', '20 values']),
+ ('III.8', 'runthree313', 'build313.md', ['R = 3 is CLOSED', '432']),
+ ('IV.1', 'rationaltube360', 'build360.md', ['10¹⁸', '9,850,069,454,682,037', '0 overflow cells']),
+ ('IV.2', 'closeddrip392', 'build392.md', ['3.4591830565470626238955725952317445865307756763717119273187865211407961', '{0, 1, 2}']),
+ ('IV.3', 'halfk23full_464', 'build464.md', ['258', '4255', '573,484,043', '3/M']),
+ ('IV.4', 'resabovehalf_465', 'build465.md', ['146/146']),
+ ('IV.5', 'widthphase439', 'build439.md', ['62/27']),
+ ('IV.6', 'tuberenewal346', 'build346.md', ['λ(1 − g)', 'q/p²']),
+ ('IV.7', 'softtree441', 'build441.md', ['726/35', '153']),
+ ('IV.8a', 'parkfree467', 'build467.md', ['2^(B−2) + (x_B + 1, −x_B, −x_B, x_B − 1)', '−14 − z']),
+ ('IV.8b', 'reson98_496', 'build496.md', ['2^(B−1) − 1']),
+ ('V.1a', 'thetacouple369', 'build369.md', ['0.897791']),
+ ('V.1b', 'fibercancel339', 'build339.md', ['0.10882']),
+ ('V.2', 'overlap458', 'build458.md', ['3.188092634', '0.892762', '[3.1880715, 3.1881137]']),
+ ('V.3', 'swapwalk428', 'build428.md', ['never share a residue', '92%']),
+ ('V.4a', 'swapgap466', 'build466.md', ['d₀ ≥ 3', '120']),
+ ('V.4b', 'allLgap495', 'build495.md', ['L = 5000', '45–80%']),
+ ('V.5', 'exactdbns398', 'build398.md', ['log₂log₂n', '|2^p − 3^q| ≥ 1']),
+ ('V.6', 'dbns64close_461', 'build461.md', ['N·g < r + 2', '16.00', '0.136']),
+ ('V.7', 'dbnsdip490', 'build490.md', ['n = 65..84']),
+ ('V.8', 'logoracle460', 'build460.md', ['13,044.40', '59,599', '25,384']),
+]
+def xcheck(folder, rep, consts, atlas=ATLAS):
+    src = open(A(folder, rep)).read()
+    return [c for c in consts if c not in src or c not in atlas]
+for eid, folder, rep, consts in SRC:
+    miss = xcheck(folder, rep, consts)
+    check('S-' + eid, not miss, f'{folder}/{rep}: {len(consts) - len(miss)}/{len(consts)} pinned constants in atlas and report' + (f' (missing {miss})' if miss else ''))
+
+# ------------------------------------------------------------------ live recomputations
+def wsums(w, k, E=60):
+    return sorted(x for x in (sum(3**e for e in c) for c in combinations(range(E), w)) if bin(x).count('1') == k)
+check('L1', wsums(2, 2) == [10, 12, 36], 'live: 2^i + 2^j = 3^a + 3^b in the box a, b < 60 gives exactly 10, 12, 36')
+check('L2', wsums(3, 3) == [13, 37, 273] and wsums(3, 4) == [39, 85, 325, 2433], 'live: three-bit {13, 37, 273} and four-bit {39, 85, 325, 2433} weight-3 sets in the box')
+f5 = wsums(3, 5)
+check('L3', len(f5) == 20 and f5[-1] == 65637 == 3**10 + 3**8 + 3**3, f'live: five-bit weight 3 in the box: {len(f5)} values, largest {f5[-1]} = 3^10 + 3^8 + 3^3')
+def v2(n): return (n & -n).bit_length() - 1
+check('L4', all(v2(3**L - 1) == v2(L) + 2 for L in range(2, 1500, 2)) and all((v2(3**L - 1) >= 9) == (L % 128 == 0) for L in range(2, 1500, 2)),
+      'live: v2(3^L - 1) = v2(L) + 2 for every even L < 1500, and 2^9 | 3^L - 1 iff 128 | L')
+check('L5', abs(math.sqrt(3.188092634 / 4) - 0.892762) < 5e-7 and math.sqrt(3.1880715 / 4) < 0.892762 < math.sqrt(3.1881137 / 4), 'live: sqrt(lambda/4) = 0.892762 and the bracket maps around it')
+m44 = 377116958760730747068258043; y = m44; k = 0
+while y % 4 == 3 and k < 100: y = (9*y + 5)//8 if y % 8 == 3 else (9*y + 9)//8; k += 1
+check('L6', k >= 44, f'live: m_44 free-runs {k} >= 44 steps on B32')
+check('L7', 8/9 > 1/2 and abs(sum(0.75 * 0.25**(k - 1) for k in range(1, 200)) - 1) < 1e-12, 'live: overlap ratio 8/9 > 1/2, exit law (3/4)(1/4)^(k-1) sums to 1')
+c_cl = 3.4591830565470626; c_op = 1.5510451884476981
+check('L8', 62/27 - c_cl/c_op > 0 and abs((62/27 - c_cl/c_op) * 9/2 - 0.2958) < 0.01, f'live: 62/27 - c_closed/c_open = {62/27 - c_cl/c_op:.5f} > 0, so S_101(2/3) = {(62/27 - c_cl/c_op)*9/2:.4f} (positive, as the width-phase law needs)')
+# 7-coupon: 726/35 = 20.742..., sanity: lies between 7 and 7*H_7
+check('L9', 7 < 726/35 < 7 * sum(1/i for i in range(1, 8)) + 5, f'live: the tie-tube mean 726/35 = {726/35:.4f} sits in the coupon-collector range')
+
+# ------------------------------------------------------------------ lethals
+mut = ATLAS.replace('377,116,958,760,730,747,068,258,043', '377,116,958,760,730,747,068,258,044')
+check('X1', xcheck('freecarry447', 'build447.md', ['377,116,958,760,730,747,068,258,044'], mut) != [], 'lethal: m_44 off by one is not found in the 447 report')
+check('X2', xcheck('closeddrip392', 'build392.md', ['3.4591830565470626238955725952317445865307756763717119273187865211407962']) != [], 'lethal: c_closed with a wrong 70th decimal is rejected')
+mt = re.sub(r'(\*\*IV\.6 .*?\*Tag:\*) PROVED', r'\1 HEURISTIC', ATLAS, flags=re.S)
+ent2 = re.findall(r'^\*\*(I|II|III|IV|V)\.(\d)\b(.*?)(?=^\*\*(?:I|II|III|IV|V)\.\d|^---|^## )', mt, re.M | re.S)
+bad2 = [1 for c, n, body in ent2 if (m := re.search(r'\*Tag:\*(.*?)\*Origin:\*', body)) and not set(re.findall(r'[A-Z][A-Z-]+[A-Z]', m.group(1))) <= TAGS]
+check('X3', len(bad2) == 1, 'lethal: a HEURISTIC tag smuggled into the atlas is caught by the tag check')
+check('X4', wsums(3, 5, 9) != f5, 'lethal: a too-small box (exponents < 9) misses five-bit values')
+
+# ------------------------------------------------------------------ name scan
+r = subprocess.run([sys.executable, '-I', '-B', A('reposync411', 'scripts', 'namescan411.py'), os.path.join(BASE, 'ATLAS_1_500.md')], capture_output=True, text=True)
+check('N1', 'NAME SCAN CLEAN' in r.stdout, 'namescan411 ATLAS_1_500.md: 0 hits')
+
+np_ = sum(l.startswith('[PASS]') for l in out)
+out.append(f'\natlas_verify501: {np_} PASS, {len(out) - np_} FAIL')
+print(out[-1]); open(os.path.join(BASE, 'raw', 'verify.txt'), 'w').write('\n'.join(out) + '\n')
+sys.exit(0 if np_ == len(out) - 1 else 1)

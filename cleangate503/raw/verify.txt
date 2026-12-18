@@ -1,0 +1,14 @@
+[PASS] V1 gate verdict PASSED  (CLEAN GATE: 1864 / 1864 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x3 -> PASSED  (403)
+[PASS] V2 every suite passes and the live total is >= 1,650  (1,864 / 1,864)
+[PASS] V3 every per-build verifier 416-502 that exists in the archive ran live (419 is covered by the Key 4.0 arena)  (86 per-build suites + 8 core = 94)
+[PASS] V4 the Key 6.0 referee ran in the core tier with --verify --full, 122/122
+[PASS] V5 the real archive was untouched: 0 changed, 0 new, 0 missing (SHA-256, size and mtime_ns on every file)  (real tree: 8279 files; changed 0, new 0, missing 0)
+[PASS] V6 no new bytecode in the real tree
+[PASS] V7 three fault injections caught inside the copy (doctored verifier, doctored 432 raw file, doctored 478 certificate) + comparer self-test
+[PASS] V8 clean_gate503.py = the read-only 472 gate plus exactly the 17 anchored G503 edits (byte-identical regeneration)
+[PASS] V9 why the extension was needed: the 472 folder pattern 4[1-7]d matches none of the 480-502 folders  (23 folders invisible to it)
+[PASS] V10 lethal for the counter: the 472 rule misreads 496 ("9/8" in a sentence) and the new rule reads 13/13; Key 6.0 --full reads 122/122, not a per-build line
+[PASS] V11 the first run is kept and explained: archive untouched there too; its 7 red suites were all gate-side (count format, a prebuilt binary, a copy marker)  (['key6milestone500/scripts/key6_arena.py --verify --full', '468 diversebeam468', '472 readonlygate472', '496 reson98_496', '497 streambeam497', '498 kinlattice498', '499 exactgrid499'])
+[PASS] V12 the empty /tmp/cg472 scratch dir made by the prerequisite scan was removed, so 472's own V15 holds outside the gate
+
+verify503: 12 PASS, 0 FAIL

@@ -1,0 +1,28 @@
+[PASS] E1: cap 0 at W = 1024 reproduces 431 (all 146 levels: L and bits identical) 
+[PASS] E1: every new floor certified by verify345 (ALL OK) 104 levels
+[PASS] E1: W = 65,536 peak beam L(150) = 23,264 > 431 best 23,203 
+[PASS] E1: under every cap 2/4 (W = 1024, 4096) the mean gauge beats the peak gauge 
+[PASS] E1: caps 2..16 all end below the uncapped peak beam at W = 1024 
+[PASS] E2: tape tree = 433 brute-force census (Tmax and least champion) for B = 16..32 
+[PASS] E2: independent Python walk of every champion B = 33..max gives the reported T, champion < 2^B max B = 64
+[PASS] E2: Tmax never decreases with B 
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/diversebeam468/scripts/verify468.py", line 43, in <module>
+    o = subprocess.run(['/tmp/tree468', '32', '0', '1'], capture_output=True, text=True).stdout.split()
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1992, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tree468'

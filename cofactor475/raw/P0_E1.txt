@@ -1,0 +1,24 @@
+Build 475 P0/E1 exact checks
+============================================================
+B32 (+5,+9): delta=(e7-e3)/4 mod 8 = 1
+  bijection words<->classes K=2..14: 13/13
+  closed form r_w = 9^-(K-1)(3*8^(K-1) - C_w) mod 2^(3K-1): 16382/16382
+  sibling law (digits differ by +-delta, letters differ): 8191/8191
+  refund bracket 2^(3j-4) <= r_w < 2^(3j-1), j = K - (terminal zero streak): 16382/16382
+gap12 (+5,+17): delta=(e7-e3)/4 mod 8 = 3
+  bijection words<->classes K=2..14: 13/13
+  closed form r_w = 9^-(K-1)(3*8^(K-1) - C_w) mod 2^(3K-1): 16382/16382
+  sibling law (digits differ by +-delta, letters differ): 8191/8191
+  refund bracket 2^(3j-4) <= r_w < 2^(3j-1), j = K - (terminal zero streak): 16382/16382
+
+Switch cofactor law: for every non-final run, y_i + e = 4*8^l*u (u odd) and v2(9^l u + (e'-e)/4) = 3*(next run length); into the final (cut) run: v2 >= 3*len - 2
+  B32 (+5,+9): 498/498 switches obey the law over records K=2..44; mean switches/step 0.527
+  gap12 (+5,+17): 556/556 switches obey the law over records K=2..46; mean switches/step 0.534
+
+Zero-digit (Archimedean refund) statistics, all levels k = 8..22 pooled (from raw/E1_tree_*.txt)
+  B32 (+5,+9): P(zero child | parent digit 0) = 130958/524192 = 0.24983  (1/4 +- 0.00060, z = -0.29);  P(zero child) = 0.24995
+    max refund 3K-1-log2(m_K) by K: 10:9.40 11:8.87 12:10.60 13:13.60 14:16.60 15:19.60 16:15.27 17:18.27 18:21.27 19:24.27 20:19.40 21:20.82 22:21.04 23:24.04
+  gap12 (+5,+17): P(zero child | parent digit 0) = 130991/524210 = 0.24988  (1/4 +- 0.00060, z = -0.20);  P(zero child) = 0.24997
+    max refund 3K-1-log2(m_K) by K: 10:9.63 11:7.76 12:10.45 13:12.18 14:15.18 15:18.18 16:21.18 17:16.85 18:19.85 19:22.85 20:25.85 21:20.98 22:22.41 23:22.45
+
+ALL EXACT CHECKS PASS

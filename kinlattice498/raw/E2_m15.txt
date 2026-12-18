@@ -1,0 +1,20 @@
+m = 15: depth 320, Fix(320) = 255130, splitters S(320) = 128194, roots born 99867
+  survival, early (434 pool, j = 2..N/2): a=1: 0.49 (11901/24347)  a=2: 0.98 (11901/24347)  a=4: 1.96 (11901/24347)  a=8: 1.98 (6041/24347)  a=16: 3.07 (4675/24347)  a=32: 3.97 (3022/24347)  a=64: 4.53 (1724/24347)  a=128: 6.47 (1231/24347)
+  survival, matched j = 96..160: a=1: 0.49 (7915/16055)  a=2: 0.99 (7915/16055)  a=4: 1.97 (7915/16055)  a=8: 2.03 (4068/16055)  a=16: 3.07 (3082/16055)  a=32: 3.88 (1948/16055)  a=64: 4.29 (1076/16055)  a=128: 5.94 (745/16055)
+  grace: every matched root alive at age 1 is still alive at age 4 (first possible death at age 5)
+  mean subtree size by age (matched roots): a=0: 1.000  a=1: 0.986  a=2: 1.272  a=3: 1.558  a=4: 1.592  a=5: 1.593  a=6: 1.574  a=8: 1.563  a=16: 1.915  a=32: 2.344  a=64: 2.892  a=128: 3.680  a=160: 3.674
+  splitter growth per level, depth 16..48: 1.09793
+  splitter growth per level, depth 96..160: 1.02071
+  splitter growth per level, depth 160..319: 1.00846
+  3-generation law: states (Y mod 16, m^U mod 16) with a non-constant count over 256 lifts each: 0
+  m^U mod 16 takes the values [1, 15]
+  fair-coin mean splitting great-grandchildren per splitter, by m^U mod 16: 1: 1.000, 15: 1.000
+  law table rows (m^U mod 16 -> counts for Y mod 16 = 0,2,..,14): 1: 4,0,0,0,2,0,2,0; 15: 1,3,2,0,1,1,0,0
+  band 96..127: splitters 439449, share Y = 0 mod 8 0.270, weighted 3-gen mean 1.0733 (per level 1.02385), measured S(n+3)/S(n) at n = 127: 1.0603
+  band 128..159: splitters 834920, share Y = 0 mod 8 0.265, weighted 3-gen mean 1.0499 (per level 1.01636), measured S(n+3)/S(n) at n = 159: 1.0405
+  band 160..191: splitters 1299770, share Y = 0 mod 8 0.262, weighted 3-gen mean 1.0360 (per level 1.01187), measured S(n+3)/S(n) at n = 191: 1.0326
+  band 192..223: splitters 1854137, share Y = 0 mod 8 0.261, weighted 3-gen mean 1.0308 (per level 1.01016), measured S(n+3)/S(n) at n = 223: 1.0274
+  band 224..255: splitters 2478796, share Y = 0 mod 8 0.258, weighted 3-gen mean 1.0240 (per level 1.00792), measured S(n+3)/S(n) at n = 255: 1.0231
+  band 256..287: splitters 3126867, share Y = 0 mod 8 0.256, weighted 3-gen mean 1.0198 (per level 1.00657), measured S(n+3)/S(n) at n = 287: 1.0174
+  band 288..319: splitters 3772313, share Y = 0 mod 8 0.255, weighted 3-gen mean 1.0158 (per level 1.00523), measured S(n+3)/S(n) at n = 317: 1.0150
+  band 320..351: splitters 128194, share Y = 0 mod 8 0.255, weighted 3-gen mean 1.0149 (per level 1.00494), measured S(n+3)/S(n) at n = 317: 1.0150

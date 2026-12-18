@@ -1,0 +1,54 @@
+{
+ "B32 (+5,+9)": {
+  "cube": [
+   11,
+   11
+  ],
+  "dsum": true,
+  "ghostpair": true,
+  "ghost_identity": [
+   4094,
+   4094
+  ],
+  "hull": true
+ },
+ "gap12 (+5,+17)": {
+  "cube": [
+   11,
+   11
+  ],
+  "dsum": true,
+  "ghostpair": true,
+  "ghost_identity": [
+   4094,
+   4094
+  ],
+  "hull": true
+ },
+ "(+5,+1)": {
+  "cube": [
+   11,
+   11
+  ],
+  "dsum": true,
+  "ghostpair": true,
+  "ghost_identity": [
+   4094,
+   4094
+  ],
+  "hull": true
+ },
+ "B32P (+5,-7)": {
+  "cube": [
+   11,
+   11
+  ],
+  "dsum": true,
+  "ghostpair": true,
+  "ghost_identity": [
+   4094,
+   4094
+  ],
+  "hull": true
+ }
+}

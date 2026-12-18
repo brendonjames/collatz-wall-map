@@ -1,0 +1,74 @@
+{
+ "72": {
+  "K": "2847886146494160427",
+  "keyprimes": 11,
+  "keybits": 62,
+  "lenses": 11,
+  "cands": 5,
+  "surv": 5,
+  "offray": 0,
+  "fam": 5,
+  "surv_eq_fam": true,
+  "engine": "L 72 s 5: A 1215450 B 72 lookups 10368 hits 14"
+ },
+ "84": {
+  "K": "56187886235057395",
+  "keyprimes": 9,
+  "keybits": 56,
+  "lenses": 13,
+  "cands": 5,
+  "surv": 5,
+  "offray": 0,
+  "fam": 5,
+  "surv_eq_fam": true,
+  "engine": "L 84 s 5: A 2225895 B 84 lookups 14112 hits 14"
+ },
+ "96": {
+  "K": "8825923015",
+  "keyprimes": 6,
+  "keybits": 34,
+  "lenses": 13,
+  "cands": 5,
+  "surv": 5,
+  "offray": 0,
+  "fam": 5,
+  "surv_eq_fam": true,
+  "engine": "L 96 s 5: A 3764376 B 96 lookups 18432 hits 14"
+ },
+ "108": {
+  "K": "2299456974581959429",
+  "keyprimes": 10,
+  "keybits": 61,
+  "lenses": 13,
+  "cands": 5,
+  "surv": 5,
+  "offray": 0,
+  "fam": 5,
+  "surv_eq_fam": true,
+  "engine": "L 108 s 5: A 5989005 B 108 lookups 23328 hits 14"
+ },
+ "120": {
+  "K": "49752354676089065",
+  "keyprimes": 10,
+  "keybits": 56,
+  "lenses": 17,
+  "cands": 5,
+  "surv": 5,
+  "offray": 0,
+  "fam": 5,
+  "surv_eq_fam": true,
+  "engine": "L 120 s 5: A 9078630 B 120 lookups 28800 hits 14"
+ },
+ "144": {
+  "K": "2847886146494160427",
+  "keyprimes": 11,
+  "keybits": 62,
+  "lenses": 16,
+  "cands": 5,
+  "surv": 5,
+  "offray": 0,
+  "fam": 5,
+  "surv_eq_fam": true,
+  "engine": "L 144 s 5: A 18671940 B 144 lookups 41472 hits 14"
+ }
+}

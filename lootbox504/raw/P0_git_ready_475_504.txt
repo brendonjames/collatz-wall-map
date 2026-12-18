@@ -1,0 +1,41 @@
+# Build 504 P0: git readiness of folders 475-504 (audit only; no git command was run)
+folders: 30 (cofactor475 .. lootbox504); zenodopack475/ is a staging folder from Build 475 and is listed separately below
+files: 672; bytes: 43,073,624 (41.1 MiB)
+files above 95 MB: 0
+.pyc / __pycache__ entries: 0
+binary files (ELF or NUL in the first 8 KB): 3
+   ignored by .gitignore  binary             4,849,664  reson98_496/raw/E1_m54_prefix.bin
+   ignored by .gitignore  binary             4,849,664  reson98_496/raw/E1_m74_prefix.bin
+   ignored by .gitignore  binary             4,849,664  reson98_496/raw/E1_m98_prefix.bin
+binaries that the current .gitignore would let through: 0
+files above 95 MB that the current .gitignore would let through: 0
+bytes git would track from 475-504 after .gitignore: 28,524,632 (27.2 MiB)
+
+VERDICT: READY: 0 stray executables, 0 .pyc and 0 files above 95 MB would be tracked
+
+zenodopack475/: 10 files, 88,401,635 bytes (Build 475 staging pack; commit it with chapter 1 or leave it out, your call)
+
+# Three chaptered commits, for you to review and run by hand inside your clone of the repository.
+# Nothing below was executed. Copy the folders from the project into the clone first (same layout as Build 411).
+git status --short | head
+
+# chapter 1: 15 folders
+git add cofactor475/ horizonfree476/ rho4shot477/ freecap8_478/ aperiodic479/ seamcheck480/ r5clash481/ fast108_482/ ray16_483/ coweight12leaves_484/ twobit10board_485/ sixbit480_486/ nafpoly487/ alldoverlap488/ highcoset489/
+git diff --cached --stat | tail -1
+git commit -m "Volume 7 Arc I: Builds 475-489 (Key 6 gears, seam checkpoint, #406 weight 52 and ray 18)"
+
+# chapter 2: 10 folders
+git add dbnsdip490/ door971_491/ greedyrise492/ halfk24prune_493/ openpiece494/ allLgap495/ reson98_496/ streambeam497/ kinlattice498/ exactgrid499/
+git diff --cached --stat | tail -1
+git commit -m "Volume 7 Arc II: Builds 490-499 (gap proof, swap gap, mirror machines, streaming beam, kin lattice)"
+
+# chapter 3: 5 folders
+git add key6milestone500/ hundreds501/ seampaper_v2_502/ cleangate503/ lootbox504/ harness294/MASTER_BRIEF_278_504.md
+git diff --cached --stat | tail -1
+git commit -m "Volume 7 Arc III: Builds 500-504 (Key 6.0, atlas, seam preprint v2, clean gate to 502, loot box)"
+
+# after all three: check, then tag and push only if you want to
+git log --oneline -n 4
+git count-objects -vH
+# git tag -a v4.504 -m "Volume 7 through Build 504: Key 6.0, atlas, seam preprint v2, clean gate to 502"
+# git push origin HEAD --tags

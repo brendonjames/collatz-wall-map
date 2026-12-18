@@ -1,0 +1,25 @@
+[PASS] E1: touch-chain predictor = observed resonance on every width swept (N = 18) agreement 146/146
+[PASS] E1: every generic and mixed width has closed = open (the Z[1/6] necessity and the mixed rule) 79 widths
+[PASS] E1 spot 5/9: predictor True, engine (n <= 12) agrees 890 1418
+[PASS] E1 spot 14/27: predictor False, engine (n <= 12) agrees 549 549
+[PASS] E1 spot 16/27: predictor False, engine (n <= 12) agrees 2775 2775
+[PASS] E1 spot 9/16: predictor True, engine (n <= 12) agrees 1522 1786
+[PASS] E1 spot 7/12: predictor False, engine (n <= 12) agrees 2588 2588
+[PASS] E1 spot 2/3: predictor True, engine (n <= 12) agrees 3200 3732
+[PASS] E1 spot 5/8: predictor False, engine (n <= 12) agrees 2919 2919
+[PASS] brute force (no memo, no reduction) = engine, w = 5/9, closed = False, n <= 11 
+[PASS] brute force (no memo, no reduction) = engine, w = 5/9, closed = True, n <= 11 
+[PASS] brute force (no memo, no reduction) = engine, w = 9/16, closed = False, n <= 11 
+[PASS] brute force (no memo, no reduction) = engine, w = 9/16, closed = True, n <= 11 
+[PASS] brute force (no memo, no reduction) = engine, w = 14/27, closed = False, n <= 11 
+[PASS] brute force (no memo, no reduction) = engine, w = 14/27, closed = True, n <= 11 
+[PASS] CONTROL (lethal): a predictor without the in-window condition mislabels widths 35 wrong, e.g. [Fraction(122, 243), Fraction(41, 81), Fraction(124, 243)]
+[PASS] E2: point trees = (q/2)^m off the integers, 1 + q/2 + ... + (q/2)^m on them (5/4, 9/8) 
+[PASS] E2 raw: 0 mismatches on all random exact starts for 5/4, 9/8, 7/4, 3/2 
+[PASS] E2: open growth beats rho_pt on 5/4 and 9/8 (2.52 > 2, 4.81 > 4) [2.52, 4.8079, 3.4974]
+[PASS] E1: 5/9 ratio estimate 1.646631 (+-1e-6), consistent with 439 1.6466 at N = 30 1.6466311049
+[PASS] E1: 5/9 counts at n = 40 recorded (S_open 1,500,370,125 / S_closed 2,470,555,588) 
+[PASS] E1: 14/27 closed == open to N = 22 (predicted non-resonant) 
+[PASS] E1: 16/27 closed == open to N = 22 (predicted non-resonant) 
+[PASS] E1: 17/27 closed == open to N = 22 (predicted non-resonant) 
+24/24 PASS

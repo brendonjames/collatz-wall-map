@@ -1,0 +1,19 @@
+[PASS] least signed ternary weight = balanced-ternary digit count (brute force, n < 3^8)
+[PASS] residue-class cost c_t (free carry out) = brute-force least weight over lifts (t = 6)
+[PASS] C kernel vs exact big integers, k <= 400: windows agree, full weight >= top + bottom, least full weight 594 >= 7
+[PASS] v3(N) = 1 + v3(a), v2(N) = 9 (N = 2^(a+9) - 512)
+[PASS] min-x pin: v3(RHS) = min x_r unless all three x_r tie
+[PASS] size pin: 2*3^(M-1) <= RHS < 3^(M+1)
+[PASS] normalized 3-adic window: U = N/3^s mod 3^t is a bijection on unit classes (no blind 3-adic ray)
+[PASS] 3-adic survivor share is non-increasing in t, 1 at t = 5, 4.89e-12 at t = 40, 1.19e-20 at t = 60
+[PASS] density DP recounted by brute force over every residue mod 3^t, t <= 11
+[PASS] E1: every a = 1458k, k = 1..2000000000 (a <= 2916000000000) has signed ternary weight >= 7: killed 2000000000, survivors 0
+[PASS] E1 bookkeeping: top-window kills 1999960367 + bottom-window rescues 39633 = 2000000000
+[PASS] replay k = 10^6..10^6+1400 and 2*10^9-1400..2*10^9: C top window = 80-digit mpmath top window (+-1), bottom residue exact
+[PASS] E2: of the 16 sub-classes mod 18432 exactly one (a = 0) is blind at every odd lens
+[PASS] E2: telescoping cycles, cancelling pairs and invisible pairs never reach the 2-power target (v2 = 9)
+[PASS] E2: both 4608 witnesses fail at 12289, 147457 and 8192 in all 8 sub-classes
+[PASS] lethal: a planted six-term signed sum has weight exactly 6 (would NOT be killed)
+[PASS] lethal: planted residue 3^30 + 3^12 - 3^2 has class cost 3 (the bottom bound does not overkill)
+
+verify481: 17 PASS, 0 FAIL

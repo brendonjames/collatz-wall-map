@@ -1,0 +1,13 @@
+[0;2,2,2,...]: N = 3..1499 checked
+[0;1,1,1,...]: N = 3..1499 checked
+[0;1,2,1,2,...]: N = 3..1499 checked
+[0;1,1,1,2,2,...] (log2 3 - 1): N = 3..1499 checked
+[0;7,15,1,292,...]: N = 3..1499 checked
+random0: N = 3..1499 checked
+random1: N = 3..1499 checked
+random2: N = 3..1499 checked
+random3: N = 3..1499 checked
+random4: N = 3..1499 checked
+random5: N = 3..1499 checked
+lethal control (wrong formula delta_(k-1) - r*delta_k as the largest gap): 497 mismatches (must be > 0)
+TOTAL 16447 (alpha, N) cases, 0 failures of 'max gap = delta_(k-1) - (r-1) delta_k' and 'all gaps in the three-length set'

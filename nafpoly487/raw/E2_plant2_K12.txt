@@ -1,0 +1,3 @@
+K 12 T 14 pairs/side 4194304 buckets 2048 E planted | |S1| 1761 of 65537, |J2| 16384 of 42009217, |J3| 16400 of 281479271743489
+probes 7386169344; candidates after 65537: 230823032; after 65537*641: 3355468; after 65537*641*6700417: 4; 3.84 s
+planted pair passes all three lenses: yes

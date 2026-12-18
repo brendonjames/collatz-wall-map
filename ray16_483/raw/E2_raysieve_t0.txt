@@ -1,0 +1,31 @@
+M6 = lcm(R, o_L) has 74 digits; CLK = 241920: 118 odd lenses below 3e+06 with ord_p(2) | M6; 31 see beyond the pins: [257, 449, 641, 1153, 2689, 3457, 4481, 7297, 7681, 8513, 9857, 10753]
+k = 7 (|Z| = 16), r = (-3, -3, -3, -2, -2, -1, -1), e = 1: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2088847, '449': 8250, '641': 54}; exact lift alive = True
+k = 7 (|Z| = 16), r = (-2, -2, -2, -2, -2, -2, -1), e = 1: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2088058, '449': 8652, '641': 441}; exact lift alive = True
+k = 7 (|Z| = 16), r = (-2, -2, -2, -1, -1, 1, 2), e = 3: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2088900, '449': 8185, '641': 66}; exact lift alive = True
+k = 7 (|Z| = 16), r = (-1, -1, -1, 0, 0, 0, 2), e = 3: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2089128, '449': 7885, '641': 138}; exact lift alive = True
+k = 7 (|Z| = 16), r = (-1, -1, -1, 1, 1, 1, 1), e = 3: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2087997, '449': 9142, '641': 12}; exact lift alive = True
+k = 7 (|Z| = 16), r = (-1, -1, -1, 1, 2, 3, 4), e = 5: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2089131, '449': 7966, '641': 54}; exact lift alive = True
+k = 7 (|Z| = 16), r = (0, 0, 0, 0, 1, 1, 1), e = 3: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2090358, '449': 6523, '641': 270}; exact lift alive = True
+k = 7 (|Z| = 16), r = (0, 0, 0, 0, 2, 3, 4), e = 5: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2089260, '449': 7843, '641': 48}; exact lift alive = True
+k = 7 (|Z| = 16), r = (0, 1, 1, 1, 1, 3, 4), e = 5: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2089431, '449': 7675, '641': 45}; exact lift alive = True
+k = 7 (|Z| = 16), r = (0, 1, 2, 2, 2, 2, 4), e = 5: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2089077, '449': 8038, '641': 36}; exact lift alive = True
+k = 7 (|Z| = 16), r = (0, 1, 2, 3, 3, 3, 3), e = 5: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2088462, '449': 8605, '641': 84}; exact lift alive = True
+k = 7 (|Z| = 16), r = (0, 1, 2, 3, 4, 5, 6), e = 7: 8388608 lifted tuples, 1 survive; first killers {'1024': 6291456, '257': 2089038, '449': 8055, '641': 58}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-3, -3, -3, -2, -2, -1, -1, 1), e = 2: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16710450, '449': 66585, '641': 180}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-2, -2, -2, -2, -2, -2, -1, 1), e = 2: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16712352, '449': 63660, '641': 1203}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-2, -2, -2, -1, -1, 0, 0, 0), e = 2: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711881, '449': 65142, '641': 192}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-2, -2, -2, -1, -1, 1, 2, 3), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711493, '449': 65427, '641': 295}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-1, -1, -1, -1, -1, -1, 0, 0), e = 2: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16702962, '449': 72741, '641': 1512}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-1, -1, -1, 0, 0, 0, 2, 3), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16712090, '449': 64902, '641': 223}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-1, -1, -1, 1, 1, 1, 1, 3), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16710659, '449': 66492, '641': 64}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-1, -1, -1, 1, 2, 2, 2, 2), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16710485, '449': 66528, '641': 202}; exact lift alive = True
+k = 8 (|Z| = 17), r = (-1, -1, -1, 1, 2, 3, 4, 5), e = 6: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711444, '449': 65516, '641': 255}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 0, 0, 0, 1, 1, 1, 3), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16713194, '449': 63492, '641': 529}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 0, 0, 0, 2, 2, 2, 2), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711103, '449': 66048, '641': 64}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 0, 0, 0, 2, 3, 4, 5), e = 6: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16712395, '449': 64592, '641': 228}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 1, 1, 1, 1, 2, 2, 2), e = 4: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16713650, '449': 63246, '641': 319}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 1, 1, 1, 1, 3, 4, 5), e = 6: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16712533, '449': 64499, '641': 183}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 1, 2, 2, 2, 2, 4, 5), e = 6: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711927, '449': 65069, '641': 219}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 1, 2, 3, 3, 3, 3, 5), e = 6: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711312, '449': 65648, '641': 255}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 1, 2, 3, 4, 4, 4, 4), e = 6: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16711747, '449': 65198, '641': 270}; exact lift alive = True
+k = 8 (|Z| = 17), r = (0, 1, 2, 3, 4, 5, 6, 7), e = 8: 67108864 lifted tuples, 1 survive; first killers {'1024': 50331648, '257': 16712054, '449': 64910, '641': 251}; exact lift alive = True

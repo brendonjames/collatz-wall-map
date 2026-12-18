@@ -1,0 +1,7 @@
+LB tables built 0.3 s (k6 coarse: 0)
+m 79 K 49 want UNSAT found no OK nodes 27816417432 248.6s
+m 81 K 50 want SAT found yes OK nodes 24547838476 213.3s weight 50 digits 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 4 3 4 0 0 7 0 0 0 4 0 0 0 0 2 0 0 0
+m 82 K 50 want UNSAT found no OK nodes 47345242426 425.1s
+m 82 K 51 want SAT found yes OK nodes 41857821227 380.3s weight 51 digits 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 4 3 4 0 0 7 0 0 0 4 0 0 0 0 2 0 0 0 1
+DEADLINE before m 83 K 51
+CAP: 21-minute start deadline reached before UNSAT(83, 51); independent certification ends at m = 82

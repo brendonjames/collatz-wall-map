@@ -1,0 +1,8 @@
+Mod after L=54 = lcm(o72, o48, o54) = 1760097559409280 (= 1760097559409280: True)
+  gcd(o72, o78) = 1195740;  gcd(Mod54, o78) = 1195740;  lifts per residue o78/gcd(Mod54,o78) = 22607
+  gcd(o72, o108) = 967222620;  gcd(Mod54, o108) = 1506932841960;  lifts per residue o108/gcd(Mod54,o108) = 20418561
+batch 0 (10 parents): 13323 L=54 residues; distinct (c, n mod G78) = 10 (one per parent: True)
+full per-residue scan: 2283 L=78 survivors = 1 distinct class(es) (c, n mod o78) = [(997272, 17697235806)];  max survivors per residue = 1
+  distinct values of 2^n mod 3^78 - 1 among survivors: 1
+  residues of the parent with c = 997272: 2283; survivors: 2283 (every residue of that parent, once each)
+parent-level scan: 10 classes x 22607 lifts = 226070 evaluations (vs 301193061 per residue); bad classes found 1; glued survivors == full scan: True

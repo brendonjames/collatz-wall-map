@@ -1,0 +1,3 @@
+/home/user/work/key6milestone500/KEY6_SPEC.md: 0 hits
+/home/user/work/key6milestone500/build500.md: 0 hits
+NAME SCAN CLEAN

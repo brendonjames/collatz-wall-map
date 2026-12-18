@@ -1,0 +1,39 @@
+forbidden gaps from 463: 9512 values, max 199578; every one is p + 1 with p a 1 of g: True
+1s of g below 200000: 39819; longest zero run 26
+covered share of I_L (offset L + 2): 1:1.0000, 2:0.2500, 3:1.0000, 4:1.0000, 5:1.0000, 6:1.0000, 7:1.0000, 8:0.3086, 9:1.0000, 10:1.0000, 11:0.0000, 12:1.0000, 13:1.0000, 14:0.0000, 15:1.0000, 16:0.4630, 17:1.0000, 18:1.0000, 19:1.0000, 20:1.0000, 21:1.0000, 22:1.0000, 23:1.0000, 24:1.0000, 25:1.0000, 26:0.5948
+rule re-derivation for all p + 1 in [2, 199600]: predicted 9511, 463 list 9511, missing [], extra [], undecided interval tests 0
+mechanism by range [lo, hi): seeded / partial / base, seeded share
+  [1, 10): 0 / 0 / 1  seeded share 0.0000  (n = 1)
+  [10, 100): 1 / 4 / 0  seeded share 0.2000  (n = 5)
+  [100, 1000): 5 / 43 / 0  seeded share 0.1042  (n = 48)
+  [1000, 10000): 26 / 392 / 0  seeded share 0.0622  (n = 418)
+  [10000, 100000): 246 / 4083 / 0  seeded share 0.0568  (n = 4329)
+  [100000, 199601): 263 / 4448 / 0  seeded share 0.0558  (n = 4711)
+  [1, 199601): 541 / 8970 / 1  seeded share 0.0569  (n = 9512)
+by run class L1: runs of exactly L1 zeros ending at a 1 p (p + 1 <= 199600), forbidden count, covered share of I_L1
+  L1= 1: runs   3755  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1= 2: runs  10651  forbidden  8002  rate 0.7513  uncovered share 0.7500  partial
+  L1= 3: runs   7206  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1= 4: runs   4778  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1= 5: runs   4387  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1= 6: runs   2979  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1= 7: runs   1916  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1= 8: runs   1358  forbidden   940  rate 0.6922  uncovered share 0.6914  partial
+  L1= 9: runs    866  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=10: runs    602  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=11: runs    409  forbidden   409  rate 1.0000  uncovered share 1.0000  SEEDED (L+1 forbidden)
+  L1=12: runs    261  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=13: runs    184  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=14: runs    132  forbidden   132  rate 1.0000  uncovered share 1.0000  SEEDED (L+1 forbidden)
+  L1=15: runs     74  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=16: runs     57  forbidden    28  rate 0.4912  uncovered share 0.5370  partial
+  L1=17: runs     44  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=18: runs     35  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=19: runs     15  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=20: runs     11  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=21: runs      9  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=22: runs      6  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=24: runs      1  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=25: runs      1  forbidden     0  rate 0.0000  uncovered share 0.0000  fully covered
+  L1=26: runs      1  forbidden     0  rate 0.0000  uncovered share 0.4052  partial
+every seeded-class run is forbidden: True; no fully-covered-class run is forbidden: True

@@ -1,0 +1,25 @@
+plant 3^5 + 3^41 + 3^97 - E = 2^18 + 2^25 + 2^70 + 2^73 + 2^101  (odd count 3, E has 154 bits)
+  PLANT joint multisets mod 32: 1
+  PLANT tuples mod 160: 70
+  PLANT tuples mod 480: 210
+  PLANT (lift, tuple) pairs after 97 + 414721: 1; after 23041: 1
+  final states 1; planted state (exponents mod 8847360, tuple mod 480 = 18,25,70,73,101) present: True
+plant 3^131075 + 3^7 + 3^9 - E = 2^41 + 2^1001 + 2^3003 + 2^5000 + 2^77776  (odd count 3, E has 207749 bits)
+  PLANT joint multisets mod 32: 4
+  PLANT tuples mod 160: 208
+  PLANT tuples mod 480: 427
+  PLANT (lift, tuple) pairs after 97 + 414721: 5; after 23041: 4
+  final states 4; planted state (exponents mod 8847360, tuple mod 480 = 16,41,41,123,200) present: True
+plant 3^3 + 3^2187 + 3^65539 - E = 2^20 + 2^22 + 2^24 + 2^26 + 2^28  (odd count 0, E has 103877 bits)
+  PLANT joint multisets mod 32: 1
+  PLANT tuples mod 160: 71
+  PLANT tuples mod 480: 284
+  PLANT (lift, tuple) pairs after 97 + 414721: 2; after 23041: 2
+  final states 2; planted state (exponents mod 8847360, tuple mod 480 = 20,22,24,26,28) present: True
+plant 3^1 + 3^9 + 3^11 - E = 2^19 + 2^33 + 2^64 + 2^90 + 2^111  (odd count 3, E has 112 bits)
+  PLANT joint multisets mod 32: 1
+  PLANT tuples mod 160: 76
+  PLANT tuples mod 480: 152
+  PLANT (lift, tuple) pairs after 97 + 414721: 2; after 23041: 1
+  final states 1; planted state (exponents mod 8847360, tuple mod 480 = 19,33,64,90,111) present: True
+PLANTS SURVIVING EVERY STAGE WITH THEIR OWN STATE: 4/4

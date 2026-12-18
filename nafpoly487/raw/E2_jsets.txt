@@ -1,0 +1,6 @@
+multisets of 3 exponents mod 64 with exactly one odd: 16896; distinct residues mod N3 = (2^16+1)(2^32+1): 16400
+prime 65537: 2-clock 32, 3-clock 65536; three-term one-odd reach 1761 of 65537 = 0.026870
+prime 641: 2-clock 64, 3-clock 640; three-term one-odd reach 641 of 641 = 1.000000
+prime 6700417: 2-clock 64, 3-clock 558368; three-term one-odd reach 15297 of 6700417 = 0.002283
+joint 65537*641: 16384 of 42009217 = 3.900e-04; cut versus 65537 alone = 68.9x
+joint 65537*641*6700417: 16400 of 281479271743489 = 5.826e-11; cut versus 65537 alone = 4.612e+08x

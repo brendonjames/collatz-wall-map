@@ -1,0 +1,57 @@
+{
+ "2": {
+  "count": 1,
+  "fold_ok": true,
+  "max_spread": 1
+ },
+ "3": {
+  "count": 2,
+  "fold_ok": true,
+  "max_spread": 2
+ },
+ "4": {
+  "count": 3,
+  "fold_ok": true,
+  "max_spread": 3
+ },
+ "5": {
+  "count": 5,
+  "fold_ok": true,
+  "max_spread": 4
+ },
+ "6": {
+  "count": 7,
+  "fold_ok": true,
+  "max_spread": 5
+ },
+ "7": {
+  "count": 12,
+  "fold_ok": true,
+  "max_spread": 6
+ },
+ "8": {
+  "count": 18,
+  "fold_ok": true,
+  "max_spread": 7
+ },
+ "9": {
+  "count": 30,
+  "fold_ok": true,
+  "max_spread": 8
+ },
+ "10": {
+  "count": 45,
+  "fold_ok": true,
+  "max_spread": 9
+ },
+ "11": {
+  "count": 73,
+  "fold_ok": true,
+  "max_spread": 10
+ },
+ "12": {
+  "count": 111,
+  "fold_ok": true,
+  "max_spread": 11
+ }
+}

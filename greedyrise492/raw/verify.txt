@@ -1,0 +1,16 @@
+PASS g matches 463's exact scan on its first 5000 ones
+PASS g matches a Fraction-only rebuild on 3000 letters
+PASS the 10^6-letter 1-position list hashes to the value in E2_returns_1e6.txt
+PASS lemma arithmetic: N_t is odd for t < 20000 (r_t = N_t / 2^(t+1) in lowest terms)
+PASS lemma induction step: N odd => 3 (N - e 2^(t+1)) odd, for both letters (symbolic: odd minus even, times 3)
+PASS lethal: start r = (3/2)^4 / ((3/2)^4 - 1) = 81/65 gives the periodic word (1000)^inf; the lemma fails because 81/65 has odd denominator
+PASS decomposition rerun reproduces raw/E1_decomp.txt byte for byte
+PASS rule re-derives 463's forbidden list on [2, 199600] with nothing missing, nothing extra, no undecided interval test
+PASS every forbidden gap is seeded, partial or the base gap 1 (541 + 8970 + 1 = 9512) : [1, 199601): 541 / 8970 / 1
+PASS every run of exactly 11 or 14 zeros is forbidden; no fully covered class ever is
+PASS the L1 = 2 class alone carries 8002 of 9512 forbidden gaps, at rate 0.751 against uncovered share 3/4
+PASS lethal: calling every L1 = 2 run forbidden would add 2649 gaps that are reachable
+PASS return scan rerun reproduces raw/E2_returns_1e6.txt
+PASS 1978 runs of exactly 11 zeros in 10^6 letters, longest avoidance 3646 letters
+PASS every visit below 2e5 really has r_q in I_11 (exact interval test) : 410 visits
+verify492: 15/15 PASS

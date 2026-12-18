@@ -1,0 +1,4 @@
+/home/user/work/lootbox504/LOOTBOX_504.md: 0 hits
+/home/user/work/lootbox504/WRITEUPS_475_504.md: 0 hits
+/home/user/work/lootbox504/build504.md: 0 hits
+NAME SCAN CLEAN

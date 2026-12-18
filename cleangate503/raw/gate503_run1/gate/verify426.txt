@@ -1,0 +1,18 @@
+[PASS] P0: depth = opening run of 1-trits on all 2,046 bases
+[PASS] P0: shares reproduce 403 [0.737, 0.742, 0.785, 0.798, 0.823]
+[PASS] P0: growth ratio of V_m(-1/2) in (2.6, 2.9) for m = 12..18
+[PASS] P0: spine = prod |2cos(pi/3^t)| at m = 18
+[PASS] E1: two-branch identity holds on 126 random checks
+[PASS] C3: exact ridge never certified
+[PASS] C1: engine regression bit for bit
+[PASS] C2 flat mu = 0 and C4 tamper
+[PASS] E1: caps below 3.18809^n for d = 2..15 (14 rows)
+[PASS] E1 live: d = 9 cap re-run = 105287.8112022730
+[PASS] ladder: regression at d = 8 and n = 15 table max matches direct engine
+[PASS] E2: ell <= 15 theorem at 0.892567; soundness 0.277
+[PASS] E2: 0.23% uncovered; global constant x0.0109
+[PASS] E2: deep-cohort decay = 2/3.18809 within 5e-4 ([0.6274, 0.6273, 0.6273, 0.6272])
+[PASS] harness294 selftest
+[PASS] namescan411 on build426.md
+
+16/16 checks passed

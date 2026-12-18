@@ -1,0 +1,41 @@
+clock E = 18432: 16 odd lenses (3-order | E and 2-order | E) + mod 8192 (3-order 2048)
+(a) sub-classes a mod 18432 with 1458 | a and a = 0 or 1152 mod 2304: 16
+    a =     0 (mod 2304:    0):  lenses that see a nonzero left side: []  + mod 8192 (always: target -512)
+    a =  1152 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a =  2304 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a =  3456 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a =  4608 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a =  5760 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a =  6912 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a =  8064 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a =  9216 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a = 10368 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a = 11520 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a = 12672 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a = 13824 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a = 14976 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    a = 16128 (mod 2304:    0):  lenses that see a nonzero left side: [12289, 147457]  + mod 8192 (always: target -512)
+    a = 17280 (mod 2304: 1152):  lenses that see a nonzero left side: [18433, 12289, 147457]  + mod 8192 (always: target -512)
+    fully blind at every odd lens: [0]  (a = 0 mod E itself, as proved in 451)
+(b) counting: log10 of the tuple space (x_r, c_r mod E)^3 vs log10 of the moduli that see a nonzero target
+    a =     0: tuples 10^25.6; non-blind moduli 10^3.9; a random-model sieve leaves ~10^21.7 tuples BEFORE the blind lenses act
+    a =  1152: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a =  2304: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a =  3456: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a =  4608: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a =  5760: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a =  6912: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a =  8064: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a =  9216: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a = 10368: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a = 11520: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a = 12672: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a = 13824: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a = 14976: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    a = 16128: tuples 10^25.6; non-blind moduli 10^13.2; a random-model sieve leaves ~10^12.4 tuples BEFORE the blind lenses act
+    a = 17280: tuples 10^25.6; non-blind moduli 10^17.4; a random-model sieve leaves ~10^8.2 tuples BEFORE the blind lenses act
+    all 16 lenses + 8192: 10^41.4 > 10^25.6: in the random model every class empties, so survival is entirely due to structure
+(c) telescoping cycles give RHS = 0 at every modulus: True;  cancelling pair + invisible pair (c = 0 mod 2304) give RHS = 0 mod 1024: True;  three invisible pairs vanish at every lens with 3-order | 2304 and RHS = 0 mod 1024: True
+    an invisible pair has 3^c - 1 with c = 0 mod 256, so v2 >= 10; a cancelling pair is 0: none of these families can reach -512 (v2 exactly 9): every survivor of the full sieve must be "sporadic"
+(d) 4608 witness a=0 x = [0, 3464, 2040], c = [1464, 3456, 3144], read with the same exponents at the 8 sub-classes mod 18432: alive 0/8; failing lenses {12289: 8, 147457: 8, 8192: 8}
+(d) 4608 witness a=1152 x = [4176, 3744, 869], c = [1152, 4032, 4032], read with the same exponents at the 8 sub-classes mod 18432: alive 0/8; failing lenses {12289: 8, 147457: 8, 8192: 8}

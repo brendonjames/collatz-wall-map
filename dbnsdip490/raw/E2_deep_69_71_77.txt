@@ -1,0 +1,9 @@
+setup n 69 units 1558 pairsums 1211318 M 248832 residues 369 maxcost 4
+n 69 residue_lower_bound 3
+n 69 k 9 CAPPED nodes 821035008 (270.0 s wall cap)
+setup n 71 units 1648 pairsums 1355444 M 248832 residues 375 maxcost 4
+n 71 residue_lower_bound 3
+n 71 k 9 CAPPED nodes 701497344 (270.0 s wall cap)
+setup n 77 units 1933 pairsums 1865294 M 248832 residues 392 maxcost 4
+n 77 residue_lower_bound 3
+n 77 k 10 CAPPED nodes 436207616 (200.0 s wall cap)

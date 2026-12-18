@@ -1,0 +1,13 @@
+[PASS] P0: mirror -14 - z commutes with the relay; per-tape mirror and edge tapes checked for every tape, B = 2..16 
+[PASS] E1: counts sum to 2^B and the law n0 - n3 = 2, n1 = n2 holds on every B = 2..38 
+[PASS] E1: x_B equals 435 on every box it printed (incl. x_25 = 24,660) 
+[PASS] E1: brute force over every m < 8^B equals the DFS counts, B = 2..6 
+[PASS] CONTROL (lethal): the shifted mirror -12 - z fails to commute (law would not follow) 
+[PASS] CONTROL (lethal): without the two edge tapes the counts would give n0 = n3, contradicted by every B 
+[PASS] E2 regression: CAP = 1000 (no cap) reproduces 358 per-weight P, L, B for K <= 9 
+[PASS] E2: cap 1 run covers K = 0..13 and never beats the uncapped cone [28, 34, 51, 76, 96, 119, 139, 164, 211, 229]
+[PASS] E2: every cap-1 record word (K = 4..13) is free of 2 consecutive cycle laps (independent scan) 
+[PASS] E2: cap 2 run covers K = 0..13 and never beats the uncapped cone [28, 34, 51, 76, 96, 124, 152, 174, 211, 229]
+[PASS] E2: every cap-2 record word (K = 4..13) is free of 3 consecutive cycle laps (independent scan) 
+[PASS] harness selftest passed 
+12/12 PASS

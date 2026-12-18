@@ -1,0 +1,13 @@
+n =  8: weight-3 patterns reaching o = 1 by flip chains     80 (= n(n^2 - 6n + 4)/2: True); total 177; R_31(n) 177; OK; largest flip class 3
+n = 10: weight-3 patterns reaching o = 1 by flip chains    220 (= n(n^2 - 6n + 4)/2: True); total 381; R_31(n) 381; OK; largest flip class 3
+n = 12: weight-3 patterns reaching o = 1 by flip chains    456 (= n(n^2 - 6n + 4)/2: True); total 697; R_31(n) 697; OK; largest flip class 3
+n = 14: weight-3 patterns reaching o = 1 by flip chains    812 (= n(n^2 - 6n + 4)/2: True); total 1149; R_31(n) 1149; OK; largest flip class 3
+n = 16: weight-3 patterns reaching o = 1 by flip chains   1312 (= n(n^2 - 6n + 4)/2: True); total 1761; R_31(n) 1761; OK; largest flip class 3
+n = 18: weight-3 patterns reaching o = 1 by flip chains   1980 (= n(n^2 - 6n + 4)/2: True); total 2557; R_31(n) 2557; OK; largest flip class 3
+n = 20: weight-3 patterns reaching o = 1 by flip chains   2840 (= n(n^2 - 6n + 4)/2: True); total 3561; R_31(n) 3561; OK; largest flip class 3
+n = 22: weight-3 patterns reaching o = 1 by flip chains   3916 (= n(n^2 - 6n + 4)/2: True); total 4797; R_31(n) 4797; OK; largest flip class 3
+n = 24: weight-3 patterns reaching o = 1 by flip chains   5232 (= n(n^2 - 6n + 4)/2: True); total 6289; R_31(n) 6289; OK; largest flip class 3
+n = 26: weight-3 patterns reaching o = 1 by flip chains   6812 (= n(n^2 - 6n + 4)/2: True); total 8061; R_31(n) 8061; OK; largest flip class 3
+n = 28: weight-3 patterns reaching o = 1 by flip chains   8680 (= n(n^2 - 6n + 4)/2: True); total 10137; R_31(n) 10137; OK; largest flip class 3
+n = 30: weight-3 patterns reaching o = 1 by flip chains  10860 (= n(n^2 - 6n + 4)/2: True); total 12541; R_31(n) 12541; OK; largest flip class 3
+flip-chain model == R_31 for every even n in [8, 30]: True

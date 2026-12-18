@@ -1,0 +1,11 @@
+[PASS] P0 live: s_flip 584/729 (B32), 84/125 (B5)
+[PASS] P0 live: flip ages 8 (B32 7/36 pair) and 2 (B5 2/5 pair, 0++- as 409)
+[PASS] E1: kernel factor 0.9071 / 0.9448
+[PASS] C3: discrete neighbour estimator 0.9044 / 0.9417 (409: 0.905 / 0.941)
+[PASS] E2: far-pair block sd slopes -0.503 / -0.570
+[PASS] E2: 1021 and 1024 real snapshots
+[PASS] C4: fresh-daughter law led by 5/64 (B32) and 3/16 (B5)
+[PASS] harness294 selftest
+[PASS] namescan411 on build432.md
+
+9/9 checks passed

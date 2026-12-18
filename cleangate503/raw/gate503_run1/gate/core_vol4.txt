@@ -1,0 +1,29 @@
+harness294/blindspot_harness.py --selftest                 rc=0  32/32 (expected 32/32)     0.6s  OK
+      |   [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+      |   [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+      | SELFTEST PASSED
+xray322/universal_seam.py --verify                         rc=0  45/45 (expected 45/45)     2.5s  OK
+      |   [ok] K15  real-shadow bridge (335): z = y + 7 gives z -> (9z + 2 sigma)/8; z0 + sum (8/9)^(s+1) sigma_s / 4 = (8/9)^n z_n exactly; L steps land in [0, 4/9], l steps in [5/9, 1], edges attained; only 2 of 8 residues relay per step vs C2, where every odd u >= 3 relays forever  (0.049 s)
+      |          -> shadow identity exact on every relay below 2^14; extreme shadows hit 4/9 and 5/9 exactly; 2^m of 8^m residues relay m steps; C2: 99 odd seeds relay 200 steps
+      | VERIFY PASSED: 45 of 45 checks in 2.43 s
+threeswitch335/scripts/verify_threeswitch.py --verify      rc=0  50/50 (expected 50/50)     2.5s  OK
+      |   [ok] X5  C2 lockstep: on the 3/2 relay every odd z continues (2 of 2 odd residues mod 4), and its shadow is the same exact-edge tube point; defect never opens  (0.001 s)
+      |          -> Archimedean side keeps 2/3, 2-adic side keeps 2/2: every integer anchor lives forever (contrast B32: 2/8)
+      | VERIFY PASSED: 50 of 50 checks in 2.46 s
+skewspec356/scripts/skew_adic.py --verify                  rc=0  35/35 (expected 35/35)     1.4s  OK
+      |   [ok] L5  B5 relay ring 5/4: 2^m of 4^m residues run m relay steps (m <= 8), the same 2-children slivering as B_{3,2}  (0.013 s)
+      |          -> exactly 2^m live classes
+      | VERIFY PASSED: 35 of 35 checks in 1.35 s
+partypooper367/shtuka_gauntlet.py --verify                 rc=0  20/20 (expected 20/20)     0.5s  OK
+      |          -> C1: 4^m in base 4 is {0,1} for m < 80 (one leg, curve 4^m + 0 = 2^2m singular); C2: the 78-step champion is a prefix of an eternal full-alphabet twin; C3: -5, -9 relay forever and -5 + 8^K t runs K steps (K <= 10, t <= 50)
+      | certificates re-verified: 658 numbers; factors above 3.3e24 are strong probable primes to 13 bases: 49
+      | VERIFY PASSED: 20 of 20 checks in 0.44 s
+key2audit400/scripts/key2_scoreboard.py --verify           rc=0  24/24 (expected 24/24)     4.0s  OK
+      | [ok] S24 Key 1 / Key 2-naive / Key 2.0 separation count on C1..C4 (from P0 and S01..S13): 0 / 1 / 4
+      |       -> Key 1: 0/4, Key 2-naive: 1/4, Key 2.0: 4/4  (0.00s)
+      | 24/24 checks passed in 3.9s
+skewring410/scripts/skewring_key2d.py --verify             rc=0  24/24 (expected 24/24)     0.7s  OK
+      | [PASS] A24 scoreboard: two-time-norm key scores 3/4 on C1-C4 (fails C2); Key 1 0/4; Build 400 carry tax 4/4  (0.0s)
+      | 
+      | 24/24 passed in 0.7s
+GATE: 230 / 230 PASSED, failing suites: 0

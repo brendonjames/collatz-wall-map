@@ -1,0 +1,2 @@
+# co-weight s = 12, EFOLD 22, leaf engine stages [48, 144, 432], J 6, A 7; ROWS 3000000
+DEADLINE 960s: 0 leaves finished (0 dead, 0 alive); unfinished [22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4]  [960s]

@@ -1,0 +1,18 @@
+(i) test function: K = 128000 piecewise-linear eigenvector, power iteration lambda = 3.188092634379
+    cell-rigorous: L g <= lam_+ g with lam_+ = 3.188113720;  L g >= lam_- g with lam_- = 3.188071549   (458: [3.1880715, 3.1881137])
+    min g / max g = 0.824693; argmax g = -0.500000
+(ii)-(v) beta_d = max R_d / g on [-1,0] (8192 cells, interval path products); kappa_*(d1) = beta_d1 K_c / lam_+^(d1+1)
+    d =  2: beta_d / lam_+^d = 1.122899   c = 0.837212  K_c / (lam_+ max g) = 0.919069   kappa_* = 1.032021   >= 1
+    d =  3: beta_d / lam_+^d = 1.118431   c = 0.781408  K_c / (lam_+ max g) = 0.891568   kappa_* = 0.997157   < 1
+    d =  4: beta_d / lam_+^d = 1.117337   c = 0.756016  K_c / (lam_+ max g) = 0.879101   kappa_* = 0.982252   < 1
+    d =  5: beta_d / lam_+^d = 1.117065   c = 0.743916  K_c / (lam_+ max g) = 0.873170   kappa_* = 0.975388   < 1
+    d =  6: beta_d / lam_+^d = 1.116993   c = 0.737960  K_c / (lam_+ max g) = 0.870254   kappa_* = 0.972067   < 1
+    d =  7: beta_d / lam_+^d = 1.116970   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970415   < 1
+    d =  8: beta_d / lam_+^d = 1.116959   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970405   < 1
+    d =  9: beta_d / lam_+^d = 1.116950   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970398   < 1
+    d = 10: beta_d / lam_+^d = 1.116943   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970391   < 1
+    d = 11: beta_d / lam_+^d = 1.116935   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970385   < 1
+    d = 12: beta_d / lam_+^d = 1.116928   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970379   < 1
+    d = 13: beta_d / lam_+^d = 1.116920   c = 0.734974  K_c / (lam_+ max g) = 0.868793   kappa_* = 0.970372   < 1
+=> THEOREM (window cap, all d): for every d >= 13 and theta in [-1,0]:  F_(d+1)(theta; defect) <= 0.970372 * lam_+^(d+1)
+   and for each listed d in 2..13 with kappa_* < 1 directly. lam_+ = 3.188113720, sqrt(lam_+/4) = 0.892764487

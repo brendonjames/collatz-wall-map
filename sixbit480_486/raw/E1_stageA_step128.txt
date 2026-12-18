@@ -1,0 +1,40 @@
+prime 65537: 2-clock 32, 3-clock 65536, 5-term reach (mask 9) 27905 / 65537
+prime 257: 2-clock 16, 3-clock 256, 5-term reach (mask 9) 257 / 257
+prime 5: 2-clock 4, 3-clock 4, 5-term reach (mask 9) 5 / 5
+prime 17: 2-clock 8, 3-clock 16, 5-term reach (mask 9) 17 / 17
+prime 41: 2-clock 20, 3-clock 8, 5-term reach (mask 9) 41 / 41
+prime 193: 2-clock 96, 3-clock 16, 5-term reach (mask 9) 193 / 193
+joint MITM: 528 left multisets x hash of 5984 right multisets (table 32768)
+CELL e=1537,12673,37259 tuples480 170 pairs97x414721 1 pairs23041 0
+CELL e=1537,37259,12673 tuples480 170 pairs97x414721 1 pairs23041 0
+CELL e=2561,30639,38269 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=2817,32045,59519 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=2561,38269,30639 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=2817,59519,32045 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=6145,14893,40575 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=6913,20737,45323 tuples480 255 pairs97x414721 2 pairs23041 0
+CELL e=6145,40575,14893 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=6913,45323,20737 tuples480 255 pairs97x414721 2 pairs23041 0
+CELL e=8449,35645,239 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=14081,15691,57025 tuples480 255 pairs97x414721 1 pairs23041 0
+CELL e=14081,57025,15691 tuples480 255 pairs97x414721 1 pairs23041 0
+CELL e=15105,18991,19965 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=15105,19965,18991 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=20737,45323,6913 tuples480 255 pairs97x414721 2 pairs23041 0
+CELL e=24065,29831,58085 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=24065,58085,29831 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=28161,28839,21957 tuples480 296 pairs97x414721 1 pairs23041 0
+CELL e=31233,48429,49535 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=31745,33131,37025 tuples480 170 pairs97x414721 2 pairs23041 0
+CELL e=31233,49535,48429 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=31745,34977,18795 tuples480 85 pairs97x414721 1 pairs23041 0
+CELL e=31745,37025,33131 tuples480 170 pairs97x414721 2 pairs23041 0
+CELL e=32001,40165,21383 tuples480 148 pairs97x414721 1 pairs23041 0
+CELL e=39937,51915,4161 tuples480 170 pairs97x414721 2 pairs23041 0
+CELL e=50689,52545,48075 tuples480 170 pairs97x414721 1 pairs23041 0
+CELL e=50177,56367,21245 tuples480 74 pairs97x414721 1 pairs23041 0
+CELL e=57601,65407,47149 tuples480 74 pairs97x414721 1 pairs23041 0
+W 3 NF 5 T 18 MASK 9 CP 1 STEP 128: cells 4210688, no 2-adic log 0, 1.2 s
+  killed alone by 65537:2417840 257:0 5:0 17:0 41:0 193:0
+  stage-1 survivors 1792848; joint clock-32 cells 421 (460 multisets); clock-160 cells 421 (34302 tuples); clock-480 cells 358 (45189 tuples)
+  after 97 + 414721: 29 cells (35 lift-tuple pairs); after 23041: 0 cells (0 states)

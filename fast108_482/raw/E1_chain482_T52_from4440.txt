@@ -1,0 +1,613 @@
+== Build 482 chain T=52, class dedup at L=78 and L=108, parents 4440.. of 9323 (sorted hardest first), batches of 40
+batch 4440..4479 (bounds [50]): CLEARED t=4s
+   L48: surv 417 | min-hist 50:40
+   L54: surv 34314 | min-hist 50:417
+   L78: surv 4360 | min-hist 50:3767 52:13539 54:8989 56:5923 58:1668 60:428 | classes scanned 40
+   L108: surv 0 | min-hist 60:18 62:58 64:189 66:353 68:979 70:1227 72:942 74:485 76:100 78:9 | classes scanned 752
+batch 4480..4519 (bounds [50]): CLEARED t=9s
+   L48: surv 450 | min-hist 50:40
+   L54: surv 40722 | min-hist 50:450
+   L78: surv 6964 | min-hist 50:6964 52:4357 54:18316 56:7994 58:3091 | classes scanned 40
+   L108: surv 0 | min-hist 58:10 60:62 62:114 64:429 66:1034 68:1734 70:1979 72:977 74:471 76:116 78:38 | classes scanned 748
+batch 4520..4559 (bounds [50]): CLEARED t=18s
+   L48: surv 453 | min-hist 50:40
+   L54: surv 39134 | min-hist 50:453
+   L78: surv 10324 | min-hist 50:10324 52:13028 54:6929 56:5016 58:3837 | classes scanned 40
+   L108: surv 0 | min-hist 58:8 60:18 62:62 64:231 66:816 68:1658 70:3125 72:3011 74:1216 76:179 | classes scanned 1408
+batch 4560..4599 (bounds [50]): CLEARED t=20s
+   L48: surv 424 | min-hist 50:40
+   L54: surv 36807 | min-hist 50:424
+   L78: surv 1833 | min-hist 50:1833 52:8973 54:17782 56:7149 58:883 60:187 | classes scanned 40
+   L108: surv 0 | min-hist 62:3 66:81 68:212 70:500 72:625 74:321 76:88 78:3 | classes scanned 311
+batch 4600..4639 (bounds [50]): CLEARED t=21s
+   L48: surv 397 | min-hist 50:40
+   L54: surv 29101 | min-hist 50:397
+   L78: surv 666 | min-hist 50:666 52:5259 54:9482 56:12332 58:1362 | classes scanned 40
+   L108: surv 0 | min-hist 62:2 64:8 66:16 68:42 70:136 72:204 74:188 76:68 78:2 | classes scanned 257
+batch 4640..4679 (bounds [50]): CLEARED t=22s
+   L48: surv 390 | min-hist 50:40
+   L54: surv 27470 | min-hist 50:390
+   L78: surv 743 | min-hist 50:743 52:5704 54:12691 56:7737 58:595 | classes scanned 40
+   L108: surv 0 | min-hist 60:5 66:39 68:126 70:169 72:197 74:186 76:16 78:5 | classes scanned 135
+batch 4680..4719 (bounds [50]): CLEARED t=27s
+   L48: surv 394 | min-hist 50:40
+   L54: surv 26976 | min-hist 50:394
+   L78: surv 3242 | min-hist 50:3242 52:6818 54:6742 56:8122 58:1934 60:118 | classes scanned 40
+   L108: surv 0 | min-hist 60:2 62:4 64:94 66:117 68:469 70:918 72:913 74:568 76:152 78:5 | classes scanned 672
+batch 4720..4759 (bounds [50]): CLEARED t=35s
+   L48: surv 439 | min-hist 50:40
+   L54: surv 36771 | min-hist 50:439
+   L78: surv 10916 | min-hist 50:5584 52:9309 54:12186 56:7202 58:2490 | classes scanned 40
+   L108: surv 0 | min-hist 58:18 60:60 62:146 64:330 66:1236 68:2536 70:3190 72:2626 74:715 76:54 78:5 | classes scanned 1443
+batch 4760..4799 (bounds [50]): CLEARED t=45s
+   L48: surv 418 | min-hist 50:40
+   L54: surv 30394 | min-hist 50:418
+   L78: surv 11096 | min-hist 50:6809 52:4305 54:12237 56:4446 58:1625 60:972 | classes scanned 40
+   L108: surv 0 | min-hist 58:30 60:41 62:175 64:562 66:1559 68:3041 70:3069 72:1911 74:642 76:61 78:5 | classes scanned 1670
+batch 4800..4839 (bounds [50]): CLEARED t=51s
+   L48: surv 497 | min-hist 50:39 52:1
+   L54: surv 42856 | min-hist 50:497
+   L78: surv 6270 | min-hist 50:6270 52:10147 54:15084 56:7316 58:4039 | classes scanned 39
+   L108: surv 0 | min-hist 60:10 62:26 64:111 66:488 68:1032 70:1848 72:1854 74:755 76:120 78:26 | classes scanned 827
+batch 4840..4879 (bounds [50]): CLEARED t=62s
+   L48: surv 451 | min-hist 50:40
+   L54: surv 37477 | min-hist 50:451
+   L78: surv 14601 | min-hist 50:7647 52:10797 54:7890 56:8624 58:2310 60:209 | classes scanned 40
+   L108: surv 0 | min-hist 58:30 60:22 62:160 64:879 66:2083 68:4031 70:4714 72:2159 74:481 76:42 | classes scanned 1487
+batch 4880..4919 (bounds [50]): CLEARED t=65s
+   L48: surv 406 | min-hist 50:40
+   L54: surv 34828 | min-hist 50:406
+   L78: surv 3286 | min-hist 50:3286 52:9480 54:13392 56:7779 58:853 60:22 62:16 | classes scanned 40
+   L108: surv 0 | min-hist 62:7 64:84 66:139 68:538 70:959 72:942 74:496 76:103 78:18 | classes scanned 458
+batch 4920..4959 (bounds [50]): CLEARED t=65s
+   L48: surv 432 | min-hist 50:40
+   L54: surv 36489 | min-hist 50:432
+   L78: surv 155 | min-hist 50:155 52:13740 54:15603 56:5093 58:850 60:1003 62:45 | classes scanned 40
+   L108: surv 0 | min-hist 64:3 66:5 68:13 70:19 72:57 74:39 76:19 | classes scanned 103
+batch 4960..4999 (bounds [50]): CLEARED t=76s
+   L48: surv 418 | min-hist 50:40
+   L54: surv 34450 | min-hist 50:418
+   L78: surv 9928 | min-hist 50:6647 52:8736 54:8332 56:8311 58:2190 60:234 | classes scanned 40
+   L108: surv 0 | min-hist 56:8 60:30 62:91 64:339 66:824 68:2018 70:2844 72:2593 74:1000 76:168 78:13 | classes scanned 1531
+batch 5000..5039 (bounds [50]): CLEARED t=84s
+   L48: surv 439 | min-hist 50:40
+   L54: surv 36920 | min-hist 50:439
+   L78: surv 11793 | min-hist 50:8373 52:10349 54:9960 56:7582 58:601 60:55 | classes scanned 40
+   L108: surv 0 | min-hist 62:100 64:339 66:936 68:2180 70:3562 72:3170 74:1159 76:326 78:21 | classes scanned 1484
+batch 5040..5079 (bounds [50]): CLEARED t=87s
+   L48: surv 391 | min-hist 50:40
+   L54: surv 30710 | min-hist 50:391
+   L78: surv 1738 | min-hist 50:1738 52:8166 54:11335 56:8812 58:569 60:90 | classes scanned 40
+   L108: surv 0 | min-hist 58:7 62:6 64:30 66:157 68:246 70:517 72:457 74:244 76:62 78:12 | classes scanned 366
+batch 5080..5119 (bounds [50]): CLEARED t=90s
+   L48: surv 383 | min-hist 50:40
+   L54: surv 31818 | min-hist 50:383
+   L78: surv 2735 | min-hist 50:2735 52:10502 54:8308 56:8867 58:1338 60:68 | classes scanned 40
+   L108: surv 0 | min-hist 62:24 64:88 66:200 68:598 70:899 72:638 74:277 76:11 | classes scanned 457
+batch 5120..5159 (bounds [50]): CLEARED t=95s
+   L48: surv 439 | min-hist 50:40
+   L54: surv 37223 | min-hist 50:439
+   L78: surv 5005 | min-hist 50:3986 52:15327 54:8751 56:8472 58:360 60:327 | classes scanned 40
+   L108: surv 0 | min-hist 62:42 64:71 66:302 68:832 70:1568 72:1553 74:591 76:46 | classes scanned 768
+batch 5160..5199 (bounds [50]): CLEARED t=103s
+   L48: surv 428 | min-hist 50:40
+   L54: surv 37199 | min-hist 50:428
+   L78: surv 7328 | min-hist 50:7328 52:9404 54:11111 56:6301 58:3055 | classes scanned 40
+   L108: surv 0 | min-hist 60:20 62:72 64:95 66:470 68:1074 70:2165 72:2169 74:1121 76:126 78:16 | classes scanned 1081
+batch 5200..5239 (bounds [50]): CLEARED t=126s
+   L48: surv 447 | min-hist 50:40
+   L54: surv 37059 | min-hist 50:447
+   L78: surv 32927 | min-hist 50:9013 52:8290 54:13675 56:3980 58:1541 60:560 | classes scanned 40
+   L108: surv 0 | min-hist 56:12 58:46 60:33 62:292 64:923 66:3628 68:8369 70:11687 72:6824 74:1075 76:38 | classes scanned 3395
+batch 5240..5279 (bounds [50]): CLEARED t=132s
+   L48: surv 439 | min-hist 50:40
+   L54: surv 36844 | min-hist 50:439
+   L78: surv 7572 | min-hist 50:5222 52:12185 54:12788 56:4863 58:1671 60:115 | classes scanned 40
+   L108: surv 0 | min-hist 60:25 62:60 64:238 66:590 68:1661 70:2331 72:1871 74:716 76:80 | classes scanned 1056
+batch 5280..5319 (bounds [50]): CLEARED t=136s
+   L48: surv 382 | min-hist 50:40
+   L54: surv 30175 | min-hist 50:382
+   L78: surv 5291 | min-hist 50:5291 52:6433 54:14833 56:1510 58:1759 60:349 | classes scanned 40
+   L108: surv 0 | min-hist 60:9 64:48 66:397 68:934 70:1616 72:1655 74:606 76:26 | classes scanned 640
+batch 5320..5359 (bounds [50]): CLEARED t=137s
+   L48: surv 422 | min-hist 50:40
+   L54: surv 33411 | min-hist 50:422
+   L78: surv 1808 | min-hist 50:1808 52:16990 54:8194 56:5138 58:1227 60:54 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:26 64:65 66:252 68:421 70:672 72:307 74:53 76:5 | classes scanned 302
+batch 5360..5399 (bounds [50]): CLEARED t=141s
+   L48: surv 445 | min-hist 50:40
+   L54: surv 36136 | min-hist 50:445
+   L78: surv 2737 | min-hist 50:2737 52:6230 54:18291 56:6657 58:1841 60:380 | classes scanned 40
+   L108: surv 0 | min-hist 62:13 64:68 66:166 68:421 70:697 72:756 74:462 76:148 78:6 | classes scanned 537
+batch 5400..5439 (bounds [50]): CLEARED t=151s
+   L48: surv 435 | min-hist 50:40
+   L54: surv 38008 | min-hist 50:435
+   L78: surv 14506 | min-hist 50:14506 52:8133 54:8566 56:4709 58:1650 60:444 | classes scanned 40
+   L108: surv 0 | min-hist 60:64 62:224 64:667 66:1560 68:3792 70:4296 72:2848 74:980 76:69 78:6 | classes scanned 1779
+batch 5440..5479 (bounds [50]): CLEARED t=154s
+   L48: surv 427 | min-hist 50:40
+   L54: surv 30949 | min-hist 50:427
+   L78: surv 3204 | min-hist 50:2782 52:10859 54:7598 56:6939 58:2771 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:39 64:18 66:252 68:580 70:904 72:823 74:318 76:218 78:41 80:4 | classes scanned 444
+batch 5480..5519 (bounds [50]): CLEARED t=161s
+   L48: surv 418 | min-hist 50:40
+   L54: surv 37247 | min-hist 50:418
+   L78: surv 7479 | min-hist 50:5255 52:11639 54:11040 56:7046 58:2168 60:99 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:19 64:229 66:584 68:1542 70:2475 72:2034 74:541 76:48 | classes scanned 1003
+batch 5520..5559 (bounds [50]): CLEARED t=161s
+   L48: surv 403 | min-hist 50:40
+   L54: surv 26338 | min-hist 50:403
+   L78: surv 0 | min-hist 52:7685 54:6643 56:6738 58:4668 60:604 | classes scanned 40
+batch 5560..5599 (bounds [50]): CLEARED t=164s
+   L48: surv 385 | min-hist 50:40
+   L54: surv 30056 | min-hist 50:385
+   L78: surv 3347 | min-hist 50:3347 52:5424 54:12876 56:6065 58:1594 60:750 | classes scanned 40
+   L108: surv 0 | min-hist 56:8 60:5 62:12 64:79 66:276 68:662 70:1164 72:818 74:290 76:33 | classes scanned 454
+batch 5600..5639 (bounds [50]): CLEARED t=172s
+   L48: surv 445 | min-hist 50:40
+   L54: surv 35443 | min-hist 50:445
+   L78: surv 6981 | min-hist 50:5052 52:4393 54:13521 56:9424 58:2660 60:393 | classes scanned 40
+   L108: surv 0 | min-hist 60:15 62:100 64:244 66:685 68:1809 70:2200 72:1512 74:365 76:51 | classes scanned 1074
+batch 5640..5679 (bounds [50]): CLEARED t=183s
+   L48: surv 459 | min-hist 50:40
+   L54: surv 40770 | min-hist 50:459
+   L78: surv 12767 | min-hist 50:12767 52:9895 54:13502 56:2723 58:1883 | classes scanned 40
+   L108: surv 0 | min-hist 60:16 62:97 64:275 66:981 68:2306 70:3879 72:3536 74:1402 76:258 78:17 | classes scanned 1804
+batch 5680..5719 (bounds [50]): CLEARED t=195s
+   L48: surv 431 | min-hist 50:40
+   L54: surv 39064 | min-hist 50:431
+   L78: surv 15615 | min-hist 50:9535 52:9613 54:9705 56:8102 58:1763 60:346 | classes scanned 40
+   L108: surv 0 | min-hist 60:53 62:191 64:625 66:1639 68:3489 70:4969 72:3487 74:1093 76:59 78:10 | classes scanned 2016
+batch 5720..5759 (bounds [50]): CLEARED t=196s
+   L48: surv 402 | min-hist 50:40
+   L54: surv 28917 | min-hist 50:402
+   L78: surv 537 | min-hist 50:537 52:7999 54:11937 56:5910 58:2213 60:321 | classes scanned 40
+   L108: surv 0 | min-hist 60:5 62:5 64:11 66:29 68:60 70:160 72:129 74:123 76:15 | classes scanned 133
+batch 5760..5799 (bounds [50]): CLEARED t=199s
+   L48: surv 414 | min-hist 50:40
+   L54: surv 34622 | min-hist 50:414
+   L78: surv 2852 | min-hist 50:2852 52:10715 54:15794 56:2094 58:3028 60:139 | classes scanned 40
+   L108: surv 0 | min-hist 62:6 64:54 66:94 68:318 70:709 72:1004 74:594 76:73 | classes scanned 450
+batch 5800..5839 (bounds [50]): CLEARED t=201s
+   L48: surv 431 | min-hist 50:40
+   L54: surv 36876 | min-hist 50:431
+   L78: surv 3606 | min-hist 50:3606 52:9741 54:13595 56:7629 58:2235 62:70 | classes scanned 40
+   L108: surv 0 | min-hist 58:12 62:33 64:150 66:510 68:1017 70:1110 72:657 74:96 76:21 | classes scanned 344
+batch 5840..5879 (bounds [50]): CLEARED t=207s
+   L48: surv 424 | min-hist 50:40
+   L54: surv 35143 | min-hist 50:424
+   L78: surv 6520 | min-hist 50:6520 52:10552 54:10065 56:6835 58:1095 62:76 | classes scanned 40
+   L108: surv 0 | min-hist 60:9 62:61 64:121 66:453 68:1185 70:1695 72:1754 74:864 76:328 78:42 80:8 | classes scanned 925
+batch 5880..5919 (bounds [50]): CLEARED t=216s
+   L48: surv 452 | min-hist 50:40
+   L54: surv 42563 | min-hist 50:452
+   L78: surv 12445 | min-hist 50:7228 52:18222 54:10194 56:4469 58:2269 60:181 | classes scanned 40
+   L108: surv 0 | min-hist 56:3 58:7 62:82 64:470 66:1321 68:2852 70:4009 72:2894 74:744 76:63 | classes scanned 1343
+batch 5920..5959 (bounds [50]): CLEARED t=225s
+   L48: surv 457 | min-hist 50:40
+   L54: surv 40247 | min-hist 50:457
+   L78: surv 11835 | min-hist 50:6368 52:12750 54:12059 56:5617 58:3041 60:412 | classes scanned 40
+   L108: surv 0 | min-hist 54:10 58:7 60:49 62:222 64:644 66:1467 68:3351 70:3710 72:1774 74:473 76:115 78:13 | classes scanned 1364
+batch 5960..5999 (bounds [50]): CLEARED t=227s
+   L48: surv 396 | min-hist 50:40
+   L54: surv 30349 | min-hist 50:396
+   L78: surv 2687 | min-hist 50:2687 52:7153 54:14818 56:4970 58:613 60:108 | classes scanned 40
+   L108: surv 0 | min-hist 62:25 64:43 66:301 68:648 70:1045 72:555 74:70 | classes scanned 315
+batch 6000..6039 (bounds [50]): CLEARED t=232s
+   L48: surv 408 | min-hist 50:40
+   L54: surv 30766 | min-hist 50:408
+   L78: surv 5326 | min-hist 50:3845 52:5959 54:13058 56:6577 58:1327 | classes scanned 40
+   L108: surv 0 | min-hist 56:9 60:9 62:16 64:89 66:310 68:896 70:1667 72:1519 74:707 76:92 78:12 | classes scanned 820
+batch 6040..6079 (bounds [50]): CLEARED t=238s
+   L48: surv 449 | min-hist 50:40
+   L54: surv 35193 | min-hist 50:449
+   L78: surv 7334 | min-hist 50:7334 52:10946 54:9770 56:6397 58:550 60:196 | classes scanned 40
+   L108: surv 0 | min-hist 62:55 64:153 66:404 68:1350 70:2315 72:2126 74:778 76:145 78:8 | classes scanned 949
+batch 6080..6119 (bounds [50]): CLEARED t=241s
+   L48: surv 408 | min-hist 50:40
+   L54: surv 31824 | min-hist 50:408
+   L78: surv 9975 | min-hist 50:5406 52:4857 54:12485 56:6621 58:2455 | classes scanned 40
+   L108: surv 0 | min-hist 62:198 64:488 66:1403 68:2967 70:3232 72:1432 74:226 76:29 | classes scanned 582
+batch 6120..6159 (bounds [50]): CLEARED t=243s
+   L48: surv 409 | min-hist 50:40
+   L54: surv 32830 | min-hist 50:409
+   L78: surv 3147 | min-hist 50:3147 52:11407 54:10496 56:6472 58:1003 60:305 | classes scanned 40
+   L108: surv 0 | min-hist 56:9 60:24 62:81 64:168 66:405 68:828 70:996 72:594 74:42 | classes scanned 302
+batch 6160..6199 (bounds [50]): CLEARED t=253s
+   L48: surv 451 | min-hist 50:40
+   L54: surv 39920 | min-hist 50:451
+   L78: surv 13805 | min-hist 50:13805 52:5151 54:10113 56:8893 58:1796 60:162 | classes scanned 40
+   L108: surv 0 | min-hist 58:7 60:70 62:93 64:499 66:1289 68:3288 70:4571 72:3119 74:779 76:86 78:4 | classes scanned 1710
+batch 6200..6239 (bounds [50]): CLEARED t=255s
+   L48: surv 399 | min-hist 50:40
+   L54: surv 29844 | min-hist 50:399
+   L78: surv 2032 | min-hist 50:2032 52:12526 54:8064 56:3906 58:2974 60:342 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:20 64:6 66:102 68:235 70:503 72:661 74:364 76:119 78:15 | classes scanned 391
+batch 6240..6279 (bounds [50]): CLEARED t=261s
+   L48: surv 416 | min-hist 50:40
+   L54: surv 35403 | min-hist 50:416
+   L78: surv 7758 | min-hist 50:7758 52:12970 54:4377 56:7182 58:2622 60:494 | classes scanned 40
+   L108: surv 0 | min-hist 60:9 62:109 64:299 66:725 68:1855 70:2531 72:1642 74:504 76:79 78:5 | classes scanned 955
+batch 6280..6319 (bounds [50]): CLEARED t=266s
+   L48: surv 428 | min-hist 50:40
+   L54: surv 33315 | min-hist 50:428
+   L78: surv 3812 | min-hist 50:2278 52:10928 54:12140 56:4401 58:3283 60:285 | classes scanned 40
+   L108: surv 0 | min-hist 60:4 62:52 64:140 66:344 68:1006 70:1240 72:848 74:156 76:22 | classes scanned 796
+batch 6320..6359 (bounds [50]): CLEARED t=282s
+   L48: surv 502 | min-hist 50:40
+   L54: surv 45675 | min-hist 50:502
+   L78: surv 20279 | min-hist 50:18613 52:10394 54:5586 56:9258 58:1504 60:320 | classes scanned 40
+   L108: surv 0 | min-hist 56:9 58:5 60:13 62:161 64:410 66:1444 68:4185 70:6036 72:5863 74:1922 76:224 78:7 | classes scanned 2754
+batch 6360..6399 (bounds [50]): CLEARED t=290s
+   L48: surv 475 | min-hist 50:40
+   L54: surv 43181 | min-hist 50:475
+   L78: surv 12553 | min-hist 50:12553 52:6279 54:14736 56:7946 58:1667 | classes scanned 40
+   L108: surv 0 | min-hist 56:14 58:9 60:30 62:186 64:782 66:1993 68:3355 70:3651 72:1838 74:543 76:134 78:13 80:5 | classes scanned 1274
+batch 6400..6439 (bounds [50]): CLEARED t=297s
+   L48: surv 399 | min-hist 50:40
+   L54: surv 29468 | min-hist 50:399
+   L78: surv 12444 | min-hist 50:7896 52:7477 54:3773 56:8766 58:892 60:664 | classes scanned 40
+   L108: surv 0 | min-hist 56:24 60:24 62:271 64:691 66:1918 68:3645 70:3689 72:1651 74:476 76:51 78:4 | classes scanned 1317
+batch 6440..6479 (bounds [50]): CLEARED t=302s
+   L48: surv 472 | min-hist 50:40
+   L54: surv 40888 | min-hist 50:472
+   L78: surv 8212 | min-hist 50:8212 52:12524 54:10982 56:8463 58:707 | classes scanned 40
+   L108: surv 0 | min-hist 60:19 62:112 64:377 66:855 68:2108 70:2429 72:1690 74:512 76:110 | classes scanned 889
+batch 6480..6519 (bounds [50]): CLEARED t=305s
+   L48: surv 431 | min-hist 50:40
+   L54: surv 33877 | min-hist 50:431
+   L78: surv 3059 | min-hist 50:3059 52:11995 54:11093 56:5726 58:1655 60:349 | classes scanned 40
+   L108: surv 0 | min-hist 60:6 64:43 66:237 68:539 70:964 72:945 74:308 76:17 | classes scanned 406
+batch 6520..6559 (bounds [50]): CLEARED t=305s
+   L48: surv 355 | min-hist 50:40
+   L54: surv 23980 | min-hist 50:355
+   L78: surv 1112 | min-hist 50:1112 52:10028 54:4551 56:5179 58:2660 60:450 | classes scanned 40
+   L108: surv 0 | min-hist 64:16 66:48 68:104 70:304 72:384 74:216 76:40 | classes scanned 139
+batch 6560..6599 (bounds [50]): CLEARED t=316s
+   L48: surv 442 | min-hist 50:40
+   L54: surv 35806 | min-hist 50:442
+   L78: surv 13896 | min-hist 50:8326 52:13206 54:7702 56:4887 58:1685 | classes scanned 40
+   L108: surv 0 | min-hist 58:8 60:12 62:84 64:331 66:1159 68:2582 70:4393 72:3726 74:1439 76:160 78:2 | classes scanned 1988
+batch 6600..6639 (bounds [50]): CLEARED t=318s
+   L48: surv 434 | min-hist 50:40
+   L54: surv 33883 | min-hist 50:434
+   L78: surv 2515 | min-hist 50:2515 52:2020 54:17865 56:10317 58:594 60:572 | classes scanned 40
+   L108: surv 0 | min-hist 64:52 66:123 68:354 70:855 72:699 74:377 76:55 | classes scanned 347
+batch 6640..6679 (bounds [50]): CLEARED t=322s
+   L48: surv 436 | min-hist 50:40
+   L54: surv 36651 | min-hist 50:436
+   L78: surv 4253 | min-hist 50:4253 52:14042 54:8960 56:7211 58:2185 | classes scanned 40
+   L108: surv 0 | min-hist 60:20 62:62 64:187 66:489 68:861 70:1373 72:836 74:320 76:99 78:6 | classes scanned 545
+batch 6680..6719 (bounds [50]): CLEARED t=328s
+   L48: surv 402 | min-hist 50:40
+   L54: surv 35577 | min-hist 50:402
+   L78: surv 7676 | min-hist 50:7676 52:3716 54:16274 56:7018 58:483 60:410 | classes scanned 40
+   L108: surv 0 | min-hist 58:8 60:23 62:127 64:265 66:696 68:1838 70:2294 72:1690 74:630 76:100 78:5 | classes scanned 1115
+batch 6720..6759 (bounds [50]): CLEARED t=337s
+   L48: surv 461 | min-hist 50:40
+   L54: surv 37801 | min-hist 50:461
+   L78: surv 13118 | min-hist 50:10120 52:4817 54:7644 56:14010 58:1210 | classes scanned 40
+   L108: surv 0 | min-hist 58:11 60:35 62:68 64:262 66:1005 68:2360 70:3894 72:3846 74:1441 76:185 78:11 | classes scanned 1589
+batch 6760..6799 (bounds [50]): CLEARED t=342s
+   L48: surv 432 | min-hist 50:40
+   L54: surv 34089 | min-hist 50:432
+   L78: surv 6123 | min-hist 50:6123 52:5362 54:9287 56:10707 58:2610 | classes scanned 40
+   L108: surv 0 | min-hist 60:10 62:47 64:189 66:440 68:1257 70:1712 72:1831 74:574 76:63 | classes scanned 903
+batch 6800..6839 (bounds [50]): CLEARED t=347s
+   L48: surv 405 | min-hist 50:40
+   L54: surv 32732 | min-hist 50:405
+   L78: surv 5379 | min-hist 50:5379 52:7983 54:10767 56:6402 58:2186 60:15 | classes scanned 40
+   L108: surv 0 | min-hist 56:7 62:13 64:155 66:393 68:969 70:1589 72:1502 74:672 76:67 78:12 | classes scanned 820
+batch 6840..6879 (bounds [50]): CLEARED t=361s
+   L48: surv 386 | min-hist 50:40
+   L54: surv 31875 | min-hist 50:386
+   L78: surv 18620 | min-hist 50:9569 52:7873 54:7646 56:4784 58:1838 60:165 | classes scanned 40
+   L108: surv 0 | min-hist 58:7 60:80 62:290 64:982 66:2472 68:5153 70:5810 72:3040 74:626 76:160 | classes scanned 2249
+batch 6880..6919 (bounds [50]): CLEARED t=365s
+   L48: surv 409 | min-hist 50:40
+   L54: surv 34608 | min-hist 50:409
+   L78: surv 5783 | min-hist 50:5783 52:3819 54:15058 56:7778 58:1727 60:443 | classes scanned 40
+   L108: surv 0 | min-hist 62:64 64:115 66:474 68:972 70:1977 72:1642 74:495 76:44 | classes scanned 693
+batch 6920..6959 (bounds [50]): CLEARED t=367s
+   L48: surv 426 | min-hist 50:40
+   L54: surv 35508 | min-hist 50:426
+   L78: surv 2577 | min-hist 50:2577 52:7666 54:17983 56:4433 58:2360 60:489 | classes scanned 40
+   L108: surv 0 | min-hist 60:17 62:24 64:66 66:309 68:528 70:979 72:552 74:93 76:9 | classes scanned 302
+batch 6960..6999 (bounds [50]): CLEARED t=374s
+   L48: surv 391 | min-hist 50:40
+   L54: surv 33711 | min-hist 50:391
+   L78: surv 10499 | min-hist 50:7044 52:9680 54:9150 56:4749 58:2900 60:188 | classes scanned 40
+   L108: surv 0 | min-hist 58:9 60:55 62:101 64:299 66:1001 68:2068 70:3553 72:2422 74:953 76:38 | classes scanned 1202
+batch 7000..7039 (bounds [50]): CLEARED t=386s
+   L48: surv 429 | min-hist 50:40
+   L54: surv 35558 | min-hist 50:429
+   L78: surv 14791 | min-hist 50:12203 52:3674 54:11180 56:5127 58:2818 60:556 | classes scanned 40
+   L108: surv 0 | min-hist 58:20 60:22 62:88 64:320 66:1028 68:2709 70:4590 72:4191 74:1569 76:252 78:2 | classes scanned 2104
+batch 7040..7079 (bounds [50]): CLEARED t=392s
+   L48: surv 435 | min-hist 50:40
+   L54: surv 36704 | min-hist 50:435
+   L78: surv 7465 | min-hist 50:7465 52:10675 54:9937 56:6949 58:1506 60:172 | classes scanned 40
+   L108: surv 0 | min-hist 58:17 60:23 62:54 64:154 66:364 68:1359 70:2308 72:2258 74:839 76:84 78:5 | classes scanned 971
+batch 7080..7119 (bounds [50]): CLEARED t=401s
+   L48: surv 442 | min-hist 50:40
+   L54: surv 36505 | min-hist 50:442
+   L78: surv 14044 | min-hist 50:11060 52:3549 54:13324 56:7207 58:673 60:692 | classes scanned 40
+   L108: surv 0 | min-hist 62:103 64:478 66:1551 68:2943 70:4402 72:3269 74:1104 76:189 78:5 | classes scanned 1671
+batch 7120..7159 (bounds [50]): CLEARED t=409s
+   L48: surv 425 | min-hist 50:40
+   L54: surv 34640 | min-hist 50:425
+   L78: surv 11328 | min-hist 50:11328 52:7805 54:6186 56:7221 58:1961 60:139 | classes scanned 40
+   L108: surv 0 | min-hist 56:12 60:30 62:100 64:317 66:1101 68:2604 70:3318 72:2846 74:914 76:76 78:10 | classes scanned 1376
+batch 7160..7199 (bounds [50]): CLEARED t=418s
+   L48: surv 450 | min-hist 50:40
+   L54: surv 41674 | min-hist 50:450
+   L78: surv 12946 | min-hist 50:10720 52:8302 54:12993 56:8408 58:1121 60:130 | classes scanned 40
+   L108: surv 0 | min-hist 58:20 60:67 62:169 64:722 66:1688 68:3557 70:4013 72:1983 74:625 76:94 78:8 | classes scanned 1602
+batch 7200..7239 (bounds [50]): CLEARED t=424s
+   L48: surv 441 | min-hist 50:40
+   L54: surv 33448 | min-hist 50:441
+   L78: surv 8220 | min-hist 50:8220 52:2176 54:12474 56:6774 58:3804 | classes scanned 40
+   L108: surv 0 | min-hist 60:9 62:77 64:319 66:741 68:1864 70:2490 72:1921 74:697 76:93 78:9 | classes scanned 1245
+batch 7240..7279 (bounds [50]): CLEARED t=425s
+   L48: surv 425 | min-hist 50:40
+   L54: surv 32410 | min-hist 50:425
+   L78: surv 0 | min-hist 52:13457 54:9244 56:7202 58:2507 | classes scanned 40
+batch 7280..7319 (bounds [50]): CLEARED t=431s
+   L48: surv 410 | min-hist 50:40
+   L54: surv 32927 | min-hist 50:410
+   L78: surv 8397 | min-hist 50:6527 52:6252 54:14426 56:3821 58:1667 60:234 | classes scanned 40
+   L108: surv 0 | min-hist 56:7 60:17 62:75 64:159 66:595 68:1514 70:2764 72:2190 74:860 76:206 78:10 | classes scanned 1183
+batch 7320..7359 (bounds [50]): CLEARED t=438s
+   L48: surv 422 | min-hist 50:40
+   L54: surv 32737 | min-hist 50:422
+   L78: surv 7914 | min-hist 50:6330 52:2355 54:17570 56:5100 58:1248 60:134 | classes scanned 40
+   L108: surv 0 | min-hist 56:4 60:18 62:61 64:209 66:761 68:1579 70:2511 72:1838 74:689 76:197 78:37 80:10 | classes scanned 1317
+batch 7360..7399 (bounds [50]): CLEARED t=440s
+   L48: surv 429 | min-hist 50:40
+   L54: surv 34422 | min-hist 50:429
+   L78: surv 2530 | min-hist 50:2530 52:14478 54:11463 56:3780 58:2171 | classes scanned 40
+   L108: surv 0 | min-hist 58:10 64:60 66:250 68:430 70:860 72:720 74:190 78:10 | classes scanned 253
+batch 7400..7439 (bounds [50]): CLEARED t=454s
+   L48: surv 414 | min-hist 50:40
+   L54: surv 34129 | min-hist 50:414
+   L78: surv 16672 | min-hist 50:12049 52:4412 54:10195 56:3916 58:3394 60:163 | classes scanned 40
+   L108: surv 0 | min-hist 56:9 58:5 60:35 62:143 64:485 66:1540 68:3590 70:5862 72:4039 74:883 76:72 78:9 | classes scanned 2500
+batch 7440..7479 (bounds [50]): CLEARED t=463s
+   L48: surv 443 | min-hist 50:40
+   L54: surv 35439 | min-hist 50:443
+   L78: surv 10109 | min-hist 50:8775 52:6146 54:12301 56:6623 58:1594 | classes scanned 40
+   L108: surv 0 | min-hist 58:7 60:9 62:94 64:343 66:713 68:2093 70:3074 72:2676 74:975 76:125 | classes scanned 1636
+batch 7480..7519 (bounds [50]): CLEARED t=470s
+   L48: surv 419 | min-hist 50:40
+   L54: surv 33368 | min-hist 50:419
+   L78: surv 7367 | min-hist 50:7367 52:9693 54:11932 56:3376 58:618 60:382 | classes scanned 40
+   L108: surv 0 | min-hist 58:11 60:21 62:77 64:182 66:604 68:1097 70:2239 72:2021 74:887 76:211 78:14 80:3 | classes scanned 1146
+batch 7520..7559 (bounds [50]): CLEARED t=475s
+   L48: surv 475 | min-hist 50:40
+   L54: surv 41212 | min-hist 50:475
+   L78: surv 5951 | min-hist 50:4244 52:9458 54:12592 56:13133 58:1593 60:192 | classes scanned 40
+   L108: surv 0 | min-hist 62:20 64:135 66:414 68:1155 70:1866 72:1580 74:600 76:139 78:42 | classes scanned 899
+batch 7560..7599 (bounds [50]): CLEARED t=483s
+   L48: surv 469 | min-hist 50:40
+   L54: surv 43005 | min-hist 50:469
+   L78: surv 11247 | min-hist 50:6063 52:14668 54:13651 56:6653 58:1922 60:48 | classes scanned 40
+   L108: surv 0 | min-hist 58:10 60:11 62:134 64:364 66:1147 68:2637 70:3388 72:2727 74:776 76:48 78:5 | classes scanned 1269
+batch 7600..7639 (bounds [50]): CLEARED t=485s
+   L48: surv 478 | min-hist 50:40
+   L54: surv 42482 | min-hist 50:478
+   L78: surv 2762 | min-hist 50:2762 52:9457 54:15536 56:10547 58:3479 60:701 | classes scanned 40
+   L108: surv 0 | min-hist 60:10 62:64 64:148 66:424 68:716 70:938 72:400 74:62 | classes scanned 339
+batch 7640..7679 (bounds [50]): CLEARED t=489s
+   L48: surv 406 | min-hist 50:40
+   L54: surv 34619 | min-hist 50:406
+   L78: surv 5260 | min-hist 50:4136 52:13057 54:9604 56:4725 58:3031 60:66 | classes scanned 40
+   L108: surv 0 | min-hist 56:7 60:9 62:37 64:137 66:314 68:1046 70:1622 72:1440 74:571 76:70 78:7 | classes scanned 799
+batch 7680..7719 (bounds [50]): CLEARED t=492s
+   L48: surv 448 | min-hist 50:40
+   L54: surv 38299 | min-hist 50:448
+   L78: surv 3834 | min-hist 50:3834 52:12235 54:13325 56:5688 58:3217 | classes scanned 40
+   L108: surv 0 | min-hist 58:22 60:9 62:119 64:129 66:439 68:981 70:990 72:741 74:229 76:154 78:21 | classes scanned 421
+batch 7720..7759 (bounds [50]): CLEARED t=497s
+   L48: surv 438 | min-hist 50:40
+   L54: surv 36137 | min-hist 50:438
+   L78: surv 5680 | min-hist 50:5680 52:14880 54:4537 56:8221 58:2742 60:77 | classes scanned 40
+   L108: surv 0 | min-hist 60:21 62:94 64:156 66:605 68:1291 70:1735 72:1264 74:467 76:41 78:6 | classes scanned 713
+batch 7760..7799 (bounds [50]): CLEARED t=503s
+   L48: surv 438 | min-hist 50:40
+   L54: surv 34003 | min-hist 50:438
+   L78: surv 6402 | min-hist 50:6402 52:6577 54:12450 56:5909 58:2328 60:337 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:16 64:84 66:380 68:918 70:1901 72:2111 74:782 76:196 78:7 | classes scanned 949
+batch 7800..7839 (bounds [50]): CLEARED t=504s
+   L48: surv 394 | min-hist 50:40
+   L54: surv 28778 | min-hist 50:394
+   L78: surv 1030 | min-hist 50:1030 52:4719 54:10015 56:11477 58:1427 60:110 | classes scanned 40
+   L108: surv 0 | min-hist 64:24 66:57 68:161 70:308 72:341 74:124 76:15 | classes scanned 172
+batch 7840..7879 (bounds [50]): CLEARED t=508s
+   L48: surv 393 | min-hist 50:40
+   L54: surv 30590 | min-hist 50:393
+   L78: surv 3780 | min-hist 50:3780 52:8697 54:12523 56:5331 58:259 | classes scanned 40
+   L108: surv 0 | min-hist 62:21 64:45 66:159 68:399 70:873 72:1308 74:756 76:197 78:19 80:3 | classes scanned 631
+batch 7880..7919 (bounds [50]): CLEARED t=515s
+   L48: surv 433 | min-hist 50:40
+   L54: surv 34056 | min-hist 50:433
+   L78: surv 12475 | min-hist 50:8027 52:11789 54:7421 56:4950 58:1869 | classes scanned 40
+   L108: surv 0 | min-hist 56:14 58:35 60:137 62:307 64:865 66:2227 68:3540 70:3211 72:1548 74:532 76:53 78:6 | classes scanned 1244
+batch 7920..7959 (bounds [50]): CLEARED t=517s
+   L48: surv 457 | min-hist 50:40
+   L54: surv 39690 | min-hist 50:457
+   L78: surv 3915 | min-hist 50:3915 52:15498 54:7539 56:11710 58:1028 | classes scanned 40
+   L108: surv 0 | min-hist 60:23 62:48 64:87 66:378 68:763 70:1288 72:923 74:348 76:41 78:16 | classes scanned 483
+batch 7960..7999 (bounds [50]): CLEARED t=524s
+   L48: surv 446 | min-hist 50:40
+   L54: surv 36928 | min-hist 50:446
+   L78: surv 7489 | min-hist 50:5909 52:12055 54:11327 56:4607 58:3030 | classes scanned 40
+   L108: surv 0 | min-hist 58:11 62:58 64:187 66:745 68:1796 70:2503 72:1577 74:544 76:68 | classes scanned 1041
+batch 8000..8039 (bounds [50]): CLEARED t=531s
+   L48: surv 411 | min-hist 50:40
+   L54: surv 34573 | min-hist 50:411
+   L78: surv 11025 | min-hist 50:8657 52:6295 54:11776 56:4435 58:3039 60:371 | classes scanned 40
+   L108: surv 0 | min-hist 58:11 60:33 62:119 64:256 66:852 68:2122 70:3494 72:2994 74:998 76:140 78:6 | classes scanned 1357
+batch 8040..8079 (bounds [50]): CLEARED t=535s
+   L48: surv 430 | min-hist 50:40
+   L54: surv 32943 | min-hist 50:430
+   L78: surv 4442 | min-hist 50:4442 52:3723 54:18479 56:4412 58:1649 60:170 62:68 | classes scanned 40
+   L108: surv 0 | min-hist 60:6 62:18 64:68 66:360 68:743 70:1359 72:1208 74:545 76:126 78:6 80:3 | classes scanned 706
+batch 8080..8119 (bounds [50]): CLEARED t=542s
+   L48: surv 433 | min-hist 50:40
+   L54: surv 36720 | min-hist 50:433
+   L78: surv 8472 | min-hist 50:8472 52:7391 54:13808 56:5705 58:1332 60:12 | classes scanned 40
+   L108: surv 0 | min-hist 60:20 62:27 64:184 66:589 68:1323 70:2336 72:2601 74:1186 76:184 78:22 | classes scanned 1162
+batch 8120..8159 (bounds [50]): CLEARED t=544s
+   L48: surv 421 | min-hist 50:40
+   L54: surv 33043 | min-hist 50:421
+   L78: surv 2775 | min-hist 50:2775 52:6705 54:8159 56:14187 58:1136 60:81 | classes scanned 40
+   L108: surv 0 | min-hist 62:4 64:38 66:125 68:401 70:676 72:865 74:552 76:107 78:7 | classes scanned 402
+batch 8160..8199 (bounds [50]): CLEARED t=548s
+   L48: surv 394 | min-hist 50:40
+   L54: surv 29319 | min-hist 50:394
+   L78: surv 5102 | min-hist 50:5102 52:4660 54:12466 56:6311 58:780 | classes scanned 40
+   L108: surv 0 | min-hist 62:29 64:73 66:277 68:775 70:1509 72:1636 74:651 76:127 78:25 | classes scanned 688
+batch 8200..8239 (bounds [50]): CLEARED t=549s
+   L48: surv 402 | min-hist 50:40
+   L54: surv 33276 | min-hist 50:402
+   L78: surv 2204 | min-hist 50:2204 52:9934 54:14071 56:5768 58:1299 | classes scanned 40
+   L108: surv 0 | min-hist 60:10 62:26 64:26 66:188 68:558 70:720 72:558 74:118 | classes scanned 268
+batch 8240..8279 (bounds [50]): CLEARED t=552s
+   L48: surv 386 | min-hist 50:40
+   L54: surv 31651 | min-hist 50:386
+   L78: surv 3023 | min-hist 50:3023 52:15597 54:6213 56:4565 58:1980 60:273 | classes scanned 40
+   L108: surv 0 | min-hist 60:4 62:40 64:66 66:318 68:588 70:952 72:769 74:275 76:11 | classes scanned 419
+batch 8280..8319 (bounds [50]): CLEARED t=557s
+   L48: surv 398 | min-hist 50:40
+   L54: surv 30312 | min-hist 50:398
+   L78: surv 6648 | min-hist 50:5773 52:7059 54:9962 56:5889 58:1517 60:112 | classes scanned 40
+   L108: surv 0 | min-hist 58:19 62:23 64:139 66:356 68:1007 70:2083 72:1992 74:894 76:135 | classes scanned 974
+batch 8320..8359 (bounds [50]): CLEARED t=562s
+   L48: surv 423 | min-hist 50:40
+   L54: surv 35022 | min-hist 50:423
+   L78: surv 6877 | min-hist 50:4613 52:4191 54:14864 56:7775 58:3240 60:339 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:116 64:325 66:794 68:1532 70:2122 72:1449 74:423 76:79 78:20 80:10 | classes scanned 943
+batch 8360..8399 (bounds [50]): CLEARED t=565s
+   L48: surv 412 | min-hist 50:40
+   L54: surv 33640 | min-hist 50:412
+   L78: surv 4893 | min-hist 50:4893 52:12699 54:9225 56:3519 58:2874 60:397 62:33 | classes scanned 40
+   L108: surv 0 | min-hist 56:9 60:29 62:66 64:258 66:695 68:1308 70:1497 72:854 74:167 76:10 | classes scanned 540
+batch 8400..8439 (bounds [50]): CLEARED t=570s
+   L48: surv 406 | min-hist 50:40
+   L54: surv 31937 | min-hist 50:406
+   L78: surv 4809 | min-hist 50:4809 52:8069 54:7081 56:11421 58:425 60:132 | classes scanned 40
+   L108: surv 0 | min-hist 60:6 62:28 64:104 66:192 68:791 70:1419 72:1442 74:681 76:118 78:28 | classes scanned 886
+batch 8440..8479 (bounds [50]): CLEARED t=575s
+   L48: surv 410 | min-hist 50:40
+   L54: surv 31241 | min-hist 50:410
+   L78: surv 7040 | min-hist 50:5112 52:10113 54:9008 56:5375 58:1328 60:305 | classes scanned 40
+   L108: surv 0 | min-hist 58:7 60:25 62:84 64:363 66:945 68:1790 70:1990 72:1329 74:379 76:103 78:25 | classes scanned 900
+batch 8480..8519 (bounds [50]): CLEARED t=581s
+   L48: surv 406 | min-hist 50:40
+   L54: surv 28728 | min-hist 50:406
+   L78: surv 7092 | min-hist 50:5388 52:4975 54:8499 56:7430 58:2410 62:26 | classes scanned 40
+   L108: surv 0 | min-hist 58:14 62:58 64:151 66:516 68:1283 70:2062 72:2045 74:843 76:110 78:10 | classes scanned 957
+batch 8520..8559 (bounds [50]): CLEARED t=586s
+   L48: surv 484 | min-hist 50:40
+   L54: surv 40119 | min-hist 50:484
+   L78: surv 6110 | min-hist 50:6110 52:14472 54:12426 56:5895 58:582 60:634 | classes scanned 40
+   L108: surv 0 | min-hist 60:6 62:15 64:71 66:271 68:814 70:1704 72:2076 74:914 76:215 78:24 | classes scanned 876
+batch 8560..8599 (bounds [50]): CLEARED t=592s
+   L48: surv 442 | min-hist 50:40
+   L54: surv 36370 | min-hist 50:442
+   L78: surv 8910 | min-hist 50:4775 52:14871 54:9743 56:4620 58:1819 60:498 62:44 | classes scanned 40
+   L108: surv 0 | min-hist 60:29 62:142 64:386 66:1218 68:2282 70:2629 72:1420 74:573 76:223 78:8 | classes scanned 1253
+batch 8600..8639 (bounds [50]): CLEARED t=593s
+   L48: surv 430 | min-hist 50:40
+   L54: surv 35463 | min-hist 50:430
+   L78: surv 0 | min-hist 52:11232 54:11450 56:10925 58:1762 60:94 | classes scanned 40
+batch 8640..8679 (bounds [50]): CLEARED t=602s
+   L48: surv 497 | min-hist 50:40
+   L54: surv 50100 | min-hist 50:497
+   L78: surv 13396 | min-hist 50:11166 52:18681 54:9852 56:8720 58:1681 | classes scanned 40
+   L108: surv 0 | min-hist 58:10 60:5 62:126 64:475 66:1298 68:2817 70:4208 72:3316 74:1004 76:125 78:12 | classes scanned 1754
+batch 8680..8719 (bounds [50]): CLEARED t=609s
+   L48: surv 432 | min-hist 50:40
+   L54: surv 35156 | min-hist 50:432
+   L78: surv 11154 | min-hist 50:7131 52:10620 54:9365 56:7593 58:111 60:300 62:36 | classes scanned 40
+   L108: surv 0 | min-hist 56:20 58:29 60:51 62:115 64:663 66:1750 68:2890 70:3114 72:1906 74:487 76:115 78:14 | classes scanned 1208
+batch 8720..8759 (bounds [50]): CLEARED t=613s
+   L48: surv 410 | min-hist 50:40
+   L54: surv 29840 | min-hist 50:410
+   L78: surv 6012 | min-hist 50:6012 52:3370 54:5930 56:10602 58:3323 60:603 | classes scanned 40
+   L108: surv 0 | min-hist 58:10 60:9 62:39 64:156 66:346 68:1168 70:1636 72:1767 74:763 76:118 | classes scanned 761
+batch 8760..8799 (bounds [50]): CLEARED t=619s
+   L48: surv 392 | min-hist 50:40
+   L54: surv 31595 | min-hist 50:392
+   L78: surv 7937 | min-hist 50:7937 52:5402 54:8836 56:8231 58:901 60:288 | classes scanned 40
+   L108: surv 0 | min-hist 58:10 60:28 62:113 64:258 66:779 68:1759 70:2234 72:2017 74:686 76:53 | classes scanned 1114
+batch 8800..8839 (bounds [50]): CLEARED t=625s
+   L48: surv 419 | min-hist 50:40
+   L54: surv 34350 | min-hist 50:419
+   L78: surv 7454 | min-hist 50:6370 52:9201 54:10632 56:4057 58:4028 60:62 | classes scanned 40
+   L108: surv 0 | min-hist 60:14 62:70 64:210 66:532 68:1230 70:2262 72:2119 74:886 76:126 78:5 | classes scanned 1077
+batch 8840..8879 (bounds [50]): CLEARED t=631s
+   L48: surv 480 | min-hist 50:40
+   L54: surv 42043 | min-hist 50:480
+   L78: surv 7341 | min-hist 50:7341 52:15949 54:12160 56:6036 58:262 60:295 | classes scanned 40
+   L108: surv 0 | min-hist 62:37 64:160 66:749 68:1692 70:2024 72:1792 74:757 76:121 78:9 | classes scanned 1070
+batch 8880..8919 (bounds [50]): CLEARED t=639s
+   L48: surv 486 | min-hist 50:40
+   L54: surv 44321 | min-hist 50:486
+   L78: surv 10131 | min-hist 50:6314 52:15229 54:14300 56:7591 58:816 62:71 | classes scanned 40
+   L108: surv 0 | min-hist 60:13 62:103 64:363 66:1067 68:2376 70:3237 72:2223 74:652 76:97 | classes scanned 1465
+batch 8920..8959 (bounds [50]): CLEARED t=643s
+   L48: surv 461 | min-hist 50:40
+   L54: surv 40125 | min-hist 50:461
+   L78: surv 4653 | min-hist 50:4653 52:15108 54:10903 56:6928 58:2212 60:321 | classes scanned 40
+   L108: surv 0 | min-hist 62:14 64:106 66:322 68:667 70:1351 72:1440 74:609 76:144 | classes scanned 733
+batch 8960..8999 (bounds [50]): CLEARED t=648s
+   L48: surv 429 | min-hist 50:40
+   L54: surv 35125 | min-hist 50:429
+   L78: surv 5568 | min-hist 50:5568 52:9191 54:14314 56:4658 58:1052 60:342 | classes scanned 40
+   L108: surv 0 | min-hist 60:7 62:36 64:66 66:152 68:756 70:1424 72:1799 74:1105 76:204 78:19 | classes scanned 837
+batch 9000..9039 (bounds [50]): CLEARED t=659s
+   L48: surv 410 | min-hist 50:39 52:1
+   L54: surv 33843 | min-hist 50:410
+   L78: surv 15278 | min-hist 50:13399 52:4160 54:9372 56:5696 58:1216 | classes scanned 39
+   L108: surv 0 | min-hist 58:5 60:60 62:205 64:489 66:1509 68:3516 70:4932 72:3207 74:1048 76:295 78:12 | classes scanned 1995
+batch 9040..9079 (bounds [50]): CLEARED t=659s
+   L48: surv 419 | min-hist 50:40
+   L54: surv 34045 | min-hist 50:419
+   L78: surv 669 | min-hist 50:669 52:16082 54:5270 56:10280 58:1489 60:255 | classes scanned 40
+   L108: surv 0 | min-hist 64:6 66:12 68:71 70:116 72:243 74:129 76:92 | classes scanned 102
+batch 9080..9119 (bounds [50]): CLEARED t=660s
+   L48: surv 415 | min-hist 50:40
+   L54: surv 36621 | min-hist 50:415
+   L78: surv 995 | min-hist 50:995 52:20612 54:7479 56:6808 58:468 60:259 | classes scanned 40
+   L108: surv 0 | min-hist 66:13 68:67 70:174 72:309 74:348 76:76 78:8 | classes scanned 154
+batch 9120..9159 (bounds [50]): CLEARED t=664s
+   L48: surv 417 | min-hist 50:40
+   L54: surv 33500 | min-hist 50:417
+   L78: surv 4612 | min-hist 50:4612 52:8367 54:6689 56:11923 58:1634 60:275 | classes scanned 40
+   L108: surv 0 | min-hist 60:17 62:18 64:81 66:312 68:825 70:1509 72:1297 74:476 76:77 | classes scanned 600
+batch 9160..9199 (bounds [50]): CLEARED t=668s
+   L48: surv 422 | min-hist 50:40
+   L54: surv 31930 | min-hist 50:422
+   L78: surv 6365 | min-hist 50:6365 52:6933 54:8892 56:6292 58:3031 60:417 | classes scanned 40
+   L108: surv 0 | min-hist 60:18 62:70 64:147 66:588 68:1283 70:2221 72:1755 74:230 76:53 | classes scanned 741
+batch 9200..9239 (bounds [50]): CLEARED t=673s
+   L48: surv 445 | min-hist 50:40
+   L54: surv 37850 | min-hist 50:445
+   L78: surv 4457 | min-hist 50:2957 52:12057 54:16827 56:4631 58:1162 60:216 | classes scanned 40
+   L108: surv 0 | min-hist 60:3 62:44 64:86 66:253 68:723 70:1467 72:1204 74:494 76:156 78:27 | classes scanned 789
+batch 9240..9279 (bounds [50]): CLEARED t=675s
+   L48: surv 451 | min-hist 50:40
+   L54: surv 37929 | min-hist 50:451
+   L78: surv 3360 | min-hist 50:3360 52:12228 54:14490 56:6604 58:1238 62:9 | classes scanned 40
+   L108: surv 0 | min-hist 60:12 62:31 64:21 66:212 68:675 70:984 72:939 74:436 76:50 | classes scanned 395
+batch 9280..9319 (bounds [50]): CLEARED t=678s
+   L48: surv 397 | min-hist 50:40
+   L54: surv 31233 | min-hist 50:397
+   L78: surv 3429 | min-hist 50:3429 52:6443 54:12987 56:7630 58:700 60:44 | classes scanned 40
+   L108: surv 0 | min-hist 62:10 64:73 66:117 68:412 70:1042 72:1004 74:669 76:96 78:6 | classes scanned 594
+batch 9320..9322 (bounds [50]): CLEARED t=678s
+   L48: surv 20 | min-hist 50:3
+   L54: surv 1296 | min-hist 50:20
+   L78: surv 0 | min-hist 52:785 56:511 | classes scanned 3
+== stopped: parents 4440..9322 processed (4883), 4883 certified >= 52, elapsed 678s

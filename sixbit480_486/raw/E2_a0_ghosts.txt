@@ -1,0 +1,9 @@
+ghost486: 384 states from ['F2_10_16', 'F2_10_16_19', 'F2_10_16_22']
+prime 377487361: 3-clock 18874368 = 2^21 * 9, 2-clock 15728640 = 2^20 * 15
+prime 754974721: 3-clock 188743680 = 2^22 * 45, 2-clock 188743680 = 2^22 * 45
+prime 155189249: 3-clock 4194304 = 2^22 * 1, 2-clock 19398656 = 2^19 * 37
+prime 230686721: 3-clock 20971520 = 2^22 * 5, 2-clock 115343360 = 2^21 * 55
+slice F2_10_16: 128 states, 128 dead, 0 alive
+slice F2_10_16_19: 128 states, 128 dead, 0 alive
+slice F2_10_16_22: 128 states, 128 dead, 0 alive
+ALL DEAD: True

@@ -1,0 +1,13 @@
+{
+ "S": 11,
+ "leaf": 21,
+ "classes": 64,
+ "side_A": 2598960,
+ "side_B": 2598960,
+ "base_bits": 58.1,
+ "t_classes": 0.0,
+ "t_sideA": 0.3,
+ "t_sideB": 0.3,
+ "t_search_per_class": 7.6,
+ "est_base_search_total": 489.0
+}
