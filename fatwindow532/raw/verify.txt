@@ -1,0 +1,15 @@
+[PASS] P0: h = sum (2/3)^t [y < r_t] is invariant for the full map and for T_1 to the truncation tail (3.4e-22, 1.5e-21 vs tail 1.5e-21, TMAX = 120)
+[PASS] P0: predicted 1-density 0.199447 is the same at TMAX 120 and 160, and equals 1/E[return time]
+[PASS] P0: the density jumps at g's own 1-remainders 3/2, 9/8, 729/512, 5859/4096, ...
+[PASS] P0: the 2-piece constant guess is not invariant (P_1 weight 0.2634 vs 0.1756 on the two sides of 729/512)
+[PASS] P0 lemma (exact rationals): pushing the step [r < c] through the map gives (2/3)([c > 1] + [r < F(c)]) at 720 test points
+[PASS] E2: F to 10^6 with 0 undecided interval tests; agrees with 463 on [2, 199600]
+[PASS] E2: a fresh run to 200000 gives exactly the first part of the 10^6 list
+[PASS] E2: |F ∩ [1, 10^6]| = 47393; classes 2:40056, 8:4603, 11:1978, 14:619, 16:133, 26:3
+[PASS] P0 x E2: the invariant density predicts two-zero share 0.8449 (measured 0.8452), seeded share 0.0545 (0.0548), gaps per letter 0.047384 (0.047393)
+[PASS] lethal: the uniform density predicts two-zero share 0.8865 and 1-density 0.2143: misses
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build532.md: 0 hits
+[PASS] no .pyc in fatwindow532 and none written into the read-only deps (0 pre-existing archive .pyc)
+
+verify532: 13 PASS, 0 FAIL

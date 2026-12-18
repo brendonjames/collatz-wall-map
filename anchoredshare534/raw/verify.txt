@@ -1,0 +1,14 @@
+[PASS] P0: every birth has an anchored twin, width min((p/q)(b - a), 1/2): 5/4 118404 births to n = 13, 9/8 231002 to n = 9, 0 failures
+[PASS] P0: fresh 5/4 rerun to n = 10 identical (S_open, births)
+[PASS] P0: S_open on 5/4 matches 494 (n = 5, 9, 12)
+[PASS] E1: the closed-side excess X(n) on 5/4 has shrinking increments (0.0082, 0.0059, 0.0044, 0.0035); X(13) = 0.6532
+[PASS] E1: A(2^-j, m) >= (q/2)^m for every j (the point bound), and a 2^-8 anchored piece already beats it at m = 10
+[PASS] E2: S_open(24) = 415,837 (494); 3-state model eigenvalue 1.66852
+[PASS] E2: model mix 0.7069 / 0.2424 / 0.0506 reproduces 494's 70.7 / 24.2 / 5.1
+[PASS] E2: structural zeros: a 1-piece word never has a 3-piece child; a 3-piece word always has exactly two 2-piece children
+[PASS] lethal: a uniform 1/3-1/3-1/3 mix is not a fixed point of the measured matrix
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build534.md: 0 hits
+[PASS] no .pyc in anchoredshare534 and none written into the read-only deps (0 pre-existing archive .pyc)
+
+verify534: 12 PASS, 0 FAIL

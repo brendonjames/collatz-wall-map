@@ -1,0 +1,4 @@
+every slice L <= 40, m = 3, 5, 7, all U up to L/log2(m) + 2: 25 strip-type hits; every one has k odd and both pins exact
+|k| = 1 hits: 14; largest L among them: 8
+|k| = 1 hits on floor/ceil slices: (m=3,L=3,U=2: 3^1-2^1=-1D) (m=3,L=4,U=2: 3^1+2^2=+1D) (m=3,L=4,U=3: 3^2+2^1=-1D) (m=3,L=5,U=3: 3^1+2^1=+1D) (m=3,L=5,U=3: 3^1-2^3=-1D) (m=3,L=5,U=3: 3^2-2^2=+1D) (m=3,L=6,U=4: 3^2+2^3=-1D) (m=3,L=8,U=5: 3^1-2^4=-1D) (m=3,L=8,U=5: 3^2+2^2=+1D) (m=5,L=4,U=2: 5^1+2^2=-1D) (m=5,L=5,U=2: 5^1+2^1=+1D) (m=5,L=7,U=3: 5^1-2^1=+1D) (m=5,L=7,U=3: 5^1-2^3=-1D) (m=7,L=6,U=2: 7^1+2^3=+1D)
+|k| = 1 hits on floor/ceil slices with L >= 9: 0

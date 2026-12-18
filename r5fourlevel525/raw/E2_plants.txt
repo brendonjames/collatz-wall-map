@@ -1,0 +1,1 @@
+planted random tuples mod 18432, seeds 1..3: ALIVE at level D with plain-pow recheck: [True, True, True]

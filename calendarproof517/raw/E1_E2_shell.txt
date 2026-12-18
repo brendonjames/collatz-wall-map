@@ -1,0 +1,18 @@
+B32 (rho = 1/2): median ratios to the true shot, by age j
+  j  pts  477 max bound  stratified  uniform rms strat valid  dev matches 477
+  1   23           1.93        1.16         1.14    23/23          23/23
+  2   22           7.58        1.65         1.66    22/22          22/22
+  3   21          16.88        4.39         2.01    21/21          21/21
+  4   20          36.29       11.34         2.54    20/20          20/20
+  5   19          83.18       22.28         2.85    19/19          19/19
+  6   18         166.89       49.84         3.30    18/18          18/18
+
+B32P (rho = 1/2): median ratios to the true shot, by age j
+  j  pts  477 max bound  stratified  uniform rms strat valid  dev matches 477
+  1   23           1.03        1.01         0.61    23/23          23/23
+  2   22           1.03        1.00         0.37    22/22          22/22
+  3   21           1.45        1.40         0.23    21/21          21/21
+  4   20           2.77        2.40         0.22    20/20          20/20
+  5   19           5.47        4.25         0.22    19/19          19/19
+  6   18           8.83        6.78         0.17    18/18          18/18
+

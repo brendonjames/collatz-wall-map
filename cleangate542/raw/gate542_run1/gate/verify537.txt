@@ -1,0 +1,19 @@
+[PASS] both engines compile from scripts/ into a temp dir
+[PASS] P0 stored: the pool-free engine at W = 1024 reproduces 431 on all 146 levels (L and seed bits)
+[PASS] P0 live: rerunning the engine at W = 1024 now gives the same 146 levels (146 lines)
+[PASS] E1: W = 262,144 ran to K = 150 (146 levels); L(150) = 23379
+[PASS] E1: peak RSS 1066 MB, below twice 497's W = 131,072 peak (852 MB), so the pool is gone; the 950 MB target is NOT met (1066 MB)
+[PASS] E1: the wider beam is never below W = 131,072 at any K, and from K = 136 to 150 it holds the very same seeds (124 of 146 levels identical)
+[PASS] E1 plateau test: L(150) gains per doubling 32k -> 65k -> 131k -> 262k are [61, 115, 0]
+[PASS] E1 late slope at W = 262,144: 161.8, 160.8, 161.2 (K = 50, 100, 125 to 150), all within 161 +- 1
+[PASS] E1 floors: all 15 new floors certified ALL OK by collatzjump345/verify345.py
+[PASS] E1 floors, independent re-walk of the first three new floors here (weight and every prefix inside the cone)
+[PASS] lethal control: the K = 28 floor seed plus 2 does not survive the same walk
+[PASS] E2 coverage: the B = 67 census is exact (head run, plus a tail run starting exactly at the first skipped task)
+[PASS] E2: every reported champion walks to exactly its Tmax in an independent Python walk; Tmax(67) = 61
+[PASS] E2 table: B = 67 row against T*(67) = 60.26 written (raw/E2_table.txt)
+[PASS] E2 brute force over every X < 2^18: Tmax 14 champion 213211 = the tree engine
+[PASS] lethal control: the cone rule loosened by one bit changes the B = 18 record (17 vs 14)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build537.md: 0 hits
+[PASS] no .pyc in beam262k_537 and none written into the read-only deps

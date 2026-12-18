@@ -1,0 +1,4 @@
+B32: eventually periodic switch words: 2-adic sum of -e3 + (-(e7-e3)/9) sum eps_t (8/9)^t matches the cube corner mod 2^89 on 400/400; the same rational lies in [-9, -5] every time: True
+B32: rationals A/b, b odd <= 17, |A/b| <= 4096: 6 survive 150 free steps: [Fraction(-9, 1), Fraction(-77, 9), Fraction(-121, 17), Fraction(-117, 17), Fraction(-49, 9), Fraction(-5, 1)]; all in the hull: True; longest free run outside the hull: 8 steps (at -17269/13)
+B32P: eventually periodic switch words: 2-adic sum of -e3 + (-(e7-e3)/9) sum eps_t (8/9)^t matches the cube corner mod 2^89 on 400/400; the same rational lies in [-5, 7] every time: True
+B32P: rationals A/b, b odd <= 17, |A/b| <= 4096: 6 survive 150 free steps: [Fraction(-5, 1), Fraction(-11, 3), Fraction(11, 17), Fraction(23, 17), Fraction(17, 3), Fraction(7, 1)]; all in the hull: True; longest free run outside the hull: 8 steps (at -7703/11)

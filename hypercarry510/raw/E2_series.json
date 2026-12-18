@@ -1,0 +1,42 @@
+{
+ "B32": {
+  "periodic": [
+   400,
+   400
+  ],
+  "hull": true,
+  "eternal": [
+   "-9",
+   "-77/9",
+   "-121/17",
+   "-117/17",
+   "-49/9",
+   "-5"
+  ],
+  "eternal_in_hull": true,
+  "longest_outside": [
+   8,
+   "-17269/13"
+  ]
+ },
+ "B32P": {
+  "periodic": [
+   400,
+   400
+  ],
+  "hull": true,
+  "eternal": [
+   "-5",
+   "-11/3",
+   "11/17",
+   "23/17",
+   "17/3",
+   "7"
+  ],
+  "eternal_in_hull": true,
+  "longest_outside": [
+   8,
+   "-7703/11"
+  ]
+ }
+}

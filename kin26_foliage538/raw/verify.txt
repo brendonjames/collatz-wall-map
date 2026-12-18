@@ -1,0 +1,19 @@
+[PASS] P0 regression p = 5: the C engine reproduces 498's actual merges, word-pair bound and B469 for every t = 2..18
+[PASS] P0 regression p = 5: every one of 498's 2451 W / W* cells (j <= 18) is reproduced exactly
+[PASS] P0 regression p = 7: the C engine reproduces 498's actual merges, word-pair bound and B469 for every t = 2..18
+[PASS] P0 regression p = 7: every one of 498's 2451 W / W* cells (j <= 18) is reproduced exactly
+[PASS] E1 p = 5: U(t) equals 443 for every t <= 27
+[PASS] E1 p = 5: the word-pair bound is >= the actual merges at every t <= 26 (it is a theorem; this is the sanity check)
+[PASS] E1 p = 5: bound/B469 for t = 19..26: 0.351, 0.373, 0.354, 0.370, 0.358, 0.359, 0.366, 0.357 (all under A* = 0.8465)
+[PASS] E1 p = 7: U(t) equals 443 for every t <= 25
+[PASS] E1 p = 7: the word-pair bound is >= the actual merges at every t <= 24 (it is a theorem; this is the sanity check)
+[PASS] E1 p = 7: bound/B469 for t = 19..24: 0.466, 0.432, 0.395, 0.440, 0.437, 0.380 (all under A* = 0.8465)
+[PASS] E2 regression: the measured mean foliage size at age 128 equals 498 (3.680 for 15x+1, 1.496 for 7x+1)
+[PASS] E2: spectral radius order 15 > 31 > 1 > 7 > 3 (3: 0.99726, 7: 0.99943, 15: 1.00379, 31: 1.00269)
+[PASS] E2 lethal: the lineage-free chain (child state from the pooled mix) has radius exactly 1 for every m, so all the excess lives in the lineage memory
+[PASS] E2: the chain predicts 15x+1 foliage 2.53 at age 128 (measured 3.68; lineage-free 1.27), against 1.38 for 7x+1
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build538.md: 0 hits
+[PASS] no .pyc in kin26_foliage538 and none written into the read-only deps (0 pre-existing archive .pyc)
+
+verify538: 17 PASS, 0 FAIL

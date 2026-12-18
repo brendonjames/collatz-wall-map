@@ -1,0 +1,12 @@
+PASS kernel f(d) = max(0, 1/p - |d|) - 1/p^2 has mean zero over a period (coin-space pairs carry no expected kc)
+PASS B5 operator runs N = 16, 24, 32 converged (last 5 steps within 5e-3; no sampling noise)
+PASS B32 at N = 16 has NOT converged in 30 steps (last-20 spread 0.21): recorded as open, not as a number
+PASS B5 operator factors at N <= 32 sit 0.02-0.04 below 470's coin-mode 0.9422 and move non-monotonically with N (grid bias, not noise): N=16: 0.9035, N=24: 0.9205, N=32: 0.9172
+PASS E2: 19 new decade-18 slices complete (20 planned, budget stop before the last), every candidate and overflow cell resolved exactly
+PASS new best cell m = 404,525,393,048,714,287 (mirror): T_cell 134, T* 131, recomputed independently
+PASS decade-18 bounds stay T_cell >= 137, T* >= 134 (471's cell, recomputed); no new slice reaches 138
+PASS T* <= T_cell - 2 on all 95 resolved decade-18 cells
+PASS deep cells carry a much smaller gap-2 share (0.137) than 380's all-cells law (0.386)
+PASS regression: 471's s = 600 mirror slice contains m = 600,147,106,252,112,889 and it resolves to 137 / 134 with the copied routines
+PASS lethal control: reading the 134-cell with the lower-tube letters changes its T_cell
+TOTAL 11 PASS 0 FAIL

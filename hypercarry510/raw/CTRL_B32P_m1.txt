@@ -1,0 +1,6 @@
+RELAY B32P m 1 sec 0.0 overflow 0
+H 1 1 1
+H 1 159 1
+MIN 1 3
+MIN 159 7
+FMAX 159

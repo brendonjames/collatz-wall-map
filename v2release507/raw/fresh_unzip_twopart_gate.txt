@@ -1,0 +1,212 @@
+Build 507: the gate run on a fresh two-part unzip (unzip -q part1 && unzip -q part2 into one empty folder)
+93e40eb482939d4e3aa8bbbcb2e6e2f628b669fe568b2ef79ddd56dc55cd95d8  /tmp/carry_seam_v4_507_part1_core_and_1_342.zip
+661de58aff7cea1cc7b9a4e95316931444987c8abcb94a269eac1851a7a228ab  /tmp/carry_seam_v4_507_part2_builds_343_507.zip
+files after both unzips: 8662 (= every member of the single-zip pack, split by split507.py with CRC-32 checks)
+
+== console ==
+built /tmp/notex507 (1815 commands, TeX engines left out)
+A. snapshot of the real tree (SHA-256, size, mtime_ns), v2release507/ excluded
+   8417 files hashed (2 s)
+B. copy-on-temp (32 parallel readers)
+   copied 8652 files in 5 s; content byte-identical to the snapshot: True
+C. gate inside a private mount namespace (copy bound over the project path)
+   namespace exit 0, 295 s
+D. snapshot of the real tree again
+   real tree: 8417 files; changed 0, new 0, missing 0
+   the scratch copy, for the record: the suites rewrote 88 files, created 1, removed 0 (all only in the copy)
+      rewritten in copy: allLgap495/raw/verify.txt
+      rewritten in copy: alldoverlap488/raw/verify.txt
+      rewritten in copy: aperiodic479/raw/verify.txt
+      rewritten in copy: ballcov446/raw/verify.txt
+      rewritten in copy: beta5merge443/raw/verify.txt
+      rewritten in copy: beta5proof469/raw/verify.txt
+      rewritten in copy: carrydebt449/raw/verify.txt
+      rewritten in copy: cleangate503/raw/verify.txt
+      rewritten in copy: cofactor475/raw/verify.txt
+      rewritten in copy: coweight12_422/raw/E1_raysieve_3144960.json
+      rewritten in copy: coweight12full_453/raw/verify.txt
+      rewritten in copy: coweight12leaves_484/raw/verify.txt
+      rewritten in copy: d18sieve471/raw/verify.txt
+      rewritten in copy: dbns64_442/raw/verify.txt
+      rewritten in copy: dbns64close_461/raw/verify.txt
+      rewritten in copy: dbnsdip490/raw/table490.txt
+      rewritten in copy: dbnsdip490/raw/verify.txt
+      rewritten in copy: detour17_463/raw/verify.txt
+      rewritten in copy: diversebeam468/raw/verify.txt
+      rewritten in copy: door5461_462/raw/verify.txt
+      rewritten in copy: door971_491/raw/verify.txt
+      rewritten in copy: exactgrid499/raw/verify.txt
+      rewritten in copy: fast108_482/raw/E1_summary.json
+      rewritten in copy: fast108_482/raw/verify.txt
+      rewritten in copy: floors54_452/raw/verify.txt
+      rewritten in copy: freecap8_478/raw/E1_certified.json
+      rewritten in copy: freecap8_478/raw/verify.txt
+      rewritten in copy: freecarry447/raw/verify.txt
+      rewritten in copy: greedyrise492/raw/verify.txt
+      rewritten in copy: halfk23full_464/raw/verify.txt
+      rewritten in copy: halfk24close_505/raw/verify.txt
+      rewritten in copy: halfk24prune_493/raw/verify.txt
+      rewritten in copy: highcoset489/raw/verify.txt
+      rewritten in copy: horizonfree476/raw/verify.txt
+      rewritten in copy: hundreds501/raw/verify.txt
+      rewritten in copy: kappasum459/raw/verify.txt
+      rewritten in copy: key2audit400/raw/scoreboard_verify.txt
+      rewritten in copy: key3golden415/raw/alpha_B32.txt
+      rewritten in copy: key3golden415/raw/alpha_B32P.txt
+      rewritten in copy: key3golden415/raw/alpha_B52.txt
+      rewritten in copy: key3lca414/raw/harness.txt
+      rewritten in copy: key3lca414/raw/namescan.txt
+      rewritten in copy: key5arena450/raw/verify.txt
+      rewritten in copy: key6milestone500/raw/key6_full.txt
+      rewritten in copy: key6milestone500/raw/verify.txt
+      rewritten in copy: kinlattice498/raw/verify.txt
+      rewritten in copy: logoracle460/raw/verify.txt
+      rewritten in copy: lootbox474/raw/verify.txt
+      rewritten in copy: lootbox504/raw/verify.txt
+      rewritten in copy: masssplit445/raw/verify.txt
+      rewritten in copy: nafpoly487/raw/verify.txt
+      rewritten in copy: openpiece494/raw/verify.txt
+      rewritten in copy: overlap458/raw/verify.txt
+      rewritten in copy: pairchain432/raw/E_analysis.txt
+      rewritten in copy: pairchain432/raw/P0_kernel.txt
+      rewritten in copy: pairtrans470/raw/verify.txt
+      rewritten in copy: parkfree467/raw/verify.txt
+      rewritten in copy: r5clash481/raw/verify.txt
+      rewritten in copy: r5zero451/raw/verify.txt
+      rewritten in copy: ray16_483/raw/verify.txt
+      rewritten in copy: reach65537_456/raw/P0_reach.json
+      rewritten in copy: reach65537_456/raw/verify.txt
+      rewritten in copy: readonlygate472/raw/verify.txt
+      rewritten in copy: resabovehalf_465/raw/verify.txt
+      rewritten in copy: reson98_496/raw/P0_mirror.txt
+      rewritten in copy: reson98_496/raw/verify.txt
+      rewritten in copy: rho4shot477/raw/verify.txt
+      rewritten in copy: seamcheck480/raw/seam55_full.txt
+      rewritten in copy: seamcheck480/raw/verify.txt
+      rewritten in copy: seampaper473/raw/verify.txt
+      rewritten in copy: seampaper_v2_502/raw/texcheck.txt
+      rewritten in copy: seampaper_v2_502/raw/verify.txt
+      rewritten in copy: signalign448/raw/verify.txt
+      rewritten in copy: sixbit480_486/raw/verify.txt
+      rewritten in copy: sixbitclose_506/raw/verify.txt
+      rewritten in copy: sixbitw3_457/raw/verify.txt
+      rewritten in copy: softtree441/raw/verify.txt
+      rewritten in copy: streambeam497/raw/verify.txt
+      rewritten in copy: swapgap466/raw/verify.txt
+      rewritten in copy: tankdisp435/raw/E2_lookahead.txt
+      rewritten in copy: tankdisp435/raw/P0_analysis.txt
+      rewritten in copy: twobit10board_485/raw/verify.txt
+      rewritten in copy: twobit10split_454/raw/verify.txt
+      rewritten in copy: twobit8inhom_455/raw/verify.txt
+      rewritten in copy: woodshop444/raw/CTRL_harness_selftest.txt
+      rewritten in copy: woodshop444/raw/P0_namescan.txt
+      rewritten in copy: woodshop444/raw/verify.txt
+      rewritten in copy: wordrad440/raw/P0_splits.txt
+      created in copy:   pairtrans470/scripts/verify470_doctored.py
+   bytecode in the real tree: 3 pre-existing .pyc entries, 0 new
+E. comparer self-test: one-byte edit caught ['f3'], timestamp-only touch caught ['f1'] -> OK
+CLEAN GATE: 1947 / 1947 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x3 -> PASSED  (305 s)
+exit 0
+
+== E2_clean_gate.txt ==
+A. snapshot of the real tree (SHA-256, size, mtime_ns), v2release507/ excluded
+   8417 files hashed (2 s)
+B. copy-on-temp (32 parallel readers)
+   copied 8652 files in 5 s; content byte-identical to the snapshot: True
+C. gate inside a private mount namespace (copy bound over the project path)
+   namespace exit 0, 295 s
+D. snapshot of the real tree again
+   real tree: 8417 files; changed 0, new 0, missing 0
+   the scratch copy, for the record: the suites rewrote 88 files, created 1, removed 0 (all only in the copy)
+      rewritten in copy: allLgap495/raw/verify.txt
+      rewritten in copy: alldoverlap488/raw/verify.txt
+      rewritten in copy: aperiodic479/raw/verify.txt
+      rewritten in copy: ballcov446/raw/verify.txt
+      rewritten in copy: beta5merge443/raw/verify.txt
+      rewritten in copy: beta5proof469/raw/verify.txt
+      rewritten in copy: carrydebt449/raw/verify.txt
+      rewritten in copy: cleangate503/raw/verify.txt
+      rewritten in copy: cofactor475/raw/verify.txt
+      rewritten in copy: coweight12_422/raw/E1_raysieve_3144960.json
+      rewritten in copy: coweight12full_453/raw/verify.txt
+      rewritten in copy: coweight12leaves_484/raw/verify.txt
+      rewritten in copy: d18sieve471/raw/verify.txt
+      rewritten in copy: dbns64_442/raw/verify.txt
+      rewritten in copy: dbns64close_461/raw/verify.txt
+      rewritten in copy: dbnsdip490/raw/table490.txt
+      rewritten in copy: dbnsdip490/raw/verify.txt
+      rewritten in copy: detour17_463/raw/verify.txt
+      rewritten in copy: diversebeam468/raw/verify.txt
+      rewritten in copy: door5461_462/raw/verify.txt
+      rewritten in copy: door971_491/raw/verify.txt
+      rewritten in copy: exactgrid499/raw/verify.txt
+      rewritten in copy: fast108_482/raw/E1_summary.json
+      rewritten in copy: fast108_482/raw/verify.txt
+      rewritten in copy: floors54_452/raw/verify.txt
+      rewritten in copy: freecap8_478/raw/E1_certified.json
+      rewritten in copy: freecap8_478/raw/verify.txt
+      rewritten in copy: freecarry447/raw/verify.txt
+      rewritten in copy: greedyrise492/raw/verify.txt
+      rewritten in copy: halfk23full_464/raw/verify.txt
+      rewritten in copy: halfk24close_505/raw/verify.txt
+      rewritten in copy: halfk24prune_493/raw/verify.txt
+      rewritten in copy: highcoset489/raw/verify.txt
+      rewritten in copy: horizonfree476/raw/verify.txt
+      rewritten in copy: hundreds501/raw/verify.txt
+      rewritten in copy: kappasum459/raw/verify.txt
+      rewritten in copy: key2audit400/raw/scoreboard_verify.txt
+      rewritten in copy: key3golden415/raw/alpha_B32.txt
+      rewritten in copy: key3golden415/raw/alpha_B32P.txt
+      rewritten in copy: key3golden415/raw/alpha_B52.txt
+      rewritten in copy: key3lca414/raw/harness.txt
+      rewritten in copy: key3lca414/raw/namescan.txt
+      rewritten in copy: key5arena450/raw/verify.txt
+      rewritten in copy: key6milestone500/raw/key6_full.txt
+      rewritten in copy: key6milestone500/raw/verify.txt
+      rewritten in copy: kinlattice498/raw/verify.txt
+      rewritten in copy: logoracle460/raw/verify.txt
+      rewritten in copy: lootbox474/raw/verify.txt
+      rewritten in copy: lootbox504/raw/verify.txt
+      rewritten in copy: masssplit445/raw/verify.txt
+      rewritten in copy: nafpoly487/raw/verify.txt
+      rewritten in copy: openpiece494/raw/verify.txt
+      rewritten in copy: overlap458/raw/verify.txt
+      rewritten in copy: pairchain432/raw/E_analysis.txt
+      rewritten in copy: pairchain432/raw/P0_kernel.txt
+      rewritten in copy: pairtrans470/raw/verify.txt
+      rewritten in copy: parkfree467/raw/verify.txt
+      rewritten in copy: r5clash481/raw/verify.txt
+      rewritten in copy: r5zero451/raw/verify.txt
+      rewritten in copy: ray16_483/raw/verify.txt
+      rewritten in copy: reach65537_456/raw/P0_reach.json
+      rewritten in copy: reach65537_456/raw/verify.txt
+      rewritten in copy: readonlygate472/raw/verify.txt
+      rewritten in copy: resabovehalf_465/raw/verify.txt
+      rewritten in copy: reson98_496/raw/P0_mirror.txt
+      rewritten in copy: reson98_496/raw/verify.txt
+      rewritten in copy: rho4shot477/raw/verify.txt
+      rewritten in copy: seamcheck480/raw/seam55_full.txt
+      rewritten in copy: seamcheck480/raw/verify.txt
+      rewritten in copy: seampaper473/raw/verify.txt
+      rewritten in copy: seampaper_v2_502/raw/texcheck.txt
+      rewritten in copy: seampaper_v2_502/raw/verify.txt
+      rewritten in copy: signalign448/raw/verify.txt
+      rewritten in copy: sixbit480_486/raw/verify.txt
+      rewritten in copy: sixbitclose_506/raw/verify.txt
+      rewritten in copy: sixbitw3_457/raw/verify.txt
+      rewritten in copy: softtree441/raw/verify.txt
+      rewritten in copy: streambeam497/raw/verify.txt
+      rewritten in copy: swapgap466/raw/verify.txt
+      rewritten in copy: tankdisp435/raw/E2_lookahead.txt
+      rewritten in copy: tankdisp435/raw/P0_analysis.txt
+      rewritten in copy: twobit10board_485/raw/verify.txt
+      rewritten in copy: twobit10split_454/raw/verify.txt
+      rewritten in copy: twobit8inhom_455/raw/verify.txt
+      rewritten in copy: woodshop444/raw/CTRL_harness_selftest.txt
+      rewritten in copy: woodshop444/raw/P0_namescan.txt
+      rewritten in copy: woodshop444/raw/verify.txt
+      rewritten in copy: wordrad440/raw/P0_splits.txt
+      created in copy:   pairtrans470/scripts/verify470_doctored.py
+   bytecode in the real tree: 3 pre-existing .pyc entries, 0 new
+E. comparer self-test: one-byte edit caught ['f3'], timestamp-only touch caught ['f1'] -> OK
+CLEAN GATE: 1947 / 1947 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x3 -> PASSED  (305 s)

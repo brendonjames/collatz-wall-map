@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/project-files/mitm3way520/scripts/ladder520.py", line 32, in <module>
+    assert (r0 + sum(D[t] for t in range(K - 1) if mask >> t & 1)) % M == r
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

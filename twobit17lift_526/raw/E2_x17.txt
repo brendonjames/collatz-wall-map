@@ -1,0 +1,46 @@
+lens 26113: 2-clock 13056, 3-clock 4352, t-period at L = 124416: 17, sub-lifts per slot over t mod 1536: 17; 2-clock divides 2^9 3^6 17: True
+lens 350318593: 2-clock 39168, 3-clock 4491264, t-period at L = 124416: 2924, sub-lifts per slot over t mod 1536: 731; 2-clock divides 2^9 3^6 17: True
+lens 2439069697: 2-clock 39168, 3-clock 406511616, t-period at L = 124416: 264656, sub-lifts per slot over t mod 1536: 16541; 2-clock divides 2^9 3^6 17: True
+
+PART 1: 5 one-copy ALIVE class-mode splits in 454 (all samples t = 0: True)
+  state ('M', 0, 0) y = 10: ghost integers m = 0, i = 23: exact identity True; holds at all three x17 lenses with t = 1536*17*period: True
+  state ('M', 1, 1) y = 10: ghost integers m = 1, i = 24: exact identity True; holds at all three x17 lenses with t = 1536*17*period: True
+  state ('M', 1, 124415) y = 10: ghost integers m = 1, i = 24: exact identity True; holds at all three x17 lenses with t = 1536*17*period: True
+  state ('M', 2, 3) y = 10: ghost integers m = 3, i = 24: exact identity True; holds at all three x17 lenses with t = 1536*17*period: True
+  state ('M', 2, 373245) y = 10: ghost integers m = 3, i = 24: exact identity True; holds at all three x17 lenses with t = 1536*17*period: True
+  twins rebuilt exactly and blind at every x17 lens: 5/5
+
+PART 2: 26 four-copy ALIVE witnesses in 454 fixed-i ledgers (i = 1..9)
+  i = 1 state ('M', 1, 23) Y = [9, 11, 12, 14] t = (0, 0, 0, 0): 26113 fits 57 (exp 54.4), 350318593 fits 13893 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 340655 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 10, 12, 14] t = (0, 0, 0, 0): 26113 fits 41 (exp 54.4), 350318593 fits 13930 (exp 13856.6), joint 3 (exp 0.5), 2439069697 extension FOUND after 14556 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 10, 11, 14] t = (0, 0, 0, 0): 26113 fits 45 (exp 54.4), 350318593 fits 13681 (exp 13856.6), joint 2 (exp 0.5), 2439069697 extension FOUND after 16463 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 10, 11, 12] t = (0, 0, 0, 0): 26113 fits 51 (exp 54.4), 350318593 fits 13782 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 106239 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 9, 12, 14] t = (0, 0, 0, 0): 26113 fits 40 (exp 54.4), 350318593 fits 13748 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 734534 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 9, 11, 14] t = (0, 0, 0, 0): 26113 fits 63 (exp 54.4), 350318593 fits 13866 (exp 13856.6), joint 3 (exp 0.5), 2439069697 extension FOUND after 9207 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 9, 11, 12] t = (0, 0, 0, 0): 26113 fits 66 (exp 54.4), 350318593 fits 13782 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 289849 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 9, 10, 14] t = (0, 0, 0, 0): 26113 fits 47 (exp 54.4), 350318593 fits 13893 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 22467 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 9, 10, 12] t = (0, 0, 0, 0): 26113 fits 40 (exp 54.4), 350318593 fits 13605 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 75618 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [9, 9, 10, 11] t = (0, 0, 0, 0): 26113 fits 63 (exp 54.4), 350318593 fits 13785 (exp 13856.6), joint 3 (exp 0.5), 2439069697 extension FOUND after 111137 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 12, 14] t = (0, 0, 0, 0): 26113 fits 59 (exp 54.4), 350318593 fits 13976 (exp 13856.6), joint 3 (exp 0.5), 2439069697 extension FOUND after 7383 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 11, 14] t = (0, 0, 0, 0): 26113 fits 60 (exp 54.4), 350318593 fits 13911 (exp 13856.6), joint 2 (exp 0.5), 2439069697 extension FOUND after 147937 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 11, 12] t = (0, 0, 0, 0): 26113 fits 54 (exp 54.4), 350318593 fits 13896 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 29058 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 10, 14] t = (0, 0, 0, 0): 26113 fits 49 (exp 54.4), 350318593 fits 13846 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 802953 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 10, 12] t = (0, 0, 0, 0): 26113 fits 66 (exp 54.4), 350318593 fits 13799 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 381213 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 10, 11] t = (0, 0, 0, 0): 26113 fits 51 (exp 54.4), 350318593 fits 13792 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 11717 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 9, 14] t = (0, 0, 0, 0): 26113 fits 57 (exp 54.4), 350318593 fits 13678 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 105532 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 9, 12] t = (0, 0, 0, 0): 26113 fits 55 (exp 54.4), 350318593 fits 13904 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 99070 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 9, 11] t = (0, 0, 0, 0): 26113 fits 37 (exp 54.4), 350318593 fits 13969 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 68528 trials; rechecks True, True, True, True
+  i = 1 state ('M', 1, 23) Y = [7, 9, 9, 10] t = (0, 0, 0, 0): 26113 fits 63 (exp 54.4), 350318593 fits 14043 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 139749 trials; rechecks True, True, True, True
+  i = 3 state ('M', 1, 11) Y = [5, 5, 5, 7] t = (144, 144, 36, 36): 26113 fits 70 (exp 54.4), 350318593 fits 13480 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 108076 trials; rechecks True, True, True, True
+  i = 3 state ('M', 1, 11) Y = [6, 6, 6, 7] t = (204, 1386, 36, 42): 26113 fits 60 (exp 54.4), 350318593 fits 14036 (exp 13856.6), joint 0 (exp 0.5), 2439069697 extension FOUND after 110402 trials; rechecks True, True, None, True
+  i = 3 state ('M', 1, 11) Y = [6, 6, 6, 6] t = (72, 72, 36, 36): 26113 fits 97 (exp 54.4), 350318593 fits 13969 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 528748 trials; rechecks True, True, True, True
+  i = 7 state ('M', 0, 8) Y = [6, 6, 6, 7] t = (144, 750, 6, 132): 26113 fits 46 (exp 54.4), 350318593 fits 13931 (exp 13856.6), joint 0 (exp 0.5), 2439069697 extension FOUND after 507830 trials; rechecks True, True, None, True
+  i = 8 state ('M', 3, 746505) Y = [4, 4, 6, 6] t = (72, 1296, 180, 372): 26113 fits 68 (exp 54.4), 350318593 fits 13999 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 186247 trials; rechecks True, True, True, True
+  i = 9 state ('M', 0, 8) Y = [8, 8, 10, 10] t = (72, 144, 180, 372): 26113 fits 63 (exp 54.4), 350318593 fits 13945 (exp 13856.6), joint 1 (exp 0.5), 2439069697 extension FOUND after 428865 trials; rechecks True, True, True, True
+
+COUNTING (expected extensions of one old-board witness, k lifted slots, 17 m-lifts):
+  k = 1: lens 26113 0.0111, 350318593 3.55e-05, 2439069697 0.000115, all three jointly 5.42e-16
+  k = 2: lens 26113 0.188, 350318593 0.0259, 2439069697 1.91, all three jointly 3.85e-10
+  k = 3: lens 26113 3.2, 350318593 19, 2439069697 3.15e+04, all three jointly 0.000274
+  k = 4: lens 26113 54.4, 350318593 1.39e+04, 2439069697 5.22e+08, all three jointly 195
+  k = 5: lens 26113 924, 350318593 1.01e+07, 2439069697 8.63e+12, all three jointly 1.39e+08

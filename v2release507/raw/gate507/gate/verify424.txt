@@ -1,0 +1,12 @@
+[PASS] convergent brackets all alternate correctly; 3000-digit reach
+[PASS] 683@i=15: only the ghost (26,14) below 10^3000
+[PASS] 65@i=23: only the ghost (29,15) below 10^3000
+[PASS] targets D recomputed from the ghosts
+[PASS] lethal control: ghost passes, shifted fake fails
+[PASS] 65 rest>=15: 6561 pairs, ghost inside
+[PASS] 65 both 15s lifted: 59049 pairs
+[PASS] 683: 729 pairs, ghost inside
+[PASS] harness294 selftest
+[PASS] namescan411 on build424.md
+
+10/10 checks passed

@@ -1,0 +1,21 @@
+[PASS] P0: per-step coin masses at x = 1/4: min over coins = (1+x) x^2 (coin 3), mean = (1+x)^3/4
+[PASS] P0: per-step coin masses at x = 16/49: min over coins = (1+x) x^2 (coin 3), mean = (1+x)^3/4
+[PASS] P0: slack factor q = theta/(4 gamma) < 1 exactly when theta < theta* = 4 gamma (grid)
+[PASS] P0: root step Z_1/Z_0 = (1+x) x^2 on every machine (root image 0 has coin 3)
+[PASS] P0: B32 tail gamma (d >= 10): 0.3948 at x = 1/4 (theta* = 1.579), 0.5274 at 16/49 (theta* = 2.110): theta* in (1, 2) and (2, 2.3)
+[PASS] P0: theta = 2 drain sum keeps growing on B32 at x = 1/4 (2 > theta* = 1.58) and decays at x = 16/49 (2 < theta* = 2.11)
+[PASS] P0: theta = 1 drain sums are bounded and not growing at the end (last-5 factor < 1) on B32, B52, both tilts
+[PASS] P0: B32P injection maxima grow by exactly x4 per shell for r = 5..15 (theta = 4 >= theta*)
+[PASS] P0: B32 / B52 injection maxima never exceed 16.4 and vanish by r = 15 (top rung of the ladder)
+[PASS] P0: drain identity re-checked coefficientwise at 12 (d, r) pairs on B32 and B32P
+[PASS] E1: 40 (machine, k, r) worst-ancestor runs recorded (k + r <= 7)
+[PASS] E1: worst-ancestor ratio stays >= 0.75 * 4^r for every k (no fiber cap below 4^r on either machine)
+[PASS] E1: residue-average ratio is the same constant 61/64 on both machines for every (k, r)
+[PASS] E1: fresh pure-Python k = 1, r = 1 worst ratio on B32 = 5 (= 5, matching the C engine)
+[PASS] E2: k = 2 profile certificate closes 26/26 on B32 and B52, 3/26 on B32P (512 regression shape)
+[PASS] E2: B32 sits inside the robustness radius delta* = 0.0754 at every depth d = 16..26
+[PASS] E2: B32P is outside the radius at every depth (cell TV >= 0.5)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build514.md: 0 hits
+
+verify514: 19 PASS, 0 FAIL

@@ -1,0 +1,14 @@
+[PASS] seam55_check.py --verify --full: 48/48 (target >= 30/30)
+[PASS] referee exit code 0
+[PASS] lock S475: 6 PASS, 0 FAIL
+[PASS] lock S476: 4 PASS, 0 FAIL
+[PASS] lock S477: 5 PASS, 0 FAIL
+[PASS] lock S478: 8 PASS, 0 FAIL
+[PASS] lock S479: 7 PASS, 0 FAIL
+[PASS] lock L-: 6 PASS, 0 FAIL
+[PASS] lock A-: 11 PASS, 0 FAIL
+[PASS] Key 5.0 arena (key5arena450) still 55/55 inside the seam run
+[PASS] fast mode (no --full) also passes clean
+[PASS] fast mode CPU 0.19 s < 30 s
+
+verify480: 12 PASS, 0 FAIL

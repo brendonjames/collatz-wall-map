@@ -1,0 +1,14 @@
+[PASS] P0: 87 coset cells, every residue inside the lift set
+[PASS] P0: <2> mod p^j = all lifts (p = 3, 5, 7, 17 at three depths); 343-coverage 0.980 at t = 20
+[PASS] E1 live: streaming census for p = 5, 7 to t = 24 reproduces raw/E1_U5.txt, raw/E1_U7.txt line by line
+[PASS] E1: U_5(32) = 3,370,675,156 and U_5(31) = 1,690,682,046
+[PASS] E1: U_7(31) = 1,684,323,867
+[PASS] E1 analysis live rerun; both p agree with 402 to t = 26
+[PASS] E1: beta_5(32) = 1.99368; mu decays geometrically -> beta -> 2
+[PASS] E2 live rerun reproduces raw/E2_birthday.txt
+[PASS] E2: static ratios 0.545 / 0.835 reproduced; mod p^2 birthday prices 0.866 / 0.810
+[PASS] lethal controls C1-C4 (5/5)
+[PASS] harness294 selftest
+[PASS] namescan411 on build443.md
+
+12/12 checks passed

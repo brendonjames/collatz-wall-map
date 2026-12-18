@@ -1,0 +1,39 @@
+slice [187e15, 188e15) lower : engine Tmax 119, overflow 2, cands+ovf 2, wall 42.556 s; best T_cell 124 (m 187073443959887366), best T* 120 (m 187792983848995408); T* exact in slice: True
+slice [187e15, 188e15) mirror: engine Tmax 119, overflow 3, cands+ovf 3, wall 43.476 s; best T_cell 124 (m 187349913091533935), best T* 119 (m 187349913091533935); T* exact in slice: False
+slice [274e15, 275e15) lower : engine Tmax 118, overflow 3, cands+ovf 3, wall 43.164 s; best T_cell 122 (m 274824295429827840), best T* 117 (m 274824295429827840); T* exact in slice: False
+slice [274e15, 275e15) mirror: engine Tmax 118, overflow 6, cands+ovf 6, wall 44.502 s; best T_cell 123 (m 274792962368300842), best T* 117 (m 274530902385565899); T* exact in slice: False
+slice [361e15, 362e15) lower : engine Tmax 117, overflow 3, cands+ovf 3, wall 42.473 s; best T_cell 120 (m 361394344125710264), best T* 116 (m 361127476106289749); T* exact in slice: False
+slice [361e15, 362e15) mirror: engine Tmax 117, overflow 3, cands+ovf 3, wall 42.535 s; best T_cell 118 (m 361033302206358378), best T* 115 (m 361033302206358378); T* exact in slice: False
+slice [448e15, 449e15) lower : engine Tmax 116, overflow 4, cands+ovf 4, wall 43.468 s; best T_cell 125 (m 448904591914733517), best T* 123 (m 448904591914733517); T* exact in slice: True
+slice [448e15, 449e15) mirror: engine Tmax 116, overflow 8, cands+ovf 8, wall 43.512 s; best T_cell 128 (m 448276190810486779), best T* 126 (m 448276190810486779); T* exact in slice: True
+slice [535e15, 536e15) lower : engine Tmax 116, overflow 4, cands+ovf 4, wall 44.674 s; best T_cell 121 (m 535391021744786910), best T* 115 (m 535391021744786910); T* exact in slice: False
+slice [535e15, 536e15) mirror: engine Tmax 116, overflow 4, cands+ovf 4, wall 44.857 s; best T_cell 118 (m 535167192314157658), best T* 115 (m 535569847604167082); T* exact in slice: False
+slice [622e15, 623e15) lower : engine Tmax 116, overflow 4, cands+ovf 4, wall 42.659 s; best T_cell 122 (m 622310624956055046), best T* 117 (m 622464083055411200); T* exact in slice: False
+slice [622e15, 623e15) mirror: engine Tmax 116, overflow 4, cands+ovf 4, wall 43.536 s; best T_cell 121 (m 622293562861566002), best T* 116 (m 622458236182684977); T* exact in slice: False
+slice [709e15, 710e15) lower : engine Tmax 115, overflow 11, cands+ovf 11, wall 42.698 s; best T_cell 131 (m 709531661793264789), best T* 129 (m 709531661793264789); T* exact in slice: True
+slice [709e15, 710e15) mirror: engine Tmax 114, overflow 9, cands+ovf 9, wall 43.874 s; best T_cell 122 (m 709792606648702378), best T* 119 (m 709615940402074145); T* exact in slice: False
+slice [796e15, 797e15) lower : engine Tmax 115, overflow 5, cands+ovf 5, wall 43.351 s; best T_cell 124 (m 796831621191512696), best T* 117 (m 796831621191512696); T* exact in slice: False
+slice [796e15, 797e15) mirror: engine Tmax 115, overflow 6, cands+ovf 6, wall 43.670 s; best T_cell 125 (m 796548197601933991), best T* 123 (m 796548197601933991); T* exact in slice: True
+slice [883e15, 884e15) lower : engine Tmax 115, overflow 9, cands+ovf 9, wall 42.087 s; best T_cell 127 (m 883546602215072990), best T* 119 (m 883546602215072990); T* exact in slice: False
+slice [883e15, 884e15) mirror: engine Tmax 115, overflow 5, cands+ovf 5, wall 42.834 s; best T_cell 123 (m 883844190115812657), best T* 118 (m 883196329654784959); T* exact in slice: False
+slice [970e15, 971e15) lower : engine Tmax 114, overflow 12, cands+ovf 12, wall 43.102 s; best T_cell 122 (m 970088735615885184), best T* 119 (m 970088735615885184); T* exact in slice: False
+slice [970e15, 971e15) mirror: engine Tmax 114, overflow 8, cands+ovf 8, wall 43.927 s; best T_cell 121 (m 970350138826313889), best T* 119 (m 970350138826313889); T* exact in slice: False
+new slices: best T_cell 131 (m 709531661793264789, mir 0), best T* 129 (m 709531661793264789, mir 0)
+decade-18 certified lower bounds after 471 + 499 + 539: T_cell >= 137, T* >= 134
+gap T_cell - T* (always >= 2):
+  decade 12 lower champion m 704731028141: T_cell 99, T* 95, gap 4
+  decade 12 upper champion m 521039458986: T_cell 94, T* 83, gap 11
+  decade 13 lower champion m 8255931584461: T_cell 106, T* 97, gap 9
+  decade 13 upper champion m 6634524549298: T_cell 97, T* 92, gap 5
+  decade 14 lower champion m 62715017180782: T_cell 109, T* 102, gap 7
+  decade 14 upper champion m 71509897448950: T_cell 110, T* 107, gap 3
+  decade 15 lower champion m 119619616250377: T_cell 120, T* 116, gap 4
+  decade 15 upper champion m 439517084040081: T_cell 115, T* 109, gap 6
+  decade 16 upper champion m 6190973126888191: T_cell 124, T* 121, gap 3
+  decade 17 upper champion m 11543175822776481: T_cell 123, T* 114, gap 9
+  decade champions 12..17 (10 cells with a sweep file): gap law 3: 2, 4: 2, 5: 1, 6: 1, 7: 1, 9: 2, 11: 1; mean gap 6.10
+  decade-17 mirror, every cell with T_cell >= 118 (471's list): 322 cells, share gap 2 = 0.143, gap 3 = 0.146, gap >= 4 = 0.711, mean 5.11
+  decade-17 mirror, T_cell >= 126: 25 cells, share gap 2 = 0.280, gap 3 = 0.120, gap >= 4 = 0.600, mean 4.44
+  new decade-18 slices, every cell with T_cell >= 122: 21 cells, share gap 2 = 0.238, gap 3 = 0.048, gap >= 4 = 0.714, mean 4.76
+  new decade-18 slices, every cell with T_cell >= 124: 10 cells, share gap 2 = 0.400, gap 3 = 0.000, gap >= 4 = 0.600, mean 4.40
+  pooled deep cells: share gap 2 = 0.149 (380 all-cells baseline 0.386)

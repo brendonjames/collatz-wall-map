@@ -1,0 +1,1014 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{tabularx}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Brendon James Thomson},pdftitle={The Bi-Ended Carry Seam (Version 2)},
+  pdfsubject={Concept DOI 10.5281/zenodo.25303789; version 1 DOI 10.5281/zenodo.25303790}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Cthree}{\mathcal{C}_3}
+\newcommand{\wt}{\operatorname{wt}_3}
+\newcommand{\PROVED}{\textsf{[PROVED]}}
+\newcommand{\CA}{\mbox{\textsf{[COMPUTER-ASSISTED]}}}
+\newcommand{\MEAS}{\textsf{[MEASURED]}}
+\newcommand{\COND}{\textsf{[CONDITIONAL]}}
+\newcommand{\HEUR}{\textsf{[HEURISTIC]}}
+\newcommand{\OPEN}{\textsf{[OPEN]}}
+
+\title{The Bi-Ended Carry Seam:\\
+Four Structural No-Go Theorems for Decoupled Valuations,\\
+a Counterfeit-Twin Gauntlet, and a Ledger\\
+of Unconditional Closures in the $\{2,3\}$ Carry Problems\\[4pt]
+\large Version 2}
+\author{Brendon James Thomson\\[2pt]\small{Workshop builds 278--506; version 2 assembled at build 502, release edition at build 507}\\[2pt]
+\small{Concept DOI \texttt{10.5281/zenodo.25303789}; version 1: \texttt{10.5281/zenodo.25303790}}}
+\date{17 December 2026}
+
+\begin{document}
+\setlength{\emergencystretch}{3em}
+\tolerance=600
+\maketitle
+
+\begin{abstract}
+We study a family of integer machines that mix multiplication by a power of $3$ with
+division by a power of $2$: the $3x+1$ parity map, the two-letter relay
+$B_{3,2}$ ($y\mapsto(9y+5)/8$ on $y\equiv 3 \bmod 8$, $y\mapsto (9y+9)/8$ on $y\equiv 7\bmod 8$),
+the base-$3/2$ half tube, and the question of which powers $2^n$ have only the
+ternary digits $0$ and $1$ (problem \#406).
+Each instance has the same shape: a start $x$ carries about $m^*=\lceil \log_q x\rceil$
+input digits, the machine eats them from one end while producing carries at the other,
+and everything that is still open lives in the interior carry chains that cross the
+point where the input runs out. We call that point the \emph{seam}.
+We prove that every tool which reads the three valuations $|x|_\infty$, $|x|_2$, $|x|_3$
+separately is blind to those chains, and we make this precise as four structural
+no-go theorems: product-modulus surjectivity with digit-sum optimality,
+the deterministic $3$-adic countdown, the real-shadow overlap wall for contraction ratio
+above $1/2$, and the rational-cycle reduction with pointwise ghost immunity.
+We then describe a falsification gauntlet of counterfeit twins (machines that share every
+decoupled statistic of the real ones but provably do something different) and the
+hierarchy of keys that pass it, ending at a seven-lock key that scores five locks
+by proof and six in the workshop count. Version~2 rebuilds the two half-locks from exact parts:
+a lattice identity and a switch refund that price every post-seam word at exactly $3K-1$ bits,
+a horizon-free block factor, a $\rho^4$ shot-noise bound, and a proved pre-seam size cap.
+Finally we record the unconditional closures obtained along the way:
+$\wt(2^n)\ge 52$ and $\wt(2^n)\le D-12$ for every $n>8$ (computer-assisted),
+at least $18$ zeros below the top trit on the $2^8$ shadow ray,
+exactly $22$ solutions of the six-bit, three-trit equation,
+the half tube empty on $[1,10^{18})$, its deepest walk at $24$ binary ones ($H_{\max}(24)=275$), the closed tube constant to $70$ proved decimals,
+the forbidden gaps $\Delta\ne 12,15$, the identity
+$w(n)\le (1+o(1))\,n/\log_2\log_2 n$ for $\{2,3\}$-unit decompositions,
+a mirror-tube decade-$17$ record, an open growth rate above $q/2$ on the $5/4$, $7/4$ and $9/8$ tubes,
+and the swap gap $d_0\ge 3$ exactly on every slice to $L=5000$.
+Every claim carries one of six status tags, and every number is replayed by a live gate
+of $1{,}947$ checks that runs against a scratch copy of the archive and
+leaves the archive byte-for-byte untouched.
+\end{abstract}
+
+\tableofcontents
+
+\section*{What is new in version 2}
+\addcontentsline{toc}{section}{What is new in version 2}
+
+Version~1 (\texttt{doi:10.5281/zenodo.25303790}) was assembled at build 473 from builds 278--472.
+This version adds builds 475--506. The thesis, the four no-go theorems and the gauntlet are
+unchanged. What changed:
+\begin{itemize}
+\item \textbf{Key 6.0} (Section~\ref{sec:key6}): the post-seam half-lock now rests on an exact lattice
+identity, a word--class bijection and a switch-refund law; the pre-seam half-lock on a horizon-free
+block factor, a $\rho^4$ shot-noise bound and a proved size cap. The score is unchanged at
+strict $5/7$, workshop $6/7$, and both open sentences are restated in sharper form.
+\item \textbf{\#406:} the weight floor moves from $50$ to $52$ (all $9{,}323$ open cells certified);
+the $2^8$ shadow ray floor moves from $16$ to $18$ zeros; the six-bit, three-trit equation is closed in all of $\N^9$
+with exactly $22$ solutions, the largest $4{,}785{,}157$ (builds 486, 506); the signed reach polynomials $1{,}761$ and $8{,}193$ hold for every even $n$.
+\item \textbf{Tubes:} open growth exceeds $q/2$ on $5/4$, $7/4$, $9/8$; every open word is one interval on
+$5/4$ and $9/8$; the on-chain birth law is proved; the deepest walk among all $185{,}802{,}869{,}624$ starts with
+$24$ binary ones is exactly $H_{\max}(24)=275$ (builds 493, 505); $33$ decade-$18$ slices are now resolved.
+\item \textbf{Rung 3a:} the window half of the all-depth overlap lemma is a theorem.
+\item \textbf{$\{2,3\}$ units and the swap gap:} the largest-gap formula needs no computer step;
+$w_{\min}(2^n)\ge 9$ for $n=65..84$; $d_0\ge 3$ by size on a fixed share of all slices, and exactly to $L=5000$.
+\item \textbf{Corrections.} Two queue phrasings ran ahead of the archive and are stated here at their
+true strength: $c_{\rm closed}/c_{\rm open}<\infty$ remains \COND\ (build 494 narrows the condition but does
+not remove it), and $\tau^*_m$ is independently re-certified to $m=82$, with $m=83..86$ resting on one certifier.
+\end{itemize}
+
+%======================================================================
+\section{Introduction and the bi-ended seam thesis}
+%======================================================================
+
+\subsection{Four machines, one shape}
+
+All four objects below are built from two moves: multiply by a power of $3$
+(or by $9$, or by $3/2$), and strip a power of $2$. They are the ones the workshop
+returned to most often, and they are the ones whose open questions this paper is about.
+
+\begin{enumerate}
+\item \textbf{The $3x+1$ parity map.} $T(x)=x/2$ for even $x$, $T(x)=(3x+1)/2$ for odd $x$.
+The open question is that every positive orbit reaches $1$.
+\item \textbf{The relay $B_{3,2}$.} On odd residues mod $8$ it has two letters,
+\[
+L:\ y\equiv 3 \ (8)\ \mapsto\ \tfrac{9y+5}{8},\qquad
+L':\ y\equiv 7 \ (8)\ \mapsto\ \tfrac{9y+9}{8},
+\]
+and every other residue ends the relay. A \emph{relay} is a maximal run of letters.
+The open question is that no positive start relays forever.
+More generally the $(e_3,e_7)$ family replaces $(5,9)$ by any offsets with
+$e_3\equiv 5$, $e_7\equiv 1 \pmod 8$; the control $B32P$ uses $(+5,-7)$.
+\item \textbf{The base-$3/2$ half tube.} Start from a real $\xi\ge 1$ and multiply by $3/2$;
+the orbit \emph{survives} while its fractional part stays in $[0,1/2)$ (the open tube) or
+$[0,1/2]$ (the closed tube). The question is whether some integer cell survives forever.
+\item \textbf{Problem \#406.} Let $\Cthree$ be the set of non-negative integers whose ternary
+digits are all $0$ or $1$. Is $2^n\in\Cthree$ only for $n\in\{0,2,8\}$, that is for
+$1$, $4$ and $256$? Here $\wt(x)$ counts the $1$-trits of $x$ and $D$ is its trit length.
+\end{enumerate}
+
+In each case a start $x$ is a finite string of input digits in one base, of length about
+$m^*=\lceil\log_q x\rceil$ for the relevant base $q$. The machine reads that string from
+the bottom (the $2$-adic end) while its multiplier pushes carries up from below and
+grows the number from the top (the archimedean end).
+
+\subsection{The seam}
+
+\begin{definition}[seam]
+For a start $x$ of a machine with input base $q$, the \emph{seam} is the step index
+$m^*(x)=\lceil \log_q x\rceil$ at which the input digits of $x$ are exhausted.
+Steps before $m^*$ are \emph{pre-seam}: each one consumes a fresh input digit.
+Steps after $m^*$ are \emph{post-seam}: the orbit runs only on carries that it
+generated itself.
+\end{definition}
+
+On $B_{3,2}$ this split is exact. A step from $y\equiv 3 \pmod 4$ is \emph{free}: it needs no
+new input digit. The workshop proved the post-seam identity
+\begin{equation}\label{eq:freerun}
+L-n=\operatorname{freerun}(y_n)\qquad\text{(build 418)}\ \PROVED,
+\end{equation}
+where $L$ is the relay length, $n$ the number of input-consuming steps and
+$\operatorname{freerun}(y)$ the length of the free run from $y$.
+So the relay length is exactly ``input digits eaten'' plus ``coasting on carries''.
+
+\subsection{Three meters, each reading one end}
+
+There are three natural sizes of a rational number $x=\pm 2^a3^b u/v$ with $\gcd(uv,6)=1$:
+the real size $|x|_\infty$, the $2$-adic size $|x|_2=2^{-a}$, and the $3$-adic size
+$|x|_3=3^{-b}$. Their product over all places is $1$ on nonzero rationals; on one step of
+$B_{3,2}$ the factors are $9/8$ (real growth), $1/9$ ($3$-adic shrink) and $8$ ($2$-adic growth),
+and these multiply to exactly $1$ (build 393).
+
+Each meter sees one end of the digit string:
+\begin{itemize}
+\item $|x|_\infty$ sees the \emph{top}: how many digits there are, and the leading ones.
+\item $|x|_2$ sees the \emph{bottom} in base $2$: the low bits that decide the next letter.
+\item $|x|_3$ sees the \emph{bottom} in base $3$: the low trits.
+\end{itemize}
+None of them sees the middle. And the middle is where the action is, because a carry
+started at the bottom of the binary string can run up through the interior, cross the seam,
+and arrive at the top in a different base.
+
+\begin{quote}
+\textbf{The bi-ended seam thesis.} Any argument built from statistics of the three meters
+taken one at a time, or from any function of the low digits in one base together with the
+size, loses the interior base-changing carry chains that cross $m^*$. Those chains are the
+only place where a positive counterexample could hide. \HEUR
+\end{quote}
+
+The thesis is a heuristic as a whole. What this paper proves are four sharp instances
+of it (Section~\ref{sec:nogo}): four standard ways of decoupling the meters, each one
+shown to be blind in a precise sense, with a witness.
+
+\subsection{Status tags}
+
+Every claim in this paper carries exactly one of six tags.
+\begin{center}
+\begin{tabularx}{\linewidth}{lY}
+\toprule
+Tag & Meaning\\
+\midrule
+\PROVED & a complete argument, written out by hand\\
+\CA & a finite exact computation, replayable from the archive\\
+\MEAS & an exact or numerical measurement with no claim beyond its range\\
+\COND & proved from a stated unproved hypothesis\\
+\HEUR & a model prediction, not a proof\\
+\OPEN & not settled\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Build numbers in parentheses point to the workshop folder that holds the script,
+the raw output and the verifier.
+
+\subsection{The empty cell}
+
+The headline has not changed in two hundred builds: \textbf{no build broke the wall}.
+The two statements that remain open are both pointwise forward statements about an
+aperiodic orbit:
+\begin{enumerate}
+\item there is no unbounded family of $n$ with $2^n\in\Cthree$ (\#406), and
+\item every $B_{3,2}$ relay from a positive integer is finite.
+\end{enumerate}
+Everything below is either a wall around that cell (Sections~\ref{sec:nogo}
+and~\ref{sec:gauntlet}) or a closed slice of it (Section~\ref{sec:closures}).
+
+%======================================================================
+\section{Four structural no-go theorems for decoupled tools}\label{sec:nogo}
+%======================================================================
+
+\subsection{Product-modulus surjectivity and digit-sum optimality}
+
+The first decoupling is to work modulo something. A congruence argument looks at the
+low digits in one base, possibly several moduli at once, and hopes to find a residue
+that no counterexample can occupy. We show that for the digit-sum questions behind
+\#406 there is no such residue at any weight, and that the window potentials that
+would have played the role of an invariant vanish identically.
+
+\paragraph{Window potentials.}
+For a base $B$, a radius $r\ge1$ and a weight function $w$ on length-$r$ digit windows with
+$w(0^r)=0$, put
+\[
+\Psi(x)=\sum_{\text{windows } u \text{ of the zero-padded base-}B\text{ digits of } x} w(u).
+\]
+Two facts hold for every such sum: the shift law $\Psi(Bx)=\Psi(x)$, and gap additivity
+$\Psi(B^K y+z)=\Psi(y)+\Psi(z)$ whenever $z<B^{K-r+1}$. Call $\Psi$ \emph{doubling-invariant}
+at $W$ if $\Psi(2^Wx)=\Psi(x)$ for every $x\ge 1$.
+
+\begin{theorem}[base dichotomy, builds 323, 336, 362]\label{thm:dichotomy}
+Let $B\ge 2$, $r\ge 1$, $W\ge 1$.
+\begin{enumerate}
+\item If $B$ is not a power of $2$, every doubling-invariant window potential is
+identically zero. \PROVED
+\item If $B=2^k$, the doubling-invariant potentials form a space of dimension
+$(2^{\gcd(W,k)}-1)B^{r-1}$. \PROVED\ (dimension formula \MEAS\ exactly and then proved in build 362)
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Mechanism]
+\emph{Even $B=2^vq$ with $q\ge 3$ odd.} Invariance under $\times 2^W$, combined with the shift
+law, gives invariance under $\times q^W$ for free. Two powers $2^{a}$ and $q^{b}$ that agree
+in their leading digits produce, through gap additivity, two representations of the same
+potential that differ only in a carry; this forces every window weight to telescope to zero.
+
+\emph{Odd $B$.} Here $B^L-1$ is even, so multiplication by $2^W$ is not a permutation
+modulo $B^L-1$. Repeated doubling drains every multiple of $N=(B^L-1)/2^{v_2(B^L-1)}$ into
+the zero class, which makes the cyclic window sum periodic with period $N$. A function that
+is both periodic and gap-additive is zero. No near-coincidence of powers is used.
+
+\emph{Powers of $2$.} Both mechanisms fail at once: $B^L-1$ is odd (no drain) and $B$ has no
+odd factor (no complementary multiplier). The surviving invariants are counted directly.
+\end{proof}
+
+So no digit-window potential can serve as a meter for the empty cell, in any base that
+could possibly see the ternary side.
+
+\paragraph{The $2$-part sink.}
+The second piece is about the cyclic modulus $3^L-1$, the natural home of
+``$2^n$ modulo the period of $3$''.
+
+\begin{lemma}[build 394]\label{lem:sink}
+For even $L$, $v_2(3^L-1)=v_2(L)+2$; for odd $L$ it is $1$.
+In particular $2^9\mid 3^L-1$ exactly when $128\mid L$. \PROVED
+\end{lemma}
+
+\begin{proof}
+$3^2-1=8$, and $3^{2m}-1=(3^m-1)(3^m+1)$ where for odd $m$ the second factor is $4\cdot$odd and
+for even $m$ it is $2\cdot$odd; induct on $v_2(m)$.
+\end{proof}
+
+At $L=128$ the classes of the three anchors $1,4,256$ are evicted, but the sink only evicts
+classes below its own $2$-adic depth: $W(L)=\min_{n\ge 9}S_3(2^n\bmod 3^L-1)\le 8$ for every
+$L$ not divisible by $4096$, because the rays of $2^9,2^{10},2^{13}$ are untouched. \PROVED
+
+\begin{theorem}[product-modulus surjectivity, build 394]\label{thm:surj}
+For every $m$ and every $L$, the residues of $\{2^n\}$ modulo $3^m(3^L-1)$ map
+\emph{onto} the set of length-$m$ $\{0,1\}$ trit strings in the low $3^m$ part.
+Consequently no congruence on any product modulus of this form excludes $2^n\in\Cthree$
+at any prescribed weight. \PROVED
+\end{theorem}
+
+\begin{proof}[Mechanism]
+$2$ is a primitive root modulo $3^m$ for every $m$, so $2^n \bmod 3^m$ runs through every unit,
+and the $\{0,1\}$ strings of length $m$ that end in a $1$-trit are units. Build 394 shows that
+the coupling of the low part to the cyclic factor $3^L-1$ through the common exponent $n$ puts
+no restriction on the low $\{0,1\}$ trits: the image is the full product of the low
+$\{0,1\}$ strings with everything the cyclic factor allows.
+\end{proof}
+
+\begin{corollary}[digit-sum optimality]
+On the product modulus, the minimum digit sum of a residue class is attained by the
+$\{0,1\}$ representative whenever one exists, so the best a congruence lens can certify on
+a ray is the weight of its own $\{0,1\}$ representative. The sink trades the
+floor $148$ of the unsunk $L=72$ ray for $132$ at $L=128$. \PROVED\ (the trade is exact)
+\end{corollary}
+
+\begin{remark}
+This is the first face of the thesis: a congruence modulo $3^m(3^L-1)$ is a statement about
+the bottom trits ($|x|_3$) and the cyclic class, and both are surjective. What kills real
+cells in Section~\ref{sec:closures} is not a congruence but a \emph{lens}: a congruence that is
+lifted together with the size, so that it sees both ends at once.
+\end{remark}
+
+\subsection{The deterministic \texorpdfstring{$3$}{3}-adic shift}
+
+The second decoupling is to enlarge the ring: allow powers of $3$ in the denominator and hope
+that the extra room either produces a counterexample or forbids one.
+
+\begin{theorem}[$3$-adic countdown, build 393]\label{thm:countdown}
+On $B_{3,2}$, every step multiplies by $9$ and divides by $8$, and $8$ is a $3$-adic unit.
+So for a start $z_0$ with a power-of-$3$ denominator,
+\[
+v_3(z_t)=v_3(z_0)+2t\quad\text{until it reaches } 0,
+\]
+whatever letters are taken. Hence an infinite positive relay exists in $\Z[1/3]$ if and only
+if one exists in $\Z$. On $B_5$ the same holds in $\Z[1/5]$ with one $5$ per step. \PROVED
+\end{theorem}
+
+\begin{proof}
+Write the step as $z\mapsto (9z+e)/8$ with $e\in\{5,9\}$. If $v_3(z)=-k<0$ then
+$v_3(9z)=2-k$, adding the integer $e$ does not lower it while $2-k<0$ (and makes it $\ge 0$
+once $2-k\ge 0$), and dividing by $8$ does not change it. After $\lceil k/2\rceil$ steps the
+orbit is $3$-integral, and from then on it is an ordinary integer orbit.
+\end{proof}
+
+Seen $3$-adically the step is a contraction $z_{t+1}-g_\sigma=(9/8)(z_t-g_\sigma)$ toward the
+ghost of the current letter. So the $3$-adic meter carries no information at all about the
+future: it is a clock that counts down to zero and stops.
+
+\begin{proposition}[one kick bit, build 393]
+Write the real tube coordinate as $D_{t+1}=(9/8)D_t+k_t$. Then $k_t$ is an integer with
+$|k_t|\le 3$ off the exact gap edges, and
+$k_t=0$ if and only if the window integer's relay successor is legal.
+The unconstrained relay length of the window integer equals $1+$ the length of the run of
+zero kicks. \PROVED\ (checked on $23{,}318$ of $23{,}318$ steps of the deepest tube survivor \CA)
+\end{proposition}
+
+All the randomness of the relay lives in one $2$-adic bit per step. The $3$-adic side is
+deterministic; the real side is an affine contraction; only the bottom binary digit is free.
+
+\subsection{The real-shadow overlap wall}
+
+The third decoupling is to read only the archimedean meter: replace the integer orbit by
+its real shadow and hope that the real dynamics forces an exit.
+
+\begin{theorem}[real-shadow overlap wall, build 401]\label{thm:overlap}
+In the $\pm 2$ chart of $B_{3,2}$ the two backward letter maps send $[-2,2]$ onto
+$[-2,14/9]$ and $[-14/9,2]$. They have contraction ratio $8/9>1/2$, their images overlap on a
+middle stretch of width $28/9$, and their union is all of $[-2,2]$. Hence every real number
+in $[-2,2]$ has infinite $\pm2$ expansions, on average $(16/9)^k$ of them at depth $k$, and
+\textbf{no argument about real intervals can force a relay to exit}. \PROVED
+\end{theorem}
+
+\begin{proof}
+Two affine maps of ratio $\lambda$ with fixed points at the two ends of an interval $I$ cover
+$I$ exactly when $2\lambda\ge 1$; here $\lambda=8/9$. Covering means that every point has a
+preimage under at least one map, so the backward tree from every point is infinite, and the
+real limit set is the whole interval. Counting overlaps gives the $(2\lambda)^k=(16/9)^k$
+average branch count.
+\end{proof}
+
+\begin{corollary}
+Every exit of an integer relay is purely $8$-adic. Below $2^{30}$ the exit census is exact
+($268{,}435{,}454$ seeds, $0$ disagreements between the real twin's exit and the relay length)
+and exit times follow $(3/4)(1/4)^{k-1}$, which is \PROVED\ as a cylinder count wherever
+$8^k$ fits in the range. Re-entry after an exit is a memoryless fair coin
+($P=0.2499$) \MEAS.
+\end{corollary}
+
+\paragraph{The general wall.} The same covering argument applies to any two-letter
+machine whose backward maps have ratio $q/p>1/2$ and fixed points at the ends of a common
+interval: the real shadow is the whole interval, so a real-interval argument cannot certify
+an exit. The mirror case $q/p<1/2$ is exactly where real arguments \emph{do} work; the
+base-$5$ machines with ratio $8/25$ have gaps, and their tubes die (build 295 onward).
+The workshop's catalogue lists this wall as the reason the critical tube on $B_{3,2}$ is
+open while its $B_5$ twin is extinct on $[4,4096]$ \CA.
+
+\subsection{Rational-cycle reduction and pointwise ghost immunity}
+
+The fourth decoupling is to count cycles: bound how big a cycle's smallest element must be
+from the sizes of $2^L$ and $3^U$ alone, and hope that the bound outruns the computer.
+
+\begin{theorem}[rational-cycle reduction, build 396]\label{thm:ratcycle}
+One lap of any $3x+1$ cycle with $L$ halvings and $U$ odd steps collapses, after dividing out
+$x_{\min}$, to the lap triple $3^U+(2^L-3^U)=2^L$. For every pair $(L,U)$ with $2^L>3^U$ and
+every parity word $W$ of that shape, the word closes on the \emph{rational} point
+$x_0=C_W/(2^L-3^U)$. Hence no true inequality about the triple can forbid a pair $(L,U)$,
+and everything a size argument buys goes through the single link
+\[
+x_{\min}<\frac{U\cdot 2^L}{3B},\qquad B=2^L-3^U. \qquad\PROVED
+\]
+\end{theorem}
+
+\begin{proof}
+Sum the cycle equation over one lap: $x_{\min}(2^L-3^U)\le\sum_j 3^{U-1-j}2^{k_j}$ with
+$k_j<L$, and bound the sum termwise by $U\cdot 2^L/3$. The rational closure is the fixed point
+of the composite affine map, which always exists because $2^L\ne 3^U$.
+\end{proof}
+
+The size link turns cycle-hunting into a question about how close $2^L$ can get to $3^U$,
+that is, into the continued fraction of $\log_2 3$.
+
+\begin{proposition}[log-oracle constant, build 460]
+On the convergent $p_k/q_k$ of $\log_2 3$, the free quality of the $\{2,3\}$ triple satisfies
+\[
+Q_{\rm free}\ \ge\ \frac{a_{k+1}+q_{k-1}/q_k}{6\ln 2\ln 3}\Bigl(1-\frac{2.9}{q_k}\Bigr),
+\qquad \frac{1}{6\ln2\ln3}=0.2188663\ldots,
+\]
+and is asymptotically equal to the right side. Convergent $k$ sits on the positive-cycle side
+$2^L>3^U$ exactly when $k$ is odd. \PROVED\
+From $26{,}000$ digits of $\log_2 3$ the workshop certified $25{,}384$ partial quotients;
+the largest is $a_{21150}=59{,}599$, at an even index, so it spikes the positive-cycle side
+\CA. Combined with the size link this gives the cycle-length constant
+$C_0\ge 13{,}044.40$ on the positive-cycle side, where the single quotient $8{,}228$
+alone gives $1{,}800.92$ \CA.
+\end{proposition}
+
+\paragraph{Ghost immunity.}
+The relays carry their own rational cycles, and those are the ghosts.
+
+\begin{theorem}[periodic-word immunity, builds 447, 448]\label{thm:ghost}
+For the $(e_3,e_7)$ relay family, fix a letter word $w$ of length $p$. The composite is
+$y\mapsto (9^py+C_w)/8^p$, and its fixed point $y^*_w=-C_w/(9^p-8^p)$ lies in the closed
+interval between $-e_3$ and $-e_7$. The set of $2$-adic starts that follow $w$ forever is the
+single point $y^*_w$. Consequently:
+\begin{enumerate}
+\item if both offsets are positive (as on $B_{3,2}$, where the interval is $[-9,-5]$),
+no positive integer follows any eventually periodic word forever, and every orbit is
+trapped between $(9/8)^t(y_0+e_{\min})-e_{\min}$ and $(9/8)^t(y_0+e_{\max})-e_{\max}$;
+\item if some offset $e$ is negative, $-e$ is a positive free fixed point of its own letter.
+\end{enumerate}
+The $30$-relay sweep splits $30/30$ along exactly this line. \PROVED\ + \CA
+\end{theorem}
+
+\begin{proof}
+The backward letter maps $g_e(y)=(8y-e)/9$ pull toward $-e$ with ratio $8/9$, so both
+preserve the interval between $-e_3$ and $-e_7$, and so does every composite; its fixed point
+lies there. Each forward step pins three more $2$-adic bits of the start, so the starts that
+follow $w$ for $t$ periods form a $2$-adic ball of radius $8^{-pt}$, shrinking to one point.
+$9^p-8^p$ is odd, so $y^*_w$ is a $2$-adic integer, and it follows $w$ forever.
+\end{proof}
+
+\begin{corollary}[switch floor, build 447]
+A free run of length $K$ with at most $s$ letter switches has some single-letter run of length
+$\ge \ell=\lceil K/(s+1)\rceil$, and this forces
+$y_0+9\ge (8/9)^{K-\ell}\,8^\ell$. An eternal free run, if one exists, must be aperiodic and
+switch letters infinitely often. \PROVED
+\end{corollary}
+
+\begin{remark}
+Theorem~\ref{thm:ghost} is the pointwise ghost immunity of the title: the ghosts $-5$ and $-9$
+are the only $2$-adic integers that run a periodic word forever on $B_{3,2}$, and they are
+negative. But this immunity is pointwise. It rules out every periodic and eventually periodic
+itinerary and says nothing about the aperiodic ones, which is where the empty cell lives.
+\end{remark}
+
+\subsection{What the four walls have in common}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{L{3.6cm}L{3.2cm}Y}
+\toprule
+Decoupled tool & Meter it reads & Why it is blind\\
+\midrule
+congruences, window potentials & bottom trits, cyclic class & surjective on $\{0,1\}$ strings; invariant potentials vanish (Thm.~\ref{thm:dichotomy}, \ref{thm:surj})\\
+enlarging the ring & $|x|_3$ & a deterministic countdown; $\Z[1/3]$ relays are integer relays (Thm.~\ref{thm:countdown})\\
+real shadows & $|x|_\infty$ & ratio $8/9>1/2$, the shadow covers the interval (Thm.~\ref{thm:overlap})\\
+cycle sizes & $|2^L-3^U|$ & rational cycles exist for every pair; ghosts are periodic only (Thm.~\ref{thm:ratcycle}, \ref{thm:ghost})\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Each tool is honest on its own meter and silent about the carry chain that runs between the
+two ends. That is the seam thesis in four concrete instances.
+
+%======================================================================
+\section{The counterfeit-twin gauntlet and the key hierarchy}\label{sec:gauntlet}
+%======================================================================
+
+\subsection{The gauntlet}
+
+A proposed proof strategy for the empty cell is a \emph{key}. The gauntlet tests a key on
+machines where the answer is known, and that share as many decoupled statistics as possible
+with the open machines. A key that cannot tell them apart cannot be a proof.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{llY}
+\toprule
+Lock & Control & What happens there\\
+\midrule
+C1 & $4^k$, digits $\{0,1\}$ & a real infinite family of $\{0,1\}$ numbers; bounded carry tax $1$\\
+C2 & TWIN98 $2^k$; the $3/2$ relay at $u=3$ & an eternal orbit with bounded tax\\
+C3 & the ghosts $-5$, $-9$ & infinite relays with unbounded tax $3m-1$\\
+C4 & $B32P$ at $7$, $B_5$ and $5x+1$ cycles & positive cycles; bounded tax\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The controls are \emph{counterfeit twins}: TWIN98 matches the $B_{3,2}$ letter statistics
+exactly and has an eternal relay; $B32P$ differs from $B_{3,2}$ in one offset and has a positive
+fixed point; $3x+1$ and $5x+1$ have identical parity cylinders modulo $2^m$ for every
+$m\le 20$ (a bijection, build 400), yet one is believed to converge and the other has cycles.
+A key that reads only the cylinder statistics is therefore dead on arrival.
+
+\subsection{Key 1.0 to Key 2.0: the carry tax}
+
+Key 1 (thinness of the set) scores $0/4$. Key 2-naive (the $B_5$ set is thinner) scores $1/4$:
+$B_5$ is in fact the \emph{fatter} set, and the one with positive cycles.
+
+\begin{definition}[input carry tax, build 400]
+For a relay depth $m$, the carry tax $\tau^*_m$ is the minimum, over branches of depth $m$,
+of the number of input digits a positive start must spend to stay on the branch beyond what the
+branch itself pins.
+\end{definition}
+
+\begin{theorem}[builds 400, 449]
+The carry tax separates all four lethal controls: $\tau^*=1$ on C1 and TWIN98, $2$ on the full
+$3/2$ relay, $3m-1\to\infty$ on the ghost cylinders, $\le 3$ on $B_5$ and $\le 2$ on $5x+1$.
+\PROVED\ On $B_{3,2}$, $\tau^*_{22}=18$ exactly over $4{,}194{,}304$ branches, and a second
+independent certifier written from scratch confirms $\tau^*_m$ for every $m=1,\dots,78$,
+with every witness re-run as a positive integer \CA. Along those witnesses the longest
+free stretch before the seam is never more than $8$ \MEAS.
+\end{theorem}
+
+Key 2.0 scores $4/4$. The two-time carry cost of the twisted operator ring (Key 2D, build 410)
+scores $3/4$: letters as orthogonal partial injections form a free semigroup with a
+commutator that never cancels, but this is equally true on TWIN98, the $3/2$ relay and $B32P$, so
+the exchange algebra fingerprints every relay rather than the empty cell \PROVED.
+
+\subsection{Keys 3.0--3.3: the fiber law and the golden window}
+
+\begin{itemize}
+\item \textbf{Top-$3$-bit fiber factorization (build 407).} The $5$-bit landing condition
+factors as $D_1=M_1\times r(\text{three bits})$ with one phase-free $8$-entry table, so the sharp
+bar is $\mathrm{TV}_3<1/18$ on eight points \PROVED. It is met from level $n=13$ on $B_{3,2}$,
+decaying by about $0.805$ per level \MEAS. $B32P$ never drops below $0.33$ (control).
+\item \textbf{Rank-$7$ certificate (build 413).} The landing operator $N_k(h)$ maps
+$\pi_{n-k+1}\bmod 2^{2+3k}$ onto the unnormalized $8$-bucket vector exactly (1{,}029 exact
+identities, $0$ mismatches) \PROVED; the mean column mass is $(27/32)^{k-1}\cdot 9/16$ at every
+phase. The rank-$7$ certificate covers $45$ tree points (build 412 had $0$), which reduces
+the five-bit lock to a bound $C_5\le 9/1000$ on the remaining mass \CA.
+\item \textbf{Golden window (build 415).} The certified growth window is
+$(0.569787,\,0.587401)$ \PROVED, with $\theta_3(\rho)$ in closed form, $5/36$ at $\rho=1/2$.
+\end{itemize}
+
+\subsection{Key 4.0 and Key 5.0}
+
+Key 4.0 (build 419) is a six-lock specification with a referee of $37$ checks; it scored
+$4/6$ strict and $5/6$ in the workshop count. Key 5.0 (build 450) hardens the two halves of
+the fifth lock and adds a sixth that is fully proved.
+
+\paragraph{Lock 5a, post-seam.} By (\ref{eq:freerun}) every post-seam step must be free.
+By Theorem~\ref{thm:ghost}, a positive integer can only coast forever on an aperiodic word that
+switches infinitely often. The ladder $m_K$, the least positive start with $K$ consecutive free
+steps, is exact to $K=44$, with $m_{44}=377{,}116{,}958{,}760{,}730{,}747{,}068{,}258{,}043$
+and $\log_2 m_K\approx 2.076K-2.75$ \CA. Every $y<m_{45}$ coasts at most
+$\lfloor\log_2 y/1.5\rfloor$ free steps \CA.
+
+\paragraph{Lock 5b, pre-seam.} Unrolling the collision recursion $k$ levels gives
+$P(\text{root})=\sum_{|u|=k}W(u)^2P(u)$ exactly. At $k=8$ the worst node factor on $B_{3,2}$
+is at most $0.51$ at $\rho=1/2$ and $0.23$ at $\rho=4/7$ at depths $\le 20$, against $0.995$ for
+a single step (build 445) \CA; the resonance calendar has exact period $8^j$ with zero phase
+average, and what is left is one or two units of shot noise (build 446) \MEAS.
+
+\paragraph{Lock 6, sign alignment (build 448).} Theorem~\ref{thm:ghost}: the sign of the
+offsets separates machines with positive periodic orbits from those without. \PROVED
+
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+Key & Locks 1--4 & 5a & 5b & 6 & strict & workshop\\
+\midrule
+1.0 & 0/4 & 0 & 0 & 0 & 0/7 & 0/7\\
+2.0 & 4/4 & 0 & 0 & 0 & 4/7 & 4/7\\
+3.0--3.3 & 4/4 & 0 & $\tfrac12$ & 0 & 4/7 & 4.5/7\\
+4.0 & 4/4 & $\tfrac12$ & $\tfrac12$ & $\tfrac12$ & 4/7 & 5.5/7\\
+\textbf{5.0} & 4/4 & $\tfrac12$ & $\tfrac12$ & \textbf{1} & \textbf{5/7} & \textbf{6/7}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The two open sentences of Key 5.0 are:
+\begin{enumerate}
+\item[(5a)] no positive integer free-runs forever on $B_{3,2}$ along an aperiodic word with
+infinitely many switches; \OPEN
+\item[(5b)] a depth-uniform bound: the worst $8$-block factor stays below $1$ at every depth
+and horizon. \OPEN
+\end{enumerate}
+They are the two ends of the seam. 5a is the post-seam end (carries only), 5b is the pre-seam
+end (input only). A proof of both, glued at $m^*$, is what the thesis says a proof must look like.
+
+\subsection{Key 6.0: the half-locks rebuilt (builds 475--480, 500)}\label{sec:key6}
+
+Write the relay family as $y\equiv 3\pmod 8\mapsto (9y+e_3)/8$ (letter $L$) and
+$y\equiv 7\pmod 8\mapsto(9y+e_7)/8$ (letter $L'$); $B_{3,2}$ is $(e_3,e_7)=(5,9)$.
+Let $F_K$ be the set of classes modulo $2^{3K-1}$ whose members take $K$ consecutive free steps.
+
+\begin{theorem}[lattice identity and word bijection, builds 475, 479]\label{thm:lattice}
+For a word with offsets $e_0,\dots,e_{K-1}$,
+$8^K y_K = 9^K y_0 + C_w$ with $C_w=\sum_t e_t 8^t 9^{K-1-t}$.
+Every word of $K-1$ letters owns exactly one class of $F_K$,
+$r_w = 9^{-(K-1)}(3\cdot 8^{K-1}-C_w)\bmod 2^{3K-1}$, and
+$F_K=\{r_0+\sum_j\varepsilon_j D_j\}$ with $D_j=-(e_7-e_3)8^j9^{-(j+1)}$, $\varepsilon_j\in\{0,1\}$.
+The shadows of the two negative fixed points form the unique closest pair, at distance $|e_7-e_3|$. \PROVED\ \CA
+\end{theorem}
+
+\begin{theorem}[switch refund, build 475]\label{thm:refund}
+Inside a one-letter run of length $\ell$ on offset $e$, $y+e=4\cdot 8^\ell u$ with $u$ odd, and at the
+switch to offset $e'$,
+$v_2\!\left(9^\ell u+(e'-e)/4\right)=3\cdot(\text{length of the next run})$
+(at least $3\ell'-2$ into the final, cut-off run). Hence every word costs exactly $3K-1$ bits. \PROVED
+\end{theorem}
+
+The refund law is replayed live on all $2{,}732$ switches of every $B_{3,2}$ start below $2^{16}$ and on
+all $549$ switches of the $(+5,+17)$ ladder records to $K=46$ \CA. A word's size is set by its
+terminal zero digits, and those come from a fair coin, $P=1/4$ per child \MEAS; that coin is the
+measured ladder slope $\log_2 m_K\approx 2K$. The $(+5,+17)$ relay's earlier slope of $1.66$ was a
+short-ladder artefact: to $K=46$ it sits at $2.06$ \CA.
+
+\begin{theorem}[horizon-free block factor and shot bound, builds 476, 477]\label{thm:horizon}
+With every node given the same height $H$ below it,
+$Q_k(v;H)=\sum_{|u|=k}\big(\rho^{S_u-S_v}Z_{H-k}(u)/Z_H(v)\big)^2$ telescopes exactly. The shot term obeys
+$\mathrm{shot}\le 2\,(\max_u|D-\bar D|/g_j)/\sqrt{N_d}$ with $N_d=Z_d(\rho^2)^2/Z_d(\rho^4)$. \PROVED
+\end{theorem}
+
+On the ghost control the worst $8$-block factor at depth $8$ is $0.15,0.35,0.51,0.78,0.83$ for
+$H=8,10,12,16,18$: the earlier contraction was a horizon effect. On $B_{3,2}$ at $H=18$ it stays
+$\le 0.502$ ($\rho=1/2$) and $\le 0.223$ ($\rho=4/7$) at every depth $0..10$ \CA, but at fixed $H=12$
+the worst node drifts upward with depth, $0.03\to 0.21\to 0.45$ at $d=2,8,16$ \MEAS.
+
+\begin{theorem}[pre-seam size cap, build 478]\label{thm:sizecap}
+A pre-seam zero run of $k$ digits starting at depth $d$ satisfies
+$k\le k_{\max}(d)=\max\{k: m_k\le\lfloor(9/8)^d(8^d+8)\rfloor-9\}$, which is $1,3,5,5,8,9,10,15$ at
+$d=1..8$. \PROVED
+\end{theorem}
+
+Walking the whole budget tree gives the exact cap for every input of binary weight $\le W$:
+at most $8$ for $W\le 28$ and at most $16$ for $W\le 46$ \CA. The carry tax $\tau^*_m$ is independently
+re-certified for $m=79..82$ ($50,50,50,51$) on top of $m\le 78$, two engines \CA; $m=83..86$ rests on
+one certifier. The referee \texttt{key6\_arena.py} runs $114$ checks in $0.7$ seconds of CPU.
+
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+Key & Locks 1--4 & 5a & 5b & 6 & strict & workshop\\
+\midrule
+5.0 & 4/4 & $\tfrac12$ & $\tfrac12$ & 1 & 5/7 & 6/7\\
+\textbf{6.0} & 4/4 & $\tfrac12$ & $\tfrac12$ & 1 & \textbf{5/7} & \textbf{6/7}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The score does not move, because the new theorems are gears, not the two sentences the gears drive.
+The sentences are sharper: (5a) an eternal run needs an infinite chain of exact $2$-adic coincidences
+$9^\ell u\equiv -(e'-e)/4 \pmod{2^{3\ell'}}$, each priced by the fair coin \OPEN; (5b) the target is
+$\sup_d\max_v Q_8(v;18)<1$ on $B_{3,2}$, which needs a tail bound on lopsided nodes that beats the
+$2^d$ node count \OPEN.
+
+\subsection{The post-seam identity in practice}
+
+On the champions the overrun $L-n$ is $0$ to $7$ with mean $2.5$, and the free-run ceiling
+is about $0.53\log_2 y_0$ (build 418) \MEAS. The beam that chases long relays by
+``life plus $5.3\times$ headroom'' reaches $L(150)=22{,}275$; a twin $650$ times faster reaches
+$L(150)=23{,}051$ at width $16{,}384$, slope $160.9$, with no ceiling in sight (builds 408, 431)
+\MEAS. A streaming refactor runs width $131{,}072$ to $L(150)=23{,}379$, so $E_{\max}(150)\ge 23{,}379$
+with $79$ new certified floors for $K=42..150$ (build 497) \CA. Long relays are expensive in input digits exactly as Key 2.0 predicts; they are not
+cheap in carries.
+
+%======================================================================
+\section{Unconditional companion closures across the \texorpdfstring{$\{2,3\}$}{\{2,3\}} systems}\label{sec:closures}
+%======================================================================
+
+The walls of Section~\ref{sec:nogo} say what decoupled tools cannot do. The lens
+(a congruence lifted together with the size, so that it reads both ends of the string)
+is the coupled tool, and it closes finite slices of the empty cell. This section records the
+closures and the exact status of each.
+
+\subsection{Problem \#406: single bit}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{L{3.9cm}YL{4.35cm}}
+\toprule
+Benchmark & Value & Tag\\
+\midrule
+weight floor $\wt(2^n)$, $n>8$ & $\ge 52$: all $9{,}323$ open cells certified (builds 452, 482) & \CA\\
+co-weight ceiling, global & $\wt(2^n)\le D-12$ (coverage complete, build 399) & \CA\\
+co-weight $D-13$ global & waits only on the leaf tree; priced, not sped up by shared tables (builds 453, 484) & \OPEN\\
+co-weight off the $2^8$ shadow ray & $\le D-44$ (build 421) & \CA\\
+co-weight $D-48$ off-ray & needs a faster $L=108$ kernel & \OPEN\\
+$2^8$ shadow ray & closed for $11$--$17$ zeros, so $\ge 18$ zeros (builds 422, 453, 483) & \CA\\
+direct scan & no $2^n\in\Cthree$ with $8<n\le 10^{11}$ & \CA\\
+run count $R$ & $R\ge 5$; $R=5$ reduced to the \texttt{1110010} ghost & \CA\\
+annihilator floor & $A_Q\ge 13$ on counterexamples & \CA\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\paragraph{The all-padding relay lemma (builds 324, 405).} The padded copies of $2^8$
+are killed for every padding length by the two primes $193$ and $257$ alone. \PROVED
+
+\paragraph{Weight 52 (build 482).} Version~1 left $\wt\ge 52$ as a priced job. It is now done:
+every one of the $9{,}323$ open $L=72$ cells is certified at threshold $52$ through the chain
+$L=72\to 48\to 54\to 78\to 108$, in about $21$ minutes of wall time \CA. The speed came from
+understanding the single bad phase of each cell, not from the faster kernel.
+
+\paragraph{The shadow ray (build 483).} The moduli $\{72,84,96,108,120,144\}$ have every pairwise
+gcd at least $12$, so the one-residue pinning lemma runs to $k=12$ and the ray loses $16$ and $17$
+zeros \CA.
+
+\subsection{Problem \#406: several bits}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{L{3.9cm}YL{4.35cm}}
+\toprule
+Identity & Solutions & Tag\\
+\midrule
+$2^i+2^j=3^a+3^b$ & exactly $10,12,36$, every exponent & \PROVED\\
+$2^i+2^j=5^a+5^b$ & exactly $6,130$ & \PROVED\\
+$2^i+2^j+2^k=3^a+3^b+3^c$ & exactly $13,37,273$ & \PROVED\ + \CA\\
+four bits, three trits & exactly $39,85,325,2433$ & \PROVED\ + \CA\\
+five bits, three trits & exactly $20$ values, largest $65637$ & \PROVED\ + \CA\\
+two bits, trit weights $1$--$7$, $9$, $11$ & closed for every pair & \CA\\
+two bits, weight $8$ & closed for $i\le 5$; one-copy lifted twins die at every $(i,m)$ (build 455) & \CA\ / \OPEN\\
+two bits, weight $10$ & most ghosts need four lifted copies (build 454) & \OPEN\\
+six bits, three trits & exactly $22$ values, largest $4{,}785{,}157$: $6$ with $a=0$, $16$ with $a\ge 1$ (builds 486, 506) & \PROVED\ + \CA\\
+signed reach mod $2^n+1$ & $R_{3,1}(n)=1+n(n^2-2n-4)/2$, $R_{4}(n)=1+n(5n^3-32n^2-32n+512)/24$, every even $n\ge 8$ (build 487) & \PROVED\ + \CA\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The weight-$2$ identity is closed by hand: $i\in\{1,2\}$ by working modulo $8$, $a\ge 3$ killed
+by the relay $27\to19\to7$, $a=2$ by the anchor relays $16-9=7$ through $7,73$ and $32-27=5$
+through $19,757$, and $a\le 1$ by inspection.
+
+\paragraph{Six bits against three trits (builds 457, 486, 506).} The equation
+\[
+2^f+2^g+2^h+2^i+2^j+2^k=3^a+3^b+3^c,\qquad f<g<h<i<j<k,\quad a<b<c,
+\]
+asks for a number with exactly six binary ones and exactly three ternary ones. The bottom bit is
+forced to $2^0$ (build 457). The $a=0$ branch is closed and $a\ge 1$ forces $g,h\le 17$ (build 486).
+Build 506 removes the rest in three stages. Reading both sides modulo $8$ pins the parity of the
+three ternary exponents from $g$ and $h$ alone, and modulo $3$ pins how many free binary exponents
+are odd; each slice is then swept in one parity class only, which the symmetry of the sieve makes complete.
+Stage C ($136$ slices with three free bits at or above $18$, $73.0$ billion sieve cells) shows $i\le 17$;
+stage D ($680$ slices with two free bits at or above $18$, $365.1$ billion cells) shows $j\le 17$;
+stage E ($2{,}380$ slices with one free bit at or above $18$) is certified slice by slice by the
+weight-$3$ lens with $0$ open leaves, and the box $k\le 17$ is enumerated exactly. The only solution
+with $k\ge 18$ is $533{,}637=1+2^2+2^7+2^{10}+2^{13}+2^{19}=3^2+3^7+3^{12}$ \CA.
+The $38$ states that slip past the first modulus $23041$ are all \emph{ghosts}: each is the shadow of
+an exact small identity whose free bits sit below $18$, most of them with a repeated ternary digit, such as
+$1+2^{10}+2^{12}+2^{13}+2^{15}+2^{17}=177{,}153=3+3+3^{11}$. A ghost agrees with the true residues
+up to a fixed $2$-adic depth, so it survives every modulus whose $3$-clock is no deeper, and the first
+deeper modulus ($25601$, $61441$ or $40961$) kills it ($38/38$ explained) \CA.
+
+\begin{theorem}[Six bits, three trits]\label{thm:sixbit}
+The solutions of $2^f+2^g+2^h+2^i+2^j+2^k=3^a+3^b+3^c$ with $f<g<h<i<j<k$ and $a<b<c$ in $\N^9$
+are exactly the $22$ numbers
+$111$, $739$, $741$, $811$, $813$, $819$, $2191$, $2199$, $2215$, $2277$, $2439$, $2457$, $6669$, $7299$,
+$8749$, $8757$, $8775$, $65691$, $66339$, $196833$, $533637$, $4785157$.
+The largest is $4{,}785{,}157=2^0+2^2+2^{10}+2^{16}+2^{19}+2^{22}=3^0+3^7+3^{14}$. \PROVED\ + \CA
+\end{theorem}
+
+\subsection{The half tube and the mirror tube}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{L{3.9cm}YL{4.35cm}}
+\toprule
+Benchmark & Value & Tag\\
+\midrule
+half tube $[0,1/2)$ & every $\xi\in[1,10^{18})$ leaves; decade-18 record $T=143$ & \CA\\
+closed-tube drip & $y(n)\in\{0,1,2\}$ for every $n$ & \PROVED\\
+$c_{\rm closed}$ & $3.45918305654706262389\ldots$, $70$ decimals & \PROVED\\
+$c_{\rm open}$ & $1.55104518844769809173\ldots$, $80$ decimals & \PROVED\ + \CA\\
+width resonance & closed $\ne$ open only at threshold widths; $c_{\rm closed}/c_{\rm open}={}$\allowbreak$62/27-(2/9)S_{101}(2/3)$ & \PROVED\\
+$T^*$ versus $T_{\rm cell}$ & $T^*\le T_{\rm cell}-2$ & \PROVED\\
+decade-17 $T^*$ record & $131$ (build 433) & \CA\\
+mirror tube, decade 17 & $T^*=135$ at $m=79{,}699{,}774{,}322{,}057{,}803$ (build 471) & \CA\\
+mirror tube, decade 18 & $14$ slices: $T^*\ge 134$ (build 471) & \CA\ (partial)\\
+tie-tube escape time & exactly a $7$-coupon collector, mean $726/35$ (build 441) & \PROVED\\
+half tube, $K=23$ & $H_{\max}(23)=258$, full certificate (build 464) & \CA\\
+half tube, $K=24$ & on-chain birth law (build 493) & \PROVED\\
+half tube, $K=24$ & $H_{\max}(24)=275$ over all $185{,}802{,}869{,}624$ weight-$24$ starts; one champion, runner-up $267$ (builds 493, 505) & \PROVED\ + \CA\\
+decade 18 & $33$ slices resolved; $T_{\rm cell}\ge 137$, $T^*\ge 134$ (builds 471, 499) & \CA\ (partial)\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\paragraph{Weight 24, closed (builds 493, 505).} Each odd start $r$ with $K$ binary ones walks the
+half tube with its bottom pinned at $0$: the letter at step $t$ is the parity of the running numerator $k$,
+the cell top $x$ starts at $1/2$, letter $1$ kills the walk when $3x\le 1$ and otherwise sends $x$ to $(3x-1)/2$,
+letter $0$ sends $x$ to $\min(3x,1)/2$, and $k$ becomes $(3k+\text{letter})/2$. Its death step is $T(r)$, and its
+children are $r+2^a$ for every $a$ between its top bit and $T(r)-1$. Every member of the weight-$24$ tree descends
+from exactly one of the $4{,}255$ weight-$8$ roots. Build 493 ran $1{,}818$ of them; build 505 ran the other $2{,}437$
+with no deadline, and the two lists are disjoint and cover all $4{,}255$ with $0$ missing. The glued tree holds
+$61{,}934{,}488{,}325$ weight-$23$ and $185{,}802{,}869{,}624$ weight-$24$ integers, exactly the counts the complete
+weight-$23$ tree of build 464 predicts, and every row for weights $1$ to $23$ matches build 464, histograms included \CA.
+The other $59\%$ of the tree tops out at $252$, below even the weight-$23$ record $258$.
+
+\begin{theorem}[The half tube at weight 24]\label{thm:k24}
+Among all odd integers with exactly $24$ binary ones, the largest half-tube death step is $H_{\max}(24)=275$,
+reached by exactly one integer, with binary ones at
+$0,2,4,5,24,37,61,70,75,90,93,106,115,121,126,159,164,179,201,211,213,216,218,222$.
+The runner-up is $267$. The tree has $557{,}408{,}600{,}212$ weight-$25$ children, so
+$R(24)=557{,}408{,}600{,}212/(4\cdot 3^{23})\approx 1.4802150489$. \PROVED\ + \CA
+\end{theorem}
+
+\paragraph{Forbidden gaps.} In the half-tube boundary string the gaps $\Delta=12$ and
+$\Delta=15$ never occur, proved with an $84$-node certificate (build 430) \PROVED; there are
+$136$ forbidden values up to $3000$ \CA, and forbidden gaps feed themselves (build 463)
+\MEAS. Infinitely many forbidden gaps follow if the boundary string has infinitely many
+runs of exactly $11$ zeros (or $14$, or any length in the forbidden set minus one) \COND;
+$410$ such runs of length $11$ appear in the first $2\cdot10^5$ letters \MEAS.
+
+\paragraph{Open growth on the $p/q$ tubes (build 494).} A relabelling lemma turns returns to a reference
+piece into a renewal bound, and exact certificates give open growth at least $2.0656$ on $5/4$,
+$3.3428$ on $7/4$ and $4.00616$ on $9/8$, each above $q/2$ \PROVED\ \CA. For $p=q+1$ every surviving open
+word's live set is a single interval at every depth, and $S_{\rm closed}(n)/S_{\rm open}(n)\le 1+2n/q$
+\PROVED. Finiteness of $c_{\rm closed}/c_{\rm open}$ still needs uniform window growth \COND.
+
+\paragraph{Mirror tube.} With $k_0=-1-m$ the interval parity is complemented,
+$\varepsilon=1-(m\bmod 2)$ and $m'=(3m+\varepsilon)/2$. The mirrored legal-birth engine
+reproduces the forward engine on decades $1$ to $16$ in both modes, and its record list
+matches brute force to $10^5$ \CA. The mirror $T^*$ ladder by decade reads
+$7,19,16,29,37,50,57,57,67,73,86,91,92,107,113,121,135$ \CA.
+
+\subsection{The spine and the merge}
+
+\begin{itemize}
+\item \textbf{Base-$3/2$ spines (builds 436, 470).} Exact to $t=200{,}000$, only $1,2,8$ are
+powers of $2$ on the spine of $1$; $K(1)$ is certified to $35{,}217$ decimals. For starts
+$k_0=3,5,7,9,11$ to $t=100{,}000$ the only power-of-$2$ hits are $3\to 8$, $5\to 8$, $9\to 32$
+\CA, with every constant certified to $16{,}999$ decimals.
+\item \textbf{Merging (builds 402, 443, 469).} The size bound $c\le p^k-1$ gives
+$\beta(3)\le 1.9526<2$, so merging is forced exponentially for $p=3$ \PROVED. For $p=5$ the
+census is exact to $U_5(32)=3{,}370{,}675{,}156$ \CA. Behind the kin wall
+$c-pc'-1\equiv 2^{-j}D\pmod{p^k}$ there are $0$ merges at depths $18$ and $21$ for
+$p=3,5,7$ \CA.
+\item \textbf{Bite birth (build 470).} A tube cell is born biting iff $\lambda<1-1/p$
+\PROVED; the neighbour chain with carries reproduces the measured renewal constants
+$0.907$ ($B_{3,2}$) and $0.945$ ($B_5$) to three decimals \MEAS.
+\end{itemize}
+
+\subsection{\texorpdfstring{$\{2,3\}$}{\{2,3\}}-unit decompositions}
+
+\begin{theorem}[build 398]
+Let $w(n)$ be the least number of terms $\pm 2^a3^b$ that sum to $2^n$. Then
+$w(n)\le (1+o(1))\,n/\log_2\log_2 n$ for every $n$, using only $|2^p-3^q|\ge 1$, and
+$w(n_r)\le (3+o(1))\,n_r/\log_2 n_r$ along an infinite sequence. \PROVED
+\end{theorem}
+
+The exact minima $w_{\min}(2^n)$ are known for every $n\le 64$ (builds 442, 461) \CA, the
+exact-gap greedy floor is $0.7842\log_2 m$ \CA, and the gap theorem of build 461 closes the
+greedy floor lemma of build 442 \PROVED.
+
+\begin{lemma}[largest circular gap, build 490]\label{lem:gap}
+For $N=rq_k+q_{k-1}+s$ with $1\le r\le a_{k+1}$ and $0\le s<q_k$, the largest gap among
+$0,\alpha,\dots,(N-1)\alpha$ on the circle is exactly $\delta_{k-1}-(r-1)\delta_k$. \PROVED
+\end{lemma}
+
+This was the one measured input of the build-461 floor, which is now a theorem for every $\alpha$
+and $N$. A $128$-bit search brackets $w_{\min}(2^n)\ge 9$ for every $n=65..84$ \CA; whether the
+upper-bound dips at $70,72,78,80$ are real is \OPEN.
+
+\subsection{The swap gap}
+
+Two words one swap apart never share a residue (build 428) \PROVED. A distance-$2$ collision
+forces $|D|\mid 3$ or $|D|\mid m^\alpha\pm 2^\beta$, and no candidate appears on any of $120$ slices of
+$3x+1$ and $5x+1$, so $d_0\ge 3$ (build 466) \PROVED. A size lemma closes a fixed share of all slices
+for every $L$, $45$--$80\%$ depending on the machine, and the remaining close strip is closed exactly
+on every slice to $L=5000$; an exact cycle scan finds no new cycles to $L=50$ (build 495) \PROVED\ \CA.
+
+\subsection{Rung 3a: the ridge window}
+
+The rung-3a ceiling is $\sqrt{\lambda/4}$ for the top eigenvalue $\lambda\in[3.1880715,3.1881137]$ of the
+ridge's two-branch operator (build 458) \CA. One positive test function $g$ with $Lg\le\lambda_+ g$
+bounds every deeper level at once, so on the window $F_{d+1}\le 0.970415\,\lambda_+^{d+1}$ for every
+$d\ge 7$, and a twin symmetry $F_{d+1}(-1-\theta+u3^d)=F_{d+1}(\theta)$ carries it a third of a period
+(build 488) \PROVED\ \CA. The generic part of the period is \OPEN, so the global rate $0.897791$ is
+unchanged and $0.8927645$ is \COND.
+
+\subsection{The convergence scans}
+
+Every $2\le x_0<2^{38}$ drops below itself under $3x+1$ ($\tau_{\max}=547$) \CA; every start
+below $2^{32}$ converges on $B_{3,2}$ \CA; every integer of binary weight $\le 49$ takes at
+most $78$ long steps on $B_{3,2}$ \CA; every $y_0\ge 10$ of weight $\le 28$ drops within
+$106$ returns \CA; on $3x+1$ itself, binary weight $\le 12$ forces a drop within $1242$ steps,
+sharp \CA.
+
+%======================================================================
+\section{What a proof would have to look like}
+%======================================================================
+
+Put the walls and the closures side by side and the shape is clear.
+
+\begin{enumerate}
+\item \textbf{The lens is the coupled tool.} Every closure in Section~\ref{sec:closures}
+that is not a size argument is a lens: a congruence modulo $3^m(3^L-1)$ or $2^k$ that is
+lifted step by step together with a size bound. A lens reads the bottom of the string and the
+top of the string at once. It is exactly the kind of object Theorem~\ref{thm:surj} does not
+forbid. Its cost grows with the width of the slice; it closes finite slices only.
+\item \textbf{The two open sentences are the two ends of the seam.} Lock 5a is about the
+post-seam carries alone; Lock 5b is about the pre-seam input alone. Each has a proved
+periodic version and a measured aperiodic one.
+\item \textbf{The glue is the missing piece.} By (\ref{eq:freerun}) the relay length splits
+exactly at the seam. A proof would bound the input side uniformly in depth (5b), bound the
+carry side uniformly in the start (5a), and then show that the carry chain crossing $m^*$ cannot
+transfer more than a bounded number of digits from one side to the other. None of the four
+decoupled tools of Section~\ref{sec:nogo} can see that transfer. \HEUR
+\end{enumerate}
+
+\begin{remark}[what was refuted along the way]
+The workshop recorded its own failures with the same care: the top-bit fiber sums never vanish
+(the ancient-kernel trick, build 416); the free-run ceiling was refuted at $y=23$ (build 417);
+the $\log_8$ hope for the post-seam overrun was broken (build 418); the height-split proof of
+the bundle bound breaks (build 427); bundling buys a constant and never a base, at exactly
+$\sqrt{288}$ per level (build 406). Each of these is a decoupled tool meeting one of the four walls.
+\end{remark}
+
+%======================================================================
+\section*{Appendix A. Reproducibility}
+\addcontentsline{toc}{section}{Appendix A. Reproducibility}
+%======================================================================
+
+Every number in this paper is replayed from the archive by verifiers that recompute it live.
+The archive is the project folder; each build lives in its own folder with
+\texttt{buildNNN.md}, \texttt{scripts/} and \texttt{raw/}.
+
+\paragraph{One command.} From the project root,
+\begin{verbatim}
+python3 -I -B readonlygate472/scripts/clean_gate472.py readonlygate472/raw
+\end{verbatim}
+runs the master gate. It hashes every file of the archive (SHA-256, size, modification time),
+copies the archive to scratch space, binds the copy over the project path inside a private
+mount namespace, and runs inside it:
+\begin{itemize}
+\item the Volume~4 suite of seven verifiers ($230$ checks);
+\item the six key referees: Key 3.0--3.3 ($27+30+30+29$), Key 4.0 ($37$), Key 5.0 ($58$);
+\item every per-build verifier from build 416 on;
+\item two fault injections (a doctored verifier and a doctored raw file), which must be caught.
+\end{itemize}
+Then it hashes the real archive again and requires $0$ changed, $0$ new and $0$ missing files,
+and $0$ new bytecode files. A self-test of the comparer (a one-byte edit and a timestamp-only
+touch on a synthetic tree) runs last. The gate exits $0$ only if all of this passes.
+At build 472 it read $1{,}258/1{,}258$ live checks across $62$ suites, with
+$7{,}651$ archive files re-hashed and $0$ changed, $0$ new, $0$ missing, in $395$ seconds \CA.
+
+\paragraph{Version 2.} Build 503 widened the gate's folder pattern so that it sees builds 480 and up.
+Build 507 adds two fixes so that it can also replay builds 503 and later (the scratch directory that
+build 503's own checker forbids is now removed as soon as the gate makes it, and the helper binary of
+build 497 is built in place), and it protects build 503's folder like every other:
+\begin{verbatim}
+python3 -I -B v2release507/scripts/clean_gate507.py /tmp/gate_out 506
+\end{verbatim}
+It adds the Key 6.0 referee ($122$ checks with \texttt{--full}), every per-build verifier from build 474
+through build 506 (the atlas checker of build 501 and the gate's own checker of build 503 among them)
+and a third fault injection.
+At build 507 it read $1{,}947/1{,}947$ live checks across $98$ suites, with
+$8{,}567$ archive files re-hashed and $0$ changed, $0$ new, $0$ missing, in $512$ seconds \CA;
+the record is in \texttt{v2release507/raw/gate507/}. The released supplement, unzipped into an empty
+folder and run the same way, reads the same count \CA. Version~1 of this paper is
+\texttt{doi:10.5281/zenodo.25303790}; the concept record for all versions is
+\texttt{doi:10.5281/zenodo.25303789}.
+
+\paragraph{Why the copy.} Several older verifiers rewrite their own raw logs when they run.
+Running them on a scratch copy keeps the archive frozen while still replaying every check live.
+The gate lists the files the suites rewrote, all inside the copy.
+
+\paragraph{Prerequisites.} \texttt{python3} with \texttt{gmpy2} (for build 441), a C compiler,
+and about $20$ minutes of wall time on a small machine. The gate rebuilds the scratch
+directories, the key-3.3 count dump and the one helper binary of build 468 inside the copy before the
+suites run. Build 502's checker ties the presence of a TeX engine to the presence of a PDF in its own
+folder, which holds none; on a machine with TeX, run the gate with the engines off the search path
+(the supplement's \texttt{prepare\_gate507.sh} builds such a path).
+
+\paragraph{Per-build verifiers.} Each build folder holds \texttt{scripts/verifyNNN.py}, which writes
+only \texttt{raw/verify.txt} inside its own folder, and \texttt{raw/harness.txt}, the output of the
+blind-spot harness self-test.
+
+\section*{Appendix B. Glossary of mechanics}
+\addcontentsline{toc}{section}{Appendix B. Glossary of mechanics}
+
+\begin{description}
+\item[seam] the step $m^*=\lceil\log_q x\rceil$ where the input digits run out.
+\item[free step] a $B_{3,2}$ step from $y\equiv 3\pmod 4$; it needs no new input digit.
+\item[ghost] a negative $2$-adic integer that runs a periodic word forever: $-5$ and $-9$ on $B_{3,2}$.
+\item[lens] a congruence lifted together with a size bound, so that it reads both ends of the string.
+\item[carry tax] the input digits a positive start must pay to stay on a branch.
+\item[counterfeit twin] a control machine that matches the decoupled statistics of an open machine but has a known, different answer.
+\item[kin wall] the congruence $c-pc'-1\equiv 2^{-j}D\pmod{p^k}$ that separates merging from non-merging carry pairs.
+\item[$T^*$] the first step at which the tail of a half-tube orbit reaches $3/2$.
+\end{description}
+
+\end{document}

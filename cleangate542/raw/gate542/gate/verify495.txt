@@ -1,0 +1,13 @@
+PASS size lemma: in the size region 0 < |m^a +- 2^b| < |D|, so |D| cannot divide it (3000 random instances)
+PASS m^a != 2^b for m odd > 1, a >= 1 (odd versus even), so the value is never 0
+PASS m = 3: scan to L = 5000 finds no d = 2 candidate; size-lemma share 0.452 matches the predicted 0.452
+PASS m = 5: scan to L = 5000 finds no d = 2 candidate; size-lemma share 0.715 matches the predicted 0.715
+PASS m = 7: scan to L = 5000 finds no d = 2 candidate; size-lemma share 0.795 matches the predicted 0.795
+PASS rerun m = 3 to L = 1200: no candidate
+PASS lethal: the residue test fires on (8, 5), |D| = 13, as 466 found
+PASS C meet-in-the-middle equals the pure-Python meet-in-the-middle on every 3x+1 slice L = 3..24
+PASS m = 3: every cycle found on slices L = 3..50 is a known small cycle (or its repeat); primitive cycles with L >= 12: 0 : {-5: 3, 1: 2, -17: 11}
+PASS m = 5: every cycle found on slices L = 3..50 is a known small cycle (or its repeat); primitive cycles with L >= 12: 0 : {-1: 2, 1: 5, 13: 7, 17: 7}
+PASS every reported cycle start re-runs to itself in exact integers
+PASS 3x+1, L = 35..42: every floor/ceil slice scanned, 0 primitive cycles (the found column next to 466's 1.046)
+verify495: 12/12 PASS

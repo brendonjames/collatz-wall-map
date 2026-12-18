@@ -1,0 +1,1 @@
+rows 802 mismatches 0 least (full weight - (top+bottom)) over k<=400: 548

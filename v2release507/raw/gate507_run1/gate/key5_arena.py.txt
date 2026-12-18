@@ -1,0 +1,81 @@
+=== Locks 1-4 and Key 4.0 locks 5a/5b (live, from key4_arena)
+[PASS] A01 C1: 4^k has base-4 digits in {0,1} and binary weight 1 for k <= 300 (PROVED: 1 then zeros)
+      -> tau*(C1) = 1 forever: bounded, and a positive eternal point exists
+[PASS] A02 C2: TWIN98 z -> (9z + d)/8 strictly increases from every z0 >= 4 (9z - 3 > 8z), z0 < 1500, 60 steps
+      -> every z0 >= 4 is eternal (PROVED)
+[PASS] A03 C2: TWIN98 orbits of 2^k (weight 1) use all eight letters -3..4 over 400 steps, k = 2..40
+      -> letters [-3, -2, -1, 0, 1, 2, 3, 4]: the full alphabet swallows every carry, so tau* = 1
+[PASS] A04 C2: full 3/2 relay keeps u0 = 3 odd and >= 3 for 3000 steps; tau* = S2(3) = 2
+[PASS] A05 C3: -5 and -9 are fixed points of the B32 relay (the two ghosts)
+[PASS] A06 C3: S2(8^m - 5) = 3m - 1 (m <= 400) and -5 + 8^m t relays >= m steps (m <= 20, t <= 11)
+      -> the ghost cylinder tax 3m - 1 is unbounded: a key must call C3 unbounded
+[PASS] A07 C4: B32P fixes 7 (a free step, weight 3); B5 cycles 37 -> 47 -> 59 -> 74 -> 37; 5x+1 cycles through 13 and 17 (7 steps)
+      -> positive eternal points exist: a key must call C4 bounded
+[PASS] A08 B32: all 2046 periodic words of length <= 10 have their fixed point in [-9, -5] (no positive cycle; PROVED form N/(8^K - 9^K) < 0)
+[PASS] A09 digit-feed identity y_d = z_d + 9^d floor(y0 / 8^d) on 788 random relaying cases: 0 failures (PROVED, one-line lift)
+[PASS] A10 post-seam identity L - n = freerun(y_n) on 400 random seam-reaching seeds (n = 2..39): exact every time
+      -> overruns seen: max 3, mean 0.33
+[PASS] A11 post-seam ceiling: every overrun above is <= max{K : m_K <= y_n} (the 417 ladder; COMPUTER-ASSISTED for y_n < m_35)
+[PASS] A12 champion X (418): n = 76 octal digits, relay length L = 78, overrun 2 = freerun(y_76)
+[PASS] A13 m_K ladder (417): freerun(m_K) >= K live for K = 1..34, and m_K >= 2^(1.5K) for K = 2..34
+      -> m_34 = 344787631477960103675; so freerun(y) <= log2(y)/1.5 for y < m_35
+[PASS] A14 the brief's log8 ceiling is refuted: y = 23 coasts 3 free steps (417 found 2,340 violations below 2^16)
+[PASS] A15 Lock 5a control B32P: y0 = 7 has n = 1 digit and coasts forever (5000-step cap hit): overrun infinite
+      -> the lock is not vacuous: the same identity reports infinity on the machine with a positive free fixed point
+[PASS] A16 stored 418: identity 0/2421 failures, 107/107 champions, 0 ceiling violations
+[PASS] A17 stored 418: 442 starts below 2^24 reach their last digit, overrun shares 328/90/20/4
+[PASS] A18 theta_3 exact (live, lib415): B32 5/36, 759/17500, 41/1452, 109/7200 at 1/2, 9/16, 4/7, 11/19; B32P 5/24 at 1/2
+[PASS] A19 theta_3 = (X* - (1 - rho)/4)/(1 + rho), X* = (1 - rho - rho^2)/(1 - rho^2), at all four tilts (exact)
+[PASS] A20 general step law Z_(n+1)/Z_n = rho(1+rho) + (1-rho^2)(p0 - rho p3): 40 random exact instances
+[PASS] A21 golden window edges bracketed exactly: g_eff(rho^2) = 1 in (0.569787, 0.569788), mu(rho) = 1 in (0.587401, 0.587402)
+[PASS] A22 window membership: 4/7, 11/19 inside; 9/16 and 1/2 outside
+[PASS] A23 rank-7 constants at rho = 1/2: kappa = 5/9, CV^2 = 19/81 (exact)
+[PASS] A24 stored 415 horizons: Z-contraction certified at rho = 1/2 for n = 7..27; N_eff growth certified at 4/7 and 11/19 for n = 14..27
+[PASS] A25 stored 415: 9/16 (outside the window) already certifies 13 growth steps, so the window edge is not the cause (hunch refuted)
+[PASS] A26 stored 415 control: B32P certifies 0 steps of either kind at every tilt
+[PASS] A27 stored 415 subtree split: node-uniform split certificate <= 118.2 balls vs N_eff >= 2.6e5 at depth 28 (the split route is far short)
+      -> max cert 118.2, min N_eff 2.67e+05
+[PASS] A28 stored 416: top-3-bit fiber sums of D_j never vanish (all machines, ages, tilts); pairing bound exceeds the trivial 31 for j >= 5
+      -> the fiber-cancellation hunch is refuted; the old split-age kernel wall stands
+[PASS] A29 stored 417: M(52) = 85, s_min = tau* agreement, controls B32P/TWIN98/B5 behave, single-letter run law 0 exceptions
+[PASS] A30 stored 417: s_min(1..8) = 2, 4, 4, 6, 6, 8, 8, 9 and s_min is non-decreasing to m = 86
+[PASS] A31 live: no y < 2^18 with weight below s_min(m) survives m relay steps, m = 1..6 (digit supply floor)
+    (Key 4.0 lock checks: 31/31)
+=== Lock 5a (Key 5.0 upgrades, 447)
+[PASS] L5a-1 live: all 126 periodic words p <= 6 are followed (2 periods) by their own negative fixed point mod 2^(6p): no positive integer follows a periodic word forever
+[PASS] L5a-2 live: zero-switch extremes 8^K - 9 and 8^K - 5 free-run >= K steps, K < 40 (the s = 0 floor 8^K - 9 is attained)
+[PASS] L5a-3 stored 447: exact min y over <= s switches beats the proved floor (8/9)^(K-l) 8^l - 9 at every K <= 24, all s
+[PASS] L5a-4 live: m_44 = 3.77e26 and m_43 re-run in big integers coast >= 44 / 43 free steps (ladder certified to K = 44)
+[PASS] L5a-5 stored 447: m_K >= 2^(1.5K) for every K <= 44, so freerun(y) <= log2(y)/1.5 for every y < m_45
+[PASS] L5a-6 stored: 447 ladder equals 417 ladder for K <= 34 (two engines)
+=== Lock 5b (Key 5.0 upgrades, 445 / 446 / 449)
+[PASS] L5b-1 live: telescoping P(root) = sum_{|u|=k} W(u)^2 P(u) exact at k = 1..6 (horizon 6, rho = 4/7)
+[PASS] L5b-2 stored 445: k-block certified N_eff(28) >= 21,199 (rho = 4/7) and >= 1,786 (1/2) on B32 (Key 4.0: 91 / 25)
+[PASS] L5b-3 stored 445 control: the block bound cannot certify the ghost (B32P floors 64 / 9 = its true N_eff)
+[PASS] L5b-4 stored 445: rho^4-weighted cheap-coin share 0.148 on B32 vs 0.94 on B32P (the squared-tilt surplus engine)
+[PASS] L5b-5 stored 446: resonance calendar period exactly 8^j, j <= 4
+[PASS] L5b-6 live: age-1 resonance d = 7 mod 8 <=> 9^(d+1) = 1 mod 64; matches the stored calendar
+[PASS] L5b-7 stored 446: resonance-subtracted fluctuation <= 2.80 ball units (B32, m >= 16, j <= 6) vs 27..240 for the cell pairing
+[PASS] L5b-8 stored 446 control: B32P is one ball (ancestor-pair cross terms -0.020 shot units)
+[PASS] L5b-9 stored 449: tau_m* = s_min(m) independently certified m = 1..78 (UNSAT at s-1 + SAT at s), 78/78 witnesses
+[PASS] L5b-10 live: the m = 78 witness (weight 48) relays 78 steps in big integers
+=== Lock 6 (NEW, sign-quadrant law, 448)
+[PASS] L6-1 live: hull law on 30 relays, 1860 periodic words p <= 5: fixed points in [-e_max, -e_min] (negative on every (++) relay)
+[PASS] L6-2 live: every negative offset e gives the positive free fixed point -e (27/27 in the grid)
+[PASS] L6-3 live: sandwich (9/8)^t(y0+5)-5 <= y_t <= (9/8)^t(y0+9)-9 on B32, y0 < 3000: (++) orbits diverge at (9/8)^t
+[PASS] L6-4 live: shift conjugacy y -> y - 8 carries relay (5, 9) to (13, 17)
+[PASS] L6-5 stored 448: all 9 (++) relays grow N_eff (1.47..1.55 /level) and climb the free ladder (slope >= 1.66), no positive free cycle
+[PASS] L6-6 stored 448: all 21 relays with a negative offset freeze (N_eff growth <= 1.04, ladder slope <= 0.21) on their forced ghost
+=== Scoreboard (7 locks; strict counts PROVED only, workshop gives 1/2 for finite certificates)
+   Key 1.0      locks 1-4 0/4  5a 0  5b 0  6 0   strict 0/7   workshop 0/7
+   Key 2.0      locks 1-4 4/4  5a 0  5b 0  6 0   strict 4/7   workshop 4/7
+   Key 3.0-3.3  locks 1-4 4/4  5a 0  5b 1/2  6 0   strict 4/7   workshop 4.5/7
+   Key 4.0      locks 1-4 4/4  5a 1/2  5b 1/2  6 1/2   strict 4/7   workshop 5.5/7
+   Key 5.0      locks 1-4 4/4  5a 1/2  5b 1/2  6 1   strict 5/7   workshop 6/7
+[PASS] L-SCORE Key 5.0: strict 5/7 (locks 1-4 + Lock 6 periodic separation PROVED), workshop 6/7; open sentences: aperiodic eternal free run (5a), all-depth wave bound (5b)
+[PASS] L-TIME referee CPU time 0.56 s < 2 s (wall 0.22 s; the rest is network-mount file reads)
+[PASS] L-H harness294 --selftest
+[PASS] L-N-KEY5_SPEC.md namescan411 KEY5_SPEC.md: 0 hits
+[PASS] L-N-build450.md namescan411 build450.md: 0 hits
+
+KEY 5.0 ARENA: 58/58 passed (Key 4.0 timing bar A37 excluded, see L-TIME)

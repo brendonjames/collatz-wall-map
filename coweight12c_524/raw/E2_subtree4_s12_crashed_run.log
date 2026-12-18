@@ -1,0 +1,15 @@
+# co-weight s = 12, EFOLD 22, leaf engine stages (48, 144, 432), J 6, A 7, C join (directory 24 bits); ROWS 3000000
+  node (5, [4]): dead base 5013 classes 64 kills {'6481': 4882, '56227703611393': 69605278, '282429005041': 13493} [338.2s]  (338s)
+  node (5, [4, 5]): ALIVE base 1464 classes 14 kills {'6481': 1394, '56227703611393': 12398260, '282429005041': 1960, '19441': 12398190, '3958044610033': 2030} [79.4s]  (418s)
+  node (6, [4, 5]): ALIVE base 1464 classes 14 kills {'6481': 1394, '282429005041': 12399660, '530713': 560, '150094634909578633': 12396020, '19441': 4200} [125.9s]  (544s)
+Traceback (most recent call last):
+  File "/mnt/project-files/coweight12c_524/scripts/leaves524.py", line 137, in <module>
+    t = time.time(); r = node(k, Ez); row = dict(k=k, E=list(Ez), **fmt(r), t=round(time.time() - t, 1)); rows.append(row)
+                         ~~~~^^^^^^^
+  File "/mnt/project-files/coweight12c_524/scripts/leaves524.py", line 97, in node
+    return leng(c).run([(-2, z) for z in Ez], -1, groups, ([(-2, h)], [(-2, g), (1, 1)]), n_res, n_mod)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/project-files/coweight12c_524/scripts/leaves524.py", line 82, in run
+    S = np.concatenate([Ai[aidx[s0:s0 + SE.ROWS]], iBg[bidx[s0:s0 + SE.ROWS]], np.full((min(SE.ROWS, tot - s0), 1), d, dtype=np.int64)], axis=1)
+                                                   ~~~^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: index 249947 is out of bounds for axis 0 with size 249900

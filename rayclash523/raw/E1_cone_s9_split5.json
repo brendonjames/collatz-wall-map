@@ -1,0 +1,74 @@
+{
+ "72": {
+  "K": "2847886146494160427",
+  "keyprimes": 11,
+  "keybits": 62,
+  "lenses": 11,
+  "cands": 30,
+  "surv": 30,
+  "offray": 0,
+  "fam": 30,
+  "surv_eq_fam": true,
+  "engine": "L 72 s 9 split 5+4: A 18474840 (slots 33554432) B 1215450 lookups 175024800 fp-matches 970550 hits 678 build 0.7s join 1.6s"
+ },
+ "84": {
+  "K": "56187886235057395",
+  "keyprimes": 9,
+  "keybits": 56,
+  "lenses": 13,
+  "cands": 30,
+  "surv": 30,
+  "offray": 0,
+  "fam": 30,
+  "surv_eq_fam": true,
+  "engine": "L 84 s 9 split 5+4: A 39175752 (slots 67108864) B 2225895 lookups 373950360 fp-matches 1356 hits 678 build 1.4s join 4.2s"
+ },
+ "96": {
+  "K": "8825923015",
+  "keyprimes": 6,
+  "keybits": 34,
+  "lenses": 13,
+  "cands": 30,
+  "surv": 30,
+  "offray": 0,
+  "fam": 30,
+  "surv_eq_fam": true,
+  "engine": "L 96 s 9 split 5+4: A 75287520 (slots 134217728) B 3764376 lookups 722760192 fp-matches 566883840 hits 678 build 14.5s join 103.7s"
+ },
+ "108": {
+  "K": "2299456974581959429",
+  "keyprimes": 10,
+  "keybits": 61,
+  "lenses": 13,
+  "cands": 30,
+  "surv": 30,
+  "offray": 0,
+  "fam": 30,
+  "surv_eq_fam": true,
+  "engine": "L 108 s 9 split 5+4: A 134153712 (slots 268435456) B 5989005 lookups 1293625080 fp-matches 1358 hits 678 build 5.4s join 14.5s"
+ },
+ "120": {
+  "K": "49752354676089065",
+  "keyprimes": 10,
+  "keybits": 56,
+  "lenses": 17,
+  "cands": 30,
+  "surv": 30,
+  "offray": 0,
+  "fam": 30,
+  "surv_eq_fam": true,
+  "engine": "L 120 s 9 split 5+4: A 225150024 (slots 536870912) B 9078630 lookups 2178871200 fp-matches 77790 hits 678 build 13.5s join 22.0s"
+ },
+ "144": {
+  "K": "2847886146494160427",
+  "keyprimes": 11,
+  "keybits": 62,
+  "lenses": 16,
+  "cands": 38,
+  "surv": 30,
+  "offray": 0,
+  "fam": 30,
+  "surv_eq_fam": true,
+  "engine": "L 144 s 9 split 5+4: A 552689424 (slots 1073741824) B 18671940 lookups 5377518720 fp-matches 838208632 hits 1453 build 34.3s join 120.6s"
+ }
+}

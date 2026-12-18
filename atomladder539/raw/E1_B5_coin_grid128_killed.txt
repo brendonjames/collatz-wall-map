@@ -1,0 +1,7 @@
+B5 N=128 MAXA=1000000 step 0: states 21, atoms seen 9, kept 1, moved weight 0.00e+00, growth 2.25000, step factor 1.00000, dropped 0.00e+00, cpu 0.0 s
+B5 N=128 MAXA=1000000 step 1: states 256, atoms seen 24, kept 8, moved weight 0.00e+00, growth 1.30556, step factor 1.44989, dropped 0.00e+00, cpu 0.0 s
+B5 N=128 MAXA=1000000 step 2: states 2430, atoms seen 63, kept 19, moved weight 0.00e+00, growth 1.19681, step factor 0.82243, dropped 0.00e+00, cpu 0.0 s
+B5 N=128 MAXA=1000000 step 3: states 23192, atoms seen 91, kept 52, moved weight 0.00e+00, growth 1.11760, step factor 0.84819, dropped 1.79e-04, cpu 0.0 s
+B5 N=128 MAXA=1000000 step 4: states 274388, atoms seen 99, kept 83, moved weight 0.00e+00, growth 1.08289, step factor 0.88612, dropped 3.33e-04, cpu 0.5 s
+B5 N=128 MAXA=1000000 step 5: states 1530921, atoms seen 103, kept 97, moved weight 0.00e+00, growth 1.06057, step factor 0.88491, dropped 9.47e-04, cpu 10.0 s
+B5 N=128 MAXA=1000000 step 6: states 4539806, atoms seen 104, kept 102, moved weight 0.00e+00, growth 1.04632, step factor 0.88262, dropped 9.99e-04, cpu 166.4 s

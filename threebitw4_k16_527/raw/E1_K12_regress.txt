@@ -1,0 +1,5 @@
+CHUNK 0/4 buckets 0..511 right 1048576 left 1048576 probes 1846542336 after65537 57707541 after641 840650 after6700417 0  1.9s (total 1.9s)
+CHUNK 1/4 buckets 512..1023 right 1048576 left 1048576 probes 1846542336 after65537 57699999 after641 840557 after6700417 0  2.0s (total 4.0s)
+CHUNK 2/4 buckets 1024..1535 right 1048576 left 1048576 probes 1846542336 after65537 57699999 after641 840557 after6700417 0  2.0s (total 6.0s)
+CHUNK 3/4 buckets 1536..2047 right 1048576 left 1048576 probes 1846542336 after65537 57707541 after641 840650 after6700417 0  2.1s (total 8.1s)
+K 12 T 14 pairs/side 4194304 buckets 2048 chunks 0..3 of 4 | probes 7386169344; candidates after 65537: 230815080; after 65537*641: 3362414; after 65537*641*6700417: 0; peak pair memory 0.03 GB; 8.13 s

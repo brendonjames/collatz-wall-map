@@ -1,0 +1,12 @@
+[PASS] P0: swap lemma 294,915 / 0 failures
+[PASS] E1: slices reproduce 379 (7152/7153; 913,567 empties)
+[PASS] E1 live: (19, 12) slice recomputed identically (all three output lines)
+[PASS] E1: collision gaps 3, 5, 7, 9
+[PASS] E1: variance explains 0.919 of the empty deficit at 27,17,3
+[PASS] E1: variance explains 0.988 of the empty deficit at 30,13,5
+[PASS] E2: coin column reproduces 379 (3.572, 16.43)
+[PASS] E2: calibrated controls 10.15; 3x+1 positive 0.868
+[PASS] harness294 selftest
+[PASS] namescan411 on build428.md
+
+10/10 checks passed

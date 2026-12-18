@@ -1,0 +1,6 @@
+m = 3: exact, 49984 floor/ceil slices 9 <= L <= 25000: |D| > mL + 8U everywhere; tightest log2(|D|/cap) = 0.64 at (L, U) = (11, 7)  (1.1 s)
+m = 3: interval arithmetic (256-bit), 25000 < L <= 1000000: |U log2 m - L| > 3(mL + 8U)/2^L on every floor/ceil slice; smallest |U log2 m - L| = 9.30647e-8 at (L, U) = (301994, 190537)  (32.4 s)
+m = 5: exact, 49984 floor/ceil slices 9 <= L <= 25000: |D| > mL + 8U everywhere; tightest log2(|D|/cap) = 0.55 at (L, U) = (9, 4)  (1.1 s)
+m = 5: interval arithmetic (256-bit), 25000 < L <= 1000000: |U log2 m - L| > 3(mL + 8U)/2^L on every floor/ceil slice; smallest |U log2 m - L| = 5.19861e-7 at (L, U) = (227268, 97879)  (32.0 s)
+m = 7: exact, 49984 floor/ceil slices 9 <= L <= 25000: |D| > mL + 8U everywhere; tightest log2(|D|/cap) = 0.96 at (L, U) = (9, 3)  (1.1 s)
+m = 7: interval arithmetic (256-bit), 25000 < L <= 1000000: |U log2 m - L| > 3(mL + 8U)/2^L on every floor/ceil slice; smallest |U log2 m - L| = 2.154e-6 at (L, U) = (256348, 91313)  (32.0 s)

@@ -1,0 +1,26 @@
+[PASS] V B32: j = 1 kernel has Tot = 2^(-pop c)... exact pair mass sum = 4^3 x (1/2) x (5/4)^0 structure: total Tot over u > 0 and D = 32 Coll - Tot integer
+[PASS] V B52: j = 1 kernel has Tot = 2^(-pop c)... exact pair mass sum = 4^3 x (1/2) x (5/4)^0 structure: total Tot over u > 0 and D = 32 Coll - Tot integer
+[PASS] V B32P: j = 1 kernel has Tot = 2^(-pop c)... exact pair mass sum = 4^3 x (1/2) x (5/4)^0 structure: total Tot over u > 0 and D = 32 Coll - Tot integer
+[PASS] V B32 j = 1, phase d = 7: uniform excess Dbar/Tbar = 15 (exact)
+[PASS] V B32 j = 1, phase d = 3: uniform excess Dbar/Tbar = -1 (exact)
+[PASS] V B32P j = 1 at d = 7: no resonance (Dbar/Tbar = -1, siblings never collide)
+[PASS] V B32: top-3-bit fiber sums of D_j vanish at 0 phases for every j <= 6
+[PASS] V B52: top-3-bit fiber sums of D_j vanish at 0 phases for every j <= 6
+[PASS] V B32P: top-3-bit fiber sums of D_j vanish at 0 phases for every j <= 6
+[PASS] V B32: lane q = 0 mod 8 holds 43-63% of non-mean energy for j = 2..6 (median)
+[PASS] V B32: top-bit flip invariance (odd lanes exactly 0) at most phases for j <= 3, at no phase for j = 6
+[PASS] V uniform-ancestor excess decays with age: median |Dbar/Tbar| 1, 1, 1, 0.77, 0.51, 0.20 (B32)
+[PASS] V kernel relative rms does not decay to 0: median std(D)/mean(Tot) > 1 for j = 2..6 (B32)
+[PASS] V B32: kernel x ancestor nets reproduce key3lca414 exactly (153 points, rel err < 1e-12)
+[PASS] V B52: kernel x ancestor nets reproduce key3lca414 exactly (153 points, rel err < 1e-12)
+[PASS] V B32P: kernel x ancestor nets reproduce key3lca414 exactly (153 points, rel err < 1e-12)
+[PASS] V pairing bound is worse than the trivial 31 x pair mass from j = 4 on (B32, B52, rho = 1/2)
+[PASS] V pairing bound is useful at j = 1, 2 (b_lane/pm < 4)
+[PASS] V uniform part overstates the net: rms uniform part >= 5 x rms net at j = 4..6 on B32
+[PASS] V certification: at B = 4 the character-energy bound certifies 37/175 on B32 (rho = 1/2, j <= 7), while 156/175 are truly <= 4
+[PASS] V golden tilt certifies slightly more: 45/153 on B32 at rho = 4/7
+[PASS] V every positive spike net > 4 on B52 sits on a resonant phase (18/18); 10/12 on B32
+[PASS] V shot-noise law: median |net| / (pm x rmsD / sqrt(N2)) within [0.6, 1.4] on all machines (j = 4..7)
+[PASS] V namescan411 on build416.md: 0 hits
+
+24/24 checks passed

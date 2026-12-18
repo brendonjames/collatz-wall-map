@@ -1,0 +1,49 @@
+# Build 543 P0: git readiness of folders 505-543 (audit only; no git command was run)
+folders: 39 (halfk24close_505 .. lootbox543)
+files: 1197; bytes: 217,095,299 (207.0 MiB)
+files above 95 MB: 0
+.pyc / __pycache__ entries: 0
+binary files (ELF or NUL in the first 8 KB): 5
+   WOULD BE TRACKED  binary               502,407  v2release507/release/BI_ENDED_CARRY_SEAM_v2.pdf
+   WOULD BE TRACKED  binary             8,328,171  v2release507/release/carry_seam_v4_475_507_addendum.zip
+   WOULD BE TRACKED  binary            57,399,445  v2release507/release/carry_seam_v4_507_part1_core_and_1_342.zip
+   WOULD BE TRACKED  binary            29,287,809  v2release507/release/carry_seam_v4_507_part2_builds_343_507.zip
+   WOULD BE TRACKED  binary            86,685,605  v2release507/release/carry_seam_v4_507_supplement.zip
+binaries that the current .gitignore would let through: 5
+files above 95 MB that the current .gitignore would let through: 0
+bytes git would track from 505-543 after .gitignore: 217,095,299 (207.0 MiB)
+release artefacts (.pdf / .zip) that would be tracked: 5, 182,203,437 bytes; each is under 95 MB, so a plain push accepts them; Git LFS or the .gitignore lines below are your call
+
+Optional .gitignore lines, only if you want a text-only repo (exact paths; this build did not edit .gitignore):
+v2release507/release/BI_ENDED_CARRY_SEAM_v2.pdf
+v2release507/release/carry_seam_v4_475_507_addendum.zip
+v2release507/release/carry_seam_v4_507_part1_core_and_1_342.zip
+v2release507/release/carry_seam_v4_507_part2_builds_343_507.zip
+v2release507/release/carry_seam_v4_507_supplement.zip
+
+VERDICT: READY: 0 stray executables, 0 .pyc and 0 files above 95 MB would be tracked (5 release artefacts listed above)
+
+# Three chaptered commits, for you to review and run by hand inside your clone of the repository.
+# Nothing below was executed. Copy the folders from the project into the clone first (same layout as Build 411).
+git status --short | head
+
+# chapter 1: 17 folders
+git add halfk24close_505/ sixbitclose_506/ v2release507/ cubemitm508/ multistepneff509/ hypercarry510/ hullseries511/ occupancylock512/ key61arena513/ injectionbound514/ cubecomplexity515/ tau86close_516/ calendarproof517/ fueltransfer518/ relaysweep519/ mitm3way520/ key7arena521/
+git diff --cached --stat | tail -1
+git commit -m "Volume 8 Arc I: Builds 505-521 (weight 24 and six-bit closures, release v2, Keys 6.1 and 7.0)"
+
+# chapter 2: 18 folders
+git add floors54_522/ rayclash523/ coweight12c_524/ r5fourlevel525/ twobit17lift_526/ threebitw4_k16_527/ sevenbitw3_528/ wholeline529/ eighthmoment530/ dip70close_531/ fatwindow532/ nextladders533/ anchoredshare534/ stripswap535/ halfk25stem_536/ beam262k_537/ kin26_foliage538/ atomladder539/
+git diff --cached --stat | tail -1
+git commit -m "Volume 8 Arc II: Builds 522-539 (#406 floors, rays and lenses, tubes, swap strip, beams, kin wall, atom ladder)"
+
+# chapter 3: 4 folders
+git add atlasv2_540/ seampaper_v3_541/ cleangate542/ lootbox543/ harness294/MASTER_BRIEF_278_543.md
+git diff --cached --stat | tail -1
+git commit -m "Volume 8 Arc III: Builds 540-543 (atlas v2, seam preprint v3, clean gate to 541, loot box)"
+
+# after all three: check, then tag and push only if you want to
+git log --oneline -n 4
+git count-objects -vH
+# git tag -a v5.543 -m "Volume 8 through Build 543: Keys 6.1 and 7.0, atlas v2, seam preprint v3, clean gate to 541"
+# git push origin HEAD --tags

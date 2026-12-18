@@ -1,0 +1,2 @@
+B32: 2^(3t+2) exactly divides D_t (t < K-1, K = 20..36): True;  triangular split r mod 2^(3H+2) = R_H mod 2^(3H+2) and floor(r/2^(3H+2)) = (U_low + sum_(t>=H) eps_t D_t/2^(3H+2)) mod 2^(3(K-1-H)): 2652/2652
+B32P: 2^(3t+2) exactly divides D_t (t < K-1, K = 20..36): True;  triangular split r mod 2^(3H+2) = R_H mod 2^(3H+2) and floor(r/2^(3H+2)) = (U_low + sum_(t>=H) eps_t D_t/2^(3H+2)) mod 2^(3(K-1-H)): 2652/2652

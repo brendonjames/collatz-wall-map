@@ -1,0 +1,17 @@
+refine486: E = 1285, 1 states, prime pool 17974 primes below 200000
+  (8, 6359046, 7188487) x (12, 12): prime 57601 (2-clock 2400, 3-clock 2880; lifts 1^3 x 5^2, growth 0.0004): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 4801 (2-clock 1200, 3-clock 240; lifts 1^3 x 1^2, growth 0.0002): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 14401 (2-clock 3600, 3-clock 80; lifts 1^3 x 3^2, growth 0.0006): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 15121 (2-clock 270, 3-clock 216; lifts 1^3 x 3^2, growth 0.0006): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 8641 (2-clock 4320, 3-clock 2160; lifts 1^3 x 1^2, growth 0.0001): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 103681 (2-clock 25920, 3-clock 17280; lifts 1^3 x 6^2, growth 0.0003): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 138241 (2-clock 34560, 3-clock 69120; lifts 1^3 x 4^2, growth 0.0001): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 76801 (2-clock 38400, 3-clock 96; lifts 1^3 x 2^2, growth 0.0001): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 18433 (2-clock 2304, 3-clock 4608; lifts 1^3 x 1^2, growth 0.0001): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 15361 (2-clock 3840, 3-clock 640; lifts 1^3 x 1^2, growth 0.0001): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 61441 (2-clock 5120, 3-clock 30720; lifts 1^3 x 2^2, growth 0.0001): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 184321 (2-clock 92160, 3-clock 15360; lifts 1^3 x 2^2, growth 0.0000): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 147457 (2-clock 18432, 3-clock 18432; lifts 1^3 x 1^2, growth 0.0000): states 1 -> 1
+  (8, 6359046, 7188487) x (12, 12): prime 40961 (2-clock 10240, 3-clock 40960; lifts 1^3 x 1^2, growth 0.0000): states 1 -> 0
+  (8, 6359046, 7188487) x (12, 12): DEAD after primes [57601, 4801, 14401, 15121, 8641, 103681, 138241, 76801, 18433, 15361, 61441, 184321, 147457, 40961]
+ALL DEAD: True

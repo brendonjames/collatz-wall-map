@@ -1,0 +1,16 @@
+B5 N=32 MAXA=100000 step 0: states 21, atoms seen 9, kept 1, moved weight 0.00e+00, growth 2.25000, step factor 1.00000, dropped 0.00e+00, cpu 0.0 s
+B5 N=32 MAXA=100000 step 1: states 254, atoms seen 23, kept 8, moved weight 0.00e+00, growth 1.30556, step factor 1.39419, dropped 0.00e+00, cpu 0.0 s
+B5 N=32 MAXA=100000 step 2: states 2149, atoms seen 28, kept 19, moved weight 0.00e+00, growth 1.19947, step factor 0.77961, dropped 0.00e+00, cpu 0.0 s
+B5 N=32 MAXA=100000 step 3: states 13722, atoms seen 28, kept 26, moved weight 0.00e+00, growth 1.12358, step factor 0.83404, dropped 1.42e-04, cpu 0.0 s
+B5 N=32 MAXA=100000 step 4: states 36266, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.08329, step factor 0.86282, dropped 7.92e-04, cpu 0.0 s
+B5 N=32 MAXA=100000 step 5: states 57910, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.06097, step factor 0.86260, dropped 1.22e-03, cpu 0.1 s
+B5 N=32 MAXA=100000 step 6: states 66417, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.04369, step factor 0.86798, dropped 1.66e-03, cpu 0.3 s
+B5 N=32 MAXA=100000 step 7: states 68911, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.03389, step factor 0.87524, dropped 2.11e-03, cpu 0.5 s
+B5 N=32 MAXA=100000 step 8: states 70087, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.02668, step factor 0.88344, dropped 2.13e-03, cpu 0.7 s
+B5 N=32 MAXA=100000 step 9: states 70766, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.02107, step factor 0.89190, dropped 2.40e-03, cpu 1.0 s
+B5 N=32 MAXA=100000 step 10: states 71064, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.01691, step factor 0.89956, dropped 2.60e-03, cpu 1.2 s
+B5 N=32 MAXA=100000 step 11: states 71121, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.01376, step factor 0.90632, dropped 2.80e-03, cpu 1.5 s
+B5 N=32 MAXA=100000 step 20: states 71121, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.00455, step factor 0.91901, dropped 3.36e-03, cpu 3.8 s
+B5 N=32 MAXA=100000 step 30: states 71121, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.00348, step factor 0.91941, dropped 3.40e-03, cpu 6.4 s
+B5 N=32 MAXA=100000 step 39: states 71121, atoms seen 28, kept 27, moved weight 0.00e+00, growth 1.00337, step factor 0.91943, dropped 3.40e-03, cpu 8.7 s
+B5 (p, q, a) = (5, 4, 2), N = 32, MAXA = 100000, SC = 1, steps 40: FAMILY FACTOR (mean of last 20 steps) = 0.91936 (spread 4.2e-04); dropped per step 3.39e-03; cpu 8.7 s

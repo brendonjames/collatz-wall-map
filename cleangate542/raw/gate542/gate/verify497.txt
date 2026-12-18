@@ -1,0 +1,14 @@
+PASS streaming engine at W = 1024 reproduces 431 (all 146 levels, L and bits)
+PASS streaming engine at W = 65,536 reproduces 468 (all 146 levels, L and bits)
+PASS W = 65,536 peak RSS 459 MB < 468's 782 MB (overlap removed); target 420 MB: not met
+PASS W = 131,072 ran to K = 150 with peak RSS 852 MB < 2 x 468's W = 65,536 peak (no two-generation overlap); 800 MB target: not met
+PASS W = 131,072 L(150) = 23379 > 23,264 (468)
+PASS every new floor (79) certified by verify345: ALL OK
+PASS late slope K = 100..150 at W = 131,072 = 160.8, within 2 of 162 (plateau, no climb)
+PASS tree497 regression: Tmax, champion and node count equal 468 for B = 16..60
+PASS B = 65, 66 runs (66 = head + tail): no overflow; every reported champion walks to exactly its Tmax in an independent Python walk, and sits below 2^B
+PASS B = 66 coverage: head run skipped exactly the frontier tail that the tail run covers (tasks - skipped = first), both overflow-free
+PASS Tmax(66) = 61 (combined), champion 61454877920834717463 is a 66-bit seed; T*(66) = 59.26, mean gap over B = 33..66 within 0.1
+PASS brute force over every X < 2^20: Tmax 14 champion 213211 = tree497
+PASS lethal control: cone rule loosened by one bit (Kb <= FL[U] + 1) changes the B = 20 record (17 vs 14)
+TOTAL 13 PASS 0 FAIL

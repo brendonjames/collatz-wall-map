@@ -1,0 +1,4 @@
+CHUNK 0/2 buckets 0..255 right 131072 left 131072 probes 230817792 after65537 1801808 after641 25972 after6700417 2  0.2s (total 0.2s)
+CHUNK 1/2 buckets 256..511 right 131072 left 131072 probes 230817792 after65537 1801975 after641 26096 after6700417 2  0.2s (total 0.4s)
+K 10 T 12 pairs/side 262144 buckets 512 chunks 0..1 of 2 | probes 461635584; candidates after 65537: 3603783; after 65537*641: 52068; after 65537*641*6700417: 4; peak pair memory 0.00 GB; 0.40 s
+planted pair passes all three lenses: yes

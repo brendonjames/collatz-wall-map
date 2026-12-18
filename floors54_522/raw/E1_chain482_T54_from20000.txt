@@ -1,0 +1,17 @@
+== Build 482 chain T=54, class dedup at L=78 and L=108, parents 20000.. of 30465 (sorted hardest first), batches of 50
+batch 20000..20049 (bounds [52]): CLEARED t=14s
+   L48: surv 702 | min-hist 52:50
+   L54: surv 88094 | min-hist 52:702
+   L78: surv 22858 | min-hist 52:19868 54:39854 56:18630 58:6372 60:3370 | classes scanned 50
+   L108: surv 0 | min-hist 58:5 60:5 62:120 64:248 66:1251 68:3501 70:6242 72:7170 74:3738 76:543 78:35 | classes scanned 2592
+batch 20050..20099 (bounds [52]): CLEARED t=56s
+   L48: surv 714 | min-hist 52:50
+   L54: surv 90718 | min-hist 52:714
+   L78: surv 73531 | min-hist 52:39677 54:22548 56:19340 58:6345 60:2706 62:102 | classes scanned 50
+   L108: surv 0 | min-hist 56:16 58:21 60:181 62:557 64:1904 66:5187 68:14055 70:23837 72:19820 74:7007 76:857 78:89 | classes scanned 7201
+batch 20100..20149 (bounds [52]): CLEARED t=97s
+   L48: surv 754 | min-hist 52:50
+   L54: surv 103695 | min-hist 52:754
+   L78: surv 70486 | min-hist 52:47029 54:26608 56:27792 58:2266 | classes scanned 50
+   L108: surv 0 | min-hist 58:16 60:79 62:405 64:1547 66:4777 68:11376 70:21568 72:20641 74:8708 76:1296 78:73 | classes scanned 7286
+== stopped: parents 20000..20149 processed (150), 150 certified >= 54, elapsed 97s

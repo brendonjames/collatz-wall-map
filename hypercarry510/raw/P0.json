@@ -1,0 +1,46 @@
+{
+ "B32": {
+  "bij": true,
+  "gate": true,
+  "letter": true,
+  "gate_mod4": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "count": true,
+  "tested": 65538,
+  "prefix_tested": 8190
+ },
+ "B32P": {
+  "bij": true,
+  "gate": true,
+  "letter": true,
+  "gate_mod4": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "count": true,
+  "tested": 65538,
+  "prefix_tested": 8190
+ }
+}

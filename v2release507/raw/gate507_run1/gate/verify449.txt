@@ -1,0 +1,11 @@
+[ok] independent certification m = 1..78 (UNSAT at s-1, SAT at s) agrees with frontslice370 everywhere
+[ok] regression vs relaytree410 tau_m*, m = 1..30
+[ok] all 78 witnesses re-run as positive integers with S_2(y0) = s_min(m)
+[ok] lookahead semantics: exact k-step min cost depends only on (z mod 2^(3k-1), d mod 2^(3k-4)) -- 400 random checks, k <= 4
+[ok] raw logs present for m = 1..78
+[ok] E2: longest pre-seam zero-digit run on the certified witnesses (m = 35..78) is <= 8  (8)
+[ok] LETHAL CONTROL: B32P tau_12* = 3 (the ghost 7 rides free); B32 tau_12* = 11 climbs  (3, 11)
+[ok] harness294 selftest
+[ok] name scan build449.md
+VERIFY 449: 9/9
+

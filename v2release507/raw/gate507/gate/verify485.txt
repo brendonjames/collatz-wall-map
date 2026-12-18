@@ -1,0 +1,7 @@
+[PASS] all 45 listed primes: prime, orders of 2 and 3 recomputed independently, ord_2 | 2^9 3^6 85, t-period and depth flag correct
+[PASS] independent Python scan of p = 1 mod 1024 below 10^8 finds the same 23 primes
+[PASS] deep primes (2^10 | ord_3) with ord_2 | 2^9 3^6 below 10^12: [65537, 1492993] only, both already on Build 454's board
+[PASS] deep primes needing a clock lift: x5 [286721, 921601, 16588801]; x17 [350318593, 2439069697, 51251484673]; x85 [87041, 14100481, 23447531521, 171727482881]
+[PASS] control: 65537 t-period 128 at L = 124,416 (Build 454 value)
+
+verify485: 5 PASS, 0 FAIL

@@ -1,0 +1,3 @@
+LB tables built 0.1 s (k6 coarse: 0)
+m 86 K 52 want UNSAT found no OK nodes 137407617228 1082.0s
+m 86 K 53 want SAT found yes OK nodes 8404668353 54.9s weight 53 digits 3 3 3 0 0 7 5 2 0 1 1 4 0 0 1 4 0 0 2 1 3 4 0 2 2 0 0 6 0 0 2 3 4 0 0 0 2 0 1 0 0 0 0 0 0 0 1 0 0 1 2 1 4 0 4 4 0 4 0 0 5 0 0 1 4 0 0 0 6 0 2 2 1 0 4 2 0 2 0 0 0 0 2 0 0 0

@@ -1,0 +1,18 @@
+[PASS] P0: brute force over every slice L <= 40 (all U), m = 3, 5, 7: every strip-type hit has k odd and both valuation pins exact; |k| = 1 hits stop at L = 8
+[PASS] P0: fresh brute rerun to L = 18 (asserts the identity and both pins on every hit)
+[PASS] P0: the valuation formulas for v_2(m^n -+ 1), v_m(2^n -+ 1) hold for n <= 3000, m = 3, 5, 7
+[PASS] E1: |k| = 1 impossible on every floor/ceil slice 9 <= L <= 25,000 (exact) and to L = 10^6 (256-bit interval arithmetic), m = 3, 5, 7
+[PASS] E1: close strip swept by odd k to L = 25,000: 0 hits for m = 3, 5, 7 (strip slices 27388, 14229, 10258)
+[PASS] E1: strip share for m = 3 is 0.548, the complement of 495's 45.2% size-killed share
+[PASS] E1 regression: fresh pin sweep to L = 5000 is empty, agreeing with 495's independent residue-hash scan (0.5 s)
+[PASS] lethal: on L <= 8 the sweep finds all 12 m = 3 hits, including (8, 5): 3^2 + 2^2 = 1 * 13
+[PASS] lethal: 1200 planted m^a + s 2^b at L in [3000, 6000] all recovered, across 5 solver branches (incl. near-miss cancellations)
+[PASS] E2: all 40 floor/ceil slices of 3x+1 and 5x+1 with 51 <= L <= 60 scanned
+[PASS] E2: 0 primitive cycles; every word with D | N(w) is a repeat of a known small cycle
+[PASS] E2: engine peak resident memory 941 MB < 1.5 GB
+[PASS] E2: segmented engine (forced to 2 MB segments) gives exactly 495's hit masks on 6 slices L = 22..44
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build535.md: 0 hits
+[PASS] no .pyc in stripswap535 and none written into the read-only deps (0 pre-existing archive .pyc)
+
+verify535: 16 PASS, 0 FAIL

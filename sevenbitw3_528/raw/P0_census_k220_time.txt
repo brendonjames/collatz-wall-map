@@ -1,0 +1,1 @@
+septuples 147008598660, candidates 57, 705.4 s

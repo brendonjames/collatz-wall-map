@@ -1,0 +1,13 @@
+all 1s            : 1498 (N, k) cases, Q = 165580141
+all 2s            : 1498 (N, k) cases, Q = 259717522849
+1,2 alternating   : 1498 (N, k) cases, Q = 15558008491
+log2(3)-1 start   : 1498 (N, k) cases, Q = 5409303924479
+spike 292         : 1493 (N, k) cases, Q = 4738167652
+random 0          : 1497 (N, k) cases, Q = 27733862890249
+random 1          : 1492 (N, k) cases, Q = 421792304474023
+random 2          : 1493 (N, k) cases, Q = 2668581168406
+random 3          : 1492 (N, k) cases, Q = 644684186666110
+random 4          : 1493 (N, k) cases, Q = 2690612763572645
+random 5          : 1494 (N, k) cases, Q = 1134165329555357
+TOTAL 16446 cases (every point checked against its predicted sigma_k-gap): 0 mismatches
+lethal control (predict g - delta_k on the middle band): matches on 0 of 3138957 middle-band points -> KILLED

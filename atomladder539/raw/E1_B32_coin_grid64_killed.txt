@@ -1,0 +1,7 @@
+B32 N=64 MAXA=1000000 step 0: states 73, atoms seen 17, kept 1, moved weight 0.00e+00, growth 2.12500, step factor 1.00000, dropped 0.00e+00, cpu 0.0 s
+B32 N=64 MAXA=1000000 step 1: states 4034, atoms seen 57, kept 16, moved weight 0.00e+00, growth 1.29320, step factor 0.83663, dropped 0.00e+00, cpu 0.0 s
+B32 N=64 MAXA=1000000 step 2: states 130423, atoms seen 59, kept 52, moved weight 0.00e+00, growth 1.27971, step factor 0.40243, dropped 6.75e-06, cpu 0.1 s
+B32 N=64 MAXA=1000000 step 3: states 1268339, atoms seen 59, kept 57, moved weight 0.00e+00, growth 1.19566, step factor 0.41291, dropped 2.53e-05, cpu 22.4 s
+B32 N=64 MAXA=1000000 step 4: states 2017260, atoms seen 59, kept 58, moved weight 0.00e+00, growth 1.14291, step factor 0.46040, dropped 3.25e-05, cpu 117.2 s
+B32 N=64 MAXA=1000000 step 5: states 2423054, atoms seen 59, kept 58, moved weight 0.00e+00, growth 1.10954, step factor 0.51203, dropped 6.54e-05, cpu 144.0 s
+B32 N=64 MAXA=1000000 step 6: states 3198981, atoms seen 59, kept 58, moved weight 0.00e+00, growth 1.08682, step factor 0.56333, dropped 1.29e-04, cpu 218.6 s

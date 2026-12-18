@@ -1,0 +1,96 @@
+== mod 8 table: RHS = 3 + 2*o3 (mod 8) ==
+  o3 = 0: RHS == 3 (mod 8)
+  o3 = 1: RHS == 5 (mod 8)
+  o3 = 2: RHS == 7 (mod 8)
+  o3 = 3: RHS == 1 (mod 8)
+  LHS == 1: o3 = [3]
+  LHS == 3: o3 = [0]
+  LHS == 5: o3 = [1]
+  LHS == 7: o3 = [2]
+== pin table for the 136 (g, h) pairs, 1 <= g < h <= 17 (fixed bits >= 3 do not change LHS mod 8) ==
+      (1,2): LHS == 7 (mod 8) -> o3 = 2 -> cell parity odd pairs; 1 pairs (g, h)
+   g=1,h>=3: LHS == 3 (mod 8) -> o3 = 0 -> cell parity even pairs; 15 pairs (g, h)
+   g=2,h>=3: LHS == 5 (mod 8) -> o3 = 1 -> cell parity even pairs; 15 pairs (g, h)
+       g>=3: LHS == 1 (mod 8) -> o3 = 3 -> cell parity odd pairs; 105 pairs (g, h)
+pin table equals the brief (g>=3 -> 3 odd; g=1,h>=3 -> 0 odd; g=2,h>=3 -> 1 odd; (1,2) -> 2 odd): True
+slice counts: stage C 136, stage D 680, stage E 2380
+cells per slice (either parity class): 536,887,296
+== census check: every a >= 1 census solution obeys the pin table, the mod 3 mask, and has a cell of the chosen parity ==
+census values read from 457: 22; a = 0: 6; a >= 1: 16
+       111: (g,h) = (1, 2), LHS == 7 (mod 8), table o3 = 2, actual o3 = 2, odd count of 5 bits = 3, cell of parity 1 exists: True -> OK
+       741: (g,h) = (2, 5), LHS == 5 (mod 8), table o3 = 1, actual o3 = 1, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+       813: (g,h) = (2, 3), LHS == 5 (mod 8), table o3 = 1, actual o3 = 1, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+       819: (g,h) = (1, 4), LHS == 3 (mod 8), table o3 = 0, actual o3 = 0, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+      2199: (g,h) = (1, 2), LHS == 7 (mod 8), table o3 = 2, actual o3 = 2, odd count of 5 bits = 3, cell of parity 1 exists: True -> OK
+      2277: (g,h) = (2, 5), LHS == 5 (mod 8), table o3 = 1, actual o3 = 1, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+      2439: (g,h) = (1, 2), LHS == 7 (mod 8), table o3 = 2, actual o3 = 2, odd count of 5 bits = 3, cell of parity 1 exists: True -> OK
+      2457: (g,h) = (3, 4), LHS == 1 (mod 8), table o3 = 3, actual o3 = 3, odd count of 5 bits = 3, cell of parity 1 exists: True -> OK
+      6669: (g,h) = (2, 3), LHS == 5 (mod 8), table o3 = 1, actual o3 = 1, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+      7299: (g,h) = (1, 7), LHS == 3 (mod 8), table o3 = 0, actual o3 = 0, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+      8757: (g,h) = (2, 4), LHS == 5 (mod 8), table o3 = 1, actual o3 = 1, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+      8775: (g,h) = (1, 2), LHS == 7 (mod 8), table o3 = 2, actual o3 = 2, odd count of 5 bits = 3, cell of parity 1 exists: True -> OK
+     65691: (g,h) = (1, 3), LHS == 3 (mod 8), table o3 = 0, actual o3 = 0, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+     66339: (g,h) = (1, 5), LHS == 3 (mod 8), table o3 = 0, actual o3 = 0, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+    196833: (g,h) = (5, 6), LHS == 1 (mod 8), table o3 = 3, actual o3 = 3, odd count of 5 bits = 3, cell of parity 1 exists: True -> OK
+    533637: (g,h) = (2, 7), LHS == 5 (mod 8), table o3 = 1, actual o3 = 1, odd count of 5 bits = 3, cell of parity 0 exists: True -> OK
+census omissions: 0
+== planted controls through sieve486 (plant mode), r = 3 and r = 2 free powers, every (o3, mask) branch ==
+  r=3 o3=3 (cells odd) mask=9 n_odd_free=0: 3^5 + 3^41 + 3^97 - E = 2^20 + 2^22 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=9 n_odd_free=0: 3^1 + 3^9 + 3^70001 - E = 2^3380 + 2^4382 + 2^5386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=9 n_odd_free=3: 3^5 + 3^41 + 3^97 - E = 2^19 + 2^25 + 2^33 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=9 n_odd_free=3: 3^1 + 3^9 + 3^70001 - E = 2^3379 + 2^4385 + 2^5393 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=4 n_odd_free=2: 3^5 + 3^41 + 3^97 - E = 2^19 + 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=4 n_odd_free=2: 3^1 + 3^9 + 3^70001 - E = 2^3379 + 2^4381 + 2^5390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=2 n_odd_free=1: 3^5 + 3^41 + 3^97 - E = 2^23 + 2^28 + 2^40 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=3 (cells odd) mask=2 n_odd_free=1: 3^1 + 3^9 + 3^70001 - E = 2^3383 + 2^4388 + 2^5400 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=9 n_odd_free=0: 3^2 + 3^40 + 3^96 - E = 2^20 + 2^22 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=9 n_odd_free=0: 3^6 + 3^2188 + 3^65540 - E = 2^3380 + 2^4382 + 2^5386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=9 n_odd_free=3: 3^2 + 3^40 + 3^96 - E = 2^19 + 2^25 + 2^33 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=9 n_odd_free=3: 3^6 + 3^2188 + 3^65540 - E = 2^3379 + 2^4385 + 2^5393 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=4 n_odd_free=2: 3^2 + 3^40 + 3^96 - E = 2^19 + 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=4 n_odd_free=2: 3^6 + 3^2188 + 3^65540 - E = 2^3379 + 2^4381 + 2^5390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=2 n_odd_free=1: 3^2 + 3^40 + 3^96 - E = 2^23 + 2^28 + 2^40 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=0 (cells even) mask=2 n_odd_free=1: 3^6 + 3^2188 + 3^65540 - E = 2^3383 + 2^4388 + 2^5400 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=9 n_odd_free=0: 3^4 + 3^43 + 3^98 - E = 2^20 + 2^22 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=9 n_odd_free=0: 3^3 + 3^20 + 3^131074 - E = 2^3380 + 2^4382 + 2^5386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=9 n_odd_free=3: 3^4 + 3^43 + 3^98 - E = 2^19 + 2^25 + 2^33 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=9 n_odd_free=3: 3^3 + 3^20 + 3^131074 - E = 2^3379 + 2^4385 + 2^5393 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=4 n_odd_free=2: 3^4 + 3^43 + 3^98 - E = 2^19 + 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=4 n_odd_free=2: 3^3 + 3^20 + 3^131074 - E = 2^3379 + 2^4381 + 2^5390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=2 n_odd_free=1: 3^4 + 3^43 + 3^98 - E = 2^23 + 2^28 + 2^40 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=1 (cells even) mask=2 n_odd_free=1: 3^3 + 3^20 + 3^131074 - E = 2^3383 + 2^4388 + 2^5400 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=9 n_odd_free=0: 3^7 + 3^44 + 3^99 - E = 2^20 + 2^22 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=9 n_odd_free=0: 3^11 + 3^64 + 3^65551 - E = 2^3380 + 2^4382 + 2^5386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=9 n_odd_free=3: 3^7 + 3^44 + 3^99 - E = 2^19 + 2^25 + 2^33 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=9 n_odd_free=3: 3^11 + 3^64 + 3^65551 - E = 2^3379 + 2^4385 + 2^5393 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=4 n_odd_free=2: 3^7 + 3^44 + 3^99 - E = 2^19 + 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=4 n_odd_free=2: 3^11 + 3^64 + 3^65551 - E = 2^3379 + 2^4381 + 2^5390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=2 n_odd_free=1: 3^7 + 3^44 + 3^99 - E = 2^23 + 2^28 + 2^40 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=3 o3=2 (cells odd) mask=2 n_odd_free=1: 3^11 + 3^64 + 3^65551 - E = 2^3383 + 2^4388 + 2^5400 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=3 (cells odd) mask=1 n_odd_free=0: 3^5 + 3^41 + 3^97 - E = 2^18 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=3 (cells odd) mask=1 n_odd_free=0: 3^1 + 3^9 + 3^70001 - E = 2^3378 + 2^4386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=3 (cells odd) mask=4 n_odd_free=2: 3^5 + 3^41 + 3^97 - E = 2^19 + 2^45 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=3 (cells odd) mask=4 n_odd_free=2: 3^1 + 3^9 + 3^70001 - E = 2^3379 + 2^4405 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=3 (cells odd) mask=2 n_odd_free=1: 3^5 + 3^41 + 3^97 - E = 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=3 (cells odd) mask=2 n_odd_free=1: 3^1 + 3^9 + 3^70001 - E = 2^3381 + 2^4390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=0 (cells even) mask=1 n_odd_free=0: 3^2 + 3^40 + 3^96 - E = 2^18 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=0 (cells even) mask=1 n_odd_free=0: 3^6 + 3^2188 + 3^65540 - E = 2^3378 + 2^4386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=0 (cells even) mask=4 n_odd_free=2: 3^2 + 3^40 + 3^96 - E = 2^19 + 2^45 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=0 (cells even) mask=4 n_odd_free=2: 3^6 + 3^2188 + 3^65540 - E = 2^3379 + 2^4405 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=0 (cells even) mask=2 n_odd_free=1: 3^2 + 3^40 + 3^96 - E = 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=0 (cells even) mask=2 n_odd_free=1: 3^6 + 3^2188 + 3^65540 - E = 2^3381 + 2^4390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=1 (cells even) mask=1 n_odd_free=0: 3^4 + 3^43 + 3^98 - E = 2^18 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=1 (cells even) mask=1 n_odd_free=0: 3^3 + 3^20 + 3^131074 - E = 2^3378 + 2^4386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=1 (cells even) mask=4 n_odd_free=2: 3^4 + 3^43 + 3^98 - E = 2^19 + 2^45 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=1 (cells even) mask=4 n_odd_free=2: 3^3 + 3^20 + 3^131074 - E = 2^3379 + 2^4405 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=1 (cells even) mask=2 n_odd_free=1: 3^4 + 3^43 + 3^98 - E = 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=1 (cells even) mask=2 n_odd_free=1: 3^3 + 3^20 + 3^131074 - E = 2^3381 + 2^4390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=2 (cells odd) mask=1 n_odd_free=0: 3^7 + 3^44 + 3^99 - E = 2^18 + 2^26 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=2 (cells odd) mask=1 n_odd_free=0: 3^11 + 3^64 + 3^65551 - E = 2^3378 + 2^4386 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=2 (cells odd) mask=4 n_odd_free=2: 3^7 + 3^44 + 3^99 - E = 2^19 + 2^45 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=2 (cells odd) mask=4 n_odd_free=2: 3^11 + 3^64 + 3^65551 - E = 2^3379 + 2^4405 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=2 (cells odd) mask=2 n_odd_free=1: 3^7 + 3^44 + 3^99 - E = 2^21 + 2^30 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+  r=2 o3=2 (cells odd) mask=2 n_odd_free=1: 3^11 + 3^64 + 3^65551 - E = 2^3381 + 2^4390 | final states 1, own state present True | lethal (E + 2^200): own state present False, states 0
+PLANTS SURVIVING EVERY STAGE WITH THEIR OWN STATE: 56/56
+LETHAL NUDGES KILLED: 56/56
+P0 VERDICT: True

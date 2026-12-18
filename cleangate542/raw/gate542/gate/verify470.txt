@@ -1,0 +1,17 @@
+PASS  C1 snapshot-free chain (carry mode) hits 432's real-geometry kernel factor within 0.001 (B32)  0.9068 vs 0.9071
+PASS  C2 same for B5  0.9445 vs 0.9448
+PASS  C3 seed spread below 0.0005 (4 seeds each)  [0.9068, 0.9067, 0.9068, 0.9068] [0.9445, 0.9447, 0.9444, 0.9444]
+PASS  C4 band shares match 432 within 0.002  [0.0125, -0.2062, 0.1006] vs [0.0125, -0.2062, 0.1008]; [-0.0761, -0.2134, 0.2341] vs [-0.076, -0.212, 0.2328]
+PASS  L1 lethal: the pure fresh-digit (coin) chain misses by > 0.002 on both tubes (the test can fail)  0.9166, 0.9422
+PASS  C5 carry cap 2^8..2^32 all within 0.0007 of the real factors  {8: (0.9068, 0.9441), 16: (0.907, 0.9443), 24: (0.907, 0.9445), 32: (0.9068, 0.9444)}
+PASS  C6 bite-born iff lam < 1 - 1/p (exact): (9,8), (5,4) no; (5,8), (3,8) yes  
+PASS  C7 BITE58: per-step factor > 1 from step 4 on (first 12 steps)  [(1, -0.3253), (2, 0.3655), (3, 0.8211), (4, 1.1848), (5, 1.4534), (6, 1.6252)]
+PASS  C7 BITE38: per-step factor > 1 from step 2 on (first 12 steps)  [(1, -0.2528), (2, 1.4263), (3, 2.0555), (4, 2.3088), (5, 2.4348), (6, 2.501)]
+PASS  C8 power-of-2 hits: 3 -> 8 (t=2), 5 -> 8 (t=1), 9 -> 32 (t=3), none for 7, 11  {'3': '[(2, 3)]', '5': '[(1, 3)]', '7': '[]', '9': '[(3, 5)]', '11': '[]'}
+PASS  C9 independent rerun to t = 3000: no other hits  
+PASS  C10 K(3), K(5), K(7) certified to >= 15,000 decimals  [16999, 16999, 16999, 16999, 16999]
+PASS  C11 K(7) prefix rebuilt from an independent T = 3000 bracket (400 digits)  
+PASS  C12 tent law on every spine: chi^2 vs coin-sum < 30, vs uniform > 10,000  [(9.9, 19627.3), (9.9, 19626.7), (18.5, 19689.0), (18.8, 19591.6), (18.5, 19690.1)]
+PASS  C13 K(3) = (9/4) K(1), K(5) = (27/8) K(1) agree with 436 to > 16,900 digits  
+PASS  L2 lethal: a uniform sequence fails the coin-sum test  chi^2 37399
+TOTAL 16/16 PASS

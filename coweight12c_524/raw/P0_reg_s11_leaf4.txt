@@ -1,0 +1,2 @@
+# co-weight s = 11, EFOLD 21, leaf engine stages (48, 144, 432), J 6, A 7, C join (directory 24 bits); ROWS 3000000
+{"k": 4, "E": [4], "alive": false, "base": 2062, "nalive": 0, "classes": 64, "killed": {"6481": 2062}, "t_join": 8.5, "t": 10.2}

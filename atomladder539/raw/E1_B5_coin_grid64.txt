@@ -1,0 +1,22 @@
+B5 N=64 MAXA=1000000 step 0: states 21, atoms seen 9, kept 1, moved weight 0.00e+00, growth 2.25000, step factor 1.00000, dropped 0.00e+00, cpu 0.0 s
+B5 N=64 MAXA=1000000 step 1: states 286, atoms seen 33, kept 8, moved weight 0.00e+00, growth 1.34028, step factor 1.44174, dropped 0.00e+00, cpu 0.0 s
+B5 N=64 MAXA=1000000 step 2: states 3251, atoms seen 50, kept 28, moved weight 0.00e+00, growth 1.19074, step factor 0.80186, dropped 0.00e+00, cpu 0.0 s
+B5 N=64 MAXA=1000000 step 3: states 41227, atoms seen 52, kept 45, moved weight 0.00e+00, growth 1.12336, step factor 0.83676, dropped 1.42e-04, cpu 0.0 s
+B5 N=64 MAXA=1000000 step 4: states 197853, atoms seen 53, kept 50, moved weight 0.00e+00, growth 1.09064, step factor 0.88238, dropped 9.02e-05, cpu 0.3 s
+B5 N=64 MAXA=1000000 step 5: states 538340, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.06330, step factor 0.87987, dropped 1.10e-03, cpu 2.3 s
+B5 N=64 MAXA=1000000 step 6: states 715308, atoms seen 53, kept 52, moved weight 0.00e+00, growth 1.04883, step factor 0.88655, dropped 1.18e-03, cpu 5.2 s
+B5 N=64 MAXA=1000000 step 7: states 776942, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.03712, step factor 0.89260, dropped 1.67e-03, cpu 10.9 s
+B5 N=64 MAXA=1000000 step 8: states 808378, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.02909, step factor 0.89634, dropped 1.61e-03, cpu 17.4 s
+B5 N=64 MAXA=1000000 step 9: states 800592, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.02281, step factor 0.90577, dropped 1.73e-03, cpu 23.8 s
+B5 N=64 MAXA=1000000 step 10: states 798563, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.01816, step factor 0.91251, dropped 1.95e-03, cpu 27.9 s
+B5 N=64 MAXA=1000000 step 11: states 801261, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.01462, step factor 0.91915, dropped 2.11e-03, cpu 32.7 s
+B5 N=64 MAXA=1000000 step 20: states 803293, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00385, step factor 0.93246, dropped 2.57e-03, cpu 76.4 s
+B5 N=64 MAXA=1000000 step 30: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00259, step factor 0.93315, dropped 2.61e-03, cpu 125.1 s
+B5 N=64 MAXA=1000000 step 40: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00246, step factor 0.93318, dropped 2.61e-03, cpu 173.1 s
+B5 N=64 MAXA=1000000 step 50: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00245, step factor 0.93319, dropped 2.61e-03, cpu 219.1 s
+B5 N=64 MAXA=1000000 step 60: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00245, step factor 0.93319, dropped 2.61e-03, cpu 265.7 s
+B5 N=64 MAXA=1000000 step 70: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00245, step factor 0.93319, dropped 2.61e-03, cpu 309.4 s
+B5 N=64 MAXA=1000000 step 80: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00245, step factor 0.93319, dropped 2.61e-03, cpu 355.3 s
+B5 N=64 MAXA=1000000 step 90: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00245, step factor 0.93319, dropped 2.61e-03, cpu 401.2 s
+B5 N=64 MAXA=1000000 step 99: states 803343, atoms seen 53, kept 51, moved weight 0.00e+00, growth 1.00245, step factor 0.93319, dropped 2.61e-03, cpu 442.2 s
+B5 (p, q, a) = (5, 4, 2), N = 64, MAXA = 1000000, SC = 1, steps 100: FAMILY FACTOR (mean of last 20 steps) = 0.93319 (spread 1.7e-11); dropped per step 2.61e-03; cpu 442.2 s

@@ -1,0 +1,13 @@
+[PASS] fast base-3 digit sum = Build 405 digit sum on 2*10^7 random 192-bit inputs
+[PASS] bit-for-bit: L = 78, T = 56 on 13,323 residues: same histogram and same 49702 survivors (old engine vs new)
+[PASS] bit-for-bit: L = 108, T = 70 on 30 residues (16.6 M lifts): same histogram and same 15 survivors
+[PASS] class dedup = per-residue scan at L = 108, T = 70: 30 classes reproduce all 15 survivors exactly
+[PASS] P0: gcd(Mod54, o78) = gcd(o72, o78): every residue of a parent sees the same 22,607 classes mod o78
+[PASS] P0: batch 0 L = 78 survivors are 2283 copies of ONE class (c, n mod o78), one per residue
+[PASS] P0: parent-level scan (10 x 22,607 evaluations) + CRT gluing reproduces the full per-residue scan exactly
+[PASS] all 25 batches of Build 452 reproduced exactly by the new chain (stage survivor counts and every histogram): 25/25
+[PASS] E1: every processed parent batch CLEARED: 9323 of 9323 parent cells certified >= 52
+[PASS] every residue reaching L = 108 lands at >= 54 (397 batches reached L = 108)
+[PASS] lethal: at T = 68 the same 30 residues leave 7 survivors at L = 108
+
+verify482: 11 PASS, 0 FAIL

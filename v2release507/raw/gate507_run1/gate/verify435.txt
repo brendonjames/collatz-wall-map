@@ -1,0 +1,13 @@
+[PASS] P0 live: relay ringdown histograms B = 10..22 identical to stored
+[PASS] P0.1: 383 reproduced (4.805 / 1.212)
+[PASS] P0.2: B = 23-25 carry 74.7%; rest 1.484
+[PASS] P0.3: mod-4 law exact on 21 boxes; x_25 = 24660
+[PASS] P0.4: deep relay cells 1.60 vs chain 5/3
+[PASS] E1: xi*** memoryless (1/60 lags), geometric runs chi2 2.94
+[PASS] E1: B5 triples share ~137 kicks; per-cell set 3980 kicks
+[PASS] E2 live: B32 plateau rho(0) = 0.2747; B5 Brier 0.2211 vs 0.2500
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build435.md
+
+11/11 checks passed

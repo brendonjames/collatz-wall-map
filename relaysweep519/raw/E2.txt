@@ -1,0 +1,9 @@
+Build 519 E2: exact ladders m_K (least positive start free-running >= K steps) on the five (+,+) shift-class representatives
+
+(+21, +1)  gap e7 - e3 = -20:  rungs K = 1..54;  replay ok True;  monotone True;  fitted slope d log2 m_K / dK over K = 20..54 = 1.9653;  log2 m_K / K in [1.879, 2.070], mean 1.9832
+(+13, +1)  gap e7 - e3 = -12:  rungs K = 1..54;  replay ok True;  monotone True;  fitted slope d log2 m_K / dK over K = 20..54 = 2.0511;  log2 m_K / K in [1.657, 2.108], mean 1.9947
+(+5, +1)  gap e7 - e3 = -4:  rungs K = 1..54;  replay ok True;  monotone True;  fitted slope d log2 m_K / dK over K = 20..54 = 2.0157;  log2 m_K / K in [1.911, 2.059], mean 1.9973
+(+5, +9)  gap e7 - e3 = +4:  rungs K = 1..54;  replay ok True;  monotone True;  fitted slope d log2 m_K / dK over K = 20..54 = 2.0157;  log2 m_K / K in [1.911, 2.059], mean 1.9973
+(+5, +17)  gap e7 - e3 = +12:  rungs K = 1..54;  replay ok True;  monotone True;  fitted slope d log2 m_K / dK over K = 20..54 = 2.0511;  log2 m_K / K in [1.657, 2.108], mean 1.9947
+
+all five classes: fitted slopes 1.965, 2.051, 2.016, 2.016, 2.051;  spread 0.086

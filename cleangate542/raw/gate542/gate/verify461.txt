@@ -1,0 +1,9 @@
+[PASS] P0: cross identity holds to 1e-40 
+[PASS] P0: gap formula = brute force (N <= 3000 and 6 spot N up to 10^6) 
+[PASS] P0: N g < r + 2 on every N <= 10^6 and on sampled cells to q ~ 10^54 
+[PASS] P0 algebra: the expanded product stays below r + 2 on 20,000 random (a, r, x, alpha) 
+[PASS] E1 engine: n = 53 refutes k = 7 and finds an 8-term witness with sumcheck 1 (442: w_min(2^53) = 9) 
+[PASS] E1 regression: n = 61, k = 8 refuted with exactly 442's node count 727,382,971 
+[PASS] E1 n = 63: 8 units refuted and the 9-unit witness re-summed independently (2^n = 1 + 9 units), so w_min(2^63) = 10 
+[PASS] E1 n = 64: 8 units refuted and the 9-unit witness re-summed independently (2^n = 1 + 9 units), so w_min(2^64) = 10 
+8/8 PASS

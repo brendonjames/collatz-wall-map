@@ -1,0 +1,3 @@
+B32 done 5.1 s
+B52 done 5.3 s
+B32P done 5.5 s

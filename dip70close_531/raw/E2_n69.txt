@@ -1,0 +1,5 @@
+M2 146965 residues 1396 maxcost 3   cost histogram M1: 0:1 1:647 2:137799 3:8191693 4:27441906 5:59762   M2: 0:1 1:1396 2:141169 3:4399
+setup n 69 units 1558 pairsums 1211318 M 35831808 residues 647 maxcost 5
+n 69 residue_lower_bound M1 4 M2 2
+n 69 k 8 REFUTED nodes 1379211920 cutM1 1268426471 cutM2 0 (38.2 s)
+n 69 k 9 CAPPED nodes 17161585054 cutM1 15636102609 cutM2 0 (840.0 s wall cap)

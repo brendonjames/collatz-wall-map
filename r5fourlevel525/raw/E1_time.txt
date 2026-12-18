@@ -1,0 +1,1 @@
+run killed at the 18-minute cap (17:27:40 -> 17:45:35 UTC, wall about 1076 s, 4 threads sharing the machine with three other jobs). 64 blocks of 2e8 completed, contiguous k = 1..12,800,000,000 (a <= 18,662,400,000,000); the final RANGE/TOPHIST summary line was not printed because of the kill. Block timestamps span 1006 s.

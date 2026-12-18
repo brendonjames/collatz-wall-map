@@ -1,0 +1,14 @@
+d =  1: window max R_d = 3.464102e+00 (1.086568 lam_+^d); whole-period max = 3.464102e+00 (1.086568 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  2: window max R_d = 1.127631e+01 (1.109429 lam_+^d); whole-period max = 1.127631e+01 (1.109429 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  3: window max R_d = 3.613242e+01 (1.115053 lam_+^d); whole-period max = 3.613242e+01 (1.115053 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  4: window max R_d = 1.153355e+02 (1.116420 lam_+^d); whole-period max = 1.153355e+02 (1.116420 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  5: window max R_d = 3.678105e+02 (1.116748 lam_+^d); whole-period max = 3.678105e+02 (1.116748 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  6: window max R_d = 1.172700e+03 (1.116822 lam_+^d); whole-period max = 1.172700e+03 (1.116822 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  7: window max R_d = 3.738741e+03 (1.116834 lam_+^d); whole-period max = 3.738741e+03 (1.116834 lam_+^d) at y = -0.50000 (mod 3 = 2.50000); line / window = 1.000000
+d =  8: window max R_d = 1.191951e+04 (1.116832 lam_+^d); whole-period max = 1.191951e+04 (1.116832 lam_+^d) at y = -0.50005 (mod 3 = 2.49995); line / window = 1.000000
+d =  9: window max R_d = 3.800053e+04 (1.116826 lam_+^d); whole-period max = 3.800053e+04 (1.116826 lam_+^d) at y = -0.50005 (mod 3 = 2.49995); line / window = 1.000000
+d = 10: window max R_d = 1.211492e+05 (1.116819 lam_+^d); whole-period max = 1.211492e+05 (1.116818 lam_+^d) at y = -0.49956 (mod 3 = 2.50044); line / window = 1.000000
+d = 11: window max R_d = 3.862350e+05 (1.116811 lam_+^d); whole-period max = 3.862350e+05 (1.116811 lam_+^d) at y = -0.49956 (mod 3 = 2.50044); line / window = 1.000000
+d = 12: window max R_d = 1.231353e+06 (1.116804 lam_+^d); whole-period max = 1.231332e+06 (1.116785 lam_+^d) at y = -0.49513 (mod 3 = 2.50487); line / window = 0.999983
+d = 13: window max R_d = 3.925668e+06 (1.116797 lam_+^d); whole-period max = 3.924723e+06 (1.116528 lam_+^d) at y = -0.48185 (mod 3 = 2.51815); line / window = 0.999759
+no-wrap lemma: for d = 1..39 both images of I_d = [-3^d - 1, 0] lie inside I_(d-1) (exact fractions): True

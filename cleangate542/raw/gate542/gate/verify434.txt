@@ -1,0 +1,15 @@
+[PASS] P0 live: Fix(pi_20) = 254 / 350 (382) and Fix(pi_32) = 798 for 3x+1
+[PASS] P0.2 live: pairing law 0 violations to depth 128; Fix(128) = 10682
+[PASS] P0.3 live: odd trees die (19 at 82 -> Fix 1186; 35 at 51 -> 734; 11 at 4 -> 6)
+[PASS] P0.3 live: odd tree alive at depth 400 for m = 3, 7, 15, 31, 63
+[PASS] P0.4 live: rational search (len <= 18) finds -2^k and 2^k/3 families
+[PASS] P0.4: stored full search len <= 24 for 3x+1: 47 points
+[PASS] P0.5: Fix(384) = 152966 with 767 lines
+[PASS] E1 live: trace rule 0 mismatches (N = 16), primitive orbits only at powers of 2
+[PASS] E1: stored Per_k at N = 20 (3x+1, 7x+1)
+[PASS] E2 live: leak*2^N = |E_s|(1 - 2^(s-N)) on all 60 rows (E_s one point per class here): 0 mismatches
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build434.md
+
+13/13 checks passed

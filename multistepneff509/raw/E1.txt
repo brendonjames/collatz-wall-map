@@ -1,0 +1,84 @@
+B32 rho=1/2: squared-tilt occupancy pi_d(F_1) over d = 1..28: min 0.0000 max 0.4593  (d=28: 0.2421; node fraction at d=28: 2.50e-01)
+B32 rho=1/2: squared-tilt occupancy pi_d(F_2) over d = 1..28: min 0.0000 max 0.0812  (d=28: 0.0740; node fraction at d=28: 6.25e-02)
+B32 rho=1/2: squared-tilt occupancy pi_d(F_3) over d = 1..28: min 0.0000 max 0.0174  (d=28: 0.0136; node fraction at d=28: 1.56e-02)
+B32 rho=1/2: squared-tilt occupancy pi_d(F_4) over d = 1..28: min 0.0000 max 0.0078  (d=28: 0.0034; node fraction at d=28: 3.91e-03)
+B32 rho=1/2: squared-tilt occupancy pi_d(F_6) over d = 1..28: min 0.0000 max 0.0005  (d=28: 0.0004; node fraction at d=28: 2.44e-04)
+B32 rho=1/2: squared-tilt occupancy pi_d(F_8) over d = 1..28: min 0.0000 max 0.0000  (d=28: 0.0000; node fraction at d=28: 1.60e-05)
+B32 rho=1/2: squared-tilt occupancy pi_d(F_10) over d = 1..28: min 0.0000 max 0.0000  (d=28: 0.0000; node fraction at d=28: 9.39e-07)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_1) over d = 1..28: min 0.0000 max 0.4071  (d=28: 0.2461; node fraction at d=28: 2.50e-01)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_2) over d = 1..28: min 0.0000 max 0.0821  (d=28: 0.0672; node fraction at d=28: 6.25e-02)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_3) over d = 1..28: min 0.0000 max 0.0204  (d=28: 0.0151; node fraction at d=28: 1.56e-02)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_4) over d = 1..28: min 0.0000 max 0.0097  (d=28: 0.0038; node fraction at d=28: 3.91e-03)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_6) over d = 1..28: min 0.0000 max 0.0009  (d=28: 0.0004; node fraction at d=28: 2.44e-04)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_8) over d = 1..28: min 0.0000 max 0.0000  (d=28: 0.0000; node fraction at d=28: 1.60e-05)
+B32 rho=4/7: squared-tilt occupancy pi_d(F_10) over d = 1..28: min 0.0000 max 0.0000  (d=28: 0.0000; node fraction at d=28: 9.39e-07)
+B32 rho=1/2 k=1: transitions 27; actual N_eff(d+k)/N_eff(d) > 1 on 27; certified by shell/shell 1, by best of (TV, shell)/shell 21; false certifications 0
+B32 rho=1/2 k=2: transitions 26; actual N_eff(d+k)/N_eff(d) > 1 on 26; certified by shell/shell 0, by best of (TV, shell)/shell 1; false certifications 0
+B32 rho=1/2 k=3: transitions 25; actual N_eff(d+k)/N_eff(d) > 1 on 25; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=1/2 k=4: transitions 24; actual N_eff(d+k)/N_eff(d) > 1 on 24; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=1/2 k=5: transitions 23; actual N_eff(d+k)/N_eff(d) > 1 on 23; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=1/2 k=6: transitions 22; actual N_eff(d+k)/N_eff(d) > 1 on 22; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=1/2 k=7: transitions 21; actual N_eff(d+k)/N_eff(d) > 1 on 21; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=4/7 k=1: transitions 27; actual N_eff(d+k)/N_eff(d) > 1 on 27; certified by shell/shell 3, by best of (TV, shell)/shell 25; false certifications 0
+B32 rho=4/7 k=2: transitions 26; actual N_eff(d+k)/N_eff(d) > 1 on 26; certified by shell/shell 0, by best of (TV, shell)/shell 13; false certifications 0
+B32 rho=4/7 k=3: transitions 25; actual N_eff(d+k)/N_eff(d) > 1 on 25; certified by shell/shell 0, by best of (TV, shell)/shell 2; false certifications 0
+B32 rho=4/7 k=4: transitions 24; actual N_eff(d+k)/N_eff(d) > 1 on 24; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=4/7 k=5: transitions 23; actual N_eff(d+k)/N_eff(d) > 1 on 23; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=4/7 k=6: transitions 22; actual N_eff(d+k)/N_eff(d) > 1 on 22; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32 rho=4/7 k=7: transitions 21; actual N_eff(d+k)/N_eff(d) > 1 on 21; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=1/2: squared-tilt occupancy pi_d(F_1) over d = 1..28: min 0.0000 max 0.6828  (d=28: 0.2664; node fraction at d=28: 2.50e-01)
+B52 rho=1/2: squared-tilt occupancy pi_d(F_2) over d = 1..28: min 0.0000 max 0.1207  (d=28: 0.0839; node fraction at d=28: 6.25e-02)
+B52 rho=1/2: squared-tilt occupancy pi_d(F_3) over d = 1..28: min 0.0000 max 0.0504  (d=28: 0.0166; node fraction at d=28: 1.56e-02)
+B52 rho=1/2: squared-tilt occupancy pi_d(F_4) over d = 1..28: min 0.0000 max 0.0098  (d=28: 0.0053; node fraction at d=28: 3.90e-03)
+B52 rho=1/2: squared-tilt occupancy pi_d(F_6) over d = 1..28: min 0.0000 max 0.0004  (d=28: 0.0003; node fraction at d=28: 2.44e-04)
+B52 rho=1/2: squared-tilt occupancy pi_d(F_8) over d = 1..28: min 0.0000 max 0.0001  (d=28: 0.0000; node fraction at d=28: 1.52e-05)
+B52 rho=1/2: squared-tilt occupancy pi_d(F_10) over d = 1..28: min 0.0000 max 0.0000  (d=28: 0.0000; node fraction at d=28: 8.20e-07)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_1) over d = 1..28: min 0.0000 max 0.6319  (d=28: 0.2546; node fraction at d=28: 2.50e-01)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_2) over d = 1..28: min 0.0000 max 0.0948  (d=28: 0.0688; node fraction at d=28: 6.25e-02)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_3) over d = 1..28: min 0.0000 max 0.0396  (d=28: 0.0170; node fraction at d=28: 1.56e-02)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_4) over d = 1..28: min 0.0000 max 0.0088  (d=28: 0.0049; node fraction at d=28: 3.90e-03)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_6) over d = 1..28: min 0.0000 max 0.0005  (d=28: 0.0003; node fraction at d=28: 2.44e-04)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_8) over d = 1..28: min 0.0000 max 0.0001  (d=28: 0.0000; node fraction at d=28: 1.52e-05)
+B52 rho=4/7: squared-tilt occupancy pi_d(F_10) over d = 1..28: min 0.0000 max 0.0000  (d=28: 0.0000; node fraction at d=28: 8.20e-07)
+B52 rho=1/2 k=1: transitions 27; actual N_eff(d+k)/N_eff(d) > 1 on 27; certified by shell/shell 1, by best of (TV, shell)/shell 20; false certifications 0
+B52 rho=1/2 k=2: transitions 26; actual N_eff(d+k)/N_eff(d) > 1 on 26; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=1/2 k=3: transitions 25; actual N_eff(d+k)/N_eff(d) > 1 on 25; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=1/2 k=4: transitions 24; actual N_eff(d+k)/N_eff(d) > 1 on 24; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=1/2 k=5: transitions 23; actual N_eff(d+k)/N_eff(d) > 1 on 23; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=1/2 k=6: transitions 22; actual N_eff(d+k)/N_eff(d) > 1 on 22; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=1/2 k=7: transitions 21; actual N_eff(d+k)/N_eff(d) > 1 on 21; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=4/7 k=1: transitions 27; actual N_eff(d+k)/N_eff(d) > 1 on 27; certified by shell/shell 2, by best of (TV, shell)/shell 23; false certifications 0
+B52 rho=4/7 k=2: transitions 26; actual N_eff(d+k)/N_eff(d) > 1 on 26; certified by shell/shell 0, by best of (TV, shell)/shell 12; false certifications 0
+B52 rho=4/7 k=3: transitions 25; actual N_eff(d+k)/N_eff(d) > 1 on 25; certified by shell/shell 0, by best of (TV, shell)/shell 4; false certifications 0
+B52 rho=4/7 k=4: transitions 24; actual N_eff(d+k)/N_eff(d) > 1 on 24; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=4/7 k=5: transitions 23; actual N_eff(d+k)/N_eff(d) > 1 on 23; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=4/7 k=6: transitions 22; actual N_eff(d+k)/N_eff(d) > 1 on 22; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B52 rho=4/7 k=7: transitions 21; actual N_eff(d+k)/N_eff(d) > 1 on 21; certified by shell/shell 0, by best of (TV, shell)/shell 0; false certifications 0
+B32P rho=1/2: squared-tilt occupancy pi_d(F_1) over d = 1..28: min 0.2000 max 0.7936  (d=28: 0.7783; node fraction at d=28: 2.50e-01)
+B32P rho=1/2: squared-tilt occupancy pi_d(F_2) over d = 1..28: min 0.2000 max 0.7391  (d=28: 0.7306; node fraction at d=28: 6.25e-02)
+B32P rho=1/2: squared-tilt occupancy pi_d(F_3) over d = 1..28: min 0.2000 max 0.7367  (d=28: 0.7305; node fraction at d=28: 1.56e-02)
+B32P rho=1/2: squared-tilt occupancy pi_d(F_4) over d = 1..28: min 0.2000 max 0.7321  (d=28: 0.7305; node fraction at d=28: 3.90e-03)
+B32P rho=1/2: squared-tilt occupancy pi_d(F_6) over d = 1..28: min 0.2000 max 0.7321  (d=28: 0.7305; node fraction at d=28: 2.44e-04)
+B32P rho=1/2: squared-tilt occupancy pi_d(F_8) over d = 1..28: min 0.2000 max 0.7321  (d=28: 0.7305; node fraction at d=28: 1.59e-05)
+B32P rho=1/2: squared-tilt occupancy pi_d(F_10) over d = 1..28: min 0.2000 max 0.7321  (d=28: 0.7305; node fraction at d=28: 1.11e-06)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_1) over d = 1..28: min 0.2462 max 0.7370  (d=28: 0.7021; node fraction at d=28: 2.50e-01)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_2) over d = 1..28: min 0.2462 max 0.6484  (d=28: 0.6274; node fraction at d=28: 6.25e-02)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_3) over d = 1..28: min 0.2462 max 0.6380  (d=28: 0.6267; node fraction at d=28: 1.56e-02)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_4) over d = 1..28: min 0.2462 max 0.6294  (d=28: 0.6266; node fraction at d=28: 3.90e-03)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_6) over d = 1..28: min 0.2462 max 0.6294  (d=28: 0.6266; node fraction at d=28: 2.44e-04)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_8) over d = 1..28: min 0.2462 max 0.6294  (d=28: 0.6266; node fraction at d=28: 1.59e-05)
+B32P rho=4/7: squared-tilt occupancy pi_d(F_10) over d = 1..28: min 0.2462 max 0.6294  (d=28: 0.6266; node fraction at d=28: 1.11e-06)
+B32P rho=1/2 k=1: transitions 27; actual N_eff(d+k)/N_eff(d) > 1 on 19; certified by shell/shell 2, by best of (TV, shell)/shell 2; false certifications 0
+B32P rho=1/2 k=2: transitions 26; actual N_eff(d+k)/N_eff(d) > 1 on 20; certified by shell/shell 1, by best of (TV, shell)/shell 1; false certifications 0
+B32P rho=1/2 k=3: transitions 25; actual N_eff(d+k)/N_eff(d) > 1 on 21; certified by shell/shell 1, by best of (TV, shell)/shell 1; false certifications 0
+B32P rho=1/2 k=4: transitions 24; actual N_eff(d+k)/N_eff(d) > 1 on 20; certified by shell/shell 3, by best of (TV, shell)/shell 3; false certifications 0
+B32P rho=1/2 k=5: transitions 23; actual N_eff(d+k)/N_eff(d) > 1 on 20; certified by shell/shell 3, by best of (TV, shell)/shell 3; false certifications 0
+B32P rho=1/2 k=6: transitions 22; actual N_eff(d+k)/N_eff(d) > 1 on 19; certified by shell/shell 4, by best of (TV, shell)/shell 4; false certifications 0
+B32P rho=1/2 k=7: transitions 21; actual N_eff(d+k)/N_eff(d) > 1 on 19; certified by shell/shell 4, by best of (TV, shell)/shell 4; false certifications 0
+B32P rho=4/7 k=1: transitions 27; actual N_eff(d+k)/N_eff(d) > 1 on 27; certified by shell/shell 2, by best of (TV, shell)/shell 2; false certifications 0
+B32P rho=4/7 k=2: transitions 26; actual N_eff(d+k)/N_eff(d) > 1 on 26; certified by shell/shell 3, by best of (TV, shell)/shell 3; false certifications 0
+B32P rho=4/7 k=3: transitions 25; actual N_eff(d+k)/N_eff(d) > 1 on 25; certified by shell/shell 2, by best of (TV, shell)/shell 2; false certifications 0
+B32P rho=4/7 k=4: transitions 24; actual N_eff(d+k)/N_eff(d) > 1 on 24; certified by shell/shell 4, by best of (TV, shell)/shell 4; false certifications 0
+B32P rho=4/7 k=5: transitions 23; actual N_eff(d+k)/N_eff(d) > 1 on 23; certified by shell/shell 4, by best of (TV, shell)/shell 4; false certifications 0
+B32P rho=4/7 k=6: transitions 22; actual N_eff(d+k)/N_eff(d) > 1 on 22; certified by shell/shell 4, by best of (TV, shell)/shell 4; false certifications 0
+B32P rho=4/7 k=7: transitions 21; actual N_eff(d+k)/N_eff(d) > 1 on 21; certified by shell/shell 5, by best of (TV, shell)/shell 5; false certifications 0

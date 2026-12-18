@@ -1,0 +1,12 @@
+CALSUM B32 j 1 period 8  b=1: 0  b=2: 800  b=3: 800  b=4: 800  b=5: 800
+CALSUM B32 j 2 period 64  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B32 j 3 period 512  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B32 j 4 period 4096  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B52 j 1 period 8  b=1: 0  b=2: 800  b=3: 800  b=4: 800  b=5: 800
+CALSUM B52 j 2 period 64  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B52 j 3 period 512  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B52 j 4 period 4096  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B32P j 1 period 8  b=1: 0  b=2: -800  b=3: -800  b=4: -800  b=5: -800
+CALSUM B32P j 2 period 64  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B32P j 3 period 512  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0
+CALSUM B32P j 4 period 4096  b=1: 0  b=2: 0  b=3: 0  b=4: 0  b=5: 0

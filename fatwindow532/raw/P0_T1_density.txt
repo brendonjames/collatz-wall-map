@@ -1,0 +1,26 @@
+g: first 40 letters 1010000010010010100000000010000001000010; ones among 1000000 letters: 199278 (density 0.199278)
+1-remainders of g (the jump points of the T_1 density): 3/2, 9/8, 729/512, 5859/4096, 47601/32768, 133497/131072, ...
+(b) F-invariance: max |P h - h| at 40 random rationals = 3.49e-29 (truncation tail <= 1.34e-28)
+    T_1-invariance: max |P_1 h - h| at 40 random rationals in [1, 3/2) = 1.36e-28
+(c) 2-piece guess: the c_1-weight that P_1 sends to y in [9/8, 3/2) is 0.263374 at y = 1.30 but 0.175583 at y = 1.45: it jumps at y = 729/512 = 1.423828 (where 1 + (2/3)^6 y crosses 9/8), so no 2-piece constant density is invariant
+(d) 1-density predicted: mass of [1, 3/2) under h = 0.199447; return-time form 1/E[L+1] = 0.199447; g measured 0.199278
+    run class L: predicted share mu(I_L) vs observed share of g's 1s (first NLET letters)
+      L =  1: predicted 0.096058   observed 0.094727  (18877 runs)
+      L =  2: predicted 0.268180   observed 0.268581  (53522 runs)
+      L =  3: predicted 0.179900   observed 0.179765  (35823 runs)
+      L =  4: predicted 0.119934   observed 0.121248  (24162 runs)
+      L =  5: predicted 0.108535   observed 0.108703  (21662 runs)
+      L =  6: predicted 0.075781   observed 0.075312  (15008 runs)
+      L =  7: predicted 0.050521   observed 0.050222  (10008 runs)
+      L =  8: predicted 0.033681   observed 0.033320  (6640 runs)
+      L =  9: predicted 0.022457   observed 0.022737  (4531 runs)
+      L = 10: predicted 0.014984   observed 0.015069  (3003 runs)
+      L = 11: predicted 0.009990   observed 0.009926  (1978 runs)
+      L = 14: predicted 0.002960   observed 0.003106  (619 runs)
+      L = 16: predicted 0.001316   observed 0.001305  (260 runs)
+      L = 20: predicted 0.000260   observed 0.000226  (45 runs)
+      L = 26: predicted 0.000023   observed 0.000030  (6 runs)
+    forbidding 1s per 1 of g: predicted 0.237577 (I_2 part 0.200718, I_8 0.023287, I_11 0.009990, I_14 0.002960, I_16/26 by share)
+    two-zero share of F: predicted 0.8449   (492 measured 8002 / 9511 = 0.8413)
+    seeded share of F  : predicted 0.0545   (492 measured 541 / 9511 = 0.0569)
+    forbidden gaps per letter: predicted 0.047384   (492: 9511 / 199600 = 0.047650)

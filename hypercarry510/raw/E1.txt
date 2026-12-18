@@ -1,0 +1,47 @@
+RELAY B32 m 36 sec 459.8 overflow 0
+max freerun below 8^m, m = 1..7 (direct Python enumeration): [1, 3, 5, 5, 7, 9, 10]
+direct enumeration m <= 7 agrees with the join ladder: True
+exact ladder from the certifier (K = 36..55): agrees with Build 508 join on 20/20 common K
+certifier ladder: m_36 = 13839804965073645486071, m_37 = 13839804965073645486071, m_38 = 54846596971342818443255, m_39 = 255997881975067595144983, m_40 = 2420503885092077599617271, m_41 = 4468946841050082985217787, m_42 = 21774936890508039741927671, m_43 = 149768397604613271154360087, m_44 = 377116958760730747068258043, m_45 = 2789830818430261461149163031, m_46 = 2789830818430261461149163031, m_47 = 96474742645004708750749482999, m_48 = 201003484155015734313821050619, m_49 = 201003484155015734313821050619, m_50 = 911123454652239510247327973143, m_51 = 3211212576657565210243101423611, m_52 = 41250215899347261852298372856027, m_53 = 41250215899347261852298372856027, m_54 = 154533117589187436324128294917655, m_55 = 154533117589187436324128294917655
+K_max(m) = 1 + max freerun below 8^m  (certifies m_K >= 8^m for every K >= K_max(m)):
+  m =  1: max freerun below 2^3 is   1  ->  K_max =   2;  freerun/log2(ceiling) = 0.333
+  m =  2: max freerun below 2^6 is   3  ->  K_max =   4;  freerun/log2(ceiling) = 0.500
+  m =  3: max freerun below 2^9 is   5  ->  K_max =   6;  freerun/log2(ceiling) = 0.556
+  m =  4: max freerun below 2^12 is   5  ->  K_max =   6;  freerun/log2(ceiling) = 0.417
+  m =  5: max freerun below 2^15 is   7  ->  K_max =   8;  freerun/log2(ceiling) = 0.467
+  m =  6: max freerun below 2^18 is   9  ->  K_max =  10;  freerun/log2(ceiling) = 0.500
+  m =  7: max freerun below 2^21 is  10  ->  K_max =  11;  freerun/log2(ceiling) = 0.476
+  m =  8: max freerun below 2^24 is  11  ->  K_max =  12;  freerun/log2(ceiling) = 0.458
+  m =  9: max freerun below 2^27 is  15  ->  K_max =  16;  freerun/log2(ceiling) = 0.556
+  m = 10: max freerun below 2^30 is  15  ->  K_max =  16;  freerun/log2(ceiling) = 0.500
+  m = 11: max freerun below 2^33 is  19  ->  K_max =  20;  freerun/log2(ceiling) = 0.576
+  m = 12: max freerun below 2^36 is  19  ->  K_max =  20;  freerun/log2(ceiling) = 0.528
+  m = 13: max freerun below 2^39 is  19  ->  K_max =  20;  freerun/log2(ceiling) = 0.487
+  m = 14: max freerun below 2^42 is  21  ->  K_max =  22;  freerun/log2(ceiling) = 0.500
+  m = 15: max freerun below 2^45 is  23  ->  K_max =  24;  freerun/log2(ceiling) = 0.511
+  m = 16: max freerun below 2^48 is  24  ->  K_max =  25;  freerun/log2(ceiling) = 0.500
+  m = 17: max freerun below 2^51 is  25  ->  K_max =  26;  freerun/log2(ceiling) = 0.490
+  m = 18: max freerun below 2^54 is  26  ->  K_max =  27;  freerun/log2(ceiling) = 0.481
+  m = 19: max freerun below 2^57 is  28  ->  K_max =  29;  freerun/log2(ceiling) = 0.491
+  m = 20: max freerun below 2^60 is  30  ->  K_max =  31;  freerun/log2(ceiling) = 0.500
+  m = 21: max freerun below 2^63 is  32  ->  K_max =  33;  freerun/log2(ceiling) = 0.508
+  m = 22: max freerun below 2^66 is  33  ->  K_max =  34;  freerun/log2(ceiling) = 0.500
+  m = 23: max freerun below 2^69 is  35  ->  K_max =  36;  freerun/log2(ceiling) = 0.507
+  m = 24: max freerun below 2^72 is  35  ->  K_max =  36;  freerun/log2(ceiling) = 0.486
+  m = 25: max freerun below 2^75 is  37  ->  K_max =  38;  freerun/log2(ceiling) = 0.493
+  m = 26: max freerun below 2^78 is  39  ->  K_max =  40;  freerun/log2(ceiling) = 0.500
+  m = 27: max freerun below 2^81 is  39  ->  K_max =  40;  freerun/log2(ceiling) = 0.481
+  m = 28: max freerun below 2^84 is  41  ->  K_max =  42;  freerun/log2(ceiling) = 0.488
+  m = 29: max freerun below 2^87 is  43  ->  K_max =  44;  freerun/log2(ceiling) = 0.494
+  m = 30: max freerun below 2^90 is  44  ->  K_max =  45;  freerun/log2(ceiling) = 0.489
+  m = 31: max freerun below 2^93 is  46  ->  K_max =  47;  freerun/log2(ceiling) = 0.495
+  m = 32: max freerun below 2^96 is  46  ->  K_max =  47;  freerun/log2(ceiling) = 0.479
+  m = 33: max freerun below 2^99 is  49  ->  K_max =  50;  freerun/log2(ceiling) = 0.495
+  m = 34: max freerun below 2^102 is  51  ->  K_max =  52;  freerun/log2(ceiling) = 0.500
+  m = 35: max freerun below 2^105 is  51  ->  K_max =  52;  freerun/log2(ceiling) = 0.486
+  m = 36: max freerun below 2^108 is  55  ->  K_max =  56;  freerun/log2(ceiling) = 0.509
+N_surv(36, K) for K >= 36: 68719476736 17179868365 4294967087 1073742377 268436649 67107856 16781306 4198171 1049070 262488 65337 16225 4037 1021 271 59 16 5 2 1 0
+gate pass rate N_surv(K+1)/N_surv(K) at m = 36 (stages with >= 1000 survivors): 0.2500 0.2500 0.2500 0.2500 0.2500 0.2501 0.2502 0.2499 0.2502 0.2489 0.2483 0.2488 0.2529 0.2654
+  m = 28: pass rates 0.2516 0.2335
+  m = 32: pass rates 0.2500 0.2500 0.2504 0.2485 0.2487 0.2514 0.2513 0.2459
+  m = 36: pass rates 0.2500 0.2500 0.2500 0.2500 0.2500 0.2501 0.2502 0.2499 0.2502 0.2489 0.2483 0.2488 0.2529 0.2654

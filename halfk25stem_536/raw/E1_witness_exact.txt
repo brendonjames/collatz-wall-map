@@ -1,0 +1,3 @@
+K 24: beam L = 275; witness bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 213 216 218 222; popcount 24; exact Fraction walk T = 275; every prefix outlives its next bit: True
+K 25: beam L = 279; witness bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 213 216 218 222 273; popcount 25; exact Fraction walk T = 279; every prefix outlives its next bit: True
+K 26: beam L = 285; witness bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 213 216 218 222 268 270; popcount 26; exact Fraction walk T = 285; every prefix outlives its next bit: True

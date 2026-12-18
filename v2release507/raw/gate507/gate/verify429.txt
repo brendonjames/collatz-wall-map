@@ -1,0 +1,18 @@
+[PASS] P0: walk = 2-adic tape (97,092 pairs); floor holds for all odd D <= 131073
+[PASS] P0: equality exactly at 2^k-1, k=2..17
+[PASS] P0 live: first D with rho<0.0783 is 8191; thinnest below 8191 = 0.08333
+[PASS] E1: 429 thin pairs, 16 under 0.0783
+[PASS] E1 live: 8191 | 2^114-3^70; period of 3 mod 8191 = 910; 3^70 = 2^10
+[PASS] E1: family/prime sweep finds 0 extra thin pairs
+[PASS] E1: hard blocks touch no non-thin pair with expected >= 1
+[PASS] E1/E2: 13 rail pairs killed by ceiling; expected saddle-beaters 1.42e-11
+[PASS] E2: (36,18) exactly 3 words on a 7/36 tape
+[PASS] E2 live: yield-1 word -> 118450/63973, 7/36
+[PASS] E2 live: (27,12) filter rerun identical (2/9)
+[PASS] C1 live: 390 censuses (8,5) and (27,17) reproduced
+[PASS] C3: integer-point loops flagged
+[PASS] E2: B5 parking share 0.469 at K=7, 0 at K=12,13
+[PASS] harness294 selftest
+[PASS] namescan411 on build429.md
+
+16/16 checks passed

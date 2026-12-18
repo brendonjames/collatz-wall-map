@@ -1,0 +1,17 @@
+[PASS] ss526 reads 454 splitsieve as text and replaces only run_split (no write to 454)
+[PASS] regression: C join reproduces all 8 archived fixed-i ledgers (|Y| <= 4) of 454 verdict-for-verdict (8/8)
+[PASS] fresh rerun of fixed i = 9 (|Y| <= 4) matches the 454 archive
+[PASS] lethal: planted weight-10 identities lifting 4, 4, 5, 5 copies keep their own split ALIVE on the C join (4/4)
+[PASS] plants are genuine: 9 distinct exponents, 2^20 | V (exact integers)
+[PASS] P0 lifted board: t-periods 17, 2924, 264656 at L = 124416; every 2-clock divides 2^9 3^6 17 (needs m, i mod 17)
+[PASS] lens orders rechecked independently
+[PASS] twins: 5/5 one-copy class survivors are lifted twins of exact integer ghosts, so every lens (x17 included) is blind to them
+[PASS] 4-copy: all 26 witnesses extend through each x17 lens separately (exact rechecks)
+[PASS] joint 26113 x 350318593: 24/26 witnesses extend (rechecked); 2 do not ([3, 7]), matching an expected count of 0.5
+[PASS] counting: all three x17 lenses jointly expect 2.7e-04 extensions per witness at 3 copies and 195 at 4 copies
+[PASS] E1 5-copy run at fixed i = 2 finished its ledger (TOTAL line present); CAP lines are counted alive, never dead
+[PASS] E1 5-copy run at fixed i = 4 finished its ledger (TOTAL line present); CAP lines are counted alive, never dead
+[PASS] E1: fixed i = 2 state (124437, {4}) and fixed i = 4 state (124437, {1, 4}) have every split with <= 5 lifted copies DEAD (10 and 6 five-copy splits)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build526.md: 0 hits
+[PASS] no .pyc in twobit17lift_526 / twobit10split_454 / twobit10board_485 / twobit10_423

@@ -1,0 +1,31 @@
+PASS streaming engine at W = 1024 reproduces 431 (all 146 levels, L and bits)
+PASS streaming engine at W = 65,536 reproduces 468 (all 146 levels, L and bits)
+PASS W = 65,536 peak RSS 459 MB < 468's 782 MB (overlap removed); target 420 MB: not met
+PASS W = 131,072 ran to K = 150 with peak RSS 852 MB < 2 x 468's W = 65,536 peak (no two-generation overlap); 800 MB target: not met
+PASS W = 131,072 L(150) = 23379 > 23,264 (468)
+PASS every new floor (79) certified by verify345: ALL OK
+PASS late slope K = 100..150 at W = 131,072 = 160.8, within 2 of 162 (plateau, no climb)
+PASS tree497 regression: Tmax, champion and node count equal 468 for B = 16..60
+PASS B = 65, 66 runs (66 = head + tail): no overflow; every reported champion walks to exactly its Tmax in an independent Python walk, and sits below 2^B
+PASS B = 66 coverage: head run skipped exactly the frontier tail that the tail run covers (tasks - skipped = first), both overflow-free
+PASS Tmax(66) = 61 (combined), champion 61454877920834717463 is a 66-bit seed; T*(66) = 59.26, mean gap over B = 33..66 within 0.1
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/streambeam497/scripts/verify497.py", line 55, in <module>
+    o = subprocess.run(['/tmp/tree497', '20', '1', '8', '0'], capture_output=True, text=True).stdout.split()
+        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 1992, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tree497'

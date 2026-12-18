@@ -1,0 +1,6 @@
+r = 6, mask 36 (odd counts [2, 5]): subset machine 35528 states, minimal K = 857; window K + 7 = 864
+  PROVED for every even n >= 12: R(n) = 1 + (478016*n^1 + -196592*n^2 + 23520*n^3 + -80*n^4 + -146*n^5 + 7*n^6) / 240
+  values: n = 16 -> 53185, n = 32 -> 12991873; sharp start: n = 10 gives 1025 vs polynomial 1005
+r = 6, mask 127 (odd counts [0, 1, 2, 3, 4, 5, 6]): subset machine 35528 states, minimal K = 61; window K + 7 = 68
+  PROVED for every even n >= 8: R(n) = 1 + (-190752*n^1 + 109336*n^2 + -25080*n^3 + 2890*n^4 + -168*n^5 + 4*n^6) / 45
+  values: n = 16 -> 56833, n = 32 -> 21605377; sharp start: n = 6 gives 65 vs polynomial 1

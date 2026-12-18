@@ -1,0 +1,9 @@
+B32: prefix -> r = S_m mod 8^m is a bijection onto the 2^m integers < 8^m with m free steps (m <= 12; full check m <= 7): True
+B32: forced transducer gate count == freerun(r) on 65538 targets (cap 90): True; forced switch == r's own letter: True
+B32: (gate value mod 4, y_t mod 4) at the first failing stage: [(1, 2), (2, 1), (3, 0)]
+B32: #corners of F_K below 8^m == #integers below 8^m free for K steps, and <= 2^m (K <= 14, all m): True
+B32P: prefix -> r = S_m mod 8^m is a bijection onto the 2^m integers < 8^m with m free steps (m <= 12; full check m <= 7): True
+B32P: forced transducer gate count == freerun(r) on 65538 targets (cap 90): True; forced switch == r's own letter: True
+B32P: (gate value mod 4, y_t mod 4) at the first failing stage: [(1, 2), (2, 1), (3, 0)]
+B32P: #corners of F_K below 8^m == #integers below 8^m free for K steps, and <= 2^m (K <= 14, all m): True
+B32P: target r = 7 passes all 90 gates (eternal), forced word = all L': True

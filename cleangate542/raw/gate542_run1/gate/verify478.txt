@@ -1,0 +1,16 @@
+[PASS] independent Python budget trees W = 8..18 reproduce premax and postmax exactly
+[PASS] lethal control B32P (budget 6): the tree is infinite (hits the depth-60 guard) and pre-seam zero runs reach 58 (unbounded: sit on ghost 7, pay 1 later)
+[PASS] every exhaustive by-start-depth cap respects the PROVED size cap k_size(d) (0 violations)
+[PASS] size cap values: k_size(2) = 3, k_size(5) = 8, k_size(10) = 15 (from 447 m_k and z_d + 9 <= (9/8)^d (8^d + 8))
+[PASS] premax(W) <= 8 for W <= 28, > 8 from W = 30 (W=30: 11, W=46: 16)
+[PASS] premax(W)/W within [0.30, 0.37] for every W >= 30
+[PASS] all-survivor scan covers m = 35..78 at budget tau_m* (frontslice370 values)
+[PASS] every scanned m has >= 1 survivor at budget tau_m*
+[PASS] longest pre-seam zero run over ALL minimum-weight survivors, m = 35..78, is exactly 10 (m = 58, 59): the 449 bar of 8 was witness-specific
+[PASS] and it stays far below the weight-budget cap premax(tau_m*) for every m >= 45
+[PASS] the argmax survivor of every m re-runs as a positive integer of weight tau_m* surviving m steps (44/44)
+[PASS] every E1 run returned its expected verdict (UNSAT at tau-1, SAT at tau)
+[PASS] every E1 SAT witness re-runs exactly (2/2)
+[PASS] E1 certifies tau_m* for m in [79, 80, 81, 82] (monotone bracketing) and agrees with frontslice370 on all of them
+
+verify478: 14 PASS, 0 FAIL

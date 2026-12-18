@@ -1,0 +1,3 @@
+B32: M_k(z) == M_k(z + j 2^(3k-1)) on 2400/2400 random true-integer pairs (k = 1..6, depths 0..39); period 2^(3k-2) fails (counterexample found) for k = [1, 2, 3, 4, 5, 6]; uniform mean = ((1+w)^3/4)^k exactly (k <= 4, d <= 5, 4 tilts): True
+B32P: M_k(z) == M_k(z + j 2^(3k-1)) on 2400/2400 random true-integer pairs (k = 1..6, depths 0..39); period 2^(3k-2) fails (counterexample found) for k = [1, 2, 3, 4, 5, 6]; uniform mean = ((1+w)^3/4)^k exactly (k <= 4, d <= 5, 4 tilts): True
+B52: M_k(z) == M_k(z + j 2^(3k-1)) on 2400/2400 random true-integer pairs (k = 1..6, depths 0..39); period 2^(3k-2) fails (counterexample found) for k = [1, 2, 3, 4, 5, 6]; uniform mean = ((1+w)^3/4)^k exactly (k <= 4, d <= 5, 4 tilts): True

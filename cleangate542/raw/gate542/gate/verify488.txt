@@ -1,0 +1,11 @@
+[PASS] window488 rerun reproduces lam_+ and every kappa_* (d = 2..13) 
+[PASS] lam_+ inside / equal to 458 bracket upper end 3.1881137 [3.188071549, 3.188113720]
+[PASS] window cap: kappa_* < 1 for every d = 3..13, and kappa_*(7) = 0.970415 covers every d >= 7 
+[PASS] d = 2 honestly not covered by the window argument (kappa_* = 1.032) 
+[PASS] beta_d / lam_+^d non-increasing (the push beta_(d+1) <= lam_+ beta_d seen on data) 
+[PASS] lethal control: the ridge (c = 1) gets ratio >= 1, so the machinery does not cap everything 1.1170
+[PASS] slide base d0 = 7 recomputed (cells, K = 400000): sup S_7 <= 0.734974 0.734974
+[PASS] twin symmetry F(-1 - theta + u 3^d) = F(theta), d = 5, 7, 9, u = 1, 2 (3000 random points) 4.1e-12
+[PASS] third-period translates of the window: ratio <= 0.970415 (one copy unslid) and <= 0.820941 (both slid), all d >= 7 
+[PASS] MEASURED d = 2..8: outside window, twin and margins, the defect fiber stays <= 0.934 of the window sup (d >= 4: <= 0.868) 
+10/10 PASS

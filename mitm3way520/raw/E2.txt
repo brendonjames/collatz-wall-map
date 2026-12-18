@@ -1,0 +1,23 @@
+# ladder rows K = 1..64 (64 rows); scratch recomputation of K = 1..22 agrees with the archive: True
+K  2 over-delivers: freerun(m_K) = 3 > K; step(m_K) = 27; r2 = 27; r2 == step(m_K): True
+K  4 over-delivers: freerun(m_K) = 5 > K; step(m_K) = 247; r2 = 247; r2 == step(m_K): True
+K 12 over-delivers: freerun(m_K) = 15 > K; step(m_K) = 24952599; r2 = 23267319; r2 == step(m_K): False  (step(m_K) is r3)
+K 13 over-delivers: freerun(m_K) = 15 > K; step(m_K) = 24952599; r2 = 24952599; r2 == step(m_K): True
+K 14 over-delivers: freerun(m_K) = 15 > K; step(m_K) = 24952599; r2 = 24952599; r2 == step(m_K): True
+K 16 over-delivers: freerun(m_K) = 19 > K; step(m_K) = 4012701691; r2 = 4012701691; r2 == step(m_K): True
+K 17 over-delivers: freerun(m_K) = 19 > K; step(m_K) = 4012701691; r2 = 4012701691; r2 == step(m_K): True
+K 18 over-delivers: freerun(m_K) = 19 > K; step(m_K) = 4012701691; r2 = 4012701691; r2 == step(m_K): True
+K 22 over-delivers: freerun(m_K) = 23 > K; step(m_K) = 19265520116187; r2 = 19265520116187; r2 == step(m_K): True
+K 27 over-delivers: freerun(m_K) = 28 > K; step(m_K) = 32028854879803131; r2 = 32028854879803131; r2 == step(m_K): True
+K 34 over-delivers: freerun(m_K) = 35 > K; step(m_K) = 387886085412705116635; r2 = 387886085412705116635; r2 == step(m_K): True
+K 36 over-delivers: freerun(m_K) = 37 > K; step(m_K) = 15569780585707851171831; r2 = 14474127938067861454843; r2 == step(m_K): False  (step(m_K) is r3)
+K 45 over-delivers: freerun(m_K) = 46 > K; step(m_K) = 3138559670734044143792808411; r2 = 3138559670734044143792808411; r2 == step(m_K): True
+K 48 over-delivers: freerun(m_K) = 49 > K; step(m_K) = 226128919674392701103048681947; r2 = 226128919674392701103048681947; r2 == step(m_K): True
+K 52 over-delivers: freerun(m_K) = 53 > K; step(m_K) = 46406492886765669583835669463031; r2 = 46406492886765669583835669463031; r2 == step(m_K): True
+K 54 over-delivers: freerun(m_K) = 55 > K; step(m_K) = 173849757287835865864644331782363; r2 = 173849757287835865864644331782363; r2 == step(m_K): True
+K 59 over-delivers: freerun(m_K) = 60 > K; step(m_K) = 231695779238305227314377852487680219; r2 = 231695779238305227314377852487680219; r2 == step(m_K): True
+# over-delivering rungs: 17; r2 = step(m_K) on 15; exceptions at K = [12, 36]
+# next-rung rank in the previous cube (1 = same record, 2 = r2, 3 = r3, 4 = deeper), K = 1..63: 1: 17, 2: 10, 3: 11, 4: 25
+#   rank >= 4 at K = [1, 5, 9, 10, 11, 21, 24, 28, 30, 32, 33, 35, 37, 38, 39, 41, 43, 44, 46, 47, 50, 51, 55, 57, 63]
+# mechanism check: for every over-delivering rung, step(m_K) free-runs >= K and step(m_K)/m_K - 9/8 <= 9/(8 m_K): True
+# fit log2 m_K over K = 20..64: slope 1.9944, intercept 0.080

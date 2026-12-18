@@ -1,0 +1,15 @@
+[PASS] V1 the three earlier briefs (278-410, 278-444, 278-474) are byte-identical to their hashes in the 503 gate snapshot
+[PASS] V2 the new brief carries the whole 278-474 brief verbatim (sections 0-10), its title line excepted
+[PASS] V3 section 11 has one catalog entry per build, 475 through 504, in order  (30 entries)
+[PASS] V4 the where-table lists 475-504, and every folder exists in the archive
+[PASS] V5 the gate numbers in the brief are the gate's own (inner.json): live checks, suites  (1,864/1,864, 94 suites)
+[PASS] V6 the loot box has the five boxes in order
+[PASS] V7 the loot box is about two pages (<= 1,300 words) and quotes the gate total  (1203 words)
+[PASS] V8 P0 name scan: every .md/.tex in 475-504 and the new brief, 0 hits  (files scanned: 36)
+[PASS] V9 lethal: the same scanner catches two planted eponyms in a copy of the loot box
+[PASS] V10 git audit: verdict READY, 0 files above 95 MB, 0 .pyc; commands are printed, not run (no .git in the project)
+[PASS] V11 the Zenodo v2 manifest re-hashes clean (files outside this folder), and names both DOIs and the author  (42 files; bad [])
+[PASS] V12 lethal: a manifest line with one flipped hex digit fails the re-hash
+[PASS] V13 WRITEUPS_475_504.md: contents 475-504, and each buildNNN.md verbatim, in order  (30 reports, 297,994 chars)
+
+verify504: 13 PASS, 0 FAIL

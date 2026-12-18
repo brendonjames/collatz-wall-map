@@ -1,0 +1,13 @@
+493 header: tasks 4255 completed 1818 priority 1 priority_completed 1
+493 completed roots (DONE438 lines + the stem task) 1818, distinct 1818
+493 skipped roots 2437, distinct 2437
+independent census of weight-8 roots (k24close505 at K = 18, every task run): 4255, distinct 4255
+completed & skipped = 0 (overlap)
+all - (completed | skipped) = 0 (missing)
+(completed | skipped) - all = 0 (foreign)
+duplicates: completed 0, skipped 0
+PARTITION 1818 + 2437 = 4255, disjoint, 0 missing, 0 duplicates: True
+K18 rows: 18; equal to 464 (ints, nodes, H, least champion) for w = 1..18: True; equal to 387 half-open K22: True
+K18 T-histograms equal to 464 for w = 1..18: True
+K18 per-task sums: ints17 84965800 (row 84965800), ints18 254864800 (row 254864800): True
+P0 VERDICT: True

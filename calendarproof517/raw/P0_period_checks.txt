@@ -1,0 +1,15 @@
+PERIOD B32 j 2 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32 j 3 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32 j 4 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32 j 5 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32 j 6 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B52 j 2 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B52 j 3 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B52 j 4 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B52 j 5 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B52 j 6 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32P j 2 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32P j 3 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32P j 4 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32P j 5 samples 3000  period-theorem violations 0  halving-identity violations 0
+PERIOD B32P j 6 samples 3000  period-theorem violations 0  halving-identity violations 0

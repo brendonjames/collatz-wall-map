@@ -1,0 +1,14 @@
+PASS  C1 mirror engine MODE 0 = 386 upper tube: histogram, Tmax, champion, decades 1-16  []
+PASS  C2 mirror legal-birth MODE 1 (LAZY, EMPTYCUT): Tmax and champion = 386, decades 1-16  []
+PASS  C3 mirror record list (MODE 2) = brute force on [1, 99999]  
+PASS  C4 decade-17 mirror: histogram identical to 386, overflow list identical  
+PASS  C5 decade-17 mirror T* record 135 at m = 79699774322057803 (k0 = -79699774322057804), recomputed independently  
+PASS  C6 decade-17 mirror exactness: best T* 135 >= THR - 2 = 116, runner-up 131  
+PASS  C7 mirror identity k_t(-1-m) = -1 - m_t and parity complement (300 random m, 60 steps)  
+PASS  C8 mirror shadow rule: m = 2 mod 3 -> T_cell(parent) = T_cell(m) + 1, every m < 4000  
+PASS  L1 lethal: the lower-tube prune class (m = 0 mod 3) is NOT unconditionally a shadow in the mirror  826 counterexamples
+PASS  C9 mirror T* ladder decades 1-16: every decade exact  
+PASS  C10 mirror decade 16 T* = 121 recomputed independently  
+PASS  C10 mirror decade 12 T* = 91 recomputed independently  
+PASS  C11 decade-18 lower bounds recomputed independently, and inside [1e17, 1e18)  T_cell 137, T* 134
+TOTAL 13/13 PASS

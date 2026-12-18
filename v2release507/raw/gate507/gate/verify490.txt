@@ -1,0 +1,9 @@
+PASS every witness re-sums to 2^n in big integers with at most k units : 23 witnesses, bad []
+PASS regression: engine reproduces w(53)=9, w(62)=9 bounds, w(64)<=10 : {53: (9, 9), 62: (9, 9), 64: (9, 10)}
+PASS scan covers every n = 65..84 with a lower and an upper bound : {65: (9, 10), 66: (9, 10), 67: (9, 10), 68: (9, 10), 69: (9, 11), 70: (9, 10), 71: (9, 11), 72: (9, 10), 73: (9, 11), 74: (9, 11), 75: (9, 11), 76: (9, 11), 77: (9, 12), 78: (9, 11), 79: (9, 12), 80: (9, 11), 81: (9, 12), 82: (9, 12), 83: (9, 12), 84: (9, 12)}
+PASS super-dip hunt: no 8-unit (w = 9) witness turned up for any n = 65..84 inside its cap (a hunt, not a refutation)
+PASS lethal: a witness with one exponent nudged no longer sums to 2^n
+PASS lethal: dropping a term breaks the sum
+PASS P0 numeric companion: largest gap formula, 0 failures on > 10,000 cases : TOTAL 16447 (alpha, N) cases, 0 failures
+PASS P0 lethal control: the off-by-one largest-gap formula fails : wrong formula delta_(k-1) - r*delta_k as the largest gap): 497 mismatches
+verify490: 8/8 PASS

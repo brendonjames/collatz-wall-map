@@ -1,0 +1,105 @@
+B32: Z_(d+k)(x) == sum_v x^S_v M_k(z_v mod 2^(3k-1), phase_d)(x) as integer polynomials on 150/150 (d, k) pairs (d <= 24, k <= 6); exact N_eff ratio identity at rho = 1/2, 4/7: 300/300 hold, 0 violations
+B32 rho=1/2 d= 0: max Q_8(v;12) = 0.0245 (mean 0.0245); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0, with r >= 1: 0.25
+B32 rho=1/2 d= 1: max Q_8(v;12) = 0.0349 (mean 0.0310); argmax freerun r(v) = 0, best child 0, best grandchild 2; node share with r >= 1: 0, with r >= 2: 0.125
+B32 rho=1/2 d= 2: max Q_8(v;12) = 0.0260 (mean 0.0233); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.25
+B32 rho=1/2 d= 3: max Q_8(v;12) = 0.0375 (mean 0.0240); argmax freerun r(v) = 1, best child 0, best grandchild 2; node share with r >= 1: 0.375, with r >= 2: 0.0625
+B32 rho=1/2 d= 4: max Q_8(v;12) = 0.0471 (mean 0.0261); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.25
+B32 rho=1/2 d= 5: max Q_8(v;12) = 0.0915 (mean 0.0318); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.281
+B32 rho=1/2 d= 6: max Q_8(v;12) = 0.3114 (mean 0.0376); argmax freerun r(v) = 0, best child 0, best grandchild 0; node share with r >= 1: 0.25, with r >= 1: 0.242
+B32 rho=1/2 d= 7: max Q_8(v;12) = 0.2655 (mean 0.0327); argmax freerun r(v) = 0, best child 0, best grandchild 3; node share with r >= 1: 0.281, with r >= 3: 0.0293
+B32 rho=1/2 d= 8: max Q_8(v;12) = 0.2087 (mean 0.0337); argmax freerun r(v) = 1, best child 0, best grandchild 0; node share with r >= 1: 0.242, with r >= 1: 0.283
+B32 rho=1/2 d= 9: max Q_8(v;12) = 0.3150 (mean 0.0324); argmax freerun r(v) = 0, best child 0, best grandchild 8; node share with r >= 1: 0.246, with r >= 8: 0.000488
+B32 rho=1/2 d=10: max Q_8(v;12) = 0.3228 (mean 0.0319); argmax freerun r(v) = 0, best child 8, best grandchild 7; node share with r >= 1: 0.283, with r >= 7: 0.000244
+B32 rho=1/2 d=11: max Q_8(v;12) = 0.2130 (mean 0.0308); argmax freerun r(v) = 8, best child 7, best grandchild 6; node share with r >= 8: 0.000488, with r >= 6: 0.000244
+B32 rho=1/2 d=12: max Q_8(v;12) = 0.3322 (mean 0.0297); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0.253, with r >= 1: 0.25
+B32 rho=1/2 d=13: max Q_8(v;12) = 0.3466 (mean 0.0297); argmax freerun r(v) = 1, best child 0, best grandchild 2; node share with r >= 1: 0.251, with r >= 2: 0.0632
+B32 rho=1/2 d=14: max Q_8(v;12) = 0.3907 (mean 0.0314); argmax freerun r(v) = 0, best child 3, best grandchild 2; node share with r >= 1: 0.25, with r >= 2: 0.0623
+B32 rho=1/2 d=15: max Q_8(v;12) = 0.3925 (mean 0.0318); argmax freerun r(v) = 2, best child 1, best grandchild 0; node share with r >= 2: 0.0632, with r >= 1: 0.25
+B32 rho=1/2 d=16: max Q_8(v;12) = 0.4454 (mean 0.0311); argmax freerun r(v) = 0, best child 4, best grandchild 3; node share with r >= 1: 0.25, with r >= 3: 0.0157
+B32 rho=4/7 d= 0: max Q_8(v;12) = 0.0153 (mean 0.0153); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0, with r >= 1: 0.25
+B32 rho=4/7 d= 1: max Q_8(v;12) = 0.0188 (mean 0.0179); argmax freerun r(v) = 0, best child 0, best grandchild 2; node share with r >= 1: 0, with r >= 2: 0.125
+B32 rho=4/7 d= 2: max Q_8(v;12) = 0.0152 (mean 0.0142); argmax freerun r(v) = 1, best child 0, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.25
+B32 rho=4/7 d= 3: max Q_8(v;12) = 0.0188 (mean 0.0145); argmax freerun r(v) = 0, best child 0, best grandchild 0; node share with r >= 1: 0.375, with r >= 1: 0.25
+B32 rho=4/7 d= 4: max Q_8(v;12) = 0.0276 (mean 0.0157); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.25
+B32 rho=4/7 d= 5: max Q_8(v;12) = 0.0363 (mean 0.0180); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.281
+B32 rho=4/7 d= 6: max Q_8(v;12) = 0.1083 (mean 0.0200); argmax freerun r(v) = 0, best child 0, best grandchild 0; node share with r >= 1: 0.25, with r >= 1: 0.242
+B32 rho=4/7 d= 7: max Q_8(v;12) = 0.1227 (mean 0.0186); argmax freerun r(v) = 0, best child 0, best grandchild 3; node share with r >= 1: 0.281, with r >= 3: 0.0293
+B32 rho=4/7 d= 8: max Q_8(v;12) = 0.1012 (mean 0.0189); argmax freerun r(v) = 0, best child 3, best grandchild 2; node share with r >= 1: 0.242, with r >= 2: 0.0752
+B32 rho=4/7 d= 9: max Q_8(v;12) = 0.1251 (mean 0.0183); argmax freerun r(v) = 0, best child 0, best grandchild 8; node share with r >= 1: 0.246, with r >= 8: 0.000488
+B32 rho=4/7 d=10: max Q_8(v;12) = 0.1508 (mean 0.0181); argmax freerun r(v) = 0, best child 8, best grandchild 7; node share with r >= 1: 0.283, with r >= 7: 0.000244
+B32 rho=4/7 d=11: max Q_8(v;12) = 0.0982 (mean 0.0177); argmax freerun r(v) = 8, best child 7, best grandchild 6; node share with r >= 8: 0.000488, with r >= 6: 0.000244
+B32 rho=4/7 d=12: max Q_8(v;12) = 0.1391 (mean 0.0171); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0.253, with r >= 1: 0.25
+B32 rho=4/7 d=13: max Q_8(v;12) = 0.1435 (mean 0.0171); argmax freerun r(v) = 1, best child 0, best grandchild 2; node share with r >= 1: 0.251, with r >= 2: 0.0632
+B32 rho=4/7 d=14: max Q_8(v;12) = 0.1690 (mean 0.0179); argmax freerun r(v) = 0, best child 3, best grandchild 2; node share with r >= 1: 0.25, with r >= 2: 0.0623
+B32 rho=4/7 d=15: max Q_8(v;12) = 0.1698 (mean 0.0180); argmax freerun r(v) = 0, best child 0, best grandchild 3; node share with r >= 1: 0.25, with r >= 3: 0.0157
+B32 rho=4/7 d=16: max Q_8(v;12) = 0.2084 (mean 0.0178); argmax freerun r(v) = 0, best child 4, best grandchild 3; node share with r >= 1: 0.25, with r >= 3: 0.0157
+B52: Z_(d+k)(x) == sum_v x^S_v M_k(z_v mod 2^(3k-1), phase_d)(x) as integer polynomials on 150/150 (d, k) pairs (d <= 24, k <= 6); exact N_eff ratio identity at rho = 1/2, 4/7: 300/300 hold, 0 violations
+B52 rho=1/2 d= 0: max Q_8(v;12) = 0.0140 (mean 0.0140); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0, with r >= 1: 0.25
+B52 rho=1/2 d= 1: max Q_8(v;12) = 0.0252 (mean 0.0208); argmax freerun r(v) = 0, best child 1, best grandchild 0; node share with r >= 1: 0, with r >= 1: 0
+B52 rho=1/2 d= 2: max Q_8(v;12) = 0.0228 (mean 0.0204); argmax freerun r(v) = 1, best child 0, best grandchild 2; node share with r >= 1: 0.25, with r >= 2: 0.125
+B52 rho=1/2 d= 3: max Q_8(v;12) = 0.0370 (mean 0.0269); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0, with r >= 1: 0.219
+B52 rho=1/2 d= 4: max Q_8(v;12) = 0.0953 (mean 0.0301); argmax freerun r(v) = 1, best child 0, best grandchild 1; node share with r >= 1: 0.438, with r >= 1: 0.0938
+B52 rho=1/2 d= 5: max Q_8(v;12) = 0.0909 (mean 0.0299); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.219, with r >= 1: 0.258
+B52 rho=1/2 d= 6: max Q_8(v;12) = 0.0609 (mean 0.0307); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.0938, with r >= 1: 0.238
+B52 rho=1/2 d= 7: max Q_8(v;12) = 0.1099 (mean 0.0316); argmax freerun r(v) = 1, best child 0, best grandchild 1; node share with r >= 1: 0.258, with r >= 1: 0.268
+B52 rho=1/2 d= 8: max Q_8(v;12) = 0.1613 (mean 0.0320); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.238, with r >= 1: 0.254
+B52 rho=1/2 d= 9: max Q_8(v;12) = 0.2584 (mean 0.0319); argmax freerun r(v) = 0, best child 0, best grandchild 2; node share with r >= 1: 0.268, with r >= 2: 0.0435
+B52 rho=1/2 d=10: max Q_8(v;12) = 0.3042 (mean 0.0327); argmax freerun r(v) = 0, best child 0, best grandchild 4; node share with r >= 1: 0.254, with r >= 4: 0.00415
+B52 rho=1/2 d=11: max Q_8(v;12) = 0.2053 (mean 0.0315); argmax freerun r(v) = 0, best child 0, best grandchild 3; node share with r >= 1: 0.186, with r >= 3: 0.0149
+B52 rho=1/2 d=12: max Q_8(v;12) = 0.3294 (mean 0.0323); argmax freerun r(v) = 0, best child 2, best grandchild 1; node share with r >= 1: 0.247, with r >= 1: 0.25
+B52 rho=1/2 d=13: max Q_8(v;12) = 0.4301 (mean 0.0313); argmax freerun r(v) = 0, best child 0, best grandchild 9; node share with r >= 1: 0.25, with r >= 9: 3.05e-05
+B52 rho=1/2 d=14: max Q_8(v;12) = 0.4461 (mean 0.0318); argmax freerun r(v) = 0, best child 1, best grandchild 2; node share with r >= 1: 0.25, with r >= 2: 0.0622
+B52 rho=1/2 d=15: max Q_8(v;12) = 0.4341 (mean 0.0319); argmax freerun r(v) = 1, best child 2, best grandchild 6; node share with r >= 1: 0.249, with r >= 6: 0.000229
+B52 rho=1/2 d=16: max Q_8(v;12) = 0.4421 (mean 0.0305); argmax freerun r(v) = 1, best child 0, best grandchild 1; node share with r >= 1: 0.25, with r >= 1: 0.25
+B52 rho=4/7 d= 0: max Q_8(v;12) = 0.0102 (mean 0.0102); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0, with r >= 1: 0.25
+B52 rho=4/7 d= 1: max Q_8(v;12) = 0.0155 (mean 0.0133); argmax freerun r(v) = 0, best child 1, best grandchild 0; node share with r >= 1: 0, with r >= 1: 0
+B52 rho=4/7 d= 2: max Q_8(v;12) = 0.0142 (mean 0.0132); argmax freerun r(v) = 0, best child 0, best grandchild 2; node share with r >= 1: 0.25, with r >= 2: 0.125
+B52 rho=4/7 d= 3: max Q_8(v;12) = 0.0194 (mean 0.0162); argmax freerun r(v) = 0, best child 1, best grandchild 1; node share with r >= 1: 0, with r >= 1: 0.219
+B52 rho=4/7 d= 4: max Q_8(v;12) = 0.0392 (mean 0.0170); argmax freerun r(v) = 1, best child 0, best grandchild 1; node share with r >= 1: 0.438, with r >= 1: 0.0938
+B52 rho=4/7 d= 5: max Q_8(v;12) = 0.0431 (mean 0.0172); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.219, with r >= 1: 0.258
+B52 rho=4/7 d= 6: max Q_8(v;12) = 0.0374 (mean 0.0176); argmax freerun r(v) = 0, best child 1, best grandchild 3; node share with r >= 1: 0.0938, with r >= 3: 0.0273
+B52 rho=4/7 d= 7: max Q_8(v;12) = 0.0369 (mean 0.0176); argmax freerun r(v) = 1, best child 0, best grandchild 1; node share with r >= 1: 0.258, with r >= 1: 0.268
+B52 rho=4/7 d= 8: max Q_8(v;12) = 0.0680 (mean 0.0181); argmax freerun r(v) = 0, best child 0, best grandchild 1; node share with r >= 1: 0.238, with r >= 1: 0.254
+B52 rho=4/7 d= 9: max Q_8(v;12) = 0.1100 (mean 0.0180); argmax freerun r(v) = 0, best child 0, best grandchild 2; node share with r >= 1: 0.268, with r >= 2: 0.0435
+B52 rho=4/7 d=10: max Q_8(v;12) = 0.1321 (mean 0.0183); argmax freerun r(v) = 0, best child 0, best grandchild 4; node share with r >= 1: 0.254, with r >= 4: 0.00415
+B52 rho=4/7 d=11: max Q_8(v;12) = 0.0987 (mean 0.0178); argmax freerun r(v) = 0, best child 4, best grandchild 3; node share with r >= 1: 0.186, with r >= 3: 0.0149
+B52 rho=4/7 d=12: max Q_8(v;12) = 0.1336 (mean 0.0182); argmax freerun r(v) = 0, best child 2, best grandchild 1; node share with r >= 1: 0.247, with r >= 1: 0.25
+B52 rho=4/7 d=13: max Q_8(v;12) = 0.1880 (mean 0.0178); argmax freerun r(v) = 0, best child 0, best grandchild 9; node share with r >= 1: 0.25, with r >= 9: 3.05e-05
+B52 rho=4/7 d=14: max Q_8(v;12) = 0.1939 (mean 0.0180); argmax freerun r(v) = 0, best child 9, best grandchild 8; node share with r >= 1: 0.25, with r >= 8: 1.53e-05
+B52 rho=4/7 d=15: max Q_8(v;12) = 0.1812 (mean 0.0180); argmax freerun r(v) = 1, best child 2, best grandchild 6; node share with r >= 1: 0.249, with r >= 6: 0.000229
+B52 rho=4/7 d=16: max Q_8(v;12) = 0.1865 (mean 0.0174); argmax freerun r(v) = 0, best child 6, best grandchild 5; node share with r >= 1: 0.25, with r >= 5: 0.00103
+B32P: Z_(d+k)(x) == sum_v x^S_v M_k(z_v mod 2^(3k-1), phase_d)(x) as integer polynomials on 150/150 (d, k) pairs (d <= 24, k <= 6); exact N_eff ratio identity at rho = 1/2, 4/7: 300/300 hold, 0 violations
+B32P rho=1/2 d= 0: max Q_8(v;12) = 0.5099 (mean 0.5099); argmax freerun r(v) = 0, best child 20, best grandchild 20; node share with r >= 1: 0, with r >= 20: 0.25
+B32P rho=1/2 d= 1: max Q_8(v;12) = 0.5452 (mean 0.2904); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.5, with r >= 20: 0.125
+B32P rho=1/2 d= 2: max Q_8(v;12) = 0.5745 (mean 0.1640); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.25, with r >= 20: 0.0625
+B32P rho=1/2 d= 3: max Q_8(v;12) = 0.5436 (mean 0.0985); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.125, with r >= 20: 0.0312
+B32P rho=1/2 d= 4: max Q_8(v;12) = 0.4994 (mean 0.0608); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.0625, with r >= 20: 0.0156
+B32P rho=1/2 d= 5: max Q_8(v;12) = 0.5168 (mean 0.0457); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.0312, with r >= 20: 0.00781
+B32P rho=1/2 d= 6: max Q_8(v;12) = 0.5176 (mean 0.0404); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.0156, with r >= 20: 0.00391
+B32P rho=1/2 d= 7: max Q_8(v;12) = 0.5048 (mean 0.0380); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.00781, with r >= 20: 0.00195
+B32P rho=1/2 d= 8: max Q_8(v;12) = 0.5078 (mean 0.0370); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.00391, with r >= 20: 0.000977
+B32P rho=1/2 d= 9: max Q_8(v;12) = 0.4995 (mean 0.0356); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.00195, with r >= 20: 0.000488
+B32P rho=1/2 d=10: max Q_8(v;12) = 0.5641 (mean 0.0349); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000977, with r >= 20: 0.000244
+B32P rho=1/2 d=11: max Q_8(v;12) = 0.5358 (mean 0.0336); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000488, with r >= 20: 0.000122
+B32P rho=1/2 d=12: max Q_8(v;12) = 0.4620 (mean 0.0328); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000244, with r >= 20: 6.1e-05
+B32P rho=1/2 d=13: max Q_8(v;12) = 0.5186 (mean 0.0326); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000122, with r >= 20: 3.05e-05
+B32P rho=1/2 d=14: max Q_8(v;12) = 0.5531 (mean 0.0332); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 6.1e-05, with r >= 20: 1.53e-05
+B32P rho=1/2 d=15: max Q_8(v;12) = 0.5086 (mean 0.0330); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 3.05e-05, with r >= 20: 7.63e-06
+B32P rho=1/2 d=16: max Q_8(v;12) = 0.5113 (mean 0.0326); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 1.53e-05, with r >= 20: 3.81e-06
+B32P rho=4/7 d= 0: max Q_8(v;12) = 0.2384 (mean 0.2384); argmax freerun r(v) = 0, best child 20, best grandchild 20; node share with r >= 1: 0, with r >= 20: 0.25
+B32P rho=4/7 d= 1: max Q_8(v;12) = 0.2609 (mean 0.1404); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.5, with r >= 20: 0.125
+B32P rho=4/7 d= 2: max Q_8(v;12) = 0.2796 (mean 0.0817); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.25, with r >= 20: 0.0625
+B32P rho=4/7 d= 3: max Q_8(v;12) = 0.2673 (mean 0.0492); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.125, with r >= 20: 0.0312
+B32P rho=4/7 d= 4: max Q_8(v;12) = 0.2517 (mean 0.0315); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.0625, with r >= 20: 0.0156
+B32P rho=4/7 d= 5: max Q_8(v;12) = 0.2555 (mean 0.0244); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.0312, with r >= 20: 0.00781
+B32P rho=4/7 d= 6: max Q_8(v;12) = 0.2581 (mean 0.0218); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.0156, with r >= 20: 0.00391
+B32P rho=4/7 d= 7: max Q_8(v;12) = 0.2480 (mean 0.0204); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.00781, with r >= 20: 0.00195
+B32P rho=4/7 d= 8: max Q_8(v;12) = 0.2487 (mean 0.0200); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.00391, with r >= 20: 0.000977
+B32P rho=4/7 d= 9: max Q_8(v;12) = 0.2472 (mean 0.0194); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.00195, with r >= 20: 0.000488
+B32P rho=4/7 d=10: max Q_8(v;12) = 0.2803 (mean 0.0193); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000977, with r >= 20: 0.000244
+B32P rho=4/7 d=11: max Q_8(v;12) = 0.2617 (mean 0.0187); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000488, with r >= 20: 0.000122
+B32P rho=4/7 d=12: max Q_8(v;12) = 0.2318 (mean 0.0184); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000244, with r >= 20: 6.1e-05
+B32P rho=4/7 d=13: max Q_8(v;12) = 0.2589 (mean 0.0183); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 0.000122, with r >= 20: 3.05e-05
+B32P rho=4/7 d=14: max Q_8(v;12) = 0.2679 (mean 0.0185); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 6.1e-05, with r >= 20: 1.53e-05
+B32P rho=4/7 d=15: max Q_8(v;12) = 0.2408 (mean 0.0184); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 3.05e-05, with r >= 20: 7.63e-06
+B32P rho=4/7 d=16: max Q_8(v;12) = 0.2358 (mean 0.0183); argmax freerun r(v) = 20, best child 20, best grandchild 20; node share with r >= 20: 1.53e-05, with r >= 20: 3.81e-06

@@ -1,0 +1,29 @@
+refine486: E = 1027, 3 states, prime pool 17974 primes below 200000
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 57601 (2-clock 2400, 3-clock 2880; lifts 1^3 x 5^3, growth 0.0022): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 4801 (2-clock 1200, 3-clock 240; lifts 1^3 x 1^3, growth 0.0002): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 14401 (2-clock 3600, 3-clock 80; lifts 1^3 x 3^3, growth 0.0019): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 1153 (2-clock 288, 3-clock 576; lifts 1^3 x 1^3, growth 0.0009): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 115201 (2-clock 225, 3-clock 57600; lifts 5^3 x 1^3, growth 0.0011): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 55201 (2-clock 1200, 3-clock 300; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 43201 (2-clock 7200, 3-clock 10800; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 1
+  (4008962, 5460492, 2073602) x (11, 12, 19): prime 25601 (2-clock 400, 3-clock 25600; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 0
+  (4008962, 5460492, 2073602) x (11, 12, 19): DEAD after primes [57601, 4801, 14401, 1153, 115201, 55201, 43201, 25601]
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 57601 (2-clock 2400, 3-clock 2880; lifts 1^3 x 5^3, growth 0.0022): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 4801 (2-clock 1200, 3-clock 240; lifts 1^3 x 1^3, growth 0.0002): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 14401 (2-clock 3600, 3-clock 80; lifts 1^3 x 3^3, growth 0.0019): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 1153 (2-clock 288, 3-clock 576; lifts 1^3 x 1^3, growth 0.0009): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 115201 (2-clock 225, 3-clock 57600; lifts 5^3 x 1^3, growth 0.0011): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 55201 (2-clock 1200, 3-clock 300; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 43201 (2-clock 7200, 3-clock 10800; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 1
+  (4008962, 2073602, 5460492) x (11, 12, 19): prime 25601 (2-clock 400, 3-clock 25600; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 0
+  (4008962, 2073602, 5460492) x (11, 12, 19): DEAD after primes [57601, 4801, 14401, 1153, 115201, 55201, 43201, 25601]
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 57601 (2-clock 2400, 3-clock 2880; lifts 1^3 x 5^3, growth 0.0022): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 4801 (2-clock 1200, 3-clock 240; lifts 1^3 x 1^3, growth 0.0002): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 14401 (2-clock 3600, 3-clock 80; lifts 1^3 x 3^3, growth 0.0019): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 1153 (2-clock 288, 3-clock 576; lifts 1^3 x 1^3, growth 0.0009): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 115201 (2-clock 225, 3-clock 57600; lifts 5^3 x 1^3, growth 0.0011): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 55201 (2-clock 1200, 3-clock 300; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 43201 (2-clock 7200, 3-clock 10800; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 1
+  (5460492, 2073602, 4008962) x (11, 12, 19): prime 25601 (2-clock 400, 3-clock 25600; lifts 1^3 x 1^3, growth 0.0000): states 1 -> 0
+  (5460492, 2073602, 4008962) x (11, 12, 19): DEAD after primes [57601, 4801, 14401, 1153, 115201, 55201, 43201, 25601]
+ALL DEAD: True

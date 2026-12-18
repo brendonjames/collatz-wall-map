@@ -1,0 +1,12 @@
+# /tmp/inj514 floor MACH 0.25 6   (k = 6 on B32 used 4096 of 16384 phases, evenly spaced; B32P k = 6 was stopped to free the cores)
+FLOOR B32 x 0.250000 k 1 phases 1/1 min 0.078125 (u 0 h 1) mean 0.48828125 gamma_k 0.078125
+FLOOR B32 x 0.250000 k 2 phases 4/4 min 0.006103515625 (u 4 h 9) mean 0.2384185791 gamma_k 0.078125
+FLOOR B32 x 0.250000 k 3 phases 32/32 min 0.0004768371582 (u 244 h 249) mean 0.1164153218 gamma_k 0.078125
+FLOOR B32 x 0.250000 k 4 phases 256/256 min 4.172325134e-05 (u 308 h 57) mean 0.05684341886 gamma_k 0.080370
+FLOOR B32 x 0.250000 k 5 phases 2048/2048 min 4.824250937e-06 (u 4268 h 2225) mean 0.02775557562 gamma_k 0.086434
+FLOOR B32 x 0.250000 k 6 phases 4096/16384 min 1.937150955e-06 (u 100572 h 103617) mean 0.01355252716 gamma_k 0.111650
+FLOOR B32P x 0.250000 k 1 phases 1/1 min 0.078125 (u 0 h 1) mean 0.48828125 gamma_k 0.078125
+FLOOR B32P x 0.250000 k 2 phases 4/4 min 0.009765625 (u 20 h 9) mean 0.2384185791 gamma_k 0.098821
+FLOOR B32P x 0.250000 k 3 phases 32/32 min 0.001220703125 (u 4 h 249) mean 0.1164153218 gamma_k 0.106873
+FLOOR B32P x 0.250000 k 4 phases 256/256 min 0.0002670288086 (u 836 h 569) mean 0.05684341886 gamma_k 0.127832
+FLOOR B32P x 0.250000 k 5 phases 2048/2048 min 5.483627319e-05 (u 6420 h 11625) mean 0.02775557562 gamma_k 0.140544

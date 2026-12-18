@@ -1,0 +1,10 @@
+previous envelope from 17 files, levels 4..151
+run | L(150) | slope K=50..150 | slope K=100..150 | slope K=125..150
+W=32768 (431) | 23203 | 160.8 | 161.4 | 159.6
+W=65536 (468) | 23264 | 160.8 | 162.2 | 161.1
+W=131072 (497) | 23379 | 161.8 | 160.8 | 161.2
+W=262144 (537, pool-free) | 23379 | 161.8 | 160.8 | 161.2
+gain in L(150) per width doubling: 61, 115, 0
+new floors from W=262144: 15 levels, K = 28..135
+gain over previous best: min 4, max 119, at K=150: 0
+levels where the wider beam is below the old envelope: 10

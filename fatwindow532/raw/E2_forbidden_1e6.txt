@@ -1,0 +1,16 @@
+g to 1000001 letters: 199279 ones (11 s)
+longest zero run 37; covered share of I_L (offset L + 2): 2:0.2500, 8:0.3086, 11:0.0000, 14:0.0000, 16:0.4630, 26:0.5948, 33:0.4491
+pass 1 (256-bit boxes): 47392 forbidden, 0 cases with an undecided interval test (0 undecided tests)
+pass 2 (4096-bit boxes on those q only): still undecided 0
+agreement with 463 / 492 on [2, 199600]: True (463: 9511, here 9511)
+F up to 1000000: 47393 values; per letter 0.047393
+by decade: seeded / partial / base, seeded share, two-zero (L1 = 2) share
+  [10, 100): 1 / 4 / 0   seeded 0.2000   two-zero 0.8000   (n = 5)
+  [100, 1000): 5 / 43 / 0   seeded 0.1042   two-zero 0.7500   (n = 48)
+  [1000, 10000): 26 / 392 / 0   seeded 0.0622   two-zero 0.8278   (n = 418)
+  [10000, 100000): 246 / 4083 / 0   seeded 0.0568   two-zero 0.8457   (n = 4329)
+  [100000, 1000001): 2319 / 40273 / 0   seeded 0.0544   two-zero 0.8454   (n = 42592)
+  [1, 1000001): 2597 / 44795 / 1   seeded 0.0548   two-zero 0.8452   (n = 47393)
+by run class L1: 2:40056, 8:4603, 11:1978, 14:619, 16:133, 26:3
+seeding classes that occur: L1 in [11, 14] (L1 + 1 in F)
+time 12 s

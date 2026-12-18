@@ -1,0 +1,5 @@
+texcheck473 on /mnt/attach/project-files/v2release507/BI_ENDED_CARRY_SEAM_v2.tex
+   stats: {'chars': 57683, 'words': 8761, 'sections': 8, 'theorems': 21, 'tables': 2}
+   page estimate at 11pt, 1.1in margins: about 21.1 pages (430 words per page plus table space)
+   pdflatex: /usr/bin/pdflatex
+TEXCHECK PASSED

@@ -1,0 +1,24 @@
+B32   rho 0.5000 k 1: transitions 27, truly growing 27;  certified  shell 21  two-level 21 (cells   2)  q8 27  q32 27;  false certs 0;  identity mismatches 0
+B32   rho 0.5000 k 2: transitions 26, truly growing 26;  certified  shell  1  two-level 13 (cells   8)  q8 25  q32 26;  false certs 0;  identity mismatches 0
+B32   rho 0.5000 k 3: transitions 25, truly growing 25;  certified  shell  0  two-level  5 (cells  18)  q8 17  q32 25;  false certs 0;  identity mismatches 0
+B32   rho 0.5000 k 4: transitions 24, truly growing 24;  certified  shell  0  two-level  0 (cells  32)  q8  5  q32 24;  false certs 0;  identity mismatches 0
+B32   rho 0.5714 k 1: transitions 27, truly growing 27;  certified  shell 25  two-level 25 (cells   2)  q8 27  q32 27;  false certs 0;  identity mismatches 0
+B32   rho 0.5714 k 2: transitions 26, truly growing 26;  certified  shell 13  two-level 19 (cells   8)  q8 26  q32 26;  false certs 0;  identity mismatches 0
+B32   rho 0.5714 k 3: transitions 25, truly growing 25;  certified  shell  2  two-level  9 (cells  18)  q8 25  q32 25;  false certs 0;  identity mismatches 0
+B32   rho 0.5714 k 4: transitions 24, truly growing 24;  certified  shell  0  two-level  1 (cells  32)  q8 21  q32 24;  false certs 0;  identity mismatches 0
+B52   rho 0.5000 k 1: transitions 27, truly growing 27;  certified  shell 20  two-level 20 (cells   2)  q8 27  q32 27;  false certs 0;  identity mismatches 0
+B52   rho 0.5000 k 2: transitions 26, truly growing 26;  certified  shell  0  two-level 13 (cells   8)  q8 24  q32 26;  false certs 0;  identity mismatches 0
+B52   rho 0.5000 k 3: transitions 25, truly growing 25;  certified  shell  0  two-level  4 (cells  18)  q8 12  q32 25;  false certs 0;  identity mismatches 0
+B52   rho 0.5000 k 4: transitions 24, truly growing 24;  certified  shell  0  two-level  0 (cells  32)  q8  7  q32 24;  false certs 0;  identity mismatches 0
+B52   rho 0.5714 k 1: transitions 27, truly growing 27;  certified  shell 23  two-level 23 (cells   2)  q8 27  q32 27;  false certs 0;  identity mismatches 0
+B52   rho 0.5714 k 2: transitions 26, truly growing 26;  certified  shell 12  two-level 19 (cells   8)  q8 26  q32 26;  false certs 0;  identity mismatches 0
+B52   rho 0.5714 k 3: transitions 25, truly growing 25;  certified  shell  4  two-level 10 (cells  18)  q8 24  q32 25;  false certs 0;  identity mismatches 0
+B52   rho 0.5714 k 4: transitions 24, truly growing 24;  certified  shell  0  two-level  3 (cells  32)  q8 19  q32 24;  false certs 0;  identity mismatches 0
+B32P  rho 0.5000 k 1: transitions 27, truly growing 19;  certified  shell  2  two-level  2 (cells   2)  q8 19  q32 19;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/14/14
+B32P  rho 0.5000 k 2: transitions 26, truly growing 20;  certified  shell  1  two-level  3 (cells   6)  q8  0  q32 20;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/0/15
+B32P  rho 0.5000 k 3: transitions 25, truly growing 21;  certified  shell  1  two-level  3 (cells  10)  q8  0  q32  4;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/0/0
+B32P  rho 0.5000 k 4: transitions 24, truly growing 20;  certified  shell  3  two-level  4 (cells  14)  q8  0  q32  1;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/0/0
+B32P  rho 0.5714 k 1: transitions 27, truly growing 27;  certified  shell  2  two-level  2 (cells   2)  q8 27  q32 27;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/22/22
+B32P  rho 0.5714 k 2: transitions 26, truly growing 26;  certified  shell  3  two-level  4 (cells   6)  q8  3  q32 26;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/0/21
+B32P  rho 0.5714 k 3: transitions 25, truly growing 25;  certified  shell  2  two-level  4 (cells  10)  q8  1  q32 15;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/0/10
+B32P  rho 0.5714 k 4: transitions 24, truly growing 24;  certified  shell  4  two-level  4 (cells  14)  q8  1  q32  4;  false certs 0;  identity mismatches 0;  deep (d >= 6) ghost certs shell/two/q8/q32 = 0/0/0/0

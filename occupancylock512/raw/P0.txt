@@ -1,0 +1,79 @@
+=== P0  the Lock 5a -> Lock 5b occupancy bridge (B32)
+  a depth-d node is the d-step image z of an input Y = sum t_j 8^j < 8^d; z + 9 <= (9/8)^d (Y + 9), so z <= 9^d + 8 (9/8)^d - 9.
+  z in F_r (r >= 1) means z = 3 mod 4, so z >= 3 > 0, so z >= m_r. Hence F_r is EMPTY at depth d once m_r > 9^d + 8 (9/8)^d - 9.
+  d  1: largest image <= 2^  3.17;  Lock 5a cutoff r_max(d) =  1 (m_(r_max+1) > bound);  measured deepest shell  0
+  d  2: largest image <= 2^  6.36;  Lock 5a cutoff r_max(d) =  3 (m_(r_max+1) > bound);  measured deepest shell  1
+  d  3: largest image <= 2^  9.51;  Lock 5a cutoff r_max(d) =  5 (m_(r_max+1) > bound);  measured deepest shell  2
+  d  6: largest image <= 2^ 19.02;  Lock 5a cutoff r_max(d) =  9 (m_(r_max+1) > bound);  measured deepest shell  3
+  d  9: largest image <= 2^ 28.53;  Lock 5a cutoff r_max(d) = 15 (m_(r_max+1) > bound);  measured deepest shell  6
+  d 12: largest image <= 2^ 38.04;  Lock 5a cutoff r_max(d) = 19 (m_(r_max+1) > bound);  measured deepest shell  7
+  d 15: largest image <= 2^ 47.55;  Lock 5a cutoff r_max(d) = 24 (m_(r_max+1) > bound);  measured deepest shell  8
+  d 18: largest image <= 2^ 57.06;  Lock 5a cutoff r_max(d) = 28 (m_(r_max+1) > bound);  measured deepest shell  8
+  d 21: largest image <= 2^ 66.57;  Lock 5a cutoff r_max(d) = 33 (m_(r_max+1) > bound);  measured deepest shell 11
+  d 24: largest image <= 2^ 76.08;  Lock 5a cutoff r_max(d) = 38 (m_(r_max+1) > bound);  measured deepest shell 11
+  d 27: largest image <= 2^ 85.59;  Lock 5a cutoff r_max(d) = 42 (m_(r_max+1) > bound);  measured deepest shell 12
+  d 30: largest image <= 2^ 95.10;  Lock 5a cutoff r_max(d) = 46 (m_(r_max+1) > bound);  measured deepest shell 14
+  every depth-d node in F_r has z >= m_r (d = 1..30, r = 1..40): True;  max image <= bound: True;  deepest shell <= r_max(d): True
+  => pi_d^(w)(F_r) = 0 IDENTICALLY for r > r_max(d), every tilt w (PROVED from the ladder, which is exact to r = 60).
+     r_max(d) ~ 1.58 d (9^d against m_r ~ 4^r): the bridge empties the deep shells but says nothing about r <= 1.58 d.
+  B32P: m_r = 7 for every r (the ghost), so the bridge gives nothing, as it must.
+
+=== P0  squared-tilt occupancy pi_d^(rho^2)(F_r) = Z_d(rho^2; F_r) / Z_d(rho^2)  (exact rationals, shown as decimals)
+--- B32, rho = 1/2
+   d  5: 4.86e-02 9.17e-03 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 10: 1.64e-01 3.11e-02 1.53e-02 8.95e-04 6.73e-04 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 15: 2.05e-01 4.13e-02 8.73e-03 4.79e-04 8.25e-05 4.27e-05 4.35e-08 2.56e-09 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 20: 2.57e-01 5.03e-02 1.30e-02 1.80e-03 3.04e-04 1.77e-04 3.17e-07 1.12e-08 9.91e-15 1.98e-15 0.00e+00 0.00e+00
+   d 25: 2.01e-01 4.85e-02 1.19e-02 4.39e-03 1.63e-03 1.17e-04 8.02e-06 2.27e-06 8.17e-08 1.26e-09 2.36e-11 4.53e-12
+   d 28: 2.42e-01 7.40e-02 1.36e-02 3.39e-03 1.49e-03 3.63e-04 1.68e-05 1.37e-06 5.44e-08 1.62e-08 1.77e-09 9.93e-10
+   d 30: 2.33e-01 5.13e-02 1.52e-02 2.90e-03 3.38e-04 1.19e-04 9.01e-06 4.14e-06 1.43e-07 1.19e-08 2.28e-09 2.06e-10
+--- B32, rho = 4/7
+   d  5: 7.59e-02 1.70e-02 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 10: 2.00e-01 4.33e-02 1.98e-02 1.88e-03 1.28e-03 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 15: 2.19e-01 4.92e-02 1.12e-02 1.06e-03 2.19e-04 9.50e-05 3.73e-07 3.59e-08 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 20: 2.50e-01 5.55e-02 1.41e-02 2.54e-03 5.02e-04 2.40e-04 1.66e-06 9.92e-08 1.19e-12 2.92e-13 0.00e+00 0.00e+00
+   d 25: 2.26e-01 5.80e-02 1.43e-02 4.44e-03 1.47e-03 1.76e-04 2.43e-05 6.95e-06 3.84e-07 1.29e-08 5.40e-10 1.25e-10
+   d 28: 2.46e-01 6.72e-02 1.51e-02 3.81e-03 1.35e-03 3.67e-04 2.95e-05 4.16e-06 3.23e-07 9.53e-08 1.54e-08 8.83e-09
+   d 30: 2.46e-01 5.92e-02 1.57e-02 3.42e-03 5.96e-04 1.83e-04 2.41e-05 8.63e-06 6.47e-07 9.42e-08 2.01e-08 2.20e-09
+--- B52, rho = 1/2
+   d  5: 5.25e-02 1.93e-03 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 10: 1.75e-01 1.49e-02 1.37e-03 6.27e-04 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 15: 2.23e-01 5.19e-02 1.14e-02 9.77e-03 5.39e-04 1.06e-06 5.46e-07 5.14e-07 1.96e-12 0.00e+00 0.00e+00 0.00e+00
+   d 20: 1.92e-01 4.41e-02 1.01e-02 2.90e-03 7.58e-04 3.58e-04 7.39e-06 3.28e-07 1.20e-12 0.00e+00 0.00e+00 0.00e+00
+   d 25: 2.46e-01 6.50e-02 2.06e-02 6.37e-03 4.29e-03 3.09e-04 2.99e-05 1.48e-05 1.44e-05 2.41e-10 3.71e-12 6.69e-14
+   d 28: 2.66e-01 8.39e-02 1.66e-02 5.25e-03 1.07e-03 2.86e-04 1.95e-05 9.09e-07 7.34e-08 1.03e-08 2.15e-12 7.42e-13
+   d 30: 2.34e-01 6.23e-02 1.78e-02 4.89e-03 2.74e-03 1.98e-03 1.62e-05 6.23e-07 8.12e-08 2.86e-08 1.78e-09 6.78e-11
+--- B52, rho = 4/7
+   d  5: 8.05e-02 4.28e-03 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 10: 2.19e-01 2.11e-02 2.71e-03 1.15e-03 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+   d 15: 2.30e-01 5.86e-02 1.20e-02 8.82e-03 7.59e-04 5.59e-06 2.92e-06 2.64e-06 1.11e-10 0.00e+00 0.00e+00 0.00e+00
+   d 20: 2.28e-01 5.57e-02 1.32e-02 3.72e-03 1.04e-03 4.63e-04 2.25e-05 1.53e-06 5.86e-11 0.00e+00 0.00e+00 0.00e+00
+   d 25: 2.45e-01 6.39e-02 1.82e-02 5.27e-03 2.77e-03 3.50e-04 4.92e-05 2.38e-05 2.19e-05 3.37e-09 1.13e-10 4.52e-12
+   d 28: 2.55e-01 6.88e-02 1.70e-02 4.93e-03 1.11e-03 3.20e-04 4.16e-05 3.27e-06 4.27e-07 6.86e-08 9.44e-11 3.19e-11
+   d 30: 2.50e-01 6.52e-02 1.78e-02 4.61e-03 1.94e-03 1.10e-03 3.69e-05 3.06e-06 5.09e-07 1.84e-07 1.92e-08 1.19e-09
+--- B32P, rho = 1/2
+   d  5: 7.41e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01
+   d 10: 7.34e-01 7.26e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01 7.25e-01
+   d 15: 7.55e-01 7.32e-01 7.31e-01 7.28e-01 7.28e-01 7.28e-01 7.28e-01 7.28e-01 7.28e-01 7.28e-01 7.28e-01 7.28e-01
+   d 20: 7.79e-01 7.22e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01 7.21e-01
+   d 25: 7.29e-01 7.25e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01 7.22e-01
+   d 28: 7.78e-01 7.31e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01 7.30e-01
+   d 30: 6.93e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01 6.87e-01
+--- B32P, rho = 4/7
+   d  5: 6.58e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01 5.75e-01
+   d 10: 6.44e-01 6.22e-01 6.19e-01 6.18e-01 6.18e-01 6.18e-01 6.18e-01 6.18e-01 6.18e-01 6.18e-01 6.18e-01 6.18e-01
+   d 15: 6.78e-01 6.31e-01 6.28e-01 6.21e-01 6.21e-01 6.21e-01 6.21e-01 6.21e-01 6.21e-01 6.21e-01 6.21e-01 6.21e-01
+   d 20: 7.03e-01 6.11e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01 6.10e-01
+   d 25: 6.29e-01 6.18e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01 6.11e-01
+   d 28: 7.02e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01 6.27e-01
+   d 30: 5.88e-01 5.72e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01 5.71e-01
+
+=== P0  where the F_r mass sits in input weight S (B32, rho = 1/2, d = 30): premium = pi^(rho^2)(F_r) / (node fraction of F_r)
+   r  1: node fraction 2.500e-01 (4^-r = 2.500e-01);  premium   0.93
+   r  2: node fraction 6.250e-02 (4^-r = 6.250e-02);  premium   0.82
+   r  3: node fraction 1.562e-02 (4^-r = 1.562e-02);  premium   0.97
+   r  4: node fraction 3.906e-03 (4^-r = 3.906e-03);  premium   0.74
+   r  6: node fraction 2.441e-04 (4^-r = 2.441e-04);  premium   0.49
+   r  8: node fraction 1.534e-05 (4^-r = 1.526e-05);  premium   0.27
+   r 10: node fraction 9.378e-07 (4^-r = 9.537e-07);  premium   0.01
+   on B32 the squared tilt does NOT favour deep shells at d = 30: the premium is <= 1 and falls with r (deep cells are reached by paid digits).

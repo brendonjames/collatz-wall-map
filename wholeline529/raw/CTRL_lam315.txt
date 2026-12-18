@@ -1,0 +1,9 @@
+window: K = 128000, lambda (power) = 3.1880926344, certified L g <= lam_+ g with lam_+ = 3.150000000; max g = 1.000000, min g = 0.824693
+seed: d1 = 3 (folded over 1 lifts of the circle), beta_d1 = max_window R_d1 / g = 36.241876 (beta / lam_+^d1 = 1.159522); off-window R_d1 / beta: max 0.825560 (window max g 1.000000)
+value iteration: 60 sweeps, converged True; off-window G: max 0.853086 at y = 0.0000 (= 0.8531 of max g)
+(B) off-window cells: max (U G) / G = 3.149999685  vs lam_+ = 3.150000000: PASS
+(A) window images: max over translates of G / min g on the image = 0.790386: PASS
+(W) window cells: max (L g) / g = 3.188113720  vs rate 3.150000000: FAIL
+(C) seed holds by construction (G_off >= R_d1 / beta on every off cell; g >= R_d1 / beta on the window)
+RESULT k = 3, NOFF = 64, d1 = 3: whole-line envelope NOT certified
+time 0.3 s

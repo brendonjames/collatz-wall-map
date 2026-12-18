@@ -1,0 +1,16 @@
+[PASS] P0 live rerun reproduces raw/P0_freeze.txt byte for byte
+[PASS] P0: freeze k = 2..200 holds for all 10 primes < 62
+[PASS] P0: 8 tensor boxes match the predicted single top monomial
+[PASS] P0: S_p table as reported
+[PASS] E1: decades 1..15 range and record identity (full accounting)
+[PASS] E1: exact conservation d1..15
+[PASS] E1: decade 16 identity, champion 9850069454682037 (137)
+[PASS] E1: d17 slice: straggler 136 found plainly, dropped as glued by the record sieve
+[PASS] E1 live: decade 10 range-legal reproduces (77, 5328275054)
+[PASS] E2: g_25 bracket and the 385 prediction 0.464782
+[PASS] E2 live (depth 30): G_1 identity
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build437.md
+
+14/14 checks passed

@@ -1,0 +1,19 @@
+[PASS] key61_arena.py --verify: KEY 6.1 ARENA: 150/150 passed (>= 135 required, all passing)
+[PASS] key61_arena.py --verify --full: KEY 6.1 ARENA: 153/153 passed
+[PASS] referee CPU time 0.56 s < 1.5 s
+[PASS] layers 1-3 (Key 6.0 imported) contribute 112 passing checks and layer 4 contributes 38
+[PASS] arena check K61-5a-8 present and passing
+[PASS] arena check K61-5a-10 present and passing
+[PASS] arena check K61-5b-7 present and passing
+[PASS] arena check K61-5b-9 present and passing
+[PASS] arena check K61-F1 present and passing
+[PASS] arena check K61-F2 present and passing
+[PASS] arena check K61-SCORE present and passing
+[PASS] arena check K61-L1 present and passing
+[PASS] arena check K61-L2 present and passing
+[PASS] no .pyc files were written into the imported archive folders (key6milestone500, key5arena450, seamcheck480, key4synthesis419)
+[PASS] full mode: harness294 --selftest passed inside the referee
+[PASS] namescan411 KEY6_1_SPEC.md: 0 hits
+[PASS] namescan411 build513.md: 0 hits
+
+verify513: 17 PASS, 0 FAIL

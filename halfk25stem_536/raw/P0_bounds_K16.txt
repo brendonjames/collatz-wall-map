@@ -1,0 +1,22 @@
+exact tree to weight 16 (integers only)
+w 1 ints 1 nodes 3 H 4 Pstar 3
+w 2 ints 3 nodes 9 H 10 Pstar 6
+w 3 ints 9 nodes 36 H 22 Pstar 13
+w 4 ints 36 nodes 154 H 36 Pstar 21
+w 5 ints 154 nodes 477 H 47 Pstar 17
+w 6 ints 477 nodes 1409 H 66 Pstar 28
+w 7 ints 1409 nodes 4255 H 74 Pstar 26
+w 8 ints 4255 nodes 13017 H 86 Pstar 25
+w 9 ints 13017 nodes 38972 H 96 Pstar 39
+w 10 ints 38972 nodes 116442 H 114 Pstar 37
+w 11 ints 116442 nodes 349547 H 117 Pstar 38
+w 12 ints 349547 nodes 1050671 H 127 Pstar 43
+w 13 ints 1050671 nodes 3148340 H 134 Pstar 48
+w 14 ints 3148340 nodes 9440182 H 150 Pstar 58
+w 15 ints 9440182 nodes 28319533 H 165 Pstar 58
+w 16 ints 28319533 nodes 84965800 H 172 Pstar 73
+CHAIN bound T(r) + sum P*(j): (node, s) pairs 15937680; false prunes 0; bite (bound <= H_max(w+s)) 11057521 (0.6938)
+PRED bound T(r) + G_fit(s), G_fit from the weight-13 tree: pairs 15937668; false prunes 286; bite 15920948 (0.9990)
+record hunt at weight 16 (skip a subtree whose bound <= H_max(16) = 172): CHAIN walks 665588 of 28319533 leaves (0.0235); PRED walks 0 (0.0000) and its skipped subtrees hide a deeper leaf 208 times
+true max s-bit gain G(s): 1:72, 2:75, 3:80, 4:85, 5:91, 6:98, 7:106, 8:109, 9:119, 10:126, 11:142, 12:157, 13:164, 14:166, 15:168
+chain allowance sum P*(j) from weight 8, s = 1..8: 1:39, 2:76, 3:114, 4:157, 5:205, 6:263, 7:321, 8:394

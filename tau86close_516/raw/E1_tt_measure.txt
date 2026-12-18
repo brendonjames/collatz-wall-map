@@ -1,0 +1,13 @@
+# no table
+TT bits 0 kmin 6 kmax 21
+LB tables built 0.1 s (k6 coarse: 0)
+m 67 K 41 want UNSAT found no OK nodes 398654730 2.7s tt_cuts 0
+# TTBITS=26 (512 MiB), k = m - d in 6..21
+TT bits 26 kmin 6 kmax 21
+LB tables built 0.1 s (k6 coarse: 0)
+m 67 K 41 want UNSAT found no OK nodes 398654730 3.0s tt_cuts 0
+# TTBITS=26, k in 2..40
+TT bits 26 kmin 2 kmax 40
+LB tables built 0.1 s (k6 coarse: 0)
+m 64 K 41 want SAT found yes OK nodes 206544253 8.6s weight 41 digits 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0 0 tt_cuts 0
+m 67 K 41 want UNSAT found no OK nodes 398654730 14.8s tt_cuts 0
