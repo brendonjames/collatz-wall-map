@@ -1,0 +1,12 @@
+[ok] every hunted lens prime: exact 3-order and 2-order recomputed independently, both divide the clock  (23 entries)
+[ok] clock 9216 offers no new lens prime with 3-clock 2-part >= 256 (only 257, 18433): the queue's 9216 move is empty
+[ok] clock 18432 adds 12289 (ord3 512, ord2 6144) and 147457 (ord3 18432, ord2 18432)
+[ok] queue clocks: 19968 -> 3329, 39937; 26112 -> 26113; 37376 -> 112129 (none is a multiple of 2304)
+[ok] lemma: for a = 0 mod 18432 the left side 2^9(2^a - 1) is 0 at all 16 odd lenses (blind sub-class)
+[ok] the other 7 sub-classes of a = 0 mod 2304, and all 8 of a = 1152, are NOT blind at 12289 / 147457  (7/7, 8/8)
+[ok] Build 420's two zero-sector witnesses: 0 of their 2 x 8 x 4^6 lifts survive the 18432 lenses
+[ok] CONTROL: the same witnesses DO pass all 4608 lenses + mod 2048 (the 18432 kill is real, not a harness error)
+[ok] the exhaustive E = 18432 zero-sector run hit its cap without a verdict (recorded, not claimed)
+[ok] harness294 selftest
+[ok] name scan build451.md
+VERIFY 451: 11/11

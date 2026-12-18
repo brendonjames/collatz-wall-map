@@ -1,0 +1,6 @@
+B32 [mode carry, cap 2^16] (p, q, a) = (9, 8, 4), lam = 9/8: steps 12 (burn 0), line size 0..100000000, seed 1
+   snapshots 11, mean pieces 95, neighbour pairs 1038
+   FAMILY FACTOR (kernel, model geometry) = 0.4869
+   band shares of (factor - 1): bite -0.0038 (8 pairs), seesaw -0.5417 (923), resonance +0.0323 (107)
+   per-step factor (first 12 measured steps): 1:1.0000(n=24), 2:-0.1229(n=45), 3:0.1017(n=61), 4:0.2619(n=77), 5:0.3910(n=93), 6:0.4641(n=102), 7:0.5312(n=115), 8:0.6316(n=120), 9:0.6418(n=130), 10:0.7577(n=137), 11:0.7633(n=145)
+   commonest piece lengths (post-cut, first 50 per step): 0.069444:31, 0.194444:25, 0.888889:24, 0.319444:20, 0.078125:18, 0.569444:12, 0.444444:12, 0.21875:12

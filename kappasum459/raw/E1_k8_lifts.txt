@@ -1,0 +1,5 @@
+k 8 list /mnt/project-files/kappasum459/raw/E1_lifts_k8_alphas.txt: 864 alphas
+low j=2 maxCS 1.2724126457 a 13553203 maxFL 0.6262409322 maxTr/D 6.446768 a 5588150
+low j=3 maxCS 0.8959214782 a 5578673 maxFL 0.3819867967 maxTr/D 10.359294 a 7960316
+top j=2 maxCS 1.2553322383 a 90760 maxFL 0.6734759318 maxTr/D 6.738988 a 5587420
+top j=3 maxCS 0.8554243030 a 90760 maxFL 0.3889793368 maxTr/D 12.803551 a 13571792

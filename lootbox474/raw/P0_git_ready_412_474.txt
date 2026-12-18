@@ -1,0 +1,50 @@
+# Build 474 P0: git readiness of folders 412-474 (audit only; no git command was run)
+folders: 63 (key3ghost412 .. lootbox474); files: 1399; bytes: 79,940,860 (76.2 MiB)
+files above 95 MB: 0
+binary files (ELF or NUL in the first 8 KB): 8
+   WOULD BE TRACKED  binary                36,058  sparsetape429/raw/E1_Gfirst.pkl
+   WOULD BE TRACKED  binary                 2,630  sparsetape429/raw/E1_Ghard.pkl
+   WOULD BE TRACKED  binary               290,861  sparsetape429/raw/E1g_best.pkl
+   WOULD BE TRACKED  binary                49,136  pairchain432/raw/E_B32_454000_snaps.npy
+   WOULD BE TRACKED  binary                49,280  pairchain432/raw/E_B5_108252_snaps.npy
+   ignored by .gitignore  binary               172,032  tankdisp435/raw/P0_b5_res.bin
+   ignored by .gitignore  binary             5,505,024  tankdisp435/raw/P0_relay9_res.bin
+   ignored by .gitignore  binary             5,111,808  parkfree467/raw/E1_tank38_prefix.bin
+binaries that the current .gitignore would let through: 5
+files above 95 MB that the current .gitignore would let through: 0
+bytes git would track from 412-474 after .gitignore: 69,151,996 (65.9 MiB)
+
+Optional .gitignore lines, only if you want a text-only repo (exact paths; this build did not edit .gitignore):
+sparsetape429/raw/E1_Gfirst.pkl
+sparsetape429/raw/E1_Ghard.pkl
+sparsetape429/raw/E1g_best.pkl
+pairchain432/raw/E_B32_454000_snaps.npy
+pairchain432/raw/E_B5_108252_snaps.npy
+stray executables or unknown binaries that would be tracked: 0; small binary DATA files (pickle / numpy certificates) that would be tracked: 5, largest 290,861 bytes
+
+VERDICT: READY: 0 stray executables and 0 files above 95 MB would be tracked; the small binary files are data outputs (pickles and numpy arrays, not programs) and are fine to track (or ignore them by the exact paths above if you prefer a text-only repo)
+
+# Three chaptered commits, for you to review and run by hand inside your clone of the repository.
+# Nothing below was executed. Copy the folders from the project into the clone first (same layout as Build 411).
+git status --short | head
+
+# chapter 1: 33 folders
+git add key3ghost412/ key3wave413/ key3lca414/ key3golden415/ ancientspec416/ digitsupply417/ postseam418/ key4synthesis419/ r5kill420/ floors50_421/ coweight12_422/ twobit10_423/ twinclash424/ multibit425/ allones426/ growbundle427/ swapwalk428/ sparsetape429/ gapblock430/ cbeam431/ pairchain432/ b32cone433/ fixtree434/ tankdisp435/ spinerace436/ birthsieve437/ halfk24_438/ widthphase439/ wordrad440/ softtree441/ dbns64_442/ beta5merge443/ woodshop444/
+git diff --cached --stat | tail -1
+git commit -m "Volume 6 Arc I: Builds 412-444 (Key 3.x, Key 4.0, the woodshop mill)"
+
+# chapter 2: 24 folders
+git add masssplit445/ ballcov446/ freecarry447/ signalign448/ carrydebt449/ key5arena450/ r5zero451/ floors54_452/ coweight12full_453/ twobit10split_454/ twobit8inhom_455/ reach65537_456/ sixbitw3_457/ overlap458/ kappasum459/ logoracle460/ dbns64close_461/ door5461_462/ detour17_463/ halfk23full_464/ resabovehalf_465/ swapgap466/ parkfree467/ diversebeam468/
+git diff --cached --stat | tail -1
+git commit -m "Volume 6 Arc II: Builds 445-468 (Key 4.1-5.0, #406 floors, tubes, beams)"
+
+# chapter 3: 6 folders
+git add beta5proof469/ pairtrans470/ d18sieve471/ readonlygate472/ seampaper473/ lootbox474/ harness294/MASTER_BRIEF_278_474.md
+git diff --cached --stat | tail -1
+git commit -m "Volume 6 Arc III: Builds 469-474 (kin wall, mirror sieve, clean gate, seam preprint, loot box)"
+
+# after all three: check, then tag and push only if you want to
+git log --oneline -n 4
+git count-objects -vH
+# git tag -a v4.474 -m "Volume 6 through Build 474: seam preprint, clean gate 1,000+ checks"
+# git push origin HEAD --tags

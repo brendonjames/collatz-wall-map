@@ -1,0 +1,7 @@
+BITE38: line went extinct at step 18
+BITE38 [mode carry, cap 2^16] (p, q, a) = (3, 8, 1), lam = 3/8: steps 40 (burn 0), line size 0..100000000, seed 1
+   snapshots 18, mean pieces 16361, neighbour pairs 294482
+   FAMILY FACTOR (kernel, model geometry) = -0.0588
+   band shares of (factor - 1): bite -1.0588 (294482 pairs), seesaw +0.0000 (0), resonance +0.0000 (0)
+   per-step factor (first 12 measured steps): 1:-0.2528(n=75001), 2:1.4263(n=65626), 3:2.0555(n=48047), 4:2.3088(n=33257), 5:2.4348(n=22522), 6:2.5010(n=15096), 7:2.5332(n=10080), 8:2.5522(n=6733), 9:2.5612(n=4535), 10:2.5744(n=2959), 11:2.5692(n=1999), 12:2.5613(n=1235)
+   commonest piece lengths (post-cut, first 50 per step): 0.0:175, 1e-06:51, 0.666667:49, 2e-06:46, 5e-06:33, 0.25:21, 1.4e-05:20, 8.7e-05:18

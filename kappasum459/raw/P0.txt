@@ -1,0 +1,38 @@
+== (a0) identity I^W_alpha(delta) = sum_c omega_c I(delta + c alpha 3^(k+1-h)), random alpha, delta, k = 3..7, A0 = 1, 2
+   40 checks, max relative error 1.6e-14
+
+== (a) rigorous bounds on kappa_k from the low-weight expansion (exact FFT of the unweighted inverse sums)
+   k  h   exact kappa_k (427)   KAP_conv (triangle, per alpha)   2^(h-1) U_k   U_k        conv/exact   2^(k-h)*KAP_conv   rho_k (406)
+   3  2   0.614362              0.689231                        1.018008     0.509004    1.122          1.3785         0.606   (0 s)
+   4  3   0.518982              0.820356                        1.265519     0.316380    1.581          1.6407         0.504   (0 s)
+   5  3   0.419226              0.475867                        0.754564     0.188641    1.135          1.9035         0.409   (0 s)
+   6  4   0.322161              0.539454                        0.938874     0.117359    1.674          2.1578         0.347   (0 s)
+   7  4   0.262155              0.310888                        0.607800     0.075975    1.186          2.4871         0.293   (0 s)
+   8  5   0.203151              0.354316                        0.696819     0.043551    1.744          2.8345         0.227   (0 s)
+   9  5   0.171267              0.204968                        0.407785     0.025487    1.197          3.2795         0.205   (0 s)
+  10  6   0.131132              0.234195                        0.490115     0.015316    1.786          3.7471         0.164   (1 s)
+  11  6   0.113650              0.135112                        0.292170     0.009130    1.189          4.3236         0.158   (3 s)
+   reading: the low-weight expansion costs 4^(h-1) in l1 against 6^(h-1) of mass, i.e. 2^(h-1) times the unweighted rate U_k ~ 3^(-k/2).
+   2^(h-1) U_k ~ sqrt2^k 3^(-k/2) = 0.816^k: kappa_k -> 0 is PROVED this way (rigorous rows above), at the same 0.81 rate the exact kappa shows.
+
+== (b) one difference step in z on the high factors (no expansion): rho_k <= max_alpha sum_w W min(sum_z H, IBP) / 6^(k-1)
+   k  h   alphas    IBP bound on rho_k   trivial-share (w where IBP >= trivial)   406 rho_k
+   3  2      54    1.0000               1.000                                   0.606   (0 s)
+   4  3     162    1.0000               1.000                                   0.504   (0 s)
+   5  3     486    1.0000               1.000                                   0.409   (0 s)
+   6  4    1458    1.0000               1.000                                   0.347   (0 s)
+   7  4    4374    1.0000               1.000                                   0.293   (1 s)
+   8  5   13122    1.0000               1.000                                   0.227   (8 s)
+   9  5    2025    1.0000               1.000                                   0.205   (4 s)
+   (the bound is per A0 and the max over alpha; the trivial bound is 1)
+
+== (c) difference step of length 3^m (rough factors frozen along the progression, smooth ones summed by parts), best m per w
+   k  h   alphas   bound on rho_k   share of w with a non-trivial bound   406 rho_k
+   3  2      54    1.0000           0.000                                  0.606   (0 s)
+   4  3     162    1.0000           0.000                                  0.504   (0 s)
+   5  3     486    1.0000           0.000                                  0.409   (0 s)
+   6  4    1458    1.0000           0.000                                  0.347   (0 s)
+   7  4    4374    1.0000           0.000                                  0.293   (2 s)
+   8  5   13122    1.0000           0.037                                  0.227   (12 s)
+   9  5    1970    1.0000           0.012                                  0.205   (5 s)
+   verdict: see build459.md

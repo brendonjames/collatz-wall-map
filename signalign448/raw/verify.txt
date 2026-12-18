@@ -1,0 +1,13 @@
+[ok] P0(i): all periodic-word fixed points (30 relays, p <= 10) lie in [-e_max, -e_min]  (61380 words)
+[ok] P0(ii): every negative offset gives a positive free fixed point -e in its letter class
+[ok] E1: all 9 (++) relays: no positive free cycle below 1e5, N_eff growth >= 1.46/level, ladder slope >= 1.65
+[ok] E1: all 21 non-(++) relays: a positive free cycle exists, N_eff growth <= 1.04, ladder slope <= 0.22
+[ok] E1: every non-(++) relay's ghost set contains -e of each negative offset
+[ok] B32 = (5, 9) tree reproduces 415 N_eff(22) at rho = 1/2  (27813.02 vs 27813.02)
+[ok] B32 = (5, 9) ladder m_20 equals 447/417  (834111842779)
+[ok] shift conjugacy y -> y - 8: (5,9) -> (13,17) moves m_20 by exactly -8; (5,1) -> (13,9) -> (21,17) by -8 each
+[ok] LETHAL CONTROL B32P = (5, -7): ghost 7, N_eff frozen (< 20 at depth 22), ladder stuck at 7
+[ok] E2: seam census covers all y0 < 2^20  (158 reach the seam)
+[ok] harness294 selftest
+[ok] name scan build448.md
+VERIFY 448: 12/12

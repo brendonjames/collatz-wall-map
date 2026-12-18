@@ -1,0 +1,5 @@
+== split sieve, state period L = 124416, S = 9: t mod 7680; 2-adic mod 2^20; mode ('fixed', 7); distinctness ON
+primes (p, 2-clock, 3-clock, t-period): (257, 16, 256, 1), (65537, 32, 65536, 128), (1459, 486, 1458, 3), (2917, 972, 1458, 3), (746497, 7776, 23328, 3), (5038849, 10368, 11664, 3), (139969, 5832, 972, 1), (18433, 2304, 4608, 1), (1492993, 124416, 746496, 6), (414721, 160, 13824, 1), (23041, 480, 11520, 5)
+
+state (('M', 0, 62216, 124416), (2, 4), None, (7, 7, 7, 8, 9))
+(killed by the build cap after >10 min with no state finished: t mod 7680 makes the |Y| = 4 meet-in-the-middle 5.9e7 rows per half and the m-enumeration 5x larger)

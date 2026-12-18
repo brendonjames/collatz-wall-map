@@ -1,0 +1,142 @@
+=== 3x+1: slices L = floor/ceil(U log2 3), L <= 65
+  L   U  side  |D|                       d=2 algebra (|D| | 3 or m^a +- 2^b)     sieve DMAX   result      wall
+  2   1  P  1                         [('3', 0, 0)]                           5   GAP d0 = 1 (exact)            0.0s
+  3   2  N  1                         [('3', 0, 0), ('+', 1, 1), ('-', 1, 1)]  5   GAP d0 = 1 (exact)            0.0s
+  4   2  P  7                         [('+', 1, 2)]                           5   GAP d0 = 2 (exact)            0.0s
+  4   3  N  11                        [('+', 2, 1)]                           5   GAP d0 > 5 (proved)           0.0s
+  5   3  P  5                         [('+', 1, 1), ('-', 1, 3), ('-', 2, 2)]  5   GAP d0 = 2 (exact)            0.0s
+  6   4  N  17                        [('+', 2, 3)]                           5   GAP d0 = 2 (exact)            0.0s
+  7   4  P  47                        none                                    5   GAP d0 = 4 (exact)            0.0s
+  7   5  N  115                       none                                    5   GAP d0 > 5 (proved)           0.0s
+  8   5  P  13                        [('-', 1, 4), ('+', 2, 2), ('+', 3, 6)]  5   GAP d0 = 3 (exact)            0.0s
+  9   6  N  217                       none                                    5   GAP d0 = 3 (exact)            0.0s
+ 10   6  P  295                       none                                    5   GAP d0 = 4 (exact)            0.0s
+ 11   7  N  139                       none                                    5   GAP d0 = 3 (exact)            0.0s
+ 12   7  P  1909                      none                                    5   GAP d0 > 5 (proved)           0.0s
+ 12   8  N  2465                      none                                    5   GAP d0 = 4 (exact)            0.0s
+ 13   8  P  1631                      none                                    5   GAP d0 = 5 (exact)            0.0s
+ 14   9  N  3299                      none                                    5   GAP d0 = 5 (exact)            0.0s
+ 15   9  P  13085                     none                                    5   GAP d0 > 5 (proved)           0.0s
+ 15  10  N  26281                     none                                    5   GAP d0 = 5 (exact)            0.0s
+ 16  10  P  6487                      none                                    5   GAP d0 > 5 (proved)           0.0s
+ 17  11  N  46075                     none                                    5   GAP d0 > 5 (proved)           0.0s
+ 18  11  P  84997                     none                                    5   GAP d0 > 5 (proved)           0.0s
+ 19  12  N  7153                      none                                    5   GAP d0 = 5 (exact)            0.0s
+ 20  12  P  517135                    none                                    5   GAP d0 > 5 (proved)           0.1s
+ 20  13  N  545747                    none                                    5   GAP d0 > 5 (proved)           0.1s
+ 21  13  P  502829                    none                                    5   GAP d0 > 5 (proved)           0.1s
+ 22  14  N  588665                    none                                    5   GAP d0 > 5 (proved)           0.2s
+ 23  14  P  3605639                   none                                    5   GAP d0 > 5 (proved)           0.2s
+ 23  15  N  5960299                   none                                    5   GAP d0 > 5 (proved)           0.3s
+ 24  15  P  2428309                   none                                    5   GAP d0 > 5 (proved)           0.4s
+ 25  16  N  9492289                   none                                    5   GAP d0 > 5 (proved)           0.6s
+ 26  16  P  24062143                  none                                    5   GAP d0 > 5 (proved)           0.9s
+ 26  17  N  62031299                  none                                    5   GAP d0 > 5 (proved)           1.0s
+ 27  17  P  5077565                   none                                    5   GAP d0 > 5 (proved)           1.2s
+ 28  18  N  118985033                 none                                    5   GAP d0 > 5 (proved)           1.8s
+ 29  18  P  149450423                 none                                    5   GAP d0 > 5 (proved)           2.9s
+ 30  19  N  88519643                  none                                    5   GAP d0 > 5 (proved)           3.4s
+ 31  19  P  985222181                 none                                    5   GAP d0 > 5 (proved)           4.4s
+ 31  20  N  1339300753                none                                    5   GAP d0 > 5 (proved)           4.6s
+ 32  20  P  808182895                 none                                    5   GAP d0 > 5 (proved)           6.2s
+ 33  21  N  1870418611                none                                    5   GAP d0 > 5 (proved)           8.4s
+ 34  21  P  6719515981                none                                    5   GAP d0 > 5 (proved)          10.8s
+ 34  22  N  14201190425               none                                    5   GAP d0 > 5 (proved)          11.3s
+ 35  22  P  2978678759                none                                    5   GAP d0 > 5 (proved)          15.1s
+ 36  23  N  25423702091               none                                    5   GAP d0 > 5 (proved)          19.7s
+ 37  23  P  43295774645               none                                    5   GAP d0 > 5 (proved)          24.4s
+ 38  24  N  7551629537                none                                    5   GAP d0 > 5 (proved)          34.3s
+ 39  24  P  267326277407              none                                    5   GAP d0 > 5 (proved)          40.3s
+ 39  25  N  297532795555              none                                    5   GAP d0 > 5 (proved)          42.3s
+ 40  25  P  252223018333              none                                    5   GAP d0 > 5 (proved)          55.0s
+ 41  26  N  342842572777              none                                    4   GAP d0 > 4 (proved)           1.8s
+ 42  26  P  1856180682775             none                                    4   GAP d0 > 4 (proved)           1.8s
+ 42  27  N  3227550973883             none                                    4   GAP d0 > 4 (proved)           2.0s
+ 43  27  P  1170495537221             none                                    4   GAP d0 > 4 (proved)           2.5s
+ 44  28  N  5284606410545             none                                    4   GAP d0 > 4 (proved)           2.7s
+ 45  28  P  12307579633871            none                                    4   GAP d0 > 4 (proved)           3.3s
+ 45  29  N  33446005276051            none                                    4   GAP d0 > 4 (proved)           3.3s
+ 46  29  P  1738366812781             none                                    4   GAP d0 > 4 (proved)           3.9s
+ 47  30  N  65153643739321            none                                    4   GAP d0 > 4 (proved)           4.6s
+ 48  30  P  75583844616007            none                                    4   GAP d0 > 4 (proved)           5.3s
+ 49  31  N  54723442862635            none                                    4   GAP d0 > 4 (proved)           6.3s
+ 50  31  P  508226510558677           none                                    4   GAP d0 > 4 (proved)           6.9s
+ 50  32  N  727120282009217           none                                    4   GAP d0 > 4 (proved)           7.1s
+ 51  32  P  398779624833407           none                                    4   GAP d0 > 4 (proved)           7.7s
+ 52  33  N  1055460939185027          none                                    4   GAP d0 > 4 (proved)           9.6s
+ 53  33  P  3448138688185469          none                                    4   GAP d0 > 4 (proved)          10.6s
+ 53  34  N  7669982444925577          none                                    4   GAP d0 > 4 (proved)          10.9s
+ 54  34  P  1337216809815415          none                                    4   GAP d0 > 4 (proved)          11.6s
+ 55  35  N  14002748080035739         none                                    4   GAP d0 > 4 (proved)          13.9s
+ 56  35  P  22026048938928229         none                                    4   GAP d0 > 4 (proved)          16.3s
+ 57  36  N  5979447221143249          none                                    4   GAP d0 > 4 (proved)          18.9s
+ 58  36  P  138135740854712623        none                                    4   GAP d0 > 4 (proved)          20.0s
+ 58  37  N  162053529739285619        none                                    4   GAP d0 > 4 (proved)          21.0s
+ 59  37  P  126176846412426125        none                                    4   GAP d0 > 4 (proved)          23.5s
+ 60  38  N  197930213066145113        none                                    4   GAP d0 > 4 (proved)          27.6s
+ 61  38  P  954991291540701863        none                                    4   GAP d0 > 4 (proved)          28.7s
+ 61  39  N  1746712143805282315       none                                    4   GAP d0 > 4 (proved)          30.3s
+ 62  39  P  559130865408411637        none                                    4   GAP d0 > 4 (proved)          34.2s
+ 63  40  N  2934293422202152993       none                                    4   GAP d0 > 4 (proved)          38.3s
+ 64  40  P  6289078614652622815       none                                    4   GAP d0 > 4 (proved)          42.7s
+ 64  41  N  18026252303461234787      none                                    4   GAP d0 > 4 (proved)          43.1s
+ 65  41  P  420491770248316829        none                                    4   GAP d0 > 4 (proved)          48.7s
+=== 5x+1: slices L = floor/ceil(U log2 5), L <= 65
+  L   U  side  |D|                       d=2 algebra (|D| | 3 or m^a +- 2^b)     sieve DMAX   result      wall
+  2   1  N  1                         [('3', 0, 0)]                           5   GAP d0 = 1 (exact)            0.0s
+  3   1  P  3                         [('3', 0, 0)]                           5   GAP d0 = 2 (exact)            0.0s
+  4   2  N  9                         [('+', 1, 2)]                           5   GAP d0 = 2 (exact)            0.0s
+  5   2  P  7                         [('+', 1, 1)]                           5   GAP d0 = 2 (exact)            0.0s
+  6   3  N  61                        none                                    5   GAP d0 = 3 (exact)            0.0s
+  7   3  P  3                         [('3', 0, 0), ('-', 1, 1), ('+', 1, 2)]  5   GAP d0 = 2 (exact)            0.0s
+  9   4  N  113                       none                                    5   GAP d0 = 4 (exact)            0.0s
+ 10   4  P  399                       none                                    5   GAP d0 = 4 (exact)            0.0s
+ 11   5  N  1077                      none                                    5   GAP d0 = 5 (exact)            0.0s
+ 12   5  P  971                       none                                    5   GAP d0 = 4 (exact)            0.0s
+ 13   6  N  7433                      none                                    5   GAP d0 > 5 (proved)           0.0s
+ 14   6  P  759                       none                                    5   GAP d0 = 4 (exact)            0.0s
+ 16   7  N  12589                     none                                    5   GAP d0 > 5 (proved)           0.0s
+ 17   7  P  52947                     none                                    5   GAP d0 > 5 (proved)           0.0s
+ 18   8  N  128481                    none                                    5   GAP d0 > 5 (proved)           0.0s
+ 19   8  P  133663                    none                                    5   GAP d0 > 5 (proved)           0.0s
+ 20   9  N  904549                    none                                    5   GAP d0 > 5 (proved)           0.0s
+ 21   9  P  144027                    none                                    5   GAP d0 > 5 (proved)           0.1s
+ 23  10  N  1377017                   none                                    5   GAP d0 > 5 (proved)           0.2s
+ 24  10  P  7011591                   none                                    5   GAP d0 > 5 (proved)           0.2s
+ 25  11  N  15273693                  none                                    5   GAP d0 > 5 (proved)           0.3s
+ 26  11  P  18280739                  none                                    5   GAP d0 > 5 (proved)           0.4s
+ 27  12  N  109922897                 none                                    5   GAP d0 > 5 (proved)           0.6s
+ 28  12  P  24294831                  none                                    5   GAP d0 > 5 (proved)           0.8s
+ 30  13  N  146961301                 none                                    5   GAP d0 > 5 (proved)           1.5s
+ 31  13  P  926780523                 none                                    5   GAP d0 > 5 (proved)           2.0s
+ 32  14  N  1808548329                none                                    5   GAP d0 > 5 (proved)           2.8s
+ 33  14  P  2486418967                none                                    5   GAP d0 > 5 (proved)           3.6s
+ 34  15  N  13337708941               none                                    5   GAP d0 > 5 (proved)           5.4s
+ 35  15  P  3842160243                none                                    5   GAP d0 > 5 (proved)           6.5s
+ 37  16  N  15148937153               none                                    5   GAP d0 > 5 (proved)          11.7s
+ 38  16  P  122290016319              none                                    5   GAP d0 > 5 (proved)          13.7s
+ 39  17  N  213183639237              none                                    5   GAP d0 > 5 (proved)          19.3s
+ 40  17  P  336572174651              none                                    5   GAP d0 > 5 (proved)          22.9s
+ 41  18  N  1615674010073             none                                    4   GAP d0 > 4 (proved)           0.8s
+ 42  18  P  583349245479              none                                    4   GAP d0 > 4 (proved)           1.0s
+ 44  19  N  1481300283709             none                                    4   GAP d0 > 4 (proved)           1.5s
+ 45  19  P  16110885760707            none                                    4   GAP d0 > 4 (proved)           1.6s
+ 46  20  N  24998687462961            none                                    4   GAP d0 > 4 (proved)           2.0s
+ 47  20  P  45370056714703            none                                    4   GAP d0 > 4 (proved)           2.1s
+ 48  21  N  195362181492469           none                                    4   GAP d0 > 4 (proved)           2.8s
+ 49  21  P  86112795218187            none                                    4   GAP d0 > 4 (proved)           3.0s
+ 51  22  N  132385977330377           none                                    4   GAP d0 > 4 (proved)           4.5s
+ 52  22  P  2119413836354871          none                                    4   GAP d0 > 4 (proved)           4.6s
+ 53  23  N  2913729700337133          none                                    4   GAP d0 > 4 (proved)           5.8s
+ 54  23  P  6093469554403859          none                                    4   GAP d0 > 4 (proved)           6.0s
+ 55  24  N  23575847756426657         none                                    4   GAP d0 > 4 (proved)           7.3s
+ 56  24  P  12452949262537311         none                                    4   GAP d0 > 4 (proved)           8.3s
+ 58  25  N  9792847725241381          none                                    4   GAP d0 > 4 (proved)          10.9s
+ 59  25  P  278437528426470363        none                                    4   GAP d0 > 4 (proved)          12.2s
+ 60  26  N  337194614777918649        none                                    4   GAP d0 > 4 (proved)          14.3s
+ 61  26  P  815726889828928327        none                                    4   GAP d0 > 4 (proved)          15.4s
+ 62  27  N  2838894578496440221       none                                    4   GAP d0 > 4 (proved)          18.3s
+ 63  27  P  1772791439930947683       none                                    4   GAP d0 > 4 (proved)          19.4s
+consistency: slices where the sieve finds d = 2 but the algebra forbids it: 0
+slices with any d = 2 collision: [(3, 3, 2), (3, 4, 2), (3, 5, 3), (3, 6, 4), (5, 3, 1), (5, 4, 2), (5, 5, 2), (5, 7, 3)]
+slices where the d = 2 algebra has a candidate but no realizable pair: [(3, 2, 1), (3, 4, 3), (3, 8, 5), (5, 2, 1)]

@@ -1,0 +1,64 @@
+LB tables built 0.2 s
+m 1 s 2 UNSAT(K=1) yes nodes 0 0.0s | SAT(K=2) yes nodes 2 0.0s | witness weight 2 digits 3
+m 2 s 4 UNSAT(K=3) yes nodes 0 0.0s | SAT(K=4) yes nodes 3 0.0s | witness weight 4 digits 3 3
+m 3 s 4 UNSAT(K=3) yes nodes 0 0.0s | SAT(K=4) yes nodes 2 0.0s | witness weight 4 digits 7 2 0
+m 4 s 6 UNSAT(K=5) yes nodes 0 0.0s | SAT(K=6) yes nodes 3 0.0s | witness weight 6 digits 3 3 3 0
+m 5 s 6 UNSAT(K=5) yes nodes 0 0.0s | SAT(K=6) yes nodes 2 0.0s | witness weight 6 digits 3 3 3 0 0
+m 6 s 8 UNSAT(K=7) yes nodes 0 0.0s | SAT(K=8) yes nodes 5 0.0s | witness weight 8 digits 3 3 3 0 0 3
+m 7 s 8 UNSAT(K=7) yes nodes 0 0.0s | SAT(K=8) yes nodes 2 0.0s | witness weight 8 digits 3 3 3 0 4 2 0
+m 8 s 9 UNSAT(K=8) yes nodes 0 0.0s | SAT(K=9) yes nodes 2 0.0s | witness weight 9 digits 3 3 3 0 4 6 0 0
+m 9 s 10 UNSAT(K=9) yes nodes 0 0.0s | SAT(K=10) yes nodes 5 0.0s | witness weight 10 digits 3 3 3 0 4 2 0 3 0
+m 10 s 10 UNSAT(K=9) yes nodes 0 0.0s | SAT(K=10) yes nodes 3 0.0s | witness weight 10 digits 3 3 3 0 4 6 0 0 2 0
+m 11 s 11 UNSAT(K=10) yes nodes 0 0.0s | SAT(K=11) yes nodes 3 0.0s | witness weight 11 digits 3 3 3 0 4 6 0 0 2 0 2
+m 12 s 11 UNSAT(K=10) yes nodes 0 0.0s | SAT(K=11) yes nodes 2 0.0s | witness weight 11 digits 3 3 3 0 4 6 0 0 2 0 2 0
+m 13 s 12 UNSAT(K=11) yes nodes 0 0.0s | SAT(K=12) yes nodes 3 0.0s | witness weight 12 digits 3 3 3 0 4 6 0 0 2 0 2 0 1
+m 14 s 13 UNSAT(K=12) yes nodes 0 0.0s | SAT(K=13) yes nodes 4 0.0s | witness weight 13 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 2
+m 15 s 14 UNSAT(K=13) yes nodes 0 0.0s | SAT(K=14) yes nodes 7 0.0s | witness weight 14 digits 3 3 3 0 4 6 0 0 2 0 2 0 5 2 0
+m 16 s 14 UNSAT(K=13) yes nodes 0 0.0s | SAT(K=14) yes nodes 4 0.0s | witness weight 14 digits 7 2 0 3 1 2 2 1 3 0 0 0 0 1 1 0
+m 17 s 15 UNSAT(K=14) yes nodes 0 0.0s | SAT(K=15) yes nodes 5 0.0s | witness weight 15 digits 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0
+m 18 s 16 UNSAT(K=15) yes nodes 0 0.0s | SAT(K=16) yes nodes 11 0.0s | witness weight 16 digits 3 3 3 0 4 2 4 3 0 0 2 1 5 0 1 0 0 0
+m 19 s 16 UNSAT(K=15) yes nodes 0 0.0s | SAT(K=16) yes nodes 7 0.0s | witness weight 16 digits 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0 1 0
+m 20 s 17 UNSAT(K=16) yes nodes 4 0.0s | SAT(K=17) yes nodes 31 0.0s | witness weight 17 digits 3 3 3 0 4 6 0 0 2 0 2 0 5 6 0 0 0 1 0 1
+m 21 s 17 UNSAT(K=16) yes nodes 4 0.0s | SAT(K=17) yes nodes 33 0.0s | witness weight 17 digits 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 2 0 0 0 0
+m 22 s 18 UNSAT(K=17) yes nodes 32 0.0s | SAT(K=18) yes nodes 128 0.0s | witness weight 18 digits 3 3 3 4 3 0 0 6 2 3 0 4 3 0 0 0 4 0 0 0 0 0
+m 23 s 18 UNSAT(K=17) yes nodes 32 0.0s | SAT(K=18) yes nodes 195 0.0s | witness weight 18 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0
+m 24 s 19 UNSAT(K=18) yes nodes 196 0.0s | SAT(K=19) yes nodes 247 0.0s | witness weight 19 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 1
+m 25 s 20 UNSAT(K=19) yes nodes 652 0.0s | SAT(K=20) yes nodes 390 0.0s | witness weight 20 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 0 1 0
+m 26 s 20 UNSAT(K=19) yes nodes 652 0.0s | SAT(K=20) yes nodes 462 0.0s | witness weight 20 digits 3 3 3 0 4 2 4 3 0 4 6 0 2 0 0 2 0 0 3 0 0 5 0 0 0 0
+m 27 s 21 UNSAT(K=20) yes nodes 1688 0.0s | SAT(K=21) yes nodes 830 0.0s | witness weight 21 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 0 1 0 1 0
+m 28 s 22 UNSAT(K=21) yes nodes 4024 0.0s | SAT(K=22) yes nodes 1628 0.0s | witness weight 22 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0
+m 29 s 22 UNSAT(K=21) yes nodes 4024 0.0s | SAT(K=22) yes nodes 1651 0.0s | witness weight 22 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0
+m 30 s 22 UNSAT(K=21) yes nodes 4024 0.0s | SAT(K=22) yes nodes 1632 0.0s | witness weight 22 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0
+m 31 s 23 UNSAT(K=22) yes nodes 8892 0.0s | SAT(K=23) yes nodes 3249 0.0s | witness weight 23 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1
+m 32 s 23 UNSAT(K=22) yes nodes 8892 0.0s | SAT(K=23) yes nodes 3444 0.0s | witness weight 23 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1 0
+m 33 s 24 UNSAT(K=23) yes nodes 18514 0.0s | SAT(K=24) yes nodes 5912 0.0s | witness weight 24 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1 0 2
+m 34 s 25 UNSAT(K=24) yes nodes 36080 0.0s | SAT(K=25) yes nodes 12697 0.0s | witness weight 25 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0
+m 35 s 26 UNSAT(K=25) yes nodes 67958 0.0s | SAT(K=26) yes nodes 15365 0.0s | witness weight 26 digits 3 3 3 0 4 2 4 3 0 4 2 0 0 6 4 0 2 0 2 2 0 0 4 0 3 0 0 0 0 0 1 0 2 3 0
+m 36 s 26 UNSAT(K=25) yes nodes 67958 0.0s | SAT(K=26) yes nodes 20032 0.0s | witness weight 26 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0
+m 37 s 26 UNSAT(K=25) yes nodes 67958 0.0s | SAT(K=26) yes nodes 20117 0.0s | witness weight 26 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0
+m 38 s 27 UNSAT(K=26) yes nodes 123514 0.0s | SAT(K=27) yes nodes 32783 0.0s | witness weight 27 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1
+m 39 s 27 UNSAT(K=26) yes nodes 123514 0.0s | SAT(K=27) yes nodes 32713 0.0s | witness weight 27 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0
+m 40 s 27 UNSAT(K=26) yes nodes 123514 0.0s | SAT(K=27) yes nodes 32822 0.0s | witness weight 27 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 0
+m 41 s 29 UNSAT(K=28) yes nodes 381214 0.0s | SAT(K=29) yes nodes 67448 0.0s | witness weight 29 digits 3 3 3 0 4 2 4 3 0 4 6 0 2 0 0 2 0 0 3 0 0 5 0 0 4 0 1 3 0 1 0 4 0 0 0 5 0 0 2 0 0
+m 42 s 30 UNSAT(K=29) yes nodes 658064 0.0s | SAT(K=30) yes nodes 96907 0.0s | witness weight 30 digits 3 3 3 0 4 2 4 3 0 0 2 5 4 2 2 4 7 2 3 0 0 0 3 0 2 0 1 0 0 0 2 0 0 0 0 0 0 4 0 0 0 0
+m 43 s 30 UNSAT(K=29) yes nodes 658064 0.0s | SAT(K=30) yes nodes 142408 0.0s | witness weight 30 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 4 1 1 4 0 2 0 0 0 0
+m 44 s 31 UNSAT(K=30) yes nodes 1127636 0.0s | SAT(K=31) yes nodes 233931 0.0s | witness weight 31 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 0 0
+m 45 s 31 UNSAT(K=30) yes nodes 1127636 0.0s | SAT(K=31) yes nodes 234560 0.0s | witness weight 31 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 4 1 1 4 0 2 0 0 0 4 0 0
+m 46 s 32 UNSAT(K=31) yes nodes 1924562 0.0s | SAT(K=32) yes nodes 134094 0.0s | witness weight 32 digits 3 3 3 0 0 7 5 2 0 1 1 4 0 0 1 4 0 0 2 1 3 4 0 2 2 0 0 6 0 0 2 3 4 0 0 0 2 0 1 0 0 0 0 0 0 0
+m 47 s 32 UNSAT(K=31) yes nodes 1924562 0.0s | SAT(K=32) yes nodes 389239 0.0s | witness weight 32 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0
+m 48 s 32 UNSAT(K=31) yes nodes 1924562 0.0s | SAT(K=32) yes nodes 391874 0.0s | witness weight 32 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0
+m 49 s 32 UNSAT(K=31) yes nodes 1924562 0.0s | SAT(K=32) yes nodes 388938 0.0s | witness weight 32 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0
+m 50 s 33 UNSAT(K=32) yes nodes 3280894 0.0s | SAT(K=33) yes nodes 653297 0.0s | witness weight 33 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2
+m 51 s 33 UNSAT(K=32) yes nodes 3280894 0.0s | SAT(K=33) yes nodes 653585 0.0s | witness weight 33 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0
+m 52 s 34 UNSAT(K=33) yes nodes 5596888 0.0s | SAT(K=34) yes nodes 1105733 0.0s | witness weight 34 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2
+m 53 s 35 UNSAT(K=34) yes nodes 9542804 0.1s | SAT(K=35) yes nodes 1394523 0.0s | witness weight 35 digits 3 3 3 0 4 2 4 3 0 4 6 0 2 0 0 2 0 0 3 0 0 1 1 1 1 4 1 4 2 5 0 3 1 0 0 1 0 0 4 0 0 1 0 0 0 2 0 0 0 0 0 0 0
+m 54 s 35 UNSAT(K=34) yes nodes 9542804 0.1s | SAT(K=35) yes nodes 1878367 0.0s | witness weight 35 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 1 0
+m 55 s 36 UNSAT(K=35) yes nodes 16295838 0.1s | SAT(K=36) yes nodes 3192908 0.0s | witness weight 36 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 1 0 2
+m 56 s 36 UNSAT(K=35) yes nodes 16295838 0.1s | SAT(K=36) yes nodes 3187905 0.0s | witness weight 36 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 5 0 0 0
+m 57 s 37 UNSAT(K=36) yes nodes 27803636 0.2s | SAT(K=37) yes nodes 5428523 0.0s | witness weight 37 digits 3 3 3 0 4 6 0 0 2 0 2 0 1 6 2 2 2 0 0 0 1 0 0 5 6 3 4 0 0 0 0 0 0 0 2 0 0 1 0 4 6 1 4 0 0 0 0 0 0 2 0 2 5 0 0 0 1
+m 58 s 39 UNSAT(K=38) yes nodes 80800536 0.6s | SAT(K=39) yes nodes 4988536 0.0s | witness weight 39 digits 3 3 3 0 0 7 5 2 0 1 1 4 0 0 1 4 0 0 2 1 3 4 0 2 2 0 0 6 0 0 2 3 4 0 0 0 2 0 1 0 0 0 0 0 0 0 1 0 0 1 2 1 0 1 2 2 0 0
+m 59 s 39 UNSAT(K=38) yes nodes 80800536 0.6s | SAT(K=39) yes nodes 4981442 0.0s | witness weight 39 digits 3 3 3 0 0 7 5 2 0 1 1 4 0 0 1 4 0 0 2 1 3 4 0 2 2 0 0 6 0 0 2 3 4 0 0 0 2 0 1 0 0 0 0 0 0 0 1 0 0 1 2 1 4 0 4 4 0 0 0
+m 60 s 39 UNSAT(K=38) yes nodes 80800536 0.6s | SAT(K=39) yes nodes 87179054 0.6s | witness weight 39 digits 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0
+m 61 s 39 UNSAT(K=38) yes nodes 80800536 0.6s | SAT(K=39) yes nodes 87238583 0.6s | witness weight 39 digits 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0 0
+m 62 s 40 UNSAT(K=39) yes nodes 137624790 1.0s | SAT(K=40) yes nodes 148329584 1.1s | witness weight 40 digits 7 2 0 7 1 0 3 0 0 4 2 0 6 4 0 1 6 3 0 0 4 2 0 0 0 1 4 0 0 0 4 1 4 2 0 0 0 5 1 2 0 2 1 4 0 1 0 0 2 0 0 0 0 0 0 4 0 2 0 0 0 2
+m 63 s 41 UNSAT(K=40) yes nodes 234297530 1.9s | SAT(K=41) yes nodes 206743744 1.6s | witness weight 41 digits 7 2 0 3 1 6 2 2 5 1 0 4 0 5 5 0 0 2 0 0 0 0 2 0 0 1 6 4 0 1 1 0 0 1 2 2 1 0 0 0 4 1 1 4 0 0 0 0 0 4 0 0 1 1 4 2 0 0 0 2 0 0 0

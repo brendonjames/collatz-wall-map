@@ -1,0 +1,71 @@
+== P0.1 the ceiling as the top eigenvalue of the two-branch ridge operator
+   K =   2000 grid nodes: lambda = 3.1880925519794  (25 iterations)  argmax h = -0.500000  min h / max h = 0.8246934098
+   K =   8000 grid nodes: lambda = 3.1880926292189  (25 iterations)  argmax h = -0.500000  min h / max h = 0.8246933841
+   K =  32000 grid nodes: lambda = 3.1880926340744  (25 iterations)  argmax h = -0.500000  min h / max h = 0.8246933815
+   K = 128000 grid nodes: lambda = 3.1880926343786  (25 iterations)  argmax h = -0.500000  min h / max h = 0.8246933814
+   Richardson (error ~ K^-2): lambda = 3.188092634399;  build 426 ceiling constant 3.18809263  -> per trit sqrt(lambda/4) = 0.892761535
+   cell-rigorous bracket with the K = 128000 eigenvector as test function: 3.188071549 <= lambda <= 3.188113720
+   (positive operator: Lg <= c g on [-1,0] gives L^n 1 <= c^n max g / min g, and Lg >= c' g the reverse; [-1,0] is mapped into itself by both branches)
+   eigenfunction: max at x = -1/2 (the ridge peak), min/max = 0.824693; values h(-1/3)/h(-1/2) = 0.979812, h(-5/6)/h(-1/2) = 0.920323
+
+== P0.2 the cohort identity (PROVED for 2d >= m; checked against brute force)
+   a in the exact-depth-d cohort: a = rho_low + 3^d a_high, trit d of a != trit d of rho.  x = beta/a = -2 rho^2/a
+   = -2 rho + 2 3^d (a_high - rho_high) + O(3^(2d)), so for 2d >= m the cohort is ONE translate of a half ridge fiber:
+   the first d factors are pinned (x = -2 rho mod 3^d), the rest is sum_e G_(m-d)(theta_d + 2 sum_(i>=1) e_i 3^i).
+   120 (m, rho, d) cells, m = 8..16, rho in {all-ones, 3 random}, d >= m/2: max relative error 1.08e-12
+
+== P0.3 decay on beta = -1/2: brute force m = 20, identity m = 44
+   m = 20 brute force: d6->7: 0.93370, d7->8: 0.88790, d8->9: 0.84571, d9->10: 1.09739, d10->11: 0.62735, d11->12: 0.62734, d12->13: 0.62733, d13->14: 0.62730, d14->15: 0.62718, d15->16: 0.62670, d16->17: 0.62475, d17->18: 0.61678, d18->19: 0.58626
+   2/lambda = 0.627334
+   m = 44 identity:    d22->23: 0.627334, d23->24: 0.627334, d24->25: 0.627334, d25->26: 0.627334, d26->27: 0.627334, d27->28: 0.627334, d28->29: 0.627334, d29->30: 0.627334, d30->31: 0.627334, d31->32: 0.627334, d32->33: 0.627334, d33->34: 0.627334, d34->35: 0.627334, d35->36: 0.627332, d36->37: 0.627325, d37->38: 0.627297, d38->39: 0.627181, d39->40: 0.626704, d40->41: 0.624748, d41->42: 0.616776, d42->43: 0.586257
+   reading: n = m - d - 1 free trits remain; the ratio is 2cos(pi/3^(d+1)) * Hhalf_(n-1)/Hhalf_n -> 2/lambda as n grows,
+   and it sags at the far end (n small) exactly where 426 saw 0.6247, 0.6168, 0.586.
+   half fiber at theta -> 1:  Hhalf_(n+1)/Hhalf_n for n = 2..22: 3.242670, 3.201290, 3.191299, 3.188873, 3.188283, 3.188139, 3.188104, 3.188095, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093, 3.188093
+
+== P0.4 ten other deep-ridge classes (rho a random {0,1}-digit number mod 3^18, beta = -2 rho^2, so l(beta) = 18 >= 14)
+   prediction for 2d >= m: exact (identity).  Long-run law: mass(d+1)/mass(d) ~ pin_(d+1) / lambda, pin = |2cos(2 pi u_d)|,
+   u_d = (rho mod 3^(d+1))/3^(d+1) (a {0,1}-digit ternary fraction, so u in [0,1/6] U [1/3,1/2] and pin in [1, 2]).
+   rho = 110010010100100011_3 (beta = 167826460):
+      d->d+1 : 6:0.4298/0.4759  7:1.7688/0.6099  8:0.1762/0.3555  9:1.1809/0.4698  10:0.8112/0.4345  11:0.3815/0.4466  12:1.6141/0.6063  13:0.3475/0.3594  14:0.5670/0.4687  15:1.6623/0.6090   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.6939, pin/lambda 0.4750  (pin geomean 1.5145; all-ones would be 2)
+   rho = 101010100100101101_3 (beta = 318622507):
+      d->d+1 : 6:0.1099/0.4351  7:1.0572/0.6049  8:0.2118/0.3609  9:0.5196/0.4683  10:1.4337/0.6090  11:0.2710/0.3565  12:1.1017/0.4695  13:0.6557/0.4346  14:0.7768/0.4466  15:0.7192/0.4426   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.5373, pin/lambda 0.4561  (pin geomean 1.4541; all-ones would be 2)
+   rho = 100000110001111011_3 (beta = 6625336):
+      d->d+1 : 6:1.1310/0.6271  7:0.1891/0.3186  8:1.2747/0.5901  9:1.3092/0.6232  10:0.1212/0.3343  11:2.4022/0.5922  12:0.1989/0.3725  13:1.1520/0.5971  14:0.7137/0.6240  15:0.5637/0.6270   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.6282, pin/lambda 0.5131  (pin geomean 1.6359; all-ones would be 2)
+   rho = 111110100100100111_3 (beta = 154531381):
+      d->d+1 : 6:0.1921/0.4652  7:2.7012/0.6086  8:0.5711/0.3570  9:0.5324/0.4694  10:1.4574/0.6091  11:0.2973/0.3564  12:1.2942/0.4696  13:0.3941/0.4346  14:0.9947/0.6049  15:0.6893/0.6248   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.6884, pin/lambda 0.4898  (pin geomean 1.5614; all-ones would be 2)
+   rho = 000010100100000101_3 (beta = 230205607):
+      d->d+1 : 6:0.3041/0.6271  7:0.6741/0.6273  8:0.2866/0.3154  9:0.6408/0.4801  10:1.4038/0.6104  11:0.2727/0.3549  12:1.2001/0.4700  13:0.7790/0.4344  14:0.4598/0.4466  15:0.9575/0.6063   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.5989, pin/lambda 0.4845  (pin geomean 1.5448; all-ones would be 2)
+   rho = 000110101111000111_3 (beta = 152424085):
+      d->d+1 : 6:0.0427/0.3337  7:2.0245/0.5921  8:0.6933/0.6234  9:0.9217/0.6269  10:0.1928/0.3204  11:1.3936/0.4789  12:0.7628/0.4311  13:0.4207/0.4477  14:1.7870/0.6065  15:0.1696/0.3593   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.5199, pin/lambda 0.4675  (pin geomean 1.4903; all-ones would be 2)
+   rho = 111010111111001001_3 (beta = 13856722):
+      d->d+1 : 6:0.1465/0.3563  7:0.3298/0.5950  8:1.4485/0.6237  9:0.6518/0.6269  10:0.5444/0.6273  11:0.8735/0.6273  12:0.1808/0.3144  13:1.4418/0.4804  14:0.7382/0.4306  15:0.4607/0.4479   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.5351, pin/lambda 0.4986  (pin geomean 1.5897; all-ones would be 2)
+   rho = 111001110001001101_3 (beta = 258287794):
+      d->d+1 : 6:0.7431/0.3695  7:0.3591/0.4660  8:1.7313/0.6087  9:1.2401/0.6253  10:0.1281/0.3283  11:1.1666/0.5914  12:1.3052/0.6233  13:0.1196/0.3340  14:2.3704/0.5922  15:0.1937/0.3725   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.6009, pin/lambda 0.4750  (pin geomean 1.5142; all-ones would be 2)
+   rho = 111110110111001101_3 (beta = 246364270):
+      d->d+1 : 6:0.0806/0.3695  7:1.7171/0.5967  8:1.7532/0.6239  9:0.2705/0.3324  10:0.6006/0.4758  11:1.5211/0.6099  12:0.3274/0.3555  13:0.6530/0.4698  14:0.9260/0.6091  15:0.6807/0.6253   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.6176, pin/lambda 0.4928  (pin geomean 1.5710; all-ones would be 2)
+   rho = 001100011110001011_3 (beta = 132639628):
+      d->d+1 : 6:1.4916/0.6248  7:0.1237/0.3297  8:1.0075/0.5916  9:0.6736/0.6233  10:1.1576/0.6269  11:0.1188/0.3205  12:1.1901/0.5904  13:1.3102/0.6232  14:0.1173/0.3343  15:2.3180/0.5922   (measured / pin/lambda)
+      geometric mean over d = 6..15: measured 0.6114, pin/lambda 0.5065  (pin geomean 1.6148; all-ones would be 2)
+
+== P0.5 long-run law via the identity at m = 44 (d = 22..36, so n = m - d >= 8 stays asymptotic): mass(d) = P_d(rho) * Hhalf_(m-d)(theta_d)
+   Hhalf_n ~ lambda^n * hhat(theta), so log mass(36) - log mass(22) = sum log pin - 14 log lambda + [log hhat(theta_36) - log hhat(theta_22)]
+   class 0: mean log-decay per depth measured -0.4534 (x0.6355), pin-law -0.6076 (x0.5447), gap +0.1541
+   class 1: mean log-decay per depth measured -0.4736 (x0.6228), pin-law -0.7968 (x0.4508), gap +0.3232
+   class 2: mean log-decay per depth measured -0.4875 (x0.6142), pin-law -0.7808 (x0.4581), gap +0.2933
+   class 3: mean log-decay per depth measured -0.3932 (x0.6749), pin-law -0.6710 (x0.5112), gap +0.2779
+   class 4: mean log-decay per depth measured -0.4775 (x0.6203), pin-law -0.7172 (x0.4881), gap +0.2397
+   class 5: mean log-decay per depth measured -0.4109 (x0.6630), pin-law -0.7332 (x0.4804), gap +0.3223
+   class 6: mean log-decay per depth measured -0.3586 (x0.6987), pin-law -0.7957 (x0.4513), gap +0.4371
+   class 7: mean log-decay per depth measured -0.4344 (x0.6477), pin-law -0.6278 (x0.5338), gap +0.1934
+   class 8: mean log-decay per depth measured -0.4214 (x0.6561), pin-law -0.6843 (x0.5044), gap +0.2629
+   class 9: mean log-decay per depth measured -0.3752 (x0.6871), pin-law -0.7024 (x0.4954), gap +0.3272
+   typical pin geometric mean (u with random {0,1} ternary digits, 2e5 samples): 1.5712  -> typical decay 0.4928 per depth; all-ones: 2/lambda = 0.6273 (the slowest possible)

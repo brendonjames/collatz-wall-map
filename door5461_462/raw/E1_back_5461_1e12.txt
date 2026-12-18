@@ -1,0 +1,30 @@
+door 5461 X 1000000000000 nodes 23501867 leaves(multiples of 3) 7833726 max_depth 181 maxD 1.068172281945e-04 at 7281
+nodes with D >= 1e-4, 2e-4, 5e-4, 8.7e-4, 9e-4, 1e-3: 1 0 0 0 0 0
+nodes below 10^6 (first 16 found): 5461 466005 116501 828451 981867 310669 414225 77667 29125 621333 155333 414221 276147 103555 552293 368195
+band 2^12 count 2 density_among_odd 9.7656e-04 maxD 1.068172e-04
+band 2^14 count 1 density_among_odd 1.2207e-04 maxD 7.248187e-05
+band 2^15 count 2 density_among_odd 1.2207e-04 maxD 8.750345e-05
+band 2^16 count 4 density_among_odd 1.2207e-04 maxD 8.478748e-05
+band 2^17 count 6 density_among_odd 9.1553e-05 maxD 8.682445e-05
+band 2^18 count 11 density_among_odd 8.3923e-05 maxD 8.478748e-05
+band 2^19 count 16 density_among_odd 6.1035e-05 maxD 8.625155e-05
+band 2^20 count 40 density_among_odd 7.6294e-05 maxD 8.662669e-05
+band 2^21 count 91 density_among_odd 8.6784e-05 maxD 8.654503e-05
+band 2^22 count 189 density_among_odd 9.0122e-05 maxD 8.649910e-05
+band 2^23 count 343 density_among_odd 8.1778e-05 maxD 8.655939e-05
+band 2^24 count 665 density_among_odd 7.9274e-05 maxD 8.652063e-05
+band 2^25 count 1343 density_among_odd 8.0049e-05 maxD 8.658354e-05
+band 2^26 count 2719 density_among_odd 8.1033e-05 maxD 8.658821e-05
+band 2^27 count 5395 density_among_odd 8.0392e-05 maxD 8.659034e-05
+band 2^28 count 10788 density_among_odd 8.0377e-05 maxD 8.659245e-05
+band 2^29 count 21352 density_among_odd 7.9542e-05 maxD 8.659224e-05
+band 2^30 count 42515 density_among_odd 7.9190e-05 maxD 8.659193e-05
+band 2^31 count 84888 density_among_odd 7.9058e-05 maxD 8.659256e-05
+band 2^32 count 169690 density_among_odd 7.9018e-05 maxD 8.659275e-05
+band 2^33 count 338571 density_among_odd 7.8830e-05 maxD 8.659278e-05
+band 2^34 count 669703 density_among_odd 7.7964e-05 maxD 8.659276e-05
+band 2^35 count 1308627 density_among_odd 7.6172e-05 maxD 8.659277e-05
+band 2^36 count 2499132 density_among_odd 7.2734e-05 maxD 8.659278e-05
+band 2^37 count 4533386 density_among_odd 6.5969e-05 maxD 8.659277e-05
+band 2^38 count 7144843 density_among_odd 5.1986e-05 maxD 8.659277e-05
+band 2^39 count 6667545 density_among_odd 2.4256e-05 maxD 8.659278e-05

@@ -1,0 +1,24 @@
+B32 j=1: phase orbit 32, exact period of Dbar/Tbar = 8; resonant (>1/2): 1 = 0.1250 of phases; never-collide (=-1): 7 = 0.8750; mean over period +1.000000; max 15.0000 at d=7; distinct values 2
+      resonant phases mod 8: [7]
+B32 j=2: phase orbit 256, exact period of Dbar/Tbar = 64; resonant (>1/2): 8 = 0.1250 of phases; never-collide (=-1): 53 = 0.8281; mean over period +0.000000; max 15.7855 at d=63; distinct values 9
+      resonant phases mod 64: [1, 23, 24, 39, 40, 61, 62, 63]
+B32 j=3: phase orbit 2048, exact period of Dbar/Tbar = 512; resonant (>1/2): 122 = 0.2383 of phases; never-collide (=-1): 287 = 0.5605; mean over period +0.000000; max 15.6710 at d=510; distinct values 190
+      resonant phases mod 512: [4, 15, 19, 22, 28, 41, 42, 58, 59, 66, 67, 76, 77, 81, 82, 84, 86, 87, 89, 101, 102, 105, 106, 107, 108, 121, 127, 128, 129, 130, 132, 137, 138, 139, 144, 153, 161, 179, 187, 188] ...
+B32 j=4: phase orbit 16384, exact period of Dbar/Tbar = 4096; resonant (>1/2): 967 = 0.2361 of phases; never-collide (=-1): 810 = 0.1978; mean over period -0.000000; max 15.3746 at d=4093; distinct values 3217
+      resonant phases mod 4096: [2, 5, 6, 11, 14, 15, 20, 21, 26, 27, 29, 35, 50, 51, 52, 53, 58, 64, 68, 70, 77, 78, 80, 81, 82, 86, 90, 96, 109, 110, 118, 121, 122, 143, 144, 156, 157, 160, 171, 175] ...
+B52 j=1: phase orbit 32, exact period of Dbar/Tbar = 8; resonant (>1/2): 1 = 0.1250 of phases; never-collide (=-1): 7 = 0.8750; mean over period +1.000000; max 15.0000 at d=7; distinct values 2
+      resonant phases mod 8: [7]
+B52 j=2: phase orbit 256, exact period of Dbar/Tbar = 64; resonant (>1/2): 9 = 0.1406 of phases; never-collide (=-1): 53 = 0.8281; mean over period -0.000000; max 15.7855 at d=63; distinct values 10
+      resonant phases mod 64: [12, 21, 23, 26, 28, 39, 41, 58, 63]
+B52 j=3: phase orbit 2048, exact period of Dbar/Tbar = 512; resonant (>1/2): 121 = 0.2363 of phases; never-collide (=-1): 289 = 0.5645; mean over period +0.000000; max 12.7139 at d=510; distinct values 185
+      resonant phases mod 512: [1, 2, 3, 4, 7, 8, 13, 18, 21, 28, 32, 37, 41, 46, 47, 49, 51, 59, 64, 66, 67, 70, 72, 82, 85, 90, 97, 104, 113, 118, 127, 128, 133, 134, 135, 143, 154, 157, 159, 164] ...
+B52 j=4: phase orbit 16384, exact period of Dbar/Tbar = 4096; resonant (>1/2): 1015 = 0.2478 of phases; never-collide (=-1): 847 = 0.2068; mean over period +0.000000; max 9.2305 at d=2488; distinct values 3174
+      resonant phases mod 4096: [1, 2, 5, 10, 14, 16, 17, 21, 22, 30, 34, 37, 52, 59, 68, 74, 77, 82, 85, 86, 87, 103, 104, 105, 109, 111, 128, 133, 141, 147, 148, 157, 158, 159, 163, 165, 171, 173, 179, 180] ...
+B32P j=1: phase orbit 32, exact period of Dbar/Tbar = 1; resonant (>1/2): 0 = 0.0000 of phases; never-collide (=-1): 1 = 1.0000; mean over period -1.000000; max -1.0000 at d=0; distinct values 1
+      resonant phases mod 1: []
+B32P j=2: phase orbit 256, exact period of Dbar/Tbar = 64; resonant (>1/2): 10 = 0.1562 of phases; never-collide (=-1): 52 = 0.8125; mean over period -0.000000; max 12.8480 at d=63; distinct values 9
+      resonant phases mod 64: [5, 19, 24, 29, 43, 44, 57, 58, 62, 63]
+B32P j=3: phase orbit 2048, exact period of Dbar/Tbar = 512; resonant (>1/2): 125 = 0.2441 of phases; never-collide (=-1): 270 = 0.5273; mean over period -0.000000; max 12.4947 at d=510; distinct values 202
+      resonant phases mod 512: [5, 9, 12, 15, 16, 20, 22, 28, 42, 51, 52, 55, 59, 75, 76, 77, 78, 79, 81, 82, 83, 88, 95, 101, 102, 105, 107, 116, 128, 129, 131, 134, 149, 153, 158, 160, 161, 162, 175, 176] ...
+B32P j=4: phase orbit 16384, exact period of Dbar/Tbar = 4096; resonant (>1/2): 969 = 0.2366 of phases; never-collide (=-1): 675 = 0.1648; mean over period -0.000000; max 11.4670 at d=4093; distinct values 3330
+      resonant phases mod 4096: [2, 11, 12, 21, 26, 27, 30, 36, 55, 56, 57, 69, 70, 73, 77, 78, 79, 80, 81, 82, 83, 84, 86, 89, 112, 113, 121, 122, 144, 145, 151, 152, 157, 164, 168, 174, 177, 182, 183, 184] ...

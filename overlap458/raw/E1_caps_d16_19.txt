@@ -1,0 +1,8 @@
+# table F_13(.;2), N = 64 cells/unit, 102036672 cells (1.63 GB during build), max 3953701.0242970390, 8.9 s
+d 16 u 1 (mu = 2 + 1*3^16, n = 17): cap 354573327.9840350151  target 3.1881^17 = 363094559.8349  ratio 0.976532  T^(1/n) 3.1836395  leaves 43048990  FAIL 0  CERTIFIED < target  (9.3 s)
+# table F_13(.;2), N = 64 cells/unit, 102036672 cells (1.63 GB during build), max 3953701.0242970390, 9.0 s
+d 16 u 2 (mu = 2 + 2*3^16, n = 17): cap 354574969.7874143124  target 3.1881^17 = 363094559.8349  ratio 0.976536  T^(1/n) 3.1836404  leaves 43048991  FAIL 0  CERTIFIED < target  (9.5 s)
+# table F_13(.;2), N = 64 cells/unit, 102036672 cells (1.63 GB during build), max 3953701.0242970390, 9.3 s
+d 17 u 1 (mu = 2 + 1*3^17, n = 18): cap 1129898207.7624359131  target 3.1881^18 = 1157578135.2639  ratio 0.976088  T^(1/n) 3.1838062  leaves 129142395  FAIL 0  CERTIFIED < target  (66.3 s)
+# table F_13(.;2), N = 64 cells/unit, 102036672 cells (1.63 GB during build), max 3953701.0242970390, 9.5 s
+d 17 u 2 (mu = 2 + 2*3^17, n = 18): cap 1129900966.6222198009  target 3.1881^18 = 1157578135.2639  ratio 0.976090  T^(1/n) 3.1838067  leaves 129142396  FAIL 0  CERTIFIED < target  (62.9 s)

@@ -1,0 +1,136 @@
+m = 3 (m mod 16 = 3): two-generation law table (Y mod 8, m^U mod 8) -> [child0 grandkids, child1 grandkids] (S = splits, xx = child dies); states with a non-constant pattern: 0
+      (0, 1): ('SS', '.S')
+      (0, 3): ('S.', 'xx')
+      (0, 5): ('SS', 'S.')
+      (0, 7): ('S.', 'xx')
+      (2, 1): ('xx', 'xx')
+      (2, 3): ('xx', 'SS')
+      (2, 5): ('xx', 'xx')
+      (2, 7): ('xx', '..')
+      (4, 1): ('..', 'S.')
+      (4, 3): ('.S', 'xx')
+      (4, 5): ('..', '.S')
+      (4, 7): ('.S', 'xx')
+      (6, 1): ('xx', 'xx')
+      (6, 3): ('xx', '..')
+      (6, 5): ('xx', 'xx')
+      (6, 7): ('xx', 'SS')
+   tree to depth 192: Fix(n) at n = 32, 64, 96, 128, 192: 798, 3854, 7652, 10682, 27148; two-generation law violations on every splitter: 0
+   per-generation splitter growth (geometric mean): n 16..48: 1.07741; n 48..96: 1.02685; n 96..192: 1.01328
+      depth 0..31, U even: splitters 2183; Y mod 8 shares 0:0.345 2:0.204 4:0.252 6:0.198
+      depth 0..31, U odd: splitters 1910; Y mod 8 shares 0:0.179 2:0.354 4:0.242 6:0.224
+      depth 32..63, U even: splitters 18535; Y mod 8 shares 0:0.291 2:0.233 4:0.251 6:0.225
+      depth 32..63, U odd: splitters 16954; Y mod 8 shares 0:0.199 2:0.299 4:0.253 6:0.249
+      depth 64..95, U even: splitters 47539; Y mod 8 shares 0:0.265 2:0.245 4:0.255 6:0.235
+      depth 64..95, U odd: splitters 46057; Y mod 8 shares 0:0.232 2:0.273 4:0.252 6:0.242
+      depth 96..127, U even: splitters 74346; Y mod 8 shares 0:0.253 2:0.248 4:0.257 6:0.242
+      depth 96..127, U odd: splitters 73536; Y mod 8 shares 0:0.239 2:0.265 4:0.255 6:0.240
+      depth 128..159, U even: splitters 107074; Y mod 8 shares 0:0.257 2:0.247 4:0.258 6:0.238
+      depth 128..159, U odd: splitters 106085; Y mod 8 shares 0:0.242 2:0.268 4:0.253 6:0.236
+      depth 160..191, U even: splitters 175922; Y mod 8 shares 0:0.258 2:0.249 4:0.257 6:0.237
+      depth 160..191, U odd: splitters 173920; Y mod 8 shares 0:0.241 2:0.268 4:0.253 6:0.238
+      depth 192..223, U even: splitters 6922; Y mod 8 shares 0:0.259 2:0.251 4:0.254 6:0.236
+      depth 192..223, U odd: splitters 6837; Y mod 8 shares 0:0.241 2:0.265 4:0.251 6:0.242
+   line hunt at depth 96: 7652 alive nodes, eventually periodic with |v|+|w| <= 32: 63 rational points; odd cores: ['-1', '0', '1/3']
+m = 7 (m mod 16 = 7): two-generation law table (Y mod 8, m^U mod 8) -> [child0 grandkids, child1 grandkids] (S = splits, xx = child dies); states with a non-constant pattern: 0
+      (0, 1): ('SS', 'S.')
+      (0, 3): ('S.', 'xx')
+      (0, 5): ('SS', '.S')
+      (0, 7): ('S.', 'xx')
+      (2, 1): ('xx', 'xx')
+      (2, 3): ('xx', '..')
+      (2, 5): ('xx', 'xx')
+      (2, 7): ('xx', 'SS')
+      (4, 1): ('..', '.S')
+      (4, 3): ('.S', 'xx')
+      (4, 5): ('..', 'S.')
+      (4, 7): ('.S', 'xx')
+      (6, 1): ('xx', 'xx')
+      (6, 3): ('xx', 'SS')
+      (6, 5): ('xx', 'xx')
+      (6, 7): ('xx', '..')
+   tree to depth 192: Fix(n) at n = 32, 64, 96, 128, 192: 1176, 4156, 8204, 16692, 43660; two-generation law violations on every splitter: 0
+   per-generation splitter growth (geometric mean): n 16..48: 1.08312; n 48..96: 1.02321; n 96..192: 1.01739
+      depth 0..31, U even: splitters 2837; Y mod 8 shares 0:0.365 2:0.214 4:0.244 6:0.177
+      depth 0..31, U odd: splitters 2961; Y mod 8 shares 0:0.225 2:0.293 4:0.297 6:0.186
+      depth 32..63, U even: splitters 21673; Y mod 8 shares 0:0.292 2:0.231 4:0.242 6:0.235
+      depth 32..63, U odd: splitters 21849; Y mod 8 shares 0:0.230 2:0.257 4:0.274 6:0.239
+      depth 64..95, U even: splitters 47536; Y mod 8 shares 0:0.277 2:0.242 4:0.245 6:0.236
+      depth 64..95, U odd: splitters 46629; Y mod 8 shares 0:0.219 2:0.262 4:0.271 6:0.248
+      depth 96..127, U even: splitters 98714; Y mod 8 shares 0:0.274 2:0.251 4:0.247 6:0.228
+      depth 96..127, U odd: splitters 97067; Y mod 8 shares 0:0.224 2:0.263 4:0.268 6:0.246
+      depth 128..159, U even: splitters 185546; Y mod 8 shares 0:0.272 2:0.247 4:0.246 6:0.235
+      depth 128..159, U odd: splitters 185366; Y mod 8 shares 0:0.237 2:0.255 4:0.263 6:0.246
+      depth 160..191, U even: splitters 290535; Y mod 8 shares 0:0.268 2:0.249 4:0.245 6:0.239
+      depth 160..191, U odd: splitters 291245; Y mod 8 shares 0:0.241 2:0.250 4:0.261 6:0.248
+      depth 192..223, U even: splitters 11023; Y mod 8 shares 0:0.269 2:0.248 4:0.244 6:0.240
+      depth 192..223, U odd: splitters 11066; Y mod 8 shares 0:0.241 2:0.249 4:0.261 6:0.249
+   line hunt at depth 96: 8204 alive nodes, eventually periodic with |v|+|w| <= 32: 62 rational points; odd cores: ['0', '-1/3', '3/7']
+m = 15 (m mod 16 = 15): two-generation law table (Y mod 8, m^U mod 8) -> [child0 grandkids, child1 grandkids] (S = splits, xx = child dies); states with a non-constant pattern: 0
+      (0, 1): ('SS', 'S.')
+      (0, 3): ('S.', 'xx')
+      (0, 5): ('SS', '.S')
+      (0, 7): ('S.', 'xx')
+      (2, 1): ('xx', 'xx')
+      (2, 3): ('xx', '..')
+      (2, 5): ('xx', 'xx')
+      (2, 7): ('xx', 'SS')
+      (4, 1): ('..', '.S')
+      (4, 3): ('.S', 'xx')
+      (4, 5): ('..', 'S.')
+      (4, 7): ('.S', 'xx')
+      (6, 1): ('xx', 'xx')
+      (6, 3): ('xx', 'SS')
+      (6, 5): ('xx', 'xx')
+      (6, 7): ('xx', '..')
+   tree to depth 192: Fix(n) at n = 32, 64, 96, 128, 192: 1038, 7080, 17566, 38412, 96856; two-generation law violations on every splitter: 0
+   per-generation splitter growth (geometric mean): n 16..48: 1.09793; n 48..96: 1.03571; n 96..192: 1.01780
+      depth 0..31, U even: splitters 1950; Y mod 8 shares 0:0.446 2:0.171 4:0.199 6:0.183
+      depth 0..31, U odd: splitters 2457; Y mod 8 shares 0:0.333 2:0.222 4:0.281 6:0.164
+      depth 32..63, U even: splitters 27422; Y mod 8 shares 0:0.322 2:0.209 4:0.235 6:0.234
+      depth 32..63, U odd: splitters 29723; Y mod 8 shares 0:0.269 2:0.244 4:0.270 6:0.217
+      depth 64..95, U even: splitters 95096; Y mod 8 shares 0:0.284 2:0.224 4:0.244 6:0.248
+      depth 64..95, U odd: splitters 99117; Y mod 8 shares 0:0.262 2:0.247 4:0.259 6:0.232
+      depth 96..127, U even: splitters 215748; Y mod 8 shares 0:0.279 2:0.230 4:0.245 6:0.246
+      depth 96..127, U odd: splitters 223701; Y mod 8 shares 0:0.261 2:0.249 4:0.257 6:0.233
+      depth 128..159, U even: splitters 411276; Y mod 8 shares 0:0.271 2:0.233 4:0.245 6:0.250
+      depth 128..159, U odd: splitters 423644; Y mod 8 shares 0:0.260 2:0.246 4:0.255 6:0.239
+      depth 160..191, U even: splitters 642405; Y mod 8 shares 0:0.265 2:0.239 4:0.247 6:0.249
+      depth 160..191, U odd: splitters 657365; Y mod 8 shares 0:0.258 2:0.247 4:0.253 6:0.241
+      depth 192..223, U even: splitters 24195; Y mod 8 shares 0:0.264 2:0.242 4:0.247 6:0.247
+      depth 192..223, U odd: splitters 24746; Y mod 8 shares 0:0.259 2:0.246 4:0.253 6:0.242
+   line hunt at depth 96: 17566 alive nodes, eventually periodic with |v|+|w| <= 32: 61 rational points; odd cores: ['0', '-1/7', '7/15']
+m = 31 (m mod 16 = 15): two-generation law table (Y mod 8, m^U mod 8) -> [child0 grandkids, child1 grandkids] (S = splits, xx = child dies); states with a non-constant pattern: 0
+      (0, 1): ('SS', 'S.')
+      (0, 3): ('S.', 'xx')
+      (0, 5): ('SS', '.S')
+      (0, 7): ('S.', 'xx')
+      (2, 1): ('xx', 'xx')
+      (2, 3): ('xx', '..')
+      (2, 5): ('xx', 'xx')
+      (2, 7): ('xx', 'SS')
+      (4, 1): ('..', '.S')
+      (4, 3): ('.S', 'xx')
+      (4, 5): ('..', 'S.')
+      (4, 7): ('.S', 'xx')
+      (6, 1): ('xx', 'xx')
+      (6, 3): ('xx', 'SS')
+      (6, 5): ('xx', 'xx')
+      (6, 7): ('xx', '..')
+   tree to depth 192: Fix(n) at n = 32, 64, 96, 128, 192: 808, 6434, 15592, 25618, 63310; two-generation law violations on every splitter: 0
+   per-generation splitter growth (geometric mean): n 16..48: 1.10641; n 48..96: 1.03388; n 96..192: 1.01468
+      depth 0..31, U even: splitters 1487; Y mod 8 shares 0:0.457 2:0.176 4:0.189 6:0.179
+      depth 0..31, U odd: splitters 2173; Y mod 8 shares 0:0.431 2:0.179 4:0.241 6:0.149
+      depth 32..63, U even: splitters 23775; Y mod 8 shares 0:0.335 2:0.220 4:0.226 6:0.219
+      depth 32..63, U odd: splitters 28253; Y mod 8 shares 0:0.331 2:0.216 4:0.252 6:0.201
+      depth 64..95, U even: splitters 86219; Y mod 8 shares 0:0.290 2:0.241 4:0.237 6:0.232
+      depth 64..95, U odd: splitters 94273; Y mod 8 shares 0:0.290 2:0.229 4:0.253 6:0.229
+      depth 96..127, U even: splitters 160387; Y mod 8 shares 0:0.271 2:0.244 4:0.244 6:0.240
+      depth 96..127, U odd: splitters 168115; Y mod 8 shares 0:0.272 2:0.241 4:0.251 6:0.236
+      depth 128..159, U even: splitters 255238; Y mod 8 shares 0:0.268 2:0.243 4:0.246 6:0.243
+      depth 128..159, U odd: splitters 266707; Y mod 8 shares 0:0.272 2:0.242 4:0.250 6:0.236
+      depth 160..191, U even: splitters 396232; Y mod 8 shares 0:0.268 2:0.239 4:0.247 6:0.246
+      depth 160..191, U odd: splitters 412589; Y mod 8 shares 0:0.270 2:0.244 4:0.250 6:0.236
+      depth 192..223, U even: splitters 15748; Y mod 8 shares 0:0.267 2:0.241 4:0.247 6:0.245
+      depth 192..223, U odd: splitters 16368; Y mod 8 shares 0:0.269 2:0.244 4:0.250 6:0.236
+   line hunt at depth 96: 15592 alive nodes, eventually periodic with |v|+|w| <= 32: 60 rational points; odd cores: ['0', '-1/15', '15/31']

@@ -1,0 +1,9 @@
+== stage L=48 and L=54 on all 9323 cells, T=52 (whole-population counts)
+L 48 v2 6 lifts per residue 32 residues 9323 cells 298336
+ per-residue min joint bound: 38:1 40:3 42:22 44:125 46:484 48:1948 50:6736 52:4
+ survivors below 52: 100442   NewMod 2259432040320
+L 54 v2 3 lifts per residue 779 residues 100442 cells 78244318
+ per-residue min joint bound: 38:2 40:4 42:54 44:378 46:2536 48:15786 50:81682
+ survivors below 52: 8283571   NewMod 1760097559409280
+== L=78 on a 20000-residue sample of the L=54 survivors (first 20000 lines): 9.6 s
+== small intermediate moduli after L=78 on that sample (L=30,42,38,45,49) kill nothing: every residue keeps min 50

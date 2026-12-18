@@ -1,0 +1,27 @@
+== E2 the partial quotients of log_2 3 against the metric law P(a >= x) = log2(1 + 1/x)
+   N = 25383 quotients a_1..a_25383
+   P(a >=     1): empirical 1.00000   law 1.00000   ratio 1.000   (expected count   25383.0, seen 25383)
+   P(a >=     2): empirical 0.58330   law 0.58496   ratio 0.997   (expected count   14848.1, seen 14806)
+   P(a >=     3): empirical 0.41193   law 0.41504   ratio 0.993   (expected count   10534.9, seen 10456)
+   P(a >=     4): empirical 0.31895   law 0.32193   ratio 0.991   (expected count    8171.5, seen 8096)
+   P(a >=     5): empirical 0.25946   law 0.26303   ratio 0.986   (expected count    6676.6, seen 6586)
+   P(a >=    10): empirical 0.13560   law 0.13750   ratio 0.986   (expected count    3490.3, seen 3442)
+   P(a >=    20): empirical 0.06851   law 0.07039   ratio 0.973   (expected count    1786.7, seen 1739)
+   P(a >=    50): empirical 0.02758   law 0.02857   ratio 0.965   (expected count     725.2, seen 700)
+   P(a >=   100): empirical 0.01379   law 0.01436   ratio 0.961   (expected count     364.4, seen 350)
+   P(a >=  1000): empirical 0.00158   law 0.00144   ratio 1.093   (expected count      36.6, seen 40)
+   P(a >= 10000): empirical 0.00008   law 0.00014   ratio 0.546   (expected count       3.7, seen 2)
+   the max 59599: P(max of 25383 law-distributed quotients >= it) = 0.459  -> a perfectly typical record
+   law median of the max over N: about N/(ln2)^2 = 52831
+   running records a_n (n: value, value*ln2/n):
+     n =    218:    100  (0.318)
+     n =    230:    964  (2.905)
+     n =    330:   2436  (5.117)
+     n =    528:   3308  (4.343)
+     n =   2764:   4878  (1.223)
+     n =   4312:   8228  (1.323)
+     n =  18287:  24477  (0.928)
+     n =  21150:  59599  (1.953)
+   kappa = 1: Q_free ~ 0.2189 a_(k+1) inherits the records -> unbounded if the law holds (HEURISTIC), C_0 >= every record (PROVED per record).
+   kappa = 1 + eps: Q_free (6B)^-eps <= Q_free 2^(-eps p): at the 59,599 record p ~ 10^10854.1, so the factor is 2^(-eps 10^10854): gone.
+   It survives only if a_(k+1) >~ 2^(eps q_k), probability ~ sum_k 2^(-eps q_k) / ln 2 < infinity under the law: finitely many, HEURISTIC.

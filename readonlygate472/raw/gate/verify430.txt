@@ -1,0 +1,13 @@
+[PASS] P0 live: B5 law, pairing, exceptional tanks exact for B=1..10; mirror commutes
+[PASS] C2: 383 relay data B=10..30 obey 2^(B-1)-1
+[PASS] E1 live (C int128 tree, depth 40): zero-count gaps [1, 12, 15]
+[PASS] E1 live: word tree == live-window machine to 400
+[PASS] E1: 136 forbidden <=3000; detour method agrees <1199; lifetime <= 17
+[PASS] E1: every forbidden gap sits on a 1 of the greedy word
+[PASS] E1: depth-16 certificate (84 nodes) has no crossing at 12 or 15
+[PASS] E2: c_open 1.55104518; E[(3/4)^Delta]=0.271235; c* 0.42070
+[PASS] E2: c*/c_open matches E[(3/4)^Delta] to 2e-5
+[PASS] harness294 selftest
+[PASS] namescan411 on build430.md
+
+11/11 checks passed

@@ -1,0 +1,30 @@
+P0a: 8190 periodic words (p <= 12): fixed point in [-9,-5] and 2-adic class check for 1..3 periods: 32760/32760 pass; range of fixed points [-9.0000, -5.0000]
+P0b: exact min y over K-letter words with at most s switches, and the proved floor (8/9)^(K-l) 8^l - 9, l = ceil(K/(s+1)):
+  K=8: s<=0: 16777207 (log2 24.00; floor log2 24.00); s<=1: 1048567 (log2 20.00; floor log2 11.32); s<=2: 932059 (log2 19.83; floor log2 8.10); s<=3: 425751 (log2 18.70; floor log2 4.50); s<=5: 38651 (log2 15.24; floor log2 4.50); s<=7: 38651 (log2 15.24; floor log2 0.00)
+  K=12: s<=0: 68719476727 (log2 36.00; floor log2 36.00); s<=1: 2608857083 (log2 31.28; floor log2 16.98); s<=2: 377061595 (log2 28.49; floor log2 10.63); s<=3: 53024279 (log2 25.66; floor log2 7.40); s<=5: 23267319 (log2 24.47; floor log2 3.42); s<=8: 23267319 (log2 24.47; floor log2 3.42); s<=11: 22180087 (log2 24.40; floor log2 0.00)
+  K=16: s<=0: 281474976710647 (log2 48.00; floor log2 48.00); s<=1: 5982889443319 (log2 42.44; floor log2 22.64); s<=2: 2340220305403 (log2 41.09; floor log2 16.30); s<=3: 253144072183 (log2 37.88; floor log2 9.95); s<=5: 7579547643 (log2 32.82; floor log2 6.67); s<=8: 7579547643 (log2 32.82; floor log2 1.72); s<=15: 3566845947 (log2 31.73; floor log2 0.00)
+  K=20: s<=0: 1152921504606846967 (log2 60.00; floor log2 60.00); s<=1: 17274302697046007 (log2 53.94; floor log2 28.30); s<=2: 70721924628471 (log2 46.01; floor log2 18.79); s<=3: 70721924628471 (log2 46.01; floor log2 12.45); s<=5: 65817697845239 (log2 45.90; floor log2 9.26); s<=8: 1429403287771 (log2 40.38; floor log2 5.91); s<=19: 834111842779 (log2 39.60; floor log2 0.00)
+  K=24: s<=0: 4722366482869645213687 (log2 72.00; floor log2 72.00); s<=1: 68626677954615705595 (log2 65.90; floor log2 33.96); s<=2: 433471464134410231 (log2 58.59; floor log2 21.28); s<=3: 152955780399937531 (log2 57.09; floor log2 14.94); s<=5: 66483070085103607 (log2 55.88; floor log2 8.57); s<=8: 1859382208772315 (log2 50.72; floor log2 5.09); s<=23: 82365848662263 (log2 46.23; floor log2 0.00)
+  floor violations: 0 of 300 (K <= 24, all s)
+  at most 0 switches: log2(min y) grows 3.000 bits per step for K = 12..24 (proved floor slope 3.000)
+  at most 1 switches: log2(min y) grows 2.885 bits per step for K = 12..24 (proved floor slope 1.415)
+  at most 2 switches: log2(min y) grows 2.508 bits per step for K = 12..24 (proved floor slope 0.887)
+  at most 3 switches: log2(min y) grows 2.619 bits per step for K = 12..24 (proved floor slope 0.623)
+  at most 4 switches: log2(min y) grows 2.718 bits per step for K = 12..24 (proved floor slope 0.464)
+  at most 6 switches: log2(min y) grows 2.402 bits per step for K = 12..24 (proved floor slope 0.283)
+  K=4: m_K=219 (log2 7.77, 1.944 bits/step), free 5, switches 2, runs [1, 2, 2]
+  K=8: m_K=38651 (log2 15.24, 1.905 bits/step), free 8, switches 5, runs [2, 1, 2, 1, 1, 1]
+  K=12: m_K=22180087 (log2 24.40, 2.034 bits/step), free 15, switches 10, runs [2, 2, 1, 1, 1, 1, 1, 1, 1, 3, 1]
+  K=16: m_K=3566845947 (log2 31.73, 1.983 bits/step), free 19, switches 10, runs [4, 1, 3, 1, 2, 1, 1, 1, 1, 1, 3]
+  K=20: m_K=834111842779 (log2 39.60, 1.980 bits/step), free 20, switches 12, runs [1, 1, 2, 1, 2, 1, 1, 3, 1, 4, 1, 1, 1]
+  K=24: m_K=82365848662263 (log2 46.23, 1.926 bits/step), free 24, switches 12, runs [2, 3, 1, 2, 1, 2, 5, 1, 1, 2, 2, 1, 1]
+  K=28: m_K=28470093226491671 (log2 54.66, 1.952 bits/step), free 28, switches 14, runs [1, 2, 1, 1, 1, 1, 1, 3, 7, 1, 1, 2, 2, 2, 2]
+  K=32: m_K=8432907045565278683 (log2 62.87, 1.965 bits/step), free 32, switches 18, runs [1, 1, 2, 2, 1, 1, 1, 2, 2, 1, 3, 2, 1, 1, 1, 2, 5, 2, 1]
+  K=36: m_K=13839804965073645486071 (log2 73.55, 2.043 bits/step), free 37, switches 13, runs [4, 3, 5, 1, 1, 6, 2, 3, 6, 2, 1, 1, 1, 1]
+  K=38: m_K=54846596971342818443255 (log2 75.54, 1.988 bits/step), free 38, switches 14, runs [9, 1, 1, 1, 1, 2, 3, 2, 1, 1, 8, 1, 1, 1, 5]
+  K=39: m_K=255997881975067595144983 (log2 77.76, 1.994 bits/step), free 39, switches 19, runs [1, 2, 3, 2, 1, 1, 1, 4, 2, 5, 2, 2, 4, 1, 3, 1, 1, 1, 1, 1]
+  K=40: m_K=2420503885092077599617271 (log2 81.00, 2.025 bits/step), free 40, switches 19, runs [2, 2, 1, 1, 2, 3, 1, 4, 2, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 4]
+  K=41: m_K=4468946841050082985217787 (log2 81.89, 1.997 bits/step), free 41, switches 24, runs [2, 2, 1, 1, 1, 2, 2, 3, 1, 1, 2, 5, 2, 2, 1, 1, 2, 1, 1, 1, 2, 1, 1, 2, 1]
+  K=42: m_K=21774936890508039741927671 (log2 84.17, 2.004 bits/step), free 42, switches 23, runs [2, 2, 1, 1, 2, 1, 4, 2, 1, 4, 1, 1, 1, 1, 4, 1, 1, 1, 3, 1, 3, 1, 2, 1]
+  K=43: m_K=149768397604613271154360087 (log2 86.95, 2.022 bits/step), free 43, switches 22, runs [1, 2, 2, 3, 1, 4, 2, 1, 2, 1, 2, 1, 6, 3, 2, 2, 1, 2, 1, 1, 1, 1, 1]
+  K=44: m_K=377116958760730747068258043 (log2 88.29, 2.006 bits/step), free 44, switches 21, runs [2, 1, 2, 6, 1, 2, 1, 1, 1, 1, 1, 4, 1, 1, 2, 1, 1, 2, 3, 1, 1, 8]

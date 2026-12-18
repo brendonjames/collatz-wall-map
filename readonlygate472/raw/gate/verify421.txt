@@ -1,0 +1,12 @@
+[PASS] P0: six exact orders; planted control 0 overshoots
+[PASS] P0: L = 108 lift factor 551,853
+[PASS] L = 72 sweep reproduces the 371 histogram (low bins)
+[PASS] all 2,598 L = 72 cells with bound <= 48 entered the chain
+[PASS] L = 108 stage: 44,863 cells in, 0 below 50
+[PASS] minimum joint bound after L = 108 is 56
+[PASS] 405 path: regression histogram and both L = 108 cross-checks clean
+[PASS] co-weight: 176/176 cells reach >= 44
+[PASS] harness294 selftest
+[PASS] namescan411 on build421.md
+
+10/10 checks passed

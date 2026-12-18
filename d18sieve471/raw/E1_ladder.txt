@@ -1,0 +1,37 @@
+mirror decade 1: THR 6, T* max 7 at m 7 (k0 = -8), its T_cell 12; exact True
+mirror decade 2: THR 20, T* max 19 at m 31 (k0 = -32), its T_cell 26; exact True
+mirror decade 3: THR 17, T* max 16 at m 107 (k0 = -108), its T_cell 23; exact True
+mirror decade 4: THR 25, T* max 29 at m 3250 (k0 = -3251), its T_cell 31; exact True
+mirror decade 5: THR 34, T* max 37 at m 40081 (k0 = -40082), its T_cell 40; exact True
+mirror decade 6: THR 46, T* max 50 at m 796747 (k0 = -796748), its T_cell 52; exact True
+mirror decade 7: THR 56, T* max 57 at m 2747122 (k0 = -2747123), its T_cell 62; exact True
+mirror decade 8: THR 53, T* max 57 at m 73077415 (k0 = -73077416), its T_cell 59; exact True
+mirror decade 9: THR 64, T* max 67 at m 508090314 (k0 = -508090315), its T_cell 69; exact True
+mirror decade 10: THR 72, T* max 73 at m 1444101738 (k0 = -1444101739), its T_cell 78; exact True
+mirror decade 11: THR 84, T* max 86 at m 11594441674 (k0 = -11594441675), its T_cell 90; exact True
+mirror decade 12: THR 88, T* max 91 at m 460228977969 (k0 = -460228977970), its T_cell 93; exact True
+mirror decade 13: THR 91, T* max 92 at m 6634524549298 (k0 = -6634524549299), its T_cell 97; exact True
+mirror decade 14: THR 104, T* max 107 at m 71509897448950 (k0 = -71509897448951), its T_cell 110; exact True
+mirror decade 15: THR 109, T* max 113 at m 667540076798298 (k0 = -667540076798299), its T_cell 115; exact True
+mirror decade 16: THR 118, T* max 121 at m 6190973126888191 (k0 = -6190973126888192), its T_cell 124; exact True
+
+ d  lower T*  upper T*  max  |l-u|/2
+  1        4         7     7     1.5
+  2       11        19    19     4.0
+  3       27        16    27     5.5
+  4       34        29    34     2.5
+  5       33        37    37     2.0
+  6       41        50    50     4.5
+  7       56        57    57     0.5
+  8       55        57    57     1.0
+  9       73        67    73     3.0
+ 10       72        73    73     0.5
+ 11       86        86    86     0.0
+ 12       95        91    95     2.0
+ 13       97        92    97     2.5
+ 14      103       107   107     2.0
+ 15      116       113   116     1.5
+ 16      126       121   126     2.5
+ 17      131       135   135     2.0
+best-of-two shift on T*, d = 5..17: mean |l-u|/2 = 1.846 +- 0.332 (n = 13), prediction log_(4/3) 2 = 2.409, z = -1.70
+slopes d = 5..17: lower T* 8.066/decade, upper T* 7.610/decade; residual correlation +0.293

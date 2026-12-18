@@ -1,0 +1,17 @@
+first letter: H alive? False  S alive? False  L/l alive? True
+L-images mod 9: [4]; l-images mod 9: [0]
+t (returns after the first)  P(parent alive)  P(child alive too | parent alive)
+   5  3.906250e-03  0.7500
+  10  8.010864e-05  0.4048
+  15  1.534820e-06  0.6347
+  20  4.237700e-08  0.3766
+  25  9.003616e-10  0.5420
+  30  3.204405e-11  0.3698
+  35  7.669091e-13  0.5316
+  40  1.670114e-14  0.6432
+p_cut(T ~ 25) = 0.5420; p_range = 8/9; p = 0.4818; theta_pred = 1 - rho p = 0.754; predicted record shift ln(theta)/ln(1/rho) = -0.42
+433 B<=16: 50 seeds, parent->child pairs inside the list 14 (child life = parent - 1 in 13); families by pairs = 36 -> theta 0.72
+433 B<=20: 50 seeds, parent->child pairs inside the list 12 (child life = parent - 1 in 9); families by pairs = 38 -> theta 0.76
+433 B<=24: 50 seeds, parent->child pairs inside the list 5 (child life = parent - 1 in 5); families by pairs = 45 -> theta 0.90
+433 B<=28: 50 seeds, parent->child pairs inside the list 14 (child life = parent - 1 in 13); families by pairs = 36 -> theta 0.72
+433 B<=32: 50 seeds, parent->child pairs inside the list 15 (child life = parent - 1 in 14); families by pairs = 35 -> theta 0.70

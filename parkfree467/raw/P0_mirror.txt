@@ -1,0 +1,19 @@
+sigma(z) = -14 - z commutes with T on every legal z in [-500, 500): True; fixed point -7 (illegal residue 1)
+negative fixed points: T(-5) = -5, T(-9) = -9; legal z in [-13, -1]: [-13, -9, -5, -1]
+B= 1: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-1, 0)]; counts mod 4 [1, 1, 0, 0]; law n0-n3=2 & n1=n2: False; x_B = None; general mirror law mod 8/16/72/81: False
+B= 2: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [3, 0, 0, 1]; law n0-n3=2 & n1=n2: True; x_B = 1; general mirror law mod 8/16/72/81: True
+B= 3: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [5, 0, 0, 3]; law n0-n3=2 & n1=n2: True; x_B = 2; general mirror law mod 8/16/72/81: True
+B= 4: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [6, 3, 3, 4]; law n0-n3=2 & n1=n2: True; x_B = 1; general mirror law mod 8/16/72/81: True
+B= 5: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [10, 7, 7, 8]; law n0-n3=2 & n1=n2: True; x_B = 1; general mirror law mod 8/16/72/81: True
+B= 6: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [18, 15, 15, 16]; law n0-n3=2 & n1=n2: True; x_B = 1; general mirror law mod 8/16/72/81: True
+B= 7: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [38, 27, 27, 36]; law n0-n3=2 & n1=n2: True; x_B = 5; general mirror law mod 8/16/72/81: True
+B= 8: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [64, 65, 65, 62]; law n0-n3=2 & n1=n2: True; x_B = -1; general mirror law mod 8/16/72/81: True
+B= 9: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [128, 129, 129, 126]; law n0-n3=2 & n1=n2: True; x_B = -1; general mirror law mod 8/16/72/81: True
+B=10: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [292, 221, 221, 290]; law n0-n3=2 & n1=n2: True; x_B = 35; general mirror law mod 8/16/72/81: True
+B=11: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [524, 501, 501, 522]; law n0-n3=2 & n1=n2: True; x_B = 11; general mirror law mod 8/16/72/81: True
+B=12: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [1037, 1012, 1012, 1035]; law n0-n3=2 & n1=n2: True; x_B = 12; general mirror law mod 8/16/72/81: True
+B=13: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [2059, 2038, 2038, 2057]; law n0-n3=2 & n1=n2: True; x_B = 10; general mirror law mod 8/16/72/81: True
+B=14: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [4099, 4094, 4094, 4097]; law n0-n3=2 & n1=n2: True; x_B = 2; general mirror law mod 8/16/72/81: True
+B=15: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [8186, 8199, 8199, 8184]; law n0-n3=2 & n1=n2: True; x_B = -7; general mirror law mod 8/16/72/81: True
+B=16: generic mirror ok True; edge tapes (m - 8^B, C - 9^B): [(-5, -5), (-9, -9)]; counts mod 4 [16363, 16406, 16406, 16361]; law n0-n3=2 & n1=n2: True; x_B = -22; general mirror law mod 8/16/72/81: True
+ALL CHECKS (B = 2..16; B = 1 is the stated exception: its edge set also holds m = 8 - 1): True

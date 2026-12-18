@@ -1,0 +1,6 @@
+E=18432 eA=144 eB=576 |A|=11 |B|=1 |C|=5 MA=3297385314568744945 MC=17580897297695770624
+
+real	8m0.147s
+user	31m20.857s
+sys	0m3.740s
+CAP: E = 18432, a = 0, exist mode: stopped by the 480 s wall-clock cap after 31 CPU-minutes; no verdict

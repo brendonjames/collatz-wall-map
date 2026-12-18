@@ -1,0 +1,6 @@
+DIG 1000: 2024 convergents of log2 3, brackets certified True
+w8 65-family (twin of 2^23 + 2^29): A' = 530910613, lifted Y >= 31119; m <= 3326 forced; exceptional m: {1: "impossible mod 3^2 (v3(A') = 0)", 3: "impossible mod 3^3 (v3(A') = 0)"}; generic m failures []; reduction needs Y < 2126.9  =>  NO TWIN for Y < 10^1000 at any (i, m)  [107s]
+w10 (a1=0, i=23 class): A' = 16718167, lifted Y >= 124426; m <= 3326 forced; exceptional m: {1: "impossible mod 3^2 (v3(A') = 0)", 3: "impossible mod 3^3 (v3(A') = 0)"}; generic m failures []; reduction needs Y < 2123.7  =>  NO TWIN for Y < 10^1000 at any (i, m)  [104s]
+w10 (a1=1, i=24/25 classes): A' = 50154501, lifted Y >= 124427; m <= 3326 forced; exceptional m: {1: 'fixed-difference clash: dead', 3: "impossible mod 3^3 (v3(A') = 1)"}; generic m failures []; reduction needs Y < 2124.7  =>  NO TWIN for Y < 10^1000 at any (i, m)  [103s]
+w10 (a1=2, i=24/27 classes): A' = 150463503, lifted Y >= 124428; m <= 3326 forced; exceptional m: {1: "impossible mod 3^2 (v3(A') = 2)", 3: 'fixed-difference clash: dead'}; generic m failures []; reduction needs Y < 2125.7  =>  NO TWIN for Y < 10^1000 at any (i, m)  [102s]
+w8 65-family exact search y <= 200: (i, m, y) = [(23, 6, 15)] (the ghost, with the doubled 15)

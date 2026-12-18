@@ -1,0 +1,118 @@
+== split sieve, state period L = 124416, S = 9: t mod 1536; 2-adic mod 2^20; mode ('fixed', 6); distinctness ON
+primes (p, 2-clock, 3-clock, t-period): (257, 16, 256, 1), (65537, 32, 65536, 128), (1459, 486, 1458, 3), (2917, 972, 1458, 3), (746497, 7776, 23328, 3), (5038849, 10368, 11664, 3), (139969, 5832, 972, 1), (18433, 2304, 4608, 1), (1492993, 124416, 746496, 6)
+
+state (('M', 1, 19, 124416), (3,), None, (5, 5, 7, 7, 9, 13, 14, 14))
+  32 splits, 0 alive; by |Y| (splits, alive, skipped): {3: [1, 0, 0], 4: [5, 0, 0], 5: [10, 0, 10], 6: [10, 0, 10], 7: [5, 0, 5], 8: [1, 0, 1]} (11.5 s)
+
+state (('M', 1, 62227, 124416), (3,), None, (5, 5, 7, 7, 9, 13, 14, 14))
+  32 splits, 0 alive; by |Y| (splits, alive, skipped): {3: [1, 0, 0], 4: [5, 0, 0], 5: [10, 0, 10], 6: [10, 0, 10], 7: [5, 0, 5], 8: [1, 0, 1]} (8.1 s)
+
+state (('M', 3, 186633, 1119744), (4,), None, (2, 2, 2, 3, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 186633, 1119744), (4,), None, (3, 3, 3, 3, 3, 3, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 186633, 1119744), (4,), None, (3, 3, 3, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 186633, 1119744), (4,), None, (3, 3, 3, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 186633, 1119744), (4,), None, (4, 4, 4, 4, 4, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 435465, 1119744), (3,), None, (2, 2, 2, 3, 4, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 435465, 1119744), (3,), None, (3, 3, 3, 3, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 435465, 1119744), (3,), None, (3, 3, 4, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 435465, 1119744), (3,), None, (3, 3, 4, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 559881, 1119744), (), None, (2, 2, 2, 3, 3, 4, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [2, 0, 2], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 559881, 1119744), (), None, (3, 3, 3, 3, 3, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [2, 0, 2], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 559881, 1119744), (), None, (3, 3, 3, 4, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {8: [1, 0, 1], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 559881, 1119744), (), None, (3, 3, 3, 4, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {8: [1, 0, 1], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 559881, 1119744), (), None, (4, 4, 4, 4, 4, 4, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {8: [1, 0, 1], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 622089, 1119744), (3, 4), None, (2, 2, 2, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {5: [1, 0, 1], 6: [2, 0, 2], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 622089, 1119744), (3, 4), None, (3, 3, 3, 3, 3, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {5: [1, 0, 1], 6: [2, 0, 2], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 622089, 1119744), (3, 4), None, (3, 3, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 622089, 1119744), (3, 4), None, (3, 3, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 62217, 1119744), (3, 4), None, (2, 2, 2, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {5: [1, 0, 1], 6: [2, 0, 2], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 62217, 1119744), (3, 4), None, (3, 3, 3, 3, 3, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {5: [1, 0, 1], 6: [2, 0, 2], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 62217, 1119744), (3, 4), None, (3, 3, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 62217, 1119744), (3, 4), None, (3, 3, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 746505, 1119744), (4,), None, (2, 2, 2, 3, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 746505, 1119744), (4,), None, (3, 3, 3, 3, 3, 3, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 746505, 1119744), (4,), None, (3, 3, 3, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 746505, 1119744), (4,), None, (3, 3, 3, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 746505, 1119744), (4,), None, (4, 4, 4, 4, 4, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 9, 1119744), (), None, (2, 2, 2, 3, 3, 4, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [2, 0, 2], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 9, 1119744), (), None, (3, 3, 3, 3, 3, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [2, 0, 2], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 9, 1119744), (), None, (3, 3, 3, 4, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {8: [1, 0, 1], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 9, 1119744), (), None, (3, 3, 3, 4, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {8: [1, 0, 1], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 9, 1119744), (), None, (4, 4, 4, 4, 4, 4, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {8: [1, 0, 1], 9: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 995337, 1119744), (3,), None, (2, 2, 2, 3, 4, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 995337, 1119744), (3,), None, (3, 3, 3, 3, 3, 4, 5, 6))
+  4 splits, 0 alive; by |Y| (splits, alive, skipped): {6: [1, 0, 1], 7: [2, 0, 2], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 995337, 1119744), (3,), None, (3, 3, 4, 4, 4, 4, 4, 6))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+state (('M', 3, 995337, 1119744), (3,), None, (3, 3, 4, 4, 5, 5, 5, 5))
+  2 splits, 0 alive; by |Y| (splits, alive, skipped): {7: [1, 0, 1], 8: [1, 0, 1]} (0.0 s)
+
+TOTAL alive splits: 0

@@ -1,0 +1,32 @@
+== E1 certified partial quotients of log_2 3: 25384 (from 26,000 digits, two precision runs agree, interval-end CFs agree)
+   first 30: [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3, 1, 1, 15, 1, 9, 2, 5, 7, 1, 1, 4, 8]
+   largest partial quotients (index: value, side of the spike = side of convergent index-1):
+     a_21150  =  59599   q_(i-1) ~ 10^10853.9   side 2L>3U   Q_free = 13044.400
+     a_18287  =  24477   q_(i-1) ~ 10^9387.2   side 3U>2L   Q_free = 5357.437
+     a_4312   =   8228   q_(i-1) ~ 10^2234.2   side 2L>3U   Q_free = 1800.918
+     a_11589  =   7379   q_(i-1) ~ 10^5951.8   side 3U>2L   Q_free = 1615.112
+     a_2764   =   4878   q_(i-1) ~ 10^1407.1   side 2L>3U   Q_free = 1067.942
+     a_15121  =   4305   q_(i-1) ~ 10^7779.7   side 3U>2L   Q_free = 942.490
+     a_10520  =   3834   q_(i-1) ~ 10^5412.7   side 2L>3U   Q_free = 839.401
+     a_23257  =   3686   q_(i-1) ~ 10^11934.9   side 3U>2L   Q_free = 806.839
+     a_528    =   3308   q_(i-1) ~ 10^272.4   side 2L>3U   Q_free = 724.388
+     a_3392   =   3095   q_(i-1) ~ 10^1736.0   side 2L>3U   Q_free = 677.601
+     a_14382  =   2931   q_(i-1) ~ 10^7398.5   side 2L>3U   Q_free = 641.786
+     a_22907  =   2776   q_(i-1) ~ 10^11776.1   side 3U>2L   Q_free = 607.857
+     a_24625  =   2730   q_(i-1) ~ 10^12629.3   side 3U>2L   Q_free = 597.784
+     a_330    =   2436   q_(i-1) ~ 10^167.4   side 2L>3U   Q_free = 533.339
+     a_6541   =   2319   q_(i-1) ~ 10^3383.1   side 3U>2L   Q_free = 507.862
+   record on 2L>3U: Q_free = 13044.4003 at convergent k = 21149 (a_(k+1) = 59599, q ~ 10^10853.9)
+   record on 3U>2L: Q_free = 5357.4370 at convergent k = 18286 (a_(k+1) = 24477, q ~ 10^9387.2)
+   check of the 8,228 quotient (a_4312): Q_free = 1800.9177 on 2L>3U (alpha = 8228.3704)
+   records of Q_free on 2^L>3^U in order of k:
+     k =      1  a_(k+1) =      1  Q_free = 0.372
+     k =      3  a_(k+1) =      2  Q_free = 0.753
+     k =     13  a_(k+1) =     55  Q_free = 12.344
+     k =    217  a_(k+1) =    100  Q_free = 21.977
+     k =    229  a_(k+1) =    964  Q_free = 211.082
+     k =    329  a_(k+1) =   2436  Q_free = 533.339
+     k =    527  a_(k+1) =   3308  Q_free = 724.388
+     k =   2763  a_(k+1) =   4878  Q_free = 1067.942
+     k =   4311  a_(k+1) =   8228  Q_free = 1800.918
+     k =  21149  a_(k+1) =  59599  Q_free = 13044.400

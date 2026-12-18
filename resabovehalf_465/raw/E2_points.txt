@@ -1,0 +1,17 @@
+5/4: point trees for 52 non-integer and 9 integer exact starts, lengths 0..12: mismatches with the formula = 0
+   the born point -1/2 (bottom edge 0 read with e = q/2): counts [1, 2, 4, 8, 16, 32, 64, 128]... rho_pt = 2
+9/8: point trees for 49 non-integer and 12 integer exact starts, lengths 0..7: mismatches with the formula = 0
+   the born point -1/2 (bottom edge 0 read with e = q/2): counts [1, 4, 16, 64, 256, 1024, 4096, 16384]... rho_pt = 4
+7/4: point trees for 52 non-integer and 9 integer exact starts, lengths 0..12: mismatches with the formula = 0
+   the born point -1/2 (bottom edge 0 read with e = q/2): counts [1, 2, 4, 8, 16, 32, 64, 128]... rho_pt = 2
+3/2: point trees for 51 non-integer and 10 integer exact starts, lengths 0..30: mismatches with the formula = 0
+   the born point -1/2 (bottom edge 0 read with e = q/2): counts [1, 1, 1, 1, 1, 1, 1, 1]... rho_pt = 1
+5/4 drip to N = 14 (11.0 s): ratio 1.643045; open growth 2.5200 vs rho_pt 2
+   last increment ratios: 0.7089, 0.7655, 0.7052, 0.7037, 0.7653, 0.7860   (predicted limit q/p = 0.8000)
+   geometric-tail estimate with factor q/p: 1.65767
+9/8 drip to N = 8 (17.3 s): ratio 1.260106; open growth 4.8079 vs rho_pt 4
+   last increment ratios: 0.3405, 0.5193, 0.6013, 0.7029, 0.6530, 0.7454   (predicted limit q/p = 0.8889)
+   geometric-tail estimate with factor q/p: 1.30255
+7/4 drip to N = 11 (7.4 s): ratio 1.143333; open growth 3.4974 vs rho_pt 2
+   last increment ratios: 0.8115, 0.8008, 0.6298, 0.6174, 0.6172, 0.5494   (predicted limit q/p = 0.5714)
+   geometric-tail estimate with factor q/p: 1.14618

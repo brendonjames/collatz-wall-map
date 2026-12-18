@@ -1,0 +1,59 @@
+A. snapshot of the real tree (SHA-256, size, mtime_ns), readonlygate472/ excluded
+   7651 files hashed (71 s)
+B. copy-on-temp (32 parallel readers)
+   copied 7654 files in 74 s; content byte-identical to the snapshot: True
+C. gate inside a private mount namespace (copy bound over the project path)
+   namespace exit 0, 173 s
+D. snapshot of the real tree again
+   real tree: 7651 files; changed 0, new 0, missing 0
+   the scratch copy, for the record: the suites rewrote 46 files, created 1, removed 0 (all only in the copy)
+      rewritten in copy: ballcov446/raw/verify.txt
+      rewritten in copy: beta5merge443/raw/verify.txt
+      rewritten in copy: beta5proof469/raw/verify.txt
+      rewritten in copy: carrydebt449/raw/verify.txt
+      rewritten in copy: coweight12_422/raw/E1_raysieve_3144960.json
+      rewritten in copy: coweight12full_453/raw/verify.txt
+      rewritten in copy: d18sieve471/raw/verify.txt
+      rewritten in copy: dbns64_442/raw/verify.txt
+      rewritten in copy: dbns64close_461/raw/verify.txt
+      rewritten in copy: detour17_463/raw/verify.txt
+      rewritten in copy: diversebeam468/raw/verify.txt
+      rewritten in copy: door5461_462/raw/verify.txt
+      rewritten in copy: floors54_452/raw/verify.txt
+      rewritten in copy: freecarry447/raw/verify.txt
+      rewritten in copy: halfk23full_464/raw/verify.txt
+      rewritten in copy: kappasum459/raw/verify.txt
+      rewritten in copy: key2audit400/raw/scoreboard_verify.txt
+      rewritten in copy: key3golden415/raw/alpha_B32.txt
+      rewritten in copy: key3golden415/raw/alpha_B32P.txt
+      rewritten in copy: key3golden415/raw/alpha_B52.txt
+      rewritten in copy: key3lca414/raw/harness.txt
+      rewritten in copy: key3lca414/raw/namescan.txt
+      rewritten in copy: key5arena450/raw/verify.txt
+      rewritten in copy: logoracle460/raw/verify.txt
+      rewritten in copy: masssplit445/raw/verify.txt
+      rewritten in copy: overlap458/raw/verify.txt
+      rewritten in copy: pairchain432/raw/E_analysis.txt
+      rewritten in copy: pairchain432/raw/P0_kernel.txt
+      rewritten in copy: pairtrans470/raw/verify.txt
+      rewritten in copy: parkfree467/raw/verify.txt
+      rewritten in copy: r5zero451/raw/verify.txt
+      rewritten in copy: reach65537_456/raw/P0_reach.json
+      rewritten in copy: reach65537_456/raw/verify.txt
+      rewritten in copy: resabovehalf_465/raw/verify.txt
+      rewritten in copy: signalign448/raw/verify.txt
+      rewritten in copy: sixbitw3_457/raw/verify.txt
+      rewritten in copy: softtree441/raw/verify.txt
+      rewritten in copy: swapgap466/raw/verify.txt
+      rewritten in copy: tankdisp435/raw/E2_lookahead.txt
+      rewritten in copy: tankdisp435/raw/P0_analysis.txt
+      rewritten in copy: twobit10split_454/raw/verify.txt
+      rewritten in copy: twobit8inhom_455/raw/verify.txt
+      rewritten in copy: woodshop444/raw/CTRL_harness_selftest.txt
+      rewritten in copy: woodshop444/raw/P0_namescan.txt
+      rewritten in copy: woodshop444/raw/verify.txt
+      rewritten in copy: wordrad440/raw/P0_splits.txt
+      created in copy:   pairtrans470/scripts/verify470_doctored.py
+   bytecode in the real tree: 103 pre-existing .pyc entries, 0 new
+E. comparer self-test: one-byte edit caught ['f3'], timestamp-only touch caught ['f1'] -> OK
+CLEAN GATE: 1258 / 1258 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x3 -> PASSED  (395 s)

@@ -1,0 +1,118 @@
+== full chain T=52, 9323 L=72 parent cells (Bw<=50), batches of 10, ordered by bound
+batch 0..9 (bounds [38, 40, 42]): CLEARED t=42s
+   L48: surv 128 | min-hist 38:1 40:3 42:4 44:1 46:1
+   L54: surv 13323 | min-hist 38:2 40:4 42:11 44:12 46:19 48:31 50:49
+   L78: surv 2283 | min-hist 48:663 50:1620 52:5560 54:3372 56:2108
+   L108: surv 0 | min-hist 62:16 64:76 66:287 68:633 70:757 72:460 74:54
+batch 10..19 (bounds [42]): CLEARED t=49s
+   L48: surv 137 | min-hist 42:7 44:2 46:1
+   L54: surv 13996 | min-hist 42:24 44:15 46:23 48:36 50:39
+   L78: surv 0 | min-hist 52:4154 54:7151 56:2691
+batch 20..29 (bounds [42]): CLEARED t=85s
+   L48: surv 107 | min-hist 42:7 44:1 46:2
+   L54: surv 10150 | min-hist 42:14 44:12 46:25 48:25 50:31
+   L78: surv 1906 | min-hist 48:868 50:1038 52:2679 54:3660 56:1058 58:847
+   L108: surv 0 | min-hist 56:9 60:14 62:27 64:91 66:173 68:386 70:508 72:574 74:124
+batch 30..39 (bounds [42, 44]): CLEARED t=130s
+   L48: surv 116 | min-hist 42:4 44:6
+   L54: surv 11774 | min-hist 42:5 44:25 46:23 48:23 50:40
+   L78: surv 2379 | min-hist 48:704 50:1675 52:4702 56:4423 58:270
+   L108: surv 0 | min-hist 62:24 64:128 66:345 68:544 70:759 72:368 74:175 76:34 78:2
+batch 40..49 (bounds [44]): CLEARED t=156s
+   L48: surv 101 | min-hist 44:6 46:3 48:1
+   L54: surv 10137 | min-hist 44:23 46:21 48:22 50:35
+   L78: surv 1343 | min-hist 50:1343 52:983 54:3762 56:3863 58:138 60:48
+   L108: surv 0 | min-hist 62:6 64:72 66:141 68:349 70:398 72:319 74:53 76:5
+batch 50..59 (bounds [44]): CLEARED t=204s
+   L48: surv 111 | min-hist 44:8 46:1 48:1
+   L54: surv 10024 | min-hist 44:21 46:21 48:19 50:50
+   L78: surv 2943 | min-hist 50:2943 52:2827 54:2456 56:768 58:1030
+   L108: surv 0 | min-hist 62:40 64:81 66:319 68:840 70:1033 72:584 74:46
+batch 60..69 (bounds [44]): CLEARED t=223s
+   L48: surv 92 | min-hist 44:7 46:2 48:1
+   L54: surv 6051 | min-hist 44:19 46:12 48:25 50:36
+   L78: surv 1094 | min-hist 50:1094 52:690 54:1887 56:2168 58:212
+   L108: surv 0 | min-hist 64:6 66:59 68:125 70:335 72:326 74:229 76:14
+batch 70..79 (bounds [44]): CLEARED t=227s
+   L48: surv 100 | min-hist 44:9 46:1
+   L54: surv 8005 | min-hist 44:25 46:17 48:24 50:34
+   L78: surv 0 | min-hist 52:4843 54:1047 56:1993 58:122
+batch 80..89 (bounds [44]): CLEARED t=280s
+   L48: surv 112 | min-hist 44:9 46:1
+   L54: surv 9076 | min-hist 44:26 46:20 48:29 50:37
+   L78: surv 2816 | min-hist 48:616 50:792 52:521 54:2547 56:3517 58:1024 62:59
+   L108: surv 0 | min-hist 58:5 62:5 64:80 66:249 68:613 70:1037 72:697 74:130
+batch 90..99 (bounds [44]): CLEARED t=323s
+   L48: surv 90 | min-hist 44:9 48:1
+   L54: surv 5528 | min-hist 44:19 46:16 48:21 50:34
+   L78: surv 2078 | min-hist 48:646 50:1432 52:1132 54:440 56:1361 58:283 60:234
+   L108: surv 0 | min-hist 62:7 64:16 66:83 68:248 70:415 72:762 74:472 76:75
+batch 100..109 (bounds [44]): CLEARED t=328s
+   L48: surv 104 | min-hist 44:8 46:1 48:1
+   L54: surv 8748 | min-hist 44:18 46:16 48:31 50:39
+   L78: surv 0 | min-hist 52:3880 54:4552 56:120 58:196
+batch 110..119 (bounds [44]): CLEARED t=332s
+   L48: surv 89 | min-hist 44:8 46:1 50:1
+   L54: surv 6224 | min-hist 44:17 46:13 48:25 50:34
+   L78: surv 0 | min-hist 52:2917 54:2721 56:586
+batch 120..129 (bounds [44]): CLEARED t=352s
+   L48: surv 135 | min-hist 44:9 46:1
+   L54: surv 14970 | min-hist 44:35 46:23 48:31 50:46
+   L78: surv 491 | min-hist 50:491 52:9158 54:5139 56:182
+   L108: surv 0 | min-hist 66:32 68:22 70:60 72:143 74:135 76:86 78:13
+batch 130..139 (bounds [44]): CLEARED t=381s
+   L48: surv 107 | min-hist 44:8 46:1 48:1
+   L54: surv 8011 | min-hist 44:25 46:12 48:35 50:35
+   L78: surv 1320 | min-hist 50:660 52:1114 54:2283 56:3183 58:566 60:205
+   L108: surv 0 | min-hist 64:24 66:39 68:78 70:261 72:432 74:309 76:156 78:21
+batch 140..149 (bounds [44]): CLEARED t=386s
+   L48: surv 99 | min-hist 44:8 46:2
+   L54: surv 8252 | min-hist 44:20 46:18 48:25 50:36
+   L78: surv 0 | min-hist 52:3267 54:3548 56:1186 58:251
+batch 150..159 (bounds [44]): CLEARED t=391s
+   L48: surv 96 | min-hist 44:10
+   L54: surv 7318 | min-hist 44:24 46:11 48:29 50:32
+   L78: surv 0 | min-hist 52:2956 54:1577 56:2410 58:375
+batch 160..169 (bounds [44]): CLEARED t=481s
+   L48: surv 130 | min-hist 44:10
+   L54: surv 14686 | min-hist 44:28 46:22 48:32 50:48
+   L78: surv 4890 | min-hist 50:4890 52:4402 54:3710 56:941 58:743
+   L108: surv 0 | min-hist 58:24 60:42 62:118 64:420 66:960 68:1406 70:1394 72:470 74:56
+batch 170..179 (bounds [44, 46]): CLEARED t=489s
+   L48: surv 129 | min-hist 44:6 46:4
+   L54: surv 11840 | min-hist 44:14 46:43 48:28 50:44
+   L78: surv 0 | min-hist 52:3099 54:4675 56:4066
+batch 180..189 (bounds [46]): CLEARED t=569s
+   L48: surv 125 | min-hist 46:10
+   L54: surv 13910 | min-hist 46:62 48:36 50:27
+   L78: surv 3785 | min-hist 50:3785 54:6066 56:4059
+   L108: surv 0 | min-hist 58:9 62:44 64:155 66:272 68:652 70:1131 72:865 74:533 76:118 78:6
+batch 190..199 (bounds [46]): CLEARED t=578s
+   L48: surv 101 | min-hist 46:8 48:1 50:1
+   L54: surv 8799 | min-hist 46:38 48:22 50:41
+   L78: surv 148 | min-hist 50:148 52:3114 54:4247 56:1222 58:68
+   L108: surv 0 | min-hist 64:2 66:5 68:3 70:22 72:31 74:40 76:37 78:8
+batch 200..209 (bounds [46]): CLEARED t=650s
+   L48: surv 137 | min-hist 46:10
+   L54: surv 13019 | min-hist 46:66 48:30 50:41
+   L78: surv 3299 | min-hist 50:3299 52:2164 54:1152 56:5093 58:1311
+   L108: surv 0 | min-hist 60:23 62:22 64:81 66:362 68:798 70:1183 72:656 74:163 76:11
+batch 210..219 (bounds [46]): CLEARED t=705s
+   L48: surv 158 | min-hist 46:10
+   L54: surv 17668 | min-hist 46:73 48:47 50:38
+   L78: surv 2178 | min-hist 50:2178 52:5461 54:9895 58:134
+   L108: surv 0 | min-hist 62:9 64:69 66:177 68:498 70:721 72:596 74:99 76:9
+batch 220..229 (bounds [46]): CLEARED t=714s
+   L48: surv 139 | min-hist 46:10
+   L54: surv 14801 | min-hist 46:50 48:36 50:53
+   L78: surv 0 | min-hist 52:9400 54:4491 56:910
+batch 230..239 (bounds [46]): CLEARED t=720s
+   L48: surv 117 | min-hist 46:10
+   L54: surv 8587 | min-hist 46:53 48:28 50:36
+   L78: surv 0 | min-hist 52:1262 54:2136 56:5189
+batch 240..249 (bounds [46]): CLEARED t=787s
+   L48: surv 83 | min-hist 46:10
+   L54: surv 6619 | min-hist 46:36 48:17 50:30
+   L78: surv 3243 | min-hist 48:974 50:2269 52:493 54:1709 56:456 58:718
+   L108: surv 0 | min-hist 62:67 64:81 66:190 68:532 70:1004 72:997 74:342 76:26 78:4
+== stopped: 250 of 9323 parents processed, 250 certified >= 52, elapsed 787s

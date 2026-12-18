@@ -1,0 +1,5 @@
+B5 [mode carry, cap 2^4] (p, q, a) = (5, 4, 2), lam = 5/4: steps 5000 (burn 500), line size 2000..6000, seed 1
+   snapshots 4500, mean pieces 3661, neighbour pairs 16471561
+   FAMILY FACTOR (kernel, model geometry) = 0.9468
+   band shares of (factor - 1): bite -0.0753 (4441496 pairs), seesaw -0.2129 (6591334), resonance +0.2350 (5438731)
+   commonest piece lengths (post-cut, first 50 per step): 0.15:24545, 0.1875:12247, 0.0875:7835, 0.4:6403, 0.234375:6097, 0.109375:5925, 0.2125:5728, 0.136719:3909

@@ -1,0 +1,4 @@
+units 1223, pair sums 746159, M = 2^10 3^5 = 248832, 342 distinct unit residues, max residue cost 4
+setup units 1223 pairsums 746159 M 248832 residues 342 maxcost 4
+n 61 residue_lower_bound 3
+n 61 k 8 REFUTED nodes 727382971 (117.1 s)

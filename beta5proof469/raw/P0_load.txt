@@ -1,0 +1,49 @@
+p = 5: exact U(t) known to t = 32; U(32)/2^32 = 0.784796
+   t | actual M_t | trivial min-load bound | birthday load bound (A = 1) | M_t / birthday
+      16 | 847 | 48906 | 4270 | 0.1983
+      17 | 1586 | 100485 | 8909 | 0.1780
+      18 | 2925 | 197969 | 15619 | 0.1873
+      19 | 5466 | 403739 | 31150 | 0.1755
+      20 | 10211 | 803965 | 59245 | 0.1724
+      21 | 19111 | 1624121 | 111655 | 0.1712
+      22 | 35789 | 3279127 | 233158 | 0.1535
+      23 | 66938 | 6546185 | 411985 | 0.1625
+      24 | 125777 | 13192059 | 835777 | 0.1505
+      25 | 235919 | 26456501 | 1569149 | 0.1503
+      26 | 444711 | 53002852 | 3012466 | 0.1476
+      27 | 838153 | 107296244 | 6176937 | 0.1357
+      28 | 1581603 | 213263148 | 11138804 | 0.1420
+      29 | 2987673 | 432558221 | 23045584 | 0.1296
+      30 | 5642924 | 859816027 | 42379055 | 0.1332
+      31 | 10688936 | 1735126074 | 83151248 | 0.1285
+   crossing x* = 0.42335, exponent H(x*) = 0.98298: birthday bound B(t) ~ poly * 2^(0.98298 t), so mu_p(t) = B/2^t ~ 0.98827^t  (CONDITIONAL on A bounded)
+   tail test from t0 = 32: sum_(s>=t0) B(s)/2^(s+1) with trivial = 2925  vs  U(t0)/2^t0 = 0.7848  -> does not close
+   tail test from t0 = 32: sum_(s>=t0) B(s)/2^(s+1) with birthday A=1.0 = 0.9271  vs  U(t0)/2^t0 = 0.7848  -> does not close
+   tail test from t0 = 32: sum_(s>=t0) B(s)/2^(s+1) with birthday A=0.5 = 0.4636  vs  U(t0)/2^t0 = 0.7848  -> CLOSES
+   tail test from t0 = 32: sum_(s>=t0) B(s)/2^(s+1) with birthday A=0.1 = 0.09271  vs  U(t0)/2^t0 = 0.7848  -> CLOSES
+   largest uniform correlation constant that closes from t0 = 32: A* = 0.8465
+   measured U(t)/2^t at the end: 28:0.79564, 29:0.79270, 30:0.78991, 31:0.78729, 32:0.78480
+p = 7: exact U(t) known to t = 31; U(31)/2^31 = 0.784324
+   t | actual M_t | trivial min-load bound | birthday load bound (A = 1) | M_t / birthday
+      16 | 286 | 51350 | 1818 | 0.1573
+      17 | 492 | 104749 | 3487 | 0.1411
+      18 | 846 | 209312 | 6233 | 0.1357
+      19 | 1479 | 423650 | 10975 | 0.1348
+      20 | 2574 | 850524 | 20724 | 0.1242
+      21 | 4498 | 1721101 | 39073 | 0.1151
+      22 | 7922 | 3437641 | 67318 | 0.1177
+      23 | 13914 | 6949856 | 125145 | 0.1112
+      24 | 24629 | 13941834 | 244759 | 0.1006
+      25 | 43531 | 28039698 | 418103 | 0.1041
+      26 | 77387 | 56148324 | 765167 | 0.1011
+      27 | 137527 | 113285576 | 1482205 | 0.0928
+      28 | 244583 | 226409934 | 2623286 | 0.0932
+      29 | 437056 | 455720012 | 4726225 | 0.0925
+      30 | 781761 | 912849768 | 9061943 | 0.0863
+   crossing x* = 0.32348, exponent H(x*) = 0.90813: birthday bound B(t) ~ poly * 2^(0.90813 t), so mu_p(t) = B/2^t ~ 0.93830^t  (CONDITIONAL on A bounded)
+   tail test from t0 = 31: sum_(s>=t0) B(s)/2^(s+1) with trivial = 2927  vs  U(t0)/2^t0 = 0.7843  -> does not close
+   tail test from t0 = 31: sum_(s>=t0) B(s)/2^(s+1) with birthday A=1.0 = 0.0506  vs  U(t0)/2^t0 = 0.7843  -> CLOSES
+   tail test from t0 = 31: sum_(s>=t0) B(s)/2^(s+1) with birthday A=0.5 = 0.0253  vs  U(t0)/2^t0 = 0.7843  -> CLOSES
+   tail test from t0 = 31: sum_(s>=t0) B(s)/2^(s+1) with birthday A=0.1 = 0.00506  vs  U(t0)/2^t0 = 0.7843  -> CLOSES
+   largest uniform correlation constant that closes from t0 = 31: A* = 1
+   measured U(t)/2^t at the end: 27:0.78606, 28:0.78555, 29:0.78510, 30:0.78469, 31:0.78432

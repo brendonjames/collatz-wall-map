@@ -1,0 +1,38 @@
+== (b) cell-rigorous sup over [-1,0] of the slide ratio S_d0 (K = 400000 cells)
+   d0 = 2: sup S <= 0.837212 (slide +3^(d0-1)), 0.837212 (slide -3^(d0-1))   (min of R on the window >= 9.4115)
+   d0 = 3: sup S <= 0.781408 (slide +3^(d0-1)), 0.781408 (slide -3^(d0-1))   (min of R on the window >= 29.8852)
+   d0 = 4: sup S <= 0.756016 (slide +3^(d0-1)), 0.756016 (slide -3^(d0-1))   (min of R on the window >= 95.1840)
+   d0 = 5: sup S <= 0.743916 (slide +3^(d0-1)), 0.743916 (slide -3^(d0-1))   (min of R on the window >= 303.3834)
+   d0 = 6: sup S <= 0.737960 (slide +3^(d0-1)), 0.737960 (slide -3^(d0-1))   (min of R on the window >= 967.1582)
+   d0 = 7: sup S <= 0.734974 (slide +3^(d0-1)), 0.734974 (slide -3^(d0-1))   (min of R on the window >= 3083.3463)
+   => by (a), for EVERY d >= d0 and theta in [-1,0]:  R_d(theta +- 3^(d-1)) <= c R_d(theta) with c = the d0 row (PROVED, computer-assisted base).
+
+== (c) the band [inf, sup] of S_d on [-1,0] (dense points, 20001)
+   d =  1: [0.500000, 1.000000]  width 5.00e-01
+   d =  2: [0.661605, 0.837211]  width 1.76e-01  (width ratio 0.3512)
+   d =  3: [0.691213, 0.781407]  width 9.02e-02  (width ratio 0.5136)
+   d =  4: [0.709947, 0.756014]  width 4.61e-02  (width ratio 0.5108)
+   d =  5: [0.720413, 0.743914]  width 2.35e-02  (width ratio 0.5102)
+   d =  6: [0.725972, 0.737958]  width 1.20e-02  (width ratio 0.5100)
+   d =  7: [0.728860, 0.734973]  width 6.11e-03  (width ratio 0.5100)
+   d =  8: [0.730346, 0.733463]  width 3.12e-03  (width ratio 0.5100)
+   d =  9: [0.731107, 0.732696]  width 1.59e-03  (width ratio 0.5100)
+   d = 10: [0.731495, 0.732306]  width 8.11e-04  (width ratio 0.5100)
+   d = 11: [0.731694, 0.732107]  width 4.13e-04  (width ratio 0.5100)
+   d = 12: [0.731795, 0.732006]  width 2.11e-04  (width ratio 0.5100)
+   d = 13: [0.731847, 0.731954]  width 1.08e-04  (width ratio 0.5100)
+   d = 14: [0.731873, 0.731928]  width 5.48e-05  (width ratio 0.5100)
+   d = 15: [0.731887, 0.731915]  width 2.80e-05  (width ratio 0.5100)
+   d = 16: [0.731893, 0.731908]  width 1.43e-05  (width ratio 0.5100)
+   slide constant c3 = 0.731901 (+- 7.1e-06)
+
+== (d) the defect ratio from the eigenfunction: kappa(c) = max_[-1,0] [a h(theta/3) + c b h((theta-2)/3)] / (lambda max h)
+   c3 (limit)               c = 0.731901: kappa = 0.867292  at theta = -0.45394
+   rigorous base d0 = 2     c = 0.837212: kappa = 0.919072  at theta = -0.47363
+   rigorous base d0 = 3     c = 0.781408: kappa = 0.891571  at theta = -0.46348
+   rigorous base d0 = 4     c = 0.756016: kappa = 0.879104  at theta = -0.45866
+   rigorous base d0 = 5     c = 0.743916: kappa = 0.873174  at theta = -0.45630
+   rigorous base d0 = 6     c = 0.737960: kappa = 0.870257  at theta = -0.45513
+   rigorous base d0 = 7     c = 0.734974: kappa = 0.868796  at theta = -0.45455
+   c = 1 (ridge, sanity)    c = 1.000000: kappa = 1.000000  at theta = -0.50000
+   426 measured T_(d+1)[exact d] / T_(d+1)(2) = 0.86734 / 0.86730 / 0.86726 / 0.86732 (d = 11..14): kappa(c3) = 0.86729

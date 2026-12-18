@@ -1,0 +1,16 @@
+[PASS] 391/425 numbers: 65537 r=3 o=1 -> 1761, r=4 (o = 1 mod 3 mask) -> 8193 
+[PASS] exact-r any-mask reach == (0 if r >= 2) + sum_{1 <= w <= r} cyclic signed-NAF count N_w(n), all even n = 6..26, r = 1..6 
+[PASS] sum over w of cyclic signed NAF counts == 2^n + 1 for even n = 4..40 
+[PASS] n = 8: 257 cyclic NAFs map onto 257 distinct residues of 257 
+[PASS] n = 12: 4097 cyclic NAFs map onto 4097 distinct residues of 4097 
+[PASS] n = 16: 65537 cyclic NAFs map onto 65537 distinct residues of 65537 
+[PASS] 8193 = P_4,mod3(16); P_4,mod3(18) = 14047, P(20) = 22561 (not of the form 2^k + 1: the clean 2^13 + 1 is a coincidence at n = 16) 
+[PASS] 1761 = P_3,1(16) = 1 - 2n - n^2 + n^3/2 at n = 16 
+[PASS] every r <= 4 fit valid from n <= 8 and confirmed on independent n 
+[PASS] reach456 rerun agrees with reachpoly table at n = 8, 16 
+[PASS] K = 10 rerun: routes A and B agree (3,614,104 candidates) and match the archived run 
+[PASS] lethal control: planted pair (5, 8, 41, 100) with free tuple (12, 14, 17) passes both routes 
+[PASS] lethal control: planted pair (1001, 2, 3, 998) with free tuple (20, 33, 40) passes both routes 
+[PASS] K = 12: candidates 230815080 vs information law 2.308e+08 (ratio within 0.5%) 1.00000
+[PASS] K = 14: candidates 14771998052 vs information law 1.477e+10 (ratio within 0.5%) 0.99999
+TOTAL 15/15

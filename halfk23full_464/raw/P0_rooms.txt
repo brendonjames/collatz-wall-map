@@ -1,0 +1,34 @@
+P0.A exact ratios R(K) = nodes(K)/(4 3^(K-1)): (K = 23 from this build's complete run)
+   K=12: 1.4827671369   diff from K-1: +2.865e-03
+   K=13: 1.4810392875   diff from K-1: -1.728e-03
+   K=14: 1.4802806583   diff from K-1: -7.586e-04
+   K=15: 1.4802277100   diff from K-1: -5.295e-05
+   K=16: 1.4803531725   diff from K-1: +1.255e-04
+   K=17: 1.4801638434   diff from K-1: -1.893e-04
+   K=18: 1.4802259793   diff from K-1: +6.214e-05
+   K=19: 1.4802260910   diff from K-1: +1.116e-07
+   K=20: 1.4802099004   diff from K-1: -1.619e-05
+   K=21: 1.4802209538   diff from K-1: +1.105e-05
+   K=22: 1.4802198148   diff from K-1: -1.139e-06
+   K=23: 1.4802150719   diff from K-1: -4.743e-06
+P0.B birth census to K0 = 18: node counts equal 387 for every w <= 18: True
+   births of weight 2: 2 births, 2 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=1) = 0.613955 (n = 40: 0.613955)
+   births of weight 3: 5 births, 4 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=2) = 0.669662 (n = 40: 0.669662)
+   births of weight 4: 29 births, 6 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=3) = 1.024647 (n = 40: 1.024648)
+   births of weight 5: 120 births, 9 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=4) = 1.376872 (n = 40: 1.376872)
+   births of weight 6: 350 births, 13 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=5) = 1.415355 (n = 40: 1.415355)
+   births of weight 7: 1067 births, 17 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=6) = 1.443774 (n = 40: 1.443774)
+   births of weight 8: 3237 births, 20 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=7) = 1.464636 (n = 40: 1.464636)
+   births of weight 9: 9806 births, 23 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=8) = 1.483780 (n = 40: 1.483780)
+   births of weight 10: 29290 births, 24 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=9) = 1.484349 (n = 40: 1.484349)
+   births of weight 11: 87496 births, 27 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=10) = 1.479882 (n = 40: 1.479882)
+   births of weight 12: 262330 births, 29 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=11) = 1.480546 (n = 40: 1.480546)
+   births of weight 13: 787609 births, 32 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=12) = 1.481679 (n = 40: 1.481679)
+   births of weight 14: 2361434 births, 34 distinct rooms; share in the 34 biggest rooms 1.000000; P(K0=13) = 1.481228 (n = 40: 1.481228)
+   births of weight 15: 7080028 births, 38 distinct rooms; share in the 34 biggest rooms 0.999999; P(K0=14) = 1.480427 (n = 40: 1.480427)
+   births of weight 16: 21239708 births, 38 distinct rooms; share in the 34 biggest rooms 0.999999; P(K0=15) = 1.480346 (n = 40: 1.480346)
+   births of weight 17: 63723185 births, 43 distinct rooms; share in the 34 biggest rooms 0.999999; P(K0=16) = 1.480353 (n = 40: 1.480353)
+   births of weight 18: 191164907 births, 46 distinct rooms; share in the 34 biggest rooms 0.999999; P(K0=17) = 1.480263 (n = 40: 1.480263)
+   births of weight 19: 573484043 births, 48 distinct rooms; share in the 34 biggest rooms 0.999999; P(K0=18) = 1.480238 (n = 40: 1.480238)
+   all rooms ever seen (weights <= 19): 48; denominators of the rooms (log2): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+   the biggest rooms at weight 19 (x, share, C(x)): 1/2 (0.3333, 1.55105); 1/4 (0.2222, 0.77552); 3/8 (0.1481, 1.16328); 1/16 (0.0988, 0.19388); 3/32 (0.0659, 0.29082); 9/64 (0.0439, 0.43623); 27/128 (0.0293, 0.65435); 81/256 (0.0195, 0.98152); 243/512 (0.0130, 1.47228); 217/1024 (0.0087, 0.65738); 651/2048 (0.0058, 0.98606); 1953/4096 (0.0039, 1.47910)

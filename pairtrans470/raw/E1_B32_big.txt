@@ -1,0 +1,5 @@
+B32 [mode coin] (p, q, a) = (9, 8, 4), lam = 9/8: steps 5000 (burn 500), line size 8000..24000, seed 1
+   snapshots 4500, mean pieces 19798, neighbour pairs 89084547
+   FAMILY FACTOR (kernel, model geometry) = 0.9167
+   band shares of (factor - 1): bite +0.0137 (13173342 pairs), seesaw -0.2019 (46440770), resonance +0.1050 (29470435)
+   commonest piece lengths (post-cut, first 50 per step): 0.069444:5003, 0.078125:3748, 0.087891:2976, 0.098877:2358, 0.111237:1780, 0.194444:1685, 0.125141:1354, 0.21875:1067

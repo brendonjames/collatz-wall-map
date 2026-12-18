@@ -1,0 +1,66 @@
+339 chain re-run: tau = 3.22411181, per trit 0.897791; B_15 = 1885438.29
+One-trit-past-the-ridge caps (rigorous cells, N = 256 for n <= 10, 128 for n = 11, 12):
+   d   n   T_n[exact d]     ridge T_n(2)   ratio    T^(1/n)    per trit    vs 3.18809
+   2   3         32.2615         36.1944   0.8913   3.183428   0.892108   below
+   3   4        101.6956        115.5395   0.8802   3.175598   0.891010   below
+   4   5        322.0482        368.4681   0.8740   3.173834   0.890763   below
+   5   6       1022.9677       1174.8043   0.8708   3.174268   0.890824   below
+   6   7       3255.0298       3745.4602   0.8691   3.175364   0.890978   below
+   7   8      10366.9976      11940.9355   0.8682   3.176557   0.891145   below
+   8   9      33034.0044      38068.8589   0.8677   3.177655   0.891299   below
+   9  10     105287.8112     121367.0911   0.8675   3.178614   0.891433   below
+  10  11     335622.2485     386929.5654   0.8674   3.179436   0.891549   below
+  11  12    1069921.5116    1233567.3290   0.8673   3.180138   0.891647   below
+  12  13    3416933.4510    3939752.4258   0.8673   3.181174   0.891792   below
+  13  14   10906404.4615   12604765.1837   0.8653   3.181937   0.891899   below
+  14  15   34764418.4630   40464507.4380   0.8591   3.182309   0.891951   below
+  15  16  110732534.1835  130335985.7036   0.8496   3.182491   0.891977   below
+  16  17  354574969.7874             nan   nan   3.183640   0.892138   below
+  17  18  1129900966.6222             nan   nan   3.183807   0.892161   below
+  18  19  3604221114.6168             nan   nan   3.184125   0.892206   below
+Group constants C_g = max_{j in [n,2n)} W_j / tau_g^j, W_j = B_j (339 bound, exact V_j for j <= 15) for d <= 7, min(B_j, 2^(d+2) Tb(j-d-1)) for a depth-d group (born from <= 2 bases):
+  group <=7 : fiber n =  8, tau = 3.178656 (per trit 0.891439), C = 1.8333e-01
+  group 8   : fiber n =  9, tau = 3.177655 (per trit 0.891299), C = 3.5796e-02
+  group 9   : fiber n = 10, tau = 3.178614 (per trit 0.891433), C = 2.4534e-02
+  group 10  : fiber n = 11, tau = 3.179436 (per trit 0.891549), C = 1.5357e-02
+  group 11  : fiber n = 12, tau = 3.180138 (per trit 0.891647), C = 9.6157e-03
+  group 12  : fiber n = 13, tau = 3.181174 (per trit 0.891792), C = 6.1475e-03
+  group 13  : fiber n = 14, tau = 3.181937 (per trit 0.891899), C = 3.8701e-03
+  group 14  : fiber n = 15, tau = 3.182309 (per trit 0.891951), C = 2.4325e-03
+  group 15  : fiber n = 16, tau = 3.182491 (per trit 0.891977), C = 1.5294e-03
+  group 16  : fiber n = 17, tau = 3.183640 (per trit 0.892138), C = 9.5152e-04
+  group 17  : fiber n = 18, tau = 3.183807 (per trit 0.892161), C = 5.9752e-04
+  group 18  : fiber n = 19, tau = 3.184125 (per trit 0.892206), C = 3.7447e-04
+THEOREM (ell(beta) <= 8): V_m(beta) <= 3.4444e-01 * 3.178656^m for all m, so M_s(h) <= 6.8888e-01 * 0.794664^floor(s/2): per trit 0.891439  (tail ratio check m in [300,400]: 2.159e-01)
+THEOREM (ell(beta) <= 9): V_m(beta) <= 3.4444e-01 * 3.178656^m for all m, so M_s(h) <= 6.8888e-01 * 0.794664^floor(s/2): per trit 0.891439  (tail ratio check m in [300,400]: 2.403e-01)
+THEOREM (ell(beta) <= 10): V_m(beta) <= 3.4419e-01 * 3.179436^m for all m, so M_s(h) <= 6.8837e-01 * 0.794859^floor(s/2): per trit 0.891549  (tail ratio check m in [300,400]: 2.387e-01)
+THEOREM (ell(beta) <= 11): V_m(beta) <= 3.4396e-01 * 3.180138^m for all m, so M_s(h) <= 6.8792e-01 * 0.795035^floor(s/2): per trit 0.891647  (tail ratio check m in [300,400]: 2.330e-01)
+THEOREM (ell(beta) <= 12): V_m(beta) <= 3.4362e-01 * 3.181174^m for all m, so M_s(h) <= 6.8725e-01 * 0.795294^floor(s/2): per trit 0.891792  (tail ratio check m in [300,400]: 2.174e-01)
+THEOREM (ell(beta) <= 13): V_m(beta) <= 3.4338e-01 * 3.181937^m for all m, so M_s(h) <= 6.8675e-01 * 0.795484^floor(s/2): per trit 0.891899  (tail ratio check m in [300,400]: 2.062e-01)
+THEOREM (ell(beta) <= 14): V_m(beta) <= 3.4326e-01 * 3.182309^m for all m, so M_s(h) <= 6.8651e-01 * 0.795577^floor(s/2): per trit 0.891951  (tail ratio check m in [300,400]: 2.015e-01)
+THEOREM (ell(beta) <= 15): V_m(beta) <= 3.4320e-01 * 3.182491^m for all m, so M_s(h) <= 6.8639e-01 * 0.795623^floor(s/2): per trit 0.891977  (tail ratio check m in [300,400]: 1.996e-01)
+THEOREM (ell(beta) <= 16): V_m(beta) <= 3.4283e-01 * 3.183640^m for all m, so M_s(h) <= 6.8565e-01 * 0.795910^floor(s/2): per trit 0.892138  (tail ratio check m in [300,400]: 1.801e-01)
+THEOREM (ell(beta) <= 17): V_m(beta) <= 3.4277e-01 * 3.183807^m for all m, so M_s(h) <= 6.8554e-01 * 0.795952^floor(s/2): per trit 0.892161  (tail ratio check m in [300,400]: 1.779e-01)
+THEOREM (ell(beta) <= 18): V_m(beta) <= 3.4267e-01 * 3.184125^m for all m, so M_s(h) <= 6.8534e-01 * 0.796031^floor(s/2): per trit 0.892206  (tail ratio check m in [300,400]: 1.730e-01)
+  ell(beta) >= 9 (not covered by the L = 8 theorem): 2^9 classes of beta mod 3^9 = 3.9018% of all units
+  ell(beta) >= 10 (not covered by the L = 9 theorem): 2^10 classes of beta mod 3^10 = 2.6012% of all units
+  ell(beta) >= 11 (not covered by the L = 10 theorem): 2^11 classes of beta mod 3^11 = 1.7342% of all units
+  ell(beta) >= 12 (not covered by the L = 11 theorem): 2^12 classes of beta mod 3^12 = 1.1561% of all units
+  ell(beta) >= 13 (not covered by the L = 12 theorem): 2^13 classes of beta mod 3^13 = 0.7707% of all units
+  ell(beta) >= 14 (not covered by the L = 13 theorem): 2^14 classes of beta mod 3^14 = 0.5138% of all units
+  ell(beta) >= 15 (not covered by the L = 14 theorem): 2^15 classes of beta mod 3^15 = 0.3425% of all units
+  ell(beta) >= 16 (not covered by the L = 15 theorem): 2^16 classes of beta mod 3^16 = 0.2284% of all units
+  ell(beta) >= 17 (not covered by the L = 16 theorem): 2^17 classes of beta mod 3^17 = 0.1522% of all units
+  ell(beta) >= 18 (not covered by the L = 17 theorem): 2^18 classes of beta mod 3^18 = 0.1015% of all units
+  ell(beta) >= 19 (not covered by the L = 18 theorem): 2^19 classes of beta mod 3^19 = 0.0677% of all units
+Soundness on data (group d = 8, one 9-trit step, exact sums, 12 random beta): max W_(j+9)/(cap*W_j) = 0.2769  (must be <= 1)
+GLOBAL bound (every primitive h): V_m <= sum_(groups d <= 18) C_d tau_d^m + tail_m; tail = subtree of the single depth >= 19 base (mass <= 2^19 at level 19), chained with 339 caps.
+  m =   40: new global bound / 339 bound = 1.000e+00   (deep-tail share of the new bound 0.003)
+  m =   50: new global bound / 339 bound = 1.000e+00   (deep-tail share of the new bound 0.003)
+  m =  100: new global bound / 339 bound = 1.000e+00   (deep-tail share of the new bound 0.003)
+  m =  200: new global bound / 339 bound = 3.572e-01   (deep-tail share of the new bound 0.007)
+  m =  300: new global bound / 339 bound = 8.894e-02   (deep-tail share of the new bound 0.029)
+  m =  500: new global bound / 339 bound = 7.746e-03   (deep-tail share of the new bound 0.337)
+  m = 1000: new global bound / 339 bound = 2.617e-03   (deep-tail share of the new bound 0.998)
+  m = 2000: new global bound / 339 bound = 2.613e-03   (deep-tail share of the new bound 1.000)
+  asymptotically the rate is still the 339 rate 0.897791 (carried by the deep tail alone); what moved is the constant.

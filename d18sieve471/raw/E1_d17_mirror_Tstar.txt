@@ -1,0 +1,1 @@
+cands 239 ovf 83 Tstar_best 135 at m 79699774322057803 (T_cell 137) exact True Tcell_best 137 at m 79699774322057803

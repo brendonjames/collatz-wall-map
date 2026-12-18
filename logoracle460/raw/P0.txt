@@ -1,0 +1,7 @@
+== P0 the by-hand convergent theorem, checked on every certified convergent
+   constant 1/(6 ln2 ln3) = 0.2188663
+   identity |p_k - q_k theta| = 1/(q_k (alpha_(k+1) + q_(k-1)/q_k)) is used to get alpha from the measured gap; Q_free vs (alpha + q_(k-1)/q_k)/(6 ln2 ln3):
+   max |Q_free/prediction - 1| over 25374 convergents with q > 1000: 5.42e-04
+   rigorous floor Q_free >= a_(k+1) (1 - 2.9/q_k)/(6 ln2 ln3): violations among q_k > 10: 0
+   parity: side of convergent k is 2^p > 3^q exactly when k is odd: True (sign of p - q theta at full precision; exact 2^p vs 3^q for q <= 20000: 10 convergents, 0 off)
+   intermediate fractions (all r, every k): max Q_free on 2^L>3^U = 0.4344 {'k': 21176, 'r': 1, 'a': 2, 'logq10': 10872.821622844225, 'Ug': 0.5038503919445695}, on 3^U>2^L = 0.4349 {'k': 3239, 'r': 1, 'a': 2, 'logq10': 1661.4038721318154, 'Ug': 0.5032557044180092}

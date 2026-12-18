@@ -1,0 +1,15 @@
+slice [100e15, 101e15) lower : engine Tmax 120, overflow 1, cands+ovf 6, wall 44.279 s; best T_cell 122 (m 100521336371985376), best T* 118 (m 100591754688926989); T* exact in slice: True
+slice [100e15, 101e15) mirror: engine Tmax 120, overflow 1, cands+ovf 10, wall 43.590 s; best T_cell 125 (m 100540522642574919), best T* 119 (m 100540522642574919); T* exact in slice: True
+slice [225e15, 226e15) lower : engine Tmax 117, overflow 2, cands+ovf 7, wall 43.843 s; best T_cell 123 (m 225415388577993013), best T* 117 (m 225415388577993013); T* exact in slice: True
+slice [225e15, 226e15) mirror: engine Tmax 117, overflow 3, cands+ovf 5, wall 46.167 s; best T_cell 120 (m 225936322786312754), best T* 117 (m 225094341586252043); T* exact in slice: True
+slice [350e15, 351e15) lower : engine Tmax 117, overflow 6, cands+ovf 10, wall 44.105 s; best T_cell 125 (m 350489533105179870), best T* 120 (m 350489533105179870); T* exact in slice: True
+slice [350e15, 351e15) mirror: engine Tmax 117, overflow 3, cands+ovf 10, wall 44.175 s; best T_cell 122 (m 350772648994578479), best T* 117 (m 350772648994578479); T* exact in slice: True
+slice [475e15, 476e15) lower : engine Tmax 115, overflow 5, cands+ovf 5, wall 42.951 s; best T_cell 127 (m 475037742004182196), best T* 124 (m 475037742004182196); T* exact in slice: True
+slice [475e15, 476e15) mirror: engine Tmax 116, overflow 2, cands+ovf 5, wall 44.706 s; best T_cell 118 (m 475707511053877793), best T* 112 (m 475071549662678127); T* exact in slice: False
+slice [600e15, 601e15) lower : engine Tmax 116, overflow 5, cands+ovf 6, wall 43.611 s; best T_cell 127 (m 600966934409537872), best T* 125 (m 600966934409537872); T* exact in slice: True
+slice [600e15, 601e15) mirror: engine Tmax 115, overflow 7, cands+ovf 7, wall 43.617 s; best T_cell 137 (m 600147106252112889), best T* 134 (m 600147106252112889); T* exact in slice: True
+slice [725e15, 726e15) lower : engine Tmax 115, overflow 4, cands+ovf 4, wall 43.081 s; best T_cell 128 (m 725421152810001673), best T* 123 (m 725421152810001673); T* exact in slice: True
+slice [725e15, 726e15) mirror: engine Tmax 115, overflow 2, cands+ovf 2, wall 43.791 s; best T_cell 117 (m 725914809280975807), best T* 111 (m 725793878277915537); T* exact in slice: False
+slice [850e15, 851e15) lower : engine Tmax 115, overflow 5, cands+ovf 5, wall 44.175 s; best T_cell 125 (m 850260592616947469), best T* 121 (m 850260592616947469); T* exact in slice: True
+slice [850e15, 851e15) mirror: engine Tmax 115, overflow 6, cands+ovf 6, wall 44.386 s; best T_cell 124 (m 850431868333328330), best T* 120 (m 850431868333328330); T* exact in slice: True
+decade-18 lower bounds: T_cell >= 137 (m 600147106252112889, mir 1), T* >= 134 (m 600147106252112889, mir 1)

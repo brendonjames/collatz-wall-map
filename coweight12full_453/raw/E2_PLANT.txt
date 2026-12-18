@@ -1,0 +1,5 @@
+# co-weight s = 12, EFOLD 22; batching lemma: 6 base primes [73, 37, 19, 13, 7, 5] + 2 stage-36 lens primes + 2^4: all have 3-clock | 36 (asserted)
+  plant 1: c = 924188354026445366183, n = 7, D = 52, zeros [23, 24, 26, 28, 32, 39, 41, 43, 44, 49, 50, 51]: stage-36 ALIVE (2261 rows) base 15961207 [15.1s]
+  plant 2: c = 58872319498806255418373672038303925, n = 7, D = 78, zeros [41, 42, 45, 49, 50, 51, 53, 54, 60, 67, 73, 75]: stage-36 ALIVE (462 rows) base 39324933 [25.9s]
+  plant 3: c = 2736991492035587730975181, n = 6, D = 56, zeros [41, 42, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54]: stage-36 ALIVE (462 rows) base 980038 [7.8s]
+  plant 4: c = 234700968283263728637193969159, n = 6, D = 66, zeros [40, 41, 44, 45, 46, 47, 48, 56, 57, 58, 60, 62]: stage-36 ALIVE (462 rows) base 7467042 [11.6s]

@@ -1,0 +1,5 @@
+texcheck473 on seampaper473/BI_ENDED_CARRY_SEAM.tex
+   stats: {'chars': 42102, 'words': 6440, 'sections': 7, 'theorems': 14, 'tables': 7}
+   page estimate at 11pt, 1.1in margins: about 17.4 pages (430 words per page plus table space)
+   pdflatex: absent, structural validator used instead
+TEXCHECK PASSED

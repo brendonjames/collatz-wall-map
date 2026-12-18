@@ -1,0 +1,24 @@
+P0(i) hull law: 61380/61380 periodic-word fixed points (30 relays, p <= 10) lie in [-max(e3,e7), -min(e3,e7)]
+P0(ii) negative offset -> positive free fixed point -e in its own letter class: 27/27
+E2 sandwich (9/8)^t(y0+5)-5 <= y_t <= (9/8)^t(y0+9)-9 holds exactly at every surviving step (t <= 40), y0 < 2^16: 65535/65535
+E2 seam census, B32, y0 < 2^20: share of starts that survive to their last octal digit (L >= n), by binary weight w
+   w= 1: 0/20 = 0.00000
+   w= 2: 1/190 = 0.00526
+   w= 3: 1/1140 = 0.00088
+   w= 4: 2/4845 = 0.00041
+   w= 5: 3/15504 = 0.00019
+   w= 6: 2/38760 = 0.00005
+   w= 7: 8/77520 = 0.00010
+   w= 8: 12/125970 = 0.00010
+   w= 9: 15/167960 = 0.00009
+   w=10: 22/184756 = 0.00012
+   w=11: 23/167960 = 0.00014
+   w=12: 23/125970 = 0.00018
+   w=13: 17/77520 = 0.00022
+   w=14: 12/38760 = 0.00031
+   w=15: 5/15504 = 0.00032
+   w=16: 6/4845 = 0.00124
+   w=17: 3/1140 = 0.00263
+   w=18: 1/190 = 0.00526
+   w=19: 2/20 = 0.10000
+   w=20: 0/1 = 0.00000

@@ -1,0 +1,4 @@
+K 12 T 14 |S| 1761 pairs/side 4194304 buckets 2048 (avg 2048 Q per bucket) E 0 (real)
+route A (filter after join): probes 8589934592 candidates 230815080  29.47 s
+route B (filter inside join): probes 7386169344 candidates 230815080  5.02 s  (work ratio A/B 1.16)
+same candidate count: yes

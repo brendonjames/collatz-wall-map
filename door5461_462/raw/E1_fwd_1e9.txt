@@ -1,0 +1,46 @@
+N 1000000000 odd seeds 499999999 (x = 1 excluded) near-threshold 0 peaks above 2^64 0
+thresholds on D = log P: 0.0005 0.0007 0.00087 0.0009 0.001 0.002 0.01 0.1 0.182322
+door k 2 x 5 count 468845300 share 9.376906e-01 smallest_seed 3 maxD 2.256541127e-01 at 993 minD 6.453852114e-02 at 5 cumul: 0 0 0 0 0 0 0 28736171 305678684
+door k 3 x 21 count 1 share 2.000000e-09 smallest_seed 21 maxD 1.574835697e-02 at 21 minD 1.574835697e-02 at 21 cumul: 0 0 0 0 0 0 0 1 1
+door k 4 x 85 count 11879545 share 2.375909e-02 smallest_seed 75 maxD 1.129400662e-02 at 75 minD 3.913899321e-03 at 85 cumul: 0 0 0 0 0 0 11439756 11879545 11879545
+door k 5 x 341 count 18974050 share 3.794810e-02 smallest_seed 151 maxD 8.012504813e-03 at 4449 minD 9.770396478e-04 at 341 cumul: 0 0 0 0 18721 920084 18974050 18974050 18974050
+door k 6 x 1365 count 1 share 2.000000e-09 smallest_seed 1365 maxD 2.441704322e-04 at 1365 minD 2.441704322e-04 at 1365 cumul: 1 1 1 1 1 1 1 1 1
+door k 7 x 5461 count 40260 share 8.052000e-05 smallest_seed 5461 maxD 1.068172282e-04 at 7281 minD 6.103701897e-05 at 5461 cumul: 40260 40260 40260 40260 40260 40260 40260 40260 40260
+door k 8 x 21845 count 243231 share 4.864620e-04 smallest_seed 14563 maxD 1.173227961e-04 at 894831 minD 1.525890548e-05 at 21845 cumul: 243231 243231 243231 243231 243231 243231 243231 243231 243231
+door k 9 x 87381 count 1 share 2.000000e-09 smallest_seed 87381 maxD 3.814704542e-06 at 87381 minD 3.814704542e-06 at 87381 cumul: 1 1 1 1 1 1 1 1 1
+door k 10 x 349525 count 16291 share 3.258200e-05 smallest_seed 184111 maxD 8.268567022e-06 at 517227 minD 9.536747712e-07 at 349525 cumul: 16291 16291 16291 16291 16291 16291 16291 16291 16291
+door k 11 x 1398101 count 1067 share 2.134000e-06 smallest_seed 932067 maxD 5.960466254e-07 at 932067 minD 2.384186075e-07 at 1398101 cumul: 1067 1067 1067 1067 1067 1067 1067 1067 1067
+door k 12 x 5592405 count 1 share 2.000000e-09 smallest_seed 5592405 maxD 5.960464655e-08 at 5592405 minD 5.960464655e-08 at 5592405 cumul: 1 1 1 1 1 1 1 1 1
+door k 13 x 22369621 count 195 share 3.900000e-07 smallest_seed 13256071 maxD 9.369486902e-08 at 77409771 minD 1.490116130e-08 at 22369621 cumul: 195 195 195 195 195 195 195 195 195
+door k 14 x 89478485 count 55 share 1.100000e-07 smallest_seed 26512143 maxD 3.026798413e-08 at 26512143 minD 3.725290305e-09 at 89478485 cumul: 55 55 55 55 55 55 55 55 55
+door k 15 x 357913941 count 1 share 2.000000e-09 smallest_seed 357913941 maxD 9.313225750e-10 at 357913941 minD 9.313225750e-10 at 357913941 cumul: 1 1 1 1 1 1 1 1 1
+door7 dyadic profile j count soft<0.0009 soft<0.00087
+dy 1 odd 1 door7 0 ultra 0 ultra87 0
+dy 2 odd 2 door7 0 ultra 0 ultra87 0
+dy 3 odd 4 door7 0 ultra 0 ultra87 0
+dy 4 odd 8 door7 0 ultra 0 ultra87 0
+dy 5 odd 16 door7 0 ultra 0 ultra87 0
+dy 6 odd 32 door7 0 ultra 0 ultra87 0
+dy 7 odd 64 door7 0 ultra 0 ultra87 0
+dy 8 odd 128 door7 0 ultra 0 ultra87 0
+dy 9 odd 256 door7 0 ultra 0 ultra87 0
+dy 10 odd 512 door7 0 ultra 0 ultra87 0
+dy 11 odd 1024 door7 0 ultra 0 ultra87 0
+dy 12 odd 2048 door7 2 ultra 2 ultra87 2
+dy 13 odd 4096 door7 0 ultra 0 ultra87 0
+dy 14 odd 8192 door7 1 ultra 1 ultra87 1
+dy 15 odd 16384 door7 2 ultra 2 ultra87 2
+dy 16 odd 32768 door7 4 ultra 4 ultra87 4
+dy 17 odd 65536 door7 6 ultra 6 ultra87 6
+dy 18 odd 131072 door7 11 ultra 11 ultra87 11
+dy 19 odd 262144 door7 16 ultra 16 ultra87 16
+dy 20 odd 524288 door7 40 ultra 40 ultra87 40
+dy 21 odd 1048576 door7 91 ultra 91 ultra87 91
+dy 22 odd 2097152 door7 189 ultra 189 ultra87 189
+dy 23 odd 4194304 door7 343 ultra 343 ultra87 343
+dy 24 odd 8388608 door7 665 ultra 665 ultra87 665
+dy 25 odd 16777216 door7 1343 ultra 1343 ultra87 1343
+dy 26 odd 33554432 door7 2719 ultra 2719 ultra87 2719
+dy 27 odd 67108864 door7 5397 ultra 5397 ultra87 5397
+dy 28 odd 134217728 door7 10797 ultra 10797 ultra87 10797
+dy 29 odd 231564544 door7 18634 ultra 18634 ultra87 18634

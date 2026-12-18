@@ -1,0 +1,52 @@
+== split sieve, state period L = 124416, S = 9: t mod 1536; 2-adic mod 2^20; mode ('fixed', 1); distinctness ON
+primes (p, 2-clock, 3-clock, t-period): (257, 16, 256, 1), (65537, 32, 65536, 128), (1459, 486, 1458, 3), (2917, 972, 1458, 3), (746497, 7776, 23328, 3), (5038849, 10368, 11664, 3), (139969, 5832, 972, 1), (18433, 2304, 4608, 1), (1492993, 124416, 746496, 6)
+
+state (('M', 1, 23, 124416), (1,), None, (5, 7, 9, 9, 10, 11, 12, 14))
+  ALIVE X = [5, 7, 9, 10, 11, 12, 14], Y = [9]: 1 survivors, e.g. t = (0,), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10, 11, 12], Y = [9, 14]: 1 survivors, e.g. t = (0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10, 11, 14], Y = [9, 12]: 1 survivors, e.g. t = (0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10, 12, 14], Y = [9, 11]: 1 survivors, e.g. t = (0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 11, 12, 14], Y = [9, 10]: 1 survivors, e.g. t = (0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 11, 12, 14], Y = [9, 9]: 1 survivors, e.g. t = (0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 11, 12, 14], Y = [7, 9]: 1 survivors, e.g. t = (0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10, 11], Y = [9, 12, 14]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10, 12], Y = [9, 11, 14]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10, 14], Y = [9, 11, 12]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 11, 12], Y = [9, 10, 14]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 11, 14], Y = [9, 10, 12]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 12, 14], Y = [9, 10, 11]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 11, 12], Y = [9, 9, 14]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 11, 14], Y = [9, 9, 12]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 12, 14], Y = [9, 9, 11]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 11, 12, 14], Y = [9, 9, 10]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 11, 12], Y = [7, 9, 14]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 11, 14], Y = [7, 9, 12]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 12, 14], Y = [7, 9, 11]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 11, 12, 14], Y = [7, 9, 10]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 10, 11, 12, 14], Y = [7, 9, 9]: 1 survivors, e.g. t = (0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 10], Y = [9, 11, 12, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 11], Y = [9, 10, 12, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 12], Y = [9, 10, 11, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 9, 14], Y = [9, 10, 11, 12]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 11], Y = [9, 9, 12, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 12], Y = [9, 9, 11, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 10, 14], Y = [9, 9, 11, 12]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 11, 12], Y = [9, 9, 10, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 11, 14], Y = [9, 9, 10, 12]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 7, 12, 14], Y = [9, 9, 10, 11]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 11], Y = [7, 9, 12, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 12], Y = [7, 9, 11, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 10, 14], Y = [7, 9, 11, 12]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 11, 12], Y = [7, 9, 10, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 11, 14], Y = [7, 9, 10, 12]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 9, 12, 14], Y = [7, 9, 10, 11]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 10, 11, 12], Y = [7, 9, 9, 14]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 10, 11, 14], Y = [7, 9, 9, 12]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 10, 12, 14], Y = [7, 9, 9, 11]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  ALIVE X = [5, 11, 12, 14], Y = [7, 9, 9, 10]: 1 survivors, e.g. t = (0, 0, 0, 0), m mod 2^9 3^7 = 23, i = 1
+  128 splits, 42 alive; by |Y| (splits, alive, skipped): {1: [1, 1, 0], 2: [7, 6, 0], 3: [21, 15, 0], 4: [35, 20, 0], 5: [35, 0, 35], 6: [21, 0, 21], 7: [7, 0, 7], 8: [1, 0, 1]} (50.9 s)
+
+state (('M', 1, 62231, 124416), (1,), None, (5, 7, 9, 9, 10, 11, 12, 14))
+  128 splits, 0 alive; by |Y| (splits, alive, skipped): {1: [1, 0, 0], 2: [7, 0, 0], 3: [21, 0, 0], 4: [35, 0, 0], 5: [35, 0, 35], 6: [21, 0, 21], 7: [7, 0, 7], 8: [1, 0, 1]} (39.8 s)
+
+TOTAL alive splits: 42

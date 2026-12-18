@@ -1,0 +1,7 @@
+prime 65537: 2-clock 32, 3-clock 65536, 5-term reach (o in {0,3}) 27905 / 65537
+prime 257: 2-clock 16, 3-clock 256, 5-term reach (o in {0,3}) 257 / 257
+prime 5: 2-clock 4, 3-clock 4, 5-term reach (o in {0,3}) 5 / 5
+prime 17: 2-clock 8, 3-clock 16, 5-term reach (o in {0,3}) 17 / 17
+prime 41: 2-clock 20, 3-clock 8, 5-term reach (o in {0,3}) 41 / 41
+prime 193: 2-clock 96, 3-clock 16, 5-term reach (o in {0,3}) 193 / 193
+STEP 4096: sampled cells 147456; killed alone by 65537:84880 257:0 5:0 17:0 41:0 193:0; stage-1 survivors 62576 (0.4244); joint clock-32 survivors 18 (1.221e-04 of cells)

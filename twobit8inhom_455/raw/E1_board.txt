@@ -1,0 +1,34 @@
+== state period L = 31104 (389 class states sit at 31104, its fixed-i states at 124416); S = 9
+     257 2-clock     16 3-clock     256 t-period   2  2-clock divides 2^9 3^6: True  reads t: True
+   65537 2-clock     32 3-clock   65536 t-period 512  2-clock divides 2^9 3^6: True  reads t: True
+    1459 2-clock    486 3-clock    1458 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+    2917 2-clock    972 3-clock    1458 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+  746497 2-clock   7776 3-clock   23328 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+ 5038849 2-clock  10368 3-clock   11664 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+  139969 2-clock   5832 3-clock     972 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+   18433 2-clock   2304 3-clock    4608 t-period   4  2-clock divides 2^9 3^6: True  reads t: True
+ 1492993 2-clock 124416 3-clock  746496 t-period  24  2-clock divides 2^9 3^6: True  reads t: True
+      97 2-clock     48 3-clock      48 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+     577 2-clock    144 3-clock      48 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+     769 2-clock    384 3-clock      48 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+    1153 2-clock    288 3-clock     576 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+   26113 2-clock  13056 3-clock    4352 t-period  34  2-clock divides 2^9 3^6: False  reads t: True
+  414721 2-clock    160 3-clock   13824 t-period   4  2-clock divides 2^9 3^6: False  reads t: True
+   23041 2-clock    480 3-clock   11520 t-period  10  2-clock divides 2^9 3^6: False  reads t: True
+== state period L = 124416 (389 class states sit at 31104, its fixed-i states at 124416); S = 9
+     257 2-clock     16 3-clock     256 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+   65537 2-clock     32 3-clock   65536 t-period 128  2-clock divides 2^9 3^6: True  reads t: True
+    1459 2-clock    486 3-clock    1458 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+    2917 2-clock    972 3-clock    1458 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+  746497 2-clock   7776 3-clock   23328 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+ 5038849 2-clock  10368 3-clock   11664 t-period   3  2-clock divides 2^9 3^6: True  reads t: True
+  139969 2-clock   5832 3-clock     972 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+   18433 2-clock   2304 3-clock    4608 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+ 1492993 2-clock 124416 3-clock  746496 t-period   6  2-clock divides 2^9 3^6: True  reads t: True
+      97 2-clock     48 3-clock      48 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+     577 2-clock    144 3-clock      48 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+     769 2-clock    384 3-clock      48 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+    1153 2-clock    288 3-clock     576 t-period   1  2-clock divides 2^9 3^6: True  reads t: False
+   26113 2-clock  13056 3-clock    4352 t-period  17  2-clock divides 2^9 3^6: False  reads t: True
+  414721 2-clock    160 3-clock   13824 t-period   1  2-clock divides 2^9 3^6: False  reads t: False
+   23041 2-clock    480 3-clock   11520 t-period   5  2-clock divides 2^9 3^6: False  reads t: True

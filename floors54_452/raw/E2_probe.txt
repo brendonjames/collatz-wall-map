@@ -1,0 +1,8 @@
+== E2 probe: floors50_421's coweight421 at TH=48, L=108 mode, on the first of 421's 176 off-ray cells (c 1000608 t 44604)
+cell 1000608: stage0 nx 12
+  78: 3 (min 42)
+  48: 53751
+  54: 17782 (min 42)
+(L=108 stage on 17,782 residues x 551,853 lifts killed by the 300 s cap; 18 CPU-min spent, no verdict)
+At TH=44 the same cell carried 1 lift after L=78 and 154 after L=54; at TH=48 it carries 3 and 17,782: about 115x the L=108 work per cell.
+The 44..47 band of L=72 co-weight cells was never listed (405's sweep stopped at 43), so a D-48 certificate also needs a new L=72 sweep.

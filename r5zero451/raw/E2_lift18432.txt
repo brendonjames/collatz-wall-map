@@ -1,0 +1,2 @@
+class a = 0 mod 2304: lifts of the 4608 witness tested on all 18432 lenses: 0 survive []
+class a = 1152 mod 2304: lifts of the 4608 witness tested on all 18432 lenses: 0 survive []

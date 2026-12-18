@@ -1,0 +1,18 @@
+K 8 T 10 |S| 1761 pairs/side 16384 buckets 128 (avg 128 Q per bucket) E 0 (real)
+route A (filter after join): probes 2097152 candidates 55702  0.01 s
+route B (filter inside join): probes 28852224 candidates 55702  0.02 s  (work ratio A/B 0.07)
+same candidate count: yes
+K 10 T 12 |S| 1761 pairs/side 262144 buckets 512 (avg 512 Q per bucket) E 0 (real)
+route A (filter after join): probes 134217728 candidates 3614104  0.45 s
+route B (filter inside join): probes 461635584 candidates 3614104  0.28 s  (work ratio A/B 0.29)
+same candidate count: yes
+K 10 T 12 |S| 1761 pairs/side 262144 buckets 512 (avg 512 Q per bucket) E planted
+route A (filter after join): probes 134217728 candidates 3603783  0.45 s
+route B (filter inside join): probes 461635584 candidates 3603783  0.29 s  (work ratio A/B 0.29)
+same candidate count: yes
+planted pair passes: yes
+K 10 T 12 |S| 1761 pairs/side 262144 buckets 512 (avg 512 Q per bucket) E planted
+route A (filter after join): probes 134217728 candidates 3607322  0.47 s
+route B (filter inside join): probes 461635584 candidates 3607322  0.28 s  (work ratio A/B 0.29)
+same candidate count: yes
+planted pair passes: yes

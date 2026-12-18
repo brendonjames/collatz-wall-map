@@ -1,0 +1,5 @@
+E2.A eta in (0, 1): lifetime = first t with (3/2)^t eta >= 2/3, on every A/(2^a B) with a <= 5, the first 60 odd B coprime to 6: True  [PROVED: the orbit climbs by 3/2 and cannot jump [2/3, 1)]
+E2.B lift construction: for every one of the 333 odd B <= 999 coprime to 6, an N/B surviving >= 64 steps: failures 0; largest N has 74 bits (B = 547); bound N < 2^64 B + B
+   => NO finite lifetime ceiling exists for any fixed odd B (PROVED by the lift lemma; the construction is the certificate)
+E2.C census 1 <= N/B < 64, all odd B <= 999 coprime to 6: overall record 47 steps at 22313/805; top: 22313/805 (47), 28597/671 (36), 16270/613 (35), 20305/347 (34), 6575/461 (34), 27047/745 (34), 39509/757 (34), 7991/973 (34)
+   per-B max lifetime: min 5, median 25, max 47; mean over B 25.05; log2(63 B) at the median B = 14.9

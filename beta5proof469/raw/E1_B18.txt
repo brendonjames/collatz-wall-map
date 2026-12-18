@@ -1,0 +1,67 @@
+p = 3, step 17 -> 18: merges 3971 (kin-depth on 3000), near-miss pairs sampled 2460
+   kin depth j | merge pairs | near-miss pairs
+      2 | 1 | 0
+      3 | 0 | 5
+      4 | 0 | 8
+      5 | 1 | 12
+      6 | 10 | 32
+      7 | 11 | 49
+      8 | 45 | 54
+      9 | 75 | 88
+      10 | 82 | 144
+      11 | 254 | 189
+      12 | 355 | 260
+      13 | 478 | 326
+      14 | 713 | 397
+      15 | 585 | 432
+      16 | 389 | 458
+      17 | 1 | 6
+   kin-wall margin (j+1) - (i+1) log2 p, i = slot of the shared ancestor | merge pairs | near-miss pairs
+      behind | 0 | 76
+      0-4 | 70 | 256
+      4-8 | 829 | 659
+      >8 | 2101 | 1469
+   share with a common ancestor within 6 steps: merges 0.0040, near-miss 0.0232
+p = 5, step 17 -> 18: merges 1586 (kin-depth on 1586), near-miss pairs sampled 2255
+   kin depth j | merge pairs | near-miss pairs
+      4 | 1 | 0
+      6 | 1 | 1
+      7 | 5 | 7
+      8 | 10 | 14
+      9 | 15 | 15
+      10 | 4 | 35
+      11 | 57 | 60
+      12 | 93 | 113
+      13 | 173 | 151
+      14 | 227 | 212
+      15 | 254 | 374
+      16 | 354 | 541
+      17 | 392 | 732
+   kin-wall margin (j+1) - (i+1) log2 p, i = slot of the shared ancestor | merge pairs | near-miss pairs
+      behind | 0 | 42
+      0-4 | 5 | 60
+      4-8 | 138 | 181
+      >8 | 1443 | 1972
+   share with a common ancestor within 6 steps: merges 0.0013, near-miss 0.0004
+p = 7, step 17 -> 18: merges 492 (kin-depth on 492), near-miss pairs sampled 1338
+   kin depth j | merge pairs | near-miss pairs
+      3 | 1 | 0
+      5 | 1 | 2
+      6 | 0 | 1
+      7 | 5 | 4
+      8 | 0 | 6
+      9 | 8 | 10
+      10 | 3 | 19
+      11 | 20 | 39
+      12 | 16 | 54
+      13 | 41 | 91
+      14 | 86 | 159
+      15 | 91 | 182
+      16 | 115 | 341
+      17 | 105 | 430
+   kin-wall margin (j+1) - (i+1) log2 p, i = slot of the shared ancestor | merge pairs | near-miss pairs
+      behind | 0 | 40
+      0-4 | 5 | 87
+      4-8 | 56 | 166
+      >8 | 431 | 1045
+   share with a common ancestor within 6 steps: merges 0.0041, near-miss 0.0022

@@ -1,0 +1,15 @@
+s=100 mir=0 done at 45 s
+s=100 mir=1 done at 89 s
+s=225 mir=0 done at 133 s
+s=225 mir=1 done at 179 s
+s=350 mir=0 done at 223 s
+s=350 mir=1 done at 268 s
+s=475 mir=0 done at 311 s
+s=475 mir=1 done at 356 s
+s=600 mir=0 done at 400 s
+s=600 mir=1 done at 444 s
+s=725 mir=0 done at 487 s
+s=725 mir=1 done at 531 s
+s=850 mir=0 done at 576 s
+s=850 mir=1 done at 620 s
+ALLDONE

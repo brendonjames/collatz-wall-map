@@ -1,0 +1,4 @@
+mir 1 range 100 999 closed 0 Tmax 23 overflow 0 nodes 222
+hist 0 0 225 113 112 113 84 64 51 34 15 12 9 4 7 6 4 1 0 1 0 2 0 1
+champion 107
+mode 1 pruned0 33 glued 9 phiTies 0 singles 50 wall 0.000

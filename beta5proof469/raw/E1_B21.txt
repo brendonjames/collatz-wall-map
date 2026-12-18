@@ -1,0 +1,72 @@
+p = 3, step 20 -> 21: merges 25479 (kin-depth on 3000), near-miss pairs sampled 3000
+   kin depth j | merge pairs | near-miss pairs
+      3 | 0 | 3
+      4 | 0 | 9
+      5 | 1 | 12
+      6 | 4 | 29
+      7 | 0 | 46
+      8 | 6 | 50
+      9 | 11 | 88
+      10 | 17 | 138
+      11 | 57 | 158
+      12 | 108 | 204
+      13 | 146 | 216
+      14 | 291 | 207
+      15 | 407 | 221
+      16 | 537 | 321
+      17 | 606 | 379
+      18 | 502 | 435
+      19 | 306 | 483
+      20 | 1 | 1
+   kin-wall margin (j+1) - (i+1) log2 p, i = slot of the shared ancestor | merge pairs | near-miss pairs
+      behind | 0 | 89
+      0-4 | 18 | 300
+      4-8 | 419 | 685
+      >8 | 2563 | 1926
+   share with a common ancestor within 6 steps: merges 0.0017, near-miss 0.0177
+p = 5, step 20 -> 21: merges 10211 (kin-depth on 3000), near-miss pairs sampled 3000
+   kin depth j | merge pairs | near-miss pairs
+      7 | 3 | 6
+      8 | 2 | 13
+      9 | 3 | 18
+      10 | 1 | 24
+      11 | 19 | 43
+      12 | 32 | 65
+      13 | 67 | 90
+      14 | 128 | 138
+      15 | 160 | 136
+      16 | 283 | 201
+      17 | 371 | 300
+      18 | 567 | 433
+      19 | 655 | 643
+      20 | 709 | 890
+   kin-wall margin (j+1) - (i+1) log2 p, i = slot of the shared ancestor | merge pairs | near-miss pairs
+      behind | 0 | 39
+      0-4 | 2 | 65
+      4-8 | 93 | 179
+      >8 | 2905 | 2717
+   share with a common ancestor within 6 steps: merges 0.0000, near-miss 0.0000
+p = 7, step 20 -> 21: merges 2574 (kin-depth on 2574), near-miss pairs sampled 2113
+   kin depth j | merge pairs | near-miss pairs
+      3 | 1 | 0
+      5 | 1 | 0
+      7 | 5 | 8
+      8 | 0 | 4
+      9 | 8 | 9
+      10 | 3 | 27
+      11 | 20 | 22
+      12 | 16 | 33
+      13 | 47 | 47
+      14 | 106 | 61
+      15 | 132 | 93
+      16 | 218 | 163
+      17 | 383 | 238
+      18 | 468 | 322
+      19 | 575 | 511
+      20 | 591 | 575
+   kin-wall margin (j+1) - (i+1) log2 p, i = slot of the shared ancestor | merge pairs | near-miss pairs
+      behind | 0 | 65
+      0-4 | 5 | 59
+      4-8 | 103 | 139
+      >8 | 2466 | 1850
+   share with a common ancestor within 6 steps: merges 0.0008, near-miss 0.0000

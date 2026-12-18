@@ -1,0 +1,4 @@
+K 14 T 16 |S| 1761 pairs/side 67108864 buckets 8192 (avg 8192 Q per bucket) E 0 (real)
+route A (filter after join): probes 0 candidates 0  0.00 s
+route B (filter inside join): probes 118178709504 candidates 14771998052  82.02 s  (work ratio A/B 0.00)
+route A skipped (NOA)

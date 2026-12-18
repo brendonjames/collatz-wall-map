@@ -1,0 +1,13 @@
+CLK = 3144960: 190 odd lenses below 3e+06 with ord_p(2) | M_ray; 45 see beyond the pins: [257, 449, 641, 1153, 2689, 3329, 3457, 4481, 4993, 7297, 7681, 8513, 9857, 10753, 15361, 23041, 23297, 26881, 32257, 49921]
+|Z| = 14, residues (-2, -2, -2, -1, -1) mod 393120, E = 1 mod 786240: 131072 lifted tuples, 0 survive; first killers {'1024': 98304, '257': 32669, '449': 99}
+|Z| = 14, residues (-1, -1, -1, 1, 2) mod 393120, E = 3 mod 786240: 131072 lifted tuples, 0 survive; first killers {'1024': 98304, '257': 32613, '449': 155}
+|Z| = 14, residues (0, 0, 0, 0, 2) mod 393120, E = 3 mod 786240: 131072 lifted tuples, 0 survive; first killers {'1024': 98304, '257': 32658, '449': 110}
+|Z| = 14, residues (0, 1, 1, 1, 1) mod 393120, E = 3 mod 786240: 131072 lifted tuples, 0 survive; first killers {'1024': 98304, '257': 32625, '449': 143}
+|Z| = 14, residues (0, 1, 2, 3, 4) mod 393120, E = 5 mod 786240: 131072 lifted tuples, 0 survive; first killers {'1024': 98304, '257': 32633, '449': 131, '641': 4}
+|Z| = 15, residues (-2, -2, -2, -1, -1, 1) mod 393120, E = 2 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261211, '449': 933}
+|Z| = 15, residues (-1, -1, -1, 0, 0, 0) mod 393120, E = 2 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261460, '449': 684}
+|Z| = 15, residues (-1, -1, -1, 1, 2, 3) mod 393120, E = 4 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261032, '449': 1106, '641': 6}
+|Z| = 15, residues (0, 0, 0, 0, 2, 3) mod 393120, E = 4 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261011, '449': 1133}
+|Z| = 15, residues (0, 1, 1, 1, 1, 3) mod 393120, E = 4 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261101, '449': 1043}
+|Z| = 15, residues (0, 1, 2, 2, 2, 2) mod 393120, E = 4 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261116, '449': 1004, '641': 24}
+|Z| = 15, residues (0, 1, 2, 3, 4, 5) mod 393120, E = 6 mod 786240: 1048576 lifted tuples, 0 survive; first killers {'1024': 786432, '257': 261096, '449': 1030, '641': 18}

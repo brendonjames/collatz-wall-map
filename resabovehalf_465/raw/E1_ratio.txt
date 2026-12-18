@@ -1,0 +1,88 @@
+--- 5/9 deep: p/q = 3/2, w = 5/9, N = 40, memo 207038/490257, 39.3 s
+  n=31: S_open 14970680  S_closed 24650924  ratio 1.646613513882  inc +8.457e-6  inc ratio 0.5986  open growth 1.66851
+  n=32: S_open 24978737  S_closed 41130456  ratio 1.646618722156  inc +5.208e-6  inc ratio 0.6158  open growth 1.66851
+  n=33: S_open 41677269  S_closed 68626728  ratio 1.646622479030  inc +3.757e-6  inc ratio 0.7213  open growth 1.66851
+  n=34: S_open 69538910  S_closed 114504510  ratio 1.646625033381  inc +2.554e-6  inc ratio 0.6799  open growth 1.66851
+  n=35: S_open 116026273  S_closed 191051989  ratio 1.646626958361  inc +1.925e-6  inc ratio 0.7536  open growth 1.66851
+  n=36: S_open 193590820  S_closed 318772151  ratio 1.646628445502  inc +1.487e-6  inc ratio 0.7725  open growth 1.66851
+  n=37: S_open 323007921  S_closed 531874352  ratio 1.646629439778  inc +9.943e-7  inc ratio 0.6686  open growth 1.66851
+  n=38: S_open 538941443  S_closed 887437195  ratio 1.646630086675  inc +6.469e-7  inc ratio 0.6506  open growth 1.66851
+  n=39: S_open 899228361  S_closed 1480696851  ratio 1.646630505908  inc +4.192e-7  inc ratio 0.6481  open growth 1.66851
+  n=40: S_open 1500370125  S_closed 2470555588  ratio 1.646630752528  inc +2.466e-7  inc ratio 0.5883  open growth 1.66851
+  Aitken on the ratio, last 7 depths: 1.646630459218, 1.646632846083, 1.646633496625, 1.646631445573, 1.646631291345, 1.646631277900, 1.646631104891
+  ESTIMATE c_closed/c_open(5/9) = 1.6466311049  (spread of the last 4 Aitken values 3.4e-7)
+  point trees from integer starts d = 0..7, words of length 22: [38, 38, 38, 38, 38, 38, 38, 38]; growth per step ~ 1.1798 (max) / 2w = 1.1111
+  point tree from 0, lengths 30..40: 97 108 120 133 149 169 194 223 254 287 322; ratio per step 1.1220, (count)^(1/40) = 1.1553
+  predicted drip convergence factor = point growth / open growth ~ 0.6924; observed increment ratio 0.5883
+--- 14/27 (predicted non-resonant): p/q = 3/2, w = 14/27, N = 22, memo 1523/1523, 0.1 s
+  n=13: S_open 866  S_closed 866  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.57741
+  n=14: S_open 1361  S_closed 1361  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.57159
+  n=15: S_open 2135  S_closed 2135  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56870
+  n=16: S_open 3350  S_closed 3350  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56909
+  n=17: S_open 5257  S_closed 5257  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56925
+  n=18: S_open 8244  S_closed 8244  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56819
+  n=19: S_open 12925  S_closed 12925  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56781
+  n=20: S_open 20266  S_closed 20266  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56797
+  n=21: S_open 31774  S_closed 31774  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56785
+  n=22: S_open 49809  S_closed 49809  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.56760
+  closed == open for every n <= 22: True
+--- 16/27 (predicted non-resonant): p/q = 3/2, w = 16/27, N = 22, memo 136502/136502, 26.4 s
+  n=13: S_open 5218  S_closed 5218  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.88036
+  n=14: S_open 9799  S_closed 9799  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.87792
+  n=15: S_open 18370  S_closed 18370  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.87468
+  n=16: S_open 34399  S_closed 34399  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.87256
+  n=17: S_open 64369  S_closed 64369  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.87125
+  n=18: S_open 120368  S_closed 120368  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.86997
+  n=19: S_open 224951  S_closed 224951  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.86886
+  n=20: S_open 420230  S_closed 420230  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.86810
+  n=21: S_open 784742  S_closed 784742  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.86741
+  n=22: S_open 1465291  S_closed 1465291  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.86723
+  closed == open for every n <= 22: True
+--- 9/16 (predicted resonant, bottom edge): p/q = 3/2, w = 9/16, N = 22, memo 14233/20986, 1.9 s
+  n=13: S_open 2642  S_closed 3116  ratio 1.179409538229  inc +5.954e-3  inc ratio 0.6701  open growth 1.73587
+  n=14: S_open 4569  S_closed 5408  ratio 1.183628802801  inc +4.219e-3  inc ratio 0.7087  open growth 1.72937
+  n=15: S_open 7884  S_closed 9352  ratio 1.186199898529  inc +2.571e-3  inc ratio 0.6094  open growth 1.72554
+  n=16: S_open 13581  S_closed 16141  ratio 1.188498637803  inc +2.299e-3  inc ratio 0.8941  open growth 1.72260
+  n=17: S_open 23372  S_closed 27816  ratio 1.190142050317  inc +1.643e-3  inc ratio 0.7149  open growth 1.72093
+  n=18: S_open 40199  S_closed 47900  ratio 1.191571929650  inc +1.430e-3  inc ratio 0.8701  open growth 1.71996
+  n=19: S_open 69106  S_closed 82424  ratio 1.192718432553  inc +1.147e-3  inc ratio 0.8018  open growth 1.71910
+  n=20: S_open 118759  S_closed 141739  ratio 1.193501124125  inc +7.827e-4  inc ratio 0.6827  open growth 1.71850
+  n=21: S_open 204061  S_closed 243657  ratio 1.194040017446  inc +5.389e-4  inc ratio 0.6885  open growth 1.71828
+  n=22: S_open 350599  S_closed 418757  ratio 1.194404433555  inc +3.644e-4  inc ratio 0.6762  open growth 1.71811
+  closed == open for every n <= 22: False
+--- 2/3 (predicted resonant, top edge): p/q = 3/2, w = 2/3, N = 22, memo 638494/1460565, 362.1 s
+  n=13: S_open 6239  S_closed 7306  ratio 1.171020996955  inc +4.771e-3  inc ratio 0.7848  open growth 1.94969
+  n=14: S_open 12172  S_closed 14287  ratio 1.173759447913  inc +2.738e-3  inc ratio 0.5740  open growth 1.95095
+  n=15: S_open 23729  S_closed 27914  ratio 1.176366471406  inc +2.607e-3  inc ratio 0.9520  open growth 1.94947
+  n=16: S_open 46292  S_closed 54491  ratio 1.177114836257  inc +7.484e-4  inc ratio 0.2871  open growth 1.95086
+  n=17: S_open 90309  S_closed 106279  ratio 1.176837303037  inc -2.775e-4  inc ratio -0.3709  open growth 1.95086
+  n=18: S_open 176220  S_closed 207196  ratio 1.175780274657  inc -1.057e-3  inc ratio 3.8087  open growth 1.95130
+  n=19: S_open 343979  S_closed 403914  ratio 1.174240287925  inc -1.540e-3  inc ratio 1.4569  open growth 1.95199
+  n=20: S_open 671667  S_closed 787412  ratio 1.172324976514  inc -1.915e-3  inc ratio 1.2437  open growth 1.95264
+  n=21: S_open 1312040  S_closed 1535301  ratio 1.170163257218  inc -2.162e-3  inc ratio 1.1287  open growth 1.95341
+  n=22: S_open 2564153  S_closed 2993930  ratio 1.167609733117  inc -2.554e-3  inc ratio 1.1812  open growth 1.95433
+  closed == open for every n <= 22: False
+--- 47/81 (predicted resonant): p/q = 3/2, w = 47/81, N = 22, memo 55323/83779, 9.6 s
+  n=13: S_open 4221  S_closed 4743  ratio 1.123667377399  inc +7.217e-3  inc ratio 0.6676  open growth 1.82727
+  n=14: S_open 7698  S_closed 8694  ratio 1.129384255651  inc +5.717e-3  inc ratio 0.7921  open growth 1.82374
+  n=15: S_open 14032  S_closed 15915  ratio 1.134193272520  inc +4.809e-3  inc ratio 0.8412  open growth 1.82281
+  n=16: S_open 25512  S_closed 29039  ratio 1.138248667294  inc +4.055e-3  inc ratio 0.8433  open growth 1.81813
+  n=17: S_open 46355  S_closed 52911  ratio 1.141430266422  inc +3.182e-3  inc ratio 0.7845  open growth 1.81699
+  n=18: S_open 84182  S_closed 96283  ratio 1.143748069659  inc +2.318e-3  inc ratio 0.7285  open growth 1.81603
+  n=19: S_open 152713  S_closed 174962  ratio 1.145691591417  inc +1.944e-3  inc ratio 0.8385  open growth 1.81408
+  n=20: S_open 276912  S_closed 317721  ratio 1.147371728202  inc +1.680e-3  inc ratio 0.8645  open growth 1.81328
+  n=21: S_open 501897  S_closed 576541  ratio 1.148723742122  inc +1.352e-3  inc ratio 0.8047  open growth 1.81248
+  n=22: S_open 909368  S_closed 1045532  ratio 1.149734760845  inc +1.011e-3  inc ratio 0.7478  open growth 1.81186
+  closed == open for every n <= 22: False
+--- 17/27 (predicted non-resonant): p/q = 3/2, w = 17/27, N = 22, memo 320116/320116, 92.1 s
+  n=13: S_open 5684  S_closed 5684  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91833
+  n=14: S_open 10901  S_closed 10901  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91784
+  n=15: S_open 20908  S_closed 20908  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91799
+  n=16: S_open 40097  S_closed 40097  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91778
+  n=17: S_open 76956  S_closed 76956  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91925
+  n=18: S_open 147706  S_closed 147706  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91936
+  n=19: S_open 283509  S_closed 283509  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.91941
+  n=20: S_open 544376  S_closed 544376  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.92014
+  n=21: S_open 1045461  S_closed 1045461  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.92048
+  n=22: S_open 2008363  S_closed 2008363  ratio 1.000000000000  inc +0.000e+3  inc ratio 0.0000  open growth 1.92103
+  closed == open for every n <= 22: True

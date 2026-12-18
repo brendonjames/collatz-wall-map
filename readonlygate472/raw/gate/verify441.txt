@@ -1,0 +1,15 @@
+[PASS] P0 live rerun (b <= 1500) reproduces raw/P0_smooth.txt
+[PASS] P0: 1100/1500 free, 259/300 opening, 45/63 classes
+[PASS] P0: only mediant hits (3,5) and (306,485); record q_free 1.049297
+[PASS] P0: eps < 0.0015 window = mediant pairs only; 341 door closed from (1636, 2593)
+[PASS] E1: soft subtree 337204/500000 below 10^6, closed toward the root
+[PASS] E1: entry price 0.669; radical tax leaves 60 free of 3501 drift-soft (N = 5000)
+[PASS] E2 live rerun reproduces raw/E2_tie.txt
+[PASS] E2: step law + collector closed form (PROVED)
+[PASS] E2: sweeps max 132 (10^7), 153 (10^9); mean 20.7428 vs 726/35
+[PASS] E2: live C sweep [4, 10^7] reproduces raw/E2_sweep_1e7.txt
+[PASS] lethal controls C1-C4 (10/10)
+[PASS] harness294 selftest
+[PASS] namescan411 on build441.md
+
+13/13 checks passed

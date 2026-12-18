@@ -1,0 +1,13 @@
+== (1) cross identity q_(k+1) delta_k + q_k delta_(k+1) = 1: max error over k < 80: 4.8e-46
+== (2) gap formula vs brute-force sorting: N = 3..3000: 0 mismatches; spot N [10000, 31415, 100000, 271828, 500000, 1000000]: 0 mismatches
+== (3) N g < r + 2 for every N <= 1000000: 49 (k, r) cells, 0 violations, max N g / (r + 2) = 0.8747
+   at r = a_(k+1) (the deepest cell of each convergent): a=2: Ng<1.4707, a=2: Ng<1.5158, a=3: Ng<1.8765, a=1: Ng<1.8182, a=5: Ng<1.6065, a=2: Ng<1.4916, a=23: Ng<1.4513, a=2: Ng<1.7435, a=2: Ng<1.7534, a=1: Ng<1.997, a=1: Ng<1.5953
+   cells with k < 110 (q up to 10^54), r in {1, 2, a/2, a}: 0 violations, max N g/(r+2) = 0.9365
+== (4) corollary phi >= log2 m - log2(a_(k+1) + 2) - 0.136, compared with 442's certified inf phi/log2 m:
+   log2 m =  13.56, local quotient    23: closed-form floor / log2 m >= 0.6475   (442 certified: 0.7842)
+   log2 m =  20.00, local quotient    55: closed-form floor / log2 m >= 0.7016   (442 certified: 0.8238)
+   log2 m =  64.00, local quotient    55: closed-form floor / log2 m >= 0.9067   (442 certified: 0.9497)
+   log2 m = 128.00, local quotient   964: closed-form floor / log2 m >= 0.9215   (442 certified: 0.9793)
+   log2 m = 512.00, local quotient  2436: closed-form floor / log2 m >= 0.9778   (442 certified: 0.9834)
+   unconditional range: 460 certified a_n <= 59,599 for n <= 25,384, i.e. q up to about 10^13000, so for every m up to ~10^13000 bits:
+   phi >= log2 m - 16.00  (and the local quotient replaces 59,599 wherever smaller).

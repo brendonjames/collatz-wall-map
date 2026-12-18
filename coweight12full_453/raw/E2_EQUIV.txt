@@ -1,0 +1,4 @@
+# co-weight s = 12, EFOLD 22; batching lemma: 6 base primes [73, 37, 19, 13, 7, 5] + 2 stage-36 lens primes + 2^4: all have 3-clock | 36 (asserted)
+  full engine j = 37 mod 432 (class 1): dead base 14979968 kills {'530713': 14978536, '757': 1432} [55.3s]
+  full engine j = 145 mod 432 (class 1): dead base 14979968 kills {'530713': 14978536, '757': 1432} [54.8s]
+  full engine j = 72 mod 432 (class 0): dead base 12682504 kills {'530713': 12682504} [53.6s]
