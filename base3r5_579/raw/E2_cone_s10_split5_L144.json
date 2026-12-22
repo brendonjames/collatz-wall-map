@@ -1,0 +1,14 @@
+{
+ "144": {
+  "K": "2847886146494160427",
+  "keyprimes": 11,
+  "keybits": 62,
+  "lenses": 16,
+  "cands": 82,
+  "surv": 45,
+  "offray": 0,
+  "fam": 45,
+  "surv_eq_fam": true,
+  "engine": "L 144 s 10 split 5+5: A 552689424 (slots 1073741824) B 552689424 lookups 159174554112 fp-matches 4929973760 hits 6720 build 37.8s join 3170.0s"
+ }
+}

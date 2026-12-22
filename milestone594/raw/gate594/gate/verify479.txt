@@ -1,0 +1,26 @@
+[PASS] B32 (+5,+9): F_K equals the projected cube r_0 + sum eps_j D_j mod 2^(3K-1), K = 2..12; generators sum to -(e7-e3) mod 8^(K-1)
+[PASS] B32 (+5,+9): ghost identity 9^K u + C_w = 8^K u_K with u = y*_w mod 8^K on all 4094 words, K <= 11; y*_w in the hull
+[PASS] gap12 (+5,+17): F_K equals the projected cube r_0 + sum eps_j D_j mod 2^(3K-1), K = 2..12; generators sum to -(e7-e3) mod 8^(K-1)
+[PASS] gap12 (+5,+17): ghost identity 9^K u + C_w = 8^K u_K with u = y*_w mod 8^K on all 4094 words, K <= 11; y*_w in the hull
+[PASS] (+5,+1): F_K equals the projected cube r_0 + sum eps_j D_j mod 2^(3K-1), K = 2..12; generators sum to -(e7-e3) mod 8^(K-1)
+[PASS] (+5,+1): ghost identity 9^K u + C_w = 8^K u_K with u = y*_w mod 8^K on all 4094 words, K <= 11; y*_w in the hull
+[PASS] B32P (+5,-7): F_K equals the projected cube r_0 + sum eps_j D_j mod 2^(3K-1), K = 2..12; generators sum to -(e7-e3) mod 8^(K-1)
+[PASS] B32P (+5,-7): ghost identity 9^K u + C_w = 8^K u_K with u = y*_w mod 8^K on all 4094 words, K <= 11; y*_w in the hull
+[PASS] B32: independent Python F_K (K <= 12) matches the C lower tail and min gap
+[PASS] gap12: independent Python F_K (K <= 12) matches the C lower tail and min gap
+[PASS] B32P: independent Python F_K (K <= 12) matches the C lower tail and min gap
+[PASS] B32: overall min gap = |e7 - e3| = 4 at every K = 2..23 (classes of -e3, -e7, mod 2^(3K-1))
+[PASS] B32: initial-run law r + e_first = 0 mod 8^a and >= 4*8^a on every class, K <= 23
+[PASS] p5p1: overall min gap = |e7 - e3| = 4 at every K = 2..23 (classes of -e3, -e7, mod 2^(3K-1))
+[PASS] p5p1: initial-run law r + e_first = 0 mod 8^a and >= 4*8^a on every class, K <= 23
+[PASS] gap12: overall min gap = |e7 - e3| = 12 at every K = 2..23 (classes of -e3, -e7, mod 2^(3K-1))
+[PASS] gap12: initial-run law r + e_first = 0 mod 8^a and >= 4*8^a on every class, K <= 23
+[PASS] letter-swap conjugacy y -> y + 4 maps (e3, e7) to (e7 - 4, e3 - 4): (+5,+1) tails = B32 tails + 4 for every K
+[PASS] B32: bulk min-gap slope 1.457 within 0.06 of the cube count log2(8/3) = 1.415 (not 2.0, not 1.0)
+[PASS] B32: smallest bulk gap at K = 23 occurs >= 7 times (one difference vector, many pairs)
+[PASS] gap12: bulk min-gap slope 1.438 within 0.06 of the cube count log2(8/3) = 1.415 (not 2.0, not 1.0)
+[PASS] gap12: smallest bulk gap at K = 23 occurs >= 7 times (one difference vector, many pairs)
+[PASS] lethal control B32P: r_(1) = 7 for every K >= 3 and the initial-run law fails
+[PASS] lethal control: B32P bulk gaps equal the gap-12 relay's (gaps depend on |e7 - e3| only; the ghost lives in r_0)
+
+verify479: 24 PASS, 0 FAIL

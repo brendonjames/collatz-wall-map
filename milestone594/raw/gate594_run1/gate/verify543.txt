@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/lootbox543/scripts/verify543.py", line 18, in <module>
+    all(sha(f'{PF}/harness294/{f}') == before[f'harness294/{f}'] for f in olds))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/lootbox543/scripts/verify543.py", line 18, in <genexpr>
+    all(sha(f'{PF}/harness294/{f}') == before[f'harness294/{f}'] for f in olds))
+                                       ~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'harness294/MASTER_BRIEF_278_551.md'

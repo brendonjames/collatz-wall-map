@@ -1,0 +1,20 @@
+A0 window W < 2^162 (y < 2^164), K0 = 68, n = 201 bits; ranges complete: True (16 ranges); driver re-check failures 0; ghost W = 0 listed 1 time(s); wall 734.7 s
+   free-run histogram of every non-ghost corner with free run >= 68: {'68': 201322558, '69': 50335904, '70': 12575762, '71': 3144166, '72': 786314, '73': 196685, '74': 48552, '75': 12440, '76': 3039, '77': 766, '78': 195, '79': 54, '80': 12, '81': 2}
+   corners with free run >= 72 returned and re-checked: 1048059
+A1 corners with free run >= 74: 65060; free run of y = 4W - 5 recomputed here equals the engine value on all of them: True
+A2 slice W < 2^159 (y < 2^161), corners with free run >= 72: 561 has 130946, this window has 130946; same integers: True
+A3 record minimizers m_K = least y with free run >= K inside the exhaustive window y < 2^164 (K = 72..81):
+   m_72 = 8449389247459291323266991217345804193846807  (log2 142.5998, free run exactly 72, starts in window with fr >= K: 1048059)
+   m_73 = 459439690290667098762624597509785517104979479  (log2 148.3647, free run exactly 74, starts in window with fr >= K: 261745)
+   m_74 = 459439690290667098762624597509785517104979479  (log2 148.3647, free run exactly 74, starts in window with fr >= K: 65060)
+   m_75 = 2438809037556692686299551550812367980874979067  (log2 150.7729, free run exactly 75, starts in window with fr >= K: 16508)
+   m_76 = 40678626095601186589256987226355162186771011095  (log2 154.8330, free run exactly 76, starts in window with fr >= K: 4068)
+   m_77 = 46815790096987760337188395144690787746364352759  (log2 155.0357, free run exactly 78, starts in window with fr >= K: 1029)
+   m_78 = 46815790096987760337188395144690787746364352759  (log2 155.0357, free run exactly 78, starts in window with fr >= K: 263)
+   m_79 = 570406097452873351190171963131646762931478509563  (log2 158.6426, free run exactly 79, starts in window with fr >= K: 68)  [561 value re-derived: True]
+   m_80 = 2106999183731452544743782705174244712667483734007  (log2 160.5277, free run exactly 80, starts in window with fr >= K: 14)  [561 value re-derived: True]
+   m_81 = 9222966878337159340410297996690885118510250129403  (log2 162.6578, free run exactly 81, starts in window with fr >= K: 2)  [NEW]
+   m_82: none below 2^164, so log2 m_82 > 164  [COMPUTER-ASSISTED lower bound]
+A4 e = 53: C(53) = 79 (y < 2^159);  max free run in the shell [2^156, 2^159) = 79, so R_max(53) = 26
+A4 e = 54: C(54) = 80 (y < 2^162);  max free run in the shell [2^159, 2^162) = 80, so R_max(54) = 26
+   (the window is exhaustive for free run >= 68, and every value above exceeds 68, so these maxima are exact)

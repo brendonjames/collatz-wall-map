@@ -1,0 +1,24 @@
+PASS  P0 kernel cross-check, fresh compile: 260 values of k (k <= 60 exact big integers; k = 1.28e10 and k = 3.44e10 with 400-bit logs), mismatches 0
+PASS  stored endpoint selftest (400 rows at k = 1.28e10 and 3.44e10): 0 mismatches
+PASS  E1: 525 blocks (64) + these blocks (108) are contiguous k = 1..34,400,000,000: every a = 1458k <= 50,155,200,000,000 killed, 0 survivors
+PASS  E1 bookkeeping: least lower bound 7 >= 7 in every new block; top kills + bottom rescues = block size; bottom rescues 6164; max anchor drift 9.064e-03 < 0.05
+PASS  E1 live: fresh-compile rerun of the top 10^6 values of k (a up to 5.0155e13): 0 survivors, least bound >= 7
+PASS  E1 lethal: 150 planted numbers of signed ternary weight 6 are never killed by the two windows (0 wrongly killed)
+PASS  E2 cone s = 10 (|Z| <= 19): L = 72, 84 from 523 and L = [108, 120, 144] here, each: 45 survivors = the 45 k = 10 families, 0 off the exact ray
+PASS  E2 sieve on {72, 84, 108, 120, 144} (PIN 15120): all families k = 2..12 dead for a >= 1 (11 rows, all 0); control a = 0 keeps the exact lift in every family (307/307)
+PASS  E2 pin arithmetic: lcm(72, 84, 108, 120, 144) = 15120 (96 is not needed); lcm with 96 = 30240
+PASS  E3 sieve k = 13 (|Z| = 22) on the six moduli: 178 families, alive for a >= 1: 0; a = 0 control exact lift 178/178
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build579.md: 0 hits
+PASS  namescan411 raw/E1_clash_k128e8_344e8.txt: 0 hits
+PASS  namescan411 raw/E2_cone_runlog.txt: 0 hits
+PASS  namescan411 raw/E2_cone_s10_split5_L108.txt: 0 hits
+PASS  namescan411 raw/E2_cone_s10_split5_L120.txt: 0 hits
+PASS  namescan411 raw/E2_cone_s10_split5_L144.txt: 0 hits
+PASS  namescan411 raw/E2_sieve_five_no96.txt: 0 hits
+PASS  namescan411 raw/E3_sieve_k13_six.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 23 PASS, 0 FAIL

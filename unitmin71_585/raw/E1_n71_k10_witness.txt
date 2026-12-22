@@ -1,0 +1,4 @@
+cost table M 429981696 built in 41.2 s (bitset BFS) fnv64 b0fe115b6f1028c9
+setup n 71 units 1648 pairsums 1355444 M 429981696 residues 793 maxcost 5
+n 71 residue_lower_bound M1 4 M2 0
+n 71 k 10 WITNESS nodes 1331 (0.0 s) terms 2^63*3^5 2^35*3^20 2^20*3^23 2^23*3^15 2^17*3^12 2^4*3^15 2^2*3^12 2^13*3^5 2^0*3^7 2^8*3^0 count 10 sumcheck 1

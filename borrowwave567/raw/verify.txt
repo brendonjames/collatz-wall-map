@@ -1,0 +1,18 @@
+Build 567 verifier (exact integers / Fractions).
+PASS  binomial-moment identity B = sum_i 8^i sum_j C(j,i) b_j mod 8^r (3000 random B < 9^12, r <= 6)
+PASS  L uniform base-9 digits: block-sum energy mod 8 = 7/81^L exactly (L = 1..4, full enumeration)
+PASS  one-step dilation: the depth-(d+1) weighted law mod 8^r equals the push-forward of the depth-d law mod 8^(r+1) (d = 7, 9, 11; r = 1, 2)
+PASS  block contraction kappa_3 at column 3, d = 16 recomputed: B32 0.07160, B32P 4.37752 (= stored)
+PASS  B32P ghost: the all-ones word has carry 3 = (3,0,0,...)_9 and corner w = 3 (weight x) at every depth 3..40
+PASS  corner self-collision c_16: B32 0.00763, B32P 0.66604 (= stored); floor kappa_L >= 8c - 1 holds for every stored kappa at d = 16
+PASS  B32P floor 8 c_d - 1 > 4 at every stored depth d = 8..16 (no contraction possible), B32 floor < 0 at every stored depth d >= 8
+PASS  B32 all-ones share decays strictly d = 6..16 while the B32P ghost share stays above 3/4
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build567.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 16 PASS, 0 FAIL

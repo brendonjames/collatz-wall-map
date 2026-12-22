@@ -1,0 +1,14 @@
+{
+ "120": {
+  "K": "49752354676089065",
+  "keyprimes": 10,
+  "keybits": 56,
+  "lenses": 17,
+  "cands": 45,
+  "surv": 45,
+  "offray": 0,
+  "fam": 45,
+  "surv_eq_fam": true,
+  "engine": "L 120 s 10 split 5+5: A 225150024 (slots 536870912) B 225150024 lookups 54036005760 fp-matches 500790 hits 1652 build 9.7s join 689.6s"
+ }
+}

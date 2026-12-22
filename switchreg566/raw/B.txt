@@ -1,0 +1,34 @@
+B1 COLUMN AUDIT TO d = 33 (MEASURED). Engine: colmix566 D 33 threads 4 nodes 8589934591 seconds 267.6 automaton_mismatch 0
+   d <= 28 rows against bibase563/raw/colmix_D28.txt (2 threads there, 4 here): max relative difference 6.18e-11 (summation order only)
+   E_j(d) = 8 sum_r P_j(r)^2 - 1 of the last step's borrow wave (0 = uniform, 7 = point mass):
+   d   | j=1    j=2    j=3    j=4    j=5    j=6    middle   j=d-3  j=d-2  j=d-1
+     8 | 3.0334 3.0334 1.5460 0.5117 0.2080 0.2007  0.51174  0.208 0.201 0.808
+    16 | 3.0016 3.0016 1.5792 0.4338 0.2196 0.0672  0.05944  0.044 0.161 0.795
+    20 | 3.0010 3.0010 1.4856 0.3117 0.1007 0.0230  0.01313  0.036 0.086 0.869
+    24 | 3.0094 3.0094 1.5156 0.4489 0.0932 0.0537  0.00842  0.040 0.141 0.915
+    28 | 3.0005 3.0005 1.5009 0.3439 0.0917 0.0442  0.00202  0.031 0.139 0.940
+    30 | 3.0010 3.0010 1.5060 0.3678 0.1038 0.0394  0.00377  0.032 0.178 1.091
+    31 | 3.0000 3.0000 1.5302 0.4175 0.0799 0.0494  0.00159  0.025 0.143 0.938
+    32 | 3.0029 3.0029 1.5130 0.3495 0.0984 0.0470  0.00311  0.033 0.161 0.992
+    33 | 3.0003 3.0003 1.5172 0.4051 0.0902 0.0401  0.00296  0.031 0.157 0.992
+   Low columns against the exact uniform-switch values of Stage A (E_j(uniform) = 3, 3, 3/2, 3/8, 3/32, 5/128):
+     d = 33: j=1: 3.0003 vs 3.0000, j=2: 3.0003 vs 3.0000, j=3: 1.5172 vs 1.5000, j=4: 0.4051 vs 0.3750, j=5: 0.0902 vs 0.0938, j=6: 0.0401 vs 0.0391
+   middle column E_(floor(d/2))(d), d = 12..33: 12: 3.85e-01, 13: 2.07e-01, 14: 1.47e-01, 15: 1.14e-01, 16: 5.94e-02, 17: 2.82e-02, 18: 1.33e-02, 19: 1.87e-02, 20: 1.31e-02, 21: 1.96e-02, 22: 3.01e-02, 23: 5.95e-03, 24: 8.42e-03, 25: 3.99e-03, 26: 4.93e-03, 27: 2.86e-03, 28: 2.02e-03, 29: 3.50e-03, 30: 3.77e-03, 31: 1.59e-03, 32: 3.11e-03, 33: 2.96e-03
+   least-squares decay: E_mid(d) ~ C * 0.7937^d, i.e. a factor 1.260 per added depth (0.333 bits per step)
+   profile in column height at d = 33: E_j falls from j = 3 to its minimum 8.45e-04 at j = 15, then climbs back toward the top digit;
+   a single least-squares slope over j = 3..29 gives 0.8650 per column. Lower half j = 3..16: 1.52e+00, 4.05e-01, 9.02e-02, 4.01e-02, 4.02e-02, 1.20e-02, 5.42e-03, 1.27e-02, 1.20e-03, 1.78e-03, 1.84e-03, 3.40e-03, 8.45e-04, 2.96e-03
+   over the switch-register zone j = 3..9 the slope is 0.4131 per column (the exact uniform law gives 1/4 for j = 2..5)
+   top-digit law max_q |P_d(q) - 1/8|: d=8: 0.1340, d=16: 0.0660, d=20: 0.0190, d=24: 0.0276, d=28: 0.0108, d=30: 0.0106, d=31: 0.0114, d=32: 0.0161, d=33: 0.0108
+   shell ratio pi_d(F_r) 4^r, r = 1..8:
+     d = 8: 0.825 1.285 1.236 0.000 0.000 0.000 0.000 0.000
+     d = 16: 0.954 0.978 0.573 0.363 0.278 0.060 0.099 0.013
+     d = 20: 1.000 0.887 0.903 0.651 0.514 0.984 0.027 0.007
+     d = 24: 0.969 0.919 0.950 0.724 1.097 0.679 0.489 0.224
+     d = 28: 0.984 1.076 0.965 0.976 1.379 1.504 0.484 0.273
+     d = 30: 0.984 0.947 1.003 0.874 0.611 0.749 0.395 0.565
+     d = 31: 0.977 0.978 0.879 0.786 0.803 0.784 0.840 0.227
+     d = 32: 0.994 0.922 0.909 0.836 0.772 0.863 0.783 0.956
+     d = 33: 0.968 0.958 0.909 0.854 1.025 1.074 0.746 0.394
+   corner self-collision c_d (exact, Build 567's floor quantity) against the middle-column energy: if the heavy corners land their borrow
+   values independently, E_mid ~ 7 c_d (MEASURED comparison):
+     d=12: 7c=0.2830 E_mid=0.3849  d=14: 7c=0.1037 E_mid=0.1469  d=16: 7c=0.0534 E_mid=0.0594  d=18: 7c=0.0219 E_mid=0.0133  d=20: 7c=0.0148 E_mid=0.0131

@@ -1,0 +1,13 @@
+[PASS] P0 live: 34/34 champions reproduced and below 11.949 K
+[PASS] E1a live: transfer P(10) = 1.479882, C(1/2) = c_open
+[PASS] E1a stored: P(13) = 1.481228, 34 birth states
+[PASS] E1b: N[m][w] = 387 nodes and 388 classes
+[PASS] E1b: frozen edge = rho^(frontier slope)
+[PASS] E2a: K = 23 partial certificate, best 258
+[PASS] E2a: the weight-23 witness re-walked: T = 258
+[PASS] E2b: lookahead table and witness re-check
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build438.md
+
+11/11 checks passed

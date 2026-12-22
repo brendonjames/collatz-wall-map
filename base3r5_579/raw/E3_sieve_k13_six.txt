@@ -1,0 +1,4 @@
+modulus set (72, 84, 96, 108, 120, 144): PIN = 30240, CLK = 241920, E lifts 4; M = lcm(R, o_L) has 74 digits; 31 odd lenses see past the pins: [257, 449, 641, 1153, 2689, 3457, 4481, 7297] ...; MITM moduli [512, 257, 449, 641, 1153, 23041]
+target 512  k = 13 (|Z| = 22): 178 families, 3.914e+14 lifted tuples; survive 1024: 97856534872064; survive 1024 & 257: 380860319079; survive the MITM lenses: 0; alive on every lens: 0  [170.5s]
+target   0  k = 13 (|Z| = 22): 178 families, 3.914e+14 lifted tuples; survive 1024: 97856534872064; survive 1024 & 257: 380872142743; survive the MITM lenses: 178; alive on every lens: 178; exact lift among survivors in 178/178  [341.6s]
+total lifted tuples examined (both targets): 7.829e+14; wall 341.6s

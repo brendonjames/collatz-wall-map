@@ -1,0 +1,12 @@
+[PASS] key7_arena.py --verify: KEY 7.0 ARENA: 193/193 passed (exit 0); >= 185 required
+[PASS] referee CPU time 0.81 s < 1.5 s
+[PASS] key7_arena.py --verify --full: KEY 7.0 ARENA: 197/197 passed (selftest, two name scans, .pyc scan)
+[PASS] layer 5 contributes 45 checks (Lock 5a 15, Lock 5b 14, verifiers 7, lethals 7)
+[PASS] score: Key 7.0 strict 5/7, workshop 6/7 (no all-K / all-d lock closed)
+[PASS] the referee imports key61_arena read-only (no copy of its code) and opens no file for writing
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on KEY7_SPEC.md: 0 hits
+[PASS] namescan411 on build521.md: 0 hits
+[PASS] no .pyc in key7arena521 / key61arena513 / key6milestone500
+
+verify521: 10 PASS, 0 FAIL

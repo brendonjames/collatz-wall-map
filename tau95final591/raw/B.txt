@@ -1,0 +1,12 @@
+B1 THE tau_m* PUSH RESUMED AT (89, 54) (COMPUTER-ASSISTED, exact). Certifier freecap591.c = verbatim freecap565.c (k <= 5 exact lookahead tables) with
+   depth-18 cone frontier, per-cone checkpoints and a wall clock; 4 threads, compiled and run in /tmp. Starting rungs from tau92push565: tau_87 = 54, tau_88 = 54, 54 <= tau_89 <= 55.
+   (89, 54): found no, cones 262136/262136, nodes 399,472,527,788, 875 s
+   (89, 55): found yes, cones 6209/262137, nodes 22,791,587,410, 178 s, witness weight 55, big-integer re-check True
+   (90, 55): found open, cones 87588/262137, nodes 292,789,467,971, 1648 s
+   END after 2701s
+   bounds after chaining (monotone: a prefix of a survivor survives): 54 <= tau_87 <= 54, 54 <= tau_88 <= 54, 55 <= tau_89 <= 55
+   certified new rungs: tau_89 = 55
+   all-d floor: tau_d* >= 55 for every d >= 89 (monotonicity of tau_d*)
+   cone checkpoint (89, 54): 262136/262136 depth-18 cones exhausted (399,472,265,652 nodes); every finished cone is an exhaustive "no path" for its prefix
+   cone checkpoint (89, 55): 6209/262137 depth-18 cones exhausted (22,569,672,003 nodes); every finished cone is an exhaustive "no path" for its prefix
+   cone checkpoint (90, 55): 87588/262137 depth-18 cones exhausted (292,765,899,054 nodes); every finished cone is an exhaustive "no path" for its prefix

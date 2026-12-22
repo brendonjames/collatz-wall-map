@@ -1,0 +1,9 @@
+start L=108 01:36:55
+end L=108 rc=0 01:42:50
+start L=120 01:42:50
+end L=120 (watcher) 01:45:34
+start L=144 01:45:34
+end L=144 rc=0 01:45:44
+L=144 first attempt crashed in 9s (started while L=120 held 4 GB; engine printed nothing) - discarded, relaunch after L=120
+start L=144 (retry) 01:54:31
+L=144: removed the 3000 s timeout wrapper at 02:32:44 (run was on track for ~50 min, at the cap); python pid 14845 continues

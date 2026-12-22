@@ -1,0 +1,31 @@
+[PASS] V01 uniform coins give mu(rho) = (1+rho)^3/4 through the general step law (6 tilts, exact)
+[PASS] V02 general step law identity rho(1+rho) + (1-rho^2)(p0 - rho p3), 36 exact instances
+[PASS] V03 rho = 1/2 reduces to 3/4 + (3/8)(2p0 - p3)
+[PASS] V04 rho = 1/4 reduces to 5/16 + (15/64)(4p0 - p3) (Build 414)
+[PASS] V05 every landing table has uniform mean (1 - rho)/4, all machines, 5 tilts
+[PASS] V06 each child coin appears exactly twice in c'(b), all machines
+[PASS] V07 theta3(1/2) = 5/36 on B32, B52 and 5/24 on B32P (Build 407 X-bar reproduced)
+[PASS] V08 theta3 exact values 759/17500, 41/1452, 109/7200 at 9/16, 4/7, 11/19 (B32)
+[PASS] V09 theta3 falls monotonically to 0 as rho -> 2^(2/3) - 1 (B32, 20 rational tilts)
+[PASS] V10 k = 1 constants kappa = 5/9, CV^2 = 19/81 at rho = 1/2 (Build 413)
+[PASS] V11 mu(rho) < 1 at 4/7 and 11/19, > 1 at 3/5
+[PASS] V12 g_eff(rho^2) < 1 at rho = 1/2 and 9/16 (outside window), > 1 at 4/7 and 11/19 (inside), exact
+[PASS] V13 g_eff(1/4) = 15625/19652 exactly (queue number)
+[PASS] V14 window edges: g_eff(0.56977^2) < 1 < g_eff(0.56979^2) and mu(0.58740) < 1 < mu(0.58741)
+[PASS] V15 exact step law 56/56 and landing identity 56/56 for all 12 (machine, tilt) runs
+[PASS] V16 N_eff(28) at rho = 1/2: B32 328,586, B52 266,832 (Build 413/414 reproduced)
+[PASS] V17 rho = 1/2 N_eff growth certified on 4/27 (B32) and 5/27 (B52) (Build 414 reproduced)
+[PASS] V18 golden tilts raise certified N_eff growth to >= 13/27 on B32 (4/7: 14, 11/19: 14)
+[PASS] V19 but 9/16, outside the window, already gets 13/27: the window edge is not the cause
+[PASS] V20 Z contraction certified most at rho = 1/2 (B32 21/27) and least at 11/19 (12/27)
+[PASS] V21 B32P: 0 certified levels of either kind at every tilt (control)
+[PASS] V22 squared-tilt ball count grows on B32 at rho = 1/2 (x1.197) despite mean-field 0.795
+[PASS] V23 squared-tilt ball count frozen on B32P at every tilt (< x1.0)
+[PASS] V24 node-uniform split certificate is weak: < 120 balls on B32 and B52 at every tilt
+[PASS] V25 max split a reaches > 0.99 at some depth on B32 (rho = 1/2)
+[PASS] V26 argmax splits re-derived exactly at depths 14..27 on all machines
+[PASS] V27 fresh: TV3(nu_28^(1/2)) on B32 matches stored
+[PASS] V28 fresh: Z_28(4/7) on B32 matches stored exact rational
+[PASS] V29 namescan411 on build415.md: 0 hits
+
+29/29 checks passed

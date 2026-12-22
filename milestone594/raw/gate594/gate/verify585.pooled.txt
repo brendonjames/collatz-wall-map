@@ -1,0 +1,25 @@
+PASS  wmin585.c = a one-line build-585 marker + dip70_72_547/scripts/wmin547.c byte for byte (rest of the file identical)
+PASS  wmin585.c compiles (inside /tmp/b585_v)
+PASS  first terms for 9 units at n = 71: every unit >= ceil((2^71 - 1)/9) must be a candidate (largest term); indices 1507..1647, 141 of 1648 units (fresh Python)
+PASS  ledger starts with dip70_72_547/raw/E2_n71_k9_tasks.txt verbatim (56 entries), and 547's file is still exactly 56 lines
+PASS  ledger covers every first term 1507..1647 exactly once (141 entries, 0 duplicates)
+PASS  resume run: "n 71 k 9 REFUTED" with 56 resumed first terms, and its node totals equal the ledger sums (new part + 547 part)
+PASS  the n = 71 cost table is the same table 547 built (fnv64 b0fe115b6f1028c9 in both runs)
+PASS  fresh rerun (no resume, own ledger): 141 first terms finished, node count equal to the main ledger on every one (141 compared); one-shot REFUTED: True
+PASS  ten-unit witness at n = 71 re-sums exactly: 1 + (10 terms 2^a 3^b) = 2^71, so w_min(2^71) <= 11
+PASS  regression n = 53 on the 2^16 3^8 table: 7 refuted, 8-unit witness re-sums, table fnv64 0aa640a09f447a92 as in 547
+PASS  lethal control: with every table cost raised by one, the engine wrongly "refutes" 8 units at n = 53, where a real 8-unit witness exists (the control fires)
+FAIL  live resume test at n = 61, 8 units: one-shot REFUTED; a capped run then a resumed run also give REFUTED (0 first terms carried), and the node totals add up to the one-shot total
+PASS  dip table with 547: w_min(2^69) = 11, w_min(2^70) = 10, w_min(2^71) = 11, w_min(2^72) = 10, so 71 -> 72 is a second certified dip
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build585.md: 0 hits
+PASS  namescan411 raw/E1_n71_k10_witness.txt: 0 hits
+PASS  namescan411 raw/E1_n71_k9_resume.txt: 0 hits
+PASS  namescan411 raw/E2_n71_k9_tasks.txt: 0 hits
+PASS  namescan411 raw/E3_fresh_n71_k9.txt: 0 hits
+PASS  namescan411 raw/E3_fresh_n71_k9_tasks.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 23 PASS, 1 FAIL

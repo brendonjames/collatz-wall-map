@@ -1,0 +1,14 @@
+PASS P0 mirror script re-run: ALL P0 CHECKS PASS (mirror, fixed points, 7/4 shift forced, pairing, edges, mod-4 and general-M laws, brute force)
+PASS 9/8 counts B = 0..36 and the 4096-prefix table equal 467 bit for bit
+PASS C engine = independent Python engine on all three machines, B = 2..14 (counts and prefix tables at B = 12..14)
+PASS 9/8: mod-4 closed form holds at every B = 2..36 (one free tilt per box)
+PASS 5/4: mod-4 closed form holds at every B = 2..36 (one free tilt per box)
+PASS 7/4: mod-4 closed form holds at every B = 2..36 (one free tilt per box)
+PASS odd-tank count n1 + n3 = 2^(B-1) - 1 on all three machines, every B = 2..36
+PASS prefix tilts: free channel equal on complementary prefixes, pinned channels opposite, except the two constant prefixes (all B = 12..36)
+PASS 9/8 B = 35 hidden split by 2-digit prefix (33,37,73,77) = [-52433, 51255, 51255, -52433] = (-52433, +51255, +51255, -52433)
+PASS (9/8)^25 = 19.0026..., the nearest-integer box of 9/8 for B = 14..36
+PASS global surges |tilt| > sqrt(2^B), B = 11..36, all machines: [('9/8', 25)] (only 9/8 B = 25)
+PASS lethal control: 7/4 with f = (2, 6) (no mirror) breaks the closed form on 7/7 boxes B = 6..12
+PASS E2: sig_even vs ||(p/q)^B|| one-sided p-values [0.6074, 0.9013, 0.953, 0.9574] all > 0.05 (no near-integer trigger beyond 9/8 B = 25)
+TOTAL 13 PASS 0 FAIL

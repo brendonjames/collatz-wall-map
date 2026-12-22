@@ -1,0 +1,76 @@
+2026-12-20T16:44:26Z b565 push start (89,54) wall 2400
+2026-12-20T16:56:17Z queue 565-594 started; snapshot taken
+2026-12-20T17:24:40Z b565 main push ended OPEN 152962/262136 cones; upper probes from (90,55) wall 600
+2026-12-20T17:41:31Z b568 tree B32 D38 start (deadline 2300 s for new chunks)
+18:00 build 565 exit gate PASS
+18:00 build 566 exit gate PASS
+18:00 build 567 exit gate PASS
+18:00 build 572 exit gate PASS
+18:16 568 B32 d38 merged 64/64; B32P d37 started
+18:35 build 568 exit gate PASS
+18:35 569 walks started
+18:45 build 569 exit gate PASS
+18:46 570 ladder BW=162 K0=68 started
+19:29 570: wall at 2700 s reached after 12 ranges expected; resume slice queued for the remaining ranges
+19:50 build 570 exit gate PASS
+19:50 570 gate PASS; 571 ladder BW=165 K0=68 DEEP=74 started
+20:56 build 571 exit gate PASS
+21:04 build 573 exit gate PASS
+21:04 573 gate PASS; 574 desert R=43 started
+21:22 574 R=43 complete (D_max 72, 1054 s); R=44 started
+21:55 build 574 exit gate PASS
+21:55 574 gate PASS (weight 46, D_max 75); 575 hot leaf split driver started
+22:37 build 575 exit gate PASS
+23:13 build 576 exit gate PASS
+23:15 576 gate PASS; 577 batch A started at parent 2400
+00:01 build 577 exit gate PASS
+00:01 577 gate PASS (6050 cells total); 578 batch B started at 5900
+01:24 build 578 exit gate PASS
+01:24 578 GATE PASS; start 579
+02:54 build 579 exit gate PASS
+02:54 579 GATE PASS; start 580
+03:12 build 580 exit gate PASS
+03:12 580 gated; start 581
+04:11 build 581 exit gate PASS
+04:11 581: corrected one wrong number in build581.md after the first gate (ord_2(286721) is 640, not 1120); re-sealed and re-gated
+04:12 build 581 exit gate PASS
+04:13 581 GATE PASS (re-gated); start 582
+04:28 build 582 exit gate PASS
+04:28 582 gated; start 583
+04:40 build 583 exit gate PASS
+04:40 583 gated; start 584
+04:53 build 584 exit gate PASS
+04:54 584 gated; start 585
+05:00 585 resume REFUTED n71 k9 in 110s; fresh full rerun launched
+05:14 585 fresh one-shot rerun done
+05:18 build 585 exit gate PASS
+05:18 585 gated; start 586
+05:18 586 run launched n73..76
+06:24 586 n73..76 done (k9 capped all); resuming n73 k9 1500s
+06:43 586 n73 k9 REFUTED on resume
+06:49 build 586 exit gate PASS
+06:49 586 gated; start 587
+07:30 587 slice2 done: 1187 roots, max 264, coverage 36.17%
+07:32 build 587 exit gate PASS
+07:32 587 gated; start 588
+08:14 build 588 exit gate PASS
+08:14 588 gated; start 589
+09:25 589 cone head done (skipped 523636); tail launched
+09:51 build 589 exit gate PASS
+09:51 589 gated; 590 prepared, gating
+09:52 build 590 exit gate PASS
+09:52 590 gated; start 591
+10:12 591 (89,54) exhausted -> tau89>=55; running (89,55)
+10:13 591 (89,55) SAT witness w55 -> tau89=55 CERTIFIED; (90,55) resuming
+10:38 591 (90,55) OPEN at wall: 87588/262137 cones
+10:39 build 591 exit gate PASS
+10:39 591 gated; start 592
+10:41 build 592 exit gate PASS
+10:41 592 gated; start 593
+10:44 build 593 exit gate PASS
+10:44 593 gated; start 594
+11:34 594 clean gate run 1: 4713/4716, tree untouched, 4 old suites needed era state / binary; run 2 launched
+11:45 594 clean gate run 2 aborted at the era stage (551 also needs post-551 loose files aside); run 3 launched
+12:24 594 clean gate run 3 PASSED: 4687/4687, 191 suites, tree untouched, faults 4/4
+12:27 build 594 exit gate PASS
+12:27 queue 565..594 complete: 30/30 exit gates PASS; log copied to milestone594/raw/queue_log.txt and deleted

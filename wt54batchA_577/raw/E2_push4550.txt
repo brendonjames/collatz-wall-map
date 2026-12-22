@@ -1,0 +1,10 @@
+E2 push of batch 4550..4599's 9 L = 108 survivors (cell c = 354026, bound 52) through two extra moduli, fastlift577, T = 54
+$ fastlift577 60 441727494120 21958520882859949171754880 54 s108.txt s60.txt m60.txt
+L 60 v2 4 lifts per residue 525041 residues 9 cells 4725369
+ per-residue min joint bound: 52:9
+ survivors below 54: 190422   NewMod 11529123762857670573087353950080
+$ fastlift577 90 1209119645349000 11529123762857670573087353950080 54 s60.txt s90.txt m90.txt
+L 90 v2 3 lifts per residue 59225 residues 190422 cells 11277742950
+ per-residue min joint bound: 54:190422
+ survivors below 54: 0   NewMod 682812354855245539691098537693488000
+=> batch 4550..4599 CLEARED after L = 60, 90 (wall 106 s for L = 90)

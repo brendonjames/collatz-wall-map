@@ -1,0 +1,12 @@
+Build 575 verifier (exact integers; engine = 524 node search, read-only copy).
+PASS  covering: the sub-cone tree below (3, [3]) is accounted for: 13 sub-cones closed dead, every other node split or alive with both children walked, leftover = the open list (1)
+PASS  engine regression: nodes (6, [4, 5, 6]) and (7, [4, 5, 7]) reproduce coweight12c_524's archived verdicts (dead, base 289 / 584)
+PASS  live re-run of the quickest closed sub-cone [(14, [3, 4, 6, 7, 8, 9, 10, 11, 12, 13])]: dead again with the same base count
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build575.md: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 10 PASS, 0 FAIL

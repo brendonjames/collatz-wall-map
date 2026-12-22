@@ -1,0 +1,22 @@
+Build 566 verifier (exact integers / Fractions; Stage B numbers are MEASURED doubles from the C engine).
+PASS  low-column register: B_(s+1) mod 9^k = sum_t e_(s+1-t) 9^(t-1) 8^-t mod 9^k (400 random words, d up to 40, k up to 10)
+PASS  lag-1 impulse is 8^-1 = (8, 7, 7, ...)_9 and lag-2 is (0, 1, 2, 3, ...)_9
+PASS  ghosts in the register: B32 all-ones carry = -1 mod 9^k (W = -1, y = -9) for every k <= s; B32P all-ones carry = 3 (W = 3, y = 7), d = 3..29
+PASS  borrow states r_1..r_6 of the last step = stored tables R_k(last k switches) (300 random words, fresh borrow wave)
+PASS  complement symmetry r_k(1 - w) = 7 - r_k(w) for every stored table
+PASS  uniform-switch energies E_1..E_10 recomputed = stored; E_k = (3/2) 4^-(k-3) exactly for k = 3..5 and not for k = 6
+PASS  exact rho^2-weighted energies E_k(12), k = 1..6, recomputed by a fresh depth-first walk = stored
+PASS  column engine: colmix566 D 33 threads 4 nodes 8589934591 seconds 267.6 automaton_mismatch 0 (automaton cross-check 0 mismatches at every node)
+PASS  column audit rows d <= 28 agree with bibase563/raw/colmix_D28.txt to relative 6.2e-11 (summation order only)
+PASS  energy row d = 33 recomputed from the raw column file = stored table
+PASS  low columns at d = 33 within 0.05 of the exact uniform-switch values for j = 1..3 (MEASURED agreement)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build566.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 20 PASS, 0 FAIL

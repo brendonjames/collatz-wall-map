@@ -1,0 +1,14 @@
+PASS  seamweld592.py exits 0 and writes raw/seamweld.txt (48 lines)
+PASS  seam-weld total: 34 PASS, 0 FAIL (need >= 34 checks, 0 FAIL)
+PASS  all 11 sections present (1..10 plus the ledger) and every section has at least one check
+PASS  no FAIL line anywhere in the auditor output
+PASS  the ledger saw all 40 builds 552..591 with 0 recorded FAIL lines
+PASS  the 591 tau rung is re-derived inside the auditor (weight-55 word, 89 levels)
+PASS  the auditor imports nothing from the archive (no sys.path edits, no archive module imports) and opens files read-only
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build592.md: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 13 PASS, 0 FAIL

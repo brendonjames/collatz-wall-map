@@ -1,0 +1,80 @@
+A1 PARSEVAL / TWO-COPY COLLISION (PROVED). For any weighted law P on Z/M, sum_(h != 0) |sum_b P(b) w^(hb)|^2 = M sum_b P(b)^2 - 1, and
+   Pr[two independent weighted copies agree] = sum P(b)^2 = (1 + E)/M. So the energy E of a column, of B mod 8^r, or of a digit block IS the excess
+   two-copy collision rate, and every "contraction factor" below is an exact rational number even though the characters themselves are cyclotomic.
+
+A2 BINOMIAL-MOMENT IDENTITY (PROVED): 9^j = (1 + 8)^j = sum_i C(j, i) 8^i, so for B = sum_j b_j 9^j (base 9)
+     B = sum_(i < r) 8^i S_i(B) mod 8^r,   S_i(B) = sum_j C(j, i) b_j        (the i-th binomial moment of the digit vector).
+   r = 1 is the old digit-sum rule B = S_9(B) mod 8; r = 2 adds 8 * sum j b_j. The character w_(8^r)^(hB) = prod_j w_(8^r)^(h b_j 9^j) factorises over
+   columns, and column j enters with the multiplier 9^j mod 8^r, which has period 8^(r-1) in j (order of 9 mod 8^r).
+   checked B = 0..9^7 step 977, r = 1..5: failures 0
+
+A3 ONE UNIFORM BASE-9 DIGIT CONTRACTS EVERY MOD-8 CHARACTER BY EXACTLY 1/9 (PROVED): sum_(b=0..8) w_8^(hb) = (sum_(b=0..7) w_8^(hb)) + w_8^(8h) = 0 + 1.
+   So for L independent uniform digits, the block-sum character is 9^-L at every h != 0 mod 8, and the block energy is exactly 7 * 81^-L.
+   This is the base-9 / mod-8 mismatch doing the mixing: the digit alphabet has one more symbol than the borrow alphabet, and the extra symbol 8 = 0 mod 8
+   is the whole residue. (For mod 8^r with r >= 2 the uniform digit is NOT 1/9-flat; only the bottom layer is.)
+   checked L = 1..5 by full enumeration of 9^L blocks: energy = 7/81^L exactly: True
+
+A4 ONE-STEP DILATION (PROVED): B' = (9B + e + 9^s Q)/8 with Q = (-B - e) mod 8 a function of B mod 8. Hence B' mod 8^r is a function of
+   (B mod 8^(r+1), e), and the weighted law moves DOWN one level per step:  P_(s+1)^(r)(b') = sum_(e, a mod 8^(r+1) -> b') x^pop(Q(a,e)) P_s^(r+1)(a).
+   On characters: chi_(s+1)(h; 8^r) = sum_(a mod 8, e) x^pop(Q) w_(8^(r+1))^(h(e + 9^s Q)) (1/8) sum_(c = 0..7) w_8^(-ca) chi_s(9h + c 8^r; 8^(r+1)):
+   a nonzero frequency h at level r is fed by the 8 frequencies 9h + c 8^r at level r + 1, none of which is 0. Reading L steps back needs level r + L,
+   i.e. the whole register once 8^(r+L) > 9^s: the 2-adic future is the full carry. That is why the collision operator has to be run on columns.
+   checked as an exact identity of weighted laws (B32, corners with s0 <= d - 1, d = 6..12, r = 1..3): 21 cases, all equal: True
+
+A5 THE BORROW CHARACTER FACTORS OVER INPUT DIGITS (PROVED): r_j = -(d_0 + ... + d_(j-1)) mod 8 (9 = 1 mod 8), so
+   E[w_8^(h r_j)] = E[prod_(i<j) w_8^(-h d_i)], and an L-column block [i, i+L) moves the borrow by its digit sum. Define the exact block contraction
+   kappa_L(i; d) = 8 sum_a P(b_i + ... + b_(i+L-1) = a mod 8)^2 - 1  (the block's two-copy excess collision; = 7 * 81^-L for uniform digits).
+   Below: kappa_L over the exact rho^2-weighted law of B_d, d = 16, blocks starting at column i = 3 (above the switch register's 1/4 zone),
+   conditioned on a nonzero register under the block: first switch s0 < d - (i + L) - 1, so columns i..i+L-1 all lie inside the filled register.
+   L = 2: kappa(B32) = 0.119214   kappa(B32P) = 4.363070   uniform 7/81^L = 1.07e-03
+   L = 3: kappa(B32) = 0.071597   kappa(B32P) = 4.377516   uniform 7/81^L = 1.32e-05
+   L = 4: kappa(B32) = 0.036970   kappa(B32P) = 4.425424   uniform 7/81^L = 1.63e-07
+   L = 5: kappa(B32) = 0.129003   kappa(B32P) = 4.491359   uniform 7/81^L = 2.01e-09
+   L = 6: kappa(B32) = 0.154265   kappa(B32P) = 4.431883   uniform 7/81^L = 2.48e-11
+   L = 7: kappa(B32) = 0.036175   kappa(B32P) = 4.521650   uniform 7/81^L = 3.06e-13
+
+A6 B32P FAILS NONZERO-WIDTH MIXING (PROVED). Its all-ones corner has w = 3, weight x^S_2(1) = x at EVERY depth, and carry B = 3 = (3, 0, 0, ...)_9:
+   every block above column 0 has digit sum 0, a point mass. So for any block [i, i+L) with i >= 1, the weighted law of the block sum has an atom of
+   mass >= pi_ghost(d) = x / Zc_d at 0, and kappa_L >= 8 pi_ghost^2 - 1 + ... ; more usefully, Pr[two copies agree] >= pi_ghost^2 for EVERY L:
+   no geometric contraction in L is possible while pi_ghost stays bounded below. pi_ghost(d) on B32P, exact:
+     d = 6: ghost carry 3, ghost share x/Zc_d = 0.75363
+     d = 8: ghost carry 3, ghost share x/Zc_d = 0.82147
+     d = 10: ghost carry 3, ghost share x/Zc_d = 0.81948
+     d = 12: ghost carry 3, ghost share x/Zc_d = 0.82737
+     d = 14: ghost carry 3, ghost share x/Zc_d = 0.78411
+     d = 16: ghost carry 3, ghost share x/Zc_d = 0.81041
+   The share does not decay with d (the frozen ghost keeps a fixed weighted mass), while on B32 the all-ones carry is the full-width -1 = (8, ..., 8)_9 block
+   (Build 566) whose block sums 8L = 0 mod 8 are ALSO a point mass, but at weight x^S_2(w-2) with w growing in d: its share decays (below).
+     B32 all-ones share, d = 6: 2.051e-05
+     B32 all-ones share, d = 8: 8.687e-08
+     B32 all-ones share, d = 10: 2.664e-10
+     B32 all-ones share, d = 12: 1.079e-12
+     B32 all-ones share, d = 14: 4.208e-15
+     B32 all-ones share, d = 16: 1.587e-17
+
+A7 SLIDING THE BLOCK UP THE REGISTER (exact, d = 16, L = 3, s0 condition as in A5):
+   i =  0: kappa_3(B32) = 1.39606   kappa_3(B32P) = 5.66665
+   i =  1: kappa_3(B32) = 0.31368   kappa_3(B32P) = 6.00216
+   i =  2: kappa_3(B32) = 0.40265   kappa_3(B32P) = 4.37074
+   i =  3: kappa_3(B32) = 0.07160   kappa_3(B32P) = 4.37752
+   i =  4: kappa_3(B32) = 0.01851   kappa_3(B32P) = 4.35406
+   i =  5: kappa_3(B32) = 0.04851   kappa_3(B32P) = 4.40880
+   i =  6: kappa_3(B32) = 0.02129   kappa_3(B32P) = 4.38970
+   i =  7: kappa_3(B32) = 0.05389   kappa_3(B32P) = 4.52007
+   i =  8: kappa_3(B32) = 0.06471   kappa_3(B32P) = 4.74331
+   i =  9: kappa_3(B32) = 0.06263   kappa_3(B32P) = 4.84988
+   i = 10: kappa_3(B32) = 0.10494   kappa_3(B32P) = 4.59386
+
+A8 THE CORNER SELF-COLLISION FLOOR (PROVED): two copies that pick the SAME corner agree in every column, so for every block and every L
+     (1 + kappa_L)/8 = Pr[block sums agree] >= c_d := sum_w pi_w^2      (pi_w = x^S_2(w-2) / Zc_d, the corner law itself),
+   i.e. kappa_L >= 8 c_d - 1. No column-mixing argument can push kappa below this floor; geometric contraction in L needs c_d -> 0 first.
+   Exact c_d (and the heaviest single corner share) at d = 6..16:
+     d =  6: B32 c_d = 0.11344 (max corner 0.1587, floor 8c-1 = -0.093)   B32P c_d = 0.58243 (floor 8c-1 = +3.659)
+     d =  8: B32 c_d = 0.06252 (max corner 0.1811, floor 8c-1 = -0.500)   B32P c_d = 0.68365 (floor 8c-1 = +4.469)
+     d = 10: B32 c_d = 0.06036 (max corner 0.1496, floor 8c-1 = -0.517)   B32P c_d = 0.68089 (floor 8c-1 = +4.447)
+     d = 12: B32 c_d = 0.04043 (max corner 0.1631, floor 8c-1 = -0.677)   B32P c_d = 0.69346 (floor 8c-1 = +4.548)
+     d = 14: B32 c_d = 0.01482 (max corner 0.0560, floor 8c-1 = -0.881)   B32P c_d = 0.62908 (floor 8c-1 = +4.033)
+     d = 16: B32 c_d = 0.00763 (max corner 0.0569, floor 8c-1 = -0.939)   B32P c_d = 0.66604 (floor 8c-1 = +4.328)
+   Reading: on B32P the floor is positive (about 4.3) at every depth, so B32P is rejected by the floor alone. On B32 the floor is negative (no
+   obstruction) and c_d falls from 0.113 (d = 6) to 0.0076 (d = 16), roughly halving every 2 depths at the end (MEASURED trend, not a bound).
+   kappa_L(B32) still sits near 0.02 - 0.15 instead of 7 * 81^-L, because a few heavy corners dominate at d = 16. The weighted corner law is the object.

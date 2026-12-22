@@ -1,0 +1,48 @@
+== 1. W-chart and two-place 8^L divisibility (552)
+PASS  W-chart: free run in the y chart equals 1 + (W-tests passed) on 53000 starts (every y = 3 mod 4 below 200,000 and 3,000 random 80-bit)
+PASS  positivity: along every record run m_10..m_83 the W chart climbs strictly (8(W' - W) = W + e > 0)
+PASS  two-place shift-divisibility: on record runs, every integer kernel vector b of the L x (m+1) anti-diagonal letter matrix gives 9^L S_0 = 8^L S_L and 8^L | S_0 (398 exact tests, m = 3..6, L = 1..3)
+PASS  crossover theta_0 = ln(9/8)/ln 8 = 0.0566417 (552 prints 0.056643; the correct 6-digit rounding is 0.056642, a last-digit slip in 552, recorded here)
+== 2. height ceiling, wedge, input-octal bijection (553, 554)
+PASS  height ceiling: Y(e) = floor((9(Y(e-1) + 7 9^(e-1)) + 9)/8) <= 9^e + 8 (9/8)^e - 9 <= 2 9^e for every e = 1..80 (exact)
+PASS  input-octal bijection: for e = 1..6 the 2^e tree leaves read as base-8 numbers are exactly the starts in [0, 8^e) that survive e free steps, and each lands on its leaf image
+PASS  zero-injection wedge: for every depth e <= 46 some record m_R exceeds the ceiling Y(e) (R_wall(46) = 73), so no tree image at depth e is in F_R
+== 3. circle arc, W-cube, branchless step (555)
+PASS  branchless W step: ((W+1)&7) <= 1 iff W mod 8 in {0, 7}, and then W + ((W+1)>>3) = (9W + e)/8, for every W in [-4096, 2^17)
+PASS  alternating law and mod-8 law on every record run K = 10..83: s_t = 8k_(t+1) - 9k_t is in {-1, 0, 1}, its nonzero values alternate, and k_t = W_(t+1) - W_t sits at 0, 1 or 7 mod 8
+PASS  records 555/560: m_73 = m_74 free-runs exactly 74, m_75 exactly 75, m_76 exactly 76, m_77 = m_78 exactly 78
+PASS  every stored record m_2..m_83 free-runs at least K steps and the ladder is non-decreasing (82 records)
+== 4. B32P ghost and the two-scalar programme (556-558)
+PASS  B32P in the W chart: 8W' = 9W - 3e survives on W mod 8 in {0, 3}, and W = 3 (the ghost y = 7) is a fixed point with letter 1
+PASS  B32P fixed ghost in y: y = 7 maps to (9*7 - 7)/8 = 7 under B32P's +5/-7 rule (the 7-halo centre)
+== 5. block-jump law (560, 561)
+PASS  Lambda(L) = (9^L - 1)/8 is an integer and = L mod 8 for every L = 1..500
+PASS  closed-block cost 8^(-L) sums to exactly 1/7 (geometric, exact): survivors past a block are 1/7, so 6/7 die
+PASS  560: the nearest integer k_t is the first difference W_(t+1) - W_t = (W_t + e_t)/8 on every record run
+== 6. bit desert (562, 574)
+PASS  desert table D_max(r) for r = 0..44: every arg start has binary weight r + 2 and exact free run D_max(r) (fresh walk)
+PASS  D_max is non-decreasing in r and finite at every level (top: D_max(44) = 75)
+== 7. switch register and collision operator (566, 567)
+PASS  566 closed form: B_(s+1) = sum_(t=1..k) e_(s+1-t) 9^(t-1) 8^(-t) mod 9^k once s >= k, on 300 random runs of 8B' = 9B + e + 9^s Q
+PASS  567 two copies = one number: sum of |character|^2 over nonzero frequencies = M sum P(b)^2 - 1 (Z/4, exact complex rationals a + bi (a, b in Q), 200 random laws)
+== 8. survivor cube and pair repulsion (572, 573)
+PASS  572 survivor cube: W passes t tests iff W mod 8^t is in C_t = {sum e_j g_j}, g_j = -8^j 9^(-(j+1)); |C_t| = 2^t (every W < 8^t, t = 1..4)
+PASS  573 repulsion: two words agreeing on exactly r leading switches give corners with v_2(W - W') = 3r exactly (3,000 random pairs, n < 40)
+== 9. tables: m_K ladder, C(e) and R_max(e), tau ladder
+PASS  C(e) and R_max(e) at e = 54, 55 (571): m_C(e) < 8^e, and R_max = C(e) - e = 26, 26
+PASS  tau ladder through 565: tau_87 = tau_88 = 54 certified, 54 <= tau_89 <= 55, all-d floor 54
+PASS  tau ladder through 591: certified {'87': 54, '88': 54, '89': 55}, floor 55 (no step down from 565)
+PASS  591 tau_89 witness re-derived here: 89 digits on the coin rule, weight 55, its input free-runs >= 89 steps (fresh big integers)
+== 10. builds 565-591, fresh re-derivations
+PASS  585/586: every unit witness re-sums to 2^n exactly (5 witnesses, n = 71, 73..76)
+PASS  583: two-bit {0,1}-trit solutions with j < 60: weight 1 [(0, 1), (0, 3)], 2 [(1, 3), (2, 3), (2, 5)], 4 [(3, 5), (8, 9), (5, 10), (8, 11)], none of weight 8, 10, 12, 13
+PASS  584: brute force over every 7-multiset of exponents at n = 12: counts by odd-count o = 0..7 are [3889, 4081, 4097, 4097, 4097, 4097, 4081, 3889]; mirror o <-> 7 - o holds; row 0 equals its polynomial (3889) at its start n = 12
+PASS  587: the weight-25 incumbent walks to T = 279 and the slice-2 best to T = 264, exactly
+PASS  588: the staircase defect law P h_T - h_T = (2/3)^(T+1)([y < r_(T+1)] - (2/3) r_(T+1)) at 90 fresh exact points
+PASS  589: 3^62..3^65 all land on (306, 485); eps = 485 - 306 log2 3 = 0.0014748; and 3^306 < 2^485 < 5 3^306 exactly
+PASS  590: sixth-moment machine a_k (26, -90 recurrence) matches the exact folded polynomial at k = 6 (a_6 = 4490480), and a_11 = 22559547424480
+== ledger: each build 552..591 has a verifier record with 0 FAIL
+   ledger: 40 build folders found for 552..591, 828 recorded PASS lines, 0 recorded FAIL lines
+PASS  all 40 builds 552..591 present with a verify.txt showing 0 FAIL (problems: [])
+TOTAL 34 PASS, 0 FAIL
+by section: 1: 4/4; 2: 3/3; 3: 4/4; 4: 2/2; 5: 3/3; 6: 2/2; 7: 2/2; 8: 2/2; 9: 4/4; 10: 7/7; ledger: each build 552: 1/1

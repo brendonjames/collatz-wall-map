@@ -1,0 +1,22 @@
+slice f =  3: E = 1 + 2^3, mask 18, cells odd pairs; JOB F3  mask 18: cells 536887296 nolog 0 s1 226761295 j32 27089 c160 27089 c480 20393 ref 1152 c23041 0 states 0 c241 0 states241 0; 0 states past 241  [187s]
+slice f =  4: E = 1 + 2^4, mask 36, cells odd pairs; JOB F4  mask 36: cells 536887296 nolog 0 s1 228601543 j32 34753 c160 34753 c480 27535 ref 1419 c23041 6 states 6 c241 0 states241 0; 0 states past 241  [191s]
+slice f =  5: E = 1 + 2^5, mask 18, cells odd pairs; JOB F5  mask 18: cells 536887296 nolog 0 s1 226756207 j32 28334 c160 28334 c480 20298 ref 1167 c23041 12 states 12 c241 0 states241 0; 0 states past 241  [188s]
+slice f =  6: E = 1 + 2^6, mask 36, cells odd pairs; JOB F6  mask 36: cells 536887296 nolog 0 s1 228615101 j32 35518 c160 35518 c480 27219 ref 1563 c23041 24 states 24 c241 0 states241 0; 0 states past 241  [187s]
+slice f =  7: E = 1 + 2^7, mask 18, cells odd pairs; JOB F7  mask 18: cells 536887296 nolog 0 s1 226722260 j32 24690 c160 24690 c480 17802 ref 1026 c23041 15 states 15 c241 0 states241 0; 0 states past 241  [185s]
+slice f =  8: E = 1 + 2^8, mask 36, cells odd pairs; JOB F8  mask 36: cells 536887296 nolog 0 s1 228633588 j32 29130 c160 29130 c480 22635 ref 1392 c23041 9 states 9 c241 0 states241 0; 0 states past 241  [202s]
+slice f =  9: E = 1 + 2^9, mask 18, cells odd pairs; JOB F9  mask 18: cells 536887296 nolog 0 s1 226756332 j32 30184 c160 30184 c480 22813 ref 1455 c23041 6 states 6 c241 0 states241 0; 0 states past 241  [192s]
+slice f = 10: E = 1 + 2^10, mask 36, cells odd pairs; JOB F10  mask 36: cells 536887296 nolog 0 s1 228639881 j32 29007 c160 29007 c480 22815 ref 1248 c23041 18 states 27 c241 3 states241 12; 12 states past 241  [189s]
+slice f = 11: E = 1 + 2^11, mask 18, cells odd pairs; JOB F11  mask 18: cells 536887296 nolog 0 s1 226786115 j32 19598 c160 19598 c480 15407 ref 804 c23041 3 states 3 c241 0 states241 0; 0 states past 241  [192s]
+slice f = 12: E = 1 + 2^12, mask 36, cells odd pairs; JOB F12  mask 36: cells 536887296 nolog 0 s1 228587878 j32 36561 c160 36561 c480 29565 ref 1680 c23041 12 states 12 c241 0 states241 0; 0 states past 241  [199s]
+slice f = 13: E = 1 + 2^13, mask 18, cells odd pairs; JOB F13  mask 18: cells 536887296 nolog 0 s1 226775288 j32 34529 c160 34529 c480 26686 ref 1548 c23041 18 states 18 c241 0 states241 0; 0 states past 241  [182s]
+slice f = 14: E = 1 + 2^14, mask 36, cells odd pairs; JOB F14  mask 36: cells 536887296 nolog 0 s1 228601839 j32 35305 c160 35305 c480 27356 ref 1500 c23041 6 states 6 c241 0 states241 0; 0 states past 241  [184s]
+slice f = 15: E = 1 + 2^15, mask 18, cells odd pairs; JOB F15  mask 18: cells 536887296 nolog 0 s1 226787509 j32 25875 c160 25875 c480 19053 ref 1176 c23041 18 states 18 c241 0 states241 0; 0 states past 241  [184s]
+slice f = 16: E = 1 + 2^16, mask 36, cells odd pairs; JOB F16  mask 36: cells 536887296 nolog 0 s1 228593217 j32 33682 c160 33682 c480 26107 ref 1404 c23041 12 states 12 c241 0 states241 0; 0 states past 241  [188s]
+slice f = 17: E = 1 + 2^17, mask 18, cells odd pairs; JOB F17  mask 18: cells 536887296 nolog 0 s1 226771814 j32 29781 c160 29781 c480 22653 ref 1251 c23041 6 states 6 c241 0 states241 0; 0 states past 241  [187s]
+slice f =  1: E = 1 + 2^1, mask 18, cells even pairs; JOB F1  mask 18: cells 536887296 nolog 0 s1 226771314 j32 23143 c160 23143 c480 17346 ref 1062 c23041 6 states 9 c241 0 states241 0; 0 states past 241  [193s]
+slice f =  2: E = 1 + 2^2, mask 36, cells even pairs; JOB F2  mask 36: cells 536887296 nolog 0 s1 228598252 j32 30451 c160 30451 c480 23209 ref 1349 c23041 3 states 3 c241 0 states241 0; 0 states past 241  [182s]
+  state f = 10 e = (1175041, 7395851, 8156161) x = (11, 11, 13, 15, 17): DEAD after 27 primes (673:1 769:1 286721:0)
+  state f = 10 e = (1175041, 7395851, 8156161) x = (12, 12, 12, 15, 17): DEAD after 27 primes (673:1 769:1 286721:0)
+  state f = 10 e = (1175041, 7395851, 8156161) x = (12, 13, 14, 14, 17): DEAD after 27 primes (673:1 769:1 286721:0)
+  state f = 10 e = (1175041, 7395851, 8156161) x = (12, 13, 15, 16, 16): DEAD after 27 primes (673:1 769:1 286721:0)
+stage B: 17 slices, 12 state lines past 241, 4 distinct states, alive after the cheap teeth: 0; wall 17s

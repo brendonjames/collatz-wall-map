@@ -1,0 +1,14 @@
+stage A: 6 free, 2 slices, 42.6 s; totals cells 8388608 nolog 2097152 s1 5120640 j32 1664 c160 1664 c480 1664 ref 128 c23041 0 states 0 c241 0 states241 0
+  stage A: 0 states pass 241 (written to E1_a0_states_A.txt)
+box: exact enumeration of 128877 seven-bit numbers with g in (1, 2), top bit <= 23: 6 weight-2 hits (3^b + 3^c with 0 <= b <= c)
+  590491 = 2^0 + 2^1 + 2^3 + 2^4 + 2^7 + 2^9 + 2^16 + 2^19 = 3^0 + 3^10 + 3^12
+  6571 = 2^0 + 2^1 + 2^3 + 2^5 + 2^7 + 2^8 + 2^11 + 2^12 = 3^0 + 3^2 + 3^8
+  59779 = 2^0 + 2^1 + 2^7 + 2^8 + 2^11 + 2^13 + 2^14 + 2^15 = 3^0 + 3^6 + 3^10
+  19765 = 2^0 + 2^2 + 2^4 + 2^5 + 2^8 + 2^10 + 2^11 + 2^14 = 3^0 + 3^4 + 3^9
+  19685 = 2^0 + 2^2 + 2^5 + 2^6 + 2^7 + 2^10 + 2^11 + 2^14 = 3^0 + 3^0 + 3^9
+  1594405 = 2^0 + 2^2 + 2^5 + 2^10 + 2^12 + 2^14 + 2^19 + 2^20 = 3^0 + 3^4 + 3^13
+stage B: 5 free, 43 slices, 52.0 s; totals cells 180355072 nolog 46137344 s1 56867008 j32 7808 c160 7808 c480 6016 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage B: 0 states pass 241 (written to E1_a0_states_B.txt)
+stage C: 4 free, 441 slices, 238.1 s; totals cells 1849688064 nolog 484442112 s1 175162176 j32 14208 c160 14208 c480 4736 ref 128 c23041 128 states 384 c241 128 states241 384
+  JOB F2_10_16  mask 4: cells 4194304 nolog 0 s1 583680 j32 128 c160 128 c480 128 ref 128 c23041 128 states 384 c241 128 states241 384
+  stage C: 384 states pass 241 (written to E1_a0_states_C.txt)

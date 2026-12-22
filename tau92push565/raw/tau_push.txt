@@ -1,0 +1,5 @@
+m 89 K 54 want SAT found open cones 152962/262136 (resumed 0) nodes 285148498071 (+0 before resume) 2399.9s
+END after 2400s
+# upper-bound probes after the wall: run_tau565.py fc565 0 90 55 600 (same log)
+m 90 K 55 want SAT found open cones 12145/262137 (resumed 0) nodes 76563916008 (+0 before resume) 600.9s
+END after 601s

@@ -1,0 +1,79 @@
+s1 small (3,): target 2-adic 8, lens set 528; probes 33816576; after 65537 264660; after 641 1876; after 6700417 0; exact solutions 0 []  [0.1s]
+s1 small (4,): target 2-adic 16, lens set 1024; probes 67108864; after 65537 523452; after 641 3348; after 6700417 0; exact solutions 0 []  [0.1s]
+s1 small (5,): target 2-adic 32, lens set 528; probes 33816576; after 65537 263202; after 641 1698; after 6700417 0; exact solutions 0 []  [0.0s]
+s1 small (6,): target 2-adic 64, lens set 1024; probes 67108864; after 65537 524176; after 641 3200; after 6700417 0; exact solutions 0 []  [0.1s]
+s1 small (7,): target 2-adic 128, lens set 528; probes 33816576; after 65537 262480; after 641 1702; after 6700417 0; exact solutions 0 []  [0.0s]
+s1 small (8,): target 2-adic 256, lens set 1024; probes 67108864; after 65537 521776; after 641 3342; after 6700417 0; exact solutions 0 []  [0.1s]
+s1 small (9,): target 2-adic 512, lens set 528; probes 33816576; after 65537 262776; after 641 1734; after 6700417 0; exact solutions 0 []  [0.1s]
+s1 small (10,): target 2-adic 1024, lens set 1024; probes 67108864; after 65537 521816; after 641 3104; after 6700417 0; exact solutions 0 []  [0.1s]
+s1 small (11,): target 2-adic 2048, lens set 528; probes 33816576; after 65537 266782; after 641 1646; after 6700417 0; exact solutions 0 []  [0.1s]
+s2 small (2, 2): target 2-adic 8, lens set 32; probes 4194304; after 65537 32706; after 641 104; after 6700417 0; exact solutions 0 []  [0.1s]
+s2 small (3, 3): target 2-adic 16, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 4): target 2-adic 24, lens set 32; probes 4194304; after 65537 33402; after 641 124; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 5): target 2-adic 40, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 6): target 2-adic 72, lens set 32; probes 4194304; after 65537 33206; after 641 108; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 7): target 2-adic 136, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 8): target 2-adic 264, lens set 32; probes 4194304; after 65537 32124; after 641 96; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 9): target 2-adic 520, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 10): target 2-adic 1032, lens set 32; probes 4194304; after 65537 33239; after 641 108; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (3, 11): target 2-adic 2056, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 4): target 2-adic 32, lens set 32; probes 4194304; after 65537 32076; after 641 112; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 5): target 2-adic 48, lens set 32; probes 4194304; after 65537 32470; after 641 100; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 6): target 2-adic 80, lens set 32; probes 4194304; after 65537 33268; after 641 122; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 7): target 2-adic 144, lens set 32; probes 4194304; after 65537 33306; after 641 92; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 8): target 2-adic 272, lens set 32; probes 4194304; after 65537 32850; after 641 116; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 9): target 2-adic 528, lens set 32; probes 4194304; after 65537 32768; after 641 96; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 10): target 2-adic 1040, lens set 32; probes 4194304; after 65537 33308; after 641 116; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (4, 11): target 2-adic 2064, lens set 32; probes 4194304; after 65537 32998; after 641 156; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (5, 5): target 2-adic 64, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (5, 6): target 2-adic 96, lens set 32; probes 4194304; after 65537 32504; after 641 132; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (5, 7): target 2-adic 160, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (5, 8): target 2-adic 288, lens set 32; probes 4194304; after 65537 32814; after 641 130; after 6700417 2; exact solutions 1 [((7, 0, 7, 2), (5, 8, 12))]  [0.0s]
+s2 small (5, 9): target 2-adic 544, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (5, 10): target 2-adic 1056, lens set 32; probes 4194304; after 65537 32564; after 641 68; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (5, 11): target 2-adic 2080, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (6, 6): target 2-adic 128, lens set 32; probes 4194304; after 65537 31216; after 641 108; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (6, 7): target 2-adic 192, lens set 32; probes 4194304; after 65537 32284; after 641 136; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (6, 8): target 2-adic 320, lens set 32; probes 4194304; after 65537 32842; after 641 100; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (6, 9): target 2-adic 576, lens set 32; probes 4194304; after 65537 32874; after 641 80; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (6, 10): target 2-adic 1088, lens set 32; probes 4194304; after 65537 33034; after 641 96; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (6, 11): target 2-adic 2112, lens set 32; probes 4194304; after 65537 32636; after 641 100; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (7, 7): target 2-adic 256, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (7, 8): target 2-adic 384, lens set 32; probes 4194304; after 65537 32188; after 641 92; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (7, 9): target 2-adic 640, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (7, 10): target 2-adic 1152, lens set 32; probes 4194304; after 65537 32430; after 641 100; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (7, 11): target 2-adic 2176, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (8, 8): target 2-adic 512, lens set 32; probes 4194304; after 65537 31474; after 641 148; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (8, 9): target 2-adic 768, lens set 32; probes 4194304; after 65537 32614; after 641 104; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (8, 10): target 2-adic 1280, lens set 32; probes 4194304; after 65537 32838; after 641 128; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (8, 11): target 2-adic 2304, lens set 32; probes 4194304; after 65537 32560; after 641 124; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (9, 9): target 2-adic 1024, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (9, 10): target 2-adic 1536, lens set 32; probes 4194304; after 65537 32874; after 641 108; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (9, 11): target 2-adic 2560, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (10, 10): target 2-adic 2048, lens set 32; probes 4194304; after 65537 35472; after 641 126; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (10, 11): target 2-adic 3072, lens set 32; probes 4194304; after 65537 32284; after 641 68; after 6700417 0; exact solutions 0 []  [0.0s]
+s2 small (11, 11): target 2-adic 0, lens set 0; probes 0; after 65537 0; after 641 0; after 6700417 0; exact solutions 0 []  [0.0s]
+s3 (all three 2-exponents < T = 12): trit exponents <= 8, brute force: 21 solutions [((1, 0, 1, 2), (2, 2, 3)), ((1, 0, 1, 4), (3, 4, 6)), ((1, 0, 3, 2), (2, 2, 5)), ((1, 0, 3, 2), (3, 4, 4)), ((1, 0, 3, 4), (4, 5, 6)), ((1, 0, 5, 2), (6, 6, 7)), ((1, 0, 5, 4), (3, 6, 8)), ((1, 2, 3, 0), (2, 2, 5)), ((1, 2, 3, 0), (3, 4, 4)), ((1, 2, 5, 0), (6, 6, 7)), ((1, 4, 3, 0), (4, 5, 6)), ((1, 4, 5, 0), (3, 6, 8)), ((3, 0, 3, 2), (4, 4, 5)), ((3, 0, 3, 4), (2, 2, 7)), ((3, 0, 3, 4), (3, 6, 6)), ((3, 0, 3, 6), (4, 8, 9)), ((3, 0, 5, 2), (3, 4, 8)), ((3, 0, 5, 4), (5, 6, 8)), ((3, 2, 5, 0), (3, 4, 8)), ((3, 4, 5, 0), (5, 6, 8)), ((5, 0, 5, 6), (6, 7, 10))]
+STAGE B, K = 10: 22 distinct exact solutions (unordered pair of pairs), wall 3s
+SOL a,c = (1, 0)  b,d = (1, 2)  i,j,k = (2, 2, 3)  value 16
+SOL a,c = (1, 0)  b,d = (1, 4)  i,j,k = (3, 4, 6)  value 88
+SOL a,c = (1, 0)  b,d = (3, 2)  i,j,k = (2, 2, 5)  value 40
+SOL a,c = (1, 0)  b,d = (3, 2)  i,j,k = (3, 4, 4)  value 40
+SOL a,c = (1, 0)  b,d = (3, 4)  i,j,k = (4, 5, 6)  value 112
+SOL a,c = (1, 0)  b,d = (5, 2)  i,j,k = (6, 6, 7)  value 256
+SOL a,c = (1, 0)  b,d = (5, 4)  i,j,k = (3, 6, 8)  value 328
+SOL a,c = (1, 2)  b,d = (3, 0)  i,j,k = (2, 2, 5)  value 40
+SOL a,c = (1, 2)  b,d = (3, 0)  i,j,k = (3, 4, 4)  value 40
+SOL a,c = (1, 2)  b,d = (5, 0)  i,j,k = (6, 6, 7)  value 256
+SOL a,c = (1, 4)  b,d = (3, 0)  i,j,k = (4, 5, 6)  value 112
+SOL a,c = (1, 4)  b,d = (5, 0)  i,j,k = (3, 6, 8)  value 328
+SOL a,c = (3, 0)  b,d = (3, 2)  i,j,k = (4, 4, 5)  value 64
+SOL a,c = (3, 0)  b,d = (3, 4)  i,j,k = (2, 2, 7)  value 136
+SOL a,c = (3, 0)  b,d = (3, 4)  i,j,k = (3, 6, 6)  value 136
+SOL a,c = (3, 0)  b,d = (3, 6)  i,j,k = (4, 8, 9)  value 784
+SOL a,c = (3, 0)  b,d = (5, 2)  i,j,k = (3, 4, 8)  value 280
+SOL a,c = (3, 0)  b,d = (5, 4)  i,j,k = (5, 6, 8)  value 352
+SOL a,c = (3, 2)  b,d = (5, 0)  i,j,k = (3, 4, 8)  value 280
+SOL a,c = (3, 4)  b,d = (5, 0)  i,j,k = (5, 6, 8)  value 352
+SOL a,c = (5, 0)  b,d = (5, 6)  i,j,k = (6, 7, 10)  value 1216
+SOL a,c = (7, 0)  b,d = (7, 2)  i,j,k = (5, 8, 12)  value 4384

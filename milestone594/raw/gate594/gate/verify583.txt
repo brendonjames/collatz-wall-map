@@ -1,0 +1,18 @@
+PASS  census filter, fresh compile: live run over all i < j <= 3000 gives exactly the stored candidates with j <= 3000 (206)
+PASS  live i = 0 run to j <= 2*10^6 gives exactly the stored i = 0 candidates in that range (23)
+PASS  candidate files cover the claimed ranges: 2511 candidates over all 0 <= i < j <= 300,000 (4.5*10^10 pairs), 27 over i = 0, j <= 10^8
+PASS  independent brute force (every i < j <= 160, full expansion, no filter) gives exactly the stored lists: {1: 2, 2: 3, 4: 4}
+PASS  every candidate marked DEAD (2311) really has low-400 digit sum > 13 (recomputed), and every candidate was decided (2516 = 2516)
+PASS  205 candidates got a full expansion; largest j among them 29
+PASS  odd weight forces i = 0 (N = digit sum mod 2), brute-force check on all stored solutions and pins
+PASS  result: weights 8, 10, 12 have no two-bit value with j <= 300,000; weight 13 none with j <= 10^8 (and none with j <= 300,000 at i >= 1 by parity); weights 1, 2, 4 have the known small lists
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build583.md: 0 hits
+PASS  namescan411 raw/E1_cand_all_j300k.txt: 0 hits
+PASS  namescan411 raw/E1_cand_i0_j1e8.txt: 0 hits
+PASS  namescan411 raw/E2_exact.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 17 PASS, 0 FAIL

@@ -1,0 +1,17 @@
+B1 BIT-DESERT TREE TO LEVEL R = 43 (weight 45) (COMPUTER-ASSISTED, exact 256-bit). desert574 R 43 FL 14 frontier 2037 this_run_shards 2037 seconds 1054.5 overflow 0
+   shards finished: 2037/2037 (frontier = level 14); overflow flag 0; complete: True
+   levels 0..40 (nodes, M(r), smallest argmax) equal realblock564/raw/desert_R40.txt exactly: True
+   level 36 (weight 38): nodes    251,061,212  M(r) = 57  D_max = 57  argmax T = 187072254226231076790756312442804364093112332328471 (weight 38, free run 57)
+   level 37 (weight 39): nodes    427,392,297  M(r) = 61  D_max = 61  argmax T = 6173382960733609429753049387248699612603812028358167 (weight 39, free run 61)
+   level 38 (weight 40): nodes    727,648,886  M(r) = 62  D_max = 62  argmax T = 24526102036814955343163305483792195637512429766965992983 (weight 40, free run 62)
+   level 39 (weight 41): nodes  1,238,788,451  M(r) = 66  D_max = 66  argmax T = 383241628155756355089593953463750273217526788738717207 (weight 41, free run 66)
+   level 40 (weight 42): nodes  2,109,044,724  M(r) = 67  D_max = 67  argmax T = 401734894306375724641845612679244114380823965972486947542551 (weight 42, free run 67)
+   level 41 (weight 43): nodes  3,590,311,972  M(r) = 69  D_max = 69  argmax T = 602602149838749509084590874221889439696099340195336051955223 (weight 43, free run 69)
+   level 42 (weight 44): nodes  6,112,224,417  M(r) = 70  D_max = 70  argmax T = 14221588831423097472185543766528691758391662822585495461399 (weight 44, free run 70)
+   level 43 (weight 45): nodes 10,405,886,213  M(r) = 72  D_max = 72  argmax T = 102858256421406800732157759453600935253179383264921326954749463 (weight 45, free run 72)
+   every level's smallest argmax start has binary weight r + 2 and free run M(r) (big-integer re-check): True
+   tau_d* re-derived from the tree alone (least level reaching free run >= d, plus 2), d = 1..72: equal to the archived table: True
+   60:39 61:39 62:40 63:41 64:41 65:41 66:41 67:42 68:43 69:43 70:44 71:45 72:45
+   ALL-SIZE THEOREM (COMPUTER-ASSISTED, exact): no positive start of binary weight <= 45 free-runs more than D_max = 72 steps, at any size.
+   (The tree is exactly the set of weight-(r+2) starts that can matter, by 562's prefix lemma; every node's free run is exact.)
+   Hence tau_d* >= 46 for every d > 72: a start free-running d > 72 steps needs weight >= 46.

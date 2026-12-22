@@ -1,0 +1,15 @@
+PASS E1_renew_5_4.txt: exact certificate sum f(k) (2/q)^k > 1 : 2441/2048 = 1.191895
+PASS E1_renew_7_4.txt: exact certificate sum f(k) (2/q)^k > 1 : 6549/512 = 12.791016
+PASS E1_renew_9_8_l16.txt: exact certificate sum f(k) (2/q)^k > 1 : 16949359/16777216 = 1.010261
+PASS rerun 5/4 (l = 1/2, K = 14) reproduces the raw file
+PASS rerun 7/4 (l = 1/2, K = 10) reproduces the raw file
+PASS rerun 9/8 (l = 1/16) to K = 10 matches the first 10 first-return counts of the K = 13 run : [1, 0, 1, 20, 81, 207, 1025, 5439, 20979, 78706]
+PASS relabelling lemma (9/8, l = 1/16): starts [d, d + 1/16), d = 0..9, give identical word counts to depth 6 : [1, 4, 17, 78, 366, 1641, 7333]
+PASS relabelling lemma (5/4, full cell): d = 0..9 identical to depth 9
+PASS E1_pieces_5_4.txt: max pieces per word = 1 at every depth, total length = (p/2)^n / 2 exactly : 15 depths
+PASS E1_pieces_9_8.txt: max pieces per word = 1 at every depth, total length = (p/2)^n / 2 exactly : 10 depths
+PASS lethal: 7/4 (p > q + 1) does split words into several pieces (max 6), so the one-piece lemma needs p = q + 1
+PASS open counts equal 465's independent class counter (5/4 to n = 9, 9/8 to n = 6) : [1, 4, 12, 35, 99, 269, 711, 1857, 4811, 12355] | [1, 8, 48, 266, 1410, 7188, 35610]
+PASS E2: 3/2 at w = 5/9 reproduces 465's S_open(30) = 8,972,477
+PASS E2: at most 3 pieces per word to n = 30; piece mix settles at 1.3437 per word
+verify494: 14/14 PASS

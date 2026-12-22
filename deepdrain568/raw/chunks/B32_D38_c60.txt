@@ -1,0 +1,67 @@
+chunk 60 machine B32 depth 38 binary_bytes 6106480 slow_path_nodes 0
+nodes d 6 1
+nodes d 7 2
+nodes d 8 4
+nodes d 9 8
+nodes d 10 16
+nodes d 11 32
+nodes d 12 64
+nodes d 13 128
+nodes d 14 256
+nodes d 15 512
+nodes d 16 1024
+nodes d 17 2048
+nodes d 18 4096
+nodes d 19 8192
+nodes d 20 16384
+nodes d 21 32768
+nodes d 22 65536
+nodes d 23 131072
+nodes d 24 262144
+nodes d 25 524288
+nodes d 26 1048576
+nodes d 27 2097152
+nodes d 28 4194304
+nodes d 29 8388608
+nodes d 30 16777216
+nodes d 31 33554432
+nodes d 32 67108864
+nodes d 33 134217728
+nodes d 34 268435456
+nodes d 35 536870912
+nodes d 36 1073741824
+nodes d 37 2147483648
+nodes d 38 4294967296
+r d 37 r 0 all 1610612809 paid 1409287605
+r d 37 r 1 all 402652851 paid 352320858
+r d 37 r 2 all 100663300 paid 88082853
+r d 37 r 3 all 25166121 paid 22019438
+r d 37 r 4 all 6291698 paid 5504782
+r d 37 r 5 all 1572541 paid 1375994
+r d 37 r 6 all 392896 paid 343630
+r d 37 r 7 all 98730 paid 86184
+r d 37 r 8 all 24467 paid 21486
+r d 37 r 9 all 6189 paid 5406
+r d 37 r 10 all 1512 paid 1298
+r d 37 r 11 all 390 paid 345
+r d 37 r 12 all 96 paid 88
+r d 37 r 13 all 30 paid 24
+r d 37 r 14 all 17 paid 16
+r d 37 r 15 all 1 paid 1
+r d 38 r 0 all 3221224908 paid 2818572057
+r d 38 r 1 all 805311769 paid 704648469
+r d 38 r 2 all 201323588 paid 176157467
+r d 38 r 3 all 50330834 paid 44039136
+r d 38 r 4 all 12581040 paid 11008499
+r d 38 r 5 all 3145929 paid 2753033
+r d 38 r 6 all 787013 paid 688283
+r d 38 r 7 all 196528 paid 172061
+r d 38 r 8 all 49198 paid 43009
+r d 38 r 9 all 12397 paid 10885
+r d 38 r 10 all 3080 paid 2690
+r d 38 r 11 all 733 paid 637
+r d 38 r 12 all 204 paid 174
+r d 38 r 13 all 51 paid 34
+r d 38 r 14 all 18 paid 17
+r d 38 r 15 all 4 paid 4
+r d 38 r 16 all 2 paid 2

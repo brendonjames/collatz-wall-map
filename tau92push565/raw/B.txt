@@ -1,0 +1,20 @@
+B1 THE tau_m* PUSH FROM (89, 54) (COMPUTER-ASSISTED, exact). Certifier freecap565.c = 516's branch-and-bound (k <= 5 exact lookahead tables) with
+   depth-18 cone frontier, per-cone checkpoints and a wall clock; 4 threads, compiled and run in /tmp. Starting rungs from realblock564: tau_86 = 53, tau_87 = 54, tau_88 = 54, 54 <= tau_89 <= 55.
+   (89, 54): found open, cones 152962/262136, nodes 285,148,498,071, 2400 s
+   END after 2400s
+   # upper-bound probes after the wall: run_tau565.py fc565 0 90 55 600 (same log)
+   (90, 55): found open, cones 12145/262137, nodes 76,563,916,008, 601 s
+   END after 601s
+   bounds after chaining (monotone: a prefix of a survivor survives): 54 <= tau_87 <= 54, 54 <= tau_88 <= 54, 54 <= tau_89 <= 55
+   certified new rungs: none beyond tau_88 = 54
+   all-d floor: tau_d* >= 54 for every d >= 87 (monotonicity of tau_d*)
+   cone checkpoint (89, 54): 152962/262136 depth-18 cones exhausted (285,127,105,984 nodes); every finished cone is an exhaustive "no path" for its prefix
+   cone checkpoint (90, 55): 12145/262137 depth-18 cones exhausted (76,541,003,067 nodes); every finished cone is an exhaustive "no path" for its prefix
+B2 EXACT k = 6 LOOKAHEAD (tested, not adopted). Regression on known UNSAT instances (k5 = 516 tables, k6 = with the exact 2^31-entry table):
+   # m 70, K 43 and m 72, K 44 (UNSAT, tau_70 = 44, tau_72 = 45), 4 threads. Columns: 516 binary | freecap565 k<=5 | freecap565 exact k=6
+   516:  m 70 K 43 want UNSAT found no OK nodes 1152687180 9.9s
+   k5:   m 70 K 43 want SAT found no cones 258390/258390 (resumed 0) nodes 1152681780 (+0 before resume) 9.9s
+   k6:   m 70 K 43 want SAT found no cones 257094/257094 (resumed 0) nodes 813811294 (+0 before resume) 10.4s
+   516:  m 72 K 44 want UNSAT found no OK nodes 1959298456 17.1s
+   k5:   m 72 K 44 want SAT found no cones 259813/259813 (resumed 0) nodes 1959295020 (+0 before resume) 16.6s
+   k6:   m 72 K 44 want SAT found no cones 259020/259020 (resumed 0) nodes 1383162250 (+0 before resume) 17.5s

@@ -1,0 +1,2 @@
+LETHAL CONTROL: every nonzero M1 cost raised by 1 (an unsound table)
+n 53 k 8 REFUTED nodes 6839546 (this run; 0 more in 0 resumed first terms) cutM1 6652697 cutM2 0 (0.0 s)

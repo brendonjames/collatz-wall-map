@@ -1,0 +1,1 @@
+B 68 Tmax 60 champion 69136737660939057147 tape 24 ring 36 nodes 134399966585 wall 1500.0 tasks 1128448 first 0 skipped 523636 status PARTIAL

@@ -1,0 +1,15 @@
+[PASS] P0 regression: the t-resolved evaluator reproduces 459 FLn at k = 8 (two archived alphas, all 12 groupings), max relative deviation 3.9e-16
+[PASS] identity: sum_t |G_t|^4 = 3^(k-1) 6^(k-1) exactly, for every alpha and A0 (6993 records, k = 5..12; max |gamma - 1| = 1.2e-15)
+[PASS] identity brute force: for k = 3..6 and both unit classes, the class sum of prod |1 + e(u/3^s)|^4 equals 3^(k-1) 6^(k-1)
+[PASS] factorisation FL / sqrt(2^(k-1)) = kappa 2^-j / 12 per A0 holds on every record (max rel. error 5.0e-16)
+[PASS] E1: k = 5 swept over all 6561 units alpha < N/2 (true max); k = 6..12 on samples 6:85, 7:70, 8:105, 9:79, 10:68, 11:22, 12:3
+[PASS] mean-square step: max kappa^2 <= max M4 in every (k, grouping, j)
+[PASS] E2: fresh rerun k = 3..10 identical to the archived moments and pair-locked shares
+[PASS] E2: L2, L4, L6, L8 for k = 3..14 match 489 (max deviation 5.6e-17)
+[PASS] E2 brute force at k = 3: the pair-locked sum from explicit p-tuples (weight = number of rearrangements) equals the power-sum formula, p = 2, 3
+[PASS] lethal: the pair-locked share is not the trivial value 1 (k = 3, p = 2 share 2.2080), so the split is a real measurement
+[PASS] E2 at k = 14: pair-locked share of mean|J|^8 = 0.0309; top 1% of alphas carry 0.9806 of it
+[PASS] E2: the p = 1 pair-locked part falls by exactly 2^(-1/2) per k (it is the diagonal identity)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build530.md: 0 hits
+[PASS] no .pyc in eighthmoment530 and none written into the read-only deps (0 pre-existing archive .pyc)

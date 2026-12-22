@@ -1,0 +1,28 @@
+[PASS] P0: brute force over every slice L <= 40 (all U), m = 3, 5, 7: every strip-type hit has k odd and both valuation pins exact; |k| = 1 hits stop at L = 8
+every slice L <= 18, m = 3, 5, 7, all U up to L/log2(m) + 2: 25 strip-type hits; every one has k odd and both pins exact
+|k| = 1 hits: 14; largest L among them: 8
+|k| = 1 hits on floor/ceil slices: (m=3,L=3,U=2: 3^1-2^1=-1D) (m=3,L=4,U=2: 3^1+2^2=+1D) (m=3,L=4,U=3: 3^2+2^1=-1D) (m=3,L=5,U=3: 3^1+2^1=+1D) (m=3,L=5,U=3: 3^1-2^3=-1D) (m=3,L=5,U=3: 3^2-2^2=+1D) (m=3,L=6,U=4: 3^2+2^3=-1D) (m=3,L=8,U=5: 3^1-2^4=-1D) (m=3,L=8,U=5: 3^2+2^2=+1D) (m=5,L=4,U=2: 5^1+2^2=-1D) (m=5,L=5,U=2: 5^1+2^1=+1D) (m=5,L=7,U=3: 5^1-2^1=+1D) (m=5,L=7,U=3: 5^1-2^3=-1D) (m=7,L=6,U=2: 7^1+2^3=+1D)
+|k| = 1 hits on floor/ceil slices with L >= 9: 0
+[PASS] P0: fresh brute rerun to L = 18 (asserts the identity and both pins on every hit)
+[PASS] P0: the valuation formulas for v_2(m^n -+ 1), v_m(2^n -+ 1) hold for n <= 3000, m = 3, 5, 7
+[PASS] E1: |k| = 1 impossible on every floor/ceil slice 9 <= L <= 25,000 (exact) and to L = 10^6 (256-bit interval arithmetic), m = 3, 5, 7
+[PASS] E1: close strip swept by odd k to L = 25,000: 0 hits for m = 3, 5, 7 (strip slices 27388, 14229, 10258)
+[PASS] E1: strip share for m = 3 is 0.548, the complement of 495's 45.2% size-killed share
+m = 3: floor/ceil slices 9 <= L <= 5000: 9984; close strip: 5472; odd k tested: 66538; largest K = 13362 at (L, U) = (1054, 665); hits: none  (0.7 s)
+solver self-test vs brute force on every floor/ceil slice 3 <= L <= 40, every k with |k| <= K + 2: agree
+m = 5: floor/ceil slices 9 <= L <= 5000: 9984; close strip: 2842; odd k tested: 24880; largest K = 2762 at (L, U) = (1493, 643); hits: none  (0.4 s)
+solver self-test vs brute force on every floor/ceil slice 3 <= L <= 40, every k with |k| <= K + 2: agree
+m = 7: floor/ceil slices 9 <= L <= 5000: 9984; close strip: 2049; odd k tested: 16538; largest K = 1669 at (L, U) = (1603, 571); hits: none  (0.2 s)
+solver self-test vs brute force on every floor/ceil slice 3 <= L <= 40, every k with |k| <= K + 2: agree
+[PASS] E1 regression: fresh pin sweep to L = 5000 is empty, agreeing with 495's independent residue-hash scan (1.4 s)
+m = 3: floor/ceil slices 3 <= L <= 8: 12; close strip: 7; odd k tested: 30; largest K = 11 at (L, U) = (8, 5); hits: [(3, 2, 1, -1, 1, -1), (3, 2, 1, 1, 1, -5), (4, 2, 1, 1, 2, 1), (4, 3, 2, 1, 1, -1), (5, 3, 2, -1, 2, 1), (5, 3, 1, 1, 1, 1), (5, 3, 1, -1, 3, -1), (6, 4, 2, 1, 3, -1), (8, 5, 2, 1, 2, 1), (8, 5, 1, -1, 4, -1), (8, 5, 4, -1, 4, 5), (8, 5, 3, 1, 6, 7)]  (0.2 s)
+solver self-test vs brute force on every floor/ceil slice 3 <= L <= 40, every k with |k| <= K + 2: agree
+[PASS] lethal: on L <= 8 the sweep finds all 12 m = 3 hits, including (8, 5): 3^2 + 2^2 = 1 * 13
+[PASS] lethal: 1200 planted m^a + s 2^b at L in [3000, 6000] all recovered, across 5 solver branches (incl. near-miss cancellations)
+[PASS] E2: all 40 floor/ceil slices of 3x+1 and 5x+1 with 51 <= L <= 60 scanned
+[PASS] E2: 0 primitive cycles; every word with D | N(w) is a repeat of a known small cycle
+[PASS] E2: engine peak resident memory 941 MB < 1.5 GB
+[PASS] E2: segmented engine (forced to 2 MB segments) gives exactly 495's hit masks on 6 slices L = 22..44
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build535.md: 0 hits
+[PASS] no .pyc in stripswap535 and none written into the read-only deps (0 pre-existing archive .pyc)

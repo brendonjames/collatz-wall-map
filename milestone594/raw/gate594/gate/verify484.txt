@@ -1,0 +1,7 @@
+[PASS] P0 regression: co-weight 11 leaf (4, [4]) re-run = Build 399 archive (dead, base 2062, kills {'6481': 2062})
+[PASS] profile s = 12: side tables 4.5 s vs base search 724 s per leaf: sharing side tables cannot help (< 2%)
+[PASS] side table sizes: C(53,6) = 22,957,480 and C(52,5) = 2,598,960 multisets (s = 12: 6 + 5 split; s = 11: 5 + 5)
+[PASS] every top leaf scans exactly 64 n-classes at co-weight 11 and 12
+[PASS] E1 sweep (16 min, 3 workers, leaves 4..22): 0 leaves finished, recorded as CAP (no claim)
+
+verify484: 5 PASS, 0 FAIL

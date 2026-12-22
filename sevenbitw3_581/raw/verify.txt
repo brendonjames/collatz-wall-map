@@ -1,0 +1,21 @@
+Build 581 verifier.
+PASS  sieve581.c is 550's sieve verbatim, and it compiles fresh
+PASS  mod 8 pin, brute force over f = 1..17 and all trit parities: f = 1 forces 0 odd trits, f = 2 forces 1, f >= 3 forces 3 (so odd pairs for f >= 3, even pairs for f = 1, 2)
+PASS  mod 3 pin (a >= 1), brute force over f = 1..17 and every parity pattern of five free bits: legal iff (f mod 2) + #odd free in {2, 5}
+PASS  all 17 slices f = 1..17 ran on the full cell set (536,887,296 pairs each, one parity class): True
+PASS  stage B verdict: 174 cells and 186 states past 23041, 12 state lines past 241, 4 distinct states sent to the cheap teeth, 0 alive
+PASS  live re-run of stripe 16:0 of slice f = 3 from the fresh compile reproduces the stored stripe counts exactly
+PASS  lethal control, live: 6/6 planted exact identities (both cell parities, free odd counts 1, 2, 4) come out of 241 with their own state; 6/6 die when E moves by 2^200
+PASS  census consistency: of 528's 39 a >= 1 solutions (top bit <= 220), the most bits >= 18 any of them has is 2 < 5, so stage B has no genuine member to find
+PASS  cheap-teeth lethal control: a genuine plant state keeps >= 1 lift tuple at all 27 primes the ghost states met (last 286721); nudged by 2^200 it dies
+PASS  anatomy: all 4 post-241 states sit in slice f = 10 and are split-bit shadows of the exact six-bit identity 1 + 2^10 + 2^12 + 2^13 + 2^15 + 2^17 = 177153 = 3 + 3 + 3^11
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build581.md: 0 hits
+PASS  namescan411 raw/CTRL_plants581.txt: 0 hits
+PASS  namescan411 raw/E1_stageB_slices.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 19 PASS, 0 FAIL

@@ -1,0 +1,27 @@
+A0 cell (c, t) = (531440, 62157), K = 2^c mod 3^13 = 797161, wt3(K) = 13; survivors after 108 -> 60 -> 90 at threshold 48: 924 residues n mod 682812354855245539691098537693488000 (2^119.04), 1188 (n, D) pairs
+A1 every stored bound recomputed from scratch in Python as max over L in (72, 78, 48, 54, 108, 60, 90) of B_L at clock index x (e = x mod 2L; clock mod 56160): True
+   joint bound histogram over the surviving pairs: {47: 1188}
+   pairs at exactly 47: 1188; the modulus (or tie) that attains the max at those pairs: {(108, 60): 195, (48, 108, 60): 39, (108,): 75, (48, 108): 15, (108, 60, 90): 435, (48, 108, 60, 90): 87, (108, 90): 285, (48, 108, 90): 57}
+A2 bound profile (B_72, B_78, B_48, B_54, B_108, B_60, B_90) at the 47 pairs, with multiplicity (top 8):
+   (43, 43, 43, 41, 47, 47, 47): 174
+   (43, 43, 45, 41, 47, 47, 47): 116
+   (43, 43, 47, 41, 47, 47, 47): 87
+   (43, 43, 41, 41, 47, 47, 47): 87
+   (43, 43, 43, 41, 47, 47, 45): 78
+   (43, 43, 43, 41, 47, 45, 47): 78
+   (43, 43, 45, 41, 47, 47, 45): 52
+   (43, 43, 45, 41, 47, 45, 47): 52
+A3 clock residues x (mod 56160) carrying a 47: 4 distinct: [16006, 21622, 44086, 49702]; offsets e = x mod 2L by L: L 72: [22]; L 78: [94]; L 48: [22, 70]; L 54: [22]; L 108: [22]; L 60: [22, 46]; L 90: [22, 166]
+   the cell fixes n mod o72 = 70607251260 (every lift adds a multiple of o72); the 924 residues are distinct mod 682812354855245539691098537693488000: 924
+   n mod o72 over the residues: [66066087914]
+   n mod  16 (divides o72: False) over the 924 residues: [(6, 396), (14, 528)]
+   n mod  32 (divides o72: False) over the 924 residues: [(6, 198), (14, 264), (22, 198), (30, 264)]
+   n mod  64 (divides o72: False) over the 924 residues: [(6, 66), (14, 132), (22, 66), (30, 132), (38, 132), (46, 132), (54, 132), (62, 132)]
+   n mod 128 (divides o72: False) over the 924 residues: [(14, 66), (30, 66), (38, 66), (46, 66), (54, 66), (62, 66), (70, 66), (78, 66), (86, 66), (94, 66), (102, 66), (110, 66)]
+   n mod  11 (divides o72: False) over the 924 residues: [(2, 518), (7, 406)]
+   n mod  13 (divides o72: True) over the 924 residues: [(8, 924)]
+   n mod  17 (divides o72: False) over the 924 residues: [(0, 50), (1, 52), (2, 46), (3, 57), (4, 62), (5, 54), (6, 51), (7, 57), (8, 57), (9, 55), (10, 59), (11, 52)]
+   n mod  19 (divides o72: False) over the 924 residues: [(4, 924)]
+   n mod  23 (divides o72: False) over the 924 residues: [(7, 266), (9, 252), (22, 406)]
+A4 L = 108 remainder V at the 47 pairs: (number of nonzero trits, longest circular run of zero trits) -> count: {(35, 16): 200}
+   a uniform residue mod 3^108 - 1 has about 72 nonzero trits and a longest zero run of about 4; these have 35..35 nonzero trits

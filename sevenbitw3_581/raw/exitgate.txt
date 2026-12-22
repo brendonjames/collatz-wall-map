@@ -1,0 +1,8 @@
+exit gate build 581 (04:12 UTC)
+1 verify: TOTAL 19 PASS, 0 FAIL
+2 namescan build581.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 /tmp/b581_* remaining: 0 ; archive diff vs queue start (excluding the 565..594 build folders): {"files_before": 10239, "files_after": 10239, "new": 0, "missing": 0, "changed": 0, "pyc_new": 0}
+GATE PASS
+sealed builds 18 mutated ['sevenbitw3_581', '/mnt/project-files/sevenbitw3_581']
+note: the 'mutated' line above is this build's own correction (build581.md: ord_2(286721) = 640, fixed after the first gate) plus a duplicate seal key from re-sealing by full path; the duplicate was removed and 581 re-sealed. Archive builds 1..564 and builds 565..580 unaffected: seal check afterwards 'sealed builds 17 mutated []'.

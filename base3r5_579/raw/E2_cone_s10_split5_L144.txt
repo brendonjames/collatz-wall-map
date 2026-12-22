@@ -1,0 +1,1 @@
+L = 144: K 62 bits (11 key primes), 16 lenses; s = 10 (|Z| <= 19): key candidates 82, lens survivors 45, OFF exact ray 0; survivors == the 45 reverse-carry families: True  [3209s]  (L 144 s 10 split 5+5: A 552689424 (slots 1073741824) B 552689424 lookups 159174554112 fp-matches 4929973760 hits 6720 build 37.8s join 3170.0s)

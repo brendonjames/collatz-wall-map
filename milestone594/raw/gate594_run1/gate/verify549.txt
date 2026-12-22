@@ -1,0 +1,17 @@
+[PASS] fast482_copy.h and cold405_copy.h are byte-for-byte copies of the archived headers
+[PASS] fastlift549.c (EARLY = 0 and 1) and coweight549.c compile (into /tmp)
+[PASS] live: the plain engine (EARLY = 0) reproduces 522's chain logs exactly, min-hist included (30/30 batches)
+[PASS] live: the early-exit engine gives identical survivors and identical min-hist below 54 (31/31 batches)
+[PASS] archived regression: parents 0..269 with the early-exit engine, 27/27 batches identical to 522 (survivors exact, min-hist exact below 54)
+[PASS] E1: push from parent 1300: 1100 parents in one contiguous run (1300..2399), every batch CLEARED, all certified wt3 >= 54
+[PASS] E1: certified so far: 522's 1,450 parents + 1100 here = 2,550 of 30,465 parent cells (sorted hardest first)
+[PASS] P0: the copied co-weight lifter reproduces 421's line for cell (531440, 62157) at threshold 44: 0 survivors, minimum 47
+[PASS] P0: class mode and per-residue mode give the same residue and D-pair counts at every stage ([('2854', '31394', '296725'), ('31394', '156970', '16319875')])
+[PASS] P0: threshold 48: 118,558 residues reach L = 108 and 14 survive it (18 D-pairs), all at joint bound 47
+[PASS] P0: after L = 60 and L = 90 as well, 924 residues still sit at 47: the 47 is NOT broken by any modulus this build could afford
+[PASS] P0: the cheap small moduli (L = 49 here) cannot prune: 14 residues x 1,421 lifts -> 19,711 survivors
+[PASS] orders of 2 mod the odd part of 3^L - 1 recomputed (lib341, exact factorizations) for L = 49, 60, 90, 108, 120, 144
+[PASS] P0 pricing: L = 120 and 144 need 5.54e15 and 3.16e15 lifts per residue after L = 108 (the queue's route is out of reach)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build549.md: 0 hits
+[PASS] no .pyc in floors54_c_549

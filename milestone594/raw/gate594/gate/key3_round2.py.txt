@@ -1,0 +1,35 @@
+[ok] V01 fiber cancellation: 0 violations (k = 1..6, all depth phases, every phase for k <= 3, 3 machines): 3,125,773,056 (path, residue) pairs
+[ok] V02 fresh recompute of the fiber law (coins, weights, bucket shift b + P^(k-1) w), k = 1..4, 2 phases
+[ok] V03 negative control: shifting one bit lower (2^(3k-2)) breaks it: B32_k1: 30/32, B32_k2: 480/512, B32_k3: 7680/8192, B32_k4: 122880/131072
+[ok] V04 every top-bit fiber sums to zero in A_k, and M_k is constant on fibers (k = 1..4, exact)
+[ok] V05 Gram A_k A_k^T is an exact symmetric circulant (k = 1..4, 3 machines, 2 phases)
+[ok] V06 rank exactly 7: all seven eigenvalues > 0 (rigorous lower bound), the eighth (all-ones) is 0, every k, phase, machine: 468 (machine, k, phase) cases
+[ok] V07 the 7 singular values come in conjugate pairs j, 8 - j (at most 4 distinct values)
+[ok] V08 k = 1 closed form: sigma~_j^2 = 25/162 for all j (sigma~ = 5 sqrt2/18), every phase, 3 machines
+[ok] V09 k = 1: squared coefficient of variation of M_1 is 19/81
+[ok] V10 energy gain kappa(1) = 8 sigma~^2 = 100/81 > 1 (one step amplifies collision energy)
+[ok] V11 bucket character j lives in exactly one frequency class q = -j mod 8; no 8 | q frequency (k = 1..4, float gap > 1e10)
+[ok] V12 sigma~_1 (worst phase) is NOT monotone in k: it rises from k = 1 to k = 2 on every machine: B32: 0.393/0.420/0.421/0.396/0.393/0.282/0.159, B52: 0.393/0.420/0.435/0.398/0.395/0.363/0.154, B32P: 0.393/0.404/0.402/0.370/0.321/0.230/0.192
+[ok] V13 N_eff(m) = Z_m(1/2)^2 / Z_m(1/4) = 1 / sum p^2 exactly on the full trees; residue masses sum to Z_m(1/2)
+[ok] V14 (729/500)^25 = 12414.75..., not 12,673
+[ok] V15 real N_eff(25) is about 7x the uniform-coin count on B32 and B52 (86,517 and 85,327): B32: 86517, B52: 85327, B32P: 10
+[ok] V16 real N_eff growth m = 14..28 beats 729/500 = 1.458 per level on B32 and B52: B32 x1.5305, B52 x1.4895
+[ok] V17 B32P freezes: N_eff(m) < 11 for every m <= 28 (B32: N_eff(28) > 300,000)
+[ok] V18 shot-noise law at 14 bits: C_14(m) N_eff(m)/(2^14 - 1) in [0.95, 1.05] for m = 16..28, all 3 machines: range 0.970..1.023
+[ok] V19 shot-noise law K = 10..14 (m = 16..28, 3 machines): every ratio within 4 random-hash standard deviations sqrt(2/(2^K - 1)) of 1: worst -3.81 sd, mean -0.30 sd
+[ok] V20 TV3 decay (fit n = 14..28) tracks the measured N_eff^(-1/2) rate more closely than 10 sqrt5/27: B32: TV3 x0.8006, N_eff^-1/2 x0.8125, B52: TV3 x0.8151, N_eff^-1/2 x0.8160, 10 sqrt5/27 = 0.8282
+[ok] V21 TV3(nu_n) from this build's engine equals key3ghost412 exactly (k = 1 split), n = 0..28, 3 machines
+[ok] V22 every certificate value is >= the true TV3, and the class split B3 <= B1, on all 330 tree points
+[ok] V23 pure collision-energy certificate (B2, input = C_5 only) closes on B32 for every n = 17..28: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]
+[ok] V24 certified tree points (class-split B3, k = 1..4): B32 + B52 > 0 (Build 412: 0 of 330); B32P = 0: {'B32': 23, 'B52': 22, 'B32P': 0}
+[ok] V25 k = 1 closed form: C_5(pi_n) <= 9/1000 implies TV3(nu_n) < 1/18 (exact rational bounds)
+[ok] V26 tree: C_5(pi_n) <= 9/1000 for every n = 17..28 on B32: C_5(16) = 0.0102, C_5(28) = 6.90e-05
+[ok] V27 weight-free conditional bound >= TV3 at every tree point (k = 1..4, 3 machines)
+[ok] V28 B32P: the 7-fiber holds >= 26% of the tree with >= 97% of it on w = 0 (k = 2..4); B32 ghost fibers within 40% of uniform share (k <= 3)
+[ok] V29 blindspot_harness.py --selftest
+[ok] V30 namescan411 on build413.md: 0 hits: NAME SCAN CLEAN
+
+30/30 checks passed
+B32: 1024 frontier nodes, Acc 7643936 bytes
+B52: 1024 frontier nodes, Acc 7643936 bytes
+B32P: 1024 frontier nodes, Acc 7643936 bytes

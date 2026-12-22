@@ -1,0 +1,2 @@
+m = 5: floor/ceil slices 9 <= L <= 40000: 79984; close strip: 22769; odd k tested: 237066; largest K = 15912 at (L, U) = (29384, 12655); hits: none  (4.5 s)
+solver self-test vs brute force on every floor/ceil slice 3 <= L <= 40, every k with |k| <= K + 2: agree

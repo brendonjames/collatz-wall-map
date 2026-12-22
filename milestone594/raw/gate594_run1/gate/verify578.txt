@@ -1,0 +1,17 @@
+PASS  checkpoint: 69 batches, contiguous from 577's last parent + 1 = 5900 to 9349; batches not cleared at L = 108: [7850], each cleared by its extra-moduli push (L = 60, 90, 120)
+PASS  every batch cleared at L = 108 has 0 survivors there and a min-hist at 54 or above
+PASS  live re-run from a fresh compile of both boundary batches (5900, 9300) and one seeded random batch (7750): identical stage lines and verdicts
+PASS  live re-run of the L = 60 push of batch 7850's 9 survivors gives the logged 131,787 residues (L = 90 log: 342 left, all at 52)
+PASS  class fold: G = gcd(Mod90, o120) = 92762773765200, F = o120/G = 2111320219; the 342 L = 90 survivors (all bound 52) fold to exactly the 76 logged classes "0 c n mod G"
+PASS  live re-run of one seeded class at L = 120 (key 75330861847206, 2,111,320,219 lifts): 0 survivors, min 54; logged run of all 76 classes: 0 survivors
+PASS  running total: 6,050 (through 577) + 3450 here = 9500 of 30,465 parent cells certified wt3(2^n) >= 54
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build578.md: 0 hits
+PASS  namescan411 raw/E1_chain578_T54_from5900.txt: 0 hits
+PASS  namescan411 raw/E1_survivors578_T54_b7850.txt: 0 hits
+PASS  namescan411 raw/E2_push7850.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 16 PASS, 0 FAIL

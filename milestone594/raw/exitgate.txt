@@ -1,0 +1,7 @@
+exit gate build 594 (12:26 UTC)
+1 verify: TOTAL 29 PASS, 0 FAIL
+2 namescan build594.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 /tmp/b594_* remaining: 0 ; archive diff vs queue start (excluding the 565..594 build folders): {"files_before": 10239, "files_after": 10239, "new": 0, "missing": 0, "changed": 0, "pyc_new": 0}
+GATE PASS
+sealed builds 29 mutated []

@@ -1,0 +1,7 @@
+exit gate build 573 (21:04 UTC)
+1 verify: TOTAL 12 PASS, 0 FAIL
+2 namescan build573.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 /tmp/b573_* remaining: 0 ; archive diff vs queue start (excluding the 565..594 build folders): {"files_before": 10239, "files_after": 10239, "new": 0, "missing": 0, "changed": 0, "pyc_new": 0}
+GATE PASS
+sealed builds 8 mutated []

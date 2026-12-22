@@ -1,0 +1,15 @@
+[PASS] P0: fuel-state bound >= exact max in every one of 36 cases (valid upper bound)
+[PASS] P0: fuel-state bound < 1 in every case (a genuine contraction)
+[PASS] E1: fuel state never beats 476 run state by more than 0.02 (30 comparable cases): the gauge buys nothing
+[PASS] E1: no separation: at rho = 1/2, k = 8, H = 12 the fuel bound is larger on B32 (0.897) than on B32P (0.774)
+[PASS] regression: exact max_v Q_k(v;H) reproduces Build 476 on all 30 shared cases
+[PASS] P0: fuel strictly drops by one along every free step (20,000 random images, both machines)
+[PASS] P0 lethal control: the ghost 7 on B32P has fuel 10 (cap) and its free child is 7 again
+[PASS] E2: R_H(d) on B32P >= 1.44 at every depth 0..10 (rho = 1/2), >= 1.73 (rho = 4/7)
+[PASS] E2: R_H(d) on B32/B52 <= 1.43 at every depth (rho = 1/2) and <= 1.20 (rho = 4/7)
+[PASS] E2: node-wise max [Q6(v;18) - Q6(v;10)] separates at every depth: honest <= 0.23, ghost >= 0.26
+[PASS] E2: node-wise max RATIO does not separate (honest machines reach >= 2.5 at d = 10)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build518.md: 0 hits
+
+verify518: 13 PASS, 0 FAIL

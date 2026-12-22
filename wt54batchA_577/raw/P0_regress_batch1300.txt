@@ -1,0 +1,7 @@
+== Build 577 chain (engine fastlift577) T=54, class dedup at L=78 and L=108, parents 1300.. of 30465 (sorted hardest first), batches of 50
+batch 1300..1349 (bounds [48]): CLEARED t=45s
+   L48: surv 785 | min-hist 48:50
+   L54: surv 108537 | min-hist 48:360 50:219 52:206
+   L78: surv 72809 | min-hist 50:11439 52:43103 54:53995 | classes scanned 50
+   L108: surv 0 | min-hist 54:72809 | classes scanned 7972
+== stopped: parents 1300..1349 processed (50), 50 certified >= 54, elapsed 45s

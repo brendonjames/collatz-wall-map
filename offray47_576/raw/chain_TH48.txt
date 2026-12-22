@@ -1,0 +1,9 @@
+cell c 531440 t 62157 TH 48: after 78: 12 (min 43) | 48: 258628 | 54: 118558 (min 43); then the stages below in the order given
+  (class mode: 6916 classes for 118558 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 118558 -> out 14 (D-pairs 18), min joint over all lifts 47
+  (class mode: 1 classes for 14 residues)
+  extra L 60 (o_L 441727494120): lifts per residue 525041, residues in 14 -> out 909104 (D-pairs 1348704), min joint over all lifts 29
+  (class mode: 649 classes for 909104 residues)
+  extra L 90 (o_L 1209119645349000): lifts per residue 59225, residues in 909104 -> out 924 (D-pairs 1188), min joint over all lifts 45
+  => SURVIVORS 924 residues, floor >= 47 (min of survivors)
+CELLS 1  FLOOR over cells (capped at TH = 48): 47

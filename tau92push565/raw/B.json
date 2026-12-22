@@ -1,0 +1,62 @@
+{
+ "B1": {
+  "runs": [
+   {
+    "m": 89,
+    "K": 54,
+    "found": "open",
+    "cones": 152962,
+    "nf": 262136,
+    "resumed": 0,
+    "nodes": 285148498071,
+    "sec": 2399.9
+   },
+   {
+    "note": "END after 2400s"
+   },
+   {
+    "note": "# upper-bound probes after the wall: run_tau565.py fc565 0 90 55 600 (same log)"
+   },
+   {
+    "m": 90,
+    "K": 55,
+    "found": "open",
+    "cones": 12145,
+    "nf": 262137,
+    "resumed": 0,
+    "nodes": 76563916008,
+    "sec": 600.9
+   },
+   {
+    "note": "END after 601s"
+   }
+  ],
+  "lower": {
+   "87": 54,
+   "88": 54,
+   "89": 54
+  },
+  "upper": {
+   "87": 54,
+   "88": 54,
+   "89": 55
+  },
+  "certified": {
+   "87": 54,
+   "88": 54
+  },
+  "floor": 54,
+  "cones": {
+   "89,54": {
+    "done": 152962,
+    "nf": 262136,
+    "nodes": 285127105984
+   },
+   "90,55": {
+    "done": 12145,
+    "nf": 262137,
+    "nodes": 76541003067
+   }
+  }
+ }
+}

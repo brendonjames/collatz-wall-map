@@ -1,0 +1,19 @@
+[PASS] B32: Q_k(v; H = 28 - d) = masssplit445 Q_k at depth d (20/20 slices)
+[PASS] B32: root mass Z_28 matches masssplit445 (both rho)
+[PASS] B52: Q_k(v; H = 28 - d) = masssplit445 Q_k at depth d (20/20 slices)
+[PASS] B52: root mass Z_28 matches masssplit445 (both rho)
+[PASS] B32P: Q_k(v; H = 28 - d) = masssplit445 Q_k at depth d (20/20 slices)
+[PASS] B32P: root mass Z_28 matches masssplit445 (both rho)
+[PASS] independent Python Q_k(v;H) (H = 8, 10; d = 0..2) matches the C tree (24/24)
+[PASS] B32P, rho = 1/2: Q_k(.;H) flat in depth for every (k,H) with H >= 12 (max spread 0.216 < 0.25)
+[PASS] B32P rises with H at fixed depth: Q_8 at d = 8 is 0.15 / 0.51 / 0.78 / 0.83 for H = 8 / 12 / 16 / 18 (monotone)
+[PASS] B32, k = 8, H = 12, rho = 1/2: max at d = 16 (0.445) > 4x max at d <= 4 (0.047)
+[PASS] B32 beats the ghost machine at short height: k = 6, H = 8, d = 20, rho = 1/2
+[PASS] H = 18, k = 6, rho = 1/2: B32P >= 0.85 at every depth
+[PASS] H = 18, k = 8: B32 < 0.55 (rho 1/2) and < 0.25 (rho 4/7) at every depth
+[PASS] H = 18, k = 8, rho = 1/2: B32P does NOT stay >= 0.85 everywhere (min 0.81): queue threshold only met at k = 6
+[PASS] run-conditioned transfer bound >= exact tree max in every case (30/30)
+[PASS] run-conditioned bound <= memoryless product in every case (30/30)
+[PASS] B32 k=8 H=18 rho=1/2: transfer bound 0.752 < 1 (per-level 0.9650) but loose vs exact 0.502
+
+verify476: 17 PASS, 0 FAIL

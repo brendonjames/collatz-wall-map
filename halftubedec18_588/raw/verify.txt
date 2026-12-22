@@ -1,0 +1,19 @@
+PASS  sievedz588.c = rationaltube360/scripts/sievedz360.c + the header note + exactly five edits (NEG flag, window bit ew, dead test on ew, env read, NEG tag in the output)
+PASS  sievedz588.c compiles (inside /tmp/b588_v)
+PASS  switch off: positive decades 1..12 reproduce the archived records 12 25 29 39 38 47 58 60 75 77 93 99 (360 / 334), 0 overflow
+PASS  live: an independent exact Fraction walk of every cell K = 1..2000 (positive [K, K+1), negative [-K-1, -K)) gives the engine's death histogram exactly, in both tubes
+PASS  negative tube: 16 decade runs, contiguous from K = 1 to 9999999999999999, 0 overflow, every histogram sums to its cell count: every xi in [-10000000000000000, -1) leaves the tube (records 12 26 23 31 40 52 62 59 70 78 90 94 97 110 115 124)
+PASS  negative decade champions re-walk exactly (fresh Fraction cell walk) to the reported record, each inside its decade
+PASS  positive decade-19 slice [1000000000000000000, 1099999999999999999]: 0 overflow, histogram sums to the cell count, record 135 at 1008495948049170581 re-walks exactly
+PASS  P1 fresh: the transfer defect identity P h_T - h_T = (2/3)^(T+1)([y < r_(T+1)] - (2/3) r_(T+1)) holds at 160 new exact points (T = 3, 7, 15, 31); 0 failures
+PASS  P2: the corner-mass enclosures nest (T = 20 contains 40 contains 80) and the T = 80 one has width 8.1e-15: mu([1, 9/8)) = 0.3237474577151...
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build588.md: 0 hits
+PASS  namescan411 raw/E1_neg_d1_16.txt: 0 hits
+PASS  namescan411 raw/E2_pos_d19_slice1.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 18 PASS, 0 FAIL

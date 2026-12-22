@@ -1,0 +1,6 @@
+exit gate build 567 (18:00 UTC)
+1 verify: TOTAL 16 PASS, 0 FAIL
+2 namescan build567.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 /tmp/b567_* remaining: 0 ; archive diff vs queue start (excl 565..574 folders): new 0 missing 0 changed 0 pyc 0
+GATE PASS

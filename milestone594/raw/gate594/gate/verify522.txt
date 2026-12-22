@@ -1,0 +1,16 @@
+[PASS] P0: L = 72 sweep histogram reproduces 421/452 bin for bin up to 50 (38:1 40:4 42:30 44:141 46:489 48:1933 50:6725) and gives 21,142 cells at exactly 52
+[PASS] P0: 30,465 cells with bound <= 52; the 9,323 with bound <= 50 are exactly 452's list
+[PASS] P0 live: the L = 72 bound of 25 random listed cells recomputed in Python big integers equals the sweep value
+[PASS] E1: 133 batches, 133 CLEARED, 0 with survivors; 1,450 parent cells certified >= 54
+[PASS] E1 coverage: sorted indices 0..1299 (every cell of bound 38..46 and the 635 hardest 48s) and 20000..20149 (150 cells of bound 52); bounds covered [38, 40, 42, 44, 46, 48, 52]
+[PASS] E1: lowest L = 108 joint bound anywhere = 54 (>= 54, so it clears); 183,257 L = 108 classes scanned
+[PASS] E1 pricing: 1,450 parents in 1,046 s of 4-thread wall time -> 30,465 parents ~ 6.1 h
+[PASS] regression: the chain at T = 52 on batch 0 reproduces 482's archived log (every stage count and histogram)
+[PASS] E2 blocker (from 421's archived L = 108 minima): exactly one of the 176 stragglers, c = 531440 t = 62157, has a lift at joint bound 47 < 48, so this chain cannot certify D - 48 there
+[PASS] E2: every other straggler's L = 108 minimum is >= 53 on the residues that were below 44
+[PASS] LETHAL: the T = 54 logs contain L = 108 minima of 54 and 56, so the identical chain at T = 56 would leave survivors: the certificate is not vacuous
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build522.md: 0 hits
+[PASS] no .pyc in floors54_522/, fast108_482/, floors54_452/
+
+verify522: 14 PASS, 0 FAIL

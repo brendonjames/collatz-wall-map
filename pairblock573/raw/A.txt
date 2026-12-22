@@ -1,0 +1,61 @@
+A1 2-ADIC REPULSION (PROVED). Two corners of C_n whose switch words first differ at index r differ by
+   (eps_r - eps'_r) g_r + sum_(j > r) (eps_j - eps'_j) g_j, and g_j = -8^j 9^-(j+1) has 2-adic valuation exactly 3j. So the difference has
+   valuation EXACTLY 3r: v_2(W - W') = 3r. Corners sharing a prefix of r switches are congruent mod 8^r and never mod 8^(r+1).
+   Consequence: |W - W'| >= 8^r for any two distinct survivors (as integers, not just residues) whose words share r switches.
+   checked on 2965 random corner pairs (n = 3..29): True
+
+A2 THE MINIMUM GAP OF C_n ON THE CIRCLE Z/8^n (exact, every corner enumerated and sorted, C engine mingap573).
+   The smallest gap is ALWAYS 1, between the two ghosts: W = -1 (all-ones word, y = -9) and W = 0 (all-zero word, y = -5). They are adjacent
+   integers for every n. Excluding that pair, the next-smallest gap g2(n), its endpoints' shared switch prefix r, and g2/4^n:
+   ghost pair is the unique minimum at every n = 2..28: True
+   n =  2: g2 =                      7   g2 / 4^n = 4.375e-01   log2(g2) - n = +0.81
+   n =  3: g2 =                      7   g2 / 4^n = 1.094e-01   log2(g2) - n = -0.19
+   n =  4: g2 =                     56   g2 / 4^n = 2.188e-01   log2(g2) - n = +1.81
+   n =  5: g2 =                    399   g2 / 4^n = 3.896e-01   log2(g2) - n = +3.64
+   n =  6: g2 =                    399   g2 / 4^n = 9.741e-02   log2(g2) - n = +2.64
+   n =  7: g2 =                    399   g2 / 4^n = 2.435e-02   log2(g2) - n = +1.64
+   n =  8: g2 =                  3,192   g2 / 4^n = 4.871e-02   log2(g2) - n = +3.64
+   n =  9: g2 =                  5,753   g2 / 4^n = 2.195e-02   log2(g2) - n = +3.49
+   n = 10: g2 =                 41,983   g2 / 4^n = 4.004e-02   log2(g2) - n = +5.36
+   n = 11: g2 =                 96,136   g2 / 4^n = 2.292e-02   log2(g2) - n = +5.55
+   n = 12: g2 =                 96,136   g2 / 4^n = 5.730e-03   log2(g2) - n = +4.55
+   n = 13: g2 =                683,633   g2 / 4^n = 1.019e-02   log2(g2) - n = +6.38
+   n = 14: g2 =                683,633   g2 / 4^n = 2.547e-03   log2(g2) - n = +5.38
+   n = 15: g2 =              4,891,192   g2 / 4^n = 4.555e-03   log2(g2) - n = +7.22
+   n = 16: g2 =             10,664,833   g2 / 4^n = 2.483e-03   log2(g2) - n = +7.35
+   n = 17: g2 =             29,301,519   g2 / 4^n = 1.706e-03   log2(g2) - n = +7.80
+   n = 18: g2 =             30,139,897   g2 / 4^n = 4.386e-04   log2(g2) - n = +6.85
+   n = 19: g2 =            183,284,679   g2 / 4^n = 6.668e-04   log2(g2) - n = +8.45
+   n = 20: g2 =            183,284,679   g2 / 4^n = 1.667e-04   log2(g2) - n = +7.45
+   n = 21: g2 =          1,758,345,089   g2 / 4^n = 3.998e-04   log2(g2) - n = +9.71
+   n = 22: g2 =          5,448,035,903   g2 / 4^n = 3.097e-04   log2(g2) - n = +10.34
+   n = 23: g2 =          5,970,504,767   g2 / 4^n = 8.485e-05   log2(g2) - n = +9.48
+   n = 24: g2 =          5,970,504,767   g2 / 4^n = 2.121e-05   log2(g2) - n = +8.48
+   n = 25: g2 =         13,317,454,001   g2 / 4^n = 1.183e-05   log2(g2) - n = +8.63
+   n = 26: g2 =        106,539,632,008   g2 / 4^n = 2.366e-05   log2(g2) - n = +10.63
+   n = 27: g2 =        106,539,632,008   g2 / 4^n = 5.914e-06   log2(g2) - n = +9.63
+   n = 28: g2 =        106,539,632,008   g2 / 4^n = 1.479e-06   log2(g2) - n = +8.63
+   For 2^n independent uniform points on a circle of length 8^n the smallest gap is about 8^n / 4^n = 2^n (log2(g2) - n near 0).
+
+A3 REAL-PLACE REPULSION ON THE 2/9 ARC (PROVED). By Build 564's pinning, beta (9/8)^t = k_t + delta_t with |delta_t| < 1/9 for every survived
+   step t <= K - 2 (k_t an integer). For two survivors beta, beta' the difference Delta = beta' - beta therefore has
+     Delta (9/8)^t = (k'_t - k_t) + (delta'_t - delta_t),   so   ||Delta (9/8)^t|| < 2/9   for every t <= K - 2.
+   The difference of two survivors is itself a real orbit confined to an arc of width 4/9 around the integers, step after step. For a
+   random real Delta that costs log2(9/4) = 1.17 bits per step; the 2-adic law A1 costs 3 bits per shared switch. Neither is a lower bound
+   on |Delta| by itself (Delta (9/8)^(K-2) < 2/9 satisfies the arc condition vacuously), which is why the measured gaps below are the data.
+
+A4 DEEP STARTS (actual integers with long free runs), consecutive gaps against 4^K:
+   loaded mitm82_570/raw/window_fr74.json.gz: window W < 2^162, 65060 starts with free run >= 74
+   loaded mitm84_571/raw/window_fr74.json.gz: window W < 2^165, 524208 starts with free run >= 74
+   647027 distinct deep starts loaded (y = 4W - 5). K = 72, 73 use the 561 window only (W < 2^159); K >= 74 use the largest window loaded, which is exhaustive there
+   K = 72:   130,946 starts, min gap 1.056e+38 = 4^K x 4.734e-06; shared prefix r = 1, v_2(gap) = 3 (= 3r: True)
+   K = 73:    32,712 starts, min gap 3.935e+38 = 4^K x 4.412e-06; shared prefix r = 0, v_2(gap) = 0 (= 3r: True)
+   K = 74:   524,208 starts, min gap 8.885e+37 = 4^K x 2.490e-07; shared prefix r = 1, v_2(gap) = 3 (= 3r: True)
+   K = 75:   131,408 starts, min gap 1.085e+38 = 4^K x 7.601e-08; shared prefix r = 0, v_2(gap) = 0 (= 3r: True)
+   K = 76:    32,798 starts, min gap 7.127e+40 = 4^K x 1.248e-05; shared prefix r = 2, v_2(gap) = 6 (= 3r: True)
+   K = 77:     8,197 starts, min gap 8.164e+40 = 4^K x 3.575e-06; shared prefix r = 0, v_2(gap) = 0 (= 3r: True)
+   K = 78:     2,045 starts, min gap 8.164e+40 = 4^K x 8.938e-07; shared prefix r = 0, v_2(gap) = 0 (= 3r: True)
+   K = 79:       490 starts, min gap 9.167e+43 = 4^K x 2.509e-04; shared prefix r = 0, v_2(gap) = 0 (= 3r: True)
+   K = 80:       100 starts, min gap 5.597e+45 = 4^K x 3.830e-03; shared prefix r = 4, v_2(gap) = 12 (= 3r: True)
+   K = 81:        18 starts, min gap 4.185e+47 = 4^K x 7.158e-02; shared prefix r = 0, v_2(gap) = 0 (= 3r: True)
+   K = 82:         4 starts, min gap 3.675e+48 = 4^K x 1.572e-01; shared prefix r = 2, v_2(gap) = 6 (= 3r: True)

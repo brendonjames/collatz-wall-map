@@ -1,0 +1,30 @@
+[PASS] rho^4 shot bound >= exact shot at all 774 (machine, tilt, m, j) points (violations 0)
+[PASS] Z_n(rho^2) and Dbar_j(d) from this build agree with ballcov446 on all 6 (machine, tilt) runs
+[PASS] B32: Z_n(rho^2), Z_n(rho^4) at rho = 1/2 equal exact Fractions from an independent tree to 1e-14 relative, n <= 12
+[PASS] B32P: Z_n(rho^2), Z_n(rho^4) at rho = 1/2 equal exact Fractions from an independent tree to 1e-14 relative, n <= 12
+[PASS] B32 rho=1/2: ball count N_d grows x1.301/level (> 1.2), so the bound shrinks x0.877/level at fixed j
+[PASS] B52 both tilts and B32 rho=4/7: N_d growth > 1.15/level
+[PASS] lethal control B32P: N_d flat (x1.0010 and x1.0025), bound does not decay
+[PASS] B32 rho=1/2, j = 2: bound falls from m = 12 to m = 24 (2.80 -> 0.58)
+[PASS] B32P rho=1/2, j = 2: bound is flat and nearly tight (within 4% of the exact shot at m = 24)
+[PASS] the bound is loose by a growing factor in j on B32 (bound/shot > 50 at j = 6, m = 16)
+[PASS] B32_1-2: excising the top 4 trunk levels cuts pooled sum|cross| from 2.70 to 1.00 shot units (< 1.2, < half)
+[PASS] B32_1-2: worst single point deep sum|cross|/shot^2 at r0 = 4 is 3.41 <= 3.5 (and decreasing in r0)
+[PASS] B32_4-7: excising the top 4 trunk levels cuts pooled sum|cross| from 2.26 to 1.05 shot units (< 1.2, < half)
+[PASS] B32_4-7: worst single point deep sum|cross|/shot^2 at r0 = 4 is 3.27 <= 3.5 (and decreasing in r0)
+[PASS] B52_1-2: excising the top 4 trunk levels cuts pooled sum|cross| from 3.37 to 1.14 shot units (< 1.2, < half)
+[PASS] B52_1-2: worst single point deep sum|cross|/shot^2 at r0 = 4 is 2.79 <= 3.5 (and decreasing in r0)
+[PASS] B52_4-7: excising the top 4 trunk levels cuts pooled sum|cross| from 3.29 to 1.10 shot units (< 1.2, < half)
+[PASS] B52_4-7: worst single point deep sum|cross|/shot^2 at r0 = 4 is 2.90 <= 3.5 (and decreasing in r0)
+[PASS] B32P: cross terms negligible at every r0 (sum|cross| < 0.1 shot units)
+[PASS] B32: exact period 8^j for j = [2, 3, 4, 5]
+[PASS] B32: exact zero phase sum of Dbar_j over one period, j = [2, 3, 4, 5]
+[PASS] B32: j = 2..4 calendar identical to ballcov446 (period, resonant list, never-collide count, max)
+[PASS] B52: exact period 8^j for j = [2, 3, 4, 5]
+[PASS] B52: exact zero phase sum of Dbar_j over one period, j = [2, 3, 4, 5]
+[PASS] B52: j = 2..4 calendar identical to ballcov446 (period, resonant list, never-collide count, max)
+[PASS] B32P: exact period 8^j for j = [2, 3, 4, 5]
+[PASS] B32P: exact zero phase sum of Dbar_j over one period, j = [2, 3, 4, 5]
+[PASS] B32P: j = 2..4 calendar identical to ballcov446 (period, resonant list, never-collide count, max)
+
+verify477: 28 PASS, 0 FAIL

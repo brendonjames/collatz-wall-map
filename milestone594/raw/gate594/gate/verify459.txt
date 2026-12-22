@@ -1,0 +1,12 @@
+[PASS] P0 identity I^W = sum_c omega_c I(delta + c alpha 3^(k+1-h)): 40 checks 1.6e-14
+[PASS] P0: every rigorous bound >= the exact kappa_k of 427 (k = 3..11) 
+[PASS] P0: U_k recomputed by direct DFT (k = 5, 7) equals the FFT value 
+[PASS] P0: closed bound 2^(h-1) U_k decreases along odd and even k separately, ratio per 2 steps < 0.85 odd [1.018, 0.755, 0.608, 0.408, 0.292]
+[PASS] P0 (b)/(c): summation by parts in z gives no bound below the trivial 1 at the worst alpha (honest no-go) worst-alpha bound >= 0.99999 at every k = 3..9
+[PASS] E1: gram459 reproduces 406 k = 7 sweep maxima at their alphas (low j=2 0.908773, low j=3 0.643036, top j=2 0.932292, top j=3 0.657515) {'low j=2': 0.9087730528, 'low j=3': 0.6430362488, 'top j=2': 0.932291514, 'top j=3': 0.6575149163}
+[PASS] E1: k = 8 lifts file: 864 alphas, low j=2 max 1.2724 above the 90760 value 1.2306 (427) 
+[PASS] E1: capped contiguous k = 8 sweep recorded 
+[PASS] E2: off-diagonal records for k = 6..11 [6, 7, 8, 9, 10, 11]
+[PASS] E2: sampled k = 7 Tr/D maxima never exceed 406's full-sweep maxima (j <= 4) 
+[PASS] E2: fit file states the growth base and the conditional exponent 
+11/11 PASS

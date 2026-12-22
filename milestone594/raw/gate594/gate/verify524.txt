@@ -1,0 +1,14 @@
+[PASS] 399's archived co-weight 11 leaf (4, [4]): dead, base 2062, all killed by 6481
+[PASS] fresh C-join rerun of co-weight 11 leaf (4, [4]): dead, base 2062, kills {'6481': 2062}, 14.2 s (399: 702 s, 484: 1186 s)
+[PASS] E1 sweep finished all 19 co-weight 12 top leaves j = 22..4 (19 rows)
+[PASS] E1: leaves j = 5..22 are DEAD (18/19)
+[PASS] E1: j = 17..22 have no base rows at all; for j = 5..16 every base row is killed by 6481 alone
+[PASS] E1: leaf (4, [4]) is ALIVE at co-weight 12: base 5013, 6481 kills 4882, 131 rows survive every stage in 14 classes
+[PASS] lethal: 2/2 planted genuine 12-zero c != 1 solutions (exact identities rechecked) stay ALIVE on their own leaves j = ['15', '16'], inside the 6481 zone
+[PASS] side-B cache key includes the B grouping (the bug that crashed the first subtree run is fixed)
+[PASS] E2: the subtree nodes computed before the crash agree with the fixed rerun
+[PASS] E2 subtree below leaf (4, [4]): 12 nodes searched (7 dead, 5 alive), 0 left open at the deadline
+[PASS] E2 closure: the binary split tree below leaf (4, [4]) is complete with 7 terminal nodes, all dead, 0 open => leaf (4, [4]) is closed
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build524.md: 0 hits
+[PASS] no .pyc in coweight12c_524, and no .pyc written into the read-only deps by this run (2 pre-existing archive .pyc in axes324, untouched)

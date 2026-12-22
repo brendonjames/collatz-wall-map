@@ -1,0 +1,16 @@
+[PASS] P0 census k <= 220: 57 candidates from the mod 3^39 filter, 57 exact big-integer solutions (33 with three distinct trit exponents, 24 with a repeated one)
+[PASS] P0: the largest solution is 4785165 with top bit 2^22; nothing between k = 23 and k = 220
+[PASS] P0: fresh brute force over all 6-subsets of 1..24 finds 57 solutions = census restricted to k <= 24 (57); archived brute force to k <= 40 identical: 57
+[PASS] P0 pins: mod 8 (3 + 2 * #odd trits) holds on all 57; mod 3 for a >= 1 forces the odd count of the six free bits into {2, 5}: observed [2, 5]
+[PASS] P0 branches: a = 0 has 18 solutions, a >= 1 has 39
+[PASS] P0 reach r = 6, mask 36: fresh rerun identical to the archived certificate (59 s): machine K = 857, polynomial PROVED for even n >= 12
+[PASS] P0 x E1: the polynomial gives R(16) = 53185, the same count the sieve measures for the 65537 reach (2-clock 16 pairs)
+[PASS] E1 regression: sieve528 at NF = 5, STEP 512 reproduces 486 line for line (17 lines as a multiset: one header line prints in a different order, timings ignored)
+[PASS] E1 STEP 128 at NF = 6: 4210688 cells, 3 states after the 480 wheel and 23041
+[PASS] E2: all 3 STEP 128 states die to the prime 241
+[PASS] E1 STEP 16 at NF = 6: 33570816 cells, 48 states after 23041, refined: all dead
+[PASS] lethal control: 4/4 planted six-free-bit identities survive stage A with their own state; 4/4 nudged by 2^200 are killed
+[PASS] sieve528.c is a widened copy; sieve486.c in the archive is untouched (read-only)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build528.md: 0 hits
+[PASS] no .pyc in sevenbitw3_528 and none written into the read-only deps (0 pre-existing archive .pyc)

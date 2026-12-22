@@ -1,0 +1,20 @@
+[PASS] envelope rebuilt from 529's script reproduces 529's k = 9 certificate (ok, beta, lam_+, capall 0.922337)
+[PASS] E1: c_r(Ghat) non-increasing in r (push lemma sanity), c_9 = 0.814230
+[PASS] E1: Ghat really touches the window value at the edges (ratio 1.001330 >= 1: the edge is why the naive comparison fails)
+[PASS] E1: m >= 9 branch cap (beta/lam^9) c_9 max g = 0.909455 < 1
+[PASS] E1: m = 2..8 branch caps all < 1 (max 0.909686)
+[PASS] E1: lattice sliver cap kappa_lat = 0.909686 < 1 for every d >= 10
+[PASS] lethal control: let s = 0 mod 3 back in (the window itself, i.e. the ridge): cap 1.1172 > 1.11, NOT closed
+[PASS] P0: unrolling identity, 5000 exact-argument tuples: PASS
+[PASS] P0 control: a shift that is not a multiple of 3 breaks the naive unrolling on 500/500 tuples
+[PASS] P0: pointwise lattice values sit below the certified cap
+[PASS] fresh: unrolling identity on 300 new tuples (d <= 7), max rel. error 2.5e-16
+[PASS] fresh: weights are 3-periodic in absolute value, a(y + 3) = a(y), b(y + 3) = b(y) at 1000 points
+[PASS] E2: all-d cap max(0.970415, 0.820941, 0.922337, kappa_lat) = 0.970415 < 1
+[PASS] E2: deep groups summable (q = 0.6344 < 1) and the global constant is finite: V_m <= 1.2852 lam_+^m
+[PASS] E2: per-trit rate sqrt(lam_+/4) = 0.8927645 (= 0.8927645) replaces 339's 0.897791
+[PASS] E2: 458's ell(beta) <= 18 theorem reproduced unchanged inside chain545 (0.892206)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build545.md: 0 hits
+
+verify545: 18 PASS, 0 FAIL

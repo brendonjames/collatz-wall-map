@@ -1,0 +1,22 @@
+Build 569 verifier (exact integers / Fractions).
+PASS  B32: walker finished all 54 roots to depth 30 without overflow, and depths 1, 15, 30 carry exactly 2^d nodes per root
+PASS  B32: fresh Python walk of every root to depth 11 equals the C histogram rows
+PASS  B32: free run r and entry depth m* of every root recomputed exactly from the walker rows
+PASS  B32P: walker finished all 29 roots to depth 28 without overflow, and depths 1, 14, 28 carry exactly 2^d nodes per root
+PASS  B32P: fresh Python walk of every root to depth 11 equals the C histogram rows
+PASS  B32P: free run r and entry depth m* of every root recomputed exactly from the walker rows
+PASS  B32_E8: walker finished all 54 roots to depth 28 without overflow, and depths 1, 14, 28 carry exactly 2^d nodes per root
+PASS  B32_E8: fresh Python walk of every root to depth 11 equals the C histogram rows
+PASS  B32_E8: free run r and entry depth m* of every root recomputed exactly from the walker rows
+PASS  B32_deep: walker finished all 23 roots to depth 30 without overflow, and depths 1, 15, 30 carry exactly 2^d nodes per root
+PASS  B32_deep: fresh Python walk of every root to depth 11 equals the C histogram rows
+PASS  B32_deep: free run r and entry depth m* of every root recomputed exactly from the walker rows
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build569.md: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 20 PASS, 0 FAIL

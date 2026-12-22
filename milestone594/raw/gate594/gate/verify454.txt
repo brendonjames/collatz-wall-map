@@ -1,0 +1,12 @@
+[PASS] port: splitsieve454 differs from 389 only in docstring, usage and the KMAX cap 13 changed lines
+[PASS] P0 fixed-i engine i = 1..10 survivor counts (i = 5, 10 closed) {1: 2, 2: 4, 3: 12, 4: 4, 5: 0, 6: 38, 7: 6, 8: 28, 9: 2, 10: 0}
+[PASS] rerun k<=2 on 132 class states == archived file (timings stripped) 
+[PASS] k<=2: 132 states, 41 alive splits 
+[PASS] k<=3 ledger: 132 states, 121 with no alive split at |Y| <= 3 121
+[PASS] lethal C1: with distinctness OFF the all-exact ghost split (|Y| = 0) is ALIVE; ON it is never generated 
+[PASS] lethal C2: 4/4 planted weight-10 identities keep their own split ALIVE 
+[PASS] plants are 9 distinct exponents with 2^20 | V 
+[PASS] E2: 1 one-copy fixed-i twin, killed for all Y < 10^3000; 5756 convergents, max partial quotient 8228, brackets certified 
+[PASS] E2 twin algebra: D = 3^a1 A - 2^i and ghost 2^j = D + 3^(a1+r) = 2^24 
+[PASS] ghost (1, 24): 2 + 2^24 has digit sum 10 and contains a digit 2 (census ghost, not a solution) 
+TOTAL 11/11

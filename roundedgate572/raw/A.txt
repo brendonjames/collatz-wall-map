@@ -1,0 +1,65 @@
+A1 THE SURVIVOR SET IS A PROJECTED CUBE (PROVED, recalled + checked). In the W-chart a start W_0 passes t tests iff W_0 mod 8^t lies in
+   C_t = { sum_j eps_j g_j mod 8^t : eps in {0,1}^t },  g_j = -8^j 9^-(j+1) mod 8^t, and the 2^t corners are distinct (density 4^-t).
+   brute force over every W < 8^t, t = 1..5: True
+
+A2 THE DISCREPANCY IDENTITY (PROVED). For any window [X, X + N) with N <= 8^t, writing e(u) = exp(2 pi i u), q = 8^t:
+     #{W in [X, X+N) : W mod q in C_t}  =  N 4^-t  +  (1/q) sum_(h = 1..q-1) Chat_t(h) e(hX/q) S_N(h),
+     Chat_t(h) = sum_(a in C_t) e(-ha/q) = prod_(j<t) (1 + e(-h g_j / q))     (the cube factorises: distinct corners, one per word),
+     S_N(h) = sum_(n<N) e(hn/q) = (1 - e(hN/q)) / (1 - e(h/q)).
+   Proof: expand the indicator of a residue class by the finite orthogonality (1/q) sum_h e(h(W - a)/q) and sum the geometric series in W.
+   The h = 0 term is the main term N 2^t / 8^t. Everything else is an explicit finite exponential-phase sum.
+   Through the real place: beta = (W_0 + theta)/8 with theta in [0, 1) (Build 564), so a beta-window [b0, b0 + Delta) is the W-window
+   [8 b0 - theta, 8 b0 + 8 Delta - theta): the same identity with N = 8 Delta, up to one boundary integer at each end.
+   numerical check of the identity (both sides, 40 random (X, N) per t, t = 1..5): max |difference| = 3.73e-11
+
+A3 THE VARIANCE IDENTITY (PROVED). Over a uniformly random start X mod q and N <= q/2, the count has mean N 4^-t and
+     Var = (1/q) sum_(a, b in C_t) max(0, N - |a - b|_q)  -  (N 4^-t)^2  =  (1/q^2) sum_(h != 0) |Chat_t(h)|^2 |S_N(h)|^2,
+   |Chat_t(h)|^2 = prod_j 4 cos^2(pi h g_j / q). The left form is an exact pair sum (two corners within distance N), the right is Parseval in X.
+   A set of 2^t independent uniform points would give Var/mean = 1 - 1/... ~ 1 - N/q (binomial). Below: the exact ratio Var/mean for the corners.
+   B32 t =  4: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.078 4:1.055 6:0.990 8:0.981 9:0.406 10:0.439
+   B32 t =  5: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.043 4:1.043 6:0.999 8:0.812 10:0.609 12:0.200 14:0.034
+   B32 t =  6: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.022 4:1.025 6:1.015 8:0.969 10:0.854 12:0.606 14:0.417 15:0.168 16:0.192
+   B32 t =  7: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.011 4:1.014 6:1.011 8:1.000 10:0.972 12:0.917 14:0.899 16:0.486 18:0.252 20:0.324
+   B32 t =  8: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.006 4:1.007 6:1.007 8:1.004 10:0.992 12:0.973 14:1.026 16:0.820 18:0.606 20:0.234 21:0.116 22:0.137
+   B32 t =  9: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.003 4:1.004 6:1.004 8:1.003 10:1.000 12:0.988 14:0.946 16:0.883 18:0.776 20:0.863 22:1.674 24:0.301 26:0.007
+   B32 t = 10: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.001 4:1.002 6:1.002 8:1.002 10:1.001 12:0.998 14:0.986 16:0.943 18:0.856 20:0.825 22:1.472 24:1.956 26:2.655 27:2.866 28:4.448
+   B32 t = 11: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.001 4:1.001 6:1.001 8:1.001 10:1.001 12:1.000 14:0.997 16:0.985 18:0.973 20:1.043 22:1.150 24:1.326 26:1.544 28:2.343 30:0.094 32:0.120
+   B32 t = 12: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.000 4:1.000 6:1.000 8:1.000 10:1.000 12:1.000 14:1.000 16:0.997 18:1.000 20:1.038 22:1.082 24:1.223 26:0.929 28:1.014 30:0.164 32:0.073 33:0.061 34:0.084
+   B52 t =  4: Var/mean at N = 2^k, k = 2, 4, ..: 2:0.984 4:0.938 6:0.910 8:0.889 9:0.688 10:1.103
+   B52 t =  5: Var/mean at N = 2^k, k = 2, 4, ..: 2:0.996 4:0.984 6:0.938 8:0.992 10:0.808 12:0.140 14:0.024
+   B52 t =  6: Var/mean at N = 2^k, k = 2, 4, ..: 2:0.999 4:0.996 6:0.984 8:1.180 10:1.202 12:1.728 14:4.218 15:7.956 16:13.134
+   B52 t =  7: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.000 4:0.999 6:0.996 8:1.172 10:1.187 12:1.492 14:3.411 16:5.401 18:0.125 20:0.188
+   B52 t =  8: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.000 4:1.000 6:0.999 8:0.996 10:0.991 12:1.124 14:1.674 16:1.634 18:0.261 20:0.505 21:0.670 22:0.665
+   B52 t =  9: Var/mean at N = 2^k, k = 2, 4, ..: 2:1.000 4:1.000 6:1.000 8:0.999 10:0.999 12:1.038 14:1.156 16:1.145 18:0.911 20:0.976 22:1.505 24:4.555 26:7.740
+   Windows of length exactly q/8 = 8^(t-1) (Build 564 measured 0.002 at t = 18): t=4: 0.4065, t=5: 0.2004, t=6: 0.1683, t=7: 0.2517, t=8: 0.1165, t=9: 0.3009, t=10: 2.8658, t=11: 0.0941, t=12: 0.0606
+   (a window of length 8^(t-1) holds exactly one lift of each residue mod 8^(t-1), and each residue has exactly 2 corner lifts out of 8,
+   so the count is a sum of 2^(t-1) dependent 1-in-4 events; the exact ratio above shows how far below independent random points that sum sits.)
+   Reading (exact numbers): for windows much shorter than the period the ratio is ~1 (locally the corners look random), it dips below 1 at
+   intermediate N, and for N within a few octaves of q it can go EITHER way: B32 t = 10 reaches 4.4 at N = 2^28 = q/4. So sub-random variance is
+   NOT a theorem for every (t, N); it is a property of where |Chat_t(h)|^2 puts its mass against |S_N(h)|^2.
+
+A4 WHERE THE MASS OF |Chat|^2 SITS (exact for t <= 8): the largest nontrivial |Chat_t(h)|^2 / 4^t and its frequency.
+   t = 2: max_h |Chat(h)|^2/4^t = 0.8536 at h = 56 (h / q = 0.875000), sum_h |Chat|^2 = q 2^t (Parseval)
+   t = 3: max_h |Chat(h)|^2/4^t = 0.8536 at h = 448 (h / q = 0.875000), sum_h |Chat|^2 = q 2^t (Parseval)
+   t = 4: max_h |Chat(h)|^2/4^t = 0.8536 at h = 3584 (h / q = 0.875000), sum_h |Chat|^2 = q 2^t (Parseval)
+   t = 5: max_h |Chat(h)|^2/4^t = 0.8536 at h = 4096 (h / q = 0.125000), sum_h |Chat|^2 = q 2^t (Parseval)
+   t = 6: max_h |Chat(h)|^2/4^t = 0.8536 at h = 32768 (h / q = 0.125000), sum_h |Chat|^2 = q 2^t (Parseval)
+   t = 7: max_h |Chat(h)|^2/4^t = 0.8536 at h = 262144 (h / q = 0.125000), sum_h |Chat|^2 = q 2^t (Parseval)
+   t = 8: max_h |Chat(h)|^2/4^t = 0.8536 at h = 2097152 (h / q = 0.125000), sum_h |Chat|^2 = q 2^t (Parseval)
+   Closed form of that peak (PROVED): at h = q/8 every g_j with j >= 1 is 0 mod 8 and contributes |1 + 1|^2 = 4, while g_0 = -9^-1 = 7 mod 8, so
+   |Chat_t(q/8)|^2 = 4^(t-1) |1 + e(-7/8)|^2 = 4^t (2 + sqrt 2)/4 = 0.8536 4^t at every t. More generally a frequency h = c q/8^j only reads the corners
+   mod 8^j: |Chat_t(c q/8^j)|^2 = 4^(t-j) |Chat_j(c)|^2. The coarse classes (two of eight residues per octal digit) carry the big frequency mass, and
+   they are what makes windows of length near q/8^j over- or under-dispersed. It is lattice structure, not randomness, in both directions.
+   peak = (2 + sqrt 2)/4 for t = 2..8: True
+
+A5 THE RECORDS AS THE DISCREPANCY AT THE GHOST. m_K is the first nonzero corner of C_K, so on the window [1, m_K) the count is 0 while its main term
+   is (m_K - 1)/4^K. The exponential sum must cancel the main term exactly there. Audit of log2 m_K - 2K on every record K = 2..80 (MEASURED):
+   4:-0.23 8:-0.76 12:+0.40 16:-0.27 20:-0.40 24:-1.77 28:-1.34 32:-1.13 36:+1.55 40:+1.00 44:+0.29 48:+1.34 52:+1.02 56:+1.56 60:-2.69 64:+0.79 68:-0.82 72:-1.40 76:+2.83 77:+1.04 78:-0.96 79:+0.64 80:+0.53
+   range [-6.27, +2.83]: the main term at the record is between 2^-6.27 and 2^2.83, so the phase sum cancels a main term of
+   up to 7.1 expected corners. Independent random points would leave a gap that large next to a fixed point with probability about e^-7.1.
+   The ghost W = 0 is itself a corner (all eps = 0). Its neighbours are the corners with few switches, which are pushed away from 0 by the
+   real-place growth (9/8)^t: a corner near the ghost needs its first switch late. That is the structural reason the gap at 0 is wide.
+
+A6 CONTROLS. TWIN98: every residue survives (C_t = Z/8^t), Chat(h) = 0 for h != 0, the count is exactly N: no discrepancy, no thinning, no record
+   ladder; any thinning claim is rejected. B52: its corner set is also 2^t residues of 8^t (density 4^-t), and the same identity holds verbatim;
+   its variance ratios (above) are of the same type. So the identity is machine-blind, as an identity must be; it separates nothing by itself.

@@ -1,0 +1,14 @@
+{
+ "108": {
+  "K": "2299456974581959429",
+  "keyprimes": 10,
+  "keybits": 61,
+  "lenses": 13,
+  "cands": 45,
+  "surv": 45,
+  "offray": 0,
+  "fam": 45,
+  "surv_eq_fam": true,
+  "engine": "L 108 s 10 split 5+5: A 134153712 (slots 268435456) B 134153712 lookups 28977201792 fp-matches 3324 hits 1652 build 5.2s join 347.9s"
+ }
+}

@@ -1,0 +1,17 @@
+[PASS] X relays 78 steps, has 76 octal digits, overrun 2
+[PASS] identity on X: overrun = freerun(y_76) = 2
+[PASS] negative twin X - 8^79 relays the same 78 steps
+[PASS] B32P y0 = 7: overrun unbounded (10^4 steps)
+[PASS] digit-feed identity: 0 failures on random (y0, d)
+[PASS] all 107 champions reach their last digit and obey overrun = freerun(y_n)
+[PASS] 0 ceiling violations
+[PASS] max champion overrun 7
+[PASS] census below 2^24: 442 seeds reach their last digit; overrun shares within 0.02 of (3/4)4^-k for k <= 2
+[PASS] exit-born defect: every T vs T = 1 total variation below its sampling floor (24 comparisons)
+[PASS] exit-born defect is NOT uniform: TV to uniform > 0.5
+[PASS] exit-residue means differ (R=3 ~ 0.09 vs R=4 ~ 0.48)
+[PASS] E2: X and twin letters agree before 79 and |D_t(X) - D_t(twin)| <= 14 (8/9)^(79-t)
+[PASS] E2: the two defects split sign at the exit step 78
+[PASS] namescan build418.md: 0 hits
+
+15/15 checks passed

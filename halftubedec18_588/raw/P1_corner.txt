@@ -1,0 +1,14 @@
+P1 transfer defect identity  P h_T - h_T = (2/3)^(T+1) ([y < r_(T+1)] - (2/3) r_(T+1)):  2100 exact checks, 0 failures
+P2 T = 20: mu(C) in [0.323576998263124, 0.323875091716452]  width 2.98e-04   (int_C h in [0.187334341331132, 0.187409523496087], int_[1,3/2) h in [0.578647535081708, 0.578948263741530])
+P2 T = 40: mu(C) in [0.323747407481644, 0.323747497153212]  width 8.97e-08   (int_C h in [0.187336317087006, 0.187336339696438], int_[1,3/2) h in [0.578649538123785, 0.578649628561512])
+P2 T = 80: mu(C) in [0.323747457715081, 0.323747457715089]  width 8.11e-15   (int_C h in [0.187336319152537, 0.187336319152539], int_[1,3/2) h in [0.578649545156898, 0.578649545156907])
+P2 return rate (share of the h-mass on [1, 3/2)) in [0.199447020625123, 0.199447020625127]
+E2 orbit 0 (denominator 12157665459056928801): after 20000 steps 3946 returns, 1293 in C, frequency 0.32767, return rate 0.19730; offsets from mu(C) at t = 1000/5000/20000: -0.0051 -0.0084 +0.0039
+E2 orbit 1 (denominator 931322574615478515625): after 20000 steps 3999 returns, 1291 in C, frequency 0.32283, return rate 0.19995; offsets from mu(C) at t = 1000/5000/20000: +0.0096 -0.0106 -0.0009
+E2 orbit 2 (denominator 931322574615478515625): after 20000 steps 4000 returns, 1315 in C, frequency 0.32875, return rate 0.20000; offsets from mu(C) at t = 1000/5000/20000: +0.0436 +0.0049 +0.0050
+E2 orbit 3 (denominator 12157665459056928801): after 20000 steps 4042 returns, 1283 in C, frequency 0.31742, return rate 0.20210; offsets from mu(C) at t = 1000/5000/20000: -0.0020 -0.0017 -0.0063
+E2 orbit 4 (denominator 1341068619663964900807): after 20000 steps 3967 returns, 1311 in C, frequency 0.33048, return rate 0.19835; offsets from mu(C) at t = 1000/5000/20000: +0.0283 +0.0010 +0.0067
+E2 orbit 5 (denominator 1341068619663964900807): after 20000 steps 3987 returns, 1274 in C, frequency 0.31954, return rate 0.19935; offsets from mu(C) at t = 1000/5000/20000: +0.0633 -0.0096 -0.0042
+E2 orbit 6 (denominator 1000000000000000000000000000007): after 20000 steps 4005 returns, 1291 in C, frequency 0.32235, return rate 0.20025; offsets from mu(C) at t = 1000/5000/20000: -0.0037 -0.0044 -0.0014
+E2 orbit 7 (denominator 931322574615478515625): after 20000 steps 4003 returns, 1295 in C, frequency 0.32351, return rate 0.20015; offsets from mu(C) at t = 1000/5000/20000: +0.0646 -0.0017 -0.0002
+E2 greedy orbit r_0 = 3/2, first 81 steps: 17 returns, 5 in C

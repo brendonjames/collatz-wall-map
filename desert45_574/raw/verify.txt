@@ -1,0 +1,17 @@
+Build 574 verifier (exact integers).
+PASS  fresh Python rebuild of the desert tree to level 20 (prefix cap a_(j+1) <= 3F - 1): node counts, M(r) and smallest argmax equal the merged C tables
+PASS  all 2037 level-14 shards finished, no 256-bit overflow
+PASS  levels 0..40 equal realblock564/raw/desert_R40.txt exactly (nodes, M(r), argmax)
+PASS  every level 0..44: the stored argmax start has binary weight r + 2 and exactly free run M(r) (big-integer walk)
+PASS  tau_d* re-derived from the tree equals the archived incumbent table wherever both exist
+PASS  D_max over levels 0..44 equals the largest M(r)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build574.md: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  namescan411 raw/B_R43.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 15 PASS, 0 FAIL

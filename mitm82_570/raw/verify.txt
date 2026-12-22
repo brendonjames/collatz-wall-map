@@ -1,0 +1,17 @@
+Build 570 verifier (big integers only).
+PASS  window W < 2^162 complete over all low-chunk ranges, 0 driver re-check failures
+PASS  all 65060 archived corners (free run >= 74): y = 4W - 5 inside the window, exact free run, cube membership of the mask, W-chart word = mask
+PASS  cross-check y < 2^161: the 8127 corners with free run >= 74 of blockjump561 are exactly this window's (independent recount); full fr >= 72 match in A.json
+PASS  records m_74..m_81: each has free run >= K and is the least archived start with free run >= K
+PASS  m_79 and m_80 re-derive the blockjump561 values
+PASS  C(e) and R_max(e) for e = 53, 54 recomputed from the archived corners
+PASS  R_max(53) = 26 and C(53) = 79 re-derive the blockjump561 values
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build570.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+PASS  archive diff (10239 files outside this build): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 15 PASS, 0 FAIL

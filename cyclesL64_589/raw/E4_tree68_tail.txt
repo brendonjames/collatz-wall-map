@@ -1,0 +1,1 @@
+B 68 Tmax 61 champion 61454877920834717463 tape 24 ring 37 nodes 117674043221 wall 1113.3 tasks 1128448 first 604812 skipped 0 status EXACT
