@@ -1,0 +1,6 @@
+COMPLETE mitm544 K 30 Bexp 68 L 15: reference corners 307, engine hits 307 (distinct 307), missing 0, extra 0, duplicated 0, min-corner agrees True
+COMPLETE mitm520 K 30 Bexp 68 L 15: reference corners 307, engine hits 307 (distinct 307), missing 0, extra 0, duplicated 0, min-corner agrees True
+COMPLETE mitm544 K 36 Bexp 80 L 18: reference corners 271, engine hits 271 (distinct 271), missing 0, extra 0, duplicated 0, min-corner agrees True
+COMPLETE mitm520 K 36 Bexp 80 L 18: reference corners 271, engine hits 280 (distinct 140), missing 131, extra 0, duplicated 140, min-corner agrees False
+COMPLETE mitm544 K 40 Bexp 88 L 20: reference corners 244, engine hits 244 (distinct 244), missing 0, extra 0, duplicated 0, min-corner agrees True
+COMPLETE mitm520 K 40 Bexp 88 L 20: reference corners 244, engine hits 255 (distinct 222), missing 22, extra 0, duplicated 33, min-corner agrees True

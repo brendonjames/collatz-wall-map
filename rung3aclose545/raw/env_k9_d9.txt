@@ -1,0 +1,10 @@
+window: K = 128000, lambda (power) = 3.1880926344, certified L g <= lam_+ g with lam_+ = 3.188113720; max g = 1.000000, min g = 0.824693
+seed: d1 = 9 (folded over 1 lifts of the circle), beta_d1 = max_window R_d1 / g = 38004.765451 (beta / lam_+^d1 = 1.116950); off-window R_d1 / beta: max 0.825790 (window max g 1.000000)
+value iteration: 13 sweeps, converged True; off-window G: max 0.825790 at y = 0.0000 (= 0.8258 of max g)
+(B) off-window cells: max (U G) / G = 3.188113401  vs lam_+ = 3.188113720: PASS
+(A) window images: max over translates of G / min g on the image = 0.742962: PASS
+(W) window cells: max (L g) / g = 3.188113720  vs rate 3.188113720: PASS
+(C) seed holds by construction (G_off >= R_d1 / beta on every off cell; g >= R_d1 / beta on the window)
+RESULT k = 9, NOFF = 64, d1 = 9: whole-line envelope CERTIFIED => for every d >= 9 and every real y: R_d(y) <= beta_d1 lam_+^(d - d1) G(y mod 3^9), so sup_line R_d <= 1.116950 * lam_+^d
+PIECE 2 cap: for every d >= 9, u in (1, 2), and every theta with theta mod 3^9 off the window: F_(d+1) <= 0.922337 lam_+^(d+1); at distance >= 1/4 from the window lattice: <= 0.791033 lam_+^(d+1); open set: theta mod 3^9 in [-1, 0], density 3^-9 = 5.08e-05
+time 78.8 s

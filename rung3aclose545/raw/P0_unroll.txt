@@ -1,0 +1,3 @@
+P0 (1) unrolling identity: 5000 random (d, r, s, w) tuples, d = 2..10: max relative discrepancy 3.50e-16  (PASS)
+P0 control: shift s 3^r + 1 (not a multiple of 3 at step 1), naive unrolling: 500/500 tuples disagree (must be most)
+P0 (2) 600 lattice points theta = w + s 3^r (3 not dividing s), d = 10..12: max F/lam^(d+1) = 0.736297 at (d, r, s, u, w) = (10, 9, -1, 2, -0.5); certified cap 0.909686: PASS

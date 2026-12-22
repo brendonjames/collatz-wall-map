@@ -1,0 +1,11 @@
+[PASS] census j <= 800: 37 weight-10 pairs, none with digits in {0,1}
+[PASS] census control: the four true weight-4 values reappear
+[PASS] parity pins for weight 10 (i = 0 impossible)
+[PASS] tb423 differs from tb389 in exactly one line (the weight assertion)
+[PASS] main classes: 132 relaxed survivors at level 9 (L = 124416)
+[PASS] every one of the 132 survivors carries a repeated residue (a digit-2 ghost)
+[PASS] plain-integer recount: 37 weight-10 pairs with j < 30, last (22, 28)
+[PASS] harness294 selftest
+[PASS] namescan411 on build423.md
+
+9/9 checks passed

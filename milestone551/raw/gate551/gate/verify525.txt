@@ -1,0 +1,14 @@
+[PASS] P0 cross-check of the kernel on 802 values of k (k <= 400 with exact big integers, k ~ 1e6 and ~ 2e10 with 400-bit logs): 0 mismatches; full weight - (top + bottom) >= 548 on k <= 400
+[PASS] incremental X (no re-anchor over up to 400 steps) stays within 1 unit of direct powl; max drift 1.53e-03
+[PASS] E1: 64 completed blocks, contiguous k = 1..12,800,000,000 (a = 1458k <= 18,662,400,000,000): every a killed, 0 survivors
+[PASS] E1 bookkeeping: least lower bound 7 >= 7 in every block; top kills + bottom rescues = block size; bottom rescues 3606
+[PASS] E1: largest drift of the incremental top window at a re-anchor (2048 steps) 9.079e-03 < 0.05 units (slop budget 1 unit)
+[PASS] E1 reaches 6.4 x the 481 range (k <= 2e9)
+[PASS] E1 lethal: 200 planted numbers of signed ternary weight 6 (spread exponents) are never killed by the top + bottom windows (0 wrongly killed)
+[PASS] E2 lethal: 3/3 planted tuples mod 18432 found ALIVE through levels A..D with a plain-pow recheck (3/3)
+[PASS] E2 regression: 420's a = 1152 witness passes all 15 lenses at 4608 (True); 0 of 8 x 4096 lifts survive the D lenses (0), as 451 found
+[PASS] E2 pricing on record: 5321520 sorted A-triples, 1237075776 ordered B-level lift triples at the blind target (no class verdict claimed)
+[PASS] lift525.c documents why it is built on r5kill420.c (the queue-named r5ghost420.c has a brace mismatch)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build525.md: 0 hits
+[PASS] no .pyc in r5fourlevel525 / r5clash481 / r5kill420 / r5zero451

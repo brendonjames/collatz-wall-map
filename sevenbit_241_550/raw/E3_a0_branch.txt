@@ -1,0 +1,38 @@
+stage A: 5 free, 2 slices, 8.2 s; totals cells 8388608 nolog 2097152 s1 2658304 j32 256 c160 256 c480 128 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage A: 0 states pass 241 (written to E3_a0_states_A.txt)
+stage B: 4 free, 43 slices, 86.1 s; totals cells 180355072 nolog 46137344 s1 17767424 j32 896 c160 896 c480 256 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage B: 0 states pass 241 (written to E3_a0_states_B.txt)
+stage C: 3 free, 441 slices, 313.4 s; totals cells 1849688064 nolog 484442112 s1 21177536 j32 2176 c160 2048 c480 128 ref 128 c23041 128 states 256 c241 128 states241 256
+  JOB F2_10_16  mask 9: cells 4194304 nolog 0 s1 17536 j32 128 c160 128 c480 128 ref 128 c23041 128 states 256 c241 128 states241 256
+  stage C: 256 states pass 241 (written to E3_a0_states_C.txt)
+stage F: exact enumeration of 46683 six-bit numbers with g in (1, 2), top bit <= 23: 18 weight-2 hits (3^b + 3^c with 0 <= b <= c: two 1-digits or one 2-digit in base 3)
+  247 = 2^0 + 2^1 + 2^2 + 2^4 + 2^5 + 2^6 + 2^7 = 3^0 + 3^1 + 3^5
+  487 = 2^0 + 2^1 + 2^2 + 2^5 + 2^6 + 2^7 + 2^8 = 3^0 + 3^5 + 3^5
+  731 = 2^0 + 2^1 + 2^3 + 2^4 + 2^6 + 2^7 + 2^9 = 3^0 + 3^0 + 3^6
+  1459 = 2^0 + 2^1 + 2^4 + 2^5 + 2^7 + 2^8 + 2^10 = 3^0 + 3^6 + 3^6
+  6563 = 2^0 + 2^1 + 2^5 + 2^7 + 2^8 + 2^11 + 2^12 = 3^0 + 3^0 + 3^8
+  13123 = 2^0 + 2^1 + 2^6 + 2^8 + 2^9 + 2^12 + 2^13 = 3^0 + 3^8 + 3^8
+  531523 = 2^0 + 2^1 + 2^6 + 2^10 + 2^11 + 2^12 + 2^19 = 3^0 + 3^4 + 3^12
+  253 = 2^0 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 = 3^0 + 3^2 + 3^5
+  733 = 2^0 + 2^2 + 2^3 + 2^4 + 2^6 + 2^7 + 2^9 = 3^0 + 3^1 + 3^6
+  2269 = 2^0 + 2^2 + 2^3 + 2^4 + 2^6 + 2^7 + 2^11 = 3^0 + 3^4 + 3^7
+  973 = 2^0 + 2^2 + 2^3 + 2^6 + 2^7 + 2^8 + 2^9 = 3^0 + 3^5 + 3^6
+  531469 = 2^0 + 2^2 + 2^3 + 2^10 + 2^11 + 2^12 + 2^19 = 3^0 + 3^3 + 3^12
+  757 = 2^0 + 2^2 + 2^4 + 2^5 + 2^6 + 2^7 + 2^9 = 3^0 + 3^3 + 3^6
+  6805 = 2^0 + 2^2 + 2^4 + 2^7 + 2^9 + 2^11 + 2^12 = 3^0 + 3^5 + 3^8
+  2917 = 2^0 + 2^2 + 2^5 + 2^6 + 2^8 + 2^9 + 2^11 = 3^0 + 3^6 + 3^7
+  6565 = 2^0 + 2^2 + 2^5 + 2^7 + 2^8 + 2^11 + 2^12 = 3^0 + 3^1 + 3^8
+  26245 = 2^0 + 2^2 + 2^7 + 2^9 + 2^10 + 2^13 + 2^14 = 3^0 + 3^8 + 3^9
+  177157 = 2^0 + 2^2 + 2^10 + 2^12 + 2^13 + 2^15 + 2^17 = 3^0 + 3^2 + 3^11
+stage D: 2 free, 2870 slices, 2418.1 s; totals cells 12037652480 nolog 3229614080 s1 2991808 j32 1408 c160 1152 c480 512 ref 512 c23041 512 states 512 c241 512 states241 512
+  JOB F2_10_16_18  mask 1: cells 4194304 nolog 0 s1 384 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  JOB F2_10_16_19  mask 4: cells 4194304 nolog 0 s1 768 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  JOB F2_10_16_21  mask 4: cells 4194304 nolog 0 s1 256 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  JOB F2_10_16_22  mask 1: cells 4194304 nolog 0 s1 384 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  stage D: 512 states pass 241 (written to E3_a0_states_D.txt)
+stage E: 1 free, 9505 slices, 7039.5 s; totals cells 39866859520 nolog 10842275840 s1 2304 j32 512 c160 512 c480 512 ref 512 c23041 512 states 512 c241 512 states241 512
+  JOB F1_6_10_11_12  mask 2: cells 4194304 nolog 2097152 s1 128 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  JOB F2_3_10_11_12  mask 2: cells 4194304 nolog 0 s1 256 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  JOB F2_10_16_18_22  mask 1: cells 4194304 nolog 0 s1 128 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  JOB F2_10_16_19_21  mask 2: cells 4194304 nolog 0 s1 128 j32 128 c160 128 c480 128 ref 128 c23041 128 states 128 c241 128 states241 128
+  stage E: 512 states pass 241 (written to E3_a0_states_E.txt)

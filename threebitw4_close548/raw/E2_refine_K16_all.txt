@@ -1,0 +1,4 @@
+M = 97 * 414721 * 23041 = 926891896417; |R480| = 6887304 (density 7.431e-06)
+join survivors 1944 (1944 distinct (a, c, b, d)); alive after the 480-wheel lenses: 0
+lethal: genuine small identities (exponents < 30) found by brute force: 30; passing the 480-wheel test: 30
+random residues landing in R480: 2 of 200000 (density check)

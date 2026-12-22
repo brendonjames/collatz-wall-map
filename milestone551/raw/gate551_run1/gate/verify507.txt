@@ -1,0 +1,27 @@
+PASS V1 gate507 verdict PASSED, every suite green, live total = expected total  [1947/1947 across 98 suites]
+PASS V2 505 (18/18) and 506 (40/40) ran live inside the gate
+PASS V3 every per-build verifier 416-506 on disk ran, plus the 8 core suites  [90 per-build + 8 core = 98]
+PASS V4 the real archive did not move: 0 changed, 0 new, 0 missing, 0 new bytecode  [8567 files]
+PASS V5 three fault injections caught, comparer self-test OK
+PASS V6 clean_gate507.py = the read-only 503 gate plus exactly the 10 anchored G507 edits (byte-identical regeneration)
+PASS V7 run 1 (the unchanged 503 gate, MAXBUILD 506) is kept: NOT PASSED, archive untouched, and its only reds are 497 (missing /tmp/tree497) and 503 (V12 /tmp/cg472)  [1933/1934, reds ['497 streambeam497', '503 cleangate503']]
+PASS V8 the release .tex = 502's v2 plus exactly the 32 anchored edits (20 typesetting, 12 content), byte-identical regeneration
+PASS V9 every section and subsection of 502's v2 survives, in order  [32 headings]
+PASS V10 promotions: the six-bit row and the K = 24 row are PROVED + COMPUTER-ASSISTED, each with its own tagged theorem; the old partial rows are gone
+PASS V11 Appendix A quotes the gate's own numbers (count, suites, files) and no longer the 1,650+ target  [1947/1947, 98 suites, 8567 files]
+PASS V12 every new 505/506 number in the paper appears in its origin report  [21 constants]
+PASS V13 lethal: a doctored six-bit maximum in the .tex fails V12
+PASS V14 lethal: a doctored gate count in Appendix A fails V11
+PASS V15 strict structural check (texcheck473) passes on the release .tex
+PASS V16 the .md = md507.py output from the release .tex, byte for byte, with the promotions and the gate count
+PASS V17 ATLAS_1_506.md = the read-only 1-500 atlas plus exactly 9 anchored edits
+PASS V18 atlas_verify507 passes in full (III.7 and IV.3 carry 506 and 505, tags PROVED + COMPUTER-ASSISTED)  [atlas_verify507: 74 PASS, 0 FAIL]
+PASS V19 MASTER_BRIEF_278_507.md = brief507.py output; the 278-504 brief is carried verbatim; section 12 has 505, 506, 507 and the gate count
+PASS V20 namescan411: 0 hits on every .md and .tex of this build and on the new brief  [7 files]
+PASS V21 lethal: two planted eponyms are caught by the same scanner
+PASS V22 the PDF: author Brendon James Thomson, both DOIs printed, the promotions and the gate count on the page, 0 overfull boxes in the final pass  [20 pages]
+PASS V23 the zip: under 95 MB, exactly the 3 snapshot .pyc files, the 7 gate-read .bin files, the setup script, no zip inside  [86.7 MB, 8661 files]
+PASS V24 the gate run from a fresh unzip of this exact zip PASSED with the same count
+PASS V25 every file of the gate's pre-run snapshot (builds 1-506 and the rest of the archive) is still byte- and timestamp-identical  [8567 files re-hashed]
+
+verify507: 25/25 PASS

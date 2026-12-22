@@ -1,0 +1,378 @@
+# ATLAS 1–550: the theorem and no-go atlas, version 2.1
+
+*Build 551. The fifty results of version 2, carried word for word, plus five new ones from Builds 544–550, in five chapters; a freshness table that says which entries newer builds have overtaken; and a sixth chapter of the sentences that are still open. Each entry has four parts: the exact statement, its tag, the build that made it, and where to reproduce it. Every pinned number is cross-checked against the origin build's own archived report by `milestone551/scripts/atlas_verify551.py`, and the cheap ones are recomputed live.*
+
+**How to read the tags.**
+
+- **PROVED** means a complete argument is in the report.
+- **COMPUTER-ASSISTED** means an exact, exhaustive computation backs it. A finite search, an interval enclosure or a certificate tree all count.
+- An entry can carry both tags: a proved reduction plus a computed finite part.
+- Nothing MEASURED, HEURISTIC or CONDITIONAL made the fifty. Those live in the build reports and the master briefs.
+
+**What "top forty" means here.** I picked for reach, not for fame. Each entry either shuts a door for a whole class of tools, or it pins an exact constant or set that later builds stand on. Builds 1–277 come in only through what the 278+ campaign re-proved or re-checked. The archive's executable record starts at 278, so that's where every reproduction pointer starts too.
+
+**The empty cell is untouched.** Nothing below proves either of the two aperiodic statements the whole campaign circles:
+
+- no unbounded family of 2ⁿ in 𝒞₃ (the #406 question);
+- every B₃,₂ relay from a positive integer is finite.
+
+The atlas is a map of the walls around that cell, and of the ground we've already cleared.
+
+---
+
+## Chapter I. Decoupled no-go walls
+
+These are theorems about *tools*. Each one says that a whole family of arguments can't reach the empty cell on its own, and why.
+
+**I.1 The real-shadow overlap wall.** The two ±2 letter maps of the relay send [−2, 2] onto two overlapping halves whose union is the whole interval, because the contraction 8/9 is bigger than ½. So every real number has ±2 expansions, and **no real-interval argument can force an exit**. Every exit is 8-adic. Exit times follow (3/4)(1/4)^(k−1) exactly. The exit census below 2³⁰ (268,435,454 seeds) has 0 disagreements.
+*Tag:* PROVED (wall) + COMPUTER-ASSISTED (census). *Origin:* 401. *Reproduce:* `twinexit401/build401.md`.
+
+**I.2 The 3-adic countdown.** Every step loses exactly two 3s from any power-of-3 denominator. So an infinite positive relay exists in ℤ[1/3] if and only if it exists in ℤ (and likewise for ℤ[1/5] on B₅). All the randomness lives in one 2-adic kick bit per step. That's checked on 23,318 of 23,318 steps of the record holdout.
+*Tag:* PROVED. *Origin:* 393. *Reproduce:* `nineadic393/build393.md`.
+
+**I.3 Product-modulus surjectivity.** For even L, v₂(3^L − 1) = v₂(L) + 2, so 2⁹ divides it exactly when 128 | L. The product modulus is surjective onto the low {0, 1} trits, so **no congruence obstruction exists at any weight**.
+*Tag:* PROVED. *Origin:* 394. *Reproduce:* `mixedmod394/build394.md`. The valuation law is recomputed live.
+
+**I.4 Rational-cycle reduction.** A cycle's lap triple 3^U + (2^L − 3^U) = 2^L doesn't know whether the cycle exists. A rational cycle exists for every (L, U) with 2^L > 3^U, so everything a height oracle buys has to go through one unconditional size link:
+
+> x_min < U·2^L/(3B), with B = 2^L − 3^U.
+
+*Tag:* PROVED. *Origin:* 396. *Reproduce:* `cyclequal396/build396.md`.
+
+**I.5 Window potentials are dead.** Take any machine with an exact halving seed 2^W·x ↦ x. A pure window potential is forced to satisfy Ψ(2^W x) = Ψ(x), and the seed then gives Ψ(x) < Ψ(x). They're also dead in every base that isn't a power of 2. In power-of-2 bases the nullity is (2^gcd(W,k) − 1)·B^(r−1).
+*Tag:* PROVED. *Origin:* 312, 362. *Reproduce:* `carrymix312/build312.md`, `oddwrap362/build362.md`.
+
+**I.6 The fiber-sum wall.** The hope was that the top-3-bit fiber sums of the age kernel D_j vanish. They don't, anywhere: 0 phases out of 175 per machine, for every age j ≤ 7. Ancient noise is shot noise and can't be cancelled by fibers.
+*Tag:* COMPUTER-ASSISTED (exact). *Origin:* 416. *Reproduce:* `ancientspec416/scripts/verify416.py`.
+
+**I.7 The zero sector is blind to every lens.** On the base-3 run-count equation, clock 18432 brings the lens primes 12289 and 147457 and kills 15 of the 16 sub-classes. The last one, a ≡ 0 mod E, is blind at every odd lens of every clock E. So **no residue sieve alone can finish it**.
+*Tag:* PROVED (no-go). *Origin:* 451. *Reproduce:* `r5zero451/scripts/verify451.py`.
+
+**I.8 Bundling buys a constant, never a base.** For every fixed bundle depth j, in both groupings, the grouped t-diagonal grows at exactly √288. So grouped pairing can't beat 0.89969 per trit.
+*Tag:* PROVED. *Origin:* 406. *Reproduce:* `groupgram406/build406.md`.
+
+**I.9 The fourth-moment identity of the trit sums.** For every α and every start A0, the fourth moment of the level-k trit sums is exact: Σ_t |G_t|⁴ = 3^(k−1)6^(k−1). So the flat-line ratio is pinned, FL/√2^(k−1) = κ_j 2^(−j)/12, and κ_j² is bounded by the t-averaged fourth moment, because a mean squared never beats the mean of the squares. The eighth moment then has a single unknown, its off-diagonal part.
+*Tag:* PROVED. *Origin:* 530. *Reproduce:* `eighthmoment530/build530.md`.
+
+**I.10 The compression threshold.** Along a relay record of length M, the three-place product 9(8/9)^M · 8^(−M) · 9^(M−1) = 1 exactly. So an eternal positive run is ruled out as soon as the denominators compress by more than δ* = 1 − log 8/log 9, and the lemma says nothing below that threshold. The records sit at δ ≈ 0.5, paid for by N ≈ 4^K. This is a wall in the I.x sense: **no counting argument on denominators alone reaches the empty cell from below δ*.**
+*Tag:* PROVED. *Origin:* 515. *Reproduce:* `cubecomplexity515/build515.md`.
+
+---
+
+## Chapter II. The counterfeit-twin gauntlet and the Key 1–7 seam hierarchy
+
+The gauntlet is the set of lethal controls: machines that look like the empty cell but are known to be finite (C1, C3) or known to have eternal points (C2, C4). A key is only worth anything if it scores every control correctly.
+
+**II.1 The carry tax separates all four controls (Key 2.0).** Here τ\* is the fewest input bits a positive start needs to survive m steps. It's 1 on C1 and TWIN98, 3m − 1 → ∞ on the ghost cylinders, and bounded on B₅ and 5x+1. Bounded tax ⟺ an eternal positive point. Key 1 scores 0/4, Key 2-naive 1/4, Key 2.0 4/4. B₃,₂'s τ\*₂₂ = 18 is exact over 4,194,304 branches.
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 400. *Reproduce:* `key2audit400/scripts/key2_scoreboard.py --verify`.
+
+**II.2 The twisted operator ring fingerprints every relay (Key 2D).** Letters act as orthogonal partial injections in a free semigroup whose commutator never cancels. That's equally true on TWIN98, the 3/2 relay and B32P. The two-time carry cost scores 3/4, failing C2. Verifier 24/24.
+*Tag:* PROVED. *Origin:* 410. *Reproduce:* `skewring410/build410.md`.
+
+**II.3 The post-seam identity.** After the last input digit, every remaining step must be free:
+
+> L − n = freerun(y_n) exactly.
+
+*Tag:* PROVED. *Origin:* 418. *Reproduce:* `postseam418/scripts/verify418.py`.
+
+**II.4 The sign-quadrant law (Lock 6).**
+
+- Every periodic-word fixed point of an (e₃, e₇) relay lies in [−e_max, −e_min].
+- (++) relays have no positive periodic orbit, and every orbit diverges at (9/8)^t.
+- A negative offset e hands you the positive free fixed point −e.
+
+The 30-relay sweep splits 30/30.
+*Tag:* PROVED + COMPUTER-ASSISTED (sweep). *Origin:* 448, scored in 450. *Reproduce:* `signalign448/scripts/verify448.py`, `key5arena450/scripts/key5_arena.py --verify`.
+
+**II.5 No eternal free run on an eventually periodic word, and the switch floor.** No positive integer free-runs forever on an eventually periodic word. A run with at most s switches forces y₀ + 9 ≥ (8/9)^(K−ℓ)·8^ℓ, with ℓ = ⌈K/(s+1)⌉. The free-run ladder is exact to K = 44, with m₄₄ = 377,116,958,760,730,747,068,258,043.
+*Tag:* PROVED + COMPUTER-ASSISTED (ladder). *Origin:* 447. *Reproduce:* `freecarry447/scripts/verify447.py`.
+
+**II.6 Word cost and the switch refund.**
+
+- Every K-letter word owns exactly one class mod 2^(3K−1).
+- Each class has a closed form, r_w = 9^−(K−1)·(3·8^(K−1) − C_w).
+- At a switch, v₂(9^ℓ·u + (e′ − e)/4) = 3·(length of the next run). So one run's stop bit pays the next run's first zero, and every word costs exactly 3K − 1 bits.
+
+*Tag:* PROVED. *Origin:* 475. *Reproduce:* `cofactor475/scripts/verify475.py`, and live in `key6milestone500/scripts/key6_arena.py`.
+
+**II.7 F_K is a projected switch cube, and the ghosts sit at its corners.**
+
+- F_K = {r₀ + Σ ε_j·D_j} with D_j = −(e₇ − e₃)·8^j·9^(−(j+1)).
+- The overall min gap is exactly |e₇ − e₃|, and it's always achieved by the shadows of the two negative fixed points.
+
+*Tag:* PROVED (cube) + COMPUTER-ASSISTED (gaps, K = 2..23). *Origin:* 479. *Reproduce:* `aperiodic479/scripts/verify479.py`.
+
+**II.8 Key 6.0: the horizon-free factor, the ρ⁴ shot bound, and the honest score.**
+
+- With the height H fixed, the ghost's 8-block factor is set by H alone, so the earlier contraction was a horizon artifact.
+- The shot noise is at most kernel size over √N_d, where N_d = Z_d(ρ²)²/Z_d(ρ⁴).
+- The seven-lock score stays strict 5/7, workshop 6/7. The referee runs 114/114.
+
+*Tag:* PROVED (bookkeeping, shot bound, score) + COMPUTER-ASSISTED (tables). *Origin:* 476, 477, 500. *Reproduce:* `key6milestone500/scripts/key6_arena.py --verify`.
+
+**II.9 The carry identity: the octal certifier and the forward free run are one machine.** On B₃,₂, with S_t the running cube sum and r the target, the carry after t octal digits is c_t = (S_t − r)/8^t = −9^(−t)(y_t + 5). So the gates of the bottom-to-top carry automaton are exactly the free steps, and the forced switch is exactly the letter. The prefix map is a bijection onto the 2^m integers below 8^m with m free steps. Every positive y < 2^108 coasts at most 55 free steps.
+*Tag:* PROVED (identity, bijection) + COMPUTER-ASSISTED (the 2^108 certificate). *Origin:* 510, 519. *Reproduce:* `hypercarry510/build510.md`, `relaysweep519/build519.md`.
+
+**II.10 Key 6.1 and Key 7.0: the honest score, unchanged and sharper.** Key 6.1's referee runs 150/150 checks and Key 7.0's runs 193/193, each in under 1.5 s of CPU. Both score strict 5/7, workshop 6/7. Seven more builds' theorems were bolted on as live checks, including the calendar period, the drain theorem and the exact relay tax τ_86 = 53 (UNSAT(86,52) with a SAT witness at 53). The two open sentences, Lock 5a and Lock 5b, are now one question up to depth-uniformity.
+*Tag:* COMPUTER-ASSISTED (referees, certificates) + PROVED (the score rule). *Origin:* 513, 516, 521. *Reproduce:* `key61arena513/build513.md`, `tau86close_516/build516.md`, `key7arena521/build521.md`.
+
+**II.11 The zero-sum calendar holds for every j ≥ 2.** Move the cell and the phase together: Φ_β(u, h) = (u − c₀·2^β, h + 2^β) with c₀ = (3 − u) mod 4. Sibling 0's start doesn't move, and sibling 1's moves by 2^(β+2). With β = 3j − 1 the pair gives D^(2) + D^(2)∘Φ = 2D^(1); with β = 3j − 2 it gives D^(1) + D^(1)∘Φ = 0, pair by pair. Both shifts keep the phase at 1 mod 8 only when β ≥ 3, which is j ≥ 2, so the age-j calendar sums to zero over every full period for b = 1..5 on B₃,₂, B₅,₂ and B32P. j = 1 is the lone exception (±800): it has no legal partner phase. The same build carried the exact free-run ladder to K = 72 on a 256-bit join: m₇₁ = m₇₂ = 8,449,389,247,459,291,323,266,991,217,345,804,193,846,807, and m₇₃ > 2^148.
+*Tag:* PROVED (bijection, both identities) + COMPUTER-ASSISTED (51,130,368 exhaustive pairs; the ladder). *Origin:* 544. *Reproduce:* `calendarzero544/scripts/verify544.py`.
+
+---
+
+## Chapter III. Single-bit and multi-bit #406 theorems
+
+The #406 question asks whether infinitely many powers of 2 (or short sums of them) have base-3 digits in {0, 1}. 𝒞₃ is the set of numbers whose base-3 digits are all 0 or 1.
+
+**III.1 The weight floor.** Every 2ⁿ in 𝒞₃ with n > 8 has at least 52 ternary 1s. Weight 52 is closed: all 9,323 open cells of the L = 72 chain are certified.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 482, closing the chain 311 → 405 → 421 → 452. *Reproduce:* `fast108_482/scripts/verify482.py`.
+
+**III.2 The co-weight ceilings.** wt₃(2ⁿ) ≤ D − 12 globally (the coverage walk is complete), and ≤ D − 44 off the 2⁸ shadow ray.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 399, 421. *Reproduce:* `shadowray399/scripts/verify_co399.py`, `floors50_421/scripts/verify421.py`.
+
+**III.3 The shadow ray floor.** No power 2ⁿ with n > 8 on the 2⁸ shadow ray has fewer than 18 zeros below its top trit. That comes from the one-residue lemma on the moduli {72, 84, 96, 108, 120, 144}.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 483. *Reproduce:* `ray16_483/scripts/verify483.py`.
+
+**III.4 The direct scan.** There's no 2ⁿ in 𝒞₃ with 8 < n ≤ 10¹¹. The record near-miss is n = 56,470,544,504.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 302 → 306. *Reproduce:* `baseswitch306/build306.md`.
+
+**III.5 The weight-2 identity.** 2ⁱ + 2ʲ = 3ᵃ + 3ᵇ holds for exactly the values 10, 12, 36, for all exponents.
+*Tag:* PROVED. *Origin:* 320. *Reproduce:* `milestone320/build320.md`. A small search is replayed live.
+
+**III.6 Three-bit and four-bit weight 3.**
+
+- 2ⁱ + 2ʲ + 2ᵏ = 3ᵃ + 3ᵇ + 3ᶜ holds for exactly 13, 37, 273.
+- The four-bit version holds for exactly 39, 85, 325, 2433. Stage 1 of that proof covered 536,887,296 cells.
+
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 359, 391. *Reproduce:* `threebitw3_359/build359.md`, `fourbitw3_391/build391.md`. Both lists are replayed live in a box.
+
+**III.7 Five-bit weight 3.** It's closed in all of ℕ⁸: there are exactly 20 values, and the largest is 65637 = 3¹⁰ + 3⁸ + 3³.
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 425. *Reproduce:* `multibit425/scripts/verify425.py`.
+
+**III.8 Run count R ≥ 4.** A counterexample 2ⁿ has at least four blocks of 1-trits.
+
+- R = 1 is done by hand, R = 2 by the signed sieve.
+- R = 3 is CLOSED by the coset lens: the all-ones ray is folded mod 432, and all 432 residues are dead.
+- The run identity 2ⁿ⁺¹ + 1 = Σ3^(b_r) − Σ3^(a_r) is PROVED.
+
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 302, 313. *Reproduce:* `runthree313/scripts/verify_r3.py`.
+
+**III.9 Six-bit weight 3 is closed.** 1 + 2^g + 2^h + 2^i + 2^j + 2^k = 3^a + 3^b + 3^c has exactly the 22 census values, across all of ℕ⁹. Stage C (136 slices), stage D (680 slices) and stage E (2,380 slices) all fall, so no free bit can reach 18.
+*Tag:* PROVED (pins) + COMPUTER-ASSISTED (sieves). *Origin:* 506. *Reproduce:* `sixbitclose_506/build506.md`.
+
+**III.10 Co-weight 12 is closed on every top leaf.** Co-weight 12 leaves j = 5..22 are dead, and the last leaf (4, [4]) is closed by a complete 12-node split tree with all 7 terminal nodes dead. So all 19 top leaves j = 4..22 are closed. Two planted co-weight-12 solutions survive in their own leaves, as they must.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 524. *Reproduce:* `coweight12c_524/build524.md`.
+
+**III.11 Seven-bit weight 3: the a = 0 branch is closed, and stage A is empty.** With a = 0, the equation 1 + 2^f + 2^g + 2^h + 2^i + 2^j + 2^k = 3^a + 3^b + 3^c has exactly the 18 census solutions across all of ℕ⁹. The largest is 531,523 = 1 + 3⁴ + 3¹². Every sieve state that got through the cheap locks was the shadow of an exact small identity, and all 640 of them died to the deep-2 primes while 8 planted identities lived. With a ≥ 1, prime 241 is welded into the sieve at no lift cost (2 and 3 have orders 24 and 120 mod 241, and both divide the state's clocks). It takes all 536,887,296 stage-A cells down to one state, and 7, another free tooth (orders 3 and 6), kills that one. So every solution with a ≥ 1 has f ≤ 17.
+*Tag:* PROVED (pins, the free 241 tooth) + COMPUTER-ASSISTED (sieve, ghost killer, box). *Origin:* 550. *Reproduce:* `sevenbit_241_550/scripts/verify550.py`.
+
+**III.12 Three-bit weight 4, stage A, is dead at K = 16.** In the stage-A shape 2^i + 2^j + 2^k = (3^a + 3^c) + (3^b + 3^d), with a, b odd, c, d even and exactly one odd bit, there is no solution with every trit exponent below 2¹⁶. The three-lens join (65537, 641, 6700417) over all 32,768 two-adic buckets leaves 1,944 survivors. Every one of them dies to the 480-wheel lenses 97·414721·23041, while all 30 genuine small identities pass those lenses.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 548. *Reproduce:* `threebitw4_close548/scripts/verify548.py`.
+
+---
+
+## Chapter IV. 3/2 half-tube, width-resonance and renewal theorems
+
+**IV.1 The half tube empties to 10¹⁸.** Every ξ ∈ [1, 10¹⁸) leaves the 3/2 half tube. The 192-bit exact engine has 0 overflow cells, and the decade-16 record is T_max = 137 at 9,850,069,454,682,037.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 334 → 360. *Reproduce:* `rationaltube360/build360.md`.
+
+**IV.2 The closed drip and c_closed to 70 decimals.** The leftover drip is a three-letter local readout, so y(n) ∈ {0, 1, 2} for every n. That gives
+
+> c_closed = 3.4591830565470626238955725952317445865307756763717119273187865211407961…
+
+with two independent enclosures.
+*Tag:* PROVED. *Origin:* 392. *Reproduce:* `closeddrip392/build392.md`.
+
+**IV.3 The full K = 23 half-tube certificate.** H_max(23) = 258 for 100% of N: 4255 root tasks, with every newborn cell state on one chain (573,484,043 births at weight 19). Also, C(½) = 3/M in closed form.
+*Tag:* COMPUTER-ASSISTED + PROVED (closed form). *Origin:* 464. *Reproduce:* `halfk23full_464/scripts/verify464.py`.
+
+**IV.4 Resonance above ½.**
+
+- Generic and mixed widths have closed = open at every depth.
+- Pure-3 widths resonate through the top edge, and dyadic widths through the bottom edge.
+
+The criterion is checked 146/146.
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 465. *Reproduce:* `resabovehalf_465/scripts/verify465.py`.
+
+**IV.5 The width-phase ratio.** Closed ≠ open only at threshold widths, and c_closed/c_open = 62/27 − (2/9)·S₁₀₁(2/3).
+*Tag:* PROVED. *Origin:* 439. *Reproduce:* `widthphase439/scripts/verify439.py`.
+
+**IV.6 The renewal law.** On the B₃,₂ tube, ρ = λ(1 − g) and μ\* = q/p².
+*Tag:* PROVED. *Origin:* 346. *Reproduce:* `tuberenewal346/build346.md`.
+
+**IV.7 The tie tube is a coupon collector.** The escape time of the TWIN98 tie tube is exactly a 7-coupon collector, with mean 726/35. The maximum escape on [4, 10⁹] is 153.
+*Tag:* PROVED (law) + COMPUTER-ASSISTED (max). *Origin:* 441. *Reproduce:* `softtree441/scripts/verify441.py`.
+
+**IV.8 The mod-4 tank law and the minus-one law.** On the 9/8 machine, for every B ≥ 2, the counts mod 4 are exactly 2^(B−2) + (x_B + 1, −x_B, −x_B, x_B − 1), via the mirror z ↦ −14 − z. On the 9/8, 5/4 and 7/4 mirror machines there are exactly 2^(B−1) − 1 odd tanks at every B ≥ 2.
+*Tag:* PROVED. *Origin:* 430, 467, 496. *Reproduce:* `parkfree467/scripts/verify467.py`, `reson98_496/scripts/verify496.py`.
+
+**IV.9 H_max(24) = 275.** Over every odd integer with exactly 24 binary ones, the half-tube walk dies at step 275 at the latest, and exactly one integer gets there. The glued tree has exactly 185,802,869,624 members at weight 24, which is 464's promised child count to the last integer.
+*Tag:* PROVED (reduction) + COMPUTER-ASSISTED (exhaustive tree). *Origin:* 505. *Reproduce:* `halfk24close_505/build505.md`.
+
+**IV.10 The exact fat-window density.** For the map r ↦ (3/2)(r − g), the density h = Σ(2/3)^t[y < r_t] is invariant. Its jumps sit exactly on g's 1-remainders 3/2, 9/8, 729/512, …, and there are infinitely many, all distinct. No two-piece constant density is invariant, because the cut at 729/512 breaks it.
+*Tag:* PROVED. *Origin:* 532. *Reproduce:* `fatwindow532/build532.md`.
+
+---
+
+## Chapter V. Rung 3a, swap-gap and {2,3}-unit decomposition theorems
+
+**V.1 The proved Rung 3a rate.**
+
+- The character-sum rate over 𝒞_s is proved at 0.897791 per trit globally.
+- Block equidistribution holds uniformly while g ≤ 0.10882·r.
+
+*Tag:* PROVED (+ COMPUTER-ASSISTED interval sup). *Origin:* 301 → 339 → 369. *Reproduce:* `thetacouple369/scripts/ivcheck369.py`, `fibercancel339/scripts/ivcheck339.py`.
+
+**V.2 The ridge ceiling is an eigenvalue.** 0.892762 = √(λ/4), where λ = 3.188092634(4) is the top eigenvalue of the ridge's two-branch operator, with cell-rigorous bracket [3.1880715, 3.1881137].
+*Tag:* COMPUTER-ASSISTED. *Origin:* 458. *Reproduce:* `overlap458/scripts/verify458.py`. The square root is recomputed live.
+
+**V.3 The swap lemma.** Two words one swap apart never share a residue. The resulting collision gap explains 92% of the "56-sigma" evenness.
+*Tag:* PROVED (lemma). *Origin:* 428. *Reproduce:* `swapwalk428/scripts/verify428.py`.
+
+**V.4 The swap gap d₀ ≥ 3.**
+
+- Distance-2 collisions force |D| | 3 or |D| | m^α ± 2^β.
+- No candidate appears on any of the 120 slices of 3x+1 and 5x+1.
+- Extended exactly to every slice up to L = 5000, and by size on 45–80% of all slices forever.
+
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 466, 495. *Reproduce:* `swapgap466/scripts/verify466.py`, `allLgap495/scripts/verify495.py`.
+
+**V.5 The unconditional {2,3}-unit rate.** The fewest {2,3}-units summing to 2ⁿ satisfies w(n) ≤ (1 + o(1))·n/log₂log₂n for every n. The only arithmetic input is |2^p − 3^q| ≥ 1.
+*Tag:* PROVED. *Origin:* 398. *Reproduce:* `exactdbns398/build398.md`.
+
+**V.6 The gap theorem.** For the largest circular gap, N·g < r + 2. So a greedy step removes φ ≥ log₂m − log₂(a_(k+1) + 2) − 0.136 bits. With the certified partial quotients this gives φ ≥ log₂m − 16.00 out to about 10¹³⁰⁰⁰ bits.
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 461. *Reproduce:* `dbns64close_461/scripts/verify461.py`.
+
+**V.7 Exact minima to n = 64, brackets to n = 84.** w_min(2ⁿ) is exact for every n = 64 and below, with w_min(2⁶³) = w_min(2⁶⁴) = 10. Also w_min(2ⁿ) ≥ 9 for every n = 65..84.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 442 → 461 → 490. *Reproduce:* `dbnsdip490/scripts/verify490.py`.
+
+**V.8 The log oracle.** 25,384 partial quotients of log₂3 are certified. The largest is a₂₁₁₅₀ = 59,599, and the cycle-length constant is C₀ ≥ 13,044.40.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 460. *Reproduce:* `logoracle460/scripts/verify460.py`.
+
+**V.9 The double valuation pin, and the swap gap to L = 25,000.** Any close-strip hit m^a + s·2^b = k·D is m^a·(1 + k·m^(U−a)) = 2^b·(k·2^(L−b) − s), with k odd, v₂(1 + k·m^(U−a)) = b and v_m(k·2^(L−b) − s) = a. For |k| = 1 that forces |D| ≤ mL + 8U. The strip sweep by odd k then clears every floor/ceil slice 9 ≤ L ≤ 25,000 for m = 3, 5, 7, so d₀ ≥ 3 holds there.
+*Tag:* PROVED (pins) + COMPUTER-ASSISTED (sweep). *Origin:* 535. *Reproduce:* `stripswap535/build535.md`.
+
+**V.10 The unique landing.** Landings on gate pairs come only from seeds 2^a3^b. Among the 185,757 gate pairs with N ≤ 80,000, the landing (306, 485) is the only non-trivial one with eps < 0.0046 for any positive integer.
+*Tag:* PROVED + COMPUTER-ASSISTED. *Origin:* 533. *Reproduce:* `nextladders533/build533.md`.
+
+**V.11 Rung 3a at 0.8927645 for every primitive h.** Add s·3^r to a point of the window [−1, 0]: the first r steps of the ridge recursion only read positions mod 3, so the path weights are the window's own and the shift surfaces as a plain integer s at the bottom. That unrolling closes the last lattice sliver: F_(d+1)(θ; u) ≤ 0.909686·λ₊^(d+1) there for every d ≥ 10, so every depth group sits under 0.970415·λ₊^(d+1), and the chain gives M_s(h) ≤ 2.5705·(λ₊/4)^⌊s/2⌋. That is 0.8927645 per trit for 100% of primitive h, with no cutoff.
+*Tag:* PROVED (unrolling, chain) + COMPUTER-ASSISTED (rigorous cells). *Origin:* 545. *Reproduce:* `rung3aclose545/scripts/verify545.py`.
+
+**V.12 The dip at n = 70.** Nine units 2^a·3^b can't sum to 2^69 − 1: the search walked or soundly cut every branch (45.2 billion nodes, 137 first terms). So w_min(2^69) = 11 exactly, and with the nine-unit witness at 70, w_min(2^70) = 10. The minimum goes down as n goes up. Eight units are refuted at n = 65, 66, 67, 68, 70, 72, so w_min = 10 exactly at all six.
+*Tag:* COMPUTER-ASSISTED. *Origin:* 547. *Reproduce:* `dip70_72_547/scripts/verify547.py`.
+
+---
+
+## Freshness: which entries newer builds have overtaken
+
+An entry stays in the atlas when a newer build extends it, because the older statement is still true. The `supersedes` column says which number to quote today.
+
+| newer entry | supersedes | what changed |
+|---|---|---|
+| IV.9 (505) | IV.3 (464) | H_max(23) = 258 is still exact; the frontier moved to H_max(24) = 275. A weight-25 incumbent of 279 is known (536), but H_max(25) is OPEN |
+| III.9 (506) | III.6, III.7 (359, 391, 425) | the weight-3 ladder now closes at six bits (22 values), on top of three, four and five bits |
+| III.10 (524) | III.2 (399, 421) | the co-weight-11 ceiling of III.2 is joined by co-weight 12 closed on all 19 top leaves |
+| II.10 (513, 521) | II.8 (476, 477, 500) | Key 6.0 is replaced as the live referee by Key 7.0 (193 checks); the score is unchanged at strict 5/7, workshop 6/7 |
+| V.9 (535) | V.4 (466, 495) | the computer-checked range of d₀ ≥ 3 goes from L = 5000 to L = 25,000; the size-lemma half is unchanged |
+| III.11 (550) | III.9 (506) | the weight-3 ladder reaches seven bits: the a = 0 branch closes at 18 values and stage A of the a ≥ 1 branch is empty |
+| II.11 (544) | II.10 (513, 516, 521) | the calendar's period, a live check in Key 7.0, now has its zero sum PROVED for every j ≥ 2; the ladder runs to K = 72 |
+| V.11 (545) | V.1 (339, 369) | the global Rung 3a rate drops from 0.897791 to 0.8927645 per trit, for 100% of primitive h |
+| V.12 (547) | V.7 (461, 490) | w_min is exact at n = 65–70 and 72, with the certified dip 11 → 10 at 69 → 70 |
+
+## Chapter VI. The standing open sentences
+
+These are the sentences no entry above proves. Each is stated so a later build can close it or break it, and each names the cheapest next move.
+
+**VI.1 The empty cell, part one.** No unbounded family of 2ⁿ lies in 𝒞₃ (the #406 question). OPEN.
+
+**VI.2 The empty cell, part two.** Every B₃,₂ relay from a positive integer is finite. OPEN.
+
+**VI.3 Lock 5a and Lock 5b.** The two half-locks of Key 7.0 are one question up to depth-uniformity: an infinite paid injection needs an eternal cell. OPEN. Next move: a depth-uniform injection constant.
+
+**VI.4 H_max(25).** H_max(25) ≥ 279 (exact witness), and the champions' root plus 422 stem roots (9.09% of the tree) top out at exactly 279. OPEN on the other 90.9%, which is priced at about 2.6 hours. A sound pruning bound exists but needs an a-priori cap on post-top life (536).
+
+**VI.5 The swap gap for every L.** d₀ ≥ 3 on every floor/ceil slice. The |k| = 1 case reduces to 2^L and m^U never agreeing to L − O(log L) leading bits; it is certified to L = 10⁶ (535). OPEN for all L.
+
+**VI.6 The β₅ tail.** lim β₅ = 2 is CONDITIONAL on the word-pair bound staying under 0.8465·B(t) for t ≥ 32. It sits at 0.35–0.37 for every t ≤ 26 (538). Next move: W\* to j = 32, priced at about 3.5 hours on 4 threads.
+
+**VI.7 Seven-bit weight 3.** The census has 57 solutions (528). The a = 0 branch is closed at its 18, and stage A of the a ≥ 1 branch is empty (550), so any further solution has a ≥ 1 and f ≤ 17. Stages B onward of the a ≥ 1 branch are OPEN. Next move: the same 16-stripe sieve with five free bits.
+
+**VI.8 15x+1's fat foliage.** A one-step lineage chain on (Y mod 16, m^U mod 16) is supercritical for 15x+1 and explains about half its excess (538). The rest is OPEN, and the next test is a mod-32 state.
+
+**VI.9 Co-weight 12's three hot leaves.** wt₃(2ⁿ) ≤ D − 13 for every n > 8 waits only on the leaves (3, [3]), (2, [2]) and (1, [1]). The root node of (3, [3]) did not return in about 1.6 hours of one shared core (546), so all three are OPEN. Next move: split the root by one more bit before searching it, so the checkpointed driver can bank partial work.
+
+**VI.10 Weight 54, and the lone 47.** wt₃(2ⁿ) ≥ 54 is certified on 2,550 of 30,465 parent cells, the weakest 665 included (522, 549); the other 27,915 are OPEN, at about 3 s per parent on a shared box. Off the shadow ray, the single cell (531440, 62157) still sits at joint bound 47 after lifts by L = 108, 60 and 90 (924 residues), and L = 120 or 144 costs over 10¹⁵ lifts per residue (549). Off-ray co-weight below D − 47 is OPEN.
+
+**VI.11 The third dip.** Is w_min(2^71) = 11? A ten-unit witness gives w_min(2^71) ≤ 11 (547). The nine-unit search ran 2,400 s and banked 56 first terms of a resumable ledger before its cap, so the third dip, 11 → 10 at 71 → 72, is OPEN.
+
+## One table
+
+| # | short name | tag | build |
+|---|---|---|---|
+| I.1 | real-shadow overlap wall | PROVED + C-A | 401 |
+| I.2 | 3-adic countdown | PROVED | 393 |
+| I.3 | product-modulus surjectivity | PROVED | 394 |
+| I.4 | rational-cycle reduction | PROVED | 396 |
+| I.5 | window potentials dead | PROVED | 312, 362 |
+| I.6 | fiber-sum wall | C-A | 416 |
+| I.7 | zero-sector blindness | PROVED | 451 |
+| I.8 | √288 bundling | PROVED | 406 |
+| I.9 | fourth-moment identity | PROVED | 530 |
+| I.10 | compression threshold δ* | PROVED | 515 |
+| II.1 | Key 2.0 carry tax 4/4 | PROVED + C-A | 400 |
+| II.2 | Key 2D 3/4 | PROVED | 410 |
+| II.3 | post-seam identity | PROVED | 418 |
+| II.4 | sign-quadrant law | PROVED + C-A | 448 |
+| II.5 | periodic-word theorem, m₄₄ | PROVED + C-A | 447 |
+| II.6 | word cost 3K − 1, switch refund | PROVED | 475 |
+| II.7 | projected switch cube | PROVED + C-A | 479 |
+| II.8 | Key 6.0 | PROVED + C-A | 476, 477, 500 |
+| II.9 | carry identity | PROVED + C-A | 510, 519 |
+| II.10 | Key 6.1 / Key 7.0 | C-A + PROVED | 513, 516, 521 |
+| II.11 | zero-sum calendar, every j ≥ 2 | PROVED + C-A | 544 |
+| III.1 | weight floor 52 | C-A | 482 |
+| III.2 | co-weight D − 12, D − 44 | C-A | 399, 421 |
+| III.3 | shadow ray ≥ 18 | C-A | 483 |
+| III.4 | direct scan to 10¹¹ | C-A | 306 |
+| III.5 | weight-2 identity | PROVED | 320 |
+| III.6 | three-, four-bit weight 3 | PROVED + C-A | 359, 391 |
+| III.7 | five-bit weight 3 | PROVED + C-A | 425 |
+| III.8 | run count R ≥ 4 | PROVED + C-A | 313 |
+| III.9 | six-bit weight 3, 22 values | PROVED + C-A | 506 |
+| III.10 | co-weight 12 closed | C-A | 524 |
+| III.11 | seven-bit a = 0 branch, stage A | PROVED + C-A | 550 |
+| III.12 | three-bit weight 4, K = 16 | C-A | 548 |
+| IV.1 | half tube to 10¹⁸ | C-A | 360 |
+| IV.2 | c_closed to 70 decimals | PROVED | 392 |
+| IV.3 | H_max(23) = 258 | C-A + PROVED | 464 |
+| IV.4 | resonance above ½ | PROVED + C-A | 465 |
+| IV.5 | width-phase ratio | PROVED | 439 |
+| IV.6 | renewal law | PROVED | 346 |
+| IV.7 | 7-coupon tie tube | PROVED + C-A | 441 |
+| IV.8 | mod-4 and minus-one tank laws | PROVED | 467, 496 |
+| IV.9 | H_max(24) = 275 | PROVED + C-A | 505 |
+| IV.10 | fat-window density | PROVED | 532 |
+| V.1 | Rung 3a 0.897791 | PROVED | 369 |
+| V.2 | ridge eigenvalue | C-A | 458 |
+| V.3 | swap lemma | PROVED | 428 |
+| V.4 | swap gap d₀ ≥ 3 | PROVED + C-A | 466, 495 |
+| V.5 | n/log log n rate | PROVED | 398 |
+| V.6 | gap theorem | PROVED + C-A | 461 |
+| V.7 | w_min exact to 64, ≥ 9 to 84 | C-A | 461, 490 |
+| V.8 | log oracle, C₀ | C-A | 460 |
+| V.9 | valuation pin, L ≤ 25,000 | PROVED + C-A | 535 |
+| V.10 | unique landing (306, 485) | PROVED + C-A | 533 |
+| V.11 | Rung 3a 0.8927645 | PROVED + C-A | 545 |
+| V.12 | dip at n = 70 | C-A | 547 |
+
+(C-A = COMPUTER-ASSISTED.)
+
+## Reproducing the atlas
+
+```
+python3 -I -B milestone551/scripts/make_atlas551.py      # rebuilds this file from atlasv2_540/ATLAS_1_540.md
+python3 -I -B milestone551/scripts/atlas_verify551.py    # writes milestone551/raw/atlas_verify.txt
+```
+
+The checker parses this file for every entry, the freshness table and Chapter VI. It confirms each entry has a statement, a tag from the allowed list, an origin and a pointer, and that every pointer exists in the archive. It confirms each pinned constant appears both here and in the origin build's own report, and that all fifty version-2 entries are carried word for word. It replays the cheap ones live (the weight-3 identities in a box, the valuation law, the eigenvalue root, the paired calendar map on a small machine, the dip witnesses, the seven-bit a = 0 box). And it runs the name scan.

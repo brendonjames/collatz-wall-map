@@ -1,0 +1,21 @@
+[PASS] E1: the four certifier runs UNSAT(83,51), SAT(85,52), UNSAT(86,52), SAT(86,53) all report OK (297,720,677,784 nodes)
+[PASS] E1 witness re-check (exact big integers): the m = 85 word is a valid depth-85 path of weight 52 <= 52; the m = 86 word has weight 53 <= 53
+[PASS] monotonicity: prefixes of the m = 85 witness give depth-83 and depth-84 paths of weight <= 52 (so tau_83, tau_84 <= 52)
+[PASS] closure: UNSAT(83,51) + prefix monotonicity => tau_83 = tau_84 = tau_85 = 52; UNSAT(86,52) + SAT(86,53) => tau_86 = 53; equal to the frontslice370 incumbents
+[PASS] 478 had certified up to m = 82 (tau_82 = 51); with this build the independent certificate covers every m = 1..86
+[PASS] P0 brute force: exhaustive tau_m for m = 1..16 equals the incumbents ([2, 4, 4, 6, 6, 8, 8, 9, 10, 10, 11, 11, 12, 13, 14, 14])
+[PASS] TT measurement: the transposition table (512 MiB, k in 6..21 and in 2..40) made 0 cuts; UNSAT(67,41) explores exactly the same 398,654,730 nodes with and without it
+[PASS] E2: all 108 survival-conditioned runs present (m = 35..70, delta = 0, 1, 2) with K = tau_m* + delta
+[PASS] E2 regression: delta = 0 rows reproduce 478 P0_allsat (solution count and pre-seam max) on every m = 35..64
+[PASS] E2 witnesses: every one of the 108 extremal words is a valid depth-m path, weight <= tau + delta, with the reported pre-seam run
+[PASS] E2 headline: max pre-seam zero run over ALL survivors, m = 35..70: delta 0 -> 10, delta 1 -> 10, delta 2 -> 12
+[PASS] E2 vs unconditioned cap: at budget 46 the full budget tree has a pre-seam run 16, survivors of depth 70 only 12: survival conditioning removes 4 zero digits
+[PASS] LETHAL: flipping one bit of one digit of the m = 86 witness breaks the coin rule
+[PASS] LETHAL B32P: the B32 m = 86 witness is not a valid B32P path (the ghost relay sends it off the coin rule)
+[PASS] LETHAL B32P: brute-force tau_m on the ghost relay differs from B32 (B32P: [2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]); the certifier would not certify the ghost numbers
+[PASS] LETHAL: a fake SAT claim at (86, 52) is rejected — the log records found = no at K = 52
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build516.md: 0 hits
+[PASS] no .pyc anywhere in tau86close_516/
+
+verify516: 19 PASS, 0 FAIL

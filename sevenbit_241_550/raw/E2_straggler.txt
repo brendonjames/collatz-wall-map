@@ -1,0 +1,44 @@
+== Build 550 stage-A straggler killer: primes p < 30,000,000 with at most 8 lifts per bit and per trit: 60
+   p          7  ord2        3  ord3          6  lifts/bit 1  lifts/trit 1  tuples 1
+   p         11  ord2       10  ord3          5  lifts/bit 1  lifts/trit 1  tuples 1
+   p         13  ord2       12  ord3          3  lifts/bit 1  lifts/trit 1  tuples 1
+   p         17  ord2        8  ord3         16  lifts/bit 1  lifts/trit 1  tuples 1
+   p         31  ord2        5  ord3         30  lifts/bit 1  lifts/trit 1  tuples 1
+   p         41  ord2       20  ord3          8  lifts/bit 1  lifts/trit 1  tuples 1
+   p         61  ord2       60  ord3         10  lifts/bit 1  lifts/trit 1  tuples 1
+   p         97  ord2       48  ord3         48  lifts/bit 1  lifts/trit 1  tuples 1
+   p        193  ord2       96  ord3         16  lifts/bit 1  lifts/trit 1  tuples 1
+   p        241  ord2       24  ord3        120  lifts/bit 1  lifts/trit 1  tuples 1
+   p        257  ord2       16  ord3        256  lifts/bit 1  lifts/trit 1  tuples 1
+   p      23041  ord2      480  ord3      11520  lifts/bit 1  lifts/trit 1  tuples 1
+   p      65537  ord2       32  ord3      65536  lifts/bit 1  lifts/trit 1  tuples 1
+   p     414721  ord2      160  ord3      13824  lifts/bit 1  lifts/trit 1  tuples 1
+   p        641  ord2       64  ord3        640  lifts/bit 2  lifts/trit 1  tuples 64
+   p        151  ord2       15  ord3         50  lifts/bit 1  lifts/trit 5  tuples 125
+   p        673  ord2       48  ord3        168  lifts/bit 1  lifts/trit 7  tuples 343
+   p         19  ord2       18  ord3         18  lifts/bit 3  lifts/trit 1  tuples 729
+   p         37  ord2       36  ord3         18  lifts/bit 3  lifts/trit 1  tuples 729
+   p         73  ord2        9  ord3         12  lifts/bit 3  lifts/trit 1  tuples 729
+   p        109  ord2       36  ord3         27  lifts/bit 3  lifts/trit 1  tuples 729
+   p        181  ord2      180  ord3         45  lifts/bit 3  lifts/trit 1  tuples 729
+   p        433  ord2       72  ord3         27  lifts/bit 3  lifts/trit 1  tuples 729
+   p        577  ord2      144  ord3         48  lifts/bit 3  lifts/trit 1  tuples 729
+   p       1153  ord2      288  ord3        576  lifts/bit 3  lifts/trit 1  tuples 729
+   p        769  ord2      384  ord3         48  lifts/bit 4  lifts/trit 1  tuples 4,096
+   p     286721  ord2      640  ord3      40960  lifts/bit 4  lifts/trit 1  tuples 4,096
+   p       4801  ord2     1200  ord3        240  lifts/bit 5  lifts/trit 1  tuples 15,625
+   p      57601  ord2     2400  ord3       2880  lifts/bit 5  lifts/trit 1  tuples 15,625
+   p      26881  ord2      960  ord3       4480  lifts/bit 2  lifts/trit 7  tuples 21,952
+   p       3457  ord2      576  ord3       1728  lifts/bit 6  lifts/trit 1  tuples 46,656
+   p        631  ord2       45  ord3        630  lifts/bit 3  lifts/trit 7  tuples 250,047
+   p       7681  ord2     3840  ord3        640  lifts/bit 8  lifts/trit 1  tuples 262,144
+   p      15361  ord2     3840  ord3        640  lifts/bit 8  lifts/trit 1  tuples 262,144
+   p       4051  ord2       50  ord3        810  lifts/bit 5  lifts/trit 3  tuples 421,875
+   p       8101  ord2      100  ord3        810  lifts/bit 5  lifts/trit 3  tuples 421,875
+   p        101  ord2      100  ord3        100  lifts/bit 5  lifts/trit 5  tuples 1,953,125
+   p        401  ord2      200  ord3        400  lifts/bit 5  lifts/trit 5  tuples 1,953,125
+   p        601  ord2       25  ord3         75  lifts/bit 5  lifts/trit 5  tuples 1,953,125
+   p       1201  ord2      300  ord3        300  lifts/bit 5  lifts/trit 5  tuples 1,953,125
+STRAGGLER x=(142, 157, 218, 226, 326, 365) e=(3541363, 6638067, 971991): DEAD after 1 primes; trail 7:0
+PLANT x=(18, 19, 25, 70, 72, 100) e=(5, 41, 97): ALIVE after 45 primes; trail 7:1 11:1 13:1 17:1 31:1 41:1 61:1 97:1 193:1 241:1 257:1 23041:1 65537:1 414721:1 641:1 151:1 673:1 19:41 37:28 73:10 109:19 181:6 433:3 577:2 1153:1 769:9 286721:1 4801:4 57601:1 26881:2 3457:17 631:431 7681:32 15361:18 4051:80 8101:40 101:19419 401:4895 601:3289 1201:1694 1601:1183 1801:1090 9601:199 25601:76 55201:39
+PLANT+2^200 x=(18, 19, 25, 70, 72, 100) e=(5, 41, 97): DEAD after 1 primes; trail 7:0

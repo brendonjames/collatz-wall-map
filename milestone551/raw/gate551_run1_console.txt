@@ -1,0 +1,21 @@
+A. snapshot of the real tree (SHA-256, size, mtime_ns), milestone551/ excluded
+   9837 files hashed (188 s)
+B. copy-on-temp (32 parallel readers)
+   copied 9854 files in 87 s; content byte-identical to the snapshot: True
+C. gate inside a private mount namespace (copy bound over the project path)
+   namespace exit 1, 30 s
+D. snapshot of the real tree again
+   real tree: 9837 files; changed 0, new 0, missing 0
+   the scratch copy, for the record: the suites rewrote 9 files, created 0, removed 0 (all only in the copy)
+      rewritten in copy: cleangate503/raw/verify.txt
+      rewritten in copy: key2audit400/raw/scoreboard_verify.txt
+      rewritten in copy: key3golden415/raw/alpha_B32.txt
+      rewritten in copy: key3golden415/raw/alpha_B32P.txt
+      rewritten in copy: key3golden415/raw/alpha_B52.txt
+      rewritten in copy: v2release507/raw/atlas_verify.txt
+      rewritten in copy: v2release507/raw/namescan.txt
+      rewritten in copy: v2release507/raw/texcheck.txt
+      rewritten in copy: v2release507/raw/verify.txt
+   bytecode in the real tree: 103 pre-existing .pyc entries, 0 new
+E. comparer self-test: one-byte edit caught ['f3'], timestamp-only touch caught ['f1'] -> OK
+CLEAN GATE: None / None live checks, SUITE FAILURES; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection MISSED -> NOT PASSED  (385 s)

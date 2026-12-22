@@ -1,0 +1,10 @@
+cost table M 2985984 built in 1.8 s (queue BFS) fnv64 f884505304b24c1f
+cost table M 2985984 built in 0.2 s (bitset BFS) fnv64 f884505304b24c1f
+cost table M 2985984 built in 2.6 s (queue BFS) fnv64 1371acd5bab4d260
+cost table M 2985984 built in 0.2 s (bitset BFS) fnv64 1371acd5bab4d260
+cost table M 35831808 built in 120.3 s (queue BFS) fnv64 6fc83e1137cf45e7
+cost table M 35831808 built in 3.1 s (bitset BFS) fnv64 6fc83e1137cf45e7
+cost table M 214990848 built in 46.4 s (bitset BFS) fnv64 568094e2034479b0
+M2 1 residues 0 maxcost 0   cost histogram M1: 0:1 1:737 2:192322 3:17977167 4:184003424 5:12817197   M2: 0:1
+cost table M 429981696 built in 99.7 s (bitset BFS) fnv64 3f52df41b85071aa
+M2 1 residues 0 maxcost 0   cost histogram M1: 0:1 1:770 2:217679 3:23888637 4:351389261 5:54485348   M2: 0:1

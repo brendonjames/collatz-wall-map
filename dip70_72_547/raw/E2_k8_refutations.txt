@@ -1,0 +1,30 @@
+cost table M 429981696 built in 147.0 s (bitset BFS) fnv64 32e2c53770d77bf3
+setup n 65 units 1386 pairsums 958320 M 429981696 residues 725 maxcost 5
+n 65 residue_lower_bound M1 4 M2 0
+n 65 k 8 REFUTED nodes 649744718 (this run; 0 more in 0 resumed first terms) cutM1 629551834 cutM2 0 (20.6 s)
+n 65 k 9 WITNESS nodes 4359 (0.0 s) terms 2^0*3^41 2^30*3^18 2^6*3^29 2^26*3^13 2^30*3^7 2^4*3^22 2^2*3^13 2^20*3^0 2^9*3^2 count 9 sumcheck 1
+cost table M 429981696 built in 171.0 s (bitset BFS) fnv64 9ebf2614d07182fb
+setup n 66 units 1428 pairsums 1017378 M 429981696 residues 736 maxcost 5
+n 66 residue_lower_bound M1 4 M2 0
+n 66 k 8 REFUTED nodes 1015662221 (this run; 0 more in 0 resumed first terms) cutM1 961719504 cutM2 0 (115.5 s)
+n 66 k 9 WITNESS nodes 2480 (0.0 s) terms 2^1*3^41 2^31*3^18 2^7*3^29 2^27*3^13 2^31*3^7 2^5*3^22 2^9*3^9 2^0*3^14 2^5*3^2 count 9 sumcheck 1
+cost table M 429981696 built in 176.0 s (bitset BFS) fnv64 38b138e80c2d0945
+setup n 67 units 1471 pairsums 1079622 M 429981696 residues 748 maxcost 5
+n 67 residue_lower_bound M1 4 M2 0
+n 67 k 8 REFUTED nodes 816291238 (this run; 0 more in 0 resumed first terms) cutM1 790880240 cutM2 0 (26.5 s)
+n 67 k 9 WITNESS nodes 24783957 (1.3 s) terms 2^2*3^41 2^32*3^18 2^21*3^20 2^46*3^4 2^3*3^31 2^28*3^11 2^0*3^27 2^5*3^15 2^24*3^0 count 9 sumcheck 1
+cost table M 429981696 built in 171.8 s (bitset BFS) fnv64 258fb6659d09ea19
+setup n 68 units 1514 pairsums 1143780 M 429981696 residues 759 maxcost 5
+n 68 residue_lower_bound M1 5 M2 0
+n 68 k 8 REFUTED nodes 948307791 (this run; 0 more in 0 resumed first terms) cutM1 910751403 cutM2 0 (59.7 s)
+n 68 k 9 WITNESS nodes 69997 (0.0 s) terms 2^60*3^5 2^32*3^20 2^17*3^23 2^20*3^15 2^14*3^12 2^2*3^14 2^9*3^9 2^10*3^1 2^0*3^3 count 9 sumcheck 1
+cost table M 429981696 built in 178.1 s (bitset BFS) fnv64 acd284e78499854a
+setup n 70 units 1603 pairsums 1282321 M 429981696 residues 782 maxcost 5
+n 70 residue_lower_bound M1 4 M2 0
+n 70 k 8 REFUTED nodes 1366095402 (this run; 0 more in 0 resumed first terms) cutM1 1310695758 cutM2 0 (89.7 s)
+n 70 k 9 WITNESS nodes 89010631 (5.6 s) terms 2^24*3^29 2^44*3^13 2^52*3^5 2^20*3^21 2^39*3^9 2^23*3^17 2^5*3^26 2^0*3^6 2^1*3^1 count 9 sumcheck 1
+cost table M 429981696 built in 161.1 s (bitset BFS) fnv64 11b2c4a2f13cc3e1
+setup n 72 units 1694 pairsums 1432248 M 429981696 residues 804 maxcost 5
+n 72 residue_lower_bound M1 4 M2 0
+n 72 k 8 REFUTED nodes 1693626006 (this run; 0 more in 0 resumed first terms) cutM1 1448145802 cutM2 0 (557.9 s)
+n 72 k 9 WITNESS nodes 21836368 (6.4 s) terms 2^26*3^29 2^8*3^37 2^1*3^37 2^54*3^3 2^20*3^17 2^36*3^6 2^0*3^22 2^10*3^11 2^18*3^5 count 9 sumcheck 1

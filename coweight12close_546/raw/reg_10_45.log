@@ -1,0 +1,5 @@
+# 2026-12-19 01:31:42 co-weight s = 12; root (10, [4, 5]); deadline 600 s; resumed 0 finished nodes from reg_10_45.jsonl
+  node (10, [4, 5]): dead base 1464 nalive 0 kills {'6481': 1394, '282429005041': 12400290} [34.4s]  (34s)
+DONE TREE reg_10_45: 1 dead, 0 alive, open frontier 0 []  [34s]
+# 2026-12-19 01:32:17 co-weight s = 12; root (10, [4, 5]); deadline 600 s; resumed 1 finished nodes from reg_10_45.jsonl
+DONE TREE reg_10_45: 1 dead, 0 alive, open frontier 0 []  [0s]

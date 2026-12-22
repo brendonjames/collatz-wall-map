@@ -1,0 +1,11 @@
+cell 531440: stage0 nx 2
+  78: 1 (min 43)
+  48: 14022
+  54: 2102 (min 43)
+cell c 531440 t 62157 TH 44: after 78: 1 (min 43) | 48: 14022 | 54: 2102 (min 43) | 108: 0 (min 47)
+  => NO SURVIVORS: floor >= 44
+CELLS 1  FLOOR over cells (capped at TH = 44): 44
+
+real	1m59.304s
+user	1m43.565s
+sys	0m0.036s

@@ -1,0 +1,27 @@
+window: certified L g <= lam g, lam = 3.188113720 (matches 529 env); max g = 1.000000; min g = 0.824693; 529 envelope k = 9, d1 = 9, beta/lam^d1 = 1.116950
+Ghat (max over 19682 shifts s, 3 not dividing s): max 1.000000, at z = -0.50001; Ghat/g at the edges z = -1: 1.001330, z = 0: 1.001330; window-mid z = -1/2: 1.000000 vs g 1.000000
+c_r(Ghat) = max_cells L^r Ghat / (lam^r g), and sup L^r Ghat / lam^r:
+   r =  0:  c_r = 1.001330   sup = 1.000000   -> cap (beta/lam^d1) * c_r * max g = 1.118435
+   r =  1:  c_r = 1.000834   sup = 0.999999   -> cap (beta/lam^d1) * c_r * max g = 1.117882
+   r =  2:  c_r = 1.000523   sup = 0.999996   -> cap (beta/lam^d1) * c_r * max g = 1.117534
+   r =  3:  c_r = 1.000326   sup = 0.999993   -> cap (beta/lam^d1) * c_r * max g = 1.117314
+   r =  4:  c_r = 1.000201   sup = 0.999990   -> cap (beta/lam^d1) * c_r * max g = 1.117175
+   r =  5:  c_r = 1.000122   sup = 0.999987   -> cap (beta/lam^d1) * c_r * max g = 1.117086
+   r =  6:  c_r = 1.000077   sup = 1.000049   -> cap (beta/lam^d1) * c_r * max g = 1.117036
+   r =  7:  c_r = 1.000067   sup = 1.000055   -> cap (beta/lam^d1) * c_r * max g = 1.117025
+   r =  8:  c_r = 1.000062   sup = 1.000054   -> cap (beta/lam^d1) * c_r * max g = 1.117019
+   r =  9:  c_r = 1.000058   sup = 1.000052   -> cap (beta/lam^d1) * c_r * max g = 1.117015
+   r = 10:  c_r = 1.000054   sup = 1.000048   -> cap (beta/lam^d1) * c_r * max g = 1.117011
+   r = 11:  c_r = 1.000051   sup = 1.000045   -> cap (beta/lam^d1) * c_r * max g = 1.117007
+   r = 12:  c_r = 1.000047   sup = 1.000042   -> cap (beta/lam^d1) * c_r * max g = 1.117003
+monotone c_(r+1) <= c_r (push lemma, sanity): True
+m >= 9 (r = d + 1 - m >= 9):  F/lam^(d+1) <= (beta/lam^d1) c_9(Ghat) max g = 1.117015
+m = 2: 9 shifts; max H_m = 11.2793 (= 1.1097 lam^m);  c_9(H_m) = 11.3549;  cap c * max g / lam^m = 1.117161
+m = 3: 27 shifts; max H_m = 36.1428 (= 1.1154 lam^m);  c_9(H_m) = 36.2015;  cap c * max g / lam^m = 1.117184
+m = 4: 81 shifts; max H_m = 115.3695 (= 1.1167 lam^m);  c_9(H_m) = 115.4148;  cap c * max g / lam^m = 1.117188
+m = 5: 243 shifts; max H_m = 367.9203 (= 1.1171 lam^m);  c_9(H_m) = 367.9543;  cap c * max g / lam^m = 1.117184
+m = 6: 729 shifts; max H_m = 1173.0510 (= 1.1172 lam^m);  c_9(H_m) = 1173.0738;  cap c * max g / lam^m = 1.117178
+m = 7: 2187 shifts; max H_m = 3739.8635 (= 1.1172 lam^m);  c_9(H_m) = 3739.8695;  cap c * max g / lam^m = 1.117171
+m = 8: 6561 shifts; max H_m = 11923.0845 (= 1.1172 lam^m);  c_9(H_m) = 11923.0520;  cap c * max g / lam^m = 1.117164
+RESULT: for every d >= 10, u in (1, 2), every theta in [-1, 0] + 3^9 Z outside window + 3^d Z:  F_(d+1)(theta; u) <= 1.117188 lam^(d+1)  ->  NOT closed
+time 251.5 s

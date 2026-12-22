@@ -1,0 +1,19 @@
+[PASS] V1 all 34 earlier briefs (278-294 .. 278-543) are byte-identical to their hashes in the 551 gate snapshot
+[PASS] V2 the new brief carries the whole 278-543 brief verbatim (sections 0-12), its title line excepted
+[PASS] V3 section 13 has one catalog entry per build, 544 through 551, in order  (8 entries)
+[PASS] V4 the where-table lists 544-551, and every folder exists
+[PASS] V5 the gate numbers in the brief are the gate's own (inner.json), and no placeholder is left  (3,509/3,509, 146 suites)
+[PASS] V6 every catalog entry 544-550 quotes its build's own verifier count, and every one of those verifiers is all-PASS  (7/7)
+[PASS] V7 the loot box has the five boxes in order
+[PASS] V8 the loot box is about two pages (<= 1,300 words), quotes the gate total, and has no placeholder left  (1097 words)
+[PASS] V9 live: key71_arena.py --verify --full passes every check (Key 7.0 layers + 544-550)  (KEY 7.1 ARENA: 222/222 passed)
+[PASS] V10 live: atlas_verify551.py passes every check on ATLAS_1_550.md  (atlas_verify551: 129 PASS, 0 FAIL)
+[PASS] V11 clean gate: every suite PASS (544-550 included), real tree untouched (0 bytes, 0 timestamps), four fault injections caught  (3,509/3,509 across 146 suites)
+[PASS] V12 WRITEUPS_544_551.md: contents 544-551, and each buildNNN.md verbatim, in order  (8 reports, 67,843 chars)
+[PASS] V13 the only new file outside 544-551 since the gate snapshot is harness294/MASTER_BRIEF_278_551.md  (['harness294/MASTER_BRIEF_278_551.md'])
+[PASS] V14 name scan: every .md in 544-551 plus the new brief, 0 hits  (12 files)
+[PASS] V15 lethal: the same scanner catches two planted eponyms in a copy of the loot box
+[PASS] V16 harness294 blindspot selftest passed
+[PASS] V17 no bytecode in 544-551  (0 found)
+
+verify551: 17 PASS, 0 FAIL

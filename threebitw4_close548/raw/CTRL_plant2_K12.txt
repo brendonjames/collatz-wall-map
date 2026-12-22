@@ -1,0 +1,6 @@
+CHUNK 0/4 buckets 0..511 right 1048576 left 1048576 probes 1846542336 after65537 57698003 after641 839138 after6700417 1  3.4s (total 3.4s)
+CHUNK 1/4 buckets 512..1023 right 1048576 left 1048576 probes 1846542336 after65537 57707766 after641 838751 after6700417 2  3.4s (total 6.8s)
+CHUNK 2/4 buckets 1024..1535 right 1048576 left 1048576 probes 1846542336 after65537 57697926 after641 838596 after6700417 1  3.4s (total 10.2s)
+CHUNK 3/4 buckets 1536..2047 right 1048576 left 1048576 probes 1846542336 after65537 57719337 after641 838983 after6700417 0  3.4s (total 13.5s)
+K 12 T 14 pairs/side 4194304 buckets 2048 chunks 0..3 of 4 | probes 7386169344; candidates after 65537: 230823032; after 65537*641: 3355468; after 65537*641*6700417: 4; peak pair memory 0.03 GB; 13.54 s
+planted pair passes all three lenses: yes

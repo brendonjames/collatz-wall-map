@@ -1,0 +1,10 @@
+[PASS] regression (archived): node (10, [4, 5]) through the 546 driver = 524's record (dead, base 1464, kills {'6481': 1394, '282429005041': 12400290})
+[PASS] checkpoint: the second run resumed the finished node from the jsonl and searched nothing again
+[PASS] live: node (10, [4, 5]) recomputed now through the driver matches 524 field for field
+[PASS] hot leaf (3, [3]): the root node did not return in 5789 s of wall time; 0 nodes finished, so the leaf stays OPEN (recorded, not claimed)
+[PASS] the driver imports 524's engine read-only with bytecode off
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build546.md: 0 hits
+[PASS] no .pyc in coweight12close_546 (0 pre-existing elsewhere)
+
+verify546: 8 PASS, 0 FAIL

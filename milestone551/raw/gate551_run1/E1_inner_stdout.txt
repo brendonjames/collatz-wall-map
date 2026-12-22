@@ -1,0 +1,16 @@
+== EARLY (gate-auditing verifiers, run on the untouched copy): [(507, (25, 25)), (503, (12, 12))] ==
+== SCRATCH PREREQUISITES (rebuilt inside the copy; /tmp scratch is wiped between sessions) ==
+   scratch dirs ensured: 23
+   gmpy2 MISSING (441 will fail): pip install gmpy2
+   key3golden415 count dump (run_tree415.sh, needed by V27-V28 of key3_round4 and by key5_arena): rc 0, 8 s
+   /tmp/tree468 built from diversebeam468/scripts/tree468.c: rc 0
+   /tmp/tree497 built from streambeam497/scripts/tree497.c: rc 0
+== CORE TIER ==
+Traceback (most recent call last):
+  File "/tmp/cg551/clean_gate551.py", line 286, in <module>
+    if sys.argv[1] == '--inner': inner(sys.argv[2])
+                                 ~~~~~^^^^^^^^^^^^^
+  File "/tmp/cg551/clean_gate551.py", line 159, in inner
+    suites.append((f'{path} {flag}', c[0] if c else 0, want, rc == 0 and c == (want, want), dt))
+                             ^^^^
+NameError: name 'flag' is not defined. Did you mean: 'flags'?

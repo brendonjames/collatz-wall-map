@@ -1,0 +1,5 @@
+cell c 531440 t 62157 TH 45: after 78: 1 (min 43) | 48: 14022 | 54: 2854 (min 43); then the stages below in the order given
+  extra L 30 (o_L 225720): lifts per residue 11, residues in 2854 -> out 31394 (D-pairs 296725), min joint over all lifts 43
+  extra L 22 (o_L 23100): lifts per residue 5, residues in 31394 -> out 156970 (D-pairs 16319875), min joint over all lifts 43
+  => SURVIVORS 156970 residues, floor >= 43 (min of survivors)
+CELLS 1  FLOOR over cells (capped at TH = 45): 43

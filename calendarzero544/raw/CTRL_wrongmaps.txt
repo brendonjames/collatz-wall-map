@@ -1,0 +1,16 @@
+CTRL B32 j 1 beta 2 sign 1 samples 20000  h_not_1mod8 20000  identity(a)_fail 0  identity(b)_fail 20000
+CTRL B32 j 1 beta 1 sign 1 samples 20000  h_not_1mod8 20000  identity(a)_fail 9838  identity(b)_fail 9838
+CTRL B32 j 2 beta 5 sign 0 samples 20000  h_not_1mod8 0  identity(a)_fail 6330  identity(b)_fail 14988
+CTRL B32 j 2 beta 4 sign 0 samples 20000  h_not_1mod8 0  identity(a)_fail 16229  identity(b)_fail 15062
+CTRL B32 j 2 beta 5 sign -1 samples 20000  h_not_1mod8 0  identity(a)_fail 0  identity(b)_fail 20000
+CTRL B32 j 2 beta 4 sign -1 samples 20000  h_not_1mod8 0  identity(a)_fail 13643  identity(b)_fail 10097
+CTRL B32 j 3 beta 8 sign 1 samples 20000  h_not_1mod8 0  identity(a)_fail 0  identity(b)_fail 17756
+CTRL B32 j 3 beta 7 sign 1 samples 20000  h_not_1mod8 0  identity(a)_fail 18896  identity(b)_fail 0
+CTRL B32P j 1 beta 2 sign 1 samples 20000  h_not_1mod8 20000  identity(a)_fail 0  identity(b)_fail 20000
+CTRL B32P j 1 beta 1 sign 1 samples 20000  h_not_1mod8 20000  identity(a)_fail 20000  identity(b)_fail 9838
+CTRL B32P j 2 beta 5 sign 0 samples 20000  h_not_1mod8 0  identity(a)_fail 6291  identity(b)_fail 15071
+CTRL B32P j 2 beta 4 sign 0 samples 20000  h_not_1mod8 0  identity(a)_fail 16275  identity(b)_fail 15062
+CTRL B32P j 2 beta 5 sign -1 samples 20000  h_not_1mod8 0  identity(a)_fail 0  identity(b)_fail 20000
+CTRL B32P j 2 beta 4 sign -1 samples 20000  h_not_1mod8 0  identity(a)_fail 14923  identity(b)_fail 10097
+CTRL B32P j 3 beta 8 sign 1 samples 20000  h_not_1mod8 0  identity(a)_fail 0  identity(b)_fail 17664
+CTRL B32P j 3 beta 7 sign 1 samples 20000  h_not_1mod8 0  identity(a)_fail 19306  identity(b)_fail 0

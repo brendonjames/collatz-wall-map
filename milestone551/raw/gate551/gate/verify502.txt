@@ -1,0 +1,19 @@
+[PASS] V1 the v2 .tex passes the strict structural check (braces, environments, math delimiters, refs, macros)  ({'chars': 52095, 'words': 8016, 'sections': 8, 'theorems': 19, 'tables': 8})
+[PASS] V2 length in the 18-25 page band at 11pt (v1 was 17.4)  (about 21.4 pages)
+[PASS] V3 lethal controls: crossed environment, odd $, dangling ref to the new Key 6.0 section, dropped brace each fail  ([True, True, True, True])
+[PASS] V4 name scan: 0 eponym hits on the .md and the .tex (author and DOI lines exempted; raw scan also clean)  (raw 0 / 0)
+[PASS] V5 lethal control: a planted line with two eponyms is caught by the same scanner
+[PASS] V6 the Markdown edition is exactly what md502.py makes from the current .tex
+[PASS] V7 v2 = the read-only v1 source plus exactly the 16 anchored edits of make_v2_502.py (byte-identical regeneration)  (multibit, tubes-table, openpiece, units-swap-rung, appendixA)
+[PASS] V8 every v1 subsection survives in v2 (nothing deleted, only extended)  (21 subsections)
+[PASS] V9 the five v1 parts plus the two v2 parts are present
+[PASS] V10 the four no-go theorems and the five new statements are numbered and labelled  (['lem:gap', 'lem:sink', 'thm:countdown', 'thm:dichotomy', 'thm:ghost', 'thm:horizon', 'thm:lattice', 'thm:overlap', 'thm:ratcycle', 'thm:refund', 'thm:sizecap', 'thm:surj'])
+[PASS] V11 every theorem, lemma, proposition and corollary carries a status tag  (19 statements)
+[PASS] V12 author credit and both DOIs (concept 25303789, v1 25303790) are on the title block of both editions
+[PASS] V13 every new number in v2 appears verbatim in its origin build report (14 reports, 32 constants)
+[PASS] V14 and each of those numbers is quoted in the v2 source  ([])
+[PASS] V15 honesty: c_closed/c_open < infinity is tagged CONDITIONAL, and tau* 83..86 is flagged as one-certifier
+[PASS] V16 PDF: no TeX engine in the container, so no PDF is claimed (structural validator used instead)  (engines: none)
+[PASS] V17 texcheck473 prints TEXCHECK PASSED on the v2 source (raw/texcheck.txt)
+
+verify502: 17 PASS, 0 FAIL

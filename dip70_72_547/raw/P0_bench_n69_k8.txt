@@ -1,0 +1,6 @@
+cost table M 35831808 built in 3.4 s (bitset BFS) fnv64 6fc83e1137cf45e7
+n 69 k 8 REFUTED nodes 1379211920 (this run; 0 more in 0 resumed first terms) cutM1 1268426471 cutM2 0 (90.7 s)
+cost table M 214990848 built in 47.0 s (bitset BFS) fnv64 568094e2034479b0
+n 69 k 8 REFUTED nodes 928368405 (this run; 0 more in 0 resumed first terms) cutM1 896820280 cutM2 0 (22.6 s)
+cost table M 429981696 built in 100.3 s (bitset BFS) fnv64 3f52df41b85071aa
+n 69 k 8 REFUTED nodes 720024398 (this run; 0 more in 0 resumed first terms) cutM1 698063243 cutM2 0 (14.9 s)

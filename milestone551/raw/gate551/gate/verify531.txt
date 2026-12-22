@@ -1,0 +1,15 @@
+[PASS] P0: every point of 16,446 (alpha, N) cases has exactly its predicted gap (delta_k / g / g - delta_k by band); the band-swap control is killed
+[PASS] P0: fresh rerun to N = 300 agrees
+[PASS] wmin531.c compiles
+[PASS] fresh regression n = 53: 7 units refuted, 8-unit witness (w = 9, as in 442 / 490)
+[PASS] lethal: an unsound table (every M1 cost + 1) falsely refutes 8 units at n = 53, where a witness exists; the real table does not
+[PASS] E1 regression (2^14 3^7 + 146965): 53, 61, 62, 63, 64 give exactly the archived outcomes of 442 / 461 / 490 (0 false prunes)
+[PASS] E1: the odd modulus 146965 never cuts a node (its cost table tops out at 3)
+[PASS] every regression witness re-sums to 2^n in big integers (5)
+[PASS] speed: 8-unit refutation at n = 61 in 9.7 s with the 2^14 3^7 table (461 archived 117 s; 490 table on this machine 147.8 s)
+[PASS] E2: 8 units refuted at n = 69, so w_min(2^69) >= 10 (490 had >= 9)
+[PASS] E2: 9 units at n = 69: CAPPED (REFUTED would certify w_min(2^69) = 11 and the dip at 70)
+[PASS] w_min(2^70) <= 10: 490's 9-unit witness re-sums to 2^70
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build531.md: 0 hits
+[PASS] no .pyc in dip70close_531 and none written into the read-only deps (0 pre-existing archive .pyc)

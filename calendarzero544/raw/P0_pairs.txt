@@ -1,0 +1,18 @@
+EXH B32 j 2 pairs 4096  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+EXH B32 j 3 pairs 262144  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+EXH B32 j 4 pairs 16777216  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+RAND B32 j 5 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+RAND B32 j 6 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+RAND B32 j 7 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+EXH B52 j 2 pairs 4096  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+EXH B52 j 3 pairs 262144  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+EXH B52 j 4 pairs 16777216  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+RAND B52 j 5 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+RAND B52 j 6 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+RAND B52 j 7 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+EXH B32P j 2 pairs 4096  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+EXH B32P j 3 pairs 262144  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+EXH B32P j 4 pairs 16777216  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0  calsum_b2 0 calsum_b1 0
+RAND B32P j 5 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+RAND B32P j 6 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0
+RAND B32P j 7 samples 200000  hist_a_fail 0 ident_a_fail 0 hist_b_fail 0 ident_b_fail 0

@@ -1,0 +1,25 @@
+plant 3^7 + 3^1001 - E = 2^25 + 2^40 + 2^77 + 2^300 + 2^1234  (5 free bits, E has 1587 bits)
+  PLANT joint multisets mod 32: 1
+  PLANT tuples mod 160: 83
+  PLANT tuples mod 480: 83
+  PLANT (lift, tuple) pairs after 97 + 414721: 1; after 23041: 1; after 241: 1
+  planted state present after 241: True; with E + 2^300 gone: True
+plant 3^12 + 3^31 - E = 2^24 + 2^29 + 2^33 + 2^88 + 2^501  (5 free bits, E has 502 bits)
+  PLANT joint multisets mod 32: 4
+  PLANT tuples mod 160: 180
+  PLANT tuples mod 480: 234
+  PLANT (lift, tuple) pairs after 97 + 414721: 2; after 23041: 1; after 241: 1
+  planted state present after 241: True; with E + 2^300 gone: True
+plant 3^5 + 3^777 - E = 2^26 + 2^131 + 2^4000  (3 free bits, E has 4000 bits)
+  PLANT joint multisets mod 32: 1
+  PLANT tuples mod 160: 3
+  PLANT tuples mod 480: 3
+  PLANT (lift, tuple) pairs after 97 + 414721: 1; after 23041: 1; after 241: 1
+  planted state present after 241: True; with E + 2^300 gone: True
+plant 3^16 + 3^22 - E = 2^27 + 2^64 + 2^99  (3 free bits, E has 100 bits)
+  PLANT joint multisets mod 32: 1
+  PLANT tuples mod 160: 2
+  PLANT tuples mod 480: 2
+  PLANT (lift, tuple) pairs after 97 + 414721: 1; after 23041: 1; after 241: 1
+  planted state present after 241: True; with E + 2^300 gone: True
+A0 PLANTS SURVIVING EVERY STAGE (INCL. 241): 4/4; LETHAL NUDGES KILLING THEM: 4/4

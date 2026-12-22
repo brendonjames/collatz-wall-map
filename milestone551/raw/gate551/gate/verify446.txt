@@ -1,0 +1,45 @@
+[ok] B32 j=1: Dbar/Tbar = 15 exactly when d = 7 mod 8, else -1 (all 32 phases)
+[ok] B52 j=1: Dbar/Tbar = 15 exactly when d = 7 mod 8, else -1 (all 32 phases)
+[ok] B32P j=1: Dbar/Tbar = -1 at every phase (siblings never collide)
+[ok] B32 j=1: exact period of Dbar/Tbar in d is 8^j = 8  (8)
+[ok] B32 j=2: exact period of Dbar/Tbar in d is 8^j = 64  (64)
+[ok] B32 j=2: sum of Dbar over the full phase orbit is exactly 0
+[ok] B32 j=3: exact period of Dbar/Tbar in d is 8^j = 512  (512)
+[ok] B32 j=3: sum of Dbar over the full phase orbit is exactly 0
+[ok] B32 j=4: exact period of Dbar/Tbar in d is 8^j = 4096  (4096)
+[ok] B32 j=4: sum of Dbar over the full phase orbit is exactly 0
+[ok] B52 j=1: exact period of Dbar/Tbar in d is 8^j = 8  (8)
+[ok] B52 j=2: exact period of Dbar/Tbar in d is 8^j = 64  (64)
+[ok] B52 j=2: sum of Dbar over the full phase orbit is exactly 0
+[ok] B52 j=3: exact period of Dbar/Tbar in d is 8^j = 512  (512)
+[ok] B52 j=3: sum of Dbar over the full phase orbit is exactly 0
+[ok] B52 j=4: exact period of Dbar/Tbar in d is 8^j = 4096  (4096)
+[ok] B52 j=4: sum of Dbar over the full phase orbit is exactly 0
+[ok] B32P j=2: exact period of Dbar/Tbar in d is 8^j = 64  (64)
+[ok] B32P j=2: sum of Dbar over the full phase orbit is exactly 0
+[ok] B32P j=3: exact period of Dbar/Tbar in d is 8^j = 512  (512)
+[ok] B32P j=3: sum of Dbar over the full phase orbit is exactly 0
+[ok] B32P j=4: exact period of Dbar/Tbar in d is 8^j = 4096  (4096)
+[ok] B32P j=4: sum of Dbar over the full phase orbit is exactly 0
+[ok] B32 j=2 resonant phases contain 416's {1, 23, 24}
+[ok] B32 j=2 d=24: C kernel Dbar, Tbar equal 416 numpy kernel exactly  (+7.392765)
+[ok] B52 j=3 d=13: C kernel Dbar, Tbar equal 416 numpy kernel exactly  (+2.881589)
+[ok] B32P j=3 d=5: C kernel Dbar, Tbar equal 416 numpy kernel exactly  (+3.029058)
+[ok] B32 rho=1/2: ball-to-ball engine reproduces 416 nets  (129 points, max rel err 2.4e-11)
+[ok] fl^2 = shot^2 + sum_a cross_a at every (machine, tilt, m, j) point  (774 points)
+[ok] B32_1-2: resonance-subtracted fluctuation <= 4.2 ball units at all m >= 16, j <= 6 (416 pairing bound: 27..240 at j >= 4)  (2.799)
+[ok] B32_1-2: the mean-resonance term carries the net (median |res|/|net| in [0.9, 1.25])  (1.180)
+[ok] B32_4-7: resonance-subtracted fluctuation <= 4.2 ball units at all m >= 16, j <= 6 (416 pairing bound: 27..240 at j >= 4)  (1.769)
+[ok] B32_4-7: the mean-resonance term carries the net (median |res|/|net| in [0.9, 1.25])  (1.066)
+[ok] B52_1-2: resonance-subtracted fluctuation <= 4.2 ball units at all m >= 16, j <= 6 (416 pairing bound: 27..240 at j >= 4)  (4.154)
+[ok] B52_1-2: the mean-resonance term carries the net (median |res|/|net| in [0.9, 1.25])  (1.097)
+[ok] B52_4-7: resonance-subtracted fluctuation <= 4.2 ball units at all m >= 16, j <= 6 (416 pairing bound: 27..240 at j >= 4)  (2.728)
+[ok] B52_4-7: the mean-resonance term carries the net (median |res|/|net| in [0.9, 1.25])  (1.019)
+[ok] LETHAL CONTROL B32P_1-2: ghost machine is one ball, ancestor-pair cross terms vanish (|sum cross|/shot^2 < 0.1)  (-0.0200)
+[ok] LETHAL CONTROL B32P_1-2: net is NOT resonance-carried (median |res|/|net| < 0.5)  (0.198)
+[ok] LETHAL CONTROL B32P_4-7: ghost machine is one ball, ancestor-pair cross terms vanish (|sum cross|/shot^2 < 0.1)  (-0.0225)
+[ok] LETHAL CONTROL B32P_4-7: net is NOT resonance-carried (median |res|/|net| < 0.5)  (0.322)
+[ok] harness294 selftest
+[ok] name scan build446.md
+VERIFY 446: 43/43
+

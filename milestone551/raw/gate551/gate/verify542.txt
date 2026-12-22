@@ -1,0 +1,18 @@
+[PASS] V1 gate verdict PASSED  (CLEAN GATE: 2996 / 2996 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x4 -> PASSED  (636 s))
+[PASS] V2 every suite passes and the live total is >= 2,350  (2,996 / 2,996)
+[PASS] V3 every per-build verifier 416-541 that exists in the archive ran live  (125 per-build suites + 10 core = 135)
+[PASS] V4 the widened pattern reached the builds 503 could not see: 510-541 all ran  (32 suites from 510 on)
+[PASS] V5 the Key 6.1 (153/153) and Key 7.0 (197/197) referees ran in the core tier with --verify --full
+[PASS] V6 the real archive was untouched: 0 changed, 0 new, 0 missing (SHA-256, size and mtime_ns on every file)  (real tree: 9402 files; changed 0, new 0, missing 0)
+[PASS] V7 no new bytecode in the real tree
+[PASS] V8 four fault injections caught inside the copy (doctored verifier, doctored 432 raw file, doctored 478 certificate, doctored 516 log) + comparer self-test
+[PASS] V9 clean_gate542.py = the read-only 503 gate plus exactly the 21 anchored G542 edits (byte-identical regeneration)
+[PASS] V10 why the widening was needed: 503's pattern 4dd|50d matches none of the 510-541 folders  (32 folders invisible to it)
+[PASS] V11 the counter reads the Key 7.0 --full summary as 197/197, and a doctored copy with one FAIL line reads lower (lethal)
+[PASS] V12 the gate scratch root /tmp/cg542 was removed after the run
+[PASS] V13 the snapshot excluded the gate's own folder and covered the whole archive (folders 1-541, uploads and harness)  (9,402 files)
+[PASS] V14 harness294 blindspot selftest passed
+[PASS] V15 namescan411 on build542.md: 0 hits
+[PASS] V16 no bytecode in cleangate542/
+
+verify542: 16 PASS, 0 FAIL

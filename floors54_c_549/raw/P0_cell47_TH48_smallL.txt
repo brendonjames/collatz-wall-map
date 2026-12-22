@@ -1,0 +1,6 @@
+cell c 531440 t 62157 TH 48: after 78: 12 (min 43) | 48: 258628 | 54: 118558 (min 43); then the stages below in the order given
+  (class mode: 6916 classes for 118558 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 118558 -> out 14 (D-pairs 18), min joint over all lifts 47
+  (class mode: 8 classes for 14 residues)
+  extra L 49 (o_L 15269042880): lifts per residue 1421, residues in 14 -> out 19711 (D-pairs 537006), min joint over all lifts 23
+# OOM-killed during the L = 45 stage (19,711 residues x 28,325 lifts); kept for the L = 108 and L = 49 lines

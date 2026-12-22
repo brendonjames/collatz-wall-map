@@ -1,0 +1,26 @@
+OST_DRAIN_-5  witness bits=31 y=2147483638 dphi=+13.767 bucket=A
+Per-family coverage (which witness families kill each dead class independently; x = kills, . = passes):
+    GHOST_DRAIN_-5 | GHOST_DRAIN_-9 | RECHARGE | DOUBLING | COLLAPSE_Lp | APPROX_-5/1 | APPROX_-9/1 | APPROX_-1/1 | APPROX_-17/1 | APPROX_76/5 | APPROX_251/13 | STATE_CYCLE_29 | SMIN_SEED | EXHAUSTIVE_RAN | candidate
+          x        |       x        |    .     |    x     |      x      |      x      |      x      |      x      |      x       |      .      |       x       |       x        |     x     |       x        | log2, W=1
+          .        |       .        |    x     |    x     |      .      |      .      |      .      |      .      |      x       |      .      |       .       |       x        |     .     |       x        | ghost window +0.3v5+0.2v9, W=3
+          x        |       x        |    x     |    .     |      .      |      x      |      x      |      x      |      x       |      x      |       .       |       x        |     x     |       x        | cross-base -0.58S2+0.13S9, W=4
+          x        |       x        |    .     |    .     |      .      |      x      |      x      |      .      |      .       |      .      |       .       |       x        |     x     |       x        | sqrt(S2), W=loglog
+          .        |       .        |    .     |    .     |      .      |      .      |      .      |      .      |      .       |      .      |       .       |       .        |     x     |       x        | log2, W=ceil(0.5 log2 y)
+          .        |       .        |    .     |    .     |      .      |      .      |      .      |      .      |      .       |      .      |       .       |       .        |     .     |       .        | log2, W=ceil(1.05 log2 y)
+Grader A survivor (must PASS on the finite suite):
+  [ok] log2, W=ceil(1.05 log2 y): PASS_IN_RANGE
+Grader B (#406):
+  [ok] exact filter (kill iff c*2^n not in C_b): PASS_SOUND_ON_CONTROLS
+  [ok] unsound filter "n > 2 => killed" (base-generic): KILLED_TRUE_MEMBER
+  [ok] unsound filter "n >= 10 => killed" (base-generic): KILLED_BY_BASE4_CONTROL
+  [ok] base-3-only filter "c*2^n with n>=9 killed": KILLED_PLANTED_SOLUTION
+  [ok] prime>=5 congruence sieve (16 primes) at weight 4: KILLED_BY_ANCHOR
+  [ok] prime>=5 congruence sieve (16 primes) at weight 6: KILLED_BY_ANCHOR
+  [ok] prime>=5 congruence sieve (16 primes) at weight 8: KILLED_BY_ANCHOR
+  [ok] sieve with an own place (mod 8 added): OWN_PLACE_PRESENT
+  [ok] 2^24 shadow: 2^24 = sum of 10 powers of 3 with exponent 10 repeated (a true relaxed identity)
+  [ok] anchors: 2^4 = 1+3+3+9, 2^6 = 1+9+27+27, real solution 2^8 = 1+3+9+243; weight-6 anchors with n <= 8: 11
+  [ok] greedy {2,3} cascade K=4, N=300: V_K=28, 58 super-increasing terms, binary tail 51 bits
+  [ok] greedy {2,3} cascade K=6, N=600: V_K=146, 73 super-increasing terms, binary tail 237 bits
+  [ok] greedy {2,3} cascade K=8, N=1200: V_K=358, 115 super-increasing terms, binary tail 579 bits
+SELFTEST PASSED

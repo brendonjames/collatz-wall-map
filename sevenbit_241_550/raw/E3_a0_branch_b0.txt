@@ -1,0 +1,10 @@
+stage A (b = 0 pass, odd count 1 or 4): 5 free, 2 slices, 0.2 s; totals cells 2 nolog 0 s1 2 j32 0 c160 0 c480 0 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage A: 0 states pass 241 (written to E3_a0_states_A_b0.txt)
+stage B (b = 0 pass, odd count 1 or 4): 4 free, 43 slices, 0.8 s; totals cells 43 nolog 1 s1 24 j32 0 c160 0 c480 0 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage B: 0 states pass 241 (written to E3_a0_states_B_b0.txt)
+stage C (b = 0 pass, odd count 1 or 4): 3 free, 441 slices, 6.2 s; totals cells 441 nolog 21 s1 73 j32 0 c160 0 c480 0 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage C: 0 states pass 241 (written to E3_a0_states_C_b0.txt)
+stage D (b = 0 pass, odd count 1 or 4): 2 free, 2870 slices, 31.4 s; totals cells 2870 nolog 210 s1 22 j32 0 c160 0 c480 0 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage D: 0 states pass 241 (written to E3_a0_states_D_b0.txt)
+stage E (b = 0 pass, odd count 1 or 4): 1 free, 8680 slices, 79.2 s; totals cells 8680 nolog 835 s1 0 j32 0 c160 0 c480 0 ref 0 c23041 0 states 0 c241 0 states241 0
+  stage E: 0 states pass 241 (written to E3_a0_states_E_b0.txt)
