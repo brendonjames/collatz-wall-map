@@ -1,0 +1,24 @@
+B1 divided age split (PROVED identity; checked exactly on the walked trees d = 1..9, both machines, against the stored C_2):
+   C_2(pi_d^(rho)) = 3/N_eff(d) + (2/Z_d(rho)^2) sum_j sum_(a at depth d-j) rho^(2 S_a) D_j(a) = 3/N_eff(d) + 2 sum_j (1/N_eff(d-j)) (Z_(d-j)(rho)/Z_d(rho))^2 E_(pi^(rho^2)_(d-j))[D_j]: True
+B2 full-period calendar of D_j^(2) (every residue mod 2^(3j+2), every phase 9^e mod 2^(3j+2); exact integer polynomials in rho, COMPUTER-ASSISTED): ages j = 2, 3, 4 identically zero on both machines: True
+   age 1: +32 rho (1 + rho^2)^2 on B32 and its negative on B32P: True (agrees with the closed form: 4 phases x 4 lifts per class mod 8 x 2 rho (1+rho^2)^2). Age 4 at m = 2 is new here; 544 and 556 had it to age 3.
+B2 B32  exact split of C_2(d) (rho 4/7) as (d: N_eff x [diagonal 3/N_eff, age 1, ages >= 2]):  8: [3.00, +1.44, -4.19];  16: [3.00, +0.76, -3.15];  24: [3.00, +0.92, -1.11];  30: [3.00, +0.81, -3.56];  36: [3.00, +0.85, -3.66]
+B2 B32P exact split of C_2(d) (rho 4/7) as (d: N_eff x [diagonal 3/N_eff, age 1, ages >= 2]):  8: [3.00, -0.86, -0.31];  16: [3.00, -0.86, -0.77];  24: [3.00, -0.86, -0.50];  30: [3.00, -0.86, -0.44];  36: [3.00, -0.86, +2.05]
+   Every piece is O(1/N_eff) on B32 at the measured depths. The age-1 piece is a mod-8 functional of the rho^2-law one level up (closed form above); the older ages are what (H2') must control.
+B3 Mechanism 1 (k-step transfer, uniform in the start). |pi^_(d+k)(h)| <= max over starts of the k-step subtree ratio eta_k(h) = |sum_leaves rho^S i^(h z)| / sum_leaves rho^S, so C_2(d) <= eta_k(2)^2 + 2 eta_k(1)^2 for all d >= k (PROVED).
+   B32 : eta_k(1), eta_k(2) for k = 1..4 (max over every residue mod 2^(3k+2) and every phase): k1 (1.0000, 1.0000), k2 (1.0000, 1.0000), k3 (1.0000, 1.0000), k4 (1.0000, 1.0000)
+   B32P: eta_k(1), eta_k(2) for k = 1..4 (max over every residue mod 2^(3k+2) and every phase): k1 (0.7329, 1.0000), k2 (0.7329, 1.0000), k3 (0.7329, 1.0000), k4 (0.7174, 1.0000)
+   exact witness (B32, k = 4): start u = 138 mod 2^14 at phase 9^41: all 16 leaves land in the classes [0, 2] mod 4 (one class mod 4, or two classes 2 apart for h = 2), so eta_4(2) = 1 exactly. The uniform bound is empty for k <= 4.
+   The ghost start, followed far deeper with exact integers (rho 4/7): C_2 of the depth-k subtree hanging at -9 (phase 9^0 / 9^7 / 9^36):
+      start -9, phase 9^0: (k, C_2) = [(8, 0.1397), (12, 0.0704), (16, 0.0866), (18, 0.1109)]
+      start -9, phase 9^7: (k, C_2) = [(8, 0.1415), (12, 0.203), (16, 0.0493), (18, 0.1889)]
+      start -9, phase 9^36: (k, C_2) = [(8, 0.0721), (12, 0.0348), (16, 0.0326), (18, 0.014)]
+      start -5, phase 9^0: (k, C_2) = [(8, 0.2518), (12, 0.1231), (16, 0.0949), (18, 0.171)]
+      start -5, phase 9^7: (k, C_2) = [(8, 0.2369), (12, 0.3796), (16, 0.0901), (18, 0.1385)]
+      start -5, phase 9^36: (k, C_2) = [(8, 0.3731), (12, 0.0902), (16, 0.0981), (18, 0.0921)]
+   C* = 0.0192 (tau 3/10, kappa 6/5). The ghost-start subtrees stay above C* at 18 levels for most phases: no start-uniform version of (H2) can hold at these depths. The root is not a ghost,
+   which is why the real tree passes; any proof has to weight starts by their rho^2 mass, i.e. it needs the ancestor law to spread, i.e. (H1')-type information.
+B3 Mechanism 2 (divided split from d0 = 36). Regime 1 (ancestors at e >= d0): each term carries 1/N_eff(e) <= 1/N_eff(36) = 1.1e-8, but the crude cap |D_j| <= 3 tot0 tot1 brings back (M_j(a)/gamma^j)^2,
+   and M_j(a) can be (1 + rho)^j on a ghost path: (1.5714 / gamma)^(2j) with gamma = 0.917 is 2.94^j, which eats 9e7 in 17 levels. Regime 2 (ancestors at e < d0) includes the root (j = d):
+   its term is (2/Z_d^2) D_d(root), and with the crude cap it is bounded only by 3 * 2 tot0 tot1 / (tot0 + tot1)^2 <= 3/2 > C*. The calendar zero-sum for j >= 2 averages over every residue and phase,
+   but the root is ONE cell at ONE phase, so the calendar gives nothing there. Old ages are exactly where cancellation is needed and where the calendar cannot reach.

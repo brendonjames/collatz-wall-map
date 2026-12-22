@@ -1,0 +1,29 @@
+A1 the new switch of depth d+1 is g_(d-1) = -8^(d-1) 9^(-d) = 7 8^(d-1) mod 8^d for d = 1..60 (because 9^d = 1 mod 8): True; on B32P (cube dilated by -3) it is 3 8^(d-1): True  (PROVED; checked)
+A1 children law: the depth-(d+1) corners above w are w + q 8^(d-1) and w + (q - 1 mod 8) 8^(d-1) on B32 (q + 3 on B32P), all masks, d = 2..13, both machines: True  (PROVED; checked exhaustively)
+A1 proof of the F_1 law. A depth-d leaf T is in F_1 (its image is 3 mod 4) iff T itself survives d + 1 steps (append the letter 0), iff w' = (T + 5)/4 lies in the depth-(d+1) cube.
+    Since 3 <= T < 8^d, w' lies in [2, 2 8^(d-1) + 1], and S2(T) = 2 + S2(w' - 2). Write w' = w + Q 8^(d-1) with w the leaf's depth-d corner: the low lift has Q = 0, the high lift Q = 1
+    (for w = 0 the lifts are Q = 1 and Q = 2). w' is in the cube iff Q is one of the two children digits {q, q - 1} (B32) or {q, q + 3} (B32P). So on B32:
+    q = 1: both leaves in F_1;  q = 0: only the low leaf;  q = 2: only the high leaf;  q = 3..7: neither;  w = 0 (q = 0, children {0, 7}): neither (its lifts need Q = 1, 2).
+    On B32P: low leaf iff q in {0, 5}, high leaf iff q in {1, 6}, w = 0 neither. With the leaf weights x^(2 + S2(w-2)) (low) and x^(3 + S2(w-2)) (high):
+    pi_d^(x)(F_1) = sum_(w != 0) psi(q(w); x) x^(S2(w-2)) / (x^(3d-4) + sum_(w != 0) x^(S2(w-2))),  psi = [low] /(1+x) + [high] x/(1+x).   (PROVED, from the cube theorem of 555)
+A1 the F_1 law checked leaf by leaf against the walked tree (big-integer relay, no cube data), d = 2..11, both machines: True  (COMPUTER-ASSISTED check of the PROVED law)
+A2 the carry-digit formula reproduces the stored exact rho^2-mass of F_1 (bootstrap556 traj, built from the 554 histograms) at every d = 2..28, all four tilts, both machines: True (216 exact Fraction comparisons)
+A2 uniform average: (1/8) sum_q psi(q; x) = (1/8)(1 + 1/(1+x) + x/(1+x)) = 1/4 for every x, on both machines (B32P: (1/8)(2/(1+x) + 2x/(1+x)) = 1/4). So pi(F_1) - 1/4 is purely a top-digit bias.
+A2 B32  d 12: rho^2-weighted top-digit law mu(q), q = 0..7 = [0.1777, 0.0548, 0.1131, 0.2306, 0.1064, 0.1894, 0.051, 0.077]; mod-8 character energy of mu = 0.2503; pi2(F_1) = 0.2166
+A2 B32  d 20: rho^2-weighted top-digit law mu(q), q = 0..7 = [0.1399, 0.1092, 0.1434, 0.1177, 0.1096, 0.144, 0.1107, 0.1254]; mod-8 character energy of mu = 0.0133; pi2(F_1) = 0.2500
+A2 B32  d 28: rho^2-weighted top-digit law mu(q), q = 0..7 = [0.1269, 0.1177, 0.1331, 0.1181, 0.1174, 0.1292, 0.1218, 0.1358]; mod-8 character energy of mu = 0.0030; pi2(F_1) = 0.2461
+A2 B32P d 12: rho^2-weighted top-digit law mu(q), q = 0..7 = [0.0035, 0.0081, 0.0053, 0.0197, 0.04, 0.9172, 0.0019, 0.0044]; mod-8 character energy of mu = 5.7468; pi2(F_1) = 0.6965
+A2 B32P d 20: rho^2-weighted top-digit law mu(q), q = 0..7 = [0.0293, 0.001, 0.0109, 0.0323, 0.0023, 0.9021, 0.0013, 0.0207]; mod-8 character energy of mu = 5.5300; pi2(F_1) = 0.7027
+A2 B32P d 28: rho^2-weighted top-digit law mu(q), q = 0..7 = [0.0018, 0.0134, 0.0308, 0.0115, 0.0031, 0.9238, 0.0043, 0.0114]; mod-8 character energy of mu = 5.8389; pi2(F_1) = 0.7021
+A3 complement pairing (PROVED): w(e) + w(not e) = 8^(d-1) - 1 with no carry, so q(e) + q(not e) = (G_hat + 1)/8^(d-1) - 1 mod 8 =: Q_sum(d), independent of the mask; checked on every mask d = 2..13: True
+    Q_sum(d), d = 2..40: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    So complement pairs q with Q_sum - q. It pairs the light corner with a heavy one (S2(w) + S2(not w) = 3d - 3), so it cannot balance weight: it is a symmetry of the digit, not of the measure.
+A3 top-switch flip: g_(d-2) = 8^(d-2) v with v = -9^(-(d-1)) mod 64 = 8a + 7, so flipping eps_(d-2) sends (p, q) (the top two octal digits of the lift) to (p - 1 mod 8, q + a + [p >= 1] mod 8). a(d), d = 2..19: [0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1]
+    a runs through all of 0..7 as d moves (9 generates the units 1 mod 8 mod 64), and when a = 7 a flip with p >= 1 leaves q fixed: a q = 1 corner pairs with a q = 1 corner. The low switch eps_0 moves every digit (g_0 = -9^(-1)).
+A4 on B32P the ghost T = 7 is the LOW lift of the corner w = 3 (T = 4 w - 5), not w = 0, and the top rider 7 + 4 8^(d-1) is its HIGH lift. Top digit of w = 3, d = 2..16: [[5], [5], [5], [5], [5], [5], [5], [5], [5], [5], [5], [5], [5], [5], [5]]
+    q(3) is in {0, 5} at every d checked (True), so the ghost leaf (weight x^3 = x^2 x^(S2(1))) is always in F_1, at a d-independent weight. Its corner weight x^1 in the bracket never shrinks, while B32's
+    lightest corner weight grows with d. That is the whole B32P story in one corner: a fixed-weight corner with psi = 1/(1+x) sitting in the numerator for ever.
+    B32P d 8: the ghost corner carries 0.8215 of the rho^2 bracket mass; B32 lightest bracket weight at d 8: 7
+    B32P d 16: the ghost corner carries 0.8104 of the rho^2 bracket mass; B32 lightest bracket weight at d 16: 12
+    B32P d 24: the ghost corner carries 0.8066 of the rho^2 bracket mass; B32 lightest bracket weight at d 24: 17
+    B32P d 28: the ghost corner carries 0.8312 of the rho^2 bracket mass; B32 lightest bracket weight at d 28: 20

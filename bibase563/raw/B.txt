@@ -1,0 +1,63 @@
+B0 the real place (PROVED). u_s = B_s / 9^(s-1) in [0, 1) and u_(s+1) = (Q_s + u_s + eps 9^-s)/8. So the level-j interval a_s = floor(8^j u_s) obeys
+   a_(s+1) = Q_s 8^(j-1) + floor(8^(j-1) (u_s + eps 9^-s)), which is Q_s 8^(j-1) + floor(a_s / 8) unless the tiny eps 9^-s pushes 8^(j-1) u_s across an integer.
+   In words: the real interval at level j is (almost exactly) the last j output digits Q_s, Q_(s-1), ..., read high to low. It is the PAST of the word.
+   The 2-adic residue B_s mod 8^m is the FUTURE: with the phase it fixes the next m digits Q_s..Q_(s+m-1) for each switch word (562).
+   shift-register law checked on 78666 steps (every 5th mask, d = 4..15): exceptions at j = 1, 2, 3: {1: 0, 2: 0, 3: 1638}, last step index s with an exception: {1: 0, 2: 0, 3: 2}
+   (the exceptions are all at small s, where eps 8^(j-1) 9^-s is not small; for s large the register law is exact except on a measure-zero boundary)
+
+B1a TWO-PLACE STATE SPACE. State at depth s: (a = floor(8^j u_s), b = B_s mod 8^m, phase 9^s mod 8^m). The phase is one value per depth.
+   Reachable = realised by some nonzero corner. Weighted = rho^2-weighted share (x^(S_2(w-2)), x = 16/49).
+   (j, m) = (1, 2): reachable (a, b) pairs / 512 and residues b / 64 by depth: d6: 31/28, d8: 117/51, d10: 316/64, d12: 500/64, d14: 512/64, d16: 512/64, d18: 512/64
+   (j, m) = (2, 2): reachable (a, b) pairs / 4096 and residues b / 64 by depth: d6: 31/28, d8: 125/51, d10: 473/64, d12: 1726/64, d14: 3516/64, d16: 4096/64, d18: 4096/64
+   (j, m) = (2, 3): reachable (a, b) pairs / 32768 and residues b / 512 by depth: d6: 31/31, d8: 127/120, d10: 511/330, d12: 1994/506, d14: 7303/512, d16: 22007/512, d18: 31764/512
+   (j, m) = (3, 2): reachable (a, b) pairs / 32768 and residues b / 64 by depth: d6: 31/28, d8: 127/51, d10: 511/64, d12: 1956/64, d14: 7269/64, d16: 21376/64, d18: 32462/64
+   at d = 19: (j,m)=(1,2): 512/512 pairs, 64/64 residues, (j,m)=(2,2): 4096/4096 pairs, 64/64 residues, (j,m)=(2,3): 32758/32768 pairs, 512/512 residues, (j,m)=(3,2): 32754/32768 pairs, 64/64 residues
+
+   562 witnesses: k = 1 (phase 1, carry 6) mod 64; k = 2 (phase 1, carry 49) mod 512; k = 3 (phase 2225, carry 10) mod 4096. 9 has order 8^(k+1)/8 mod 8^(k+1), so each phase recurs with that period:
+   k = 1: depths with 9^s = 1 mod 64: [8, 16, 24, 32]; d = 8: 2 corners carry 6 mod 64, all of them send every window leaf to q = 1: True, level-1 real intervals used [1, 5]; d = 16: 506 corners carry 6 mod 64, all of them send every window leaf to q = 1: True, level-1 real intervals used [0, 1, 2, 3, 4, 5, 6, 7]
+   k = 2: depths with 9^s = 1 mod 512: [64, 128, 192, 256]; 
+   k = 3: depths with 9^s = 2225 mod 4096: [510, 1022, 1534, 2046]; 
+   Deep witnesses beyond full enumeration: seeded random switch words up to the first depth with the witness phase, until a corner carries the witness residue;
+   then every window leaf is checked exactly (an explicit corner is a proof of reachability).
+   k = 1: depth s = 24 (9^s = 1 mod 64), found after 5 words: B_s = 6 mod 64, every one of the 2 window leaves at q = 1: True, level-1 real interval 4
+   k = 2: depth s = 64 (9^s = 1 mod 512), found after 224 words: B_s = 49 mod 512, every one of the 4 window leaves at q = 1: True, level-1 real interval 0
+   k = 3: depth s = 510 (9^s = 2225 mod 4096), found after 647 words: B_s = 10 mod 4096, every one of the 8 window leaves at q = 1: True, level-1 real interval 0
+   So the witnesses are REACHABLE (not starved): real corners carry those residues, sit in many different real intervals, and send their whole k-window to q = 1.
+   That is forced by the structure: the worst-case window average is a function of (b, phase) alone, and the real interval is the past digit register, which the forward
+   window never reads. Pairing (b, phase) with a can only reweight the residues; it cannot delete one that some corner reaches. The two-place worst case is still exactly 1.
+
+   What the real place CAN do is change the weights. Weighted share of corners at depth s whose carry residue is an all-q = 1 state for the window k (exact Fractions):
+   k = 1: s8: 0.2259 (uniform 0.1094), s9: 0.0003 (uniform 0.0156), s16: 0.0893 (uniform 0.1094), s17: 0.0153 (uniform 0.0156)
+   k = 2: no all-q1 residues at any s = 8..17
+
+   (j, m) = (1, 2): weighted mutual information I(a; b) in bits (and entropy of b, max 6): d12: 1.130 (4.86), d16: 0.641 (5.74), d19: 0.196 (5.90)
+   (j, m) = (2, 2): weighted mutual information I(a; b) in bits (and entropy of b, max 6): d12: 2.904 (4.86), d16: 1.990 (5.74), d19: 0.982 (5.90)
+   (j, m) = (2, 3): weighted mutual information I(a; b) in bits (and entropy of b, max 9): d12: 4.134 (6.12), d16: 3.650 (7.84), d19: 2.632 (8.46)
+   (j, m) = (3, 2): weighted mutual information I(a; b) in bits (and entropy of b, max 6): d12: 4.112 (4.86), d16: 3.689 (5.74), d19: 2.472 (5.90)
+
+B2 shell ratios pi_d(F_r) / 4^-r from the exact formula (Fractions), B32 vs B32P, d = 12 and 16:
+   B32  d = 12: r1: 0.866, r2: 0.462, r3: 0.749, r4: 0.612, r5: 0.261, r6: 0.005, r7: 0.009, r8: 0.000
+   B32  d = 16: r1: 0.954, r2: 0.978, r3: 0.573, r4: 0.363, r5: 0.278, r6: 0.060, r7: 0.099, r8: 0.013
+   B32P d = 12: r1: 2.786, r2: 9.997, r3: 39.924, r4: 159.687, r5: 638.683, r6: 2554.731, r7: 10218.874, r8: 40875.476
+   B32P d = 16: r1: 2.592, r2: 9.906, r3: 39.118, r4: 156.397, r5: 625.584, r6: 2502.334, r7: 10009.334, r8: 40037.334
+   B32P's ratio grows like 4^r (the frozen ghost carries a fixed share into every shell); B32's stays bounded and falls off at large r (finite-depth emptiness).
+
+B1b COLUMN-MIXING AUDIT (C engine, every corner to d = 28, double precision, MEASURED). Engine: "colmix563 D 28 threads 2 nodes 268435455 seconds 12.8 automaton_mismatch 0"
+   Borrow wave of the last step: r_j at column j = 1..d-1. Character energy E_j = sum_(k=1..7) |E[omega^(k r_j)]|^2 = 8 sum_r P_j(r)^2 - 1 (0 = uniform, 7 = a point mass).
+   d =  8: E_j at j = 1: 3.0334, 2: 3.0334, 3: 1.5460, 4: 0.5117, 5: 0.2080, 6: 0.2007, 7: 0.8076; max over j >= 3: 1.5460
+   d = 12: E_j at j = 1: 3.2063, 2: 3.2063, 3: 1.9578, 6: 0.3849, 9: 0.3567, 10: 0.3134, 11: 1.2580; max over j >= 3: 1.9578
+   d = 16: E_j at j = 1: 3.0016, 2: 3.0016, 3: 1.5792, 8: 0.0594, 13: 0.0443, 14: 0.1613, 15: 0.7949; max over j >= 3: 1.5792
+   d = 20: E_j at j = 1: 3.0010, 2: 3.0010, 3: 1.4856, 10: 0.0131, 17: 0.0357, 18: 0.0855, 19: 0.8695; max over j >= 3: 1.4856
+   d = 24: E_j at j = 1: 3.0094, 2: 3.0094, 3: 1.5156, 12: 0.0084, 21: 0.0398, 22: 0.1410, 23: 0.9155; max over j >= 3: 1.5156
+   d = 28: E_j at j = 1: 3.0005, 2: 3.0005, 3: 1.5009, 14: 0.0020, 25: 0.0311, 26: 0.1387, 27: 0.9403; max over j >= 3: 1.5009
+   top digit: max_q |P_d(q) - 1/8| (weights include the zero corner in the denominator):
+   d4: 0.3155, d5: 0.3846, d6: 0.1024, d7: 0.2889, d8: 0.1340, d9: 0.1418, d10: 0.0883, d11: 0.1446, d12: 0.1056, d13: 0.1265, d14: 0.0580, d15: 0.0717, d16: 0.0660, d17: 0.0340, d18: 0.0258, d19: 0.0387, d20: 0.0190, d21: 0.0286, d22: 0.0195, d23: 0.0492, d24: 0.0276, d25: 0.0352, d26: 0.0113, d27: 0.0101, d28: 0.0108
+   shell ratio pi_d(F_r) / 4^-r, r = 1..8 (the uniform-mean value is 1):
+   d = 10: 0.801, 0.692, 1.268, 0.482, 1.313, 0.000, 0.000, 0.000
+   d = 14: 0.890, 0.680, 0.860, 0.150, 0.271, 0.151, 0.029, 0.000
+   d = 18: 0.911, 0.794, 1.067, 0.882, 0.306, 0.111, 0.042, 0.039
+   d = 20: 1.000, 0.887, 0.903, 0.651, 0.514, 0.984, 0.027, 0.007
+   d = 22: 1.045, 0.968, 0.891, 1.071, 0.393, 0.221, 0.372, 0.094
+   d = 24: 0.969, 0.919, 0.950, 0.724, 1.097, 0.679, 0.489, 0.224
+   d = 26: 1.004, 0.989, 1.014, 1.212, 0.781, 0.641, 0.694, 0.249
+   d = 28: 0.984, 1.076, 0.965, 0.976, 1.379, 1.504, 0.484, 0.273

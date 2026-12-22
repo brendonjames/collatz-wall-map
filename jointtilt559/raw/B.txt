@@ -1,0 +1,34 @@
+B1 cross-sibling pairing (PROVED). For a node a with child subtrees carrying mod-4 mass vectors s0, s1 (totals Z0, Z1) and transforms s^_i(h) = sum_r s_i(r) i^(h r):
+   4 sum_r s0(r) s1(r) = sum_(h=0..3) s^_0(h) conj(s^_1(h)), so D(a) = 4 sum_r s0 s1 - Z0 Z1 = sum_(h=1..3) s^_0(h) conj(s^_1(h)) (real), and by the pairing inequality
+   |D(a)| <= sqrt(sum_h |s^_0|^2) sqrt(sum_h |s^_1|^2) = Z0 Z1 sqrt(C_2(sub 0) C_2(sub 1)).  At the root: C_2(pi_d) = p3^2 C_2(root 3) + p7^2 C_2(root 7) + 2 D/Z^2, p_i = Z_i/Z.
+   B32 : root identity exact at d = 2..32: True; |D| <= Z3 Z7 sqrt(C3 C7) (squared, exact): True
+      d 13: root term 2D/Z^2 = +1.445e-03; pairing bound 3.311e-03; the old cap 3 * 2 p3 p7 = 1.485; C_2(root 3) = 9.68e-03, C_2(root 7) = 4.62e-03, C_2(full) = 4.80e-03
+      d 20: root term 2D/Z^2 = +1.199e-05; pairing bound 2.637e-05; the old cap 3 * 2 p3 p7 = 1.484; C_2(root 3) = 4.51e-05, C_2(root 7) = 6.31e-05, C_2(full) = 4.03e-05
+      d 26: root term 2D/Z^2 = +7.174e-07; pairing bound 1.129e-06; the old cap 3 * 2 p3 p7 = 1.484; C_2(root 3) = 5.95e-06, C_2(root 7) = 8.76e-07, C_2(full) = 2.18e-06
+      d 32: root term 2D/Z^2 = -2.899e-08; pairing bound 6.794e-08; the old cap 3 * 2 p3 p7 = 1.484; C_2(root 3) = 8.07e-07, C_2(root 7) = 2.34e-08, C_2(full) = 1.40e-07
+   B32P: root identity exact at d = 2..32: True; |D| <= Z3 Z7 sqrt(C3 C7) (squared, exact): True
+      d 13: root term 2D/Z^2 = -1.120e-03; pairing bound 1.598e-03; the old cap 3 * 2 p3 p7 = 0.371; C_2(root 3) = 2.53e-03, C_2(root 7) = 6.57e-02, C_2(full) = 5.62e-02
+      d 20: root term 2D/Z^2 = +4.880e-05; pairing bound 8.136e-05; the old cap 3 * 2 p3 p7 = 0.226; C_2(root 3) = 3.18e-05, C_2(root 7) = 3.67e-02, C_2(full) = 3.39e-02
+      d 26: root term 2D/Z^2 = +5.219e-06; pairing bound 2.768e-05; the old cap 3 * 2 p3 p7 = 0.167; C_2(root 3) = 1.92e-05, C_2(root 7) = 1.29e-02, C_2(full) = 1.21e-02
+      d 32: root term 2D/Z^2 = -6.228e-06; pairing bound 1.067e-05; the old cap 3 * 2 p3 p7 = 0.121; C_2(root 3) = 8.74e-07, C_2(root 7) = 8.01e-02, C_2(full) = 7.69e-02
+   On B32 the root term drops from the 3/2-type cap to the 1e-4..1e-6 range: the pairing bound is only as small as the two half-trees are spread out, so it moves the root problem into the
+   half-trees (whose own C_2 is again a (H2')-type quantity). On B32P both halves stay concentrated and the bound stays O(0.1..1).
+B1 convex multi-root bound (PROVED): pi_d = sum_a w(a) pi_(d - e0)(a) with w(a) = Z(a)/Z over the 2^e0 cut nodes, and sqrt(C_2) is a norm of the nonzero transform coefficients, so
+   sqrt(C_2(pi_d)) <= sum_a w(a) sqrt(C_2(pi(a))) (triangle inequality). Measured on B32, d = 28, rho 4/7 (cut by the first e0 branch bits):
+   e0 = 1: sqrt(C_2(pi_28)) = 1.464e-03 <= 1.525e-03 = sum w sqrt(C_2(sub)) (1.0x slack)
+   e0 = 2: sqrt(C_2(pi_28)) = 1.464e-03 <= 1.575e-03 = sum w sqrt(C_2(sub)) (1.1x slack)
+   e0 = 3: sqrt(C_2(pi_28)) = 1.464e-03 <= 1.998e-03 = sum w sqrt(C_2(sub)) (1.4x slack)
+   e0 = 4: sqrt(C_2(pi_28)) = 1.464e-03 <= 2.848e-03 = sum w sqrt(C_2(sub)) (1.9x slack)
+   The bound is true and loose: the subtrees cancel each other (their transforms point different ways), and the triangle inequality throws that cancellation away.
+B2 arbitrary-root subtrees (MEASURED, exact Fractions; walk559 from root z0 at phase 9^e0, depth m <= 18). For each root: r(z0) = free run of z0; entry m* = first m from which
+   C_2(pi^rho) <= C* and C_2(pi^(rho^2)) <= 1/75 hold at every later depth up to 18 (None = not reached by 18).
+   phase 9^0:
+      near -9: (r(z0), m*, C_2 at 18, C_2(rho^2) at 18) = (3, 17, 0.001, 0.008), (4, None, 0.001, 0.049), (5, None, 0.001, 0.081), (6, None, 0.000, 0.058), (7, 14, 0.000, 0.011), (8, None, 0.001, 0.061), (10, None, 0.004, 0.153), (11, None, 0.001, 0.034), (11, None, 0.002, 0.046), (12, None, 0.008, 0.119), (13, None, 0.012, 0.212)
+      near -5: (r(z0), m*, C_2 at 18, C_2(rho^2) at 18) = (2, 18, 0.000, 0.011), (3, None, 0.001, 0.224), (4, None, 0.000, 0.015), (5, None, 0.001, 0.063), (6, None, 0.000, 0.044), (7, 18, 0.000, 0.009), (8, None, 0.000, 0.459), (9, None, 0.002, 0.212), (10, None, 0.001, 0.028), (11, None, 0.004, 0.034), (12, None, 0.004, 0.282)
+      random: (r(z0), m*, C_2 at 18, C_2(rho^2) at 18) = (0, 18, 0.000, 0.010), (0, 18, 0.000, 0.013), (0, None, 0.000, 0.013), (0, None, 0.001, 0.204)
+   phase 9^12:
+      near -9: (r(z0), m*, C_2 at 18, C_2(rho^2) at 18) = (3, None, 0.000, 0.020), (4, None, 0.000, 0.018), (5, 16, 0.000, 0.009), (6, 17, 0.000, 0.003), (7, None, 0.000, 0.015), (8, 18, 0.000, 0.011), (10, None, 0.000, 0.042), (11, None, 0.000, 0.018), (11, None, 0.001, 0.067), (12, 18, 0.000, 0.006), (13, None, 0.001, 0.054)
+      near -5: (r(z0), m*, C_2 at 18, C_2(rho^2) at 18) = (2, None, 0.000, 0.019), (3, None, 0.000, 0.019), (4, None, 0.000, 0.014), (5, 18, 0.000, 0.001), (6, None, 0.000, 0.024), (7, 18, 0.000, 0.002), (8, None, 0.000, 0.022), (9, None, 0.000, 0.021), (10, None, 0.001, 0.041), (11, None, 0.000, 0.027), (12, None, 0.000, 0.049)
+      random: (r(z0), m*, C_2 at 18, C_2(rho^2) at 18) = (0, None, 0.000, 0.043), (0, 16, 0.000, 0.012), (0, None, 0.000, 0.025), (0, None, 0.000, 0.016)
+   Read: a root hugging a ghost to depth r spends its first ~r levels draining for free, and its subtree law is concentrated until well after that; within 18 levels most roots never
+   meet both ceilings at once. A closed multi-root induction needs the family {subtrees of roots with r(z0) <= R} with an entry delay that grows with R, and the depth-18 data does not yet show the delay is r + d0 with a fixed d0.

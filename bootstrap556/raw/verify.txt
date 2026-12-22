@@ -1,0 +1,35 @@
+Build 556 verifier: every check below is exact (int / Fraction) unless it says it reads a stored MEASURED value.
+PASS  P0.1 cube-to-tree factorization Z_d(x) = x^2 (1+x)(x^(3d-4) + sum_(w != 0) x^(S2(w-2))) equals the directly walked B32 tree polynomial, d = 2..12
+PASS  P0.1 1 is never a corner; complement law S2(w) + S2(not w) = 3d - 3; borrow law S2(w-2) >= S2(w) - 1; (1+x) | Z_d (walked tree), d = 2..12
+PASS  P0.1 stored: factorization d = 2..14, complement, borrow, (1+x) | Z_d to d = 36 (553 counts), 50 shell slices
+PASS  P0.2 dilate law: W = (T+5)/4 mod 8^(d-1) over the walked B32P tree = (-3) x the B32 cube, d = 2..10
+PASS  P0.2 strict climb on the B32P W-chart: 8 (W' - W) >= 1 for every surviving W in [4, 10^5)
+PASS  P0.3 halo: on the walked B32P tree, d = 3..13, the only leaves of weight <= 4 are T = 7 (weight 3) and T = 7 + 4 8^(d-1) (weight 4)
+PASS  P0.3 T = 7 + 4 8^m free-runs exactly m + 1 steps on B32P, m = 1..40 (so the prompt's C(d-1, r) halo count is false, as reported)
+PASS  P0.3 B32 has no halo: lightest leaf weight grows with d on the walked tree (d = 2, 6, 10, 13: [4, 8, 10, 12])
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (exact 2-adic integers), 7 is the fixed point of B32P, and -5, -9 are 3 mod 4 at every step
+PASS  P2 trajectory rows (Z(rho), Z(rho^2), N_eff, C_2/C_3/C_5, Omega_2/3/5, rho^2-mass of F_1..F_3) reproduced exactly from the walked tree: 80 rows (B32, B32 root 3, B32P, B32P halo-stripped; rho = 4/7, 11/19; d = 1..10)
+PASS  P2 character-energy identity C_m N_eff = (2^m - 1) + Omega_m holds exactly in every stored row (all variants, all m, d = 1..36)
+PASS  P1 shell-cap theorem E_pi[M_k(rho^2)] <= sum_r pi(shell r) M^max_(k,r)(rho^2) holds exactly on every closed tree tried, k = 1, 2, d <= 10 (B32, B32 root 3, B32P, B32P halo-stripped, and controls B52, TWIN98); B32 k = 1 maxima match the stored table
+      B32 k1: min slack 0.0564; B32 k2: min slack 0.3111; B32 root 3 k1: min slack 0.0234; B32 root 3 k2: min slack 0.3336; B32P k1: min slack 0.0007; B32P k2: min slack 0.0171; B32P root 3 k1: min slack 0.0002; B32P root 3 k2: min slack 0.1054; B52 k1: min slack 0.0000; B52 k2: min slack 0.2975; TWIN98 k1: min slack 0.0687; TWIN98 k2: min slack 0.3947
+PASS  P1 uniform mean abar = ((1 + rho)^3 / 4)^k for both machines, k = 1..4, all four tilts (stored exact rationals)
+PASS  C4 trap: B32P ghost-stripped (T != 7 removed) is not a closed tree, so the k = 1 certificate claims 21/21 depths while the true ratio dips to 0.936 < 1; the verifier therefore only accepts certificates on closed trees
+PASS  P1 B32 and B32 root 3: k = 1 and k = 2 certified at all 21 depths d = 16..36 for all four tilts; B32P full: 0 at every k and tilt
+PASS  P1 every all-depth k = 1 certified bound sits below the smallest true ratio N_eff(d+1)/N_eff(d) of its variant (closed variants)
+PASS  P2 LCA age split of Omega_5 closes at d = 1..4 for all six (variant, tilt) cases (stored, recomputed sum)
+PASS  P2 calendar: full-period sums for ages j = 2, 3 are identically zero polynomials on B32 and B32P; age 1 is +4096 x(1+x)^2 on B32 and its negative on B32P
+PASS  THM constants: M0 = x(1+x), M1 = 1+x at x = rho^2, abar = (1+rho)^3/4 = mean of M_1(rho) over the 4 letters, V = their variance (all recomputed exactly at rho = 4/7)
+PASS  THM exact: with C* = 12016698667/625000000000 and pi2(F_1) <= 3/10, the k = 1 shell-cap ratio bound (abar - sqrt(C* V))^2 / (M0 + (M1 - M0) 3/10) >= 6/5 (squared form, exact); bound is monotone so the corner is the worst case
+PASS  THM base case and hypotheses on the data (MEASURED, exact rationals): N_eff first >= 13/C* at d0 = 13; (H1) and (H2) hold at every d = 13..36; and the conclusion N_eff(d+1) >= (6/5) N_eff(d) holds there
+PASS  THM induction step on the data: C_2(d) = (3 + Omega_2)/N_eff <= C* at every d >= d0 (exact)
+PASS  C4 B32P full: violates (H1) and its N_eff growth falls below 6/5 (the theorem is not fooled); B32P halo-stripped meets (H1), (H2) and the base case like B32
+      control B52 (walked tree, rho = 4/7), rows (d, N_eff, pi2(F_1), Omega_2): [(6, 30.16, 0.157, 31.9), (9, 185.99, 0.263, 17.13), (12, 897.86, 0.257, -1.27)]
+      control TWIN98 (walked tree, rho = 4/7), rows (d, N_eff, pi2(F_1), Omega_2): [(6, 6.27, 0.712, -1.48), (9, 9.62, 0.705, -1.43), (12, 12.96, 0.696, -1.4)]
+PASS  P3 witness recomputed: residues u mod 2^14 in F_4 with BOTH children in F_4 for some phase: 8 residues over 108 phases, -9 mod 2^14 = 16375 among them; same list as stored
+PASS  P3 cone: every (k, R) tried on both machines stays at tau = 1 (no invariant box below 1)
+PASS  P3 Route 2 drain identity holds on B32 and B32P and the B32 wedge kills every term it should
+PASS  P3 Route 1 is sound but fails: on every variant the change-of-tilt bound sits above the true pi2(F_2), and on B32 it climbs from 0.149 (d = 16) past 1 (d = 35, 36) (stored MEASURED)
+PASS  harness294 blindspot selftest passes (its built-in controls include the 4/2 relay (C1) and 5x+1)
+PASS  namescan411 build556.md: 0 hits
+PASS  no .pyc or __pycache__ inside bootstrap556/
+TOTAL: 30 PASS, 0 FAIL

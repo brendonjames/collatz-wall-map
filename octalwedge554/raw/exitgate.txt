@@ -1,0 +1,13 @@
+Exit gate for Builds 554 and 555 (run 2026-12-19, after both builds finished)
+1. octalwedge554/scripts/verify554.py : 22 PASS, 0 FAIL
+2. circlearc555/scripts/verify555.py  : 20 PASS, 0 FAIL
+3. namescan411 build554.md build555.md: 0 hits each, NAME SCAN CLEAN
+4. harness294/blindspot_harness.py --selftest: SELFTEST PASSED
+5. milestone551/scripts/key71_arena.py --verify --full: KEY 7.1 ARENA: 222/222 passed
+6. Archive 1..553 (every file outside octalwedge554/, circlearc555/ and uploads/): 10,044 files (= 10,006 + 16 in twoplace552 + 22 in drainbridge553)
+   hashed (sha256 + size + mtime) mid-round and after the gate: 0 new, 0 missing, 0 size/mtime/content changes; .pyc count 103 before and after (all pre-existing).
+   No file outside the two new folders has an mtime later than the end of the previous round (drainbridge553/raw/exitgate.txt, 16:23:46 UTC).
+   No .pyc or __pycache__ in octalwedge554/ or circlearc555/.
+7. /tmp binaries (mitm555, tree554, brute554) deleted. The two depth-36 histogram data files (hist_B32.bin, hist_B32P.bin, 543 MB each,
+   sha256 in octalwedge554/raw/hist_sha256.txt) are kept in /tmp scratch for the queued Build 556 and are deleted at the end of that build.
+8. harness294/MASTER_BRIEF_278_551.md untouched (covered by 6). No git commit, no git push.

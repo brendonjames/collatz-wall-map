@@ -1,0 +1,67 @@
+{
+ "A0": 0,
+ "A1_range": {
+  "cases": 393220,
+  "bad": 0,
+  "min_nonzero": 7
+ },
+ "A1_leaf": {
+  "n": 16383,
+  "bad": 0,
+  "bound_bad": 0
+ },
+ "A1_formula": {
+  "B32": {
+   "pairs": 156,
+   "formula_bad": 0,
+   "pytree_bad": 0
+  },
+  "B32P": {
+   "pairs": 156,
+   "formula_bad": 0,
+   "pytree_bad": 0
+  }
+ },
+ "A1_mean": {
+  "cases": 4700,
+  "bad": 0,
+  "reduction_bad": 0
+ },
+ "A1_ghost": {
+  "fixed": true,
+  "depths": true
+ },
+ "A2_lowcols": {
+  "n": 49120,
+  "bad": 0
+ },
+ "A2": {
+  "steps": 196610,
+  "bad": {
+   "digits": 0,
+   "Q": 0,
+   "sum": 0,
+   "S9": 0,
+   "first": 0
+  },
+  "ghost_cols": true
+ },
+ "A2_zero_cols": [
+  [
+   6,
+   0.19022781831582491
+  ],
+  [
+   10,
+   0.2629720008654973
+  ],
+  [
+   14,
+   0.19249152686779705
+  ],
+  [
+   16,
+   0.17469018335569725
+  ]
+ ]
+}

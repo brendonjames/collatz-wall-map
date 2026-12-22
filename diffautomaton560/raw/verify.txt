@@ -1,0 +1,31 @@
+Build 560 verifier (exact integers / Fractions; nothing here uses floats for a decision).
+PASS  records m_2..m_11 re-found by brute force over every y < 2^22 (independent of the cube and the join): True
+PASS  every record m_K, K = 2..75, free-runs at least K steps (direct big-integer y chart)
+PASS  y chart and W chart agree: freerun(y) = 1 + (number of passed W-tests) on all 3074 starts (the first y step is free because 4W - 5 = 3 mod 4)
+PASS  first-difference identity k_t = W_(t+1) - W_t = floor((W_t + 1)/8), W_t = 8 k_t - eps_t, 8 k_(t+1) - 9 k_t = eps_(t+1) - eps_t, k_t mod 8 in {0, 1, 7} whenever step t+1 survives: 3862 steps on records + 3,000 random starts
+PASS  nearest-integer check in exact Fractions: X_t = (8/9)^(n-t) W_n / 8 = (W_t + theta_t)/8 with theta_t in [0, 1), and |X_t - k_t| < 1/8, on 200 orbits, every step
+PASS  2-state (k, eps) transducer rebuilt from the rule "k - eps = 0 (hold) or 7 (switch) mod 8": 7201 transitions on records + 53,000 random starts, mismatches 0; and the death step is exactly the illegal residue
+PASS  stored Stage A transducer audit: 0 mismatches over 19361 steps
+PASS  block valuation law v2(k_t) = 3(L - 1), k_t / 8^(L-1) = 7 (0-block) or 1 (1-block) mod 8, on 1363 closed blocks
+PASS  block-jump law 9^(L_i) q_i + s_i = q_(i+1) 8^(L_(i+1)) on 1289 jumps
+PASS  difference tower 8 D^r_(t+1) - 9 D^r_t = Delta^r eps_t for r = 0..5 on 40 record orbits
+PASS  every one of the 16463 stored corners with free run >= 72 (window y < 2^158) is a cube corner of its mask and free-runs exactly as stored; driver re-check failures 0
+PASS  [0, 2^154) slice reproduces Build 555: [243, 59, 4] = [243, 59, 4]
+PASS  m_72 .. m_75 re-derived from the window equal the archive records
+PASS  m_76 = 40678626095601186589256987226355162186771011095 (2^154.833): free run 76 in the y chart, 1 + 75 in the W chart, 1 + 75 by the transducer alone (all >= 76), and no smaller window start reaches 76
+PASS  m_77 = 46815790096987760337188395144690787746364352759 (2^155.036): free run 78 in the y chart, 1 + 77 in the W chart, 1 + 77 by the transducer alone (all >= 77), and no smaller window start reaches 77
+PASS  m_78 = 46815790096987760337188395144690787746364352759 (2^155.036): free run 78 in the y chart, 1 + 77 in the W chart, 1 + 77 by the transducer alone (all >= 78), and no smaller window start reaches 78
+PASS  m_79 > 2^158: no stored corner free-runs 79 steps
+PASS  universal ceiling: entries e = 1..51 equal Build 555 and the new e = 52 entry is 78 three ways (stored, record ladder, window maximum)
+PASS  R_max(52) = 78 - 52 = 26 from the exhaustive e = 52 shell (free run >= 68 is complete there); stored 26, R_oct(52) = 26
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C2 TWIN98 is rejected: its first differences hit residues [0, 1, 2, 3, 4, 5, 6, 7] mod 8, not just {0, 1, 7}; the transducer has no state for them (TWIN98 keeps the whole circle)
+PASS  C3 ghosts: B32 -5 (W = 0) and -9 (W = -1) are fixed points with k = 0 for ever; B32P 7 (W = 3) is fixed with k = 0; the ladder never counts them (W < 2 is skipped, and 7 is not a B32 fixed point)
+PASS  C4 B32P full is rejected: its ghost y = 7 free-runs for ever (cap 4000 reached), so no finite ceiling or ladder exists
+PASS  C4 B32P ghost-stripped / halo-stripped is rejected: off the ghost and its halo the B32 transducer misreads the B32P free run on 5585 of 19852 random starts
+PASS  C4 B52 is rejected: its first differences break 8 k_(t+1) - 9 k_t in {-1, 0, 1} (multiplier 25, the climb is not a 9/8 arc)
+PASS  namescan411 build560.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside diffautomaton560/
+TOTAL: 29 PASS, 0 FAIL

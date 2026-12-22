@@ -1,0 +1,26 @@
+B1 top-switch cosets. Fix the low switches eps_0..eps_(s-1) (s = d-1-r), let the top r run. The fixed part is L = b + 8^s H (b < 8^s), and every point of the coset is b + 8^s Y,
+   Y = H + P Y0(eps) mod 8^(r+1), P = 9^(-(s+1)) mod 8^(r+1), Y0(eps) = sum eps_k (-8^k 9^(-k)). For b >= 2 the factor x^(S2(b-2)) cancels, so the coset ratio is a function R(P, H) of (P, H) only.
+   The pointwise route needs max over (P, H) of R < tau_1*(0). It cannot hold: pick H = 8^r - P Y0(0) = 8^r (the all-zero top mask lands on q = 1 with an empty low part, weight 1); then
+   R >= 1 / (1 + sum_(eps != 0) x^pop(low_r(8^r + P Y0(eps)))) and that sum is a depth-(r+1) cube sum, which is small. Exact worst case over P of this lower bound, x = rho^2, rho = 4/7:
+   r = 1..6: min over phases P of R(P, 8^r) = [0.9664, 0.9251, 0.8941, 0.8746, 0.9057, 0.9023]  (exact Fractions; r = 5, 6 sample every 64th phase).  So the formal max is >= 0.87 for every r: route B1 fails pointwise.
+B1 cosets that actually occur in the cube (MEASURED, floats; the d = 24, r = 6 witness is re-checked exactly below): max coset ratio at rho = 4/7 and 11/19:
+   B32 : d 12: r1 0.966, r2 0.937, r3 0.787, r4 0.682, r5 0.581, r6 0.537; d 18: r1 1.000, r2 0.996, r3 0.986, r4 0.979, r5 0.909, r6 0.862; d 24: r1 0.966, r2 0.952, r3 0.944, r4 0.940, r5 0.936, r6 0.935
+   B32P: d 12: r1 0.754, r2 0.737, r3 0.724, r4 0.706, r5 0.702, r6 0.698; d 18: r1 0.754, r2 0.731, r3 0.700, r4 0.687, r5 0.669, r6 0.656; d 24: r1 0.754, r2 0.729, r3 0.727, r4 0.720, r5 0.717, r6 0.713
+   exact witness, B32 d = 24, r = 6, low mask 128816: coset ratio = 0.934711 (exact Fraction) > tau_1*(0) = 0.5686
+   Yet the global average is 0.23..0.26: the cosets with q = 1 on their light corner are rare in weight. The route needs the distribution of H over cosets (weighted by x^(S2(b-2))), not a max:
+   pi_d(F_1) = E_(b ~ depth-(s+1) law at tilt x)[R(P_d, H_b)] up to the w = 0 coset. That is a statement about the tilted law of the ancestors mod 8^(r+1) - character energy again.
+B2 reduction of (H1) to a character-energy ceiling (PROVED, pairing inequality): F_1 is one class mod 4, so for any law pi, |pi(F_1) - 1/4| <= sqrt(C_2(pi) * 3/16).
+   Hence pi_d^(rho^2)(F_1) <= tau_1 follows from  C_2(pi_d^(rho^2)) <= (16/3)(tau_1 - 1/4)^2.  tau_1 = 3/10 needs C_2 <= 1/75; tau_1 = 0.5686 needs C_2 <= 0.541.
+   B32  (rho = 4/7): C_2(pi^(rho^2)) at d = 12, 16, 24, 28, 36: [0.07556, 0.00483, 0.00706, 0.00043, 0.00013]; N_eff at tilt rho^2 (Z(rho^2)^2/Z(rho^4)): [39.3, 208.3, 837.8, 3494.8, 16582.5]; max C_2 over d >= 13 = 0.0690; C_2 <= 1/75 from d = 16 on
+   B32P (rho = 4/7): C_2(pi^(rho^2)) at d = 12, 16, 24, 28, 36: [1.22133, 0.98441, 0.98458, 1.2225, 1.29611]; N_eff at tilt rho^2 (Z(rho^2)^2/Z(rho^4)): [2.3, 2.4, 2.4, 2.3, 2.3]; max C_2 over d >= 13 = 1.2961; C_2 <= 1/75 from d = never on
+   So (H1) is the same kind of statement as (H2), one tilt down: a character-energy ceiling for the rho^2-law. On B32 the rho^2-law spreads (N_eff^(rho^2)(36) = 16,583); on B32P it is frozen at about 2.3
+   (the ghost corner holds ~ 0.4 of the mass), and C_2 sits at 1.0..1.3 > 0.541, so the reduction correctly refuses B32P.
+B2 the tilt ladder (PROVED obstruction at rung 2): to keep N_eff^(rho^2) growing by the same k = 1 shell cap one needs (abar(y) - sqrt(C V))^2 > M0 + (M1 - M0) pi^(y^2)(F_1) with y = rho^2.
+   abar(y) = mean of y^pop(c) + y^pop(c+4) = 274625/470596 = 0.5836, abar^2 = 0.3406; M0 = y^2(1+y^2) = 0.1180, M1 = 1 + y^2 = 1.1066.
+   Even at C = 0 this needs pi^(rho^4)(F_1) < 0.2251 < 1/4. Measured on B32: pi^(rho^4)(F_1) at d = 12, 20, 28, 36 = [0.1009, 0.2951, 0.2388, 0.4288]. The k = 1 rung does not carry the second tilt.
+B2 weight-charged cone. Charging popcount does not move the 556 obstruction, because the charge is already in the transfer (child weights x^pop(t)) and the ghost drains for free:
+   at -9 (B32) the letter is c = 0 and the t = 0 child is -9 again: step(-9) = -9, weight x^0. The tax (about 3 bits per octal digit) is paid on the way IN to a ghost neighbourhood, never while sitting in it.
+   n = 14 bits, cap R = 4: residues in F_R whose free child AND fresh child both stay in F_R for some phase: 8 (of 64 in F_R); -9 mod 2^14 = 16375 among them: True
+   n = 17 bits, cap R = 5: residues in F_R whose free child AND fresh child both stay in F_R for some phase: 16 (of 128 in F_R); -9 mod 2^17 = 131063 among them: True
+   On such a residue the cone ratio U/L of F_R is (1 + x)/(1 + x) = 1 at the charged weights: the dual ray "all mass on the ghost cell" certifies that no shell-and-weight cone of finite resolution contracts.
+   What would contract is a bound on HOW MUCH mass sits there, i.e. an equidistribution (character-energy) bound for the ancestor law, which is the reduction above.

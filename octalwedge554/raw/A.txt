@@ -1,0 +1,33 @@
+P0.1 induction y^(s)(T_e) = z_s + P^s sum_(j>=s) t_j 8^(j-s), same letter at every step (P^s = 1 mod 8), z_e = y^(e)(T_e), S_2(T_e) = popcount sum, T_e = 3 mod 4, paid <=> top octal digit nonzero: 1200 random paths (B32, B32P, B52, TWIN98; depth 1..60), failures 0
+P0.2 bijection: for B32, B32P, B52 and e = 1..14 (42 cases) the 2^e tree leaves map onto exactly the survivors of e free steps below 8^e found by residue lifting, and y^(e)(T_e) = z_e on every leaf: True
+P0.3 I_e(x; F_R) = sum over T in S_(e+R) cap [8^(e-1), 8^e) of x^S2(T), coefficient by coefficient against 553 INJ (e = 1..13, every R): 39 depth tables; Z_d(x; F_r) = sum over T in S_(d+r) cap [1, 8^d) against 553 CNT (d = 1..13, r = 0..5): 234 polynomials; all equal: True
+P0.4 brute force over every start T in [1, 8^E) (E = {'B32': 11, 'B32P': 11, 'B52': 11}; no tree, no lifting): the shell counts by (free run - e, popcount) equal 553 INJ exactly on all three machines: True
+P0.5 TWIN98: the induction holds verbatim (letters read from y mod 8 and 9^s = 1 mod 8), so tree leaves are the starts below 8^e whose first e iterates are 3 mod 4; but TWIN98 never halts, so F_R is everything and I_e(F_R) is the whole paid weight for every R (553: R_max = cap at every depth)
+  e  1  R_oct  0  R_max 0  (m_1)  553 exhaustive 0
+  e  2  R_oct  1  R_max 1  (m_3)  553 exhaustive 1
+  e  4  R_oct  1  R_max 1  (553 tree (exhaustive over all 2^e leaves))  553 exhaustive 1
+  e  8  R_oct  3  R_max 3  (m_11)  553 exhaustive 3
+  e 10  R_oct  5  R_max 4  (553 tree (exhaustive over all 2^e leaves))  553 exhaustive 4
+  e 12  R_oct  7  R_max 5  (553 tree (exhaustive over all 2^e leaves))  553 exhaustive 5
+  e 16  R_oct  8  R_max 8  (m_24)  553 exhaustive 8
+  e 20  R_oct 10  R_max 10  (m_30)  553 exhaustive 10
+  e 24  R_oct 11  R_max 11  (r2_35)  553 exhaustive 11
+  e 28  R_oct 13  R_max 13  (m_41)  553 exhaustive 13
+  e 32  R_oct 14  R_max 14  (r2_46)  553 exhaustive 14
+  e 36  R_oct 19  R_max 19  (m_55)  553 exhaustive 19
+  e 37  R_oct 18  R_max 17  (list_54)  553 exhaustive None
+  e 38  R_oct 19  R_max 19  (m_57)  553 exhaustive None
+  e 40  R_oct 20  R_max 20  (m_60)  553 exhaustive None
+  e 44  R_oct 22  R_max 22  (m_66)  553 exhaustive None
+  e 45  R_oct 21  R_max 21  (r2_66)  553 exhaustive None
+  e 48  R_oct 24  R_max 24  (m_72)  553 exhaustive None
+  e 49  R_oct 23  R_max 23  (r2_72)  553 exhaustive None
+E1 R_max(e) exact for every e = 1..49: True; equal to 553's exhaustive count for e = 1..36: True; ladder-side readings agreeing with 553 on e <= 36: 32; R_max = R_oct except at e = [10, 12, 37] (slacks [1, 2, 1])
+E1 universal free-run ceiling: max_(1 <= y < 8^e) freerun(y) = e + R_oct(e): 2^12: 5, 2^24: 11, 2^36: 19, 2^48: 24, 2^60: 30, 2^72: 35, 2^84: 41, 2^96: 46, 2^108: 55, 2^120: 60, 2^132: 66, 2^144: 72, 2^147: 72
+E1 (d, r) = (36, 1): m_37 = 2^73.55 >= 8^24 = 2^72 certifies I_e(F_(37-e)) = 0 for e = 1..24 (and m_37 < 8^25): True; 553 exhaustive: shallowest nonzero term e = 25
+E1 slope law: log2 m_K >= beta K - C0 and m_(e+R) < 8^e give R < (3/beta - 1) e + C0/beta; beta = 1.5: coefficient 1.0000
+E1 slope law: log2 m_K >= beta K - C0 and m_(e+R) < 8^e give R < (3/beta - 1) e + C0/beta; beta = 1.9: coefficient 0.5789
+E1 slope law: log2 m_K >= beta K - C0 and m_(e+R) < 8^e give R < (3/beta - 1) e + C0/beta; beta = 2.0: coefficient 0.5000
+E1 slope law: log2 m_K >= beta K - C0 and m_(e+R) < 8^e give R < (3/beta - 1) e + C0/beta; beta = 2.5: coefficient 0.2000
+E1 slope law: log2 m_K >= beta K - C0 and m_(e+R) < 8^e give R < (3/beta - 1) e + C0/beta; beta = 3.0: coefficient 0.0000
+E1 with beta = 2 the ladder needs C0 = 6.268 (max of 2K - log2 m_K over K <= 72), so R_max(e) < e/2 + 3.134; the measured excess max(R_max - e/2) over e <= 49 is 2.5

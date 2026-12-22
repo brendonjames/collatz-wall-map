@@ -1,0 +1,26 @@
+  run K0 = 27: window y < 2^68, corners 16421, wall 0.1 s, ladder K = 27..33
+  run K0 = 34: window y < 2^82, corners 16638, wall 0.0 s, ladder K = 34..41
+  run K0 = 41: window y < 2^96, corners 16221, wall 0.2 s, ladder K = 41..46
+  run K0 = 48: window y < 2^110, corners 16342, wall 1.2 s, ladder K = 48..55
+  run K0 = 55: window y < 2^122, corners 4208, wall 20.3 s, ladder K = 55..61
+  run K0 = 61: window y < 2^136, corners 16487, wall 193.6 s, ladder K = 61..69
+  run K0 = 21: window y < 2^56, corners 16368, wall 0.0 s, ladder K = 21..28
+  run K0 = 47: window y < 2^106, corners 4025, wall 1.0 s, ladder K = 47..53
+  run K0 = 67: window y < 2^154, corners 1050249, wall 1825.7 s, ladder K = 67..75
+B1 cross-check: the W-chart engine (homogeneous cube mod 8^(K-1), every corner re-run by the branchless step) reproduces the archive's exact m_K for K = 20..72 (53 values): discrepancies 0 []
+B2 m_73 = 459439690290667098762624597509785517104979479  (2^148.3647, free run 74; exact: least y with free run >= 73, certified by the exhaustive window y < 2^154)
+B2 m_74 = 459439690290667098762624597509785517104979479  (2^148.3647, free run 74; exact: least y with free run >= 74, certified by the exhaustive window y < 2^154)
+B2 m_75 = 2438809037556692686299551550812367980874979067  (2^150.7729, free run 75; exact: least y with free run >= 75, certified by the exhaustive window y < 2^154)
+B2 lower bound: no y < 2^154 free-runs 76 steps, so m_76 > 2^154
+    K 73: runners-up below 2^154: 243 starts; log2 of the first few: [148.365, 148.535]
+    K 74: runners-up below 2^154: 59 starts; log2 of the first few: [148.365, 149.559, 149.574, 149.809, 150.089, 150.156]
+    K 75: runners-up below 2^154: 4 starts; log2 of the first few: [150.773, 153.286, 153.559, 153.965]
+B3 universal ceiling max_(1 <= y < 8^e) freerun(y), e = 1..51 (exact; y < 8^51 = 2^153 sits inside the exhaustive window y < 2^154):
+    e 1: 1  e 2: 3  e 3: 5  e 4: 5  e 5: 7  e 6: 9  e 7: 10  e 8: 11  e 9: 15  e 10: 15
+    e 11: 19  e 12: 19  e 13: 19  e 14: 21  e 15: 23  e 16: 24  e 17: 25  e 18: 26  e 19: 28  e 20: 30
+    e 21: 32  e 22: 33  e 23: 35  e 24: 35  e 25: 37  e 26: 39  e 27: 39  e 28: 41  e 29: 43  e 30: 44
+    e 31: 46  e 32: 46  e 33: 49  e 34: 51  e 35: 51  e 36: 55  e 37: 55  e 38: 57  e 39: 58  e 40: 60
+    e 41: 62  e 42: 63  e 43: 64  e 44: 66  e 45: 66  e 46: 69  e 47: 70  e 48: 72  e 49: 72  e 50: 74
+    e 51: 75
+B4 shell e = 50 ([2^147, 2^150)): m_74 = 2^148.36 lies in it, so R_max(50) = R_oct(50) = 24: True
+B4 shell e = 51 ([2^150, 2^153)): m_75 = 2^150.77 lies in it, so R_max(51) = R_oct(51) = 24: True

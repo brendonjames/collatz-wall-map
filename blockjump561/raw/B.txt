@@ -1,0 +1,16 @@
+B0 input big69_deep72.json.gz: K0 = 69, n = 204 bits, window W < 2^159 (y < 2^161), corners returned 8390443, failed driver re-checks 0, ghost W = 0 listed True, engine wall 4712.7 s
+   engine line: K 69 n 204 Hh 30 L 38 Bexp 159 hits 8390443 cand 8391401 build 53.3 join 4654.6 QB 58 BB 28 maxbucket 20
+   free-run histogram of every non-ghost corner (each re-checked in big integers by the driver): {'69': 6293853, '70': 1572828, '71': 392815, '72': 98234, '73': 24585, '74': 6050, '75': 1566, '76': 387, '77': 91, '78': 22, '79': 8, '80': 3}
+B1 every corner with free run >= 72 (130946 of them) re-verified four ways in big integers: y chart = recorded free run, cube corner of its mask, W chart, and the block chart
+   (reduced block-jump equation, block arithmetic only); y-chart minus W-chart count is always [1] (the free first y step), block chart = W chart on every corner: True
+B2 slice [0, 2^158), counts with free run exactly f, against Build 560's exhaustive window: 72: 12292 (12292), 73: 3139 (3139), 74: 789 (789), 75: 187 (187), 76: 44 (44), 77: 10 (10), 78: 2 (2), 79: 0 (0). Match: True
+   m_72 .. m_78 re-derived from the new window equal the archive records: True
+B3 record minimizers beyond m_78 inside the exhaustive window y < 2^161:
+   m_79 = 570406097452873351190171963131646762931478509563  (log2 158.6426, W = 142601524363218337797542990782911690732869627392, free run exactly 79; starts in window with fr >= 79: 11)  [COMPUTER-ASSISTED]
+   m_80 = 2106999183731452544743782705174244712667483734007  (log2 160.5277, W = 526749795932863136185945676293561178166870933503, free run exactly 80; starts in window with fr >= 80: 3)  [COMPUTER-ASSISTED]
+   m_81 > 2^161: no start in the window free-runs 81 steps  [COMPUTER-ASSISTED]
+B4 universal ceiling C(e) = max_(1 <= y < 8^e) freerun(y): entries e = 1..52 re-derived from the extended ladder: True; new entry C(53) (y < 2^159) = 79 (window maximum: 79)  [COMPUTER-ASSISTED]
+B5 R_oct(53) = max(K - 53 : m_K < 8^53) = 26 (K = 79, m_K at 2^158.64, inside the shell [8^52, 8^53): True); direct shell search on [2^156, 2^159) (exhaustive for free run >= 69): max free run 79, so R_max(53) = 26, slack 0  [COMPUTER-ASSISTED]
+   free-run histogram (>= 72) inside the e = 53 shell: {72: 21522, 73: 5450, 74: 1335, 75: 331, 76: 72, 77: 16, 78: 2, 79: 1}
+   R_max tail: 50 -> 24, 51 -> 24, 52 -> 26, 53 -> 26
+B6 ladder tail log2 m_K: 70: 140.65, 71: 142.60, 72: 142.60, 73: 148.36, 74: 148.36, 75: 150.77, 76: 154.83, 77: 155.04, 78: 155.04, 79: 158.64, 80: 160.53; log2 m_K / K at the top = 2.007

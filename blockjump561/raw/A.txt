@@ -1,0 +1,49 @@
+A1 Lambda(L) = (9^L - 1)/8 = 1 + 9 + ... + 9^(L-1) (PROVED). Mod 8 every 9^j is 1, so Lambda(L) = L mod 8. For the valuation write 9^L - 1 = (1 + 8)^L - 1 = 8L + C(L,2) 64 + ...;
+   for j >= 2 the term C(L, j) 8^j has v2 >= v2(L) - v2(j) + 3j > v2(L) + 3 (because v2(j) < 3j - 3 for j >= 2), so v2(9^L - 1) = 3 + v2(L) and v2(Lambda(L)) = v2(L) EXACTLY.
+   checked L = 1..4096: True
+A1 reduced block-jump equation (PROVED). Every closed block has q_i = -s_i mod 8 (Build 560), so u_i = (q_i + s_i)/8 is an integer. With q_i = 8u_i - s_i and q_(i+1) = 8u_(i+1) + s_i in
+   9^(L_i) q_i + s_i = q_(i+1) 8^(L_(i+1)):  8 * 9^L u - s (9^L - 1) = 8^(L') (8u' + s), and dividing by 8:
+      9^(L_i) u_i - s_i Lambda(L_i) = 8^(L_(i+1) - 1) (8 u_(i+1) + s_i).
+   Also: the k-value at the start of block i+1 is (9^(L_i) q_i + s_i)/8 = 9^(L_i) u_i - s_i Lambda(L_i) =: N_i. So N_i IS the next block's opening k, and the reduced equation is the valuation law read at the next block.
+   audited on every record orbit K = 2..78 (77 orbits): 1468 closed blocks with q = -s mod 8: True; 1391 consecutive jumps satisfy the reduced equation and the sign flip: True
+   u_i = 0 exactly when q_i = 1 and s_i = -1, i.e. a block of ones that opens at k = 8^(L-1) (PROVED: u = (q + s)/8 = 0). The prompt expected this only at a length-1 flat entry; the records show it
+   5 times, always in block 0 or 1 of a short record (K <= 7): (K, block, L, k) = (2, 0, 1, 1), (3, 0, 1, 1), (4, 1, 2, 8), (5, 1, 2, 8), (7, 1, 4, 512). All of that shape: True.
+   After a u = 0 block the next one has u' = (Lambda(L) + 8^(L'-1))/8^(L') > 0, so it never happens twice running; past the first two blocks every record has u_i >= 1 (MEASURED).
+A2 mod-8 gate (PROVED). Reduce the reduced equation mod 8 with 9 = 1 and Lambda(L) = L:
+   next length 1  <=>  N = s mod 8  <=>  u_i = s_i (L_i + 1) mod 8, and then u_(i+1) = (N - s)/8;
+   next length >= 2  <=>  N = 0 mod 8  <=>  u_i = s_i L_i mod 8, AND v2(N) = 3(L_(i+1) - 1) AND N / 8^(L_(i+1)-1) = s mod 8. Any other u_i mod 8 (6 of 8 classes) dies on the first step of block i+1.
+   audited: next length 1 on 758 jumps, gate class correct on 758; next length >= 2 on 633 jumps, all three conditions on 633
+A2 valuation lock, corrected (PROVED). If L_(i+1) >= 2 then v2(9^L u - s Lambda(L)) = 3(L' - 1) with v2(Lambda) = v2(L). Ultrametric: if v2(u) != v2(L) the valuation is min(v2 u, v2 L). So:
+   v2(L) < 3(L'-1)  =>  v2(u_i) = v2(L_i) exactly;   v2(L) > 3(L'-1)  =>  v2(u_i) = 3(L'-1) exactly;   v2(L) = 3(L'-1)  =>  v2(u_i) >= v2(L_i).
+   The prompt's version ("v2(L) != 3(L'-1) gives v2(u) = v2(L)") misses the middle case, which needs v2(L) >= 4, i.e. L >= 16. For every L <= 7 (and every block seen so far) the first case holds,
+   and there the gate alone already says it: u = s L mod 8 with v2(L) <= 2 fixes v2(u) = v2(L).
+   audited on 633 jumps with next length >= 2: True; cases seen {"vL<3(L'-1)": 633}
+A2 per-block measure law (PROVED). For fixed (L_i, s_i), "next block has length exactly L'" is the single congruence 9^L u - s Lambda = s 8^(L'-1) mod 8^(L'), and 9^L is a unit mod 8^(L'),
+   so it is ONE residue class of u mod 8^(L'): 2-adic measure 8^(-L'). The classes for different L' are disjoint, so P(block i+1 closes) = sum_(L' >= 1) 8^(-L') = 1/7: 6/7 of survivors die per switch.
+   exact count over all u mod 8^4, L = 1..8, s = +-1: exactly 8^(4 - L') residues give next length L' (L' = 1..4) in every case: True
+   Independence (PROVED): on the class u = c mod 8^(L'), u = c + 8^(L') v gives u' = u'(c) + 9^L v, so u' is again uniform on Z_2. Block lengths are i.i.d. with P(L' = l) = 8^(-l) per block,
+   and a chain of B closed blocks with lengths (l_1..l_B) has measure 8^(-(l_1 + ... + l_B)) = 8^(-steps).
+   Bit accounting (PROVED): 8^(-L) = 4^(-L) * 2^(-L). The 4^(-L) is the usual one-in-four survival per step; the 2^(-L) pays for naming the letters (this block's word is fixed). Summing 8^(-K) over all
+   2^K letter words of length K gives 4^(-K): exactly the archive's survival rate. Per closed block: E[L | closed] = sum l 7 8^(-l) = 8/7 steps, at a cost of log2 7 = 2.807 bits per block.
+   Conditioned on surviving K steps, every word has the SAME measure 8^(-K), so the word is uniform among the 2^(K-1) compositions: interior block lengths should look like fair-coin runs, P(l) = 2^(-l).
+   MEASURED on record orbits (interior closed blocks, first block excluded): P(1) = 0.545 vs 2^-1 = 0.500, P(2) = 0.205 vs 2^-2 = 0.250, P(3) = 0.124 vs 2^-3 = 0.125, P(4) = 0.069 vs 2^-4 = 0.062, P(5) = 0.030 vs 2^-5 = 0.031, P(6) = 0.017 vs 2^-6 = 0.016 (1391 blocks)
+   The record words look like fair-coin runs, not like the unconditioned 7*8^(-l) law (0.875, 0.109, ...): survival conditioning flips the per-block law into a uniform word, exactly as the measure identity says.
+   u_i mod 8 on records: {0: 6, 1: 182, 2: 309, 3: 184, 4: 135, 5: 141, 6: 332, 7: 174}; v2(u_i): {0: 681, 1: 641, 2: 135, 3: 1, 4: 2, 5: 3}
+A3 B-block unrolled identity (PROVED by induction; the prompt's exponents are shifted, this is the corrected form):
+   q_(B+1) 8^(L_2 + ... + L_(B+1)) = 9^(L_1 + ... + L_B) q_1 + s_1 sum_(i=1..B) (-1)^(i-1) 9^(L_(i+1) + ... + L_B) 8^(L_2 + ... + L_i).
+   (B = 1 is the jump law itself: 9^(L_1) q_1 + s_1 = q_2 8^(L_2). The prompt's 8^(L_1 + ... + L_i) and 8^(L_1 + ... + L_(B+1)) fail already at B = 1.)
+   checked on every chain of B = 1..6 consecutive closed blocks in every record orbit: 7258 chains: True
+A4 no eternal positive orbit with an eventually periodic block pattern (PROVED). Suppose from block i0 on the lengths repeat with period p (take p even so the signs repeat too).
+   The reduced map u -> u' = (9^L u - s Lambda(L) - s 8^(L'-1)) / 8^(L') composes over one period to u -> (9^M u + c) / 8^M, M = L_1 + ... + L_p, c an integer. Its fixed point f = c/(8^M - 9^M) is
+   rational, and u_(i0 + n p) - f = (9/8)^(M n) (u_(i0) - f). Multiply by the denominator D of f: D(u_(i0+np) - f) is an integer for every n, and it equals 9^(Mn) D (u_(i0) - f) / 8^(Mn), so 8^(Mn)
+   divides the fixed integer D (u_(i0) - f) for every n: it is 0. Hence u_(i0 + np) = u_(i0) for all n. But k climbs strictly once k >= 2 (Build 560) and q = k / 8^(L-1) at the same phase
+   of the pattern then strictly increases, so u cannot repeat. The only way out is k <= 1 for ever, i.e. bounded W: the ghosts. So eventually periodic block patterns, including eventually constant
+   L_i = L, never carry an eternal positive orbit. (The archive already had periodic and bounded-switch words dead in the letter picture; this is the same wall seen through the block map.)
+   illustration: fixed points of all period-2 and period-4 patterns with lengths <= 4 (544 patterns): nonnegative integers among them: 0; every f lies in [-0.125, 0.125], strictly between -1 and 1, zero among them: False, so no fixed point is even an integer: the periodic orbits live in the 2-adics only.
+A5 controls:
+   B32P (W-chart 8W' = 9W - 3 eps, survive iff W = 0 or 3 mod 8): the B32 block valuation law fails on 18403 of 18403 closed B32P blocks; its letter-1 step carries -3, so the jump law has
+   kicks of size 3, the gate classes shift, and the ghost W = 3 sits at k = 0 inside a 1-block that never closes. The reduced law is B32-specific. B32P ghost-stripped and halo-stripped orbits are
+   B32P orbits, so the same failures apply to them.
+   TWIN98: 3 is a positive fixed point (step(3) = 3): k = 0 for ever at a positive start, so no block ever closes and the u-map never runs; the 1/7 law needs the arc 1/9 < 1/8 that TWIN98 lacks.
+   B52 (multiplier 25): 25^L q + s replaces 9^L q + s and Lambda_25(L) = (25^L - 1)/8 = 3L mod 8, so the gate classes move (u = 3sL mod 8); the 1/7 count survives (25 is a unit) but the
+   valuation law changes: v2(Lambda_25(L)) = v2(L) + v2(3) = v2(L) holds too, so B52 passes this algebra. What separates B52 is the real place (growth 25/8 per step), not the 2-adic block map. checked Lambda_25 = 3L mod 8 for L <= 64: True

@@ -1,0 +1,13 @@
+Exit gate for Build 556 (run 2026-12-19, after the build finished)
+1. bootstrap556/scripts/verify556.py : 30 PASS, 0 FAIL (raw/verify.txt; includes the harness selftest and the name scan)
+2. namescan411 bootstrap556/build556.md : 0 hits, NAME SCAN CLEAN
+3. harness294/blindspot_harness.py --selftest : SELFTEST PASSED (inside verify556)
+4. milestone551/scripts/key71_arena.py --verify --full : KEY 7.1 ARENA: 222/222 passed
+5. Archive 1..553 (every file outside octalwedge554/, circlearc555/, bootstrap556/ and uploads/): 10,044 files hashed (sha256 + size + mtime)
+   against the round-2 post-gate snapshot, before and after the arena run: 0 new, 0 missing, 0 changed; .pyc count 103 (all pre-existing).
+   octalwedge554/ and circlearc555/: no file with an mtime later than their own exit gate (18:19:32 UTC, end of round 2); no .pyc or __pycache__.
+   bootstrap556/: no .pyc or __pycache__.
+6. /tmp cleanup: binaries shells556, tree556, lca556 deleted; scratch histograms hist_B32.bin, hist_B32P.bin (554's depth-36, hashes in
+   octalwedge554/raw/hist_sha256.txt) and hist_B32_r3.bin, hist_B32P_r3.bin (hashes in raw/scratch_sha256.txt) deleted; the 60 MB k = 4 profiles deleted
+   (hashes in raw/scratch_sha256.txt); /tmp/s555 and /tmp/s556 removed entirely.
+7. harness294/MASTER_BRIEF_278_551.md untouched (covered by 5). No git commit, no git push.

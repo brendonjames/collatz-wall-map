@@ -1,0 +1,10 @@
+Exit gate for Builds 561 and 562 (run 2026-12-20, after both builds finished)
+1. blockjump561/scripts/verify561.py : 26 PASS, 0 FAIL;  carrytransducer562/scripts/verify562.py : 24 PASS, 0 FAIL (each writes its raw/verify.txt; both run the harness selftest, controls C1-C4 and the name scan)
+2. namescan411 build561.md, build562.md and every raw prose report (A.txt, B.txt of both builds): 0 hits, NAME SCAN CLEAN
+3. harness294/blindspot_harness.py --selftest : SELFTEST PASSED (inside both verifiers)
+4. milestone551/scripts/key71_arena.py --verify --full : KEY 7.1 ARENA: 222/222 passed
+5. Archive 1..560 (every file outside blockjump561/, carrytransducer562/ and uploads/): 10,189 files hashed (sha256 + size + mtime) before the round
+   and after the arena run: 0 new, 0 missing, 0 changed; .pyc count 103 (all pre-existing). No .pyc or __pycache__ in blockjump561/ or carrytransducer562/.
+6. /tmp cleanup: the mitm561 binary and all scratch (the 8.39-million-corner run output, logs, snapshots, probe scripts) removed with /tmp/s561.
+   The window the verifier reads is archived as blockjump561/raw/big69_deep72.json.gz (every corner with free run >= 72, 130,946 of them, plus the run header).
+7. harness294/MASTER_BRIEF_278_551.md untouched (covered by 5). No git commit, no git push.

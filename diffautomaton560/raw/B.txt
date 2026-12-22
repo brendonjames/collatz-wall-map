@@ -1,0 +1,20 @@
+B0 input big68.json: K0 = 68, n = 201 bits, window W < 2^156 (y < 2^158), corners returned 4191508, failed re-checks 0, ghost W = 0 listed True, engine wall 2718.9 s
+   free-run histogram of every non-ghost corner (each one re-checked in big integers by the driver): {'68': 3143699, '69': 785892, '70': 196349, '71': 49104, '72': 12292, '73': 3139, '74': 789, '75': 187, '76': 44, '77': 10, '78': 2}
+B1 every corner with free run >= 70 (261916 of them) re-verified three ways plus the transducer, in big integers:
+   (y chart) y = 4W - 5 and y = 3 mod 4 steps of (9y+5)/8, (9y+9)/8 give exactly the recorded free run; (cube) the mask is the corner sum eps_t g_t mod 8^(K0-1) = W; all: True
+   (W chart) surviving W-tests minus y-chart free run takes the values [-1] (expected [-1]: y = 4W - 5 is 3 mod 4 for every W, so the first y step is free and the W-tests count the rest); (transducer) transducer count minus W-chart count takes [0] (expected [0])
+   all four ways agree on every deep corner: True
+B2 slice [0, 2^154): free run >= 73: 243 (555: 243), >= 74: 59 (555: 59), >= 75: 4 (555: 4). Match: True
+   the four >= 75 starts below 2^154 at log2 y = 150.77 (fr 75), 153.29 (fr 75), 153.56 (fr 75), 153.97 (fr 75)
+   the window also re-derives m_70 .. m_75 exactly as in the archive: True
+B3 new record minimizers inside the exhaustive window y < 2^158:
+   m_76 = 40678626095601186589256987226355162186771011095  (log2 154.8330, W = 10169656523900296647314246806588790546692752775, free run exactly 76; y chart 76, W chart 75, transducer 75; starts in window with fr >= 76: 56)  [COMPUTER-ASSISTED]
+   m_77 = 46815790096987760337188395144690787746364352759  (log2 155.0357, W = 11703947524246940084297098786172696936591088191, free run exactly 78; y chart 78, W chart 77, transducer 77; starts in window with fr >= 77: 12)  [COMPUTER-ASSISTED]
+   m_78 = 46815790096987760337188395144690787746364352759  (log2 155.0357, W = 11703947524246940084297098786172696936591088191, free run exactly 78; y chart 78, W chart 77, transducer 77; starts in window with fr >= 78: 2)  [COMPUTER-ASSISTED]
+   m_79 > 2^158 (no start in the window free-runs 79 steps)  [COMPUTER-ASSISTED]
+B4 universal ceiling max_(1 <= y < 8^e) freerun(y): the record ladder re-derives every archived entry e = 1..51: True; new entry e = 52 (y < 2^156): 78 (read straight off the window: 78)  [COMPUTER-ASSISTED]
+B5 paid-injection support: R_oct(52) = max(K - 52 : m_K < 8^52) = 26 (K = 78, m_K at 2^155.04); record inside the shell [8^51, 8^52): True
+   direct shell search on [2^153, 2^156) from the window (exhaustive for free run >= 68): max free run 78, so R_max(52) = 26, slack R_oct - R_max = 0  [COMPUTER-ASSISTED]
+   R_max table tail: 50 -> 24, 51 -> 24, 52 -> 26
+   free-run histogram (>= 70) inside the e = 52 shell: {70: 42918, 71: 10759, 72: 2658, 73: 644, 74: 171, 75: 40, 76: 8, 77: 3, 78: 1}
+B6 ladder tail log2 m_K: 60: 117.31, 61: 121.95, 62: 122.59, 63: 124.94, 64: 128.79, 65: 129.10, 66: 129.64, 67: 135.18, 68: 135.18, 69: 135.18, 70: 140.65, 71: 142.60, 72: 142.60, 73: 148.36, 74: 148.36, 75: 150.77, 76: 154.83, 77: 155.04, 78: 155.04; log2 m_K / K at the top = 1.988

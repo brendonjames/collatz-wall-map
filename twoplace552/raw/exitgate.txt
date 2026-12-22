@@ -1,0 +1,10 @@
+Exit gate for Builds 552 and 553 (run 2026-12-19, after both builds finished)
+1. twoplace552/scripts/verify552.py   : TOTAL 24 PASS, 0 FAIL
+2. drainbridge553/scripts/verify553.py: TOTAL 30 PASS, 0 FAIL
+3. namescan411 build552.md build553.md: twoplace552/build552.md: 0 hits drainbridge553/build553.md: 0 hits NAME SCAN CLEAN 
+4. harness294/blindspot_harness.py --selftest: SELFTEST PASSED
+5. milestone551/scripts/key71_arena.py --verify --full: KEY 7.1 ARENA: 222/222 passed
+6. Archive 1..551 (every file outside twoplace552/, drainbridge553/ and uploads/): 10,006 files hashed (sha256 + size + mtime) before the builds and after the gate:
+   0 new, 0 missing, 0 size/mtime changes, 0 content changes; .pyc count 103 before and 103 after (all pre-existing).
+7. /tmp scratch (binaries tree553 and the rebuilt tree512, engine .bin outputs, logs) deleted after this record was written.
+8. harness294/MASTER_BRIEF_278_551.md untouched (covered by 6). No git commit, no git push.

@@ -1,0 +1,2 @@
+3b911852ac2a30fe35288b93b14533686d2e026b7963bad9d4d370d629e4e6ce  hist_B32.bin  (HIST[d][u mod 2^14][S], u64 little-endian, d = 0..36, S = 0..111)
+1c8c1e2ff58bcc8ec120029715b48f3d5de1e8bd415aab1eeca244ee89845099  hist_B32P.bin  (HIST[d][u mod 2^14][S], u64 little-endian, d = 0..36, S = 0..111)

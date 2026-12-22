@@ -1,0 +1,11 @@
+Exit gate for Builds 559 and 560 (run 2026-12-20, after both builds finished)
+1. jointtilt559/scripts/verify559.py : 23 PASS, 0 FAIL;  diffautomaton560/scripts/verify560.py : 29 PASS, 0 FAIL (each writes its raw/verify.txt; both include the harness selftest, controls C1-C4 and the name scan)
+2. namescan411 build559.md, build560.md and every raw prose report (A.txt, B.txt of both builds): 0 hits, NAME SCAN CLEAN
+3. harness294/blindspot_harness.py --selftest : SELFTEST PASSED (inside both verifiers)
+4. milestone551/scripts/key71_arena.py --verify --full : KEY 7.1 ARENA: 222/222 passed
+5. Archive 1..558 (every file outside jointtilt559/, diffautomaton560/ and uploads/): 10,154 files hashed (sha256 + size + mtime) before the round
+   and after the arena run: 0 new, 0 missing, 0 changed; .pyc count 103 (all pre-existing). No .pyc or __pycache__ in jointtilt559/ or diffautomaton560/.
+6. /tmp cleanup: binaries mitm555, walk559, shellk559 deleted with all scratch (walker and profile outputs, the 46 MB K0 = 68 corner list, snapshots) by removing /tmp/s559.
+   The C outputs the verifiers read are archived gzipped in the build raw/ folders (559: raw/walk, raw/prof, raw/sub; 560: raw/big68_deep72.json.gz).
+   p559a.py / p559b.py take a SCRATCH folder of the uncompressed walker and profile files; gunzip raw/walk, raw/prof and raw/sub into one folder to re-run them.
+7. harness294/MASTER_BRIEF_278_551.md untouched (covered by 5). No git commit, no git push.

@@ -1,0 +1,28 @@
+A1 the two-scalar induction curve (PROVED; exact rationals, rounded in the safe direction). With abar = (1+rho)^3/4, V = uniform variance of M_1(rho) over the 4 letters, M0 = x(1+x), M1 = 1+x at x = rho^2:
+   if pi_d^(rho^2)(F_1) <= tau and C_2(pi_d^(rho)) <= C*(tau, kappa) := (abar - sqrt(kappa (M0 + (M1 - M0) tau)))^2 / V, then N_eff(d+1)/N_eff(d) >= kappa and Z_(d+1)(rho)/Z_d(rho) >= gamma = sqrt(kappa (M0 + (M1-M0) tau)).
+   (H1) itself can be traded for a character-energy ceiling one tilt down (Build 557 B2): pi^(rho^2)(F_1) <= tau  <=  C_2(pi^(rho^2)) <= c1(tau) = (16/3)(tau - 1/4)^2.
+   rho 4/7   tau 1/4   (c1 = 0.0000):  kappa 21/20: C* = 0.13471 gamma >= 0.8303;  kappa 11/10: C* = 0.09970 gamma >= 0.8498;  kappa 6/5: C* = 0.04691 gamma >= 0.8876
+   rho 4/7   tau 3/10  (c1 = 0.0133):  kappa 21/20: C* = 0.08651 gamma >= 0.8580;  kappa 11/10: C* = 0.05815 gamma >= 0.8782;  kappa 6/5: C* = 0.01923 gamma >= 0.9173
+   rho 4/7   tau 7/20  (c1 = 0.0533):  kappa 21/20: C* = 0.04996 gamma >= 0.8849;  kappa 11/10: C* = 0.02851 gamma >= 0.9058;  kappa 6/5: C* = 0.00399 gamma >= 0.9460
+   rho 4/7   tau 2/5   (c1 = 0.1200):  kappa 21/20: C* = 0.02402 gamma >= 0.9111;  kappa 11/10: C* = 0.00975 gamma >= 0.9325;  kappa 6/5: infeasible
+   rho 4/7   tau 1/2   (c1 = 0.3333):  kappa 21/20: C* = 0.00055 gamma >= 0.9612;  kappa 11/10: infeasible;  kappa 6/5: infeasible
+   rho 4/7   tau 11/20 (c1 = 0.4800):  kappa 21/20: infeasible;  kappa 11/10: infeasible;  kappa 6/5: infeasible
+   rho 11/19 tau 1/4   (c1 = 0.0000):  kappa 21/20: C* = 0.14885 gamma >= 0.8384;  kappa 11/10: C* = 0.11127 gamma >= 0.8581;  kappa 6/5: C* = 0.05407 gamma >= 0.8963
+   rho 11/19 tau 3/10  (c1 = 0.0133):  kappa 21/20: C* = 0.09822 gamma >= 0.8657;  kappa 11/10: C* = 0.06732 gamma >= 0.8861;  kappa 6/5: C* = 0.02407 gamma >= 0.9255
+   rho 11/19 tau 7/20  (c1 = 0.0533):  kappa 21/20: C* = 0.05915 gamma >= 0.8923;  kappa 11/10: C* = 0.03520 gamma >= 0.9132;  kappa 6/5: C* = 0.00642 gamma >= 0.9539
+   rho 11/19 tau 2/5   (c1 = 0.1200):  kappa 21/20: C* = 0.03064 gamma >= 0.9180;  kappa 11/10: C* = 0.01389 gamma >= 0.9396;  kappa 6/5: C* = 0.00005 gamma >= 0.9814
+   rho 11/19 tau 1/2   (c1 = 0.3333):  kappa 21/20: C* = 0.00195 gamma >= 0.9674;  kappa 11/10: infeasible;  kappa 6/5: infeasible
+   rho 11/19 tau 11/20 (c1 = 0.4800):  kappa 21/20: infeasible;  kappa 11/10: infeasible;  kappa 6/5: infeasible
+A1 per-step floor (PROVED): min over the letter of M_1(u; rho) = rho^2 (1 + rho) = 176/343 = 0.5131 (c = 3), so Z_(e+1)(rho) >= 0.5131 Z_e(rho) at every depth, unconditionally.
+A1 the weak form of (H2) (PROVED, it is all the induction uses): C_2(d) <= C* is the same as Omega_2(d) <= C* N_eff(d) - 3, and under the induction N_eff(d) >= N_eff(d0) kappa^(d - d0), so
+   (H2')  Omega_2(d) <= C* N_eff(d0) kappa^(d - d0) - 3  for every d >= d0  is enough. The allowance grows exponentially; Omega_2 = O(1) is never needed.
+   B32 rho 4/7, tau 3/10, kappa 6/5, d0 = 13: (d, allowance, measured Omega_2) = [(13, 17.0, 1.99), (16, 31.5, -2.39), (20, 68.6, -1.42), (24, 145.5, -0.19), (30, 440.5, -2.75), (36, 1321.2, -2.81)]
+A2 sibling law (PROVED). The two children inputs differ by 4 9^e = 4 mod 8, so one is 3 mod 8 and the other 7 mod 8. On B32 the image difference is (9^(e+1) + 1)/2 = 1 mod 4 when the
+   letter-c child is 3 mod 8, and (9^(e+1) - 1)/2 = 0 mod 4 when it is 7 mod 8. On B32P (branch -7) it is (9^(e+1) - 3)/2 = 3 mod 4 when the letter-c child is 3 mod 8, and (9^(e+1) + 3)/2 = 2 mod 4 when it is 7 mod 8. And n0 = z + c mod 8, so the case is set by z mod 8.
+   checked for every z < 4096 and e = 0..40 with big integers: B32 True, B32P True
+A2 age-1 collision in closed form (PROVED from the sibling law). With c = (3 - z) mod 4 and the two leaves weighted rho^pop(c), rho^pop(c+4):
+   B32:  D_1^(2)(z) = rho^(2 pop(c) + 1) (4 [z + c = 7 mod 8] - 1)  (3 when the siblings collide mod 4, -1 when they differ by 1);   B32P:  D_1^(2)(z) = -rho^(2 pop(c) + 1) always (they never collide).
+   Uniform average over z mod 8: B32 +rho(1 + rho^2)^2/4, B32P -rho(1 + rho^2)^2/4. That is the sign of the age-1 calendar of Build 556, now in closed form.
+A2 two-real-component split (PROVED identity, checked exactly at every d = 1..36 on both machines against the stored C_2): C_2 = (E(-1)^z)^2 + 2 (E cos(pi z/2))^2 + 2 (E sin(pi z/2))^2: True
+A2 one-step kernel. A node at z sends K_h(z) = rho^pop(c) i^(h z0) (1 + rho i^(h delta)) to the character h of the next level, with delta in {0, 1} (B32) fixed by z mod 8. So |K_h| depends only on z mod 8,
+   but |K_h| / M_1 = |1 + rho i^(h delta)| / (1 + rho) equals 1 whenever delta = 0. The one-step transfer has no contraction at all on the delta = 0 class; Mechanism 1 must use k steps.

@@ -1,0 +1,31 @@
+[PASS] engine B32: depth 36, overflow flag 0
+[PASS] engine B32P: depth 36, overflow flag 0
+[PASS] engine TWIN98: depth 32, overflow flag 0
+[PASS] engine B52: depth 21, overflow flag 0
+[PASS] node totals: depth d holds exactly 2^d nodes on every machine and depth
+[PASS] fresh pure-Python tree to depth 14 on B32, B32P, B52, TWIN98 reproduces every CNT and INJ entry exactly
+[PASS] cross-check: Build 512's tree512 (rebuilt into /tmp from its read-only source, then deleted) agrees with tree553 on every CNT and INJ count, B32 and B32P, depth 0..30 (512's cap r = 40 folded)
+[PASS] height ceiling: exhaustive max image <= extremal-branch recurrence at every depth, four machines
+[PASS] closed form: Y(e) <= 9^e + 8(9/8)^e - 9 <= 2 9^e for e = 1..200 (exact Fractions)
+[PASS] B32 max image is within 10^-4 of 9^e for every e = 5..36 (exact integers; 0.94 at e = 2): the ceiling is attained to 4 digits
+[PASS] m_R for R <= 10 by brute force over y < 2^21 agrees with the index used in the wedge (least start with free run >= R)
+[PASS] index match: every depth-d node with free run exactly r >= 1 has image >= m_r (d <= 36, r <= 72)
+[PASS] zero wedge: no paid node at depth e <= 36 has free run >= Rwall(e) = least R with m_R > Ymax(e) (0 violations)
+[PASS] wedge certified through e = 46 (Ymax(46) < 2^148 < m_73), Rwall(46) = 73, and e = 47 is past the ladder
+[PASS] measured support line: R_max(e) <= e/2 + 2.5 on B32 and B32P (e = 2..36) and e/2 + 1.5 on B52
+[PASS] drain recursion and its telescoped form, exact integer polynomials, B32 / B32P / B52: 5952 pairs, 0 failures
+[PASS] TWIN98 control: the recursion fails (2048 pairs), because TWIN98 has no gate (every node eternal, only coin-0 nodes have an unpaid child)
+[PASS] fresh: Z_(d+1)(F_r) = Z_d(F_(r+1)) + I_(d+1)(F_r) at x = 16/49 for d = 5, 17, 30, 35 and r = 0..6 (B32 and B32P)
+[PASS] B32P: the only paid landing on the eternal cell is depth 1 (node 7 = step(0 + 7), weight x^3); 7 then runs unpaid at every depth
+[PASS] B32P: c_1(R) = 4^R x^2 exactly (x4 per shell, R = 1..64), and every drain sum carries the constant e = 1 term x^3
+[PASS] B32 peak c_e(R): 3.9379 at [27, 6] (x = 1/4; Build 514 archived 3.94 at r = 6), 6.356 at [9, 6] (x = 16/49), 16.57 at [9, 6] (x = 4/7)
+[PASS] B32 sup_e c_e(R) at x = 16/49 falls below 1 for every R >= 14 and below 2e-4 for R >= 16
+[PASS] B32P with the depth-1 landing removed looks like B32: sup over e >= 2 of c_e(R) at x = 16/49 is below 6 for every R and below 1e-3 from R = 8
+[PASS] TWIN98: every node sits in the unbounded bucket, so I_e(F_R) = I_e(all) for every R
+[PASS] weak-5a bridge: for beta = 0.5, 1.0, 1.5, 1.9 (C0 fitted so the ladder obeys log2 m_R >= beta R - C0 for R <= 72), the predicted zero zone holds no nonzero injection at e <= 36
+[PASS] ladder slope min log2 m_R / R over R = 30..72 is 1.9442 < 3, so the surviving deep cells always reach past log2 Ymax(e) when only positivity is used
+[PASS] per-depth matrix checkpoints raw/matrix/*.jsonl: one row per depth, exact fractions stored with their floats
+[PASS] harness294 blindspot selftest passes (C1 4/2 relay, 5x+1, B5 and the other controls)
+[PASS] name scan of build553.md: CLEAN (0 hits)
+[PASS] no .pyc or __pycache__ inside drainbridge553/
+TOTAL 30 PASS, 0 FAIL

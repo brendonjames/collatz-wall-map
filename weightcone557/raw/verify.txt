@@ -1,0 +1,25 @@
+Build 557 verifier (exact int / Fraction unless marked MEASURED).
+PASS  A1 carry-digit F_1 law: a leaf is in F_1 iff its corner is nonzero and its top lift digit q is in {0,1} (low leaf) / {1,2} (high leaf) on B32, {0,5} / {1,6} on B32P; every leaf, d = 2..10, walked tree
+PASS  A2 pi_d^(rho^2)(F_1) = sum psi(q) x^S2(w-2) / (x^(3d-4) + sum x^S2(w-2)) equals the stored exact value, d = 2..14, rho = 4/7 and 11/19, both machines (cube built in this file)
+PASS  A2 C-histogram audit: 2^(d-1) corners at every d = 2..28 and the formula equals the stored value in all 216 (machine, d, tilt) cases
+PASS  A2 uniform digit average of psi is exactly 1/4 for every x tried, both machines
+PASS  A3 complement pairing: q(e) + q(not e) = 0 mod 8 for every mask (d = 2..11 here; stored Q_sum = 0 for d = 2..40)
+PASS  A3 top-switch flip shift a(d) = (d - 2) mod 8, d = 2..19 (it cycles through every digit)
+PASS  A4 B32P: the ghost T = 7 is the low lift of corner w = 3, whose top digit is 5 (so it is in F_1) at every d = 2..14, and the walked tree confirms T = 7 is an F_1 leaf
+PASS  B1 coset witness re-derived: B32, d = 24, r = 6, low mask 128816: ratio 0.934711 > 0.5686, so no pointwise coset cap below tau_1*(0)
+PASS  B2 pairing reduction |pi(F_1) - 1/4| <= sqrt(3 C_2 / 16) holds exactly at every d = 1..36 on both machines (rho^2-law at rho = 4/7), and the mod-4 masses match the stored F_1 values
+PASS  B2 (H1') C_2(pi^(rho^2)) <= 1/75 holds on B32 at every d = 16..36 (MEASURED, exact) and fails at d = 15; on B32P it exceeds even 0.541 at every d = 13..36 (rejected)
+PASS  B2 tilt ladder: the k = 1 rung at tilt rho^2 needs pi^(rho^4)(F_1) < 0.2251, which is below 1/4 (exact)
+PASS  B2 ghost drain is free (step(-9) = -9 through the letter 0) and the stall set at 14 bits, cap 4, has 8 residues including -9 = 16375
+      control TWIN98: (d, pi^(rho^2)(F_1), C_2(pi^(rho^2))) = [(8, 0.7142, 1.3125), (10, 0.7411, 1.4455), (12, 0.6963, 1.1698)]
+      control B52: (d, pi^(rho^2)(F_1), C_2(pi^(rho^2))) = [(8, 0.1009, 0.4673), (10, 0.2193, 0.1364), (12, 0.2572, 0.0024)]
+      control B32P root 3 (B32P halo-stripped): (d, pi^(rho^2)(F_1), C_2(pi^(rho^2))) = [(8, 0.0324, 0.2642), (10, 0.1416, 0.1076), (12, 0.1973, 0.0564)]
+PASS  C2 TWIN98 control: C_2 of the rho^2-law stays above 0.541 (pi(F_1) about 0.7), so the (H1') route refuses it; the B32P halo-stripped walked tree reproduces the stored F_1 masses
+PASS  C4 trap: the B32P ghost-stripped leaf set has 2^d - 1 leaves (odd), so it is not a union of corner pairs and the carry-digit law (and the cube) does not apply to it
+PASS  C3 ghosts: -5 and -9 fixed by B32 through the letter 0, 7 fixed by B32P
+PASS  harness294 blindspot selftest passes (its controls include the 4/2 relay (C1) and 5x+1)
+PASS  namescan411 build557.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside weightcone557/
+TOTAL: 20 PASS, 0 FAIL

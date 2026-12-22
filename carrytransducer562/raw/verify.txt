@@ -1,0 +1,26 @@
+Build 562 verifier (exact integers / Fractions).
+PASS  the recorded Lock 5a / 5b sentences are verbatim in milestone551/scripts/key71_arena.py and key7arena521/KEY7_SPEC.md
+PASS  S_2(4W - 5) = 2 + S_2(W - 2) for every W = 2..100,000
+PASS  cube condition: freerun >= K is decided by T mod 2^(3K-1) (K = 1..5, every class, lifted by 5 * 2^(3K-1))
+PASS  prefix lemma: every T = 3 mod 4 below 2^20, every prefix with smaller free run obeys a_(j+1) <= 3 freerun(T^(j)) - 1
+PASS  fresh depth-first prefix tree to level 18: node counts and M(r) equal the stored table at every level
+PASS  tau_d* read off the fresh tree equals the 478/516 certified table for d = 1..26
+PASS  brute force over every T < 8^d, d = 1..7: tau = [2, 4, 4, 6, 6, 8, 8] equals the tree
+PASS  no T < 2^22 of weight 2 + r (r <= 6) free-runs past D_max(r): max seen [1, 1, 3, 3, 5, 5, 7] vs D_max [1, 1, 3, 3, 5, 5, 7]
+PASS  stored all-d floor: tau_d* >= 29 for every d > 40 (D_max at the stored depth R = 26)
+PASS  carry transducer: corner = sum eps_t g_t mod 8^(d-1) and 0 <= B_s < 9^(s-1), every mask d = 2..12
+PASS  zero-borrow weight law S_2(w - 2) = c(s0) + sum_(s > s0) pop(Q_s), c(1) = 2, c(s0) = 3 s0 - 2 (s0 >= 2), every nonzero mask d = 2..12
+PASS  B32P transducer: the ghost corner w = 3 is the all-ones word at every d = 2..11, with top digit 5 and weight S_2(1) = 1
+PASS  worst-case envelope witnesses k = 1, 2, 3: from the stored (phase, carry) representatives every leaf of the k-step window lands on q = 1 (envelope exactly 1)
+PASS  pi^(16/49)_d(F_1) at d = 10, 14: carry transducer = Build 554 walked-tree histogram (exact) = stored value from the Build 557 histograms
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C2 TWIN98 rejected: positive fixed point 3 (weight 2) makes the tree infinite at level 0 and tau^TWIN98 = 2 for ever
+PASS  C3 ghosts: -5 and -9 are B32 fixed points (negative, outside the prefix tree), 7 is the B32P fixed point
+PASS  C4 B32P full rejected: level-1 node 7 has infinite free run (cap 5000), so tau^B32P = 3 for ever; brute force tau^B32P(d = 2..4) = 3
+PASS  C4 B32P ghost-/halo-stripped (drop T = 7 mod 512): cheapest depth-4 survivors still have weight 5 < tau^B32(4) = 6; stripping the ghost and its 3-digit halo class does not restore the B32 floor, because other starts still ride close to the ghost
+PASS  C4 B52: the equivalence is relay-universal (only "step reads y mod 8"); stored B52 max free run below 4096 = 6 is finite, nothing is claimed for it
+PASS  namescan411 build562.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside carrytransducer562/
+TOTAL: 24 PASS, 0 FAIL

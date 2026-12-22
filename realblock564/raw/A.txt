@@ -1,0 +1,91 @@
+records loaded: K = 2..80 (79 orbits), each free-runs >= K: True
+
+A1 REAL BLOCK-PINNING INEQUALITY (PROVED).
+   Real lift (555): X_t = W_t + theta_t = 8 beta (9/8)^t with theta_t = (1/9) sum_(s>=0) eps_(t+s) (8/9)^s, and beta (9/8)^t = k_t + delta_t, delta_t = (theta_t - eps_t)/8.
+   Letter 0: theta_t in [0, 8/9) so delta_t in [0, 1/9); letter 1: theta_t in (1/9, 1] so delta_t in (-1/9, 0]. Strict on every survivor of a finite horizon (choose the tail inside (0, 1)).
+   Block entry (560/561): k_(t_i) = q_i 8^(L_i - 1) = 8^(L_i - 1)(8 u_i - s_i). Divide beta (9/8)^(t_i) = k_(t_i) + delta by 8^(L_i):
+      beta (9/8)^(t_i) / 8^(L_i) = (u_i - s_i/8) + delta / 8^(L_i),   so   | (u_i - s_i/8) - beta (9/8)^(t_i) / 8^(L_i) | = |delta| / 8^(L_i) < 1 / (9 8^(L_i)) <= 1/72.
+   The window for u_i has width 2/(9 8^(L_i)) <= 1/36 < 1, so for every real beta at most one integer u_i fits: u_i = round(beta (9/8)^(t_i) / 8^(L_i) + s_i/8).
+   (Even sharper: delta has a SIGN, so the window is one-sided: s_i = +1 gives u_i - 1/8 in [x - 1/(9 8^L), x], s_i = -1 gives u_i + 1/8 in [x, x + 1/(9 8^L)], x = beta (9/8)^t / 8^L.)
+   The integer the real place picks must then pass the 2-adic gate of the reduced block-jump equation 9^L u - s Lambda(L) = 8^(L'-1)(8u' + s):
+      9^(L_i) u_i = s_i (Lambda(L_i) + 8^(L_(i+1) - 1)) mod 8^(L_(i+1)).
+   So: beta fixes EVERY u_i by rounding; survival is the statement that each of those rounded integers lands in its gate class. One real number, a chain of 2-adic tests.
+   audited on all 79 records K = 2..80 at beta from the exact finite word with tail 1/2: 1548 closed blocks, 1469 gates; failures {'ineq': 0, 'round': 0, 'gate': 0, 'sign': 0};
+   largest |deviation| * 9 * 8^L seen = 0.8779 (< 1 required)
+
+A1b B52 CONTRAST (PROVED, checked). B52: y = 3 mod 8 -> (25y + 5)/8, y = 7 mod 8 -> (25y + 1)/8. In the chart y = 4W - 5 a step survives iff W mod 8 is 4 (letter 0) or 5 (letter 1),
+   with 8W' = 25W - 20 - eps. Shift Y = W - 20/17 (the real fixed point): 8Y' = 25Y - eps. Put theta_t = (1/25) sum eps_(t+s) (8/25)^s in [0, 1/17]; then X_t = Y_t - theta_t obeys
+   8X_(t+1) = 25X_t, so X_t = 8 beta (25/8)^t. Survival <=> beta (25/8)^t mod 1 lies in
+      arc0 = [1/2 - 5/34 - 1/425, 1/2 - 5/34]  (letter 0, width 1/425)   or   arc1 = [5/8 - 5/34 - 1/136, 5/8 - 5/34 - 1/200]  (letter 1, width 1/425).
+   So B52's survival set is TWO separate slivers of total length 2/425 = 0.0047, centred near 0.351 and 0.472, while B32's is ONE arc of length 2/9 = 0.222 wrapped around an integer.
+   The pinning step goes through on B52 too (each block entry is pinned by a window of width < 1, so at most one integer), so pinning by itself cannot tell the two machines apart.
+   What differs is the real growth: (25/8)^t adds log2(25/8) = 1.644 bits per step against the 2 bits per step the 2-adic gates eat (4^-t), while (9/8)^t adds 0.170.
+   On B32 the real place grows 11.8 times slower than the 2-adic sieve; on B52 the two rates are within 0.36 bits of each other. The 1/(9 8^L) window is the place B32's slowness lives.
+   checked on 3000 random B52 starts (every step, exact Fractions, tail chosen inside its range): arc membership = survival at 7083 steps, failures 0
+
+A2 MULTI-BLOCK UNROLLED BOUND ON W_0 (PROVED) - and the place it breaks.
+   561's B-block identity, for blocks i..i+B-1 (L_i..L_(i+B-1)) and the next block i+B:
+      q_(i+B) 8^(L_(i+1) + ... + L_(i+B)) = 9^(L_i + ... + L_(i+B-1)) q_i + s_i Sigma,  Sigma = sum_(j=1..B) (-1)^(j-1) 9^(L_(i+j) + ... + L_(i+B-1)) 8^(L_(i+1) + ... + L_(i+j-1)).
+   Sigma is fixed by the lengths alone. q_(i+B) = -s_(i+B) mod 8 gives q_(i+B) >= qmin = 7 (zero-block) or 1 (one-block). So, EXACTLY,
+      q_i >= ceil_class( (qmin 8^(L_(i+1)+...+L_(i+B)) - s_i Sigma) / 9^(L_i+...+L_(i+B-1)) ),  k_(t_i) = 8^(L_i - 1) q_i,
+   and k_t is the nearest integer to beta (9/8)^t, so beta >= (k_(t_i) - 1/9)(8/9)^(t_i) and W_0 >= 8 beta - 1.
+   With M = L_i + ... + L_(i+B): numerator 8^M (3 bits a step), denominator 9^(M - L_(i+B)) (3.17 bits a step): the prompt's exponent count is right.
+   THE BREAK (PROVED): push that through the real place. (8/9)^(t_i) 8^(L_i - 1) 8^(L_(i+1)+...+L_(i+B)) / 9^(L_i+...+L_(i+B-1)) = 8^(L_(i+B) - 1) (8/9)^(t_(i+B)) exactly,
+   because t_(i+B) = t_i + L_i + ... + L_(i+B-1). So the B-block bound transported to W_0 is the SINGLE-block bound of block i+B, qmin 8^(L-1) (8/9)^t,
+   minus the Sigma correction. The cluster never beats its own last block: every block's floor is already "seen" by the real growth at that block's own time.
+   511's run law is the same single-run floor in y-coordinates (X = y + e >= 4 8^l, i.e. 3l + 2 bits). The class floor qmin = 7 on zero-blocks is worth log2 7 = 2.81 bits
+   (0.81 more than 511's 4x); on one-blocks qmin = 1 is worth 0 (2 bits LESS than 511's 4x, which comes from the free step after the run). Best of both per block:
+   floor_i = max(511 run term, class term). Audit on every record below.
+   B-block identity re-audited (B = 1..5, every start block, every record): 6595 instances, all exact: True
+   per record: log2 W_0 | 511 run floor | class floor | multi-block floor | slack log2 W_0 - best floor
+   K  2:    2.81 |    2.81 |    2.61 |   -9.00 |   0.00
+   K  8:   13.24 |    5.98 |    8.80 |    8.80 |   4.44
+   K 14:   22.40 |    5.98 |    8.46 |    9.17 |  13.24
+   K 20:   37.60 |    9.79 |    9.79 |   10.64 |  26.96
+   K 26:   51.22 |   10.30 |   13.11 |   13.27 |  37.95
+   K 32:   60.87 |   10.92 |   13.73 |   13.78 |  47.09
+   K 38:   73.54 |   27.00 |   27.00 |   27.00 |  46.54
+   K 44:   86.29 |   17.15 |   17.15 |   17.15 |  69.13
+   K 50:   97.52 |   16.64 |   19.45 |   19.45 |  78.08
+   K 56:  111.56 |   14.77 |   14.77 |   14.82 |  96.73
+   K 62:  120.59 |    8.66 |   11.47 |   11.61 | 108.97
+   K 68:  133.18 |   18.00 |   18.00 |   18.00 | 115.18
+   K 74:  146.36 |    9.96 |   12.77 |   12.80 | 133.56
+   K 76:  152.83 |   15.79 |   18.60 |   18.63 | 134.20
+   K 77:  153.04 |   14.49 |   16.45 |   17.66 | 135.38
+   K 78:  153.04 |   14.49 |   16.45 |   17.66 | 135.38
+   K 79:  156.64 |    9.00 |   11.81 |   11.81 | 144.84
+   K 80:  158.53 |   24.00 |   24.00 |   24.00 | 134.53
+   every floor is below the true log2 W_0: True. Records where the multi-block floor beats the best single-block floor: 59 of 79 (only through integrality rounding, see next line).
+   Largest gain of the multi-block floor over the best single-block floor: 2.57 bits. It comes only from integrality: q_i must be a positive integer in its class mod 8, so a
+   transported value just above a class point rounds up by up to 8 (e.g. 7.5 -> 15). That is the whole surplus of the cluster, as the telescoping predicts.
+   Records where the class floor beats 511's run floor: 50 of 79. Mean slack of the best floor: 63.85 bits; at K = 80 the slack is 134.53 bits.
+   So the honest picture: all of these floors are one-block floors in disguise, and they sit ~2K - (3 L_max - 0.17 t) bits under the truth. The 2 bits per step
+   that the records actually pay (log2 m_K ~ 2K) come from the CHAIN of gates (4^-t density), not from any single block. That is the next thing to weld.
+
+   Alternating 1-1-1-... stretch (all L = 1, PROVED closed form): Sigma = sum_(j=1..B) (-1)^(j-1) 9^(B-j) 8^(j-1) = (9^B - (-8)^B)/17, so
+   q_i = (q_(i+B) 8^B - s_i (9^B - (-8)^B)/17) / 9^B. The floor is q_(i+B) (8/9)^B - O(1): it DECAYS along an alternating stretch. The real place says the same thing:
+   a long run of switches costs nothing in size, only the 4^-1 per step in density.
+   closed form checked B = 1..59: True
+
+A3 JOINT REAL x 2-ADIC WINDOW THINNING (exact counts, MEASURED statistics).
+   Survivors of t W-tests are exactly W_0 mod 8^t in a set C_t of 2^t corners (density 4^-t). A real window of beta values [b0, b0 + D) is the W_0 window [8 b0, 8 b0 + 8D).
+   Count survivors in windows of length N = 8D << 8^t (so the window sees only part of one period) and compare with the 2-adic prediction N 4^-t.
+   t =  8, window 2^18 (of the period 2^24): predicted N 4^-t =       4.00; mean over 400 random windows =       3.95; variance / mean =  0.595 (independent random points give 1)
+   t =  8, window 2^22 (of the period 2^24): predicted N 4^-t =      64.00; mean over 400 random windows =      63.98; variance / mean =  0.130 (independent random points give 1)
+   t =  8, window 2^21 (of the period 2^24): predicted N 4^-t =      32.00; mean over 400 random windows =      31.93; variance / mean =  0.117 (independent random points give 1)
+   t = 12, window 2^26 (of the period 2^36): predicted N 4^-t =       4.00; mean over 400 random windows =       4.07; variance / mean =  0.908 (independent random points give 1)
+   t = 12, window 2^30 (of the period 2^36): predicted N 4^-t =      64.00; mean over 400 random windows =      63.92; variance / mean =  0.167 (independent random points give 1)
+   t = 12, window 2^33 (of the period 2^36): predicted N 4^-t =     512.00; mean over 400 random windows =     511.88; variance / mean =  0.062 (independent random points give 1)
+   t = 16, window 2^34 (of the period 2^48): predicted N 4^-t =       4.00; mean over 400 random windows =       3.87; variance / mean =  1.399 (independent random points give 1)
+   t = 16, window 2^38 (of the period 2^48): predicted N 4^-t =      64.00; mean over 400 random windows =      64.06; variance / mean =  0.843 (independent random points give 1)
+   t = 16, window 2^45 (of the period 2^48): predicted N 4^-t =    8192.00; mean over 400 random windows =    8192.40; variance / mean =  0.024 (independent random points give 1)
+   t = 18, window 2^38 (of the period 2^54): predicted N 4^-t =       4.00; mean over 400 random windows =       3.90; variance / mean =  0.864 (independent random points give 1)
+   t = 18, window 2^42 (of the period 2^54): predicted N 4^-t =      64.00; mean over 400 random windows =      63.94; variance / mean =  0.439 (independent random points give 1)
+   t = 18, window 2^51 (of the period 2^54): predicted N 4^-t =   32768.00; mean over 400 random windows =   32767.72; variance / mean =  0.002 (independent random points give 1)
+   The mean matches N 4^-t (equidistribution of the corner set at every scale tested); variance/mean tells how clumped the corners are. ~1 would be "independent real and 2-adic".
+
+   Records as the extreme window test: the first survivor of K tests is m_K. If real position and 2-adic class were independent, the first survivor would arrive after
+   about 4^K / 2 integers (W_0 ~ 4^K / 8 in W terms). log2 m_K - 2K by K:
+   K4: -0.23, K8: -0.76, K12: +0.40, K16: -0.27, K20: -0.40, K24: -1.77, K28: -1.34, K32: -1.13, K36: +1.55, K40: +1.00, K44: +0.29, K48: +1.34, K52: +1.02, K56: +1.56, K60: -2.69, K64: +0.79, K68: -0.82, K72: -1.40, K76: +2.83, K77: +1.04, K78: -0.96, K79: +0.64, K80: +0.53
+   least-squares slope of (log2 m_K - 2K) against K for K >= 20: +0.0053 bits per step (0 = exactly the 4^-t thinning rate; MEASURED, not a theorem)

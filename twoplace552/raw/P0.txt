@@ -1,0 +1,17 @@
+P0.1 chart: 206000 starts (B32 + B32P; every y = 3 mod 4 below 400,000 and 3,000 random 80-bit y): F free steps <-> F-1 integer W-steps, y_t = 4W_t - 5, letter = W_t mod 2: mismatches 0
+P0.1 last step y_F = (9 W_(F-1) + eps)/2 - 5 on 20,000 starts: mismatches 0.  B32 monotonicity 8(W_(t+1) - W_t) = W_t + eps_t > 0 on every step of every start: failures 0
+P0.1 ghosts (300 steps): B32P W = 3 (y = 7) constant True, letters all -3 True; normalized W^ = -W/3 = -1 runs (9(-1) + 1)/8 = -1. B32 W = -1 (y = -9) constant True; B32 W = 0 (y = -5) constant True
+P0.2 shift-divisibility on 200 finite runs (any word lifts to a least start W0 >= 2; m 3..40, L 1..25, run length m+L+2..m+L+5): 1409 kernel vectors, 9^L S_0 = 8^L S_L failures 0, 8^L not dividing tilde Lambda 0, valuation exactly 3L on 734 nonzero values
+P0.2 size bounds |tilde Lambda| <= (N+9)/9 (9/8)^(m+1) ||b||_1 and the weighted form: 1409 vectors x 2 bounds, failures 0; Lambda = -8^(m+1) tilde Lambda: failures 0
+P0.2 crossover exponent theta_0 = ln(9/8)/ln 8 = 0.056642: log2 H*(m, ceil(theta m), N) / m -> 3 theta - log2(9/8) > 0 exactly when theta > theta_0
+P0.3a H0 factorization: 300 random b(q) all have B(8/9) = 0 (failures 0); every reduced basis vector of H0 (m = 5, 12, 25, 40; 82 vectors) divides by 9x - 8 with integer quotient (failures 0)
+P0.3b W0-elimination: tilde Lambda(b(q)) = -sum q_s eps_(m-s) on 1800 (word, W0, q) triples, three different starts per word: failures 0
+P0.3b on V0 the word sums obey 8 g_i = 9 g_(i-1), 8^L | g_0, and g_0 != 0 => ||q||_1 >= 9^L: 1636 reduced V0 vectors, failures 0
+P0.3c ||b||_inf >= 8 on H0: exhaustive over [-7,7]^(m+1), m = 1..4 (813,596 nonzero vectors): 0 in H0.  Pigeonhole collision search on 40 words with 8^(m+1) > (7m+8)^L: 40 produced b* in K minus H0 with ||b*||_inf <= 7
+P0.4 characteristic value C(9/8) = sum c_k (9/8)^k = 1 for 500 random rational alpha (L 1..12): failures 0; so (c_0..c_L) is never zero
+P0.4 full-rank windows force a long V0 direction: 60 of 60 random words with independent g_0..g_L have a V0 basis vector with g_0 != 0 and l1 >= 9^L
+P0.5 B32P y=7 (W=3, d=-3): (m, L, dim K, #basis vectors with tilde Lambda != 0, window rank, L-windows distinct) = [(30, 3, 30, 0, 1, False), (60, 6, 60, 0, 1, False), (120, 10, 120, 0, 1, False)]
+P0.5 B32 y=-9 (W=-1): (m, L, dim K, #basis vectors with tilde Lambda != 0, window rank, L-windows distinct) = [(30, 3, 30, 0, 1, False), (60, 6, 60, 0, 1, False), (120, 10, 120, 0, 1, False)]
+P0.5 B32 y=-5 (W=0): (m, L, dim K, #basis vectors with tilde Lambda != 0, window rank, L-windows distinct) = [(30, 3, 31, 0, 0, False), (60, 6, 61, 0, 0, False), (120, 10, 121, 0, 0, False)]
+P0.5 every ghost has tilde Lambda = 0 on all of K and a window representation (alpha_1 = W, rest 0) with constant W: legal for a ghost, impossible for a positive B32 start (strictly increasing W needs distinct windows)
+P0 done in 2.1 s

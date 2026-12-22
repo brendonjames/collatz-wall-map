@@ -1,0 +1,32 @@
+Build 564 verifier (exact integers / Fractions unless marked MEASURED).
+PASS  records K = 2..80 loaded (79), each free-runs >= K
+PASS  block pinning |(u_i - s_i/8) - beta (9/8)^t_i / 8^L_i| < 1/(9 8^L_i) and u_i = round(.), at a different tail (1/3): 1548 closed blocks on 79 records
+PASS  the rounded integer passes the gate 9^L u = s (Lambda(L) + 8^(L'-1)) mod 8^L' at every closed jump
+PASS  stored audit: 1548 blocks, 1469 gates, 0 failures, worst |dev| 9 8^L < 1
+PASS  B52: chart survival W mod 8 in {4, 5}, 8W' = 25W - 20 - eps matches the B52 free run (freerun = 1 + tests passed), and survival <=> beta (25/8)^t mod 1 in the two 1/425 slivers (800 random starts, every step)
+PASS  B52 slivers: widths 1/425 each, total 2/425 < 2/9; growth log2(25/8) = 1.644 vs log2(9/8) = 0.170 bits/step
+PASS  telescoping (exact): (8/9)^t_i 8^(L_i - 1) 8^(L_(i+1)+..+L_(i+B)) / 9^(L_i+..+L_(i+B-1)) = 8^(L_(i+B) - 1) (8/9)^t_(i+B)
+PASS  alternating closed form sum_(j=1..B) (-1)^(j-1) 9^(B-j) 8^(j-1) = (9^B - (-8)^B)/17, B = 1..40
+PASS  stored multi-block audit: identity exact on 6595 instances, every floor below the true log2 W_0, gain over single-block <= 3 bits
+PASS  corner set: exactly 2^t residues mod 8^t pass t tests (t = 6, brute force over all 8^6)
+PASS  stored window means match N 4^-t within 4% at every (t, window) with predicted count >= 32
+PASS  tau push: all 3 SAT witness words obey the coin rule, have the stated weight <= K and free-run >= m (fresh big-integer check)
+PASS  tau push: certified rungs tau_86 = 53, tau_87 = 54, tau_88 = 54 are non-decreasing and start from tau_86 = 53
+PASS  C desert tree: fresh Python depth-first levels 0..16 have the same node counts and M(r)
+PASS  C desert tree: every level's smallest M(r) start (r = 0..40) has weight 2 + r and free run M(r); no overflow
+PASS  tree tau_d* = archived table for d = 1..67 and the all-d floor tau_d* >= 43 for d > 67
+PASS  brute force over every T < 8^d, d = 1..6: [2, 4, 4, 6, 6, 8] = archived table
+PASS  re-verification: Python branch-and-bound m <= 18 and archived certifier lines all consistent; table non-decreasing
+PASS  scripts/freecap564.c = tau86close_516/scripts/freecap516.c byte for byte below its one added header line
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C2 TWIN98 rejected: 3 is a positive fixed point (weight 2), so its desert tree is infinite at level 0
+PASS  C3 ghosts -5, -9 (B32) and 7 (B32P) are fixed points; the negative ones sit outside every positive tree and record
+PASS  C4 B32P full: level-1 node 7 has infinite free run, desert tree explodes; tau^B32P = 3 at d = 2..4 (brute force)
+PASS  C4 B32P halo-stripped (drop T = 7 mod 512): cheapest depth-4 survivor weighs 5 < tau^B32(4) = 6, floor not restored; stripping the whole class T = 7 mod 8 gives 6 (= 6 only by deleting half of all starts)
+PASS  C4 B52: the pinning window has width < 1 there too, so pinning alone does not separate B52 from B32 (stated, not used as a proof); arcs verified above
+PASS  namescan411 build564.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside realblock564/
+PASS  archive snapshot 1..562: 10212 files, 0 changed, 0 missing, 0 new .pyc
+TOTAL: 30 PASS, 0 FAIL

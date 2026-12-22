@@ -1,0 +1,27 @@
+records m_K for K = 2..75 assembled (2..20 from the cube here, 21..75 from the Build 555 runs): 74 values, each free-runs >= K: True
+A1 nearest integer = first difference (PROVED). With X_t = W_t + theta_t and beta (9/8)^t = X_t/8: letter 0 means W_t = 0 mod 8 and theta_t/8 in [0, 1/9], so the nearest integer is W_t/8;
+   letter 1 means W_t = 7 mod 8 and X_t/8 = (W_t + 1)/8 - (1 - theta_t)/8, so it is (W_t + 1)/8. Both are (W_t + eps_t)/8 = floor((W_t + 1)/8) = W_(t+1) - W_t, because 8 W_(t+1) = 9 W_t + eps_t.
+   audited in exact Fractions at the midpoint of the finite-horizon beta arc: all 74 records K = 2..75 and 2,000 random starts below 2^82, every surviving step: True
+A1 climb (PROVED): 8 k_(t+1) = 9 k_t + s_t gives k_(t+1) - k_t = (k_t + s_t)/8, an integer >= 0 when k_t >= 1, zero only at k_t = 1, s_t = -1; strictly positive (so >= 1) once k_t >= 2, i.e. W_t >= 15.
+   a start with W_0 >= 2 that passes one W-test has W_0 >= 7, so k_0 >= 1. Checked on every record orbit (whole surviving run): True; flat steps (k_t = k_(t+1) = 1) seen: 2
+   ghosts: y = -5 -> W = 0, k = 0; y = -9 -> W = -1, k = floor(0/8) = 0; B32P y = 7 -> W = 3, k = (W - 3 eps)/8 = 0. So all three ghosts sit at k = 0 for ever: True
+A2 the 2-state transducer (PROVED). W_t = -eps_t mod 8 and W_(t+1) = W_t + k_t, so step t+1 survives iff k_t - eps_t = 0 or -1 mod 8:
+   state 0: k = 0 -> (9k/8, 0); k = 7 -> ((9k+1)/8, 1); anything else halts.   state 1: k = 0 -> (9k/8, 1); k = 1 -> ((9k-1)/8, 0); anything else halts.
+   The third residue of {0, 1, 7} is the illegal double switch (eps would have to be -1 or 2). Note W_t = 8 k_t - eps_t: the transducer is the W-chart in new coordinates, nothing more and nothing less.
+   audited step by step on all 74 records and 200,000 random starts below 2^82 (19361 surviving steps plus every death step): mismatches 0
+A3 block valuation law (PROVED). Inside a block of L equal letters b the steps hold (s = 0), so k_(t+j+1) = 9 k_(t+j)/8 and every k before the last is 0 mod 8; at the exit the switch forces
+   k_(t+L-1) = 7 (b = 0) or 1 (b = 1) mod 8. Since k_t = 8^(L-1) 9^(-(L-1)) k_(t+L-1) and 9 = 1 mod 8: v2(k_t) = 3(L-1) EXACTLY and k_t / 8^(L-1) = 7 or 1 mod 8.
+   So a closed block of L zeros needs k_t >= 7 8^(L-1), a block of L ones needs k_t >= 8^(L-1). Since k_t < beta (9/8)^t + 1/9, a block of length L cannot start before (9/8)^t beta > 8^(L-1) - 1/9.
+   audited on every closed block of every record orbit K = 2..75 (1363 blocks): True; longest closed 0-block 11, longest closed 1-block 13; block-length histogram {1: 739, 2: 293, 3: 165, 4: 89, 5: 35, 6: 24, 7: 8, 8: 1, 9: 1, 10: 4, 11: 2, 13: 2}
+A3 compressed block-jump law (PROVED). With q_i = k_(t_i) / 8^(L_i - 1) and s_i = +1 after a 0-block, -1 after a 1-block: 9^(L_i) q_i + s_i = q_(i+1) 8^(L_(i+1)), i.e.
+   9^(L_i) q_i + s_i = 0 mod 8^(L_(i+1)) with v2 EXACTLY 3 L_(i+1) and odd part q_(i+1) = 1 or 7 mod 8 (the next block's letter). Of the odd parts only two of the four classes mod 8 are allowed,
+   and v2 must be a multiple of 3: the next block length is READ OFF the 2-adic valuation of 9^L q + s, and the remaining two bits of the odd part decide life or death.
+   audited on every consecutive pair of closed blocks of every record orbit (1289 jumps): True
+   block words (L, letter) of a few records:
+     K 20: 1a 1b 2a 1b 2a 1b 1a 3b 1a 4b 1a 1b   (a = block of 0s, b = block of 1s; the last block is cut by the horizon)
+     K 40: 2b 2a 1b 1a 2b 3a 1b 4a 2b 3a 3b 2a 2b 2a 2b 1a 1b 1a 1b 3a   (a = block of 0s, b = block of 1s; the last block is cut by the horizon)
+     K 60: 2a 2b 1a 1b 6a 2b 1a 1b 2a 1b 1a 2b 1a 1b 1a 1b 1a 4b 2a 3b 2a 4b 1a 5b 3a 2b 2a 4b   (a = block of 0s, b = block of 1s; the last block is cut by the horizon)
+     K 75: 2a 1b 1a 1b 1a 2b 1a 1b 2a 2b 1a 3b 2a 2b 4a 1b 1a 1b 1a 2b 1a 1b 3a 1b 1a 4b 3a 6b 1a 4b 3a 1b 1a 6b 1a 4b 1a   (a = block of 0s, b = block of 1s; the last block is cut by the horizon)
+   So an orbit dies exactly when some 9^L q + s has a valuation that is not a multiple of 3, or an odd part of the wrong class (3, 5 or the same letter again) mod 8. Survival is a chain of 2-adic checks with 3-bit granularity.
+A4 difference tower (PROVED): 8 W_(t+1) - 9 W_t = eps_t is linear with constant coefficients, so applying the r-th difference gives 8 k^(r)_(t+1) - 9 k^(r)_t = Delta^r eps_t wherever both sides are defined.
+   checked for r = 0..5 on every record orbit (15722 equations): True. Delta^r eps takes values in [-2^(r-1), 2^(r-1)], so the tower trades letters for ever larger kicks: only r = 1 is a 3-state law.

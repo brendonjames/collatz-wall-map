@@ -1,0 +1,28 @@
+Build 561 verifier (exact integers / Fractions).
+PASS  Lambda(L) = 1 + 9 + ... + 9^(L-1) satisfies Lambda = L mod 8 and v2(Lambda) = v2(L) for L = 1..2048
+PASS  reduced block-jump equation 9^L u - s Lambda(L) = 8^(L'-1)(8u' + s) with the sign flip, rebuilt from the y chart on every record K = 2..78: 1468 blocks, 1391 jumps
+PASS  mod-8 gate (next length 1 iff u = s(L+1), length >= 2 iff u = sL mod 8) on every record jump
+PASS  corrected valuation lock v2(u) = v2(L) whenever v2(L) < 3(L'-1) and L' >= 2, on every record jump
+PASS  per-block measure: over all u mod 8^3, exactly 64 / 8 / 1 residues give next length 1 / 2 / 3, every L = 1..6 and s = +-1 (measure 8^(-L'), total -> 1/7)
+PASS  independence: on each closing class u = c mod 8^(L'), the next u' runs over every residue mod 64 exactly once as u runs over the class mod 8^(L'+2)
+PASS  geometric sum: sum_(l >= 1) 8^(-l) = 1/7 and sum l 7 8^(-l) = 8/7 (exact, closed forms 1/(8-1) and 8/(8-1)^2 * 7)
+PASS  corrected B-block identity on 5123 chains (B = 1..4) of the record orbits
+PASS  periodic block patterns (period 2, 4; lengths <= 3; 180 patterns): no fixed point of the composed reduced map is an integer
+PASS  all 130946 stored corners (free run >= 72, window y < 2^161) are cube corners of their masks and free-run exactly as stored; driver failures 0
+PASS  [0, 2^158) slice: the 16463 corners with free run >= 72 are EXACTLY Build 560's 16463 (same starts, bit for bit)
+PASS  m_79 = 570406097452873351190171963131646762931478509563 (2^158.643) free-runs >= 79 and is the smallest window start that does
+PASS  m_80 = 2106999183731452544743782705174244712667483734007 (2^160.528) free-runs >= 80 and is the smallest window start that does
+PASS  m_81 > 2^161: no corner free-runs 81 steps
+PASS  C(e) for e = 1..52 equals Build 560 and C(53) = 79 two ways (ladder 79, window max 79)
+PASS  R_max(53) = 79 - 53 = 26 from the exhaustive shell [2^156, 2^159); stored 26, R_oct(53) = 26 >= R_max
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C2 TWIN98 rejected: 3 is a positive fixed point (eternal free run at weight 2), so no block ever closes and the block map never runs
+PASS  C3 ghosts -5, -9 fixed on B32 (k = 0 for ever) and 7 fixed on B32P
+PASS  C4 B32P (ghost- and halo-stripped starts, y != 7 mod 512): first differences leave {0, 1, 7} mod 8 on 31 of 39 steps, so the B32 transducer and block law do not apply
+PASS  C4 B32P full: the ghost 7 free-runs for ever (cap 5000)
+PASS  C4 B52 rejected: its first differences break 8 k' - 9 k in {-1, 0, 1}
+PASS  namescan411 build561.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside blockjump561/
+TOTAL: 26 PASS, 0 FAIL

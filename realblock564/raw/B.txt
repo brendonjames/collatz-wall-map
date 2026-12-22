@@ -1,0 +1,52 @@
+B1 tau_m* PUSH PAST m = 86 (COMPUTER-ASSISTED, exact). Certifier = 516's freecap516.c verbatim (scripts/freecap564.c), 4 threads, compiled and run in /tmp.
+   Driver: probe SAT(m, K) upward from (87, 53). "found yes" = a path of weight <= K surviving m steps (tau_m <= K, witness word printed and re-checked here);
+   "found no" = the search finished exhaustively with no such path (tau_m >= K + 1). Monotonicity (a prefix of a survivor is a survivor, PROVED in 516) chains the rungs:
+   SAT(m, K) gives tau_m' <= K for every m' <= m; no path at (m, K) gives tau_m' >= K + 1 for every m' >= m.
+   m  87 K  53: no path (exhaustive)   nodes 234,257,569,526  1842 s
+   m  87 K  54: FOUND weight 54 (word re-checked: coin rule, weight, freerun >= m: True)   nodes 14,329,324,625  93 s
+   m  88 K  54: FOUND weight 54 (word re-checked: coin rule, weight, freerun >= m: True)   nodes 206,240,607,275  1279 s
+   TIMEOUT m 89 K 54 after 686s (no certificate)
+   END after 3900s
+   m  89 K  55: FOUND weight 55 (word re-checked: coin rule, weight, freerun >= m: True)   nodes 24,513,547,275  153 s
+   certified rungs (lower = upper): tau_86 = 53, tau_87 = 54, tau_88 = 54; witness failures 0
+   bracketed, not closed: 54 <= tau_89 <= 55
+   ALL-d FLOOR (monotonicity, from the exhaustive no-path run at m = 87): tau_d* >= 54 for every d >= 87 (up from 53).
+
+B2 BIT-DESERT PREFIX TREE in C (COMPUTER-ASSISTED, exact 256-bit integers). Engine: "desert564 R 40 threads 2 frontier 151 seconds 669.8 overflow 0"
+   levels 0..26 equal Build 562's Python tree (nodes, M(r), D_max(r), smallest start reaching M(r)) on every level: True
+   every level's recorded smallest start re-checked in Python (weight 2 + r, free run = M(r)): True
+   r  weight        nodes  M(r)  D_max(r)  growth
+   20    22         50,327    30      30   x1.690
+   21    23         85,282    32      32   x1.695
+   22    24        145,705    33      33   x1.709
+   23    25        248,761    34      34   x1.707
+   24    26        423,245    37      37   x1.701
+   25    27        720,561    40      40   x1.702
+   26    28      1,226,427    40      40   x1.702
+   27    29      2,089,118    41      41   x1.703
+   28    30      3,561,846    43      43   x1.705
+   29    31      6,064,203    45      45   x1.703
+   30    32     10,320,448    49      49   x1.702
+   31    33     17,562,507    51      51   x1.702
+   32    34     29,896,967    52      52   x1.702
+   33    35     50,878,393    54      54   x1.702
+   34    36     86,619,383    56      56   x1.702
+   35    37    147,484,360    57      57   x1.703
+   36    38    251,061,212    57      57   x1.702
+   37    39    427,392,297    61      61   x1.702
+   38    40    727,648,886    62      62   x1.703
+   39    41  1,238,788,451    66      66   x1.702
+   40    42  2,109,044,724    67      67   x1.703
+   tau_d* read off the tree (least weight 2 + r of a node with free run >= d) for d = 1..67: equals the archived table on every d: True
+   ALL-d FLOOR from the tree (PROVED lemma + this exact tree): no positive start of binary weight <= 42 free-runs more than 67 steps, at ANY size;
+   tau_d* >= 43 for every d > 67. Up from weight 28 / depth 40 in Build 562. Still below the certifier's 53 (as 562 predicted), but it is a second, independent
+   certifier that now covers d = 1..67 with no lookahead tables and no search budget.
+   depth gained per 2 bits near the top: r31: +6, r32: +3, r33: +3, r34: +4, r35: +3, r36: +1, r37: +4, r38: +5, r39: +5, r40: +5; weight per depth at the top: 0.627 (tau_86 / 86 = 0.616)
+
+B3 RE-VERIFYING THE ARCHIVED tau_1..86.
+   (i) independent Python branch-and-bound over the whole tree, m = 1..18: equals the table: True
+   (ii) the bit-desert tree (different algorithm: binary weight levels, exact free runs) gives tau_d* exactly for d = 1..67: equals the table: True
+   (iii) archived certifier lines (478 m = 79..86, 516 m = 83..86): 8 lines; witness words re-checked (coin rule, weight, freerun >= m) and every UNSAT consistent with the table: True  [UNSAT(83,51), SAT(85,52), UNSAT(86,52), SAT(86,53), UNSAT(79,49), SAT(81,50), UNSAT(82,50), SAT(82,51)]
+   (iv) the table is non-decreasing (required by monotonicity): True
+   So tau_1..67 are re-derived here from scratch by an independent method (0 discrepancies); tau_68..86 rest on 478/516's exhaustive certifier runs,
+   whose witness words are re-checked above and whose UNSAT lines agree with the table (an UNSAT is not re-runnable in Python; the certifier binary is the one that produced them).

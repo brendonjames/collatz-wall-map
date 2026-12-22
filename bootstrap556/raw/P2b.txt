@@ -1,0 +1,56 @@
+P2b B32: calendar, full phase period, uniform cells, polynomial in the weight x: j = 1: NONZERO [4096, 8192, 4096]; j = 2: identically zero; j = 3: identically zero
+  B32            rho 4/7  : the split identity closes exactly at d = 1..4 (all ages present): True
+     d  8: Omega_5   +12.518 = ages 1..4  +17.590   -1.491   -2.642   -5.009  + ages >= 5    +4.070;  uniform-ancestor part of ages 1..4:  +16.906   -1.720   -4.747   -6.677
+     d 12: Omega_5    +3.264 = ages 1..4   -0.862   -1.323   -2.386   -2.420  + ages >= 5   +10.254;  uniform-ancestor part of ages 1..4:   -0.886   -1.644   -2.085   -2.789
+     d 16: Omega_5   -12.745 = ages 1..4  +12.128   -1.455   -2.435   -3.890  + ages >= 5   -17.093;  uniform-ancestor part of ages 1..4:  +13.220   -1.531   -2.583   -4.241
+     d 20: Omega_5    -0.227 = ages 1..4   -0.862   -0.869   -2.302   -3.447  + ages >= 5    +7.253;  uniform-ancestor part of ages 1..4:   -0.886   -0.955   -2.455   -3.845
+     d 24: Omega_5    +0.893 = ages 1..4  +13.422   -1.448   -2.312   +5.179  + ages >= 5   -13.949;  uniform-ancestor part of ages 1..4:  +12.910   -1.408   -2.161   +5.386
+     d 28: Omega_5    -9.799 = ages 1..4   -0.862   -1.443   -2.281   -1.567  + ages >= 5    -3.647;  uniform-ancestor part of ages 1..4:   -0.883   -1.475   -2.433   -1.675
+     d 32: Omega_5   +15.238 = ages 1..4  +13.075   -1.426   -2.216   -3.625  + ages >= 5    +9.431;  uniform-ancestor part of ages 1..4:  +13.103   -1.470   -2.233   -3.718
+     d 36: Omega_5   -10.406 = ages 1..4   -0.862   -1.450   +0.548   -0.204  + ages >= 5    -8.439;  uniform-ancestor part of ages 1..4:   -0.876   -1.461   +0.611   -0.227
+  B32            rho 11/19: the split identity closes exactly at d = 1..4 (all ages present): True
+     d  8: Omega_5   +12.657 = ages 1..4  +17.566   -1.507   -2.685   -5.108  + ages >= 5    +4.391;  uniform-ancestor part of ages 1..4:  +16.811   -1.725   -4.689   -6.704
+     d 12: Omega_5    +2.791 = ages 1..4   -0.867   -1.352   -2.435   -2.500  + ages >= 5    +9.946;  uniform-ancestor part of ages 1..4:   -0.892   -1.653   -2.143   -2.869
+     d 16: Omega_5   -13.104 = ages 1..4  +12.292   -1.474   -2.481   -4.001  + ages >= 5   -17.440;  uniform-ancestor part of ages 1..4:  +13.267   -1.540   -2.607   -4.306
+     d 20: Omega_5    -0.529 = ages 1..4   -0.867   -0.881   -2.357   -3.554  + ages >= 5    +7.129;  uniform-ancestor part of ages 1..4:   -0.889   -0.955   -2.495   -3.911
+     d 24: Omega_5    +1.347 = ages 1..4  +13.469   -1.467   -2.360   +5.408  + ages >= 5   -13.703;  uniform-ancestor part of ages 1..4:  +12.995   -1.432   -2.222   +5.624
+     d 28: Omega_5   -10.112 = ages 1..4   -0.867   -1.464   -2.335   -1.588  + ages >= 5    -3.859;  uniform-ancestor part of ages 1..4:   -0.887   -1.492   -2.472   -1.684
+     d 32: Omega_5   +14.301 = ages 1..4  +13.134   -1.449   -2.275   -3.755  + ages >= 5    +8.647;  uniform-ancestor part of ages 1..4:  +13.168   -1.487   -2.290   -3.840
+     d 36: Omega_5   -11.031 = ages 1..4   -0.867   -1.470   +0.578   -0.216  + ages >= 5    -9.056;  uniform-ancestor part of ages 1..4:   -0.879   -1.478   +0.633   -0.230
+P2b B32P: calendar, full phase period, uniform cells, polynomial in the weight x: j = 1: NONZERO [-4096, -8192, -4096]; j = 2: identically zero; j = 3: identically zero
+  B32P           rho 4/7  : the split identity closes exactly at d = 1..4 (all ages present): True
+     d  8: Omega_5    +1.443 = ages 1..4   -0.862   -1.138   +7.986   -1.135  + ages >= 5    -3.409;  uniform-ancestor part of ages 1..4:   -0.505   -0.495   +1.292   -0.390
+     d 12: Omega_5    -5.398 = ages 1..4   -0.862   -1.139   +0.337   -1.449  + ages >= 5    -2.286;  uniform-ancestor part of ages 1..4:   -0.501   -0.459   +0.695   -0.396
+     d 16: Omega_5    +0.288 = ages 1..4   -0.862   -1.129   -1.337   +5.035  + ages >= 5    -1.420;  uniform-ancestor part of ages 1..4:   -0.495   -0.469   -0.427   +0.404
+     d 20: Omega_5    -4.913 = ages 1..4   -0.862   -1.129   -1.295   -1.281  + ages >= 5    -0.346;  uniform-ancestor part of ages 1..4:   -0.498   -0.447   -0.417   -0.229
+     d 24: Omega_5    -4.256 = ages 1..4   -0.862   -1.144   -1.314   -1.038  + ages >= 5    +0.100;  uniform-ancestor part of ages 1..4:   -0.522   -0.481   -0.436   -0.280
+     d 28: Omega_5    -4.017 = ages 1..4   -0.862   -1.120   -1.272   -1.056  + ages >= 5    +0.293;  uniform-ancestor part of ages 1..4:   -0.501   -0.459   -0.428   -0.412
+     d 32: Omega_5    +0.884 = ages 1..4   -0.862   -1.126   +0.113   +4.267  + ages >= 5    -1.508;  uniform-ancestor part of ages 1..4:   -0.493   -0.477   -0.201   +0.073
+     d 36: Omega_5    -5.648 = ages 1..4   -0.862   -1.132   -1.298   -1.012  + ages >= 5    -1.345;  uniform-ancestor part of ages 1..4:   -0.505   -0.489   -0.420   -0.045
+  B32P           rho 11/19: the split identity closes exactly at d = 1..4 (all ages present): True
+     d  8: Omega_5    +1.301 = ages 1..4   -0.867   -1.167   +8.207   -1.233  + ages >= 5    -3.638;  uniform-ancestor part of ages 1..4:   -0.518   -0.525   +1.403   -0.436
+     d 12: Omega_5    -5.702 = ages 1..4   -0.867   -1.168   +0.397   -1.553  + ages >= 5    -2.511;  uniform-ancestor part of ages 1..4:   -0.514   -0.485   +0.763   -0.445
+     d 16: Omega_5    +0.278 = ages 1..4   -0.867   -1.158   -1.403   +5.233  + ages >= 5    -1.527;  uniform-ancestor part of ages 1..4:   -0.507   -0.497   -0.465   +0.450
+     d 20: Omega_5    -4.956 = ages 1..4   -0.867   -1.158   -1.358   -1.335  + ages >= 5    -0.238;  uniform-ancestor part of ages 1..4:   -0.511   -0.473   -0.454   -0.256
+     d 24: Omega_5    -4.393 = ages 1..4   -0.867   -1.174   -1.378   -1.118  + ages >= 5    +0.144;  uniform-ancestor part of ages 1..4:   -0.536   -0.509   -0.476   -0.313
+     d 28: Omega_5    -4.168 = ages 1..4   -0.867   -1.148   -1.333   -1.142  + ages >= 5    +0.323;  uniform-ancestor part of ages 1..4:   -0.514   -0.486   -0.467   -0.463
+     d 32: Omega_5    +0.937 = ages 1..4   -0.867   -1.154   +0.135   +4.384  + ages >= 5    -1.561;  uniform-ancestor part of ages 1..4:   -0.506   -0.505   -0.217   +0.077
+     d 36: Omega_5    -5.845 = ages 1..4   -0.867   -1.161   -1.361   -1.077  + ages >= 5    -1.379;  uniform-ancestor part of ages 1..4:   -0.519   -0.520   -0.459   -0.050
+  B32P stripped  rho 4/7  : the split identity closes exactly at d = 1..4 (all ages present): True
+     d  8: Omega_5    -5.514 = ages 1..4   -0.404   -1.319   +3.051   -2.002  + ages >= 5    -4.839;  uniform-ancestor part of ages 1..4:   -0.509   -0.562   +1.443   -0.383
+     d 12: Omega_5    -5.143 = ages 1..4   -0.395   -1.325   +2.424   -2.455  + ages >= 5    -3.392;  uniform-ancestor part of ages 1..4:   -0.498   -0.466   +0.733   -0.401
+     d 16: Omega_5    -2.059 = ages 1..4   -0.420   -1.289   -1.990   +3.397  + ages >= 5    -1.757;  uniform-ancestor part of ages 1..4:   -0.482   -0.493   -0.444   +0.391
+     d 20: Omega_5    -2.318 = ages 1..4   -0.421   -1.290   -1.879   -1.671  + ages >= 5    +2.943;  uniform-ancestor part of ages 1..4:   -0.491   -0.436   -0.416   -0.229
+     d 24: Omega_5    -5.029 = ages 1..4   -0.425   -1.327   -1.922   -1.659  + ages >= 5    +0.304;  uniform-ancestor part of ages 1..4:   -0.552   -0.522   -0.467   -0.278
+     d 28: Omega_5    -3.369 = ages 1..4   -0.389   -1.278   -1.861   -1.838  + ages >= 5    +1.997;  uniform-ancestor part of ages 1..4:   -0.497   -0.466   -0.446   -0.433
+     d 32: Omega_5    -1.243 = ages 1..4   -0.441   -1.275   +1.661   +1.557  + ages >= 5    -2.745;  uniform-ancestor part of ages 1..4:   -0.479   -0.512   -0.204   +0.068
+     d 36: Omega_5    -5.056 = ages 1..4   -0.406   -1.303   -1.907   -1.596  + ages >= 5    +0.156;  uniform-ancestor part of ages 1..4:   -0.508   -0.546   -0.464   -0.047
+  B32P stripped  rho 11/19: the split identity closes exactly at d = 1..4 (all ages present): True
+     d  8: Omega_5    -5.746 = ages 1..4   -0.421   -1.335   +3.220   -2.132  + ages >= 5    -5.078;  uniform-ancestor part of ages 1..4:   -0.522   -0.593   +1.558   -0.426
+     d 12: Omega_5    -5.510 = ages 1..4   -0.412   -1.341   +2.535   -2.580  + ages >= 5    -3.712;  uniform-ancestor part of ages 1..4:   -0.511   -0.493   +0.804   -0.450
+     d 16: Omega_5    -2.149 = ages 1..4   -0.436   -1.305   -2.049   +3.513  + ages >= 5    -1.873;  uniform-ancestor part of ages 1..4:   -0.495   -0.521   -0.482   +0.435
+     d 20: Omega_5    -2.028 = ages 1..4   -0.438   -1.305   -1.934   -1.694  + ages >= 5    +3.343;  uniform-ancestor part of ages 1..4:   -0.503   -0.461   -0.453   -0.255
+     d 24: Omega_5    -5.308 = ages 1..4   -0.442   -1.342   -1.978   -1.751  + ages >= 5    +0.205;  uniform-ancestor part of ages 1..4:   -0.565   -0.551   -0.508   -0.311
+     d 28: Omega_5    -3.557 = ages 1..4   -0.406   -1.291   -1.913   -1.952  + ages >= 5    +2.005;  uniform-ancestor part of ages 1..4:   -0.510   -0.494   -0.488   -0.486
+     d 32: Omega_5    -1.223 = ages 1..4   -0.458   -1.290   +1.689   +1.555  + ages >= 5    -2.719;  uniform-ancestor part of ages 1..4:   -0.491   -0.539   -0.219   +0.071
+     d 36: Omega_5    -5.198 = ages 1..4   -0.423   -1.318   -1.963   -1.655  + ages >= 5    +0.161;  uniform-ancestor part of ages 1..4:   -0.522   -0.580   -0.506   -0.052

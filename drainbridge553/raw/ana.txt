@@ -1,0 +1,73 @@
+P0 ladder: m_R exact for R = 1..72 (R <= 19 by exact class lifting here, R = 20 agrees with 508: True; 20..72 read-only from 508/511/544); each m_R free-runs >= R and m_R is nondecreasing: True; m_73 > 2^148 (544)
+P0 B32: engine "MACHINE B32 MAXD 36 DMAX 36 RC 64 SM 112 sec 584.2", overflow flag 0; exhaustive max image <= extremal-branch recurrence at every depth 0..36: True; recurrence <= 9^e + 8(9/8)^e - 9 <= 2 9^e: True
+P0 B32P: engine "MACHINE B32P MAXD 36 DMAX 36 RC 64 SM 112 sec 604.9", overflow flag 0; exhaustive max image <= extremal-branch recurrence at every depth 0..36: True
+P0 TWIN98: engine "MACHINE TWIN98 MAXD 32 DMAX 36 RC 64 SM 112 sec 21.1", overflow flag 0; exhaustive max image <= extremal-branch recurrence at every depth 0..32: True
+P0 B52: engine "MACHINE B52 MAXD 21 DMAX 36 RC 64 SM 112 sec 0.0", overflow flag 0; exhaustive max image <= extremal-branch recurrence at every depth 0..21: True
+P0 B32 max image / 9^e at e = 1, 5, 10, 20, 30, 36: 1.000000, 0.999915, 1.000000, 1.000000, 1.000000, 1.000000; equals the recurrence at 2/37 depths
+P0 index match: every depth-d node with free run exactly r has image >= m_r (all d <= 36, r <= 72): True; the tree reaches m_r itself for r in [] (0 values)
+P0 zero wedge (PROVED + C-A): I_e(x; F_R) = 0 for all x whenever R >= Rwall(e) = least R with m_R > Ymax(e). Certified for every e with Ymax(e) < 2^148: e <= 46; violations in the exhaustive depth-36 tree: 0
+   e  1  log2 Ymax    3.17  Rwall 2  empirical Rmax 0
+   e  2  log2 Ymax    6.36  Rwall 4  empirical Rmax 1
+   e  4  log2 Ymax   12.68  Rwall 6  empirical Rmax 1
+   e  8  log2 Ymax   25.36  Rwall 16  empirical Rmax 3
+   e 12  log2 Ymax   38.04  Rwall 20  empirical Rmax 5
+   e 16  log2 Ymax   50.72  Rwall 25  empirical Rmax 8
+   e 20  log2 Ymax   63.40  Rwall 33  empirical Rmax 10
+   e 24  log2 Ymax   76.08  Rwall 39  empirical Rmax 11
+   e 28  log2 Ymax   88.76  Rwall 45  empirical Rmax 13
+   e 32  log2 Ymax  101.44  Rwall 52  empirical Rmax 14
+   e 36  log2 Ymax  114.12  Rwall 58  empirical Rmax 19
+   e 40  log2 Ymax  126.80  Rwall 64  empirical Rmax None
+   e 44  log2 Ymax  139.48  Rwall 70  empirical Rmax None
+   e 46  log2 Ymax  145.82  Rwall 73  empirical Rmax None
+   e 47  log2 Ymax  148.99  Rwall None  empirical Rmax None
+P0 TWIN98 control: the recursion fails on 2048 of 2048 (d, r) pairs, as it must: every TWIN98 node is eternal but only coin-0 nodes have an unpaid child
+P0 drain recursion Z_(d+1)(F_r) = Z_d(F_(r+1)) + I_(d+1)(F_r) as exact integer polynomials, B32, B32P, B52: 5952 (d, r) pairs, failures 0; telescoped Z_d(F_r) = sum_(e=1..d) I_e(F_(r+d-e)): failures 0
+E1 B32 (depth 1..36): R_max(e) = [0, 1, 2, 1, 2, 3, 3, 3, 6, 4, 8, 5, 6, 7, 8, 8, 8, 8, 9, 10, 11, 11, 12, 11, 12, 13, 12, 13, 14, 14, 15, 14, 16, 17, 16, 19]
+E1 B32 peak c_e(R): x = 1/4: 3.93787 at (e, R) = (27, 6); x = 16/49: 6.3562 at (e, R) = (9, 6); x = 4/7: 16.5651 at (e, R) = (9, 6)
+E1 B32P (depth 1..36): R_max(e) = [64, 0, 0, 2, 1, 2, 3, 2, 7, 5, 4, 8, 5, 7, 7, 9, 7, 7, 9, 9, 10, 11, 11, 11, 11, 13, 13, 14, 13, 15, 16, 15, 16, 17, 17, 17]
+E1 B32P peak c_e(R): x = 1/4: 2.12676e+37 at (e, R) = (1, 64); x = 16/49: 3.62817e+37 at (e, R) = (1, 64); x = 4/7: 1.11113e+38 at (e, R) = (1, 64)
+E1 TWIN98 (depth 1..32): R_max(e) = [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64]
+E1 TWIN98 peak c_e(R): x = 1/4: 2.97081e+38 at (e, R) = (22, 64); x = 16/49: 3.03451e+38 at (e, R) = (22, 64); x = 4/7: 4.15149e+38 at (e, R) = (31, 64)
+E1 B52 (depth 1..21): R_max(e) = [0, 1, 0, 2, 2, 2, 4, 3, 4, 4, 4, 6, 6, 6, 9, 7, 9, 9, 9, 9, 9]
+E1 B52 peak c_e(R): x = 1/4: 10.174 at (e, R) = (14, 5); x = 16/49: 8.57633 at (e, R) = (14, 5); x = 4/7: 3.56716 at (e, R) = (19, 7)
+E1 B32P ghost: paid landings with free run >= 64 occur at depths [1] only; the depth-1 one is the single node 7 = step(0 + 7), weight x^3: True; 7 then runs unpaid (coin 0, digit 0) and sits in the >= 64 bucket at every depth 1..36: True
+E1 B32P: c_1(R) = 4^R x^2 exactly, so x4 per shell for R = 1..64: True; the e = 1 term of every drain sum Z_d(F_r) (r + d - 1 <= 64) is the constant x^3: True
+E1 B32: the depth-1 paid images are [4], free run 0; the e = 1 term vanishes for every r + d - 1 >= 1: True
+E1b B32: R_max(e) - e/2 <= 2.5 for every e = 2..36 (measured support line ~ e/2; positivity wall Rwall(e) ~ 1.6 e)
+E1b B32P: R_max(e) - e/2 <= 2.5 for every e = 2..36 (measured support line ~ e/2; positivity wall Rwall(e) ~ 1.6 e)
+E1b B52: R_max(e) - e/2 <= 1.5 for every e = 2..21 (measured support line ~ e/2; positivity wall Rwall(e) ~ 1.6 e)
+E1b B32 x = 1/4 sup_e c_e(R) by R: 1:1.94@9, 2:1.6@3, 3:2.31@7, 4:3.52@9, 5:2.67@25, 6:3.94@27, 7:3.13@27, 8:0.991@32, 9:0.861@29, 10:0.18@23, 11:0.143@23, 12:0.54@32, 13:0.438@32, 14:0.0272@32, 15:0.00843@36, 16:1.07e-06@35, 17:6.82e-08@36, 18:1.28e-07@36, 19:4.78e-16@36
+E1b B32 x = 16/49 sup_e c_e(R) by R: 1:1.76@9, 2:1.97@3, 3:2.5@7, 4:4.18@9, 5:2.2@17, 6:6.36@9, 7:2.9@27, 8:1.51@32, 9:1.53@29, 10:0.812@23, 11:0.792@23, 12:2.14@32, 13:2.17@32, 14:0.298@32, 15:0.117@36, 16:0.00012@35, 17:1.85e-05@36, 18:3.34e-05@36, 19:6.84e-12@36
+E1b B32 x = 4/7 sup_e c_e(R) by R: 1:1.57@9, 2:2.91@3, 3:3.13@9, 4:4.74@9, 5:4.91@9, 6:16.6@9, 7:1.82@11, 8:3.13@11, 9:1.76@22, 10:4.49@23, 11:6.07@23, 12:4.08@32, 13:6.2@32, 14:3.86@32, 15:1.78@36, 16:0.162@35, 17:0.135@36, 18:0.204@36, 19:0.000185@36
+E1b B32P x = 16/49 (e >= 2) sup_e c_e(R) by R: 1:1.33@4, 2:3.24@36, 3:5.18@31, 4:0.609@9, 5:0.0829@9, 6:0.328@9, 7:1.31@9, 8:0.000293@33, 9:5.74e-05@29, 10:1.3e-05@26, 11:5.19e-05@26, 12:9.09e-06@34, 13:2.74e-05@34, 14:0.000109@34, 15:1.85e-08@34, 16:9.07e-11@34, 17:3.59e-10@34
+E1b B52 x = 16/49 sup_e c_e(R) by R: 1:2.16@4, 2:1.51@14, 3:2.59@16, 4:2.28@14, 5:8.58@14, 6:2.97@16, 7:6.35@19, 8:0.342@15, 9:0.373@19
+E1 TWIN98: every node has unbounded run (all mass in the >= 64 bucket at every depth): True; so I_e(F_R) = I_e(all) and c_e(R) = 4^R I_e/(x Z_(e-1)) exactly
+E2 B32  d 20 r  1: Z_d(F_r) = 9.4594e-08; nonzero terms 7/20 (shallowest e = 14); certified-zero by the wedge 7/20; largest term e = 20 (0.564 of the total)
+E2 B32  d 20 r  4: Z_d(F_r) = 9.6183e-10; nonzero terms 5/20 (shallowest e = 16); certified-zero by the wedge 8/20; largest term e = 20 (0.547 of the total)
+E2 B32  d 20 r  8: Z_d(F_r) = 3.7540e-14; nonzero terms 2/20 (shallowest e = 19); certified-zero by the wedge 10/20; largest term e = 20 (0.784 of the total)
+E2 B32  d 28 r  1: Z_d(F_r) = 1.1905e-09; nonzero terms 9/28 (shallowest e = 20); certified-zero by the wedge 10/28; largest term e = 28 (0.583 of the total)
+E2 B32  d 28 r  4: Z_d(F_r) = 1.8437e-11; nonzero terms 8/28 (shallowest e = 21); certified-zero by the wedge 12/28; largest term e = 28 (0.565 of the total)
+E2 B32  d 28 r  8: Z_d(F_r) = 2.0119e-14; nonzero terms 4/28 (shallowest e = 25); certified-zero by the wedge 13/28; largest term e = 28 (0.871 of the total)
+E2 B32  d 28 r 12: Z_d(F_r) = 4.2742e-17; nonzero terms 1/28 (shallowest e = 28); certified-zero by the wedge 15/28; largest term e = 28 (1.000 of the total)
+E2 B32  d 36 r  1: Z_d(F_r) = 1.5905e-11; nonzero terms 12/36 (shallowest e = 25); certified-zero by the wedge 13/36; largest term e = 36 (0.577 of the total)
+E2 B32  d 36 r  4: Z_d(F_r) = 2.1400e-13; nonzero terms 9/36 (shallowest e = 28); certified-zero by the wedge 15/36; largest term e = 36 (0.582 of the total)
+E2 B32  d 36 r  8: Z_d(F_r) = 5.1851e-16; nonzero terms 7/36 (shallowest e = 30); certified-zero by the wedge 17/36; largest term e = 36 (0.637 of the total)
+E2 B32  d 36 r 12: Z_d(F_r) = 6.0868e-20; nonzero terms 4/36 (shallowest e = 33); certified-zero by the wedge 18/36; largest term e = 36 (0.800 of the total)
+E2 B32P d 20 r  1: Z_d(F_r) = 4.0096e-02; nonzero terms 8/20 (shallowest e = 1); certified-zero by the wedge 7/20; largest term e = 1 (0.868 of the total)
+E2 B32P d 20 r  4: Z_d(F_r) = 3.4816e-02; nonzero terms 6/20 (shallowest e = 1); certified-zero by the wedge 8/20; largest term e = 1 (1.000 of the total)
+E2 B32P d 20 r  8: Z_d(F_r) = 3.4815e-02; nonzero terms 3/20 (shallowest e = 1); certified-zero by the wedge 10/20; largest term e = 1 (1.000 of the total)
+E2 B32P d 20 r 12: Z_d(F_r) = 3.4815e-02; nonzero terms 1/20 (shallowest e = 1); certified-zero by the wedge 12/20; largest term e = 1 (1.000 of the total)
+E2 B32P d 28 r  1: Z_d(F_r) = 3.9010e-02; nonzero terms 10/28 (shallowest e = 1); certified-zero by the wedge 10/28; largest term e = 1 (0.892 of the total)
+E2 B32P d 28 r  4: Z_d(F_r) = 3.4816e-02; nonzero terms 8/28 (shallowest e = 1); certified-zero by the wedge 12/28; largest term e = 1 (1.000 of the total)
+E2 B32P d 28 r  8: Z_d(F_r) = 3.4815e-02; nonzero terms 5/28 (shallowest e = 1); certified-zero by the wedge 13/28; largest term e = 1 (1.000 of the total)
+E2 B32P d 28 r 12: Z_d(F_r) = 3.4815e-02; nonzero terms 3/28 (shallowest e = 1); certified-zero by the wedge 15/28; largest term e = 1 (1.000 of the total)
+E2 B32P d 36 r  1: Z_d(F_r) = 4.0081e-02; nonzero terms 12/36 (shallowest e = 1); certified-zero by the wedge 13/36; largest term e = 1 (0.869 of the total)
+E2 B32P d 36 r  4: Z_d(F_r) = 3.4820e-02; nonzero terms 11/36 (shallowest e = 1); certified-zero by the wedge 15/36; largest term e = 1 (1.000 of the total)
+E2 B32P d 36 r  8: Z_d(F_r) = 3.4815e-02; nonzero terms 8/36 (shallowest e = 1); certified-zero by the wedge 17/36; largest term e = 1 (1.000 of the total)
+E2 B32P d 36 r 12: Z_d(F_r) = 3.4815e-02; nonzero terms 5/36 (shallowest e = 1); certified-zero by the wedge 18/36; largest term e = 1 (1.000 of the total)
+E3 beta = 0.5: C0 = -1.085 makes log2 m_R >= beta R - C0 true for R = 1..72; zone (e <= 36) 308 cells, nonzero injections inside it: 0; surviving cells have R <= 6.340 e + -0.17
+E3 beta = 1.0: C0 = -0.585 makes log2 m_R >= beta R - C0 true for R = 1..72; zone (e <= 36) 617 cells, nonzero injections inside it: 0; surviving cells have R <= 3.170 e + 0.42
+E3 beta = 1.5: C0 = -0.024 makes log2 m_R >= beta R - C0 true for R = 1..72; zone (e <= 36) 921 cells, nonzero injections inside it: 0; surviving cells have R <= 2.113 e + 0.65
+E3 beta = 1.9: C0 = 4.368 makes log2 m_R >= beta R - C0 true for R = 1..72; zone (e <= 36) 1093 cells, nonzero injections inside it: 0; surviving cells have R <= 1.668 e + 2.83
+E3 the surviving deep cells read 3R bits against a node of log2 Ymax(e) < e log2 9 + 1 bits: 3R <= log2 Ymax needs beta >= 3. Ladder slope (min log2 m_R / R, R = 30..72) = 1.9442; the pinning count caps every slope at 3. So the deep wedge always reaches past the top bit.

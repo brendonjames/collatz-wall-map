@@ -1,0 +1,23 @@
+[PASS] A P0.1 induction identity: 1200 random paths, 0 failures
+[PASS] A P0.2 tree leaves = survivors below 8^e (lifting), e = 1..14, three machines
+[PASS] A P0.3 I_e and Z_d against 553 counts
+[PASS] A P0.4 brute force over [1, 8^11) equals 553 INJ on B32, B32P, B52
+[PASS] fresh brute force: the 2^e tree leaves are exactly the T in [0, 8^e) with >= e free steps (e = 1..6, B32, B32P, B52)
+[PASS] A E1: R_max(e) known for every e = 1..49
+[PASS] A E1: R_max(e) = 553 exhaustive value for e = 1..36
+[PASS] A E1: R_oct - R_max = 0 except e = 10 (1), 12 (2), 37 (1)
+[PASS] fresh: R_max(e) = max over the shell [8^(e-1), 8^e) of freerun - e, e = 1..7, by brute force
+[PASS] e = 37: every y < 2^111 with free run >= 55 is listed and none lies in [2^108, 2^111), so R_max(37) < 18
+[PASS] e = 37: a start with free run >= 54 lies in [2^108, 2^111), so R_max(37) = 17
+[PASS] e = 37: m_55 < 8^36 so R_oct(37) = 18 (slack 1 is real)
+[PASS] B P0: histogram sums equal 553 Z_d coefficients at every depth (B32, B32P)
+[PASS] B P1: multi-step identity, k = 1..5, d + k <= 36, both machines (340 cases: d = 0..36-k)
+[PASS] independent exact N_eff ratios from 553 counts agree with B.json (3 variants, 2 rho, k = 1, 3, 5)
+[PASS] rho = 11/19 and rho = 33/57 are the same number (33/57 = 11/19), so their rows must coincide
+[PASS] B32 k-step ratios exceed 1 at every d (k = 1..5, all rho)
+[PASS] independent: delta* (k = 2, rho = 4/7, 8 cells, B32, d = 16, 26, 36) re-certified by the exact dual bound (abar - delta Da)^2 > bbar + delta Db (3 cases)
+[PASS] raw checkpoints present
+[PASS] hist_mod32_B32: depth totals 2^d for d = 0..36
+[PASS] harness294 --selftest
+[PASS] namescan411 build554.md: 0 hits
+22 PASS, 0 FAIL
