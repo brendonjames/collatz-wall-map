@@ -1,0 +1,14 @@
+[PASS] no-wrap lemma: both branches y/3 and (y - 2)/3 send I_d = [-3^d - 1, 0] into I_(d-1), d = 1..199, exact fractions (PROVED by the one-line computation (-3^d - 1 - 2)/3 = -3^(d-1) - 1)
+[PASS] E1: whole-line envelope CERTIFIED for (k, d1) = (3, 7), (4, 7), (5, 7), (7, 7), (8, 8), (9, 9): window rate, off-window rate and translate test all below lam_+ = 3.188113720
+[PASS] E1: sup over the whole line of R_d <= C lam_+^d with C = 1.116970, 1.116970, 1.116970, 1.116970, 1.116959, 1.116950 (one constant per run)
+[PASS] E1 / Piece 2: F_(d+1)(theta; u) <= cap lam_+^(d+1) whenever theta mod 3^k is off the window, caps k=3: 0.922351 (far 0.760839), k=4: 0.922351 (far 0.766598), k=5: 0.922351 (far 0.771068), k=7: 0.922351 (far 0.780858), k=8: 0.922343 (far 0.785786), k=9: 0.922337 (far 0.791033)
+[PASS] lethal: rate 3.15 (< lam_+) is refused by the window test (3.188114 > 3.15)
+[PASS] lethal: rate 2.80 makes the off-window value iteration blow up (off-window self-rate about 2.955)
+[PASS] lethal: seed depth d1 = 7 < k = 8 is refused (a period copy of the window lands off-window, translate ratio 1.0140 > 1)
+[PASS] fresh rerun of env529 (k = 5, d1 = 7) matches the archived certificate (4 s)
+[PASS] pointwise: R_d(y) / (beta lam_+^(d-7) G(y mod 3^5)) <= 0.999889 on 110,000 random points, d = 7..11, plus 2000 extra points per d placed on window copies y in [-1, 0] + 3^5 Z
+[PASS] MEASURED d = 1..13: the whole-period max of R_d equals the window max (ratio <= 1; at d = 13 the grid max is 0.99976 of it)
+[PASS] tightness: measured window max / lam_+^d at d = 7..13 sits in [1.1165, 1.1169], under the certified C = 1.116970
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build529.md: 0 hits
+[PASS] no .pyc in wholeline529 and none written into the read-only deps (1 pre-existing archive .pyc)

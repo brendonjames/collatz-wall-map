@@ -1,0 +1,13 @@
+[PASS] E1: cap 0 at W = 1024 reproduces 431 (all 146 levels: L and bits identical) 
+[PASS] E1: every new floor certified by verify345 (ALL OK) 104 levels
+[PASS] E1: W = 65,536 peak beam L(150) = 23,264 > 431 best 23,203 
+[PASS] E1: under every cap 2/4 (W = 1024, 4096) the mean gauge beats the peak gauge 
+[PASS] E1: caps 2..16 all end below the uncapped peak beam at W = 1024 
+[PASS] E2: tape tree = 433 brute-force census (Tmax and least champion) for B = 16..32 
+[PASS] E2: independent Python walk of every champion B = 33..max gives the reported T, champion < 2^B max B = 64
+[PASS] E2: Tmax never decreases with B 
+[PASS] CONTROL (lethal): forcing h = 0 on the whole tape loses the B = 32 record (26) B 32 HMAX 0 Tmax 22 champion 2799224599
+[PASS] E2b: parent->child pairs alone reproduce 433 D = 1 family counts (36, 38, 45, 36, 35) 
+[PASS] E2b: first letter in the cone is forced to L/l and L/l images are disjoint mod 9 
+[PASS] harness selftest passed 
+12/12 PASS

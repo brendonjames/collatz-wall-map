@@ -1,0 +1,23 @@
+PASS freecap599.c is byte-identical to tau95final591/scripts/freecap591.c, run_tau599.py to run_tau591.py
+PASS cone checkpoint: 591's 87,588 lines kept byte for byte at the head; 60,190 appended; every line well formed, ids distinct and in 0..262136
+PASS run log: (90, 55) resumed 87588 cones, ended with 147778 finished, found = open (no witness, no exhaustion: tau_90 >= 55 stands, equality OPEN)
+PASS AB.json agrees: checkpoint ok, found open, cone count
+PASS live: the fresh compile resumed on 591's (89, 55) checkpoint reaches the witness cone and prints the same weight-55 word of length 89
+PASS k25rest599.c is byte-identical to halftubeK25_587/scripts/k25rest587.c; R1_runlist_next.txt is 587's file
+PASS bookkeeping: 637 roots finished + 2008 listed but not reached = the 2,645-root run list, disjoint
+PASS the per-root TASK lines add up exactly to the weight-25 row (83,430,962,975 integers) and the row maximum equals the best root (H = 269 < 279, the incumbent stands)
+PASS checkpoint K25_roots_done.jsonl: one line per finished root (637), each equal to its TASK line; R2_runlist_next.txt = the roots not reached
+PASS coverage: 587's 201,590,522,396 + this build's 83,430,962,975 = 285,021,485,371 of 557,408,600,212 = 51.1333% (exact fraction recorded in AB.json)
+PASS live: the fresh compile re-digs the 2 cheapest finished roots with >= 10^6 leaves and reproduces their TASK lines exactly
+PASS fault 1: a duplicated cone id in the checkpoint breaks the distinct-ids test
+PASS fault 2: one root's weight-25 count + 1 breaks the row sum
+PASS fault 3: a finished root also left on the next run list breaks the disjointness test
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build599.md: 0 hits
+PASS namescan411 raw/AB.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+PASS archive diff (11113 files present at queue start): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 22 PASS, 0 FAIL

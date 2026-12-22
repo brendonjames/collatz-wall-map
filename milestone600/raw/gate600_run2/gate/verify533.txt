@@ -1,0 +1,16 @@
+[PASS] E1 walk: one row for every b = 0..80000
+[PASS] E1 walk: 99 rows (b < 70 and 25 random b up to 80000) re-walked in gmpy2 big integers: all agree
+[PASS] E1: 3^62..3^65 land on (306, 485), as in 491
+[PASS] lethal: a walk row with one extra odd step is caught by the big-integer re-walk
+[PASS] E1: ladder533.c recompiled; b = 20000..20400 rerun identical (401 rows)
+[PASS] P0: 185757 gate pairs (N, K) with N <= 80000 and 3^N < 2^K < 5 * 3^N
+[PASS] E1: the 80,001 seeds 3^b land on only 154 distinct pairs with N <= 80000; 153 of them are gate pairs
+[PASS] E1: (306, 485) is the only non-trivial landing with eps < 0.0015 below N = 80000 (by the gate this covers every positive integer); next softest (46391, 73528) at eps 0.004629
+[PASS] E1: no record-soft gate pair beyond (306, 485) is landed (up to (79335, 125743), eps 5.3e-6)
+[PASS] E2: tie533.c recompiled; the exhaustive m* = 7 run (1,835,008 integers) is identical
+[PASS] E2 m* = 10 (all 939,524,096 integers): level-1 hazard 0.1250 to post-seam age 47, then 0.1264 (56-63) and 0.1279 (64-71): the rise 491 sampled
+[PASS] E2: before the seam, every m* with enough visits has level-1 hazard within 0.0005 of 1/8 (the digits are uniform there)
+[PASS] E2: at m* = 8, 9 the 3-sigma onset rule fires nowhere: the onset is NOT fixed in post-seam age (MEASURED, exhaustive)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build533.md: 0 hits
+[PASS] no .pyc in nextladders533 and none written into the read-only deps (0 pre-existing archive .pyc)

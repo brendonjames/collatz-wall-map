@@ -1,0 +1,29 @@
+PASS fresh census (trit exponents <= 63): 57 seven-bit sums of three powers of 3, 18 with a = 0
+PASS A.json census equals the fresh list, and matches the 528 census file
+PASS every census value re-summed: seven distinct bits including 2^0, equal to 3^a + 3^b + 3^c
+PASS A.json ledger: stages C..F of the a >= 1 branch are tagged OPEN (no closure claimed)
+PASS the resume ran exactly 576's open list (98 classes), each once, in order
+PASS 576 finished + this build = the 132 classes of classes120.txt, no overlap
+PASS every class line: F = o_120 / G = 2111320219 values scanned, 0 survivors, least bound >= 48
+PASS every one of the 924 survivors of 549/576 lies in one of the 132 classes mod G
+PASS Python spot check: 200 random (lift, offset) pairs in 8 classes finished here, every B_120 >= 48 (least seen 99)
+PASS B.json: regression equal, cover, all dead, every residue in a class, closed
+PASS live re-run of class 25599747955454 from a fresh compile reproduces its line (values, survivors, least bound)
+PASS 421 certified 176 cells, every one at threshold 44 only; cells175.txt = those minus the 47 cell (175 cells)
+PASS th45_175.txt: all 175 cells ran at threshold 45 and every one ends NO SURVIVORS (floor >= 45)
+PASS th45_175.txt summary line: CELLS 175, floor over cells (capped at 45) = 45
+PASS B.json: threshold-45 list check and the D - 45 conclusion both recorded true
+PASS live re-run of cell (1023542, 30580) at threshold 45 from a fresh compile of 549's engine: NO SURVIVORS again
+PASS fault 1: a class line with 1 survivor would be rejected by the all-dead test
+PASS fault 2: dropping one of 576's classes breaks the 132-class cover
+PASS fault 4: one threshold-45 cell flipped to SURVIVORS is caught by the all-clean test
+PASS fault 3: a census value nudged by one (N + 1, an even number) is rejected by the re-sum test (odd, seven bits, a sum of three powers of 3)
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build596.md: 0 hits
+PASS namescan411 raw/A.txt: 0 hits
+PASS namescan411 raw/B.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 28 PASS, 0 FAIL

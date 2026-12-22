@@ -1,0 +1,6 @@
+cost table M 429981696 built in 49.7 s (bitset BFS) fnv64 b0bda737a59eed6d
+M2 1 residues 0 maxcost 0   cost histogram M1: 0:1 1:825 2:244367 3:27016668 4:360221512 5:42498323   M2: 0:1
+setup n 74 units 1788 pairsums 1595671 M 429981696 residues 825 maxcost 5
+n 74 residue_lower_bound M1 4 M2 0
+n 74 k 9 resume: 30 first terms already finished (44457970663 nodes)
+n 74 k 9 REFUTED nodes 66071595822 (this run; 44457970663 more in 30 resumed first terms) cutM1 62720429799 cutM2 0 (3468.5 s)

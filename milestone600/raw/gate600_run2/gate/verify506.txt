@@ -1,0 +1,41 @@
+PASS P0 rerun reproduces raw/P0.txt
+PASS P0: pin table equals the brief; 0 census omissions
+PASS P0: 56/56 planted r = 3 and r = 2 solutions survive with their own state, under every (o3, mask) branch; 56/56 lethal nudges die
+PASS brute force: for all 136 (g, h) and all 8 parity patterns of (a, b, c), LHS == RHS (mod 8) iff o3 equals the table
+PASS brute force: for all 32 parity patterns of the five non-zero bits, 1 + sum 2^x == 0 (mod 3) iff the odd count is 0 or 3
+PASS cell completeness: every parity pattern of (a, b, c) has two exponents of the chosen cell parity
+PASS stage C: every one of the 136 slices ran exactly once (or was emptied by the mod 3 mask), each with 536,887,296 cells and the pinned mask : jobs 136, mask-empty 0
+PASS stage C: every slice with states after 23041 was refined, and every refined state is dead : slices with states: ['F6_7', 'F10_13', 'F1_10']
+PASS stage C F6_7: archived refinement says ALL DEAD
+PASS stage C F10_13: archived refinement says ALL DEAD
+PASS stage C F1_10: archived refinement says ALL DEAD
+PASS stage D: every one of the 680 slices ran exactly once (or was emptied by the mod 3 mask), each with 536,887,296 cells and the pinned mask : jobs 680, mask-empty 0
+PASS stage D: every slice with states after 23041 was refined, and every refined state is dead : slices with states: ['F3_4_8', 'F3_5_7', 'F5_6_7', 'F8_10_11', 'F8_10_14', 'F1_6_9', 'F1_10_11', 'F2_3_6', 'F2_3_9', 'F2_5_13', 'F2_5_14', 'F2_8_10']
+PASS stage D F3_4_8: archived refinement says ALL DEAD
+PASS stage D F3_5_7: archived refinement says ALL DEAD
+PASS stage D F5_6_7: archived refinement says ALL DEAD
+PASS stage D F8_10_11: archived refinement says ALL DEAD
+PASS stage D F8_10_14: archived refinement says ALL DEAD
+PASS stage D F1_6_9: archived refinement says ALL DEAD
+PASS stage D F1_10_11: archived refinement says ALL DEAD
+PASS stage D F2_3_6: archived refinement says ALL DEAD
+PASS stage D F2_3_9: archived refinement says ALL DEAD
+PASS stage D F2_5_13: archived refinement says ALL DEAD
+PASS stage D F2_5_14: archived refinement says ALL DEAD
+PASS stage D F2_8_10: archived refinement says ALL DEAD
+PASS ghost anatomy rerun reproduces raw/E2_ghost_anatomy.txt; all 38 post-23041 states (9 in C, 29 in D) are shadows of exact identities with a free bit below 18
+PASS the only genuine solutions among the shadows are census values (196833 in slice (5, 6, 7), 6669 in slice (2, 3, 9)) : [6669, 196833]
+PASS belt and braces: the 31 stage C slices with g in {1, 2} rerun on all pairs of every parity are also dead
+PASS stage C slice (1, 2) rerun gives the archived JOB line byte for byte
+PASS stage D slice (2, 7, 10) (the low part of 533,637) rerun gives the archived JOB line byte for byte
+PASS stage E + box rerun reproduces raw/E2_stageE_box.txt (timings aside)
+PASS stage E: 2,380 slices, 0 open leaves
+PASS stage E: slice (2, 7, 10, 13) holds the genuine 533,637 at k = 19 = 3^2 + 3^7 + 3^12
+PASS 486 a = 0 branch: exactly 739, 811, 2191, 2215, 8749, 4785157
+PASS a >= 1: stage E (k >= 18) + the box (k <= 17) give exactly the 16 census values with a >= 1 : [111, 741, 813, 819, 2199, 2277, 2439, 2457, 6669, 7299, 8757, 8775, 65691, 66339, 196833, 533637]
+PASS complete solution set in N^9: exactly the 22 census values (16 with a >= 1, 6 with a = 0)
+PASS every one of the 22 values re-checked in big integers: six binary ones (bit 0 set) and exactly three ternary ones
+PASS lethal: nudging slice (2, 7, 10, 13) by 2^20 removes the 533,637 solution from the lens (no solution, 0 open)
+PASS control: re-sliced as (2, 7, 10, 19) with the free bit allowed down to 6, the lens finds 533,637 again through k = 13
+PASS lethal: a plant with one odd free bit survives under its own mask (2) and dies when the mask is wrong (1)
+verify506: 40/40 PASS

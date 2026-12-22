@@ -1,0 +1,16 @@
+[PASS] P0: v2(e7 - e3) = 2 on all 36 relays of the grid e3 = 5 mod 8, e7 = 1 mod 8
+[PASS] P0: D_t / 8^t = 4 mod 8 on every relay (t < 13)
+[PASS] P0: general carry-relay identity y_t + e3 = 9^t (r - S_t)/8^t: 0 violations on 36 x 3900 checks
+[PASS] P0: every relay has exactly 2^9 = 512 corners at K = 10
+[PASS] P0: letter-swap conjugacy step_(e3,e7)(y) + 4 = step_(e7-4, e3-4)(y + 4) on 20,000 random free starts
+[PASS] E1: (+5, +1) ladder = (+5, +9) ladder + 4 at every K = 2..54 (the conjugacy, exactly)
+[PASS] E1: (+13, +1) ladder = (+5, +17) ladder + 4 at every K = 2..54 (conjugacy plus an 8-shift)
+[PASS] E1: all five ladders reach K = 54, replay exactly, and are monotone
+[PASS] E2: every fitted slope over K = 20..54 lies in [1.96, 2.06]
+[PASS] E2: every mean log2 m_K / K over K = 20..54 lies in [1.98, 2.00]
+[PASS] regression: the (+5, +9) ladder equals cubemitm508's B32 ladder at every shared K = 20..54
+[PASS] harness294 blindspot selftest passed
+[PASS] lethal control: B32P (+5, -7) passes the same v2 invariant but 7 free-runs 1000 steps (positivity, not the invariant, is the engine)
+[PASS] namescan411 on build519.md: 0 hits
+
+verify519: 14 PASS, 0 FAIL

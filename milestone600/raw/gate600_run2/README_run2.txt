@@ -1,0 +1,3 @@
+Run 2 of the clean gate (22:58-23:38 UTC): 5187 / 5189 live checks; real tree UNTOUCHED (0 bytes, 0 timestamps); 4/4 archive faults, comparer OK, Key 7.2 and Key 7.3 fault tests 4/4 -> NOT PASSED.
+The two failing checks are one ordering bug in this gate, not in the archive: 594 ran in the early stage after 593, and 593's re-run rewrites key72arena593/raw/verify.txt (16 PASS in-gate versus the 17 recorded at its own gate, since the archive-diff check only runs when a diff file is passed). 594's lootbox check then saw 16 against its quoted 17 (594: 27/28), and Key 7.3 read that 594 record as a FAIL (320/321).
+Fix (G600 in make_gate600.py): 594 runs first in the early stage, on the untouched copy. Run 3 is in raw/gate600/.

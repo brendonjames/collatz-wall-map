@@ -1,0 +1,5 @@
+[PASS] K73-L1 one threshold-45 cell flipped to SURVIVORS: the 596 sweep check rejects it
+[PASS] K73-L2 the closed node (9, [3, 4]) deleted from the 597 checkpoint: the hot-leaf walk finds a hole
+[PASS] K73-L3 one first term deleted from the n = 76 nine-unit ledger: coverage breaks, REFUTED is withdrawn
+[PASS] K73-L4 a_10 + 1 in the 600 eighth-moment table: the 2x2 step / recurrence check rejects it
+FAULT TEST: 4/4 planted faults caught

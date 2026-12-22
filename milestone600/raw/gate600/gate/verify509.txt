@@ -1,0 +1,23 @@
+[PASS] B32: Z_(d+k) = sum_v x^S_v M_k(z_v mod 2^(3k-1), phase) as integer polynomials on all 150 (d <= 24, k <= 6) pairs
+[PASS] B32: exact N_eff(d+k)/N_eff(d) identity, 0 violations on 300 checks (rho = 1/2, 4/7)
+[PASS] B32: fiber law, period 2^(3k-1) on 2400 true-integer pairs; 2^(3k-2) is not a period for k = 1..6; uniform mean ((1+w)^3/4)^k exact
+[PASS] B32: no certificate ever claims growth that the exact ratio does not have (all tilts, k = 1..7)
+[PASS] B52: Z_(d+k) = sum_v x^S_v M_k(z_v mod 2^(3k-1), phase) as integer polynomials on all 150 (d <= 24, k <= 6) pairs
+[PASS] B52: exact N_eff(d+k)/N_eff(d) identity, 0 violations on 300 checks (rho = 1/2, 4/7)
+[PASS] B52: fiber law, period 2^(3k-1) on 2400 true-integer pairs; 2^(3k-2) is not a period for k = 1..6; uniform mean ((1+w)^3/4)^k exact
+[PASS] B52: no certificate ever claims growth that the exact ratio does not have (all tilts, k = 1..7)
+[PASS] B32P: Z_(d+k) = sum_v x^S_v M_k(z_v mod 2^(3k-1), phase) as integer polynomials on all 150 (d <= 24, k <= 6) pairs
+[PASS] B32P: exact N_eff(d+k)/N_eff(d) identity, 0 violations on 300 checks (rho = 1/2, 4/7)
+[PASS] B32P: fiber law, period 2^(3k-1) on 2400 true-integer pairs; 2^(3k-2) is not a period for k = 1..6; uniform mean ((1+w)^3/4)^k exact
+[PASS] B32P: no certificate ever claims growth that the exact ratio does not have (all tilts, k = 1..7)
+[PASS] B32 k = 1: (TV, shell) certificate gives 21/27 at rho = 1/2 and 25/27 at 4/7 (415 had 4/27 and 14/27)
+[PASS] B32 k = 2, rho = 4/7: 13/26 certified; k >= 4 certifies nothing on any machine (the shell-max denominator is too coarse)
+[PASS] lethal control B32P: certified transitions occur only at depth d <= 5, each with real growth (ratio > 1.3); none for d >= 6
+[PASS] B32P squared-tilt occupancy of F_10 stays >= 0.69 (rho = 1/2) and >= 0.57 (4/7) for d = 10..28 (the y = 7 path); B32 F_10 occupancy < 1e-4
+[PASS] B32 max Q_8(v; 12) at d = 16, rho = 1/2 is 0.4454 (476: 0.445)
+[PASS] B32P argmax nodes at every d sit on the eternal chain (freerun >= 20 at the node)
+[PASS] E2: the bad set B_k shrinks with k on B32 at rho = 1/2 (k = 1 -> 8)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build509.md: 0 hits
+
+verify509: 21 PASS, 0 FAIL

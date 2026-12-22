@@ -1,0 +1,22 @@
+{
+ "ok45": true,
+ "g45": true,
+ "n45": 175,
+ "regress": true,
+ "n576": 34,
+ "n596": 98,
+ "cover": true,
+ "dead": true,
+ "minb": 48,
+ "values": 278694268908,
+ "sec": 9797.1,
+ "G": 92762773765200,
+ "incls": true,
+ "hist": {
+  "48": 129,
+  "61": 1,
+  "63": 1,
+  "65": 1
+ },
+ "closed": true
+}

@@ -1,0 +1,17 @@
+B. THE LONE 47 AT L = 120 (KILL mode of offray576.c, unchanged, threshold 48).
+B1 regression: class 832431350654 re-run here: {832431350654: {'values': 2111320219, 'surv': 0, 'minb': 48, 'sec': 54.4}}; 576 recorded {'values': 2111320219, 'surv': 0, 'minb': 48, 'sec': 45.7}
+   the same class with the plain (uncapped) digit sum: {832431350654: {'values': 2111320219, 'surv': 0, 'minb': 63, 'sec': 73.3}}; 0 survivors, and its exact least bound is >= the capped 48: True
+   (the capped build stops summing trits once the bound is decided, so it prints min(bound, 48); survivor counts are exact either way.)
+   uncapped classes of this build (exact least B_120): 24586504213454: 61, 24623553422294: 63, 24758499467654: 65
+B2 classes finished: 576 34, this build 98 (overlap 0); union = the 132 classes of classes120.txt: True
+   every class dead (0 values with B_120 < 48): True;  least B_120 seen anywhere: 48;  lifts scanned in total 278,694,268,908; this build 9797 s
+B3 the 924 residues (924 distinct) all fall in the 132 classes mod G = 92762773765200: True
+   least B_120 per class, histogram: {48: 129, 61: 1, 63: 1, 65: 1}
+B4 the 47 cell (c, t) = (531,440, 62,157): every (n, D) pair that survived L = 72, 78, 48, 54, 60, 90, 108 at threshold 48 has B_120 >= 48: True
+   so its joint bound is >= 48 everywhere, and the cell floor rises from 47 to >= 48 (COMPUTER-ASSISTED).
+B5 the off-ray ledger. A cell is certified at threshold T only by a chain run at T (a lift dropped at a stage is only known to be >= T).
+   421: 176 cells, every one certified at threshold 44 only (floor >= 44 on every line: True)
+   threshold-45 chain (549 engine, CLASS mode, extra stage L = 108) on the 175 other cells: list = 421 minus the 47 cell: True;
+   cells finished 175, with NO SURVIVORS (floor >= 45): 175; summary line: CELLS 175  FLOOR over cells (capped at TH = 45): 45
+   the 47 cell: chain at threshold 48 (549), its 924 survivors now all >= 48 (this build): floor >= 48 = True
+B6 so: wt_3(2^n) <= D - 45 for every n > 8 off the 2^8 shadow ray: True (COMPUTER-ASSISTED). D - 46 .. D - 48 need the 175 cells at threshold 46 .. 48 (OPEN).

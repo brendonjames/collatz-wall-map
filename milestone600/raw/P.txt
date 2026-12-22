@@ -1,0 +1,62 @@
+window: certified L g <= lam g, lam = 3.188113720 (matches 529 env); max g = 1.000000; min g = 0.824693; 529 envelope k = 9, d1 = 9, beta/lam^d1 = 1.116950
+Ghat (max over 13122 shifts s, 3 not dividing s): max 0.825790, at z = -1.00000; Ghat/g at the edges z = -1: 1.001330, z = 0: 1.001330; window-mid z = -1/2: 0.509107 vs g 1.000000
+c_r(Ghat) = max_cells L^r Ghat / (lam^r g), and sup L^r Ghat / lam^r:
+   r =  0:  c_r = 1.001330   sup = 0.825790   -> cap (beta/lam^d1) * c_r * max g = 1.118435
+   r =  1:  c_r = 0.846622   sup = 0.776977   -> cap (beta/lam^d1) * c_r * max g = 0.945635
+   r =  2:  c_r = 0.822469   sup = 0.806512   -> cap (beta/lam^d1) * c_r * max g = 0.918657
+   r =  3:  c_r = 0.815817   sup = 0.811206   -> cap (beta/lam^d1) * c_r * max g = 0.911226
+   r =  4:  c_r = 0.815364   sup = 0.814377   -> cap (beta/lam^d1) * c_r * max g = 0.910721
+   r =  5:  c_r = 0.814827   sup = 0.814804   -> cap (beta/lam^d1) * c_r * max g = 0.910121
+   r =  6:  c_r = 0.814543   sup = 0.814018   -> cap (beta/lam^d1) * c_r * max g = 0.909804
+   r =  7:  c_r = 0.814431   sup = 0.814423   -> cap (beta/lam^d1) * c_r * max g = 0.909679
+   r =  8:  c_r = 0.814257   sup = 0.814254   -> cap (beta/lam^d1) * c_r * max g = 0.909484
+   r =  9:  c_r = 0.814230   sup = 0.814225   -> cap (beta/lam^d1) * c_r * max g = 0.909455
+   r = 10:  c_r = 0.814225   sup = 0.814217   -> cap (beta/lam^d1) * c_r * max g = 0.909449
+   r = 11:  c_r = 0.814221   sup = 0.814216   -> cap (beta/lam^d1) * c_r * max g = 0.909444
+   r = 12:  c_r = 0.814216   sup = 0.814210   -> cap (beta/lam^d1) * c_r * max g = 0.909439
+monotone c_(r+1) <= c_r (push lemma, sanity): True
+m >= 9 (r = d + 1 - m >= 9):  F/lam^(d+1) <= (beta/lam^d1) c_9(Ghat) max g = 0.909455
+m = 2: 6 shifts; max H_m = 9.4118 (= 0.9260 lam^m);  c_9(H_m) = 9.2461;  cap c * max g / lam^m = 0.909686
+m = 3: 18 shifts; max H_m = 29.8867 (= 0.9223 lam^m);  c_9(H_m) = 29.1918;  cap c * max g / lam^m = 0.900864
+m = 4: 54 shifts; max H_m = 95.1894 (= 0.9214 lam^m);  c_9(H_m) = 92.8465;  cap c * max g / lam^m = 0.898732
+m = 5: 162 shifts; max H_m = 303.4012 (= 0.9212 lam^m);  c_9(H_m) = 295.8331;  cap c * max g / lam^m = 0.898210
+m = 6: 486 shifts; max H_m = 967.2161 (= 0.9211 lam^m);  c_9(H_m) = 943.0114;  cap c * max g / lam^m = 0.898078
+m = 7: 1458 shifts; max H_m = 3083.5319 (= 0.9211 lam^m);  c_9(H_m) = 3006.3056;  cap c * max g / lam^m = 0.898042
+m = 8: 4374 shifts; max H_m = 9830.5529 (= 0.9211 lam^m);  c_9(H_m) = 9584.3017;  cap c * max g / lam^m = 0.898028
+B600 small-m caps after r = 9..12 pushes:  m = 2: 0.909686, 0.909683, 0.909680, 0.909677;  m = 3: 0.900864, 0.900861, 0.900858, 0.900855;  m = 4: 0.898732, 0.898729, 0.898726, 0.898723;  m = 5: 0.898210, 0.898207, 0.898204, 0.898201;  m = 6: 0.898078, 0.898075, 0.898072, 0.898069;  m = 7: 0.898042, 0.898039, 0.898036, 0.898033;  m = 8: 0.898028, 0.898025, 0.898023, 0.898020
+B600 big-m caps beta/lam^d1 * c_r(Ghat) * max g, r = 9..12: 0.909455, 0.909449, 0.909444, 0.909439
+B600 kappa(d) = max over lattice shifts r = 9..d-1 of cap(r, d + 1 - r):
+   d = 10: kappa = 0.909686
+   d = 11: kappa = 0.909683
+   d = 12: kappa = 0.909680
+   d = 13: kappa = 0.909677
+   d = 14: kappa = 0.909677
+   d = 15: kappa = 0.909677
+   d = 16: kappa = 0.909677
+   d = 17: kappa = 0.909677
+   d = 18: kappa = 0.909677
+   d = 19: kappa = 0.909677
+   d = 20: kappa = 0.909677
+   d = 21: kappa = 0.909677
+   d = 22: kappa = 0.909677
+   d = 23: kappa = 0.909677
+   d = 24: kappa = 0.909677
+   d = 25: kappa = 0.909677
+   d = 26: kappa = 0.909677
+   d = 27: kappa = 0.909677
+   d = 28: kappa = 0.909677
+   d = 29: kappa = 0.909677
+   d = 30: kappa = 0.909677
+   d = 31: kappa = 0.909677
+   d = 32: kappa = 0.909677
+   d = 33: kappa = 0.909677
+   d = 34: kappa = 0.909677
+   d = 35: kappa = 0.909677
+   d = 36: kappa = 0.909677
+   d = 37: kappa = 0.909677
+   d = 38: kappa = 0.909677
+   d = 39: kappa = 0.909677
+   d = 40: kappa = 0.909677
+B600 small-m caps non-increasing in r: True; for every d >= 20 every small-m lattice piece has r >= 12, so kappa(d) <= 0.909677 (set by the m = 2 piece at r = 12); 545 had 0.909686 for every d >= 10
+RESULT: for every d >= 10, u in (1, 2), every theta in [-1, 0] + 3^9 Z outside window + 3^d Z:  F_(d+1)(theta; u) <= 0.909686 lam^(d+1)  ->  CLOSED (< 1)
+time 438.7 s

@@ -1,0 +1,1 @@
+CLASS 832431350654 values 2111320219 survivors 0 min_bound 63 sec 73.3

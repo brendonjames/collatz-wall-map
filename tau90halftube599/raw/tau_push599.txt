@@ -1,0 +1,2 @@
+m 90 K 55 want SAT found open cones 147778/262137 (resumed 87588) nodes 140298947791 (+292765899054 before resume) 2699.8s
+END after 2700s

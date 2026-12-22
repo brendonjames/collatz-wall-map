@@ -1,0 +1,5 @@
+{"k": 7, "E": [3, 4], "split": true, "t": 600.4}
+{"k": 8, "E": [3, 4, 8], "alive": false, "base": 748, "nalive": 0, "classes": 64, "killed": {"282429005041": 44168652}, "t_join": 2.4, "t": 176.2}
+{"k": 8, "E": [3, 4], "split": true, "t": 600.2}
+{"k": 9, "E": [3, 4, 9], "alive": false, "base": 717, "nalive": 0, "classes": 64, "killed": {"282429005041": 42338133}, "t_join": 2.5, "t": 14.9}
+{"k": 9, "E": [3, 4], "alive": false, "base": 1652, "nalive": 0, "classes": 64, "killed": {"282429005041": 292646844}, "t_join": 21.2, "t": 104.5}

@@ -1,0 +1,15 @@
+[PASS] P0: word counts and free-rate fit 0.5106.. vs rho
+[PASS] E1: B=32 record 26 at 2,211,733,015, meanT 0.340877
+[PASS] E1 live: census rerun B<=24 identical to stored rows
+[PASS] E1.2: pooled tape 0.358 / ring 0.338 per bit at B<=32
+[PASS] E1.1: record curve gap -0.37 vs independent-seed expectation
+[PASS] E1.2: record equation T*(32)=26.03, ring limit 0.662338
+[PASS] E1.4: cut-orbit families 35/50 at B<=32
+[PASS] E2.1: decade-17 T* record 131 (complete, exact)
+[PASS] E2.1: T* ladder slope 7.976 per decade
+[PASS] E2.2: best-of-two 2.115 +- 0.491 vs 2.409; tubes uncorrelated
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build433.md
+
+13/13 checks passed

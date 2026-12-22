@@ -1,0 +1,13 @@
+# 2026-12-21 19:54:07 co-weight s = 12; start node (3, [2]); global wall 2400 s, node wall 600 s, 1 workers; resumed 0
+  node (3, [2]): no verdict in 600 s, SPLIT into its children  (601s)
+  node (4, [2]): dead base 636 classes 64 kills {'6481': 636} [41.7s]  (643s)
+  node (4, [2, 4]): ALIVE base 293 classes 11 kills {'56227703611393': 51897012, '282429005041': 6766, '15121': 51884454, '16569793': 19324} [504.9s]  (1148s)
+  node (5, [2, 4]): ALIVE base 293 classes 11 kills {'56227703611393': 51897012, '282429005041': 6766, '19441': 51884096, '3958044610033': 19682} [424.2s]  (1573s)
+  node (5, [2, 4, 5]): dead base 0 classes 64 kills {} [2.9s]  (1576s)
+  node (6, [2, 4]): no verdict in 600 s, SPLIT into its children  (2176s)
+  node (6, [2, 4, 6]): dead base 48 classes 64 kills {'282429005041': 2834064, '530713': 288} [16.6s]  (2194s)
+  node (7, [2, 4]): dead base 293 classes 64 kills {'282429005041': 51902667, '530713': 1404} [259.3s]  (2454s)
+DONE: 4 sub-cones closed dead, 2 alive verdicts, 2 split on time, open frontier 1: [[7, [2, 4, 7]]]  [2454s]
+# 2026-12-21 20:35:17 co-weight s = 12; start node (3, [2]); global wall 2100 s, node wall 600 s, 2 workers; resumed 8
+  node (7, [2, 4, 7]): dead base 189 classes 64 kills {'282429005041': 11160195, '530713': 66} [46.6s]  (47s)
+DONE: 5 sub-cones closed dead, 2 alive verdicts, 2 split on time, open frontier 0: []  [47s]

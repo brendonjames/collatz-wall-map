@@ -1,0 +1,8 @@
+[PASS] exact rho_k reproduces 406 (k = 3..12, 3 digits) 
+[PASS] brute-force J at each recorded argmax equals the FFT value (k = 3..9) 
+[PASS] both proved upper bounds (spectral, additive-shift) sit above rho_k at every k, and both GROW with k (no route) 
+[PASS] moment bounds are valid upper bounds: (|U| mean|J|^2p)^(1/2p) >= rho_k for p = 2, 3, 4 
+[PASS] per-k decay (k = 10 -> 14): RMS ~ 0.71 (diagonal 2^(-1/2)), L4 < 3^(-1/4) = 0.760, L8 < 3^(-1/8) = 0.872 RMS 0.7113, L4 0.7300, L8 0.7708
+[PASS] new exact maxima: rho_13 = 0.111216, rho_14 = 0.086561 
+[PASS] diagonal identity: sum_x prod (4cos^2)^2 = 3^k 6^(k-1) exactly (k = 3..10) 
+7/7 PASS

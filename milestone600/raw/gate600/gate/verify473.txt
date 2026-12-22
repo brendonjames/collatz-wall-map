@@ -1,0 +1,13 @@
+[PASS] V1 the .tex passes the structural check (braces, environments, math delimiters, refs)  ({'chars': 42102, 'words': 6440, 'sections': 7, 'theorems': 14, 'tables': 7})
+[PASS] V2 length in the 15-20 page band at 11pt (430 words a page plus table space)  (about 17.4 pages)
+[PASS] V3 lethal controls: a crossed environment, an odd $, a dangling ref and a dropped brace each fail the check  ([True, True, True, True])
+[PASS] V4 name scan: 0 hits on the Markdown edition and 0 on the LaTeX source  (0 / 0)
+[PASS] V5 lethal control: a planted line with two eponyms is caught by the same scanner
+[PASS] V6 the Markdown edition is exactly what md473.py makes from the current .tex
+[PASS] V7 the five parts the queue asked for are all there
+[PASS] V8 the four no-go theorems are stated as numbered theorems (product modulus, countdown, overlap wall, rational cycles + ghosts)  (['thm:dichotomy', 'thm:surj', 'thm:countdown', 'thm:overlap', 'thm:ratcycle', 'thm:ghost'])
+[PASS] V9 every theorem, lemma, proposition and corollary carries a status tag  (14 statements, untagged: [])
+[PASS] V10 the Markdown uses exactly the six status tags, no others  (['COMPUTER-ASSISTED', 'CONDITIONAL', 'HEURISTIC', 'MEASURED', 'OPEN', 'PROVED'])
+[PASS] V11 15 quoted numbers appear in the paper and in the build report they come from  (missing: [])
+[PASS] V12 honesty: the uncertified targets are tagged OPEN in the paper (weight 52 for all n, D-13 global, D-48 off-ray, locks 5a and 5b)
+VERIFY 473: 12/12

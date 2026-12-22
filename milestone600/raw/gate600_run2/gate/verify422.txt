@@ -1,0 +1,11 @@
+[PASS] M_ray equals the 78-digit modulus stored by Build 399
+[PASS] 256 + sum_{z in {3,4,6..12}} 3^z = (3^13 - 1)/2
+[PASS] the padded shadow tuples (u = 0..k-1, E = k) and (0,0,0,0; E = 2) are exact integer solutions with a = 0
+[PASS] left side 2^9(2^a - 1) is 512 mod 1024 for every a >= 1
+[PASS] fresh ray sieve: all 6 token families, 53504 lifted tuples, 0 survivors
+[PASS] control: exact a = 0 tuples survive every odd lens (4/4 families that have one); window gcd 6
+[PASS] co-weight 12 tail sample: 24/24 residues dead, 12 distinct classes mod 36
+[PASS] harness294 selftest
+[PASS] namescan411 on build422.md
+
+9/9 checks passed

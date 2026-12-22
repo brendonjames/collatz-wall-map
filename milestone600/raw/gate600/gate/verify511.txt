@@ -1,0 +1,28 @@
+[PASS] P0(a): switch-minimum engine agrees with brute force (y < 2^18, K <= 6) on both relays, and every minimum replays
+[PASS] P0(a): all-s floor log2(y0+9) >= 2 + alpha (K - 2/3)/((1 + alpha/3)^(s+1) - 1) holds for every exact m_K(<= s), K = 2..28, s = 0..24 (0 violations)
+[PASS] P0(a): s = 0 is tight: m_K(0 switches) = 8^K - 9 and the floor reads y0 + 9 >= 8^K exactly
+[PASS] P0(a) mechanism: run law y_t + e = 4*8^l*u (u odd) for non-final runs, 8^l | y_t + e for the final one, and (y_t + 9) 8^t <= 9^t (y0 + 9), on 3,000 random starts
+[PASS] P0(a) lethal control: B32P m_K(0 switches) = 7 for every K = 2..28 (the floor would demand 16 >= 8^K): the proof needs y + e > 0
+[PASS] P0(a): the floor slope alpha/((1 + alpha/3)^(s+1) - 1) is positive for every s (shown s <= 40), so m_K(<= s) >= 2^(c_s K) for EVERY fixed s; s = 17 gives 0.1002 bits/step
+[PASS] P0(b): Phi_<M + N == 0 mod 8^M on every record K = 1..60 and every M <= F - 1 (1793 congruences)
+[PASS] P0(b): every (K0, p, maximal m) periodic window of every record K = 1..60 obeys T == 0 mod 8^(K0+l), 0 < T < 9^(K0+p)(N + 9): 34764 windows, 0 violations
+[PASS] P0(b): no window comes within 15% of the length bound (tightest l / bound = 0.84)
+[PASS] P0(b) lethal control: on B32P the ghost 7 has N = -9 and T = 0 identically (the shadow lasts forever)
+[PASS] P0(b) fresh: y0 = 8^12 - 5 (an all-L run of 12 steps): T > 0, T == 0 mod 8^(1+l) and 8^(1+l) < 9^2 (N + 9)
+[PASS] E1: subword complexity of the records K = 20..62 tracks fair-coin words (mean z-score at L = 1..4 within +-0.1)
+[PASS] E1: records keep p(8) at >= 90% of the maximum on 32/43 words (no low-complexity / automatic-type signature)
+[PASS] E1 engine regression: the rebalanced join (stored list 2^28) reproduces m_56 exactly
+[PASS] E1: m_61 = 5122056372146909755252812384025269783 free-runs >= 61 steps (replayed) and is >= m_60
+[PASS] E1: m_62 = 7995474003067681779651750205920293111 free-runs >= 62 steps (replayed) and is >= m_61
+[PASS] E2 B32: every reduced A/b (b odd <= 999, |A/b| <= 50,000) surviving 60 free steps lies in the hull [-9, -5] and is eventually periodic (30 survivors)
+[PASS] E2 B32: every purely periodic survivor of period p has denominator dividing 9^p - 8^p
+[PASS] E2 B32: all survivors replayed for 300 more free steps in exact integers
+[PASS] E2 B32P: every reduced A/b (b odd <= 999, |A/b| <= 50,000) surviving 60 free steps lies in the hull [-5, 7] and is eventually periodic (44 survivors)
+[PASS] E2 B32P: every purely periodic survivor of period p has denominator dividing 9^p - 8^p
+[PASS] E2 B32P: all survivors replayed for 300 more free steps in exact integers
+[PASS] E2: the longest free run of any rational outside the hull in the census is 16 steps (both relays)
+[PASS] E2 lethal control: the B32P census contains the positive ghost 7
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build511.md: 0 hits
+
+verify511: 26 PASS, 0 FAIL

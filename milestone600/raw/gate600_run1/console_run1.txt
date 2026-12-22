@@ -1,0 +1,9 @@
+A. snapshot of the real tree (SHA-256, size, mtime_ns), milestone600/ excluded
+   11252 files hashed (218 s)
+B. copy-on-temp (32 parallel readers)
+   copied 11267 files in 107 s; content byte-identical to the snapshot: True
+C0. era stage: 543 and 551 audit the archive as it stood at their own gates (G594)
+   era stage 551 (49 later folders, 12 later loose files moved aside): namespace exit 0
+   era stage 543 (49 later folders, 12 later loose files and the 551 brief moved aside): namespace exit 0
+   era stage done; copy restored (62 entries moved back)
+C. gate inside a private mount namespace (copy bound over the project path)

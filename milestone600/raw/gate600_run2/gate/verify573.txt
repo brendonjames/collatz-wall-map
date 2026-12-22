@@ -1,0 +1,12 @@
+PASS  fresh Python enumeration of the cube C_n for n = 2..14: unique minimum gap 1 between the ghosts W = -1 and W = 0, second gap equals the C engine
+PASS  C engine rows present for n = 2..28 with the ghost pair as unique minimum (n = 29 OPEN: out of memory)
+PASS  valuation law v_2(W - W') = 3r for words sharing exactly r leading switches (3000 random pairs, n < 40, fresh code)
+PASS  deep-start minimum gaps for K = 74..82 recomputed from the 571 window (exhaustive for free run >= 74 below 2^167)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build573.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 11 PASS, 0 FAIL

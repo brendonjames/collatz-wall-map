@@ -1,0 +1,117 @@
+A. THE s0-STRATIFIED CORNER LAW (exact). x = rho^2 = 16/49. Nonzero corners w of depth d, split by first-switch step s0 and top state q = (-B_d) mod 8.
+=== B32: END machine 0 D 37 prefixbits 10 sec 281.4 bad 0
+   step factors (PROVED, exact): max_q = 65/49 (1.32653), min_q = 16640/117649 (0.14144)
+   A1 corner count 2^(d-1) - 1 at every d = 2..37: True;  pop(w - 2) >= c(s0) on every row: True;  = c(s0) at s0 = d - 1: True
+   A2 full top-state energy E_d = 8 sum_q P(q)^2 - 1, the convex (mixture) bound sum_s0 share*E(s0), the corner self-collision c_d, and the bulk max:
+       d     E_d        convex bound   c_d        max_(s0 <= d-8) E(s0)   argmax   tail share s0 > d-8
+       12  2.503e-01   5.576e-01    4.043e-02  9.845e-01               2     4.930e-05
+       16  6.271e-02   9.766e-02    7.633e-03  2.874e+00               8     1.003e-09
+       20  1.329e-02   1.836e-02    2.113e-03  2.562e+00              12     4.141e-15
+       24  1.303e-02   2.368e-02    1.898e-03  7.955e-01              13     2.734e-18
+       28  2.996e-03   5.670e-03    4.550e-04  9.360e-01              17     4.677e-25
+       32  3.538e-03   7.773e-03    4.316e-04  4.911e-01              23     1.538e-29
+       33  2.393e-03   4.890e-03    3.153e-04  5.917e-01              16     6.157e-30
+       34  9.025e-04   2.710e-03    1.371e-04  1.027e+00              17     9.229e-32
+       35  7.193e-04   1.524e-03    1.247e-04  9.939e-01              26     8.693e-33
+       36  2.658e-04   8.844e-04    9.589e-05  1.811e+00              26     5.210e-34
+       37  6.824e-04   2.366e-03    1.452e-04  6.546e-01              29     2.142e-35
+   convex bound E_d <= sum_s0 share(s0) E(s0) holds at every d (PROVED by convexity of sum P^2; checked exactly): True
+   A3 deep-first-switch tail (PROVED bound): share(s0 > d - L0) <= sum_(s0 > d-L0) x^c(s0) * maxstep^(d-1-s0) / Z_d; with the PROVED lower
+      bound Z_d >= x^c(1) * minstep^(d-2) this is <= K(L0) * (x^3 / minstep)^d up to the s0 = 1 offset: exponentially negligible at every d.
+      L0 = 4, d = 37: exact tail share 8.453e-40 <= bound with exact Z 1.716e-39 <= all-d bound 2.248e-18
+      L0 = 6, d = 37: exact tail share 2.957e-38 <= bound with exact Z 2.491e-36 <= all-d bound 3.263e-15
+      L0 = 8, d = 37: exact tail share 2.142e-35 <= bound with exact Z 3.616e-33 <= all-d bound 4.737e-12
+      share <= bound(exact Z) <= all-d bound at every (L0, d): True
+   A4 width profile: E(s0 | d) as a function of the register width w = d - s0, at d = D and d = D - 4 (exact values, floats shown):
+      w =  2: E at d = 37: 3.0000e+00   at d = 33: 7.0000e+00
+      w =  4: E at d = 37: 1.2601e+00   at d = 33: 6.5116e+00
+      w =  6: E at d = 37: 7.5373e-01   at d = 33: 6.7292e-01
+      w =  8: E at d = 37: 6.5462e-01   at d = 33: 3.4808e-01
+      w = 10: E at d = 37: 1.0097e-01   at d = 33: 3.4828e-01
+      w = 12: E at d = 37: 1.7558e-01   at d = 33: 1.8463e-01
+      w = 16: E at d = 37: 6.7087e-02   at d = 33: 3.2162e-01
+      w = 20: E at d = 37: 2.1163e-01   at d = 33: 1.2676e-01
+      w = 24: E at d = 37: 1.7673e-02   at d = 33: 6.9823e-02
+      w = 28: E at d = 37: 1.9823e-02   at d = 33: 1.0023e-01
+      w = 32: E at d = 37: 5.9080e-02   at d = 33: 4.3680e-03
+   A5 top-digit bias max_q |P(q | s0) - 1/8| at d = 37, by s0:
+      1:0.004  2:0.017  3:0.029  4:0.014  5:0.043  6:0.012  7:0.020  8:0.057  9:0.036  10:0.022  11:0.025  12:0.040  13:0.031  14:0.066  15:0.051  16:0.052  17:0.120  18:0.022  19:0.018  20:0.086  21:0.062  22:0.051  23:0.221  24:0.119  25:0.099  26:0.165  27:0.058  28:0.073  29:0.236  30:0.253  31:0.252  32:0.263  33:0.193  34:0.252  35:0.375  36:0.875
+   A6 shallow strata at d = 37: s0, share, E(s0), share(s0+1)/share(s0)  (s0 = 1 is the narrowest start register, 1 column, and the longest wave)
+      s0 = 1: share 5.486327e-01   E = 3.1680e-04   next/this = 7.9684e-01
+      s0 = 2: share 4.371710e-01   E = 4.2806e-03   next/this = 2.9967e-02
+      s0 = 3: share 1.310077e-02   E = 2.3317e-02   next/this = 6.7354e-02
+      s0 = 4: share 8.823856e-04   E = 3.0966e-03   next/this = 2.3749e-01
+      s0 = 5: share 2.095535e-04   E = 5.9080e-02   next/this = 1.6570e-02
+      s0 = 6: share 3.472373e-06   E = 1.9919e-03   next/this = 2.0178e-02
+      s0 = 7: share 7.006568e-08   E = 8.7204e-03   next/this = 7.4512e-02
+      s0 = 8: share 5.220699e-09   E = 3.0758e-02   next/this = 2.8852e-01
+   A7 E_d against the single stratum s0 = 1 and the share it carries, by depth:
+      d = 12: E_d = 2.503e-01   E(s0 = 1) = 2.397e-01   share(s0 = 1) = 0.564335   share(s0 <= 3) = 0.99926922
+      d = 16: E_d = 6.271e-02   E(s0 = 1) = 1.145e-01   share(s0 = 1) = 0.624078   share(s0 <= 3) = 0.99915798
+      d = 20: E_d = 1.329e-02   E(s0 = 1) = 1.514e-02   share(s0 = 1) = 0.570294   share(s0 <= 3) = 0.99903539
+      d = 24: E_d = 1.303e-02   E(s0 = 1) = 1.513e-02   share(s0 = 1) = 0.531247   share(s0 <= 3) = 0.99913384
+      d = 28: E_d = 2.996e-03   E(s0 = 1) = 4.505e-03   share(s0 = 1) = 0.549868   share(s0 <= 3) = 0.99895315
+      d = 32: E_d = 3.538e-03   E(s0 = 1) = 1.773e-03   share(s0 = 1) = 0.541702   share(s0 <= 3) = 0.99895581
+      d = 33: E_d = 2.393e-03   E(s0 = 1) = 4.368e-03   share(s0 = 1) = 0.546383   share(s0 <= 3) = 0.99893591
+      d = 34: E_d = 9.025e-04   E(s0 = 1) = 1.532e-03   share(s0 = 1) = 0.550959   share(s0 <= 3) = 0.99894171
+      d = 35: E_d = 7.193e-04   E(s0 = 1) = 4.760e-04   share(s0 = 1) = 0.549152   share(s0 <= 3) = 0.99892267
+      d = 36: E_d = 2.658e-04   E(s0 = 1) = 2.968e-04   share(s0 = 1) = 0.550857   share(s0 <= 3) = 0.99890723
+      d = 37: E_d = 6.824e-04   E(s0 = 1) = 3.168e-04   share(s0 = 1) = 0.548633   share(s0 <= 3) = 0.99890451
+=== B32P: END machine 1 D 37 prefixbits 10 sec 273.7 bad 0
+   step factors (PROVED, exact): max_q = 2657/2401 (1.10662), min_q = 512/2401 (0.21324)
+   A1 corner count 2^(d-1) - 1 at every d = 2..37: True;  pop(w - 2) >= c(s0) on every row: True;  = c(s0) at s0 = d - 1: True
+   A2 full top-state energy E_d = 8 sum_q P(q)^2 - 1, the convex (mixture) bound sum_s0 share*E(s0), the corner self-collision c_d, and the bulk max:
+       d     E_d        convex bound   c_d        max_(s0 <= d-8) E(s0)   argmax   tail share s0 > d-8
+       12  5.747e+00   5.750e+00    6.935e-01  5.752e+00               1     1.247e-07
+       16  4.514e+00   4.514e+00    6.660e-01  4.514e+00               1     1.165e-13
+       20  5.530e+00   5.530e+00    6.644e-01  5.530e+00               1     2.596e-19
+       24  4.317e+00   4.317e+00    6.598e-01  4.317e+00               1     1.618e-24
+       28  5.839e+00   5.839e+00    6.999e-01  5.839e+00               1     6.659e-31
+       32  5.002e+00   5.002e+00    6.412e-01  5.002e+00               1     5.482e-36
+       33  3.995e+00   3.995e+00    5.984e-01  3.995e+00               1     2.068e-38
+       34  3.827e+00   3.827e+00    5.896e-01  3.827e+00               1     8.865e-40
+       35  4.607e+00   4.607e+00    6.758e-01  4.607e+00               1     1.697e-41
+       36  5.771e+00   5.771e+00    6.816e-01  5.771e+00               1     4.862e-43
+       37  3.988e+00   3.988e+00    6.061e-01  3.988e+00               1     1.187e-44
+   convex bound E_d <= sum_s0 share(s0) E(s0) holds at every d (PROVED by convexity of sum P^2; checked exactly): True
+   A3 deep-first-switch tail (PROVED bound): share(s0 > d - L0) <= sum_(s0 > d-L0) x^c(s0) * maxstep^(d-1-s0) / Z_d; with the PROVED lower
+      bound Z_d >= x^c(1) * minstep^(d-2) this is <= K(L0) * (x^3 / minstep)^d up to the s0 = 1 offset: exponentially negligible at every d.
+      L0 = 4, d = 37: exact tail share 2.753e-49 <= bound with exact Z 2.252e-48 <= all-d bound 9.030e-25
+      L0 = 6, d = 37: exact tail share 1.362e-46 <= bound with exact Z 2.276e-45 <= all-d bound 9.123e-22
+      L0 = 8, d = 37: exact tail share 1.187e-44 <= bound with exact Z 2.299e-42 <= all-d bound 9.217e-19
+      share <= bound(exact Z) <= all-d bound at every (L0, d): True
+   A4 width profile: E(s0 | d) as a function of the register width w = d - s0, at d = D and d = D - 4 (exact values, floats shown):
+      w =  2: E at d = 37: 5.6069e+00   at d = 33: 7.0000e+00
+      w =  4: E at d = 37: 1.1465e+00   at d = 33: 5.5786e+00
+      w =  6: E at d = 37: 3.5521e-01   at d = 33: 1.7966e+00
+      w =  8: E at d = 37: 3.6437e-01   at d = 33: 7.0129e-01
+      w = 10: E at d = 37: 5.0685e-01   at d = 33: 2.1228e-01
+      w = 12: E at d = 37: 2.5465e-01   at d = 33: 2.0990e-01
+      w = 16: E at d = 37: 2.0902e-01   at d = 33: 1.3400e-01
+      w = 20: E at d = 37: 2.3492e-02   at d = 33: 3.4118e-02
+      w = 24: E at d = 37: 1.3668e-02   at d = 33: 2.4711e-01
+      w = 28: E at d = 37: 1.8093e-01   at d = 33: 2.0723e-02
+      w = 32: E at d = 37: 2.6400e-02   at d = 33: 3.9947e+00
+   A5 top-digit bias max_q |P(q | s0) - 1/8| at d = 37, by s0:
+      1:0.646  2:0.009  3:0.028  4:0.054  5:0.042  6:0.246  7:0.035  8:0.011  9:0.135  10:0.024  11:0.035  12:0.024  13:0.031  14:0.039  15:0.080  16:0.038  17:0.041  18:0.212  19:0.332  20:0.136  21:0.141  22:0.091  23:0.187  24:0.171  25:0.108  26:0.162  27:0.161  28:0.209  29:0.124  30:0.106  31:0.110  32:0.340  33:0.224  34:0.633  35:0.779  36:0.875
+   A6 shallow strata at d = 37: s0, share, E(s0), share(s0+1)/share(s0)  (s0 = 1 is the narrowest start register, 1 column, and the longest wave)
+      s0 = 1: share 1.000000e+00   E = 3.9880e+00   next/this = 3.4184e-10
+      s0 = 2: share 3.418389e-10   E = 1.3495e-03   next/this = 8.9759e-02
+      s0 = 3: share 3.068309e-11   E = 1.7874e-02   next/this = 7.4042e-02
+      s0 = 4: share 2.271834e-12   E = 4.3094e-02   next/this = 5.7047e-02
+      s0 = 5: share 1.296010e-13   E = 2.6400e-02   next/this = 4.5990e-01
+      s0 = 6: share 5.960413e-14   E = 6.6711e-01   next/this = 2.9590e-03
+      s0 = 7: share 1.763682e-16   E = 3.4498e-02   next/this = 3.9002e-01
+      s0 = 8: share 6.878764e-17   E = 2.1873e-03   next/this = 3.3394e-02
+   A7 E_d against the single stratum s0 = 1 and the share it carries, by depth:
+      d = 12: E_d = 5.747e+00   E(s0 = 1) = 5.752e+00   share(s0 = 1) = 0.999504   share(s0 <= 3) = 0.99999787
+      d = 16: E_d = 4.514e+00   E(s0 = 1) = 4.514e+00   share(s0 = 1) = 0.999959   share(s0 <= 3) = 0.99999977
+      d = 20: E_d = 5.530e+00   E(s0 = 1) = 5.530e+00   share(s0 = 1) = 0.999996   share(s0 <= 3) = 0.99999998
+      d = 24: E_d = 4.317e+00   E(s0 = 1) = 4.317e+00   share(s0 = 1) = 0.999999   share(s0 <= 3) = 1.00000000
+      d = 28: E_d = 5.839e+00   E(s0 = 1) = 5.839e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000
+      d = 32: E_d = 5.002e+00   E(s0 = 1) = 5.002e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000
+      d = 33: E_d = 3.995e+00   E(s0 = 1) = 3.995e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000
+      d = 34: E_d = 3.827e+00   E(s0 = 1) = 3.827e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000
+      d = 35: E_d = 4.607e+00   E(s0 = 1) = 4.607e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000
+      d = 36: E_d = 5.771e+00   E(s0 = 1) = 5.771e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000
+      d = 37: E_d = 3.988e+00   E(s0 = 1) = 3.988e+00   share(s0 = 1) = 1.000000   share(s0 <= 3) = 1.00000000

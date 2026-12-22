@@ -1,0 +1,29 @@
+PASS  clean gate verdict: CLEAN GATE: 4687 / 4687 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection 4/4 caught, comparer self-test OK, Key 7.2 fault test 4/4 -> PASSED  (2346 s)
+PASS  real tree untouched across the whole gate: 0 changed, 0 new, 0 missing files (SHA-256 + size + mtime_ns, every file outside milestone594/)
+PASS  the scratch copy was byte-identical to the snapshot before the suites ran
+PASS  fault injection: 4/4 archive faults caught, comparer self-test OK, Key 7.2 fault test 4/4
+PASS  the suites ran inside private mount namespaces (unshare -m, copy bound over the project path): both era stages and the main stage exited 0
+PASS  every /tmp entry the gate made was removed (0 left)
+PASS  inner gate: 4,687 / 4,687 live checks across 191 suites, all suites pass
+PASS  per-build verifiers run live: 177 suites from 416 to 593, each once, every build 565..593 and the era suites 543, 551 among them
+PASS  core tier: Key 7.1 222/222 and Key 7.2 288/288 with --full, both green
+PASS  namescan over every .md in 552..594 inside the gate: 45/45 clean
+PASS  atlas: all 55 version-2.1 entries of chapters I-V are carried word for word (Chapter VI is updated on purpose)
+PASS  atlas: 14 new entries, each with a tag, an origin and a reproduce pointer that exists in the archive (missing: [])
+PASS  atlas: 12 pinned numbers appear both in the atlas and in their origin build's own report (missing: [])
+PASS  atlas: the one table has a row for every new entry, and Chapter VI carries the new open sentences VI.12 (tau_90) and VI.13
+FAIL  lootbox: 29 build rows (565..593), each count equal to that build's own verify.txt
+PASS  lootbox: the clean-gate line is quoted from the gate record, and the score says strict 5/7, workshop 6/7 with no 6/7 claim
+PASS  namescan411 ATLAS_1_593.md: 0 hits
+PASS  namescan411 LOOTBOX_594.md: 0 hits
+PASS  queue log copied to raw/queue_log.txt: exit gate PASS recorded for 30 builds, 565..593 all present
+PASS  every build 565..593 passed its own exit gate: raw/exitgate.txt has GATE PASS in all 29 folders
+PASS  /tmp: no scratch left from builds 565..593 ([])
+PASS  live: the Key 7.2 fault test still catches 4/4
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build594.md: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 27 PASS, 1 FAIL

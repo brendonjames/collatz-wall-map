@@ -1,0 +1,10 @@
+exit gate build 595 (16:26 UTC)
+1 verify: TOTAL 54 PASS, 0 FAIL
+2 namescan build595.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key72_arena --verify: KEY 7.2 ARENA: 279/279 passed
+5 /tmp/b595_* remaining: 0
+6 archive diff vs queue start, before and after the gate (every file that existed before 595; size + mtime_ns): {"files_before": 11113, "files_after": 11113, "new": 0, "missing": 0, "changed": 0, "sealed_mutated": 0}
+7 .pyc / __pycache__ in borrowweld595: 0
+GATE PASS
+sealed builds 0 mutated [] ; on PASS this folder is sealed (sha256 of every file, exitgate.txt included)

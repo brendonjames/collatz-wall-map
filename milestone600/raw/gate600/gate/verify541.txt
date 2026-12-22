@@ -1,0 +1,24 @@
+[PASS] V1 the v3 .tex passes the strict structural check (braces, environments, math delimiters, refs, macros)  ({'chars': 62673, 'words': 9619, 'sections': 9, 'theorems': 19, 'tables': 9})
+[PASS] V2 length in the 22-30 page band at 11pt (v2 was about 21)  (about 25.5 pages)
+[PASS] V3 lethal controls: crossed environment, odd $, dangling ref to the new Key 7.0 section, dropped brace each fail  ([True, True, True, True])
+[PASS] V4 name scan: 0 eponym hits on the .md and the .tex, raw and with the author and DOI lines exempted  (raw 0 / 0)
+[PASS] V5 lethal control: a planted line with two eponyms is caught by the same scanner
+[PASS] V6 the Markdown edition is exactly what md541.py makes from the current .tex
+[PASS] V7 v3 = the read-only v2 source plus exactly the 19 anchored edits and 4 fills of make_v3_541.py (byte-identical regeneration)  (18, forbidden, anchored, spine, units, rung, swap, appendixA), 4 fills)
+[PASS] V8 lethal control: a v2 source with one anchor altered makes the builder stop (no silent partial edit)
+[PASS] V9 every v2 subsection survives in v3 (nothing deleted, only extended)  (24 subsections)
+[PASS] V10 the new parts are present: What is new in version 3, Keys 6.1 and 7.0 subsection, and the Version 3 gate paragraph
+[PASS] V11 all ten labelled statements of v2 are still numbered and labelled  (12 labels)
+[PASS] V12 every theorem carries a status tag, and every new paragraph that reports a 505-540 result carries at least one  (19 statements, 15 new blocks; untagged [])
+[PASS] V13 author credit and both DOIs (concept 25303789, v1 25303790) on the title block of both editions, with Version 3
+[PASS] V14 every new number in v3 appears verbatim in its origin build report (31 reports, 72 constants)
+[PASS] V15 and each of those numbers is quoted in the v3 source  ([])
+[PASS] V16 honesty: c_closed/c_open stays CONDITIONAL, |k| = 1 for every L is CONDITIONAL, weight 54, 20 zeros and the 70 dip stay OPEN  ([])
+[PASS] V17 the score row is unchanged (strict 5/7, workshop 6/7 for Key 7.0)
+[PASS] V18 PDF: no TeX engine in the container, so no PDF is claimed (structural validator used instead)  (engines: none)
+[PASS] V19 texcheck473 prints TEXCHECK PASSED on the v3 source (raw/texcheck.txt)
+[PASS] V20 blind-spot harness self-test passes (raw/harness.txt)
+[PASS] V21 namescan411 CLI: 0 hits on the .md, the .tex and build541.md (raw/namescan.txt)  (BI_ENDED_CARRY_SEAM_v3.md: rc 0 :: NAME SCAN CLEAN; BI_ENDED_CARRY_SEAM_v3.tex: rc 0 :: NAME SCAN CLEAN; build541.md: rc 0 :: NAME SCAN CLEAN)
+[PASS] V22 no bytecode anywhere in seampaper_v3_541/
+
+verify541: 22 PASS, 0 FAIL

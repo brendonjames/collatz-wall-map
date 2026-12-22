@@ -1,0 +1,55 @@
+[ok] V01 P0.1b: N_k(h) sends uniform to uniform (equal column sums over the 8 buckets) and m(U) = (27/32)^(k-1) 9/16, k = 1..4, phases P^m (m <= 12), 3 machines
+      -> 3 machines x 4 horizons x 13 phases: uniform in, uniform out; m(U) exact  (0.30s)
+[ok] V02 P0.1: exact transfer nu~_n = N_k(P^(n-k+1)) pi_(n-k+1) on an independent Python tree (depth 14), k = 1..3, every n
+      -> 126 exact vector identities (engine-independent; the C engine and tree407 gave 903 more, raw/P0.txt)  (0.25s)
+[ok] V03 P0.2: F_k is phase-free, |F_k mod 2^(2+3k)| = 2^(2+k) (density exactly 4^-k), 2^(k-1) cylinders mod 2^(3k-1), both ghosts inside, k = 1..6
+      -> the zero-coin path never touches h, so F_k cannot depend on the phase (PROVED); sizes exact  (0.42s)
+[ok] V04 P0.2a: every u in F_k (ghost cylinder or switched word) carries a full-weight free path: L_u[b] >= 2^(3k-1) in one bucket, k = 1..5
+      -> switched (non-ghost) free residues present at k >= 3: [16, 48, 112]...; the ball around the two ghosts does not clear F_k  (0.48s)
+[ok] V05 Ghost fixed points: B32 {-5, -9}, B32P {7, -5}, B52 {-5/17, -1/17} are fixed by the free branch (exact rationals)
+      -> only B32P has a POSITIVE ghost (7)  (0.00s)
+[ok] V06 E1: for k <= 3 every column of N_k has <= 2^(k-1) atoms, so every residue has landing TV >= 1 - 2^(k-1)/8 >= 1/2 (PROVED)
+      -> no excision of any cone helps at k <= 3: the bulk is pointwise bad by counting alone  (0.00s)
+[ok] V07 E1: at k = 4 every residue mod 2^14 (bulk included) has pointwise landing TV >= 1/18, 3 machines, phases P^0, P^13 (exhaustive, exact)
+      -> 16384 / 16384 residues bad in every case  (0.04s)
+[ok] V08 E1 (C scan, raw/E1_point.json): the share of residues with pointwise TV >= 1/18 stays >= 99.5% up to k = 8 (2^26 residues)
+      -> min share 0.9957  (0.00s)
+[ok] V09 E1: excising F_k does NOT make the bulk contract: Lambda_k(not F_k) > 1 for every k = 2..8 and grows to ~10 (exact, raw/E1_point.json)
+      -> B32: 0.89, 2.11, 4.37, 6.84, 7.06, 10.85, 10.98, 9.71 | B32P: 0.89, 2.11, 3.12, 4.35, 5.44, 6.77, 8.23, 8.64 | B52: 0.89, 2.11, 3.90, 5.83, 6.91, 9.68, 11.75, 12.76  (0.00s)
+[ok] V10 E1: the heavy-column set {M_u >= 2 m(U)} has density 8.5-11% at every k = 2..8, not 4^-k: the mass hogs are the near-free shells, not just F_k
+      -> even excising that 10% leaves Lambda in 1.5..2.0 (> 1)  (0.00s)
+[ok] V11 E1.1 two-number frontier (exact): at k = 4 delta*(0) <= 0.037 (B32, B52) while the tree bulk deviation at n = 28 is >= 0.26: 0 certified tree points, k = 1..4, 3 machines
+      -> 0 certified; B32 k = 4, n = 28: delta_n = 0.2647  (0.00s)
+[ok] V12 E1.1: the cone side of the frontier is already met at k = 4: eps*(delta = 0) >= 0.0127 while pi_(n-3)(F_4) <= 0.0058 for n >= 16 on B32 and B52
+      -> the binding constraint is the 14-bit bulk deviation, not the cone  (0.00s)
+[ok] V13 E2: one-step free-child identity pi~_n(F_k) = pi~_(n+1)(free children in F_(k-1)), weight by weight, on the Python tree (depth 14, k = 2..5)
+      -> 156 exact multiset identities (C engine: 3 x 17640 integer identities, raw/E2.txt). Unnormalized: survivors keep their tilt exactly  (0.03s)
+[ok] V14 E2: on B32 and B52 the free desert holds its uniform share: pi_28(F_k) / 4^-k in [0.93, 1.07] for k = 1..5
+      -> B32: 0.999, 1.006, 0.998, 1.002, 1.050  (0.00s)
+[ok] V15 E2: on B32P the 7-cylinder freezes at >= 0.28 of the tree for every k = 3..8 (n = 28), so pi(F_k) / 4^-k ~ 0.28 x 4^k
+      -> ghost-cylinder share k = 3..8: 0.2854 .. 0.2841; ratio k = 8: 18619  (0.00s)
+[ok] V16 E2: survivor identity pi_(n+k)(survivors) = pi_n(F_k) Z_n / Z_(n+k); on B32 the boost Z_20/Z_(20+k) is within 1% of (32/27)^k, so survivors carry ~(8/27)^k
+      -> B32P boost ~1.0 instead: its mass already sits on the free path  (0.00s)
+[ok] V17 E1.2 (exact): on B32 the cone inequality W_(n-k+1)(F_k) < eps*(bulk) holds for every n >= 14 at k = 4..8, with W/eps* <= 0.41 (k = 4) for n >= 20
+      -> max W/eps* (k = 4, n >= 20) = 0.401  (0.00s)
+[ok] V18 E1.2: on B32P the cone inequality fails by >= 9x at every k = 4..8, n >= 20 (W >= 0.61): Key 3.0 flags the positive ghost
+      -> W(F_8) ~ 0.84 at n = 22..28  (0.00s)
+[ok] V19 E1.2: excising the cone cures B32P: bulk TV_3 < 1/12 at k = 8 for n = 25..28 while the full TV_3 stays >= 0.33
+      -> bulk TV_3: 0.0815, 0.0602, 0.0351, 0.0221  (0.00s)
+[ok] V20 E1.2: on B32 excision changes nothing that matters: |TV_3(bulk) - TV_3(all)| <= 0.0025 for k >= 5, n >= 20
+      -> max gap 0.00178: B32's deviation lives in the bulk  (0.00s)
+[ok] V21 Closed-form cone bar (PROVED, checked on every tree level): eps*(bulk) >= (bar - beta) / (7/8 - beta), beta = TV_3(bulk) < bar
+      -> 318 levels  (0.00s)
+[ok] V22 Lock 5 status on the data: TV_3(nu_n) < 1/18 for n = 13..28 on B32 (exact; walshfive407 had n = 13..27)
+      -> TV_3(nu_28) = 0.0013  (0.00s)
+[ok] V23 Lock 1 (C1, 4/2): 4^k has base-4 digits in {0,1} for k <= 300, tax 1 forever: bounded (Key 2.0 verdict kept)
+      -> bounded, correctly  (0.00s)
+[ok] V24 Lock 2 (C2, TWIN98): every z >= 4 strictly increases (9z + d > 8z), checked z0 = 4..3000 for 100 steps: eternal, bounded tax (kept)
+      -> bounded, correctly  (0.03s)
+[ok] V25 Lock 3 (C3, ghosts -5, -9): negative fixed points; on the positive B32 tree their cylinders hold only the uniform share 4^-k-ish (n = 28) and cost 3m - 1 bits (Key 2.0): unbounded, correctly
+      -> ghost-cylinder share k = 1..5: 0.24973, 0.06286, 0.00780, 0.00093, 0.00011  (0.00s)
+[ok] V26 Lock 4 (C4, B32P): 7 is a positive fixed point (eternal); the cone detector reads a frozen hoard (>= 0.28) and W/eps* >= 9: bounded, correctly
+      -> detected by tax (Key 2.0) and by cone mass (Key 3.0)  (0.00s)
+[ok] V27 SCOREBOARD Key 3.0 (Round 1): Locks 1-4 cleared 4/4; Lock 5 NOT cleared: the cone inequality holds with room on B32, the bulk inequality TV_3(bulk) < 1/18 is OPEN
+      -> Lock 1 yes | Lock 2 yes | Lock 3 yes | Lock 4 yes | Lock 5 reduced, not cleared  (0.00s)
+27/27 checks passed in 1.6s

@@ -1,0 +1,700 @@
+cell 1000608: stage0 nx 5
+  78: 2 (min 42)
+  48: 17138
+  54: 1652 (min 42)
+cell 1023542: stage0 nx 10
+  78: 2 (min 43)
+  48: 11685
+  54: 851 (min 43)
+cell 1028450: stage0 nx 3
+  78: 1 (min 43)
+  48: 7011
+  54: 591 (min 43)
+cell 1052264: stage0 nx 5
+  78: 1 (min 43)
+  48: 9348
+  54: 1432 (min 43)
+cell 1052264: stage0 nx 4
+  78: 1 (min 43)
+  48: 6232
+  54: 780 (min 43)
+cell 1052264: stage0 nx 6
+  78: 2 (min 43)
+  48: 28044
+  54: 4532 (min 43)
+cell 1054784: stage0 nx 7
+  78: 1 (min 43)
+  48: 11685
+  54: 1197 (min 43)
+cell 105542: stage0 nx 9
+  78: 1 (min 43)
+  48: 12464
+  54: 1226 (min 43)
+cell 1062458: stage0 nx 5
+  78: 1 (min 43)
+  48: 14022
+  54: 2226 (min 43)
+cell 1062458: stage0 nx 17
+  78: 2 (min 42)
+  48: 28823
+  54: 5263 (min 42)
+cell 1062458: stage0 nx 7
+  78: 1 (min 43)
+  48: 9348
+  54: 1402 (min 43)
+cell 1062458: stage0 nx 15
+  78: 2 (min 43)
+  48: 32718
+  54: 5235 (min 43)
+cell 1062458: stage0 nx 4
+  78: 4 (min 43)
+  48: 56867
+  54: 7493 (min 43)
+cell 133800: stage0 nx 2
+  78: 1 (min 43)
+  48: 4674
+  54: 174 (min 43)
+cell 135258: stage0 nx 5
+  78: 1 (min 43)
+  48: 5453
+  54: 343 (min 43)
+cell 137780: stage0 nx 8
+  78: 1 (min 43)
+  48: 11685
+  54: 1617 (min 43)
+cell 146436: stage0 nx 2
+  78: 1 (min 43)
+  48: 9348
+  54: 637 (min 43)
+cell 149282: stage0 nx 6
+  78: 1 (min 43)
+  48: 14022
+  54: 1854 (min 43)
+cell 149282: stage0 nx 11
+  78: 1 (min 43)
+  48: 17138
+  54: 3662 (min 43)
+cell 149282: stage0 nx 2
+  78: 1 (min 43)
+  48: 13243
+  54: 1730 (min 43)
+cell 154736: stage0 nx 9
+  78: 1 (min 42)
+  48: 4674
+  54: 510 (min 42)
+cell 154736: stage0 nx 8
+  78: 1 (min 43)
+  48: 12464
+  54: 1289 (min 43)
+cell 162398: stage0 nx 7
+  78: 1 (min 43)
+  48: 3116
+  54: 79 (min 43)
+cell 164288: stage0 nx 8
+  78: 1 (min 43)
+  48: 6232
+  54: 205 (min 43)
+cell 177146: stage0 nx 5
+  78: 1 (min 43)
+  48: 11685
+  54: 2161 (min 43)
+cell 177146: stage0 nx 2
+  78: 1 (min 43)
+  48: 6232
+  54: 952 (min 43)
+cell 177146: stage0 nx 7
+  78: 1 (min 43)
+  48: 10127
+  54: 1515 (min 43)
+cell 177146: stage0 nx 21
+  78: 1 (min 42)
+  48: 21033
+  54: 4610 (min 42)
+cell 177146: stage0 nx 5
+  78: 1 (min 43)
+  48: 10906
+  54: 1370 (min 43)
+cell 18062: stage0 nx 3
+  78: 2 (min 43)
+  48: 15580
+  54: 1560 (min 43)
+cell 183284: stage0 nx 16
+  78: 1 (min 43)
+  48: 10127
+  54: 732 (min 43)
+cell 183284: stage0 nx 6
+  78: 1 (min 43)
+  48: 11685
+  54: 885 (min 43)
+cell 191418: stage0 nx 2
+  78: 1 (min 43)
+  48: 8569
+  54: 478 (min 43)
+cell 19682: stage0 nx 6
+  78: 1 (min 43)
+  48: 15580
+  54: 1982 (min 43)
+cell 19682: stage0 nx 2
+  78: 1 (min 43)
+  48: 9348
+  54: 954 (min 43)
+cell 198476: stage0 nx 2
+  78: 1 (min 43)
+  48: 7011
+  54: 1059 (min 43)
+cell 198476: stage0 nx 3
+  78: 1 (min 43)
+  48: 10906
+  54: 1824 (min 43)
+cell 198476: stage0 nx 21
+  78: 1 (min 42)
+  48: 21033
+  54: 5795 (min 42)
+cell 198476: stage0 nx 2
+  78: 1 (min 43)
+  48: 10906
+  54: 1584 (min 43)
+cell 198476: stage0 nx 4
+  78: 1 (min 43)
+  48: 10127
+  54: 1249 (min 43)
+cell 207672: stage0 nx 6
+  78: 1 (min 42)
+  48: 11685
+  54: 1019 (min 42)
+cell 211652: stage0 nx 6
+  78: 1 (min 43)
+  48: 12464
+  54: 1092 (min 43)
+cell 211652: stage0 nx 5
+  78: 1 (min 43)
+  48: 6232
+  54: 357 (min 43)
+cell 221418: stage0 nx 4
+  78: 1 (min 43)
+  48: 7790
+  54: 490 (min 43)
+cell 236924: stage0 nx 7
+  78: 1 (min 43)
+  48: 11685
+  54: 1489 (min 43)
+cell 237242: stage0 nx 3
+  78: 2 (min 42)
+  48: 23370
+  54: 2866 (min 42)
+cell 241944: stage0 nx 2
+  78: 1 (min 43)
+  48: 3895
+  54: 370 (min 43)
+cell 252800: stage0 nx 2
+  78: 1 (min 43)
+  48: 7011
+  54: 686 (min 43)
+cell 263832: stage0 nx 7
+  78: 1 (min 43)
+  48: 6232
+  54: 408 (min 43)
+cell 268004: stage0 nx 7
+  78: 1 (min 43)
+  48: 8569
+  54: 526 (min 43)
+cell 282122: stage0 nx 9
+  78: 1 (min 43)
+  48: 10127
+  54: 1137 (min 43)
+cell 282122: stage0 nx 5
+  78: 1 (min 43)
+  48: 10127
+  54: 914 (min 43)
+cell 290384: stage0 nx 2
+  78: 1 (min 43)
+  48: 8569
+  54: 807 (min 43)
+cell 290384: stage0 nx 5
+  78: 1 (min 43)
+  48: 10127
+  54: 927 (min 43)
+cell 291264: stage0 nx 3
+  78: 1 (min 42)
+  48: 11685
+  54: 546 (min 42)
+cell 298314: stage0 nx 2
+  78: 1 (min 43)
+  48: 5453
+  54: 228 (min 43)
+cell 311048: stage0 nx 3
+  78: 1 (min 42)
+  48: 11685
+  54: 1033 (min 42)
+cell 329750: stage0 nx 4
+  78: 1 (min 43)
+  48: 9348
+  54: 1118 (min 43)
+cell 348882: stage0 nx 5
+  78: 1 (min 43)
+  48: 7790
+  54: 506 (min 43)
+cell 352892: stage0 nx 4
+  78: 1 (min 43)
+  48: 6232
+  54: 303 (min 43)
+cell 356480: stage0 nx 2
+  78: 1 (min 43)
+  48: 7011
+  54: 481 (min 43)
+cell 359898: stage0 nx 2
+  78: 1 (min 43)
+  48: 779
+  54: 30 (min 43)
+cell 388950: stage0 nx 9
+  78: 2 (min 43)
+  48: 21812
+  54: 2588 (min 43)
+cell 388950: stage0 nx 7
+  78: 1 (min 41)
+  48: 16359
+  54: 2299 (min 41)
+cell 388950: stage0 nx 15
+  78: 1 (min 41)
+  48: 14801
+  54: 2253 (min 41)
+cell 396596: stage0 nx 9
+  78: 1 (min 43)
+  48: 8569
+  54: 715 (min 43)
+cell 396596: stage0 nx 12
+  78: 1 (min 41)
+  48: 16359
+  54: 2569 (min 41)
+cell 396596: stage0 nx 3
+  78: 1 (min 42)
+  48: 7011
+  54: 826 (min 42)
+cell 399224: stage0 nx 5
+  78: 1 (min 42)
+  48: 7011
+  54: 421 (min 42)
+cell 400220: stage0 nx 7
+  78: 2 (min 42)
+  48: 24928
+  54: 3857 (min 42)
+cell 400220: stage0 nx 9
+  78: 1 (min 43)
+  48: 10906
+  54: 1689 (min 43)
+cell 413342: stage0 nx 2
+  78: 1 (min 43)
+  48: 12464
+  54: 1656 (min 43)
+cell 428316: stage0 nx 2
+  78: 1 (min 43)
+  48: 7790
+  54: 850 (min 43)
+cell 428316: stage0 nx 14
+  78: 1 (min 43)
+  48: 3895
+  54: 396 (min 43)
+cell 459836: stage0 nx 3
+  78: 1 (min 43)
+  48: 8569
+  54: 922 (min 43)
+cell 459836: stage0 nx 14
+  78: 1 (min 43)
+  48: 14801
+  54: 1691 (min 43)
+cell 481056: stage0 nx 8
+  78: 1 (min 42)
+  48: 8569
+  54: 481 (min 42)
+cell 487700: stage0 nx 7
+  78: 3 (min 42)
+  48: 31939
+  54: 3652 (min 42)
+cell 487700: stage0 nx 5
+  78: 1 (min 43)
+  48: 13243
+  54: 1920 (min 43)
+cell 499110: stage0 nx 5
+  78: 1 (min 43)
+  48: 4674
+  54: 166 (min 43)
+cell 503504: stage0 nx 6
+  78: 1 (min 43)
+  48: 7011
+  54: 318 (min 43)
+cell 503738: stage0 nx 4
+  78: 1 (min 43)
+  48: 6232
+  54: 374 (min 43)
+cell 531440: stage0 nx 9
+  78: 1 (min 43)
+  48: 21033
+  54: 5112 (min 43)
+cell 531440: stage0 nx 11
+  78: 2 (min 42)
+  48: 33497
+  54: 8263 (min 42)
+cell 531440: stage0 nx 2
+  78: 2 (min 43)
+  48: 24928
+  54: 4544 (min 43)
+cell 531440: stage0 nx 2
+  78: 1 (min 43)
+  48: 14022
+  54: 2394 (min 43)
+cell 531440: stage0 nx 16
+  78: 2 (min 43)
+  48: 35834
+  54: 9024 (min 43)
+cell 531440: stage0 nx 5
+  78: 1 (min 43)
+  48: 11685
+  54: 2290 (min 43)
+cell 531440: stage0 nx 3
+  78: 1 (min 43)
+  48: 12464
+  54: 2288 (min 43)
+cell 531440: stage0 nx 3
+  78: 1 (min 43)
+  48: 15580
+  54: 2867 (min 43)
+cell 531440: stage0 nx 5
+  78: 1 (min 42)
+  48: 21033
+  54: 5121 (min 42)
+cell 531440: stage0 nx 2
+  78: 1 (min 43)
+  48: 11685
+  54: 2195 (min 43)
+cell 531440: stage0 nx 2
+  78: 2 (min 43)
+  48: 26486
+  54: 4946 (min 43)
+cell 531440: stage0 nx 2
+  78: 2 (min 43)
+  48: 28044
+  54: 5058 (min 43)
+cell 538082: stage0 nx 11
+  78: 1 (min 43)
+  48: 9348
+  54: 1101 (min 43)
+cell 546326: stage0 nx 4
+  78: 1 (min 43)
+  48: 10127
+  54: 1165 (min 43)
+cell 546414: stage0 nx 4
+  78: 1 (min 43)
+  48: 9348
+  54: 977 (min 43)
+cell 55068: stage0 nx 6
+  78: 2 (min 42)
+  48: 21812
+  54: 1996 (min 42)
+cell 552824: stage0 nx 2
+  78: 1 (min 43)
+  48: 10127
+  54: 975 (min 43)
+cell 565946: stage0 nx 9
+  78: 1 (min 42)
+  48: 10906
+  54: 1329 (min 42)
+cell 565946: stage0 nx 2
+  78: 1 (min 43)
+  48: 10127
+  54: 951 (min 43)
+cell 565946: stage0 nx 8
+  78: 1 (min 43)
+  48: 8569
+  54: 792 (min 43)
+cell 575712: stage0 nx 14
+  78: 1 (min 42)
+  48: 16359
+  54: 3116 (min 42)
+cell 575712: stage0 nx 9
+  78: 1 (min 43)
+  48: 14022
+  54: 1905 (min 43)
+cell 579872: stage0 nx 4
+  78: 1 (min 43)
+  48: 10906
+  54: 810 (min 43)
+cell 579872: stage0 nx 2
+  78: 2 (min 43)
+  48: 18696
+  54: 1040 (min 43)
+cell 592676: stage0 nx 5
+  78: 1 (min 43)
+  48: 11685
+  54: 936 (min 43)
+cell 593426: stage0 nx 2
+  78: 1 (min 43)
+  48: 7790
+  54: 414 (min 43)
+cell 595592: stage0 nx 6
+  78: 1 (min 43)
+  48: 14801
+  54: 2393 (min 43)
+cell 60326: stage0 nx 2
+  78: 2 (min 43)
+  48: 17138
+  54: 1644 (min 43)
+cell 606192: stage0 nx 14
+  78: 1 (min 42)
+  48: 10906
+  54: 1166 (min 42)
+cell 60812: stage0 nx 5
+  78: 1 (min 43)
+  48: 6232
+  54: 448 (min 43)
+cell 616976: stage0 nx 5
+  78: 1 (min 43)
+  48: 6232
+  54: 316 (min 43)
+cell 618828: stage0 nx 5
+  78: 2 (min 43)
+  48: 18696
+  54: 1812 (min 43)
+cell 63728: stage0 nx 4
+  78: 1 (min 43)
+  48: 6232
+  54: 511 (min 43)
+cell 640304: stage0 nx 3
+  78: 1 (min 43)
+  48: 11685
+  54: 904 (min 43)
+cell 641600: stage0 nx 6
+  78: 2 (min 43)
+  48: 17138
+  54: 1479 (min 43)
+cell 6560: stage0 nx 2
+  78: 1 (min 43)
+  48: 9348
+  54: 948 (min 43)
+cell 6560: stage0 nx 3
+  78: 1 (min 42)
+  48: 13243
+  54: 1535 (min 42)
+cell 656126: stage0 nx 13
+  78: 1 (min 42)
+  48: 10906
+  54: 653 (min 42)
+cell 67256: stage0 nx 23
+  78: 2 (min 42)
+  48: 28044
+  54: 3951 (min 42)
+cell 684044: stage0 nx 12
+  78: 2 (min 43)
+  48: 27265
+  54: 4311 (min 43)
+cell 684044: stage0 nx 22
+  78: 1 (min 43)
+  48: 17138
+  54: 4279 (min 43)
+cell 684044: stage0 nx 5
+  78: 1 (min 43)
+  48: 9348
+  54: 1578 (min 43)
+cell 69138: stage0 nx 3
+  78: 1 (min 43)
+  48: 6232
+  54: 365 (min 43)
+cell 694752: stage0 nx 6
+  78: 1 (min 43)
+  48: 8569
+  54: 322 (min 43)
+cell 697970: stage0 nx 4
+  78: 1 (min 43)
+  48: 11685
+  54: 1024 (min 43)
+cell 700406: stage0 nx 3
+  78: 1 (min 43)
+  48: 8569
+  54: 576 (min 43)
+cell 703176: stage0 nx 3
+  78: 1 (min 43)
+  48: 13243
+  54: 1743 (min 43)
+cell 706794: stage0 nx 5
+  78: 1 (min 43)
+  48: 9348
+  54: 783 (min 43)
+cell 710774: stage0 nx 6
+  78: 1 (min 43)
+  48: 11685
+  54: 1589 (min 43)
+cell 714192: stage0 nx 3
+  78: 1 (min 42)
+  48: 8569
+  54: 569 (min 42)
+cell 723896: stage0 nx 8
+  78: 2 (min 42)
+  48: 15580
+  54: 1853 (min 42)
+cell 726650: stage0 nx 11
+  78: 1 (min 43)
+  48: 13243
+  54: 1385 (min 43)
+cell 728270: stage0 nx 10
+  78: 1 (min 43)
+  48: 10906
+  54: 1141 (min 43)
+cell 729998: stage0 nx 8
+  78: 1 (min 43)
+  48: 5453
+  54: 109 (min 43)
+cell 732962: stage0 nx 19
+  78: 1 (min 42)
+  48: 15580
+  54: 2013 (min 42)
+cell 732962: stage0 nx 3
+  78: 1 (min 43)
+  48: 10906
+  54: 1252 (min 43)
+cell 737174: stage0 nx 3
+  78: 1 (min 42)
+  48: 3895
+  54: 151 (min 42)
+cell 739934: stage0 nx 4
+  78: 1 (min 43)
+  48: 9348
+  54: 705 (min 43)
+cell 769526: stage0 nx 12
+  78: 1 (min 42)
+  48: 13243
+  54: 992 (min 42)
+cell 769526: stage0 nx 5
+  78: 1 (min 43)
+  48: 4674
+  54: 309 (min 43)
+cell 779946: stage0 nx 4
+  78: 1 (min 42)
+  48: 7790
+  54: 699 (min 42)
+cell 828362: stage0 nx 11
+  78: 2 (min 43)
+  48: 16359
+  54: 993 (min 43)
+cell 836082: stage0 nx 2
+  78: 1 (min 43)
+  48: 3895
+  54: 94 (min 43)
+cell 841994: stage0 nx 4
+  78: 1 (min 41)
+  48: 11685
+  54: 1809 (min 41)
+cell 841994: stage0 nx 5
+  78: 1 (min 43)
+  48: 14022
+  54: 2256 (min 43)
+cell 841994: stage0 nx 14
+  78: 1 (min 42)
+  48: 20254
+  54: 5428 (min 42)
+cell 841994: stage0 nx 3
+  78: 2 (min 43)
+  48: 28044
+  54: 4032 (min 43)
+cell 841994: stage0 nx 3
+  78: 1 (min 43)
+  48: 8569
+  54: 1187 (min 43)
+cell 841994: stage0 nx 4
+  78: 1 (min 43)
+  48: 15580
+  54: 2234 (min 43)
+cell 85058: stage0 nx 10
+  78: 1 (min 43)
+  48: 7790
+  54: 686 (min 43)
+cell 85308: stage0 nx 2
+  78: 1 (min 43)
+  48: 2337
+  54: 48 (min 43)
+cell 857870: stage0 nx 11
+  78: 1 (min 43)
+  48: 10906
+  54: 1386 (min 43)
+cell 858032: stage0 nx 3
+  78: 1 (min 43)
+  48: 10906
+  54: 1224 (min 43)
+cell 867698: stage0 nx 3
+  78: 1 (min 43)
+  48: 14801
+  54: 1884 (min 43)
+cell 867698: stage0 nx 4
+  78: 1 (min 43)
+  48: 10906
+  54: 986 (min 43)
+cell 871154: stage0 nx 2
+  78: 1 (min 43)
+  48: 8569
+  54: 779 (min 43)
+cell 871154: stage0 nx 18
+  78: 1 (min 41)
+  48: 18696
+  54: 3088 (min 41)
+cell 891872: stage0 nx 21
+  78: 1 (min 43)
+  48: 13243
+  54: 825 (min 43)
+cell 900708: stage0 nx 2
+  78: 1 (min 43)
+  48: 14022
+  54: 2020 (min 43)
+cell 900708: stage0 nx 2
+  78: 1 (min 43)
+  48: 15580
+  54: 2088 (min 43)
+cell 94358: stage0 nx 4
+  78: 1 (min 43)
+  48: 11685
+  54: 969 (min 43)
+cell 945512: stage0 nx 2
+  78: 1 (min 43)
+  48: 3895
+  54: 183 (min 43)
+cell 946628: stage0 nx 7
+  78: 1 (min 43)
+  48: 12464
+  54: 1057 (min 43)
+cell 955484: stage0 nx 10
+  78: 1 (min 42)
+  48: 10906
+  54: 1489 (min 42)
+cell 959280: stage0 nx 41
+  78: 1 (min 42)
+  48: 10906
+  54: 886 (min 42)
+cell 977420: stage0 nx 10
+  78: 1 (min 43)
+  48: 10906
+  54: 656 (min 43)
+cell 979440: stage0 nx 14
+  78: 1 (min 43)
+  48: 10906
+  54: 1240 (min 43)
+cell 980822: stage0 nx 14
+  78: 1 (min 42)
+  48: 11685
+  54: 942 (min 42)
+cell 987950: stage0 nx 9
+  78: 1 (min 43)
+  48: 11685
+  54: 803 (min 43)
+cell 989252: stage0 nx 2
+  78: 2 (min 43)
+  48: 18696
+  54: 2508 (min 43)
+cell 989252: stage0 nx 5
+  78: 2 (min 43)
+  48: 30381
+  54: 4909 (min 43)
+cell 989252: stage0 nx 2
+  78: 1 (min 43)
+  48: 11685
+  54: 1595 (min 43)
+cell 994598: stage0 nx 15
+  78: 1 (min 42)
+  48: 17138
+  54: 3020 (min 42)

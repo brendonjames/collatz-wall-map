@@ -1,0 +1,19 @@
+PASS gate: 3^971 < 2^1539 < 5 * 3^971, so only x' = 1 (seeds 2^a 3^b) can land on (971, 1539)
+PASS gate for the whole ladder: every rung j = 0..23 has 3^N < 2^K < 5 * 3^N; j = 24 has 2^K < 3^N
+PASS independent rerun b = 0..970: no seed lands on (971, 1539) : 54 pairs
+PASS ladder b = 0..15600: rungs j = 1..29 have no landing seed; j = 0 is b = 62..65 via 341
+PASS ladder: the only landing pairs with eps < 0.0015 are (0, 0) and (306, 485)
+PASS spot check b = 2000 pair by plain integers
+PASS 232789 -> 341 -> 1 has drift product below the (971, 1539) target, exactly : P = 9.789504181e-04 + 1, target 9.790639919e-04 + 1
+PASS no odd x < 232789 is eligible (x < 215001 fails on its own first factor; 215001..232787 checked exactly) : []
+PASS backward walk to 1e15: eligible density plateau about 6.6e-6 of odd integers (band 38) : band 38 count 907449 density 6.6026e-06
+PASS backward walk: smallest eligible node is 232789
+PASS lethal: with the rest budget cut to 1.4e-6, 232789 is no longer eligible
+PASS lemma: z0 mod 8^4 -> first 4 letters is a bijection (4096 distinct words)
+PASS lemma: letters 0..3 depend only on z0 mod 8^4
+PASS step law: at level e the gap steps up iff d <= e - 4
+PASS lethal: the step law fails for the shifted alphabet {-4..3}
+PASS real stream: level-1 hazard within 3 sigma of 1/8 at every age bin 0..14 (ages 0..119) : {0: -0.8, 1: -0.5, 2: 0.6, 3: -1.5, 4: -0.0, 5: -0.8, 6: -0.6, 7: -0.4, 8: -1.1, 9: 1.7, 10: 2.0, 11: -0.8, 12: -0.8, 13: 0.1, 14: 1.1}
+PASS integer stream: level-1 hazard rises after the seam, z > 4 at ages 56..71 : (789782, 0.12708, 5.6), (265412, 0.12824, 5.0)
+PASS both streams: mean escape matches the law 726/35 = 20.742857 to 3 decimals : 20.743255, 20.742712
+verify491: 18/18 PASS

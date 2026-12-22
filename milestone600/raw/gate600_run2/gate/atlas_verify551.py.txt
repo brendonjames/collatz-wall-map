@@ -1,0 +1,131 @@
+[PASS] A1 atlas has 55 entries (need 50 + 5 new: ['II.11', 'III.11', 'III.12', 'V.11', 'V.12'])
+[PASS] A2 10 entries per chapter plus the new ones: {'I': 10, 'II': 11, 'III': 12, 'IV': 10, 'V': 12}
+[PASS] A3 every tag is PROVED and/or COMPUTER-ASSISTED only (bad: [])
+[PASS] A4 every entry has an origin and a reproduction pointer (bad: [])
+[PASS] A5 all 65 reproduction pointers exist in the archive (missing: [])
+[PASS] A6 five chapters in order: ['Decoupled no-go walls', 'The counterfeit-twin gauntlet ', 'Single-bit and multi-bit #406 ', '3/2 half-tube, width-resonance', 'Rung 3a, swap-gap and {2,3}-un']
+[PASS] S-I.1 twinexit401/build401.md: 3/3 pinned constants in atlas and report
+[PASS] S-I.2 nineadic393/build393.md: 2/2 pinned constants in atlas and report
+[PASS] S-I.3 mixedmod394/build394.md: 2/2 pinned constants in atlas and report
+[PASS] S-I.4 cyclequal396/build396.md: 1/1 pinned constants in atlas and report
+[PASS] S-I.5 carrymix312/build312.md: 2/2 pinned constants in atlas and report
+[PASS] S-I.5b oddwrap362/build362.md: 1/1 pinned constants in atlas and report
+[PASS] S-I.6 ancientspec416/build416.md: 2/2 pinned constants in atlas and report
+[PASS] S-I.7 r5zero451/build451.md: 3/3 pinned constants in atlas and report
+[PASS] S-I.8 groupgram406/build406.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.1 key2audit400/build400.md: 3/3 pinned constants in atlas and report
+[PASS] S-II.2 skewring410/build410.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.3 postseam418/build418.md: 1/1 pinned constants in atlas and report
+[PASS] S-II.4 signalign448/build448.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.5 freecarry447/build447.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.6 cofactor475/build475.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.7 aperiodic479/build479.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.8 key6milestone500/build500.md: 3/3 pinned constants in atlas and report
+[PASS] S-III.1 fast108_482/build482.md: 2/2 pinned constants in atlas and report
+[PASS] S-III.2a shadowray399/build399.md: 1/1 pinned constants in atlas and report
+[PASS] S-III.2b floors50_421/build421.md: 1/1 pinned constants in atlas and report
+[PASS] S-III.3 ray16_483/build483.md: 2/2 pinned constants in atlas and report
+[PASS] S-III.4 baseswitch306/build306.md: 2/2 pinned constants in atlas and report
+[PASS] S-III.5 milestone320/build320.md: 1/1 pinned constants in atlas and report
+[PASS] S-III.6a threebitw3_359/build359.md: 1/1 pinned constants in atlas and report
+[PASS] S-III.6b fourbitw3_391/build391.md: 2/2 pinned constants in atlas and report
+[PASS] S-III.7 multibit425/build425.md: 2/2 pinned constants in atlas and report
+[PASS] S-III.8 runthree313/build313.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.1 rationaltube360/build360.md: 3/3 pinned constants in atlas and report
+[PASS] S-IV.2 closeddrip392/build392.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.3 halfk23full_464/build464.md: 4/4 pinned constants in atlas and report
+[PASS] S-IV.4 resabovehalf_465/build465.md: 1/1 pinned constants in atlas and report
+[PASS] S-IV.5 widthphase439/build439.md: 1/1 pinned constants in atlas and report
+[PASS] S-IV.6 tuberenewal346/build346.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.7 softtree441/build441.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.8a parkfree467/build467.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.8b reson98_496/build496.md: 1/1 pinned constants in atlas and report
+[PASS] S-V.1a thetacouple369/build369.md: 1/1 pinned constants in atlas and report
+[PASS] S-V.1b fibercancel339/build339.md: 1/1 pinned constants in atlas and report
+[PASS] S-V.2 overlap458/build458.md: 3/3 pinned constants in atlas and report
+[PASS] S-V.3 swapwalk428/build428.md: 2/2 pinned constants in atlas and report
+[PASS] S-V.4a swapgap466/build466.md: 2/2 pinned constants in atlas and report
+[PASS] S-V.4b allLgap495/build495.md: 2/2 pinned constants in atlas and report
+[PASS] S-V.5 exactdbns398/build398.md: 2/2 pinned constants in atlas and report
+[PASS] S-V.6 dbns64close_461/build461.md: 3/3 pinned constants in atlas and report
+[PASS] S-V.7 dbnsdip490/build490.md: 1/1 pinned constants in atlas and report
+[PASS] S-V.8 logoracle460/build460.md: 3/3 pinned constants in atlas and report
+[PASS] S-I.9 eighthmoment530/build530.md: 2/2 pinned constants in atlas and report
+[PASS] S-I.10 cubecomplexity515/build515.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.9a hypercarry510/build510.md: 3/3 pinned constants in atlas and report
+[PASS] S-II.9b relaysweep519/build519.md: 1/1 pinned constants in atlas and report
+[PASS] S-II.10a key61arena513/build513.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.10b tau86close_516/build516.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.10c key7arena521/build521.md: 2/2 pinned constants in atlas and report
+[PASS] S-III.9 sixbitclose_506/build506.md: 3/3 pinned constants in atlas and report
+[PASS] S-III.10 coweight12c_524/build524.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.9 halfk24close_505/build505.md: 2/2 pinned constants in atlas and report
+[PASS] S-IV.10 fatwindow532/build532.md: 2/2 pinned constants in atlas and report
+[PASS] S-V.9 stripswap535/build535.md: 2/2 pinned constants in atlas and report
+[PASS] S-V.10 nextladders533/build533.md: 2/2 pinned constants in atlas and report
+[PASS] S-VI.4 halfk25stem_536/build536.md: 2/2 pinned constants in atlas and report
+[PASS] S-VI.6 kin26_foliage538/build538.md: 2/2 pinned constants in atlas and report
+[PASS] S-VI.7 sevenbitw3_528/build528.md: 1/1 pinned constants in atlas and report
+[PASS] S-III.11 sevenbit_241_550/build550.md: 5/5 pinned constants in atlas and report
+[PASS] S-III.12 threebitw4_close548/build548.md: 4/4 pinned constants in atlas and report
+[PASS] S-VI.9 coweight12close_546/build546.md: 1/1 pinned constants in atlas and report
+[PASS] S-VI.10 floors54_c_549/build549.md: 3/3 pinned constants in atlas and report
+[PASS] S-VI.11 dip70_72_547/build547.md: 2/2 pinned constants in atlas and report
+[PASS] S-II.11 calendarzero544/build544.md: 5/5 pinned constants in atlas and report
+[PASS] S-V.11 rung3aclose545/build545.md: 5/5 pinned constants in atlas and report
+[PASS] S-V.12 dip70_72_547/build547.md: 5/5 pinned constants in atlas and report
+[PASS] L1 live: 2^i + 2^j = 3^a + 3^b in the box a, b < 60 gives exactly 10, 12, 36
+[PASS] L2 live: three-bit {13, 37, 273} and four-bit {39, 85, 325, 2433} weight-3 sets in the box
+[PASS] L3 live: five-bit weight 3 in the box: 20 values, largest 65637 = 3^10 + 3^8 + 3^3
+[PASS] L4 live: v2(3^L - 1) = v2(L) + 2 for every even L < 1500, and 2^9 | 3^L - 1 iff 128 | L
+[PASS] L5 live: sqrt(lambda/4) = 0.892762 and the bracket maps around it
+[PASS] L6 live: m_44 free-runs 44 >= 44 steps on B32
+[PASS] L7 live: overlap ratio 8/9 > 1/2, exit law (3/4)(1/4)^(k-1) sums to 1
+[PASS] L8 live: 62/27 - c_closed/c_open = 0.06607 > 0, so S_101(2/3) = 0.2973 (positive, as the width-phase law needs)
+[PASS] L9 live: the tie-tube mean 726/35 = 20.7429 sits in the coupon-collector range
+[PASS] L10 live: the three-place product identity holds exactly for M < 40, and delta* = 1 - log 8/log 9 = 0.05361
+[PASS] L11 live: 3/2, 9/8, 729/512 are the 1-remainders (3/2)^(2^i) / 2^(...) quoted in IV.10
+[PASS] L12 live: every strip-type hit on every slice L < 26 (m = 3, 5, 7) has k odd and both valuation pins exact (V.9)
+[PASS] L13 live: |2^L - m^U| > mL + 8U on every floor/ceil slice 9 <= L < 1500, so |k| = 1 is impossible there (V.9)
+[PASS] L14 live: the H_max(24) = 275 champion and the weight-25 incumbent 279 re-walk exactly in Fractions (IV.9, VI.4)
+[PASS] L15 live: the last |k| = 1 hit, 3^2 + 2^2 = 2^8 - 3^5 = 13, sits at L = 8 (V.9)
+[PASS] F1 freshness table has 9 supersedes rows
+[PASS] F2 supersedes row IV.9 (505) over IV.3 (464): both entries exist and the newer build is later
+[PASS] F3 supersedes row III.9 (506) over III.6, III.7 (359, 391, 425): both entries exist and the newer build is later
+[PASS] F4 supersedes row III.10 (524) over III.2 (399, 421): both entries exist and the newer build is later
+[PASS] F5 supersedes row II.10 (513, 521) over II.8 (476, 477, 500): both entries exist and the newer build is later
+[PASS] F6 supersedes row V.9 (535) over V.4 (466, 495): both entries exist and the newer build is later
+[PASS] F7 supersedes row III.11 (550) over III.9 (506): both entries exist and the newer build is later
+[PASS] F8 supersedes row II.11 (544) over II.10 (513, 516, 521): both entries exist and the newer build is later
+[PASS] F9 supersedes row V.11 (545) over V.1 (339, 369): both entries exist and the newer build is later
+[PASS] F10 supersedes row V.12 (547) over V.7 (461, 490): both entries exist and the newer build is later
+[PASS] C1 Chapter VI has 11 open sentences
+[PASS] C2 every Chapter VI sentence is tagged OPEN or CONDITIONAL
+[PASS] C3 no Chapter VI sentence claims to be proved
+[PASS] C4 every sentence past the two empty-cell ones points at the build that sharpened it (bad: [])
+[PASS] C5 Chapter VI comes after Chapter V
+[PASS] C6 the one table lists all 55 entries
+[PASS] O1 40/40 of Build 501's entries are carried word for word
+[PASS] O2 50/50 of Build 540's entries are carried word for word
+[PASS] O3 7/8 of Build 540's open sentences carried word for word (VI.7 rewritten by 550)
+[PASS] X1 lethal: m_44 off by one is not found in the 447 report
+[PASS] X2 lethal: c_closed with a wrong 70th decimal is rejected
+[PASS] X3 lethal: a HEURISTIC tag smuggled into the atlas is caught by the tag check
+[PASS] X4 lethal: a too-small box (exponents < 9) misses five-bit values
+[PASS] X5 lethal: H_max(24) = 276 is not found in the 505 report
+[PASS] X6 lethal: the weight-24 champion with its top bit moved does not walk to 275
+[PASS] X7 lethal: a PROVED smuggled into Chapter VI is visible to the C3 scan
+[PASS] X8 lethal: below L = 9 the |k| = 1 size test fails somewhere, as the (8, 5) hit says it must
+[PASS] L16 live: m_71 = m_72 free-runs exactly 72 steps on B32 (II.11)
+[PASS] L17 live: for j = 2..5 and beta = 3j - 1, 3j - 2 the paired map keeps h = 1 mod 8 and the level-0 coin c0 (II.11)
+[PASS] L18 live: the nine-unit witnesses at n = 65..68, 70, 72 and the ten-unit witness at 69 re-add to 2^n - 1 in big integers; n = 69 k = 9 is logged REFUTED (V.12)
+[PASS] L19 live: sqrt(3.1881137/4) = 0.89276448, the upper end of the eigenvalue bracket, is the 0.8927645 rate (V.11)
+[PASS] L20 live: the exact a = 0 box (six bits with lowest bit 2 or 4, all below 2^24) holds 18 two-trit values, largest 531523 (III.11)
+[PASS] X9 lethal: m_72 with a wrong last digit is not found in the 544 report
+[PASS] X10 lethal: a dip witness with one exponent nudged no longer sums to 2^n - 1
+[PASS] X11 lethal: at j = 1 both shifts (beta = 2, 1) knock the phase off 1 mod 8
+[PASS] N1 namescan411 ATLAS_1_550.md: 0 hits
+[PASS] N2 namescan411 build551.md: 0 hits
+[PASS] H1 harness294 blindspot selftest passed
+
+atlas_verify551: 129 PASS, 0 FAIL

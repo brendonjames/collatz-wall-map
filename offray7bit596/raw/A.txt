@@ -1,0 +1,15 @@
+A. SEVEN-BIT WEIGHT 3: 1 + 2^f + ... + 2^k = 3^a + 3^b + 3^c (seven distinct bits, 0 <= a <= b <= c). Audit of what is closed.
+A1 fresh census over every trit triple with c <= 60 (no pins, no sieve): 57 solutions, 18 with a = 0 and 39 with a >= 1;
+   largest N = 4785165 = 3^2 + 3^7 + 3^14, top bit 22; largest trit exponent 14
+   528 census file: 57 distinct values parsed; equal to the fresh list: True
+A2 the ledger (read from the archived reports, exact statements):
+   a = 0, every stage A..F + box                              [550]  CLOSED: exactly the 18 census values with a = 0 (COMPUTER-ASSISTED)
+   a >= 1, stage A (six free bits >= 18)                      [550]  dead (COMPUTER-ASSISTED)
+   a >= 1, stage B (five free bits >= 18, f <= 17)            [581]  dead (COMPUTER-ASSISTED)
+   a >= 1, stage C (four free bits, f < g <= 17), 136 slices  [  -]  OPEN, never run
+   a >= 1, stage D (three free bits), 680 slices              [  -]  OPEN
+   a >= 1, stage E (two free bits), 2,380 slices              [  -]  OPEN
+   a >= 1, stage F (one free bit), 6,188 slices               [  -]  OPEN
+   a >= 1, box (every bit <= 17)                              [528]  inside the k <= 220 census: 39 values
+A3 so the closed statement would list 57 values (18 + 39), not 18: the a >= 1 branch has 39 census solutions of its own.
+   Seven-bit weight 3 across N^9 is NOT closed: four of the six a >= 1 stages (C, D, E, F) have never been run.

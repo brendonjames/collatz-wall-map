@@ -1,0 +1,18 @@
+[PASS] P0: census to 2^260 gives exactly the 20 weight-3 values
+[PASS] P0: g = 0 and both mod-3 pins verified
+[PASS] P0: mod-8 table matches all 14 a >= 1 hits
+[PASS] all 20 values re-checked: binary weight 5, ternary digits 0/1 with weight 3
+[PASS] stage A: 536,887,296 -> 67,108,472 -> 1,986 -> 12
+[PASS] stage A refinement: 4 triples dead at 23041
+[PASS] stage B: 17 runs, 0 survivors
+[PASS] stage C: 136 runs, 0 survivors
+[PASS] stage D: 680 slices, 0 open, values = census
+[PASS] controls: 4/4 four-free plants survive 40+ primes
+[PASS] controls: 8/8 three/two-free plants survive
+[PASS] regression: 391 stage 1 reproduced exactly
+[PASS] live lethal pair: illegal plant dies, legal plant lives
+[PASS] E2: both routes agree; plant found by both
+[PASS] harness294 selftest
+[PASS] namescan411 on build425.md
+
+16/16 checks passed

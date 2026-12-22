@@ -1,0 +1,432 @@
+#!/usr/bin/env python3
+"""Build 600: the zero-side-effect master gate, widened to builds 416-599.
+
+Derived from milestone594/scripts/clean_gate594.py (read-only) by scripts/make_gate600.py. Changes, all marked G600:
+  - default MAXBUILD = 599; scratch root /tmp/b600_cg; own folder milestone600/ excluded from the snapshot;
+  - the Key 7.3 referee (milestone600/scripts/key73_arena.py --verify --full) joins the core tier next to Key 7.2, and its
+    --fault-test (4 planted faults) joins the fault-injection stage beside the Key 7.2 fault test;
+  - the namescan suite now covers every .md file in the 552..600 build folders;
+  - 594's verifier runs in the early stage, first of all (it checks that no /tmp/b5NN_ scratch exists, which stops being true once the
+    pooled 565+ verifiers start making their own scratch directories, and its lootbox check compares 593's stored verify.txt, which
+    593's own re-run rewrites);
+  - the era stage moves 552..600 aside (was 552..599 by pattern, which missed nothing then but would miss milestone600 now);
+  - the expected Key 7.2 --full count defaults to 288, its recorded value.
+
+Docstring of 594 follows.
+
+Build 594: the zero-side-effect master gate, widened to builds 416-593.
+
+Derived from milestone551/scripts/clean_gate551.py (read-only) by scripts/make_gate594.py. Changes, all marked G594:
+  - default MAXBUILD = 593; scratch root /tmp/b594_cg (the queue's /tmp naming rule); own folder milestone594/ excluded from the snapshot;
+  - the Key 7.2 referee (key72arena593/scripts/key72_arena.py --verify --full) joins the core tier, and its --fault-test (4 planted
+    faults) joins the fault-injection stage; the four archive fault injections of 542/551 are kept unchanged;
+  - a namescan suite over every .md file in the 552..594 build folders joins the core tier (0 hits required);
+  - the verifiers of 592 (seam auditor) and 593 (Key 7.2 arena) read other builds' raw/verify.txt files, so they run in the early
+    stage on the untouched copy, before the extended tier starts rewriting those files;
+  - the scratch-directory scan stops at 564 (the 565..593 verifiers make and remove their own /tmp/bN_* scratch);
+  - /tmp/b575_w/leafjoin575.so is rebuilt from coweight12_575/scripts/leafjoin575.c (575's verifier loads it prebuilt);
+  - every /tmp entry the gate creates is removed at the end (the queue leaves no /tmp scratch behind);
+  - /tmp/sieve528 is rebuilt from sevenbitw3_528/scripts/sieve528.c (528's verifier calls it prebuilt; gate run 1 found it missing);
+  - an era stage: 543 and 551 audit the archive as it stood at their own gates, so they run on the copy with the later folders
+    (and, for 543, the 551 brief) moved aside inside the scratch area, then everything is moved back before the main gate;
+  - a suite that fails in the 3-way pool gets one serial re-run; both results are recorded and the re-run's verdict stands.
+
+Docstring of 551 follows.
+
+Build 551: the zero-side-effect master gate, widened to builds 416-550.
+
+Derived from cleangate542/scripts/clean_gate542.py (read-only) by scripts/make_gate551.py. Changes, all marked G551:
+  - the Key 7.1 referee (milestone551/scripts/key71_arena.py --verify --full) and the atlas checker
+    (milestone551/scripts/atlas_verify551.py) join the core tier;
+  - scratch root /tmp/cg551, own folder milestone551/ excluded from the snapshot; default MAXBUILD = 550.
+
+Docstring of 542 follows.
+
+Build 542: the zero-side-effect master gate, widened to builds 416-541.
+
+Derived from cleangate503/scripts/clean_gate503.py (read-only) by scripts/make_gate542.py. Changes, all marked G542:
+  - the folder pattern 4dd|50d stops at 509; it is widened to 4dd|5dd, in the prerequisite scan and in the extended tier;
+  - the Key 6.1 referee (key61arena513, 153 checks) and the Key 7.0 referee (key7arena521, 197 checks) join the core tier
+    with --verify --full;
+  - a verifier may also be named atlas_verify540.py (verifyNNN.py is still preferred when both exist);
+  - /tmp/tree497 is rebuilt from streambeam497/scripts/tree497.c if missing (497's verifier calls it prebuilt);
+  - a fourth fault injection: a doctored 516 certificate log (UNSAT(86, 52) flipped) must turn the Key 7.0 referee red;
+  - a suite's count is the summary line it wrote into raw/verify.txt during this run, when there is one (run 1 misread six
+    508+ verifiers that print one line per check);
+  - the gate-auditing verifiers of 503 and 507 run first, on the untouched copy, before anything else writes into it;
+  - scratch root /tmp/cg542, own folder cleangate542/ excluded from the snapshot; default MAXBUILD = 541.
+
+Docstring of 503 follows.
+
+Build 503: the zero-side-effect master gate, extended to builds 416-502.
+
+Derived from readonlygate472/scripts/clean_gate472.py (read-only) by scripts/make_gate503.py. Changes, all marked G503:
+  - the folder pattern 4[1-7]d only sees builds 410-479; it is widened to 4dd|50d so 480-502 join the extended tier;
+  - a verifier may be named verifyNNN.py or atlas_verifyNNN.py (501);
+  - the count of a suite is whichever summary comes last: the old "a / b" or the 475+ "N PASS[,] M FAIL";
+  - /tmp/tree468 is rebuilt from diversebeam468/scripts/tree468.c if missing (the 468 verifier calls it prebuilt);
+  - an empty /tmp/cg472/ made by the prerequisite scan is removed afterwards, so the 472 V15 stays true outside the gate;
+  - the Key 6.0 referee joins the core tier with --verify --full (122 checks);
+  - a third fault injection: a doctored 478 certificate file must turn the Key 6.0 referee red;
+  - scratch root /tmp/cg503, own folder cleangate503/ excluded from the snapshot.
+
+Original docstring follows.
+
+Build 472: the zero-side-effect master gate.
+
+How it keeps 1-471 untouched (even for suites that write into their own raw/ folders, even through absolute paths):
+  A. snapshot (outside): SHA-256, size and mtime_ns of every file under /mnt/project-files, except readonlygate472/.
+  B. copy-on-temp: the whole tree is copied with 32 parallel readers (shutil.copy2, timestamps kept) to the local scratch
+     root /tmp/cg472/pf, and the copy is hashed and checked byte-identical to the snapshot. (A serial cp -a crawled at
+     ~100 KB/s on this network mount; an overlay mount over it gave stale file handles, so both were dropped.)
+  C. private mount namespace (unshare -m): inside it ONLY, the scratch copy is bind-mounted over the real project path.
+     Every suite runs there with python3 -I -B and PYTHONDONTWRITEBYTECODE=1. Absolute paths, relative paths, chatty
+     logs and raw/verify.txt rewrites all land in the copy. Results go to /tmp/cg472/out, outside the bind.
+  D. snapshot again (outside) and compare: 0 changed, 0 new, 0 missing files is the pass condition.
+     The copy is hashed again too, which names exactly which files the suites rewrite (the "chatty" list).
+  E. fault injection (inside the namespace, on the copy only): a doctored verifier and a doctored archived raw file
+     must each turn their suite red; and the outside comparer must catch a one-byte change in a synthetic tree.
+usage: clean_gate551.py OUTDIR [MAXBUILD]   (run from anywhere; needs unshare + mount, i.e. root in this container;
+                                            MAXBUILD = last per-build verifier to include, default 471)
+       clean_gate551.py --inner RESDIR  (internal: the gate itself, run inside the namespace)"""
+import sys, os, re, subprocess, hashlib, json, time, shutil
+from concurrent.futures import ThreadPoolExecutor
+sys.dont_write_bytecode = True
+REAL = '/mnt/project-files'
+TARGET = os.path.realpath(REAL)          # the bind target (the symlink's real directory)
+SCR = '/tmp/b600_cg'; COPY = f'{SCR}/pf'; RES = f'{SCR}/out'   # G600 (was /tmp/b594_cg)
+SELF = 'milestone600'   # G600 (was milestone594)
+MAXB = int(os.environ.get('CG472_MAX', '599'))   # G600 default   # last build whose verifier joins the extended tier (474 runs it with 473)
+env = dict(os.environ, PYTHONDONTWRITEBYTECODE='1')
+KEY71 = int(os.environ.get('CG551_KEY71', '222')); ATLAS551 = int(os.environ.get('CG551_ATLAS', '129'))   # G594: 551's recorded counts as defaults
+KEY72 = int(os.environ.get('CG594_KEY72', '288'))   # G600: Key 7.2's recorded --full count as default
+KEY73 = int(os.environ.get('CG600_KEY73', '0'))   # G600: expected Key 7.3 --full count, set by the caller
+
+def _hash(p):
+    if os.path.islink(p): return ('LINK', os.readlink(p), 0, 0)
+    st = os.stat(p); h = hashlib.sha256()
+    with open(p, 'rb') as fh:
+        for blk in iter(lambda: fh.read(1 << 20), b''): h.update(blk)
+    st2 = os.stat(p)
+    return (h.hexdigest(), st2.st_size, st2.st_mtime_ns, st2.st_ctime_ns)
+def snapshot(root, skip=(SELF,)):
+    paths = []
+    for dp, dn, fn in os.walk(root):
+        rel = os.path.relpath(dp, root)
+        if rel.split(os.sep)[0] in skip: dn[:] = []; continue
+        for f in fn:
+            if rel == '.' and f in skip: continue
+            paths.append(os.path.join(dp, f))
+    paths.sort()
+    with ThreadPoolExecutor(32) as ex: vals = list(ex.map(_hash, paths))
+    return {os.path.relpath(p, root): v for p, v in zip(paths, vals)}
+def compare(a, b):
+    changed = sorted(k for k in a if k in b and a[k] != b[k]); new = sorted(k for k in b if k not in a); gone = sorted(k for k in a if k not in b)
+    return changed, new, gone
+
+def count(txt):
+    # G503: whichever summary comes LAST wins: "a / b" (416-474 style) or "N PASS[,] M FAIL" (475+ style)
+    best = None
+    for mm in re.finditer(r'(\d+)\s*/\s*(\d+)', txt): best = (mm.end(), int(mm.group(1)), int(mm.group(2)))
+    for mm in re.finditer(r'(\d+) PASS,? (\d+) FAIL', txt):
+        if best is None or mm.end() > best[0]: best = (mm.end(), int(mm.group(1)), int(mm.group(1)) + int(mm.group(2)))
+    return (best[1], best[2]) if best else None
+def run(cmd, timeout=1500):
+    t0 = time.time()
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, env=env, cwd=REAL, timeout=timeout)
+        return r.returncode, r.stdout + r.stderr, time.time() - t0
+    except subprocess.TimeoutExpired:
+        return -9, 'TIMEOUT', time.time() - t0
+
+def inner(resdir):
+    """the gate proper; runs inside the namespace where REAL is the scratch copy."""
+    os.makedirs(resdir, exist_ok=True); out = []
+    def say(s): out.append(s); print(s, flush=True)
+    assert os.path.exists(f'{REAL}/.cg472_copy_marker'), 'refusing to run: the project path is not the scratch copy'
+    # G542: the gate-auditing verifiers of 503 and 507 check that the archive matches their own gate's snapshot (503: no
+    # /tmp/cg472; 507: every file of 1-506 byte- and timestamp-identical).  Inside a later gate that only holds before any other
+    # suite has touched the copy, so they run first, before the prerequisites, and join the extended tier's results.
+    early = []
+    for d in sorted(os.listdir(REAL), key=lambda d: (not d.endswith('594'), not d.endswith('507'), d)):   # 507 first: 503's run rewrites cleangate503/raw/verify.txt, which 507 hashes; G600: 594 before everything, because its lootbox check compares 593's stored verify.txt, which 593's own re-run rewrites (gate run 2 caught this)
+        mm = re.search(r'(503|507|592|593|594)$', d)   # G594: + 592, 593; G600: + 594
+        if not mm or int(mm.group(1)) > MAXB or not os.path.exists(f'{REAL}/{d}/scripts/verify{mm.group(1)}.py'): continue
+        t0v = time.time(); rc, txt, dt = run(['python3', '-I', '-B', f'{d}/scripts/verify{mm.group(1)}.py']); open(f'{resdir}/verify{mm.group(1)}.txt', 'w').write(txt)
+        c = count(txt); vf = f'{REAL}/{d}/raw/verify.txt'                       # G594: the summary line the verifier wrote wins, as in the extended tier
+        lastl = [l for l in open(vf).read().splitlines() if l.strip()][-1:] if os.path.exists(vf) and os.path.getmtime(vf) >= t0v - 1 else []
+        if lastl and re.search(r'\d+ PASS,? \d+ FAIL', lastl[0]): c = count(lastl[0])
+        early.append((int(mm.group(1)), d, rc, c, dt))
+    say(f'== EARLY (gate-auditing verifiers, run on the untouched copy): {[(e[0], e[3]) for e in early]} ==')
+    say('== SCRATCH PREREQUISITES (rebuilt inside the copy; /tmp scratch is wiped between sessions) ==')
+    dirs = set()
+    for d in os.listdir(REAL):
+        if not re.search(r'(4[1-9]\d|5[0-5]\d|56[0-4])$', d) or not os.path.isdir(f'{REAL}/{d}/scripts'): continue   # G594: stops at 564
+        for fn in os.listdir(f'{REAL}/{d}/scripts'):
+            if fn.endswith(('.py', '.sh')):
+                for m in re.findall(r'/tmp/([A-Za-z0-9_]+)/', open(f'{REAL}/{d}/scripts/{fn}', errors='replace').read()): dirs.add(m)
+    for m in sorted(dirs):
+        if not os.path.exists(f'/tmp/{m}'): os.makedirs(f'/tmp/{m}')   # a name that already exists (often a compiled binary) is left alone
+    say(f'   scratch dirs ensured: {len(dirs)}')
+    try:
+        import gmpy2; say(f'   gmpy2 {gmpy2.version()} available (needed by 441)')
+    except ImportError: say('   gmpy2 MISSING (441 will fail): pip install gmpy2')
+    rc, txt, dt = run(['sh', 'key3golden415/scripts/run_tree415.sh'], timeout=1800)
+    say(f'   key3golden415 count dump (run_tree415.sh, needed by V27-V28 of key3_round4 and by key5_arena): rc {rc}, {dt:.0f} s')
+    if not os.path.exists('/tmp/tree468'):                                  # G503: 468's verifier calls a prebuilt binary
+        rc, txt, dt = run(['gcc', '-O3', '-fopenmp', '-o', '/tmp/tree468', 'diversebeam468/scripts/tree468.c', '-lm'])
+        say(f'   /tmp/tree468 built from diversebeam468/scripts/tree468.c: rc {rc}')
+    if not os.path.exists('/tmp/sieve528'):                                 # G594: 528's verifier calls a prebuilt binary (run 1 found it missing)
+        rc, txt, dt = run(['gcc', '-O3', '-march=native', '-fopenmp', '-o', '/tmp/sieve528', 'sevenbitw3_528/scripts/sieve528.c', '-lm'])
+        say(f'   /tmp/sieve528 built from sevenbitw3_528/scripts/sieve528.c: rc {rc}')
+    if not os.path.exists('/tmp/tree497'):                                  # G542: 497's verifier calls a prebuilt binary
+        rc, txt, dt = run(['gcc', '-O3', '-fopenmp', '-o', '/tmp/tree497', 'streambeam497/scripts/tree497.c', '-lm'])
+        say(f'   /tmp/tree497 built from streambeam497/scripts/tree497.c: rc {rc}')
+    os.makedirs('/tmp/b575_w', exist_ok=True)                                 # G594: 575's verifier loads this library prebuilt
+    rc, txt, dt = run(['gcc', '-O3', '-march=native', '-fopenmp', '-shared', '-fPIC', '-o', '/tmp/b575_w/leafjoin575.so', 'coweight12_575/scripts/leafjoin575.c'])
+    say(f'   /tmp/b575_w/leafjoin575.so built from coweight12_575/scripts/leafjoin575.c: rc {rc}')
+    say('== CORE TIER ==')
+    rc, txt, dt = run(['bash', 'reposync411/scripts/run_all_verifiers411.sh'])
+    open(f'{resdir}/core_vol4.txt', 'w').write(txt)
+    g = re.search(r'GATE: (\d+) / (\d+) PASSED, failing suites: (\d+)', txt)
+    suites = [('Volume 4 seven suites', int(g.group(1)) if g else 0, 230, bool(rc == 0 and g and g.group(1) == g.group(2) == '230'), dt)]
+    keys = [('key3ghost412/scripts/key3_round1.py', 27), ('key3wave413/scripts/key3_round2.py', 30), ('key3lca414/scripts/key3_round3.py', 30),
+            ('key3golden415/scripts/key3_round4.py', 29), ('key4synthesis419/scripts/key4_arena.py', 37), ('key5arena450/scripts/key5_arena.py', 58), ('key6milestone500/scripts/key6_arena.py', 122),
+            ('key61arena513/scripts/key61_arena.py', 153), ('key7arena521/scripts/key7_arena.py', 197),
+            ('milestone551/scripts/key71_arena.py', KEY71), ('milestone551/scripts/atlas_verify551.py', ATLAS551),
+            ('key72arena593/scripts/key72_arena.py', KEY72), ('milestone600/scripts/key73_arena.py', KEY73)]   # G594, G600   # G503, G542, G551   # 58 = 55 lock checks + harness + two name scans, which need --full
+    for path, want in keys:
+        flags = ['--verify', '--full'] if any(k in path for k in ('key5_arena', 'key6_arena', 'key61_arena', 'key7_arena', 'key71_arena', 'key72_arena', 'key73_arena')) else [] if 'atlas_verify' in path else ['--verify']; flag = ' '.join(flags)
+        rc, txt, dt = run(['python3', '-I', '-B', path] + flags)
+        c = count(txt)
+        if 'key4_arena' in path and c and c[0] < want and 'A37' in txt:       # wall-clock check: one warm re-run, as 444
+            open(f'{resdir}/{os.path.basename(path)}.coldrun.txt', 'w').write(txt)
+            rc, txt, dt = run(['python3', '-I', '-B', path] + flags); c = count(txt)
+        open(f'{resdir}/{os.path.basename(path)}.txt', 'w').write(txt)
+        suites.append((f'{path} {flag}', c[0] if c else 0, want, rc == 0 and c == (want, want), dt))
+    t0n = time.time(); mds = []                                                # G600: namescan over every .md in the 552..600 folders
+    for d in sorted(os.listdir(REAL)):
+        mm = re.search(r'(55[2-9]|5[6-9]\d|600)$', d)   # G600
+        if mm and os.path.isdir(f'{REAL}/{d}'): mds += [f'{d}/{f}' for f in sorted(os.listdir(f'{REAL}/{d}')) if f.endswith('.md')]
+    nclean = 0; nlog = []
+    for f in mds:
+        rc, txt, _ = run(['python3', '-I', '-B', 'reposync411/scripts/namescan411.py', f]); okn = 'NAME SCAN CLEAN' in txt; nclean += okn; nlog.append(f'{"CLEAN" if okn else "HITS "} {f}')
+    open(f'{resdir}/namescan_552_600.txt', 'w').write('\n'.join(nlog) + '\n')
+    suites.append((f'namescan411 over {len(mds)} .md files in 552..600', nclean, len(mds), nclean == len(mds) and len(mds) > 0, time.time() - t0n))
+    for name, a, b, ok, dt in suites: say(f'   {"PASS" if ok else "FAIL"}  {name}: {a}/{b}  ({dt:.1f} s)')
+    say(f'== EXTENDED TIER: every per-build verifier 416-{MAXB}, live ==')
+    vers = []
+    for d in sorted(os.listdir(REAL)):
+        m = re.search(r'(4\d\d|5\d\d)$', d)                                      # G542: was 4dd|50d (G503: was 4[1-7]d)
+        if not m: continue
+        num = int(m.group(1))
+        for name in (f'verify{num}.py', f'atlas_verify{num}.py'):              # G503: 501 names its checker atlas_verify501.py
+            v = f'{d}/scripts/{name}'
+            if 416 <= num <= MAXB and num not in (503, 507, 592, 593, 594, 543, 551) and os.path.exists(f'{REAL}/{v}'): vers.append((num, d, v)); break   # G542: 503, 507 ran early; G594: 592, 593 early, 543, 551 in the era stage
+    def one(item):   # (G542: see the summary rule inside)
+        num, d, v = item
+        t0v = time.time(); rc, txt, dt = run(['python3', '-I', '-B', v])
+        c = count(txt); vf = f'{REAL}/{d}/raw/verify.txt'
+        # G542: many 508+ verifiers print one line per check and write their summary only to raw/verify.txt, so the last
+        # "a/b" in stdout can be a number inside a check label (run 1 read 533 as 1/8).  A summary line the verifier itself
+        # wrote into the copy during this run wins.
+        fresh = os.path.exists(vf) and os.path.getmtime(vf) >= t0v - 1
+        lastl = [l for l in open(vf).read().splitlines() if l.strip()][-1:] if fresh else []
+        if lastl and re.search(r'\d+ PASS,? \d+ FAIL|\d+\s*/\s*\d+ PASS', lastl[0]): c = count(lastl[0])
+        elif c is None and os.path.exists(vf): c = count(open(vf).read())
+        open(f'{resdir}/verify{num}.txt', 'w').write(txt)
+        return num, d, rc, c, dt
+    with ThreadPoolExecutor(max_workers=3) as ex: res = list(ex.map(one, vers))
+    # G594: a suite that fails in the 3-way pool gets ONE serial re-run (live timing tests, such as 585's capped-then-resumed
+    # search, can trip under load); both results are recorded, and the re-run's verdict stands.
+    retried = []
+    for i, (num, d, rc, c, dt) in enumerate(res):
+        if not (rc == 0 and c is not None and c[0] == c[1] and c[1] > 0):
+            os.rename(f'{resdir}/verify{num}.txt', f'{resdir}/verify{num}.pooled.txt')
+            res[i] = one((num, d, f'{d}/scripts/verify{num}.py' if os.path.exists(f'{REAL}/{d}/scripts/verify{num}.py') else f'{d}/scripts/atlas_verify{num}.py'))
+            retried.append(f'{num} (pooled {c[0] if c else "?"}/{c[1] if c else "?"} rc {rc}; serial {res[i][3][0] if res[i][3] else "?"}/{res[i][3][1] if res[i][3] else "?"} rc {res[i][2]})')
+    say(f'   serial re-runs after the pool: {retried if retried else "none"}')
+    era = json.load(open(f'{resdir}/era.json')) if os.path.exists(f'{resdir}/era.json') else []
+    res = sorted(res + early + [tuple(e) for e in era])   # G542: + the early suites; G594: + the era-stage suites
+    for num, d, rc, c, dt in res:
+        ok = rc == 0 and c is not None and c[0] == c[1] and c[1] > 0
+        suites.append((f'{num} {d}', c[0] if c else 0, c[1] if c else 0, ok, dt))
+        say(f'   {"PASS" if ok else "FAIL"}  {num} {d}: {c[0] if c else "?"}/{c[1] if c else "?"}  ({dt:.0f} s, rc {rc})')
+    tot = sum(s[1] for s in suites); exp = sum(s[2] for s in suites); allok = all(s[3] for s in suites)
+    say(f'MASTER GATE (inside the copy): {tot} / {exp} checks across {len(suites)} suites -> {"PASSED" if allok else "NOT PASSED"}')
+    # E: fault injection, on the copy only
+    say('== FAULT INJECTION (scratch copy only) ==')
+    v = f'{REAL}/pairtrans470/scripts/verify470.py'; src = open(v).read()
+    doctored = src.replace('abs(mB32 - rB32) < 0.001', 'abs(mB32 - rB32) < 0.0', 1)
+    open(f'{REAL}/pairtrans470/scripts/verify470_doctored.py', 'w').write(doctored)
+    rc, txt, _ = run(['python3', '-I', '-B', 'pairtrans470/scripts/verify470_doctored.py']); c = count(txt)
+    f1 = doctored != src and c is not None and c[0] < c[1]
+    say(f'   doctored verifier (one tolerance set to 0): {c} -> {"caught (suite red)" if f1 else "NOT CAUGHT"}')
+    rawf = f'{REAL}/pairchain432/raw/E_analysis.txt'; keep = open(rawf).read()
+    open(rawf, 'w').write(keep.replace('1 + neighbour = 0.9071', '1 + neighbour = 0.9171', 1))
+    rc, txt, _ = run(['python3', '-I', '-B', 'pairtrans470/scripts/verify470.py']); c2 = count(txt)
+    open(rawf, 'w').write(keep)
+    f2 = c2 is not None and c2[0] < c2[1]
+    say(f'   doctored archived raw file (432 kernel 0.9071 -> 0.9171) under verify470: {c2} -> {"caught (suite red)" if f2 else "NOT CAUGHT"}')
+    cf = f'{REAL}/freecap8_478/raw/E1_certified.json'; keep3 = open(cf).read()           # G503: third injection, on a 475+ raw file
+    open(cf, 'w').write(keep3.replace('[82, 51]', '[82, 52]', 1))
+    rc, txt, _ = run(['python3', '-I', '-B', 'key6milestone500/scripts/key6_arena.py', '--verify']); c3 = count(txt)
+    open(cf, 'w').write(keep3)
+    f3 = '[82, 51]' in keep3 and c3 is not None and c3[0] < c3[1]
+    say(f'   doctored 478 certificate (tau_82* 51 -> 52) under the Key 6.0 referee: {c3} -> {"caught (suite red)" if f3 else "NOT CAUGHT"}')
+    cf4 = f'{REAL}/tau86close_516/raw/E1_cert_m86.txt'; keep4 = open(cf4).read()      # G542: fourth injection, on a 505+ raw file
+    open(cf4, 'w').write(keep4.replace('m 86 K 52 want UNSAT found no OK', 'm 86 K 52 want UNSAT found yes OK', 1))
+    rc, txt, _ = run(['python3', '-I', '-B', 'key7arena521/scripts/key7_arena.py', '--verify']); c4 = count(txt)
+    open(cf4, 'w').write(keep4)
+    f4 = 'm 86 K 52 want UNSAT found no OK' in keep4 and c4 is not None and c4[0] < c4[1]
+    say(f'   doctored 516 certificate log (UNSAT(86, 52) -> found yes) under the Key 7.0 referee: {c4} -> {"caught (suite red)" if f4 else "NOT CAUGHT"}')
+    rc, txt, _ = run(['python3', '-I', '-B', 'key72arena593/scripts/key72_arena.py', '--fault-test'])   # G594: the Key 7.2 planted faults
+    f5 = rc == 0 and 'FAULT TEST: 4/4 planted faults caught' in txt
+    open(f'{resdir}/key72_fault_test.txt', 'w').write(txt)
+    say(f'   Key 7.2 --fault-test (tau witness digit, moment a_11, closed-form constant, unit term + ledger line): {"4/4 caught" if f5 else "NOT CAUGHT"}')
+    rc, txt, _ = run(['python3', '-I', '-B', 'milestone600/scripts/key73_arena.py', '--fault-test'])   # G600: the Key 7.3 planted faults
+    f6 = rc == 0 and 'FAULT TEST: 4/4 planted faults caught' in txt
+    open(f'{resdir}/key73_fault_test.txt', 'w').write(txt)
+    say(f'   Key 7.3 --fault-test (four planted faults on the 595..600 records): {"4/4 caught" if f6 else "NOT CAUGHT"}')
+    nf = sum(bool(x) for x in (f1, f2, f3, f4))
+    say(f'   archive fault injections caught: {nf}/4')
+    f2 = f2 and f3 and f4
+    json.dump({'suites': suites, 'allok': allok, 'tot': tot, 'exp': exp, 'fault_verifier': f1, 'fault_raw': f2, 'fault_478': f3, 'fault_516': f4, 'fault_key72': f5, 'fault_key73': f6, 'faults_caught': nf}, open(f'{resdir}/inner.json', 'w'))
+    open(f'{resdir}/inner_gate.txt', 'w').write('\n'.join(out) + '\n')
+
+def era_stage(resdir):
+    """G594: runs inside its own namespace on the copy, rolled back to the moment two archive-auditing verifiers describe.
+    543 checks that every brief except its own is in the 542 snapshot (true until 551 added MASTER_BRIEF_278_551.md);
+    551 checks that nothing new exists outside 544-551 since its own gate (true until 552 started).  The outer gate moves
+    the later folders (and, for 543, the 551 brief and the copy marker) aside inside the scratch area, so the copy shows
+    the archive exactly as it stood then, runs each verifier, and moves everything back before the main gate starts."""
+    assert os.stat(REAL).st_ino == os.stat(COPY).st_ino, 'refusing to run: the project path is not the scratch copy'
+    out = []
+    for num, d in ((int(sys.argv[3]), sys.argv[4]),):
+        t0v = time.time(); rc, txt, dt = run(['python3', '-I', '-B', f'{d}/scripts/verify{num}.py'])
+        open(f'{resdir}/verify{num}.txt', 'w').write(txt)
+        c = count(txt); vf = f'{REAL}/{d}/raw/verify.txt'
+        lastl = [l for l in open(vf).read().splitlines() if l.strip()][-1:] if os.path.exists(vf) and os.path.getmtime(vf) >= t0v - 1 else []
+        if lastl and re.search(r'\d+ PASS,? \d+ FAIL', lastl[0]): c = count(lastl[0])
+        out.append((num, d, rc, c, dt))
+    prev = json.load(open(f'{resdir}/era.json')) if os.path.exists(f'{resdir}/era.json') else []
+    json.dump(prev + out, open(f'{resdir}/era.json', 'w'))
+
+def run_era(say):
+    """G594: outer side of the era stage (renames inside the scratch filesystem only; the real tree is never touched)."""
+    aside = f'{SCR}/aside'; os.makedirs(aside, exist_ok=True)
+    later = sorted(d for d in os.listdir(COPY) if re.search(r'(55[2-9]|5[6-9]\d|600)$', d))   # G600
+    moves = [(f'{COPY}/{d}', f'{aside}/{d}') for d in later] + [(f'{COPY}/.cg472_copy_marker', f'{aside}/.cg472_copy_marker')]
+    # loose files added after 551's gate outside any build folder (uploads, a wheel at the top level): everything not in 551's
+    # own snapshot, outside 544-551 and the folders already moved, except the 551 brief, which 551's record expects
+    snap551 = {l.split('\t')[0] for l in open(f'{COPY}/milestone551/raw/gate551/P0_before.tsv')}
+    skipd = set(later) | {'calendarzero544', 'rung3aclose545', 'coweight12close_546', 'dip70_72_547', 'threebitw4_close548', 'floors54_c_549', 'sevenbit_241_550', 'milestone551'}
+    loose = []
+    for dp, dn, fn in os.walk(COPY):
+        rel = os.path.relpath(dp, COPY)
+        if rel.split(os.sep)[0] in skipd: dn[:] = []; continue
+        for f in fn:
+            r_ = os.path.normpath(os.path.join(rel, f))
+            if r_ not in snap551 and r_ not in ('.cg472_copy_marker', 'harness294/MASTER_BRIEF_278_551.md'): loose.append(r_)
+    for r_ in loose:
+        os.makedirs(os.path.dirname(f'{aside}/loose/{r_}'), exist_ok=True); moves.append((f'{COPY}/{r_}', f'{aside}/loose/{r_}'))
+    brief = (f'{COPY}/harness294/MASTER_BRIEF_278_551.md', f'{aside}/MASTER_BRIEF_278_551.md')
+    for a, b in moves: os.rename(a, b)
+    try:
+        for num, d, hide_brief in ((551, 'milestone551', False), (543, 'lootbox543', True)):
+            if hide_brief: os.rename(*brief)
+            try:
+                r = subprocess.run(['unshare', '-m', '--propagation', 'private', 'bash', '-c',
+                                    f'mount --bind {COPY} {TARGET} && cd {REAL} && python3 -I -B {SCR}/clean_gate600.py --era {RES} {num} {d}'],
+                                   capture_output=True, text=True, env=env)
+                say(f'   era stage {num} ({len(later)} later folders, {len(loose)} later loose files{" and the 551 brief" if hide_brief else ""} moved aside): namespace exit {r.returncode}')
+            finally:
+                if hide_brief: os.rename(brief[1], brief[0])
+    finally:
+        for a, b in moves: os.rename(b, a)
+    shutil.rmtree(aside)   # only empty directories are left in it
+    say(f'   era stage done; copy restored ({len(moves)} entries moved back)')
+
+def outer(outdir):
+    os.makedirs(outdir, exist_ok=True); log = []
+    def say(s): log.append(s); print(s, flush=True)
+    t0 = time.time()
+    tmp0 = set(os.listdir('/tmp'))                                            # G594: every /tmp entry made by the gate is removed at the end
+    say('A. snapshot of the real tree (SHA-256, size, mtime_ns), milestone600/ excluded')
+    before = snapshot(REAL); say(f'   {len(before)} files hashed ({time.time() - t0:.0f} s)')
+    with open(f'{outdir}/P0_before.tsv', 'w') as fh:
+        for k in sorted(before): fh.write(f'{k}\t{before[k][0]}\t{before[k][1]}\t{before[k][2]}\n')
+    say('B. copy-on-temp (32 parallel readers)')
+    if os.path.exists(SCR): shutil.rmtree(SCR)
+    had472 = os.path.exists('/tmp/cg472')                                     # G503: the prerequisite scan makes /tmp/cg472/
+    os.makedirs(RES)
+    t1 = time.time(); files = []
+    for dp, dn, fn in os.walk(TARGET):
+        rel = os.path.relpath(dp, TARGET); os.makedirs(os.path.join(COPY, rel), exist_ok=True)
+        for f in fn: files.append(os.path.join(rel, f))
+    def cp(rel):
+        src = os.path.join(TARGET, rel); dst = os.path.join(COPY, rel)
+        if os.path.islink(src): os.symlink(os.readlink(src), dst)
+        else: shutil.copy2(src, dst)
+    with ThreadPoolExecutor(32) as ex: list(ex.map(cp, files))
+    open(f'{COPY}/.cg472_copy_marker', 'w').write('scratch copy\n')
+    copy_before = snapshot(COPY, skip=(SELF, '.cg472_copy_marker'))
+    same = {k: v[0] for k, v in copy_before.items()} == {k: v[0] for k, v in before.items()}
+    say(f'   copied {len(files)} files in {time.time() - t1:.0f} s; content byte-identical to the snapshot: {same}')
+    shutil.copy(os.path.abspath(__file__), f'{SCR}/clean_gate600.py')
+    say('C0. era stage: 543 and 551 audit the archive as it stood at their own gates (G594)')
+    run_era(say)
+    say('C. gate inside a private mount namespace (copy bound over the project path)')
+    t1 = time.time()
+    r = subprocess.run(['unshare', '-m', '--propagation', 'private', 'bash', '-c',
+                        f'mount --bind {COPY} {TARGET} && cd {REAL} && python3 -I -B {SCR}/clean_gate600.py --inner {RES}'],
+                       capture_output=True, text=True, env=env)
+    open(f'{outdir}/E1_inner_stdout.txt', 'w').write(r.stdout + r.stderr)
+    say(f'   namespace exit {r.returncode}, {time.time() - t1:.0f} s')
+    info = json.load(open(f'{RES}/inner.json')) if os.path.exists(f'{RES}/inner.json') else {}
+    os.makedirs(f'{outdir}/gate', exist_ok=True)
+    for f in os.listdir(RES): shutil.copy(f'{RES}/{f}', f'{outdir}/gate/{f}')
+    say('D. snapshot of the real tree again')
+    after = snapshot(REAL)
+    ch, nw, gn = compare(before, after)
+    say(f'   real tree: {len(after)} files; changed {len(ch)}, new {len(nw)}, missing {len(gn)}')
+    for k in (ch + nw + gn)[:30]: say(f'      DIRTY {k}')
+    copy_after = snapshot(COPY, skip=(SELF, '.cg472_copy_marker'))
+    cch, cnw, cgn = compare(copy_before, copy_after)
+    say(f'   the scratch copy, for the record: the suites rewrote {len(cch)} files, created {len(cnw)}, removed {len(cgn)} (all only in the copy)')
+    for k in cch: say(f'      rewritten in copy: {k}')
+    for k in cnw: say(f'      created in copy:   {k}')
+    pyc = [k for k in after if k.endswith('.pyc') or '__pycache__' in k]
+    pyc_new = [k for k in pyc if k not in before]
+    say(f'   bytecode in the real tree: {len(pyc)} pre-existing .pyc entries, {len(pyc_new)} new')
+    # comparer self-test on a synthetic tree
+    syn = f'{SCR}/syn'; os.makedirs(syn, exist_ok=True)
+    for i in range(5): open(f'{syn}/f{i}', 'w').write(f'file {i}\n')
+    s1 = snapshot(syn); open(f'{syn}/f3', 'w').write('file 3!\n'); s2 = snapshot(syn)
+    c3 = compare(s1, s2); os.utime(f'{syn}/f1', ns=(1, 1)); s3 = snapshot(syn); c4 = compare(s2, s3)
+    fault_cmp = c3[0] == ['f3'] and c4[0] == ['f1']
+    say(f'E. comparer self-test: one-byte edit caught {c3[0]}, timestamp-only touch caught {c4[0]} -> {"OK" if fault_cmp else "FAIL"}')
+    clean = not (ch or nw or gn)
+    verdict = bool(info.get('allok')) and clean and info.get('fault_verifier') and info.get('fault_raw') and fault_cmp and info.get('fault_key72') and info.get('fault_key73')   # G594, G600
+    say(f'CLEAN GATE: {info.get("tot")} / {info.get("exp")} live checks, {"all suites pass" if info.get("allok") else "SUITE FAILURES"}; '
+        f'real tree {"UNTOUCHED (0 bytes, 0 timestamps)" if clean else "DIRTY"}; fault injection {info.get("faults_caught")}/4 caught, comparer self-test {"OK" if fault_cmp else "FAIL"}, Key 7.2 fault test {"4/4" if info.get("fault_key72") else "MISSED"}, Key 7.3 fault test {"4/4" if info.get("fault_key73") else "MISSED"} -> {"PASSED" if verdict else "NOT PASSED"}  ({time.time() - t0:.0f} s)')   # G594
+    open(f'{outdir}/E2_clean_gate.txt', 'w').write('\n'.join(log) + '\n')
+    shutil.rmtree(SCR, ignore_errors=True)
+    if not had472 and os.path.isdir('/tmp/cg472') and not os.listdir('/tmp/cg472'): os.rmdir('/tmp/cg472')   # G503: leave 472's V15 true outside
+    made = sorted(set(os.listdir('/tmp')) - tmp0)                             # G594
+    for m in made:
+        p = os.path.join('/tmp', m)
+        if os.path.isdir(p) and not os.path.islink(p): shutil.rmtree(p, ignore_errors=True)
+        else:
+            try: os.remove(p)
+            except OSError: pass
+    left = sorted(set(os.listdir('/tmp')) - tmp0)
+    say(f'F. /tmp scratch made by the gate: {len(made)} entries removed, {len(left)} left')
+    open(f'{outdir}/E2_clean_gate.txt', 'w').write('\n'.join(log) + '\n')
+    return verdict
+
+if __name__ == '__main__':
+    if sys.argv[1] == '--inner': inner(sys.argv[2])
+    elif sys.argv[1] == '--era': era_stage(sys.argv[2])   # G594
+    else:
+        if len(sys.argv) > 2: MAXB = int(sys.argv[2]); env['CG472_MAX'] = str(MAXB)
+        sys.exit(0 if outer(sys.argv[1]) else 1)

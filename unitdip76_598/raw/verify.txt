@@ -1,0 +1,26 @@
+PASS wmin598.c is byte-identical to unitmin75_586/scripts/wmin586.c (the engine is unchanged)
+PASS n = 74: the ledger starts with 586's ledger byte for byte (170 lines) and only appends
+PASS n = 74: eight units stay REFUTED (586): the 8-unit ledger covers first terms 1648..1787 exactly once
+PASS n = 74: 586's ten-unit witness re-sums exactly (1 + ten units = 2^74), so w_min(2^74) <= 11
+PASS n = 74: nine units REFUTED: all 147 first terms dug clean (30 carried from 586, 117 here), no duplicates, node sum 110,529,566,485 = this run + resumed; so w_min(2^74) = 11
+PASS n = 75: the ledger starts with 586's ledger byte for byte (183 lines) and only appends
+PASS n = 75: eight units stay REFUTED (586): the 8-unit ledger covers first terms 1694..1835 exactly once
+PASS n = 75: 586's ten-unit witness re-sums exactly (1 + ten units = 2^75), so w_min(2^75) <= 11
+PASS n = 75: nine units REFUTED: all 149 first terms dug clean (41 carried from 586, 108 here), no duplicates, node sum 96,500,820,445 = this run + resumed; so w_min(2^75) = 11
+PASS n = 76: the ledger starts with 586's ledger byte for byte (160 lines) and only appends
+PASS n = 76: eight units stay REFUTED (586): the 8-unit ledger covers first terms 1741..1883 exactly once
+PASS n = 76: 586's ten-unit witness re-sums exactly (1 + ten units = 2^76), so w_min(2^76) <= 11
+PASS n = 76: nine units REFUTED: all 151 first terms dug clean (17 carried from 586, 134 here), no duplicates, node sum 124,552,286,361 = this run + resumed; so w_min(2^76) = 11
+PASS dip table: w_min(2^n) = 11 at n = 74, 75, 76 (nine units refuted at each, ten-unit witness at each): no third dip in 73..76
+PASS live: a fresh compile re-digs first term 1641 at n = 74 alone: REFUTED with exactly its ledger node count 7 (the dig is deterministic)
+PASS fault 1: one first term deleted from the n = 74 ledger -> the REFUTED verdict is withdrawn (coverage gap caught)
+PASS fault 2: one n = 75 ledger index corrupted -> caught (coverage or node sum breaks)
+PASS fault 3: a witness term 2^a 3^b nudged to 2^(a+1) 3^b no longer re-sums to 2^74
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build598.md: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+PASS archive diff (11113 files present at queue start): 0 new, 0 missing, 0 changed (size + mtime)
+TOTAL 25 PASS, 0 FAIL

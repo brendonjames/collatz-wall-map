@@ -1,0 +1,7 @@
+# 2026-12-21 20:04:59 co-weight s = 12; start node (2, [1, 2]); global wall 2100 s, node wall 600 s, 1 workers; resumed 0
+  node (2, [1, 2]): no verdict in 600 s, SPLIT into its children  (601s)
+  node (3, [1, 2]): no verdict in 600 s, SPLIT into its children  (1202s)
+  node (3, [1, 2, 3]): dead base 171 classes 64 kills {'6481': 171} [3.0s]  (1205s)
+  node (4, [1, 2]): dead base 574 classes 64 kills {'6481': 574} [23.3s]  (1228s)
+  node (4, [1, 2, 4]): dead base 371 classes 64 kills {'6481': 371} [3.8s]  (1232s)
+DONE: 3 sub-cones closed dead, 0 alive verdicts, 2 split on time, open frontier 0: []  [1232s]

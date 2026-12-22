@@ -1,0 +1,17 @@
+PASS  every SAT witness word of the push (0) obeys the coin rule, has weight <= K and its input free-runs >= m (fresh big integers)
+PASS  bounds chain: starts from realblock564 (tau_87 = tau_88 = 54), lower bounds non-decreasing, every lower <= upper
+PASS  realblock564 certified rungs used as the base are tau_87 = 54 and tau_88 = 54
+PASS  cone checkpoints: 165107 lines, each cone index appears once, indices < frontier size, one frontier size per file
+PASS  open run (89, 54) is tagged OPEN and its checkpoint holds 152962/262136 finished cones (no certificate claimed)
+PASS  open run (90, 55) is tagged OPEN and its checkpoint holds 12145/262137 finished cones (no certificate claimed)
+PASS  exact k = 6 lookahead: sampled table entries (300 stored, about a third re-derived at random lifts z + 2^17 u, d + 2^14 v (u < 2^40, v <= 3)) equal the brute-force 6-level minimum
+PASS  fresh Python branch-and-bound tau_1..14 = [2, 4, 4, 6, 6, 8, 8, 9, 10, 10, 11, 11, 12, 13] = archived table
+PASS  freecap565.c keeps 516's tree: same coin rule, same step, same 5-limb arithmetic and k <= 5 table builder text
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build565.md: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 16 PASS, 0 FAIL

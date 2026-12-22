@@ -1,0 +1,20 @@
+[PASS] P0 cell list matches 421 histogram bins 38..50 [(38, 1), (40, 4), (42, 30), (44, 141), (46, 489), (48, 1933), (50, 6725)]
+[PASS] P0 2598 cells <= 48 and 6725 at 50 
+[PASS] P0 cells at bound 52 (421 sweep) = 21142 
+[PASS] lcm chain 21958520882859949171754880
+[PASS] 2^o_48 = 1 mod odd part of 3^48-1 
+[PASS] 2^o_54 = 1 mod odd part of 3^54-1 
+[PASS] 2^o_78 = 1 mod odd part of 3^78-1 
+[PASS] 2^o_108 = 1 mod odd part of 3^108-1 
+[PASS] population L48 survivors 100442, L54 survivors 8283571 100442 8283571
+[PASS] parent 0 (bound 38) cleared at L78 L54 2402, L78 0
+[PASS] parent 1 (bound 40) cleared at L78 L54 978, L78 0
+[PASS] parent 2 (bound 40) cleared at L78 L54 279, L78 0
+[PASS] lethal C1: parent 3 is NOT cleared by L78 alone (one bad lift per residue) 2283
+[PASS] parent 3 cleared at L108, min 62  per-residue min joint bound: 62:16 64:76 66:287 68:633 70:757 72:460 74:54
+[PASS] lethal C2: same L108 run at T=64 leaves survivors (engine not blanket-killing) 16
+[PASS] C3 monotone: T=60 keeps more than T=52 at L48 248477
+[PASS] log: 250 parents processed, 250 certified, no SURVIVORS batch 
+[PASS] log: all final-stage minima >= 52; every L108 minimum >= 56 
+[PASS] certified set = all 176 cells with bound <= 44 plus 74 at 46 
+TOTAL 19/19

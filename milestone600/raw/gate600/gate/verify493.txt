@@ -1,0 +1,15 @@
+PASS P0 rerun reproduces raw/P0_birthlaw.txt
+PASS closure lemma exact for j = 0..598
+PASS 464 census: 860,234,646 births to weight 19, 0 off-chain
+PASS independent tree to weight 11: every paid child lands in the predicted room (0 mismatches)
+PASS room-by-room counts equal 464's census to weight 11
+PASS lethal: dropping the cap (letter 0: x -> 3x/2) sends 1/2 to 3/4, which is not a chain point
+PASS lethal: the naive rule (opposite letter 0 always resets to room 0) fails at a fatal step: from g_1 = 1/4 (a_1 = 0), letter 0 gives 3/8 = g_2, not 1/2
+PASS weight-24 incumbent (438 beam) walks to T = 275 exactly; the weight-23 record walks to 258
+PASS the incumbent is a legal tree member: each prefix reaches past its next bit
+PASS E1: fitted remaining-bit bound from the weight-10 tree makes false prunes on the weight-13 tree
+PASS E1: max post-top life grows with weight (48 at weight 13, against 3 at weight 1)
+PASS E2 slice: the run finished and reports its completed task count; the priority stem task completed : K 24 split 8 tasks 4255 completed 1818 priority(438-skipped) 1 priority_completed 1
+PASS E2 slice: the covered part tops out at the incumbent 275 or below (and contains the 258 record at weight 23) : w24 H 275
+PASS E2 slice: its weight-24 champion re-walks exactly to the reported depth : [0, 2, 4, 5, 24, 37, 61, 70, 75, 90, 93, 106, 115, 121, 126, 159, 164, 179, 201, 211, 213, 216, 218, 222]
+verify493: 14/14 PASS

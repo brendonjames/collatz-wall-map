@@ -1,0 +1,18 @@
+[PASS] sibling digits differ by +-(e7-e3)/4 mod 8 on all 9 (++) relays, K<=11 (9207/9207)
+[PASS] gap12 relay: |F_K| = 2^(K-1) for K=2..13
+[PASS] gap12 ladder reaches K = 46 >= 36
+[PASS] every gap12 record free-runs >= K steps in exact integers
+[PASS] gap12 records nondecreasing in K
+[PASS] gap12 brute force y < 2^21 matches ladder minima for every K it reaches
+[PASS] B32 tree minima = freecarry447 ladder for K = 1..23
+[PASS] gap12 tree minima = this ladder for K = 1..23
+[PASS] gap12 fit slope K=20..46 = 2.083 within [1.9, 2.15]
+[PASS] gap12 log2 m_20 / 20 = 1.657 (the 448 "1.66" point) is a low outlier: m_20 = m_17
+[PASS] P0/E1 exact checks all pass
+[PASS] B32 (+5,+9): P(zero | zero) = 0.24983 within 3 sigma of 1/4
+[PASS] gap12 (+5,+17): P(zero | zero) = 0.24988 within 3 sigma of 1/4
+[PASS] lethal control B32P: m_K = 7 for all K = 3..18
+[PASS] lethal control B32P: max refund grows by exactly 3 bits per level (k = 4..18)
+[PASS] lethal control separates: honest max refund at K = 23 < 26 bits on both relays, ghost relay already > 49 bits at K = 18
+
+verify475: 16 PASS, 0 FAIL
