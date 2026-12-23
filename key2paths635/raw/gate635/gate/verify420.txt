@@ -1,0 +1,14 @@
+[PASS] P0: all 14 odd lenses have both clocks dividing 4608
+[PASS] level A: the 11 primes have 3-clock dividing 144
+[PASS] a enters only through a mod 2304 (lcm of 2-clocks)
+[PASS] zero sector: for a = 0 mod 1152 the left side is 0 mod every level-A prime
+[PASS] top lenses: 3-clocks 4608 (18433), 576 (1153), 256 (257)
+[PASS] stored E1: all 126 classes a = 0 mod 18, a != 0 mod 1152 die already at level A (0 triples mod 144)
+[PASS] fresh rerun of 3 random generic classes [72, 1584, 1836]: dead
+[PASS] E1_4608_zero_sector_exist.txt: witness a=0 x=[0, 3464, 2040] c=[1464, 3456, 3144] satisfies all 14 odd lenses + mod 2048 (plain pow)
+[PASS] E1_4608_zero_sector_exist.txt: witness a=1152 x=[4176, 3744, 869] c=[1152, 4032, 4032] satisfies all 14 odd lenses + mod 2048 (plain pow)
+[PASS] E2_13824_exist.txt: witness a=0 x=[0, 3464, 2040] c=[10680, 3456, 3144] satisfies all 17 odd lenses + mod 2048 (plain pow)
+[PASS] E2_13824_exist.txt: witness a=1152 x=[8784, 3744, 5477] c=[10368, 8640, 8640] satisfies all 17 odd lenses + mod 2048 (plain pow)
+[PASS] engine = brute force on 3 small configurations (13 a-classes): [2411256, 2461359, 61568560]
+
+12/12 checks passed

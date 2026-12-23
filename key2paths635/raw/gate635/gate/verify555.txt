@@ -1,0 +1,21 @@
+[PASS] A records K = 2..72: arc probes 0 failures, alternating and mod-8 laws 0 failures
+[PASS] A 200000 random starts: 0 failures (arc, death step, laws)
+[PASS] A controls: ghosts and B32P y = 7 at beta = 0; TWIN98 fills all 72 bins; B52 chart and 1/25 arc
+[PASS] A W-cube, NOT involution, branchless step
+[PASS] fresh: 3000 random starts, a point inside the arc satisfies 0 < ||beta (9/8)^t|| < 1/9 and W_t = floor(8 beta (9/8)^t) for t < K-1, and ||.|| >= 1/8 at the death step
+[PASS] fresh: m_72 obeys 8 k_(t+1) - 9 k_t = eps_(t+1) - eps_t and k_t mod 8 in {0, 1, 7} at every t
+[PASS] fresh: B52 survivors (y < 80000, 4+ free steps) keep ||beta (25/8)^t|| <= 1/25 at every surviving step; max seen 0.04000 (1/17 = 0.0588 is never needed)
+[PASS] fresh: NOT involution W0(eps) + W0(not eps) = 8^74 - 1 on 200 random masks at K = 75
+[PASS] B cross-check against the archive, K = 20..72: 0 discrepancies
+[PASS] B new records K = 73, 74, 75 present
+[PASS] fresh: m_73 = m_74 free-runs exactly 74 steps, m_75 free-runs 75 (big-integer re-run)
+[PASS] fresh: the records are W-cube corners: (m + 5)/4 mod 8^(K-1) = sum of g_t over the letters read from its orbit (K = 73, 75)
+[PASS] B big run: K0 = 67, window y < 2^154, corners listed include the ghost W = 0, ladder 67..75 and nothing past 75
+[PASS] fresh: the 4 starts below 2^154 with free run >= 75 all re-run >= 75 and none reaches 76
+[PASS] B lower bound m_76 > 2^154
+[PASS] B ceiling: e = 49 -> 72, e = 50 -> 74, e = 51 -> 75, monotone in e
+[PASS] fresh: ceiling e = 50 and 51 from the records: m_74 < 8^50 <= m_75 < 8^51
+[PASS] fresh: ceiling for e = 1..6 by brute force over [1, 8^e)
+[PASS] harness294 --selftest
+[PASS] namescan411 build555.md: 0 hits
+20 PASS, 0 FAIL

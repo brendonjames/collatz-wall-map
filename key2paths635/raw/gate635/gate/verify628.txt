@@ -1,0 +1,13 @@
+PASS seamweld628 over the live archive: exit 0, 20 PASS, 0 FAIL, sections 11 of 11
+PASS every section carries at least one check and none fails (1: 2/2; 2: 2/2; 3: 3/3; 4: 2/2; 5: 1/1; 6: 2/2; 7: 1/1; 8: 2/2; 9: 2/2; 10: 2/2; 11: 1/1)
+PASS fault 1: one decade-17 histogram cell added -> auditor fails, and the failure lands in section 5 ((0, 1))
+PASS fault 2: the n = 78 ten-unit witness nudged 2^a -> 2^(a+1) -> auditor fails in section 6 ((1, 2))
+PASS fault 3: build 625's verify.txt rewritten to 1 FAIL -> auditor fails in section 11 ((0, 1))
+PASS scratch overlay /tmp/b628_verify removed; the live archive was only read (every tampered file lived in the overlay copy)
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build628.md: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 12 PASS, 0 FAIL

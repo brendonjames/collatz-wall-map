@@ -1,0 +1,21 @@
+PASS 575 left exactly one open node, (7, [3, 4]), and this build's spine run started there and ended with an empty open frontier
+PASS every spine node file in raw/subcones/ equals its line in spine597.jsonl
+PASS covering below (7, [3, 4]): 3 sub-cones closed dead, every other node split with both children walked, nothing left open
+PASS covering of the whole hot leaf (3, [3]) from 575 + 597: 16 sub-cones closed dead, 0 open: leaf (3, [3]) is CLOSED
+PASS covering below (3, [2]): 5 sub-cones closed dead, open frontier 0 = exactly the walk's leftover
+PASS covering below (3, [2, 3]): 1 sub-cones closed dead, open frontier 0 = exactly the walk's leftover
+PASS covering below (2, [1]): 2 sub-cones closed dead, open frontier 0 = exactly the walk's leftover
+PASS covering below (2, [1, 2]): 3 sub-cones closed dead, open frontier 0 = exactly the walk's leftover
+PASS leafjoin597.c is byte-identical to coweight12_575/scripts/leafjoin575.c, and compiles
+PASS engine regression: node (4, [3]) reproduces 575's archived verdict (dead, base 4555)
+PASS live re-run of this build's quickest closed sub-cone (5, [2, 4, 5]): dead again with the same base count 0
+PASS fault 1: deleting the closed node (9, [3, 4]) leaves a hole in the (3, [3]) cover
+PASS fault 2: marking (8, [3, 4, 8]) alive makes the walk demand its children, which were never searched
+PASS fault 3: a split node whose zero-adding child is missing is caught
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build597.md: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 20 PASS, 0 FAIL

@@ -1,0 +1,19 @@
+PASS  engine copy, fresh compile, no ET580 set: live K = 12 stage A reproduces 487 / 527 / 548 exactly (230,815,080 -> 3,362,414 -> 0)
+PASS  plant mode is untouched by the change (ET580 is ignored in plant mode): 456's plant (5, 8, 41, 100 | 12, 14, 17) at K = 10 passes every lens, counts as 548
+PASS  convention check: the lens-set generator of this build (i <= j <= k mod 64, exactly one odd) reproduces 487's 16,400 J3 residues exactly
+PASS  mod 8 pin: 3^odd + 3^even = 4 (mod 8) for every parity-legal pair, so P + Q = 0 (mod 8) and the small part must be 0 mod 8
+PASS  live stage B at K = 10 from the fresh compile reproduces the stored K = 10 run (every job's lens counts and the solution list)
+PASS  brute force over every trit exponent < 30 (all i, j, k): 22 solutions; the K = 14 stage B list (22) equals it exactly
+PASS  every listed solution re-added in big integers, shape and parity rules hold (22)
+PASS  K = 14 coverage: 13 one-small-exponent jobs (m = 3..15) + 92 two-small jobs (i = j = 2 or 3 <= i <= j <= 15) + the brute-force box; every 0-mod-8 small part with an exponent below T = 16 is present
+PASS  K = 14: every three-lens survivor was decided exactly; exact hits in the joins: 0; three-lens survivors 24; all solutions come from the box (s = 3): 22
+PASS  stage A at K = 14 is dead in the archive (527: 48 join survivors, 0 alive after the 480 wheel), so stage A + stage B cover the whole K = 14 window
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build580.md: 0 hits
+PASS  namescan411 raw/E1_stageB_K10.txt: 0 hits
+PASS  namescan411 raw/E1_stageB_K14.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 18 PASS, 0 FAIL

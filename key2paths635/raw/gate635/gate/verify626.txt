@@ -1,0 +1,12 @@
+PASS  checkpoint: 8 batches, contiguous from 615's last parent + 1 = 10500 to 10899; each cleared batch has 0 survivors at L = 108 and a min-hist at 54 or above; batches not cleared: [] (OPEN)
+PASS  planted faults: gap at the 615 seam, a faked clear with survivors left, a bound of 53 in a clear, a dropped middle batch: all 4 rejected
+PASS  live re-run from a fresh compile of the boundary batches [10500, 10850]: identical stage lines and verdicts
+PASS  running total: 10,600 (through 615) + 400 here = 11000 of 30,465 parent cells certified wt3(2^n) >= 54
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build626.md: 0 hits
+PASS  namescan411 raw/E1_chain578_T54_from10500.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 11 PASS, 0 FAIL

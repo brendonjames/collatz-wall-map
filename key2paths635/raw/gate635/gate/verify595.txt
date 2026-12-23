@@ -1,0 +1,54 @@
+PASS B32 corner table: END line says D 37, bad 0
+PASS B32 corner table equals a fresh Python walk at every (d, s0, q, S), d = 2..13 (1924 rows)
+PASS B32 every depth d = 2..37 holds exactly 2^(d-1) - 1 nonzero corners
+PASS B32P corner table: END line says D 37, bad 0
+PASS B32P corner table equals a fresh Python walk at every (d, s0, q, S), d = 2..13 (2000 rows)
+PASS B32P every depth d = 2..37 holds exactly 2^(d-1) - 1 nonzero corners
+PASS c(s0) = pop(w - 2) of the first-switch corner: B32 2, then 3 s0 - 2; B32P 1, then 3 s0 - 3 (s0 = 1..60, big integers)
+PASS after the first switch the weight is additive: pop(w - 2) = c(s0) + sum pop(Q_s) (3,000 random digit strings per machine)
+PASS step factors: B32 max 1 + x = 65/49, min x^2 (1 + x) = 16640/117649; B32P max 1 + x^2 = 2657/2401
+PASS tail share(s0 > d - L0) <= the PROVED bound with the exact Z_d, and Z_d >= the PROVED lower bound, every d = 10..37, L0 = 4, 6, 8, both machines
+PASS convex bound E_d <= sum_s0 share(s0) E(s0 | d) at every d = 10..37, both machines (exact)
+PASS A.json full-law energies at d = 16, 30, 37 (B32) re-derived exactly
+PASS B32 E_37 < 10^-3 and B32P E_d > 1 at every d >= 16 (the ghost keeps the top state lopsided)
+PASS B32_E4_m30: root list = the 2^4 depth-4 nodes of the root-0 tree with their prefix costs (fresh walk)
+PASS B32_E4_m30: END line, 16 roots, D 30, overflow 0, and every root holds 2^d nodes at every depth
+PASS B32_E4_m30: roots [14, 9] re-walked in Python to depth 11 match the C table exactly
+PASS B32_E4_m30: the 2^4 subtrees stitch exactly onto the deepdrain568 mod-4 table at absolute depths 5..34
+PASS B32_E4_m30: convex cut C_2(full) <= mass-weighted mean of subtree C_2 at both tilts, depths 27..30 (exact)
+PASS B32_E4_m30: entry depth m* of roots [1, 3, 4, 10] recomputed from the walk equals B.json
+PASS B32P_E4_m30: root list = the 2^4 depth-4 nodes of the root-0 tree with their prefix costs (fresh walk)
+PASS B32P_E4_m30: END line, 16 roots, D 30, overflow 0, and every root holds 2^d nodes at every depth
+PASS B32P_E4_m30: roots [12, 5] re-walked in Python to depth 11 match the C table exactly
+PASS B32P_E4_m30: the 2^4 subtrees stitch exactly onto the deepdrain568 mod-4 table at absolute depths 5..34
+PASS B32P_E4_m30: convex cut C_2(full) <= mass-weighted mean of subtree C_2 at both tilts, depths 27..30 (exact)
+PASS B32P_E4_m30: entry depth m* of roots [7, 2, 6, 9] recomputed from the walk equals B.json
+PASS B32_E5_m31: root list = the 2^5 depth-5 nodes of the root-0 tree with their prefix costs (fresh walk)
+PASS B32_E5_m31: END line, 32 roots, D 31, overflow 0, and every root holds 2^d nodes at every depth
+PASS B32_E5_m31: roots [31, 17] re-walked in Python to depth 11 match the C table exactly
+PASS B32_E5_m31: the 2^5 subtrees stitch exactly onto the deepdrain568 mod-4 table at absolute depths 6..36
+PASS B32_E5_m31: convex cut C_2(full) <= mass-weighted mean of subtree C_2 at both tilts, depths 28..31 (exact)
+PASS B32_E5_m31: entry depth m* of roots [23, 15, 30, 21] recomputed from the walk equals B.json
+PASS B32P_E5_m30: root list = the 2^5 depth-5 nodes of the root-0 tree with their prefix costs (fresh walk)
+PASS B32P_E5_m30: END line, 32 roots, D 30, overflow 0, and every root holds 2^d nodes at every depth
+PASS B32P_E5_m30: roots [15, 10] re-walked in Python to depth 11 match the C table exactly
+PASS B32P_E5_m30: the 2^5 subtrees stitch exactly onto the deepdrain568 mod-4 table at absolute depths 6..35
+PASS B32P_E5_m30: convex cut C_2(full) <= mass-weighted mean of subtree C_2 at both tilts, depths 27..30 (exact)
+PASS B32P_E5_m30: entry depth m* of roots [15, 14, 16, 25] recomputed from the walk equals B.json
+PASS B32_E6_m30: root list = the 2^6 depth-6 nodes of the root-0 tree with their prefix costs (fresh walk)
+PASS B32_E6_m30: END line, 64 roots, D 30, overflow 0, and every root holds 2^d nodes at every depth
+PASS B32_E6_m30: roots [39, 36] re-walked in Python to depth 11 match the C table exactly
+PASS B32_E6_m30: the 2^6 subtrees stitch exactly onto the deepdrain568 mod-4 table at absolute depths 7..36
+PASS B32_E6_m30: convex cut C_2(full) <= mass-weighted mean of subtree C_2 at both tilts, depths 27..30 (exact)
+PASS B32_E6_m30: entry depth m* of roots [19, 33, 29, 61] recomputed from the walk equals B.json
+PASS fault 1: one corner count +1 at d = 9 breaks the 2^(d-1) - 1 count and the Python walk
+PASS fault 2: one subtree count moved by one unit (same depth, cost +1) breaks the stitch onto deepdrain568
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build595.md: 0 hits
+PASS namescan411 raw/A.txt: 0 hits
+PASS namescan411 raw/B.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 53 PASS, 0 FAIL

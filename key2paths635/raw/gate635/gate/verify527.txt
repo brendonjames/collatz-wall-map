@@ -1,0 +1,12 @@
+[PASS] fresh K = 12 run reproduces 487 exactly: 230,815,080 -> 3,362,414 -> 0
+[PASS] K = 14 reproduces 487 exactly (14,771,998,052 -> 214,426,198 -> 48) at peak pair memory 0.27 GB < 1.5 GB
+[PASS] the 48 K = 14 survivors are printed as (a, c, b, d) with a, b odd, c, d even, and their x = P + Q mod N3 recomputes exactly
+[PASS] CTRL_plant1_K10.txt: planted quadruple passes all three lenses and the counts equal 487's plant runs
+[PASS] CTRL_plant2_K12.txt: planted quadruple passes all three lenses and the counts equal 487's plant runs
+[PASS] E2: all 48 K = 14 survivors die to the 480-wheel lenses 97 * 414721 * 23041
+[PASS] E2 lethal: 30/30 genuine small identities pass the 480-wheel test (it cannot kill a real solution)
+[PASS] K = 16: 7 of 64 chunks finished in order (buckets 0..3583), 208 three-lens survivors, all printed
+[PASS] E2: all 208 K = 16 survivors from the finished chunks die to 97 * 414721 * 23041
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build527.md: 0 hits
+[PASS] no .pyc in threebitw4_k16_527 / nafpoly487 / reach65537_456

@@ -3,13 +3,14 @@
 (b) 3x+1 and 5x+1: the parity-word map x -> (x_t mod 2)_{t<m} is a bijection Z/2^m -> {0,1}^m for both (m <= 20 exhaustive),
     so h = Q5^{-1} o Q3 is an isometry of Z_2 and every parity cylinder has measure 2^-m in both; yet 5x+1 has positive cycles 13, 17;
 (c) the ghosts -5, -9 are points of the B32 pinned set, and -5 + 8^m t (t >= 1, positive) relays >= m steps (m <= 20, t <= 50)."""
-import sys, time
+import os, sys, time
 sys.dont_write_bytecode = True
-sys.path.insert(0, '/mnt/project-files/key2audit400/scripts')
+HERE = os.path.dirname(os.path.abspath(__file__))   # edited 2026-12-23 (Build 635): own folder, was the fixed shop path
+sys.path.insert(0, HERE)
 from lib400 import cylinders, b32, tc, S2
 from fractions import Fraction
 import math
-RAW = '/mnt/project-files/key2audit400/raw'
+RAW = os.path.join(os.path.dirname(HERE), 'raw')
 out = []; say = lambda s: (out.append(s), print(s, flush=True))
 t0 = time.time()
 lv = {k: cylinders(k, 20, keep_levels=True) for k in ('B32', 'B5')}
@@ -66,4 +67,5 @@ say(f'(c) ghosts: -5 and -9 are fixed by the relay (points of the pinned set); -
     f'failures {bad}.  Every neighbourhood of a ghost holds positive integers, so no topological / measure key can separate them.')
 assert bad == 0
 say(f'P0 done in {time.time()-t0:.0f}s: Key 2-naive fails C3 (ghost neighbourhoods) and C4 (5x+1 and B5 are as thin or thinner, with positive cycles).')
-open(f'{RAW}/P0_naive.txt', 'w').write('\n'.join(out) + '\n')
+if '--write-log' in sys.argv:   # edited 2026-12-23 (Build 635): a plain run no longer rewrites the archived results
+    open(f'{RAW}/P0_naive.txt', 'w').write('\n'.join(out) + '\n')

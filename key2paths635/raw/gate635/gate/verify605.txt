@@ -1,0 +1,21 @@
+PASS  fresh Python rebuild of the desert tree to level 18: node counts, M(r), smallest argmax, and NF[r][d], NS[r][d] for all d equal the C output
+PASS  all 2037 level-14 shards finished, no 256-bit overflow, tallies cover exactly those shards
+PASS  every shard identical to desert45_574 on levels 14..44 (node counts, M, argmax)
+PASS  every level 0..45: the stored argmax has binary weight r + 2 and exactly free run M(r) (big-integer walk)
+PASS  tau_d* for d = 1..75: level tau - 2 reaches free run d and no lower level does; d <= 75 equal desert45_574
+PASS  D_max = 75 is the largest M(r) over levels 0..45
+PASS  Z_d(16/49) for d = 1..15 from a separate relay-tree walk equals the desert value exactly (the desert is complete for d <= 15)
+PASS  B3: the lightest leaf weight of every Z_d equals tau_d*
+PASS  B4: every coefficient up to weight 47 of Z_d, d <= 21, matches the tallies (separate walk in p605)
+PASS  PLANT 1: one extra leaf in NS[10][15] changes Z_15(16/49) away from the separate walk
+PASS  PLANT 2: with one shard line removed the shard count no longer reaches the frontier size
+PASS  PLANT 3: tau_75* lowered by one is refuted (level tau - 3 never reaches free run 75)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build605.md: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  namescan411 raw/B3_Zfull.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 20 PASS, 0 FAIL

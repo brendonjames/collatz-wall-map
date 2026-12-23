@@ -1,0 +1,29 @@
+[PASS] P0 bridge: every depth-d node in F_r has image z >= m_r (B32, d = 1..30, r = 1..40)
+[PASS] P0 bridge: every depth-d image obeys z <= 9^d + 8 (9/8)^d - 9 (d = 1..30)
+[PASS] P0 bridge: the deepest occupied shell at depth d is <= the Lock 5a cutoff r_max(d) (d = 1..30), so pi_d(F_r) = 0 for r > r_max(d)
+[PASS] P0 bridge: r_max(30) = 46 (m_47 > 9^30 + 8 (9/8)^30 - 9 >= m_46)
+[PASS] P0 occupancy: B32 pi_30^(1/4)(F_4) < 0.01 and B32P pi_30^(1/4)(F_4) > 0.6 (rho = 1/2)
+[PASS] P0 occupancy: B32P plateau: pi_d^(rho^2)(F_r) is flat in r = 4..12 to 0.1% at every d = 10..30 (both tilts)
+[PASS] P0 occupancy: B32 pi_d^(rho^2)(F_r) <= 4 * 4^-r for every d = 1..30, r = 1..12 (both tilts)
+[PASS] E2 B32: one-step recursion Z_(d+1)(x; F_r) = Z_d(x; F_(r+1)) + I_(d+1)(x; F_r) exact as integer polynomials (1200/1200)
+[PASS] E2 B32: telescoped ladder Z_d(F_r) = sum_(j<d) I_(d-j)(F_(r+j)) exact (357/357)
+[PASS] E2 B52: one-step recursion Z_(d+1)(x; F_r) = Z_d(x; F_(r+1)) + I_(d+1)(x; F_r) exact as integer polynomials (390/390)
+[PASS] E2 B52: telescoped ladder Z_d(F_r) = sum_(j<d) I_(d-j)(F_(r+j)) exact (78/78)
+[PASS] E2 B32P: one-step recursion Z_(d+1)(x; F_r) = Z_d(x; F_(r+1)) + I_(d+1)(x; F_r) exact as integer polynomials (1200/1200)
+[PASS] E2 B32P: telescoped ladder Z_d(F_r) = sum_(j<d) I_(d-j)(F_(r+j)) exact (357/357)
+[PASS] E2: B32 injection constant c = I/(w Z 4^-r) stays <= 3.94 (rho = 1/2) and <= 6.36 (rho = 4/7) over the WHOLE triangle d <= 30, r <= 39
+[PASS] E2 lethal: B32P injection constant over the triangle is > 10^20 (one shallow landing on the eternal cell 7 counts in every F_r)
+[PASS] E1 regression: shell certificates reproduce Build 509 (B32 k = 1: 21/27 at 1/2, 25/27 at 4/7; k = 2: 13/26 at 4/7)
+[PASS] E1: two-level shell tuple lifts B32 k = 2 from 1 -> 13 (1/2) and 13 -> 19 (4/7); k = 3 from 0 -> 5 and 2 -> 9
+[PASS] E1: 8-cell profile partition closes B32 at rho = 4/7: k = 2 26/26, k = 3 25/25, and k = 4 21/24
+[PASS] E1: 32-cell profile partition closes B32 at every k = 2, 3, 4 and both tilts (26/26, 25/25, 24/24)
+[PASS] E1 lethal: 0 deep (d >= 6) B32P certifications for the shell and two-level partitions at every k, and for the 8-cell profile at every k >= 2
+[PASS] E1 lethal: the 32-cell profile at k = 4 closes B32 24/24 and certifies 0 deep B32P transitions (both tilts)
+[PASS] E1: 0 false certifications (certified while the true ratio <= 1) and 0 identity mismatches anywhere
+[PASS] fresh Python tree B32 (depth 14): recursion exact for d < 14, r < 12 and every F_r image z >= m_r
+[PASS] fresh Python tree B32P (depth 14): recursion exact for d < 14, r < 12
+[PASS] fresh Python tree B32P: pi_14^(1/4)(F_8) = 0.700 > 0.6 (the ghost chain)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build512.md: 0 hits
+
+verify512: 27 PASS, 0 FAIL

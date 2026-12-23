@@ -1,0 +1,20 @@
+[PASS] V1: C kernel caps for m = 2, 3, 4 (both push depths) sit on 622's certified caps: relative difference in [-1e-11, 1e-9]
+[PASS] V2: s = 0 control (the window copy let back in): per-shift cap of s = 0 is >= 1.116 at m = 2, 3, 4 and the pair maximum never lands on (0, 0)
+[PASS] V3: every pair cap m = 2..8 re-folded from the raw pair lines (max / lam^(m+1)) equals the stored CAP line; every shift is paired once per branch
+[PASS] V4: kappa re-assembled over m = 2..8 (this build), m = 9 and m >= 10 (622): 0.750337 for d >= 10, 0.749427 for d >= 21; every piece but m >= 10 < 0.7371; m = 5..8 max 0.643484
+[PASS] V5: stored Stage A flags: regression, control, independent numpy interval path product (m = 5, 6), numpy re-assembly all True
+[PASS] V6: P1 fresh: one odd trit exponent gives 6 mod 8 for every exponent tuple < 10, and a bit sum = 6 mod 8 forces the smallest exponent i <= 2 (exponents < 12)
+[PASS] V7: P2 fresh (period of 3 mod 2^12 = 1024, three even exponents plus one odd): trit side hits 512 residues; with k >= 12 only (i, j) = [(1, 2)] survives
+[PASS] V8: box re-exhausted: k <= 17 (trits <= 11) gives exactly the 6 stored solutions; a wider fresh brute force k <= 60, trits <= 38 adds none (6 solutions)
+[PASS] V9: exact big-integer scans of the split equations past the box: z0 = 2 (9^u + 3*9^v = 4 + 2^k) for k < 1200 hits [(1, 0, 3), (1, 1, 5)]; z0 = 1 (9^u + 9^v + 3*9^w = 5 + 2^k) for k < 260 hits [(1, 1, 0, 4), (1, 1, 2, 8)]; all inside k <= 17
+[PASS] V10: stored sieves: z0 = 2 (32,768 cells) and z0 = 1 (536,887,296 cells) 0 survivors; 8/8 planted solutions survive, 8/8 nudged by +2^18 die; the 6 genuine solutions pass every lock
+[PASS] V11: fresh: every genuine solution satisfies its identity mod each lock prime, and the order of 2 mod every lock prime divides 480 (so the k-mask mod 480 is well posed)
+[PASS] V12: key75_arena --verify --full: KEY 7.5 ARENA: 415/415 passed (3.1 s)
+[PASS] V13: key75_arena --fault-test: FAULT TEST: 4/4 planted faults caught
+[PASS] V14: showcase_verify632: SHOWCASE: 19/19 headlines GREEN, referee 415/415 passed, faults 4/4 planted faults caught, 0 archive changes, 3.8 s (< 30 s: True)  ->  ALL PASS (wall 3.9 s)
+[PASS] F1: planted: m = 8 cap shaved by one part per million -> the re-fold from the pair lines catches it
+[PASS] F2: planted: a fake seventh solution 518 (false identity) -> the box comparison and re-summing catch it
+[PASS] F3: planted: m >= 10 piece lowered to 0.70 -> the kappa assembly no longer reproduces the certified value and the culprit piece moves
+[PASS] F4: planted: s = 0 control cap forced to 1.0 (a fake closure of the window copy) -> the lethal control catches it
+TOTAL 18 PASS, 0 FAIL
+(7.8 s)

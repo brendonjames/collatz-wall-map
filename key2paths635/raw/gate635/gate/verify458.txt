@@ -1,0 +1,19 @@
+[PASS] P0: lambda (Richardson) = 3.18809263 to 8 decimals, inside the cell-rigorous bracket 3.1880926344 in [3.1880715, 3.1881137]
+[PASS] P0: independent power iteration (K = 32000) agrees to 1e-8 3.1880926341
+[PASS] P0: cohort identity vs brute force, 120 cells 1.1e-12
+[PASS] P0: m = 20 brute force decay d = 10..13 equals 2/lambda to 4 digits [0.62735, 0.62734, 0.62733]
+[PASS] P0: m = 44 identity decay d = 22..34 equals 2/lambda to 6 digits 
+[PASS] E1: ladder cap d = 11 sits between an exact point value and 1.001 x 426's direct engine 1067866.29 <= 1070258.19
+[PASS] E1 lethal: the ridge (u = 0) is NOT certified 
+[PASS] E1: re-run d = 15, u = 1 equals the archived line (timing stripped) 
+[PASS] E1: d = 16, 17 (both classes) certified below 3.18809^(d+1), FAIL 0 {(16, 1): 0.97653, (16, 2): 0.97654, (17, 1): 0.97609, (17, 2): 0.97609}
+[PASS] E1: the 458 caps beat 426 where 426 had to thin its cells (d = 14, 15); E1_caps_best keeps the min per class 
+[PASS] E1 chain: theorems up to ell <= 18, all per-trit rates below 0.892762 ell<=17: 0.892161, ell<=18: 0.892206
+[PASS] E1 chain: uncovered share after ell <= 18 is below 0.1% 0.0677%
+[PASS] E1 chain: soundness on data <= 1 0.2769
+[PASS] E2: rigorous slide bases decrease d0 = 2..7 and all < 1 
+[PASS] E2: kappa(c3) from the eigenfunction = 426's flat defect ratio 0.8673 (+-2e-4) 0.867292
+[PASS] E2: slide band contracts by ~0.51 per level and brackets c3 
+[PASS] E2: dense point sup of S_3 <= rigorous base for d0 = 3 0.781407 <= 0.781408
+[PASS] E2: exact third-period point ratio converges to 0.731901 
+18/18 PASS

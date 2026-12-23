@@ -1,0 +1,14 @@
+[PASS] fast mode: KEY 6.0 ARENA: 114/114 passed (need >= 68)
+[PASS] fast mode CPU 0.45 s < 1.5 s
+[PASS] layer 1 (Key 5.0 arena: Locks 1-4, 5a/5b as of 5.0, Lock 6): 53/53
+[PASS] layer 2 (seam locks S475-S479 + seam lethals): 36/36
+[PASS] K6 Lock 5a: 6 PASS, 0 FAIL
+[PASS] K6 Lock 5b: 9 PASS, 0 FAIL
+[PASS] K6 flags: 3 PASS, 0 FAIL
+[PASS] K6 lethals: 5 PASS, 0 FAIL
+[PASS] Lock 6 (sign-quadrant law) all 6 checks present and green
+[PASS] scoreboard printed, Key 6.0 strict 5/7
+[PASS] full mode: KEY 6.0 ARENA: 122/122 passed (harness selftest, five per-build verifiers, two namescans)
+[PASS] lethal: an arena with one wrong class count exits non-zero (113/114)
+
+verify500: 12 PASS, 0 FAIL  (3.8 s wall)

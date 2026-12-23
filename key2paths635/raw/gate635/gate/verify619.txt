@@ -1,0 +1,16 @@
+PASS  sievedz619.c and brute619.py are byte copies of 588's sievedz588.c and brute588.py
+PASS  bookkeeping: 3 of 9 slices of 10^16 cells in order from 10^16, each with 0 overflow, half-open mode, hist summing exactly to its cell count, Tmax = top hist entry > 0, champion inside its slice
+PASS  summary D17.json matches the slices: cells 30,000,000,000,000,000, nodes 69,246,170,600, Tmax 133 at cell 25161129681864775 (xi in [-25161129681864776, -25161129681864775))
+PASS  planted faults: a hist one cell short, one overflow cell, a Tmax that disagrees with the hist, a slice starting one cell late: all 4 rejected
+PASS  live: a fresh compile reproduces 588's negative decades 1..8 (hist, Tmax, champion, node count) line for line
+PASS  live: an independent exact Fraction walk of the negative cells K = 1..1500 gives the engine's death histogram entry for entry
+PASS  live: the Fraction walk of the decade-17 record cell [-25161129681864776, -25161129681864775) dies at exactly T = 133 = the engine's Tmax
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build619.md: 0 hits
+PASS  namescan411 raw/D17.txt: 0 hits
+PASS  namescan411 raw/E3_neg_d17.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 15 PASS, 0 FAIL

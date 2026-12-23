@@ -1,0 +1,24 @@
+PASS  walk559 root-letter trees (root 3 and root 7, both machines) equal a from-scratch Python walker at every depth d = 1..11 (image mod 32, weight, count)
+PASS  root 3 + root 7 = the full Build 554 tree histogram at every d = 1..32, both machines
+PASS  root identity Z^2 C_2(pi_d) = Z3^2 C_2(root 3) + Z7^2 C_2(root 7) + 2 D, d = 2..32, both machines (exact integers, rho = 4/7)
+PASS  cross-sibling pairing bound D^2 <= (Z3^2 C_2(root 3)) (Z7^2 C_2(root 7)) at every d = 2..32, both machines (exact)
+PASS  stored B1 flags agree (identity and bound True on both machines)
+PASS  B32 root term |2D/Z^2| at d = 26 is 7.17e-07, below 1e-5, against the Build 558 cap 3 * 2 p3 p7 > 1.4 (exact)
+PASS  B32P root-7 half stays concentrated: C_2(root 7) at d = 32 is 0.080 > C* = 0.0192, so the root pairing cannot close B32P (control C4)
+PASS  B1 convex multi-root bound: stored sqrt(C_2(pi_28)) <= sum_a w(a) sqrt(C_2(sub a)) for every cut e0 = 1..4 (MEASURED in floats; e0 = 1 is the exact pairing bound above)
+PASS  Test A1 failure (PROVED by witnesses): for k = 2, 3, 4 and rho in {4/7, 29/50}, every free-run shell r = 0..k holds a residue u (phase 9^0) with M_k(u; rho^4) > abar(rho^2)^(2k); the shell cap is a convex combination of shell maxima, so it exceeds the numerator on EVERY shell vector
+PASS  control B52 (phase 25^0): the same witness argument kills its tilted shell cap too, so no growth certificate is issued for B52
+PASS  stored Stage A agrees: min_r M^max_(k,r)(rho^4) > abar(rho^2)^(2k) for k = 2..6 on B32
+PASS  uniform mean of M_k(u; y) over all residues mod 2^(3k-1) is ((1+y)^3/4)^k (k = 1, 2, exact)
+PASS  Test A2 k = 1 certificate radius delta* recomputed from scratch (60-digit decimal square roots, MEASURED) matches the stored exact value: 4/7: 3.3149e-06, 29/50: 1.3231e-04
+PASS  Test A3 thresholds tau1*(y) and the d = 36 F_1 mass at tilts rho and rho^2 recomputed exactly and inside the stored ranges
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C2 TWIN98 rejected: C_2 of its rho^2-law at d = 12 is 1.170 >= 1 (B32: 0.076); the rung-2 energy never comes down
+PASS  C4 B32P full rejected: C_2 of its rho^2-law at d = 12 is 1.221 >= 1
+PASS  C4 B32P ghost-stripped / halo-stripped: removing the root-7 branch (which carries the ghost 7 and its halo) leaves a tree that is not closed at the root (one child), so the root pairing identity has no D term to bound and no growth chain is certified from it; the stripped tree is the "B32P halo-stripped" variant in Stage A
+PASS  C3 ghosts -5, -9 (B32) and 7 (B32P) are fixed points
+PASS  namescan411 build559.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside jointtilt559/
+TOTAL: 23 PASS, 0 FAIL

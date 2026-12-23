@@ -1,0 +1,15 @@
+PASS  window W < 2^165 complete over all low-chunk ranges, 0 driver re-check failures
+PASS  all 524208 archived corners (free run >= 74): y = 4W - 5 inside the window, exact free run, cube membership of the mask, W-chart word = mask
+PASS  cross-check y < 2^164: the 65060 corners with free run >= 74 of mitm82_570 are exactly this window's (independent recount); 561 slice match in A.json
+PASS  records m_74..m_83: each has free run >= K and is the least archived start with free run >= K
+PASS  m_79, m_80, m_81 re-derive the archive values
+PASS  C(e) and R_max(e) for e = 54, 55 recomputed from the archived corners
+PASS  R_max(54) = 26 and C(54) = 80 re-derive the mitm82_570 values
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build571.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 14 PASS, 0 FAIL

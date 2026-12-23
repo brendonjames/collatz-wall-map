@@ -1,0 +1,16 @@
+[PASS] P0: reverse-carry family counts k = 2..12 are [1, 2, 3, 5, 7, 12, 18, 30, 45, 73, 111] (sum 307); every family folds to (3^e - 1)/2
+[PASS] P0 (six moduli, PIN 30240): all 307 families, 3.323e+13 lifted tuples with a >= 1: 0 survive the joined lenses, 0 alive on every lens
+[PASS] P0 control (a = 0): exactly one survivor per family on every lens, and it is the exact lift, 307/307 (the sieve does not over-kill)
+[PASS] P0: the 2^10 lens keeps exactly 1/4 of the lifted tuples in every family (a >= 1)
+[PASS] P0: 1024 x 257 alone does NOT kill: they leave 3.236e+10 tuples, a fraction 1/257 x 1.0010 of the 1024 survivors (equidistribution, k >= 6)
+[PASS] P0 live brute force: all 53,504 lifted tuples of the k = 2, 3, 4 families enumerated explicitly; counts after 1024, after 1024 x 257 and on every lens equal the DP / meet-in-the-middle
+[PASS] E1 regression: unfiltered s = 6 key-candidate counts 886, 14, 66048, 14, 46, 94120 (453/483) reproduced with both the 4 + 2 and 3 + 3 splits
+[PASS] E1: cone at s = 9 (|Z| <= 18), 5 + 4 split, all six moduli 72..144: lens survivors = the 30 reverse-carry families, 0 off the exact ray
+[PASS] VERDICT |Z| >= 19: no 2^n, n > 8, on the 2^8 shadow ray has 18 zeros (cone s = 9 pins every candidate to one of 30 families; the sieve kills all 30)
+[PASS] E1 partial: cone at s = 10 on L = 72, 84 gives exactly the 45 families, 0 off-ray (L = 96 stopped; 108..144 not run)
+[PASS] why s = 10 needs more than three moduli: with pins mod 2016 (L = 72, 84, 96) the k = 10 sieve leaves 40 lifted tuples alive on all 13 lenses
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build523.md: 0 hits
+[PASS] no .pyc in rayclash523/ or ray16_483/
+
+verify523: 14 PASS, 0 FAIL
