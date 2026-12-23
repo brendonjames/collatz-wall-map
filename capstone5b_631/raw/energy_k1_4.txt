@@ -1,0 +1,8 @@
+energy mach 0 k 1 mod 8^2 phases 8 stride 1 states 512 maxE 7.000000000000000 at (P=1,B=1) minE 3.000000000000000 at (P=9,B=2)
+energy mach 0 k 2 mod 8^3 phases 64 stride 1 states 32768 maxE 7.000000000000000 at (P=121,B=56) minE 1.000000000000000 at (P=129,B=26)
+energy mach 0 k 3 mod 8^4 phases 512 stride 1 states 2097152 maxE 7.000000000000000 at (P=2225,B=1) minE 0.122962851443411 at (P=825,B=42)
+energy mach 0 k 4 mod 8^5 phases 4096 stride 1 states 134217728 maxE 7.000000000000000 at (P=23913,B=2) minE -0.000000000000000 at (P=24513,B=766)
+energy mach 1 k 1 mod 8^2 phases 8 stride 1 states 512 maxE 7.000000000000000 at (P=1,B=0) minE 3.000000000000000 at (P=9,B=5)
+energy mach 1 k 2 mod 8^3 phases 64 stride 1 states 32768 maxE 7.000000000000000 at (P=81,B=6) minE 1.000000000000000 at (P=321,B=13)
+energy mach 1 k 3 mod 8^4 phases 512 stride 1 states 2097152 maxE 6.955304106232389 at (P=2929,B=97) minE 0.059147585757404 at (P=1697,B=482)
+energy mach 1 k 4 mod 8^5 phases 4096 stride 1 states 134217728 maxE 6.941210953854357 at (P=14889,B=1833) minE 0.000000000000000 at (P=15089,B=1750)

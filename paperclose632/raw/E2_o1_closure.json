@@ -1,0 +1,210 @@
+{
+ "P1": true,
+ "P2": {
+  "residues": 512,
+  "patterns": {
+   "none small": [],
+   "one small": [],
+   "two small": [
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  "ok": true
+ },
+ "box": [
+  [
+   6,
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    2
+   ]
+  ],
+  [
+   6,
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  [
+   14,
+   [
+    0,
+    0,
+    1,
+    2
+   ],
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   22,
+   [
+    0,
+    1,
+    2,
+    2
+   ],
+   [
+    1,
+    2,
+    4
+   ]
+  ],
+  [
+   38,
+   [
+    0,
+    0,
+    2,
+    3
+   ],
+   [
+    1,
+    2,
+    5
+   ]
+  ],
+  [
+   262,
+   [
+    0,
+    2,
+    2,
+    5
+   ],
+   [
+    1,
+    2,
+    8
+   ]
+  ]
+ ],
+ "sieve": {
+  "2": {
+   "cells": 32768,
+   "survivors": 0
+  },
+  "1": {
+   "cells": 536887296,
+   "survivors": 0
+  }
+ },
+ "controls": {
+  "plants": [
+   {
+    "z0": 2,
+    "u": 1504,
+    "v": 952,
+    "w": null,
+    "k": 4376,
+    "survived": true,
+    "survivors": 1,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 2,
+    "u": 146,
+    "v": 3544,
+    "w": null,
+    "k": 36,
+    "survived": true,
+    "survivors": 1,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 2,
+    "u": 1237,
+    "v": 2540,
+    "w": null,
+    "k": 1765,
+    "survived": true,
+    "survivors": 1,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 2,
+    "u": 1144,
+    "v": 1483,
+    "w": null,
+    "k": 5132,
+    "survived": true,
+    "survivors": 1,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 1,
+    "u": 2644,
+    "v": 3798,
+    "w": 1698,
+    "k": 5044,
+    "survived": true,
+    "survivors": 3,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 1,
+    "u": 699,
+    "v": 715,
+    "w": 968,
+    "k": 82,
+    "survived": true,
+    "survivors": 5,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 1,
+    "u": 257,
+    "v": 1729,
+    "w": 3986,
+    "k": 3311,
+    "survived": true,
+    "survivors": 1,
+    "nudged_gone": true,
+    "nudged_survivors": 0
+   },
+   {
+    "z0": 1,
+    "u": 1838,
+    "v": 3642,
+    "w": 3508,
+    "k": 1558,
+    "survived": true,
+    "survivors": 6,
+    "nudged_gone": true,
+    "nudged_survivors": 3
+   }
+  ],
+  "plants_ok": true,
+  "nudges_ok": true,
+  "genuine_ok": true
+ },
+ "closed": true,
+ "nsol": 6
+}

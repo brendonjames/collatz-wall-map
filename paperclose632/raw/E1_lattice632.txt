@@ -1,0 +1,37 @@
+window: certified L g <= lam g, lam = 3.188113720 (matches 529 env); max g = 1.000000; min g = 0.824693; 529 envelope k = 9, d1 = 9, beta/lam^d1 = 1.116950
+B632 setup reproduced from 622: lam = 3.188113720, N = 98304 cells, max g = 1.000000, min g = 0.824693
+REGRESSION FIRST: m = 2, 3, 4 from the C kernel against 622's certified caps (rungalattice622/raw/E1_lattice622.json):
+   m = 2, r0 = 8: C cap 0.737041935597 vs 622 0.737041935597  (relative difference +2.65e-14; C >= 622 up to 1e-11 and within 1e-9: True); worst pair (2, 8)
+   m = 2, r0 = 11: C cap 0.736316780559 vs 622 0.736316780559  (relative difference +2.79e-14; C >= 622 up to 1e-11 and within 1e-9: True); worst pair (2, 8)
+   m = 3, r0 = 8: C cap 0.674415720191 vs 622 0.674415720191  (relative difference +3.67e-14; C >= 622 up to 1e-11 and within 1e-9: True); worst pair (8, 26)
+   m = 3, r0 = 11: C cap 0.673624421849 vs 622 0.673624421849  (relative difference +3.77e-14; C >= 622 up to 1e-11 and within 1e-9: True); worst pair (8, 26)
+   m = 4, r0 = 8: C cap 0.652106275997 vs 622 0.652106275997  (relative difference +4.60e-14; C >= 622 up to 1e-11 and within 1e-9: True); worst pair (26, 80)
+   m = 4, r0 = 11: C cap 0.651293763742 vs 622 0.651293763742  (relative difference +4.70e-14; C >= 622 up to 1e-11 and within 1e-9: True); worst pair (26, 80)
+LETHAL CONTROL (s = 0 mod 3 let back in, s = 0 = the window copy itself): the per-shift cap of s = 0 must stay >= 1.116 (NOT closed):
+   m = 2: s = 0 per-shift cap (r0 = 8) = 1.116861 (>= 1.116: True); branch-paired control cap 0.968866 at pair (6, 0) (never (0, 0): True)
+   m = 3: s = 0 per-shift cap (r0 = 8) = 1.116854 (>= 1.116: True); branch-paired control cap 0.968751 at pair (18, 0) (never (0, 0): True)
+   m = 4: s = 0 per-shift cap (r0 = 8) = 1.116847 (>= 1.116: True); branch-paired control cap 0.968689 at pair (54, 0) (never (0, 0): True)
+INDEPENDENT CHECK: 622's own numpy interval path product (Rint, verbatim) and push on sampled shifts of m = 5 and 6, against the C per-shift c_s:
+   m = 5, s = 157: python c_s(8) = 100.923364515996, C 100.923364516003
+   m = 5, s = 112: python c_s(8) = 59.992650540512, C 59.992650540518
+   m = 5, s = 85: python c_s(8) = 101.343865475378, C 101.343865475386
+   m = 5, s = 133: python c_s(8) = 96.933354969090, C 96.933354969097
+   m = 5, s = 109: python c_s(8) = 103.698025793247, C 103.698025793255
+   m = 5, s = 19: python c_s(8) = 165.783444811787, C 165.783444811796
+   m = 6, s = 496: python c_s(8) = 360.985538421398, C 360.985538421414
+   m = 6, s = 511: python c_s(8) = 429.680559410362, C 429.680559410380
+   m = 6, s = 440: python c_s(8) = 242.275189819995, C 242.275189820013
+   all sampled shifts agree (C >= python up to 1e-11, |relative difference| <= 9.0e-14): True
+THE m = 5..8 PIECES (C kernel, every shift, both push depths; pair caps recomputed here in numpy from the C per-shift c_s as a second assembly):
+   m = 2: 6 shifts; cap r0 = 8 (every d >= 10): 0.737042 (worst pair (2, 8)), r0 = 11 (d >= 21): 0.736317; per-shift only: 0.752942; numpy re-assembly 0.737042
+   m = 3: 18 shifts; cap r0 = 8 (every d >= 10): 0.674416 (worst pair (8, 26)), r0 = 11 (d >= 21): 0.673624; per-shift only: 0.738201; numpy re-assembly 0.674416
+   m = 4: 54 shifts; cap r0 = 8 (every d >= 10): 0.652106 (worst pair (26, 80)), r0 = 11 (d >= 21): 0.651294; per-shift only: 0.734639; numpy re-assembly 0.652106
+   m = 5: 162 shifts; cap r0 = 8 (every d >= 10): 0.643484 (worst pair (1, 163)), r0 = 11 (d >= 21): 0.642666; per-shift only: 0.733767; numpy re-assembly 0.643484
+   m = 6: 486 shifts; cap r0 = 8 (every d >= 10): 0.639693 (worst pair (487, 1)), r0 = 11 (d >= 21): 0.638874; per-shift only: 0.733552; numpy re-assembly 0.639693
+   m = 7: 1458 shifts; cap r0 = 8 (every d >= 10): 0.637903 (worst pair (1, 1459)), r0 = 11 (d >= 21): 0.637083; per-shift only: 0.733495; numpy re-assembly 0.637903
+   m = 8: 4374 shifts; cap r0 = 8 (every d >= 10): 0.637023 (worst pair (4375, 1)), r0 = 11 (d >= 21): 0.636203; per-shift only: 0.733478
+   numpy re-assembly of the pair caps agrees with the C upward caps (m = 2..7): True
+ASSEMBLY (every lattice piece m >= 2):
+   r0 = 8 (valid for every d >= 10): m = 2 0.737042, m = 3 0.674416, m = 4 0.652106, m = 5 0.643484, m = 6 0.639693, m = 7 0.637903, m = 8 0.637023, m = 9 0.648618, m >= 10 0.750337  ->  kappa <= 0.750337 (set by m >= 10)
+   r0 = 11 (valid for every d >= 21): m = 2 0.736317, m = 3 0.673624, m = 4 0.651294, m = 5 0.642666, m = 6 0.638874, m = 7 0.637083, m = 8 0.636203, m = 9 0.647727, m >= 10 0.749427  ->  kappa <= 0.749427 (set by m >= 10)
+   m = 5..8 now cap at <= 0.643484, down from 600's 0.898210 / 0.898078 / 0.898042 / 0.898028; every piece but m >= 10 sits under 0.7371.

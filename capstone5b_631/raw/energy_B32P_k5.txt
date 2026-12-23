@@ -1,0 +1,2 @@
+sec 458.4
+energy mach 1 k 5 mod 8^6 phases 32768 stride 1 states 8589934592 maxE 6.928083956305016 at (P=45345,B=697) minE 0.000028015590788 at (P=11033,B=19622)

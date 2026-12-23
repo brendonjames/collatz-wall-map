@@ -1,0 +1,31 @@
+THREE-BIT WEIGHT 4, o = 1:  2^i + 2^j + 2^k = 3^a + 3^b + 3^c + 3^d,  i <= j <= k,  a <= b <= c <= d,  exactly one trit exponent odd.
+P1 (PROVED): 3^even = 1, 3^odd = 3 mod 8, so one odd exponent gives 1 + 1 + 1 + 3 = 6 mod 8; 2^i + 2^j + 2^k = 6 mod 8 forces i <= 2. Brute check, exponents < 12: True
+P2 (COMPUTER-ASSISTED, exact residues): the trit side hits 512 residues mod 2^12. Bit patterns with the big exponents >= 12 vanishing:
+    no small exponent: []; one small (i < 12 <= j): []; two small (i <= j < 12 <= k): [(1, 2)]
+    => every solution with k >= 12 has (i, j) = (1, 2): True  (625's table, re-derived by fresh code)
+P3 (PROVED): with (i, j) = (1, 2) the equation is 3^a + 3^b + 3^c + 3^d = 6 + 2^k, and 6 + 2^k = 2^k = (-1)^k mod 3 is never 0. Let z0 = # zero exponents.
+    One exponent is odd (so >= 1), hence z0 <= 3. z0 = 0: all four trits are 0 mod 3. z0 = 3: 3 + 3^odd = 0 mod 3. Both EMPTY.
+    z0 = 2: 1 + 1 + 9^u + 3*9^v = 6 + 2^k  =>  9^u + 3*9^v = 4 + 2^k (u >= 1, v >= 0; then 4 + 2^k = 0 mod 3 forces k odd).
+    z0 = 1: 1 + 9^u + 9^v + 3*9^w = 6 + 2^k  =>  9^u + 9^v + 3*9^w = 5 + 2^k (1 <= u <= v, w >= 0; k even).
+    z0 = 2, v = 0: 9^u - 1 = 2^k, (3^u - 1)(3^u + 1) = 2^k, two powers of 2 differing by 2: u = 1, k = 3 (value 14). Only k <= 17 is left to the box.
+BOX (COMPUTER-ASSISTED): every solution with k <= 17 (so the value is < 3 * 2^17 and every trit exponent is <= 11), exhaustive, 0.0 s:
+       6 = 3^0 + 3^0 + 3^0 + 3^1 = 2^0 + 2^0 + 2^2
+       6 = 3^0 + 3^0 + 3^0 + 3^1 = 2^1 + 2^1 + 2^1
+      14 = 3^0 + 3^0 + 3^1 + 3^2 = 2^1 + 2^2 + 2^3
+      22 = 3^0 + 3^1 + 3^2 + 3^2 = 2^1 + 2^2 + 2^4
+      38 = 3^0 + 3^0 + 3^2 + 3^3 = 2^1 + 2^2 + 2^5
+     262 = 3^0 + 3^2 + 3^2 + 3^5 = 2^1 + 2^2 + 2^8
+SIEVE z0 = 2 (E = 4, k >= 18): 32,768 cells through the 2-adic lock mod 2^18 and the locks [65537, 257, 17, 5, 41, 193] (k mod 480): 0 survivors (0.0 s)
+SIEVE z0 = 1 (E = 5, k >= 18): 536,887,296 cells through the 2-adic lock mod 2^18 and the locks [65537, 257, 17, 5, 41, 193] (k mod 480): 0 survivors (2.3 s)
+CTRL plant z0 = 2: u = 1504, v = 952, k = 4376: planted cell survives with its w and k mod 480: True (1 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 2: u = 146, v = 3544, k = 36: planted cell survives with its w and k mod 480: True (1 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 2: u = 1237, v = 2540, k = 1765: planted cell survives with its w and k mod 480: True (1 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 2: u = 1144, v = 1483, k = 5132: planted cell survives with its w and k mod 480: True (1 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 1: u = 2644, v = 3798, w = 1698, k = 5044: planted cell survives with its w and k mod 480: True (3 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 1: u = 699, v = 715, w = 968, k = 82: planted cell survives with its w and k mod 480: True (5 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 1: u = 257, v = 1729, w = 3986, k = 3311: planted cell survives with its w and k mod 480: True (1 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL plant z0 = 1: u = 1838, v = 3642, w = 3508, k = 1558: planted cell survives with its w and k mod 480: True (6 survivor line(s) in all); nudged by +2^18: planted cell killed: True
+CTRL genuine: all 6 small solutions satisfy 2^k = (trits - 2^i - 2^j) mod p at every lock prime with their own k (the wheel never kills a true identity): True
+
+THEOREM (COMPUTER-ASSISTED, all of N^7): 2^i + 2^j + 2^k = 3^a + 3^b + 3^c + 3^d with i <= j <= k, a <= b <= c <= d and exactly one odd trit exponent
+has exactly 6 solutions: 6 = 3^0+3^0+3^0+3^1 = 2^0+2^0+2^2; 6 = 3^0+3^0+3^0+3^1 = 2^1+2^1+2^1; 14 = 3^0+3^0+3^1+3^2 = 2^1+2^2+2^3; 22 = 3^0+3^1+3^2+3^2 = 2^1+2^2+2^4; 38 = 3^0+3^0+3^2+3^3 = 2^1+2^2+2^5; 262 = 3^0+3^2+3^2+3^5 = 2^1+2^2+2^8.  closed = True

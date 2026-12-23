@@ -1,0 +1,31 @@
+A. k = 6 BLOCK MULTIPLIERS AND THE PROPORTIONAL-TAIL CROSSOVER (x = 16/49).
+   State (B mod 8^k, clock 9^s mod 8^k). N_k = (sum over the 2^k switch strings of x^(sum pop Q)) * 49^(3k), an exact integer.
+   Backward DP with one-step lookahead (kstep631.c): N_k(B, c) = sum_e 16^p 49^(3-p) N_(k-1)(B', 9c); 2^33 = 8,589,934,592 states at k = 6, 54 s / 65 s on 4 threads.
+   cross-check k = 1..5 against twocopy601/raw/kstep_c.txt (max / min numerators AND argmax / argmin states, both machines): bit-for-bit identical = True
+   B32 k = 6: argmax (B = 262143, c = 84145) and argmin (B = 23217, c = 233017) re-walked over all 64 leaves with fresh big-int code: exact match = True; 500 random states inside [m_6, M_6]: 500/500; 4 full clock columns (262,144 carries each, independent Python DP; argmax / argmin columns attain M_6 / m_6): True
+   B32P k = 6: argmax (B = 184472, c = 233017) and argmin (B = 98365, c = 97793) re-walked over all 64 leaves with fresh big-int code: exact match = True; 500 random states inside [m_6, M_6]: 500/500; 4 full clock columns (262,144 carries each, independent Python DP; argmax / argmin columns attain M_6 / m_6): True
+
+   Crossover (PROVED given the tables, 601's argument verbatim): share(s0 | d) <= x^c(s0) Mup(d-1-s0) / (x^c(1) Mlow(d-2)), and the k-block rates give
+   theta*_k = (ln mu_up - ln mu_low) / (3 ln(1/x) + ln mu_up), mu_up = M_k^(1/k), mu_low = m_k^(1/k).
+   B32 k = 1: M_k^(1/k) = 1.326531, m_k^(1/k) = 0.141438, theta*_k = 0.61492, alpha = 1 - theta* = 0.38508
+   B32 k = 2: M_k^(1/k) = 1.326531, m_k^(1/k) = 0.141438, theta*_k = 0.61492, alpha = 1 - theta* = 0.38508
+   B32 k = 3: M_k^(1/k) = 1.302150, m_k^(1/k) = 0.147100, theta*_k = 0.60211, alpha = 1 - theta* = 0.39789
+   B32 k = 4: M_k^(1/k) = 1.265263, m_k^(1/k) = 0.157955, theta*_k = 0.57911, alpha = 1 - theta* = 0.42089
+   B32 k = 5: M_k^(1/k) = 1.220102, m_k^(1/k) = 0.176344, theta*_k = 0.54384, alpha = 1 - theta* = 0.45616
+   B32 k = 6: M_k^(1/k) = 1.187444, m_k^(1/k) = 0.208111, theta*_k = 0.49341, alpha = 1 - theta* = 0.50659
+   B32: theorem inequalities at theta = 1/2 with k = 6 blocks hold exactly at every d = 10..37 (stratum weights, Z_d lower bound, tail share): True; the bound decays like exp(-0.02326 d)
+      d = 12: exact tail share 1.180e-07 <= bound 5.335e-01; every kept stratum runs >= 5 wave steps
+      d = 24: exact tail share 4.366e-15 <= bound 4.035e-01; every kept stratum runs >= 11 wave steps
+      d = 37: exact tail share 3.618e-22 <= bound 2.863e+00; every kept stratum runs >= 18 wave steps
+   B32P k = 1: M_k^(1/k) = 1.106622, m_k^(1/k) = 0.213244, theta*_k = 0.47604, alpha = 1 - theta* = 0.52396
+   B32P k = 2: M_k^(1/k) = 1.106622, m_k^(1/k) = 0.213244, theta*_k = 0.47604, alpha = 1 - theta* = 0.52396
+   B32P k = 3: M_k^(1/k) = 1.106622, m_k^(1/k) = 0.244949, theta*_k = 0.43597, alpha = 1 - theta* = 0.56403
+   B32P k = 4: M_k^(1/k) = 1.090031, m_k^(1/k) = 0.261159, theta*_k = 0.41489, alpha = 1 - theta* = 0.58511
+   B32P k = 5: M_k^(1/k) = 1.081472, m_k^(1/k) = 0.269773, theta*_k = 0.40410, alpha = 1 - theta* = 0.59590
+   B32P k = 6: M_k^(1/k) = 1.072702, m_k^(1/k) = 0.280272, theta*_k = 0.39155, alpha = 1 - theta* = 0.60845
+   B32P: theorem inequalities at theta = 2/5 with k = 6 blocks hold exactly at every d = 10..37 (stratum weights, Z_d lower bound, tail share): True; the bound decays like exp(-0.02898 d)
+      d = 12: exact tail share 1.247e-07 <= bound 7.108e+00; every kept stratum runs >= 7 wave steps
+      d = 24: exact tail share 1.109e-16 <= bound 2.593e+00; every kept stratum runs >= 14 wave steps
+      d = 37: exact tail share 2.485e-26 <= bound 4.938e+00; every kept stratum runs >= 22 wave steps
+   HEADLINE: theta*_6 = 0.49341 on B32, below 1/2 (B32P control: 0.39155). A proportional cut at d/2 has an exponentially vanishing tail,
+   and every kept stratum runs at least half the depth (d/2 - 1 wave steps). The argmax state is again B = 8^6 - 1 (the all-7 register).

@@ -1,0 +1,11 @@
+exit gate build 632 (07:57 UTC)
+1 verify: TOTAL 18 PASS, 0 FAIL
+2 namescan build632.md: NAME SCAN CLEAN
+2 namescan CAPSTONE_SUMMARY_632.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key74_arena.py --verify: KEY 7.4 ARENA: 386/386 passed
+5 /tmp/b632_* remaining: 0
+6 local mirror sha256: 12475 queue-start files, 0 changed; sealed new-build files 39, 0 changed
+7 project folder: 12475 queue-start files, 0 changed (size + mtime)
+8 .pyc / __pycache__ in paperclose632: 0
+GATE PASS

@@ -1,0 +1,10 @@
+exit gate build 631 (07:25 UTC)
+1 verify: TOTAL 14 PASS, 0 FAIL  (310 s)
+2 namescan build631.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key74_arena.py --verify: KEY 7.4 ARENA: 386/386 passed
+5 /tmp/b631_* remaining: 0
+6 local mirror sha256: 12475 queue-start files, 0 changed; sealed new-build files 0, 0 changed
+7 project folder: 12475 queue-start files, 0 changed (size + mtime)
+8 .pyc / __pycache__ in capstone5b_631: 0
+GATE PASS

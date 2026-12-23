@@ -1,0 +1,36 @@
+THE WALL: 3x+1 and #406 obstruction archive, showcase verifier (Build 632)
+
+1. Key 7.5 referee: KEY 7.5 ARENA: 415/415 passed;  FAULT TEST: 4/4 planted faults caught
+  [GREEN] C1-C4 lethal gauntlet (full 3/2 relay, TWIN98, B5, 5x+1) and every inherited key layer  (385 referee checks)
+  [GREEN] Key 7.5 layer 10 (builds 629..632) and its four planted faults  (30 referee checks, live check agrees)
+
+2. #406 with one power of 2  (2^n written in base 3 with digits 0 and 1 only, n > 8)
+  [GREEN] weight floor: any counterexample has at least 52 base-3 ones  (1 referee checks, live check agrees; live: 2^n has a base-3 digit 2 for every n = 9..3000)
+  [GREEN] co-weight ceiling wt_3(2^n) <= D - 13 (hot-leaf cover closed)  (1 referee checks)
+  [GREEN] off the 2^8 shadow ray: wt_3(2^n) <= D - 46  (5 referee checks)
+
+3. #406 with several powers of 2: closed exponential-equation families
+  [GREEN] two-bit and eight-bit weight-3 families (582, 583)  (2 referee checks)
+  [GREEN] six-bit weight 3 (22 values) and seven-bit weight 3 (57 census values, a = 0 branch closed)  (4 referee checks)
+  [GREEN] NEW: three-bit weight 4 with one odd trit exponent, all of N^7: exactly 6 solutions  (4 referee checks, live check agrees; live: 6, 6, 14, 22, 38, 262 re-summed on both sides)
+
+4. Rung 3a
+  [GREEN] one carry machine for every even moment (621)  (2 referee checks)
+  [GREEN] rate 0.8927645 per trit for every primitive h (545)  (1 referee checks)
+  [GREEN] NEW: lattice decay kappa(d) <= 0.750337 for every d >= 10 (every piece m >= 2)  (1 referee checks, live check agrees; live: max over the 9 pieces = 0.750337)
+
+5. {2,3}-units, the 3/2 half tube, eight-term reach, cycles
+  [GREEN] unit dips: w_min(2^69) = 11 -> 10 at 70, w_min(2^71) = 11 -> 72, no third dip at 74..76  (5 referee checks)
+  [GREEN] half tube: H_max(25) = 279 over all 557,408,600,212 weight-25 integers  (2 referee checks)
+  [GREEN] signed reach: r = 7 and r = 8 rows, every residue mod 65537 reached  (3 referee checks)
+  [GREEN] no primitive cycle of 3x+1 or 5x+1 with L <= 64  (3 referee checks)
+
+6. The seam: exact laws of the free/forced boundary
+  [GREEN] input-octal bijection, 2/9-arc circle law, 1/7 block-jump law (554, 555, 561)  (3 referee checks)
+  [GREEN] bit-desert equivalence and the bi-base 9 <-> 8 automaton (562, 563)  (2 referee checks)
+  [GREEN] proportional tail, two-copy weld (601)  (2 referee checks)
+  [GREEN] NEW: theta*_6 = 0.49341 and No-Go Wall #9 (631)  (6 referee checks, live check agrees; live: theta*_6 = 0.49341 from the stored numerators)
+
+7. archive untouched: 12542 files, 0 changed, 0 added (size + modification time)
+
+SHOWCASE: 19/19 headlines GREEN, referee 415/415 passed, faults 4/4 planted faults caught, 0 archive changes, 3.5 s (< 30 s: True)  ->  ALL PASS

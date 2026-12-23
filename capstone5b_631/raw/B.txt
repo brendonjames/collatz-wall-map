@@ -1,0 +1,85 @@
+B1. REACHABILITY INSIDE ONE STRATUM (reach631.c, exact u128 carries, every word of the stratum, d = 2..33).
+   stratum 1: e_1 = 1, start register B_2 = 8 = (8)_9;  stratum 2: e_1 = 0, e_2 = 1, B_3 = 71 = (7, 8)_9.  N_d(m) = number of residues B_d mod 8^m reached.
+   B32 stratum 1: first depth d with ALL 8^m residues reached (and still all at every later d <= 33): m=1: d=7, m=2: d=10, m=3: d=14, m=4: d=18, m=5: d=21, m=6: d=24, m=7: d=27, m=8: d=31
+   B32 stratum 2: first depth d with ALL 8^m residues reached (and still all at every later d <= 33): m=1: d=7, m=2: d=11, m=3: d=15, m=4: d=18, m=5: d=22, m=6: d=25, m=7: d=28, m=8: d=31
+   B32P stratum 1: first depth d with ALL 8^m residues reached (and still all at every later d <= 33): m=1: d=6, m=2: d=11, m=3: d=14, m=4: d=18, m=5: d=21, m=6: d=24, m=7: d=27, m=8: d=30
+   B32P stratum 2: first depth d with ALL 8^m residues reached (and still all at every later d <= 33): m=1: d=7, m=2: d=11, m=3: d=15, m=4: d=19, m=5: d=22, m=6: d=25, m=7: d=28, m=8: d=32
+   Every stratum, both machines: residues mod 8^m are all reached from about d = 3m + 7 on (m = 2..8 to d = 33), and stay reached. The forced first switch
+   (one or two fixed bits) costs nothing: a stratum is the whole cube shifted by one or two columns. (COMPUTER-ASSISTED, d <= 33; the all-d surjection is OPEN.)
+
+   Explicit in-stratum switch words reaching a one-digit window state (all 2^k leaves of the next k steps on one top digit, E_k = 7):
+      k = 1, stratum 1: word of 7 switches (first switch at step 1), window at step s = 8 (9^s = 1 mod 8^2), carry B_s = 3 mod 8^2: all 2 leaves -> q = [4]: True
+      k = 1, stratum 2: word of 7 switches (first switch at step 2), window at step s = 8 (9^s = 1 mod 8^2), carry B_s = 20 mod 8^2: all 2 leaves -> q = [1]: True
+      k = 2, stratum 1: word of 63 switches (first switch at step 1), window at step s = 64 (9^s = 1 mod 8^3), carry B_s = 355 mod 8^3: all 4 leaves -> q = [6]: True
+      k = 2, stratum 2: word of 63 switches (first switch at step 2), window at step s = 64 (9^s = 1 mod 8^3), carry B_s = 483 mod 8^3: all 4 leaves -> q = [4]: True
+      k = 3, stratum 1: word of 509 switches (first switch at step 1), window at step s = 510 (9^s = 2225 mod 8^4), carry B_s = 1742 mod 8^4: all 8 leaves -> q = [7]: True
+      k = 3, stratum 2: word of 509 switches (first switch at step 2), window at step s = 510 (9^s = 2225 mod 8^4), carry B_s = 3797 mod 8^4: all 8 leaves -> q = [1]: True
+      k = 4, stratum 1: word of 4092 switches (first switch at step 1), window at step s = 4093 (9^s = 23913 mod 8^5), carry B_s = 32727 mod 8^5: all 16 leaves -> q = [1]: True
+      k = 4, stratum 2: word of 4092 switches (first switch at step 2), window at step s = 4093 (9^s = 23913 mod 8^5), carry B_s = 17810 mod 8^5: all 16 leaves -> q = [7]: True
+      k = 5, stratum 1: word of 32763 switches (first switch at step 1), window at step s = 32764 (9^s = 133729 mod 8^6), carry B_s = 223986 mod 8^6: all 32 leaves -> q = [1]: True
+      k = 5, stratum 2: word of 32763 switches (first switch at step 2), window at step s = 32764 (9^s = 133729 mod 8^6), carry B_s = 133198 mod 8^6: all 32 leaves -> q = [4]: True
+      k = 6, stratum 1: word of 262139 switches (first switch at step 1), window at step s = 262140 (9^s = 1444449 mod 8^7), carry B_s = 1260039 mod 8^7: all 64 leaves -> q = [3]: True
+      k = 6, stratum 2: word of 262139 switches (first switch at step 2), window at step s = 262140 (9^s = 1444449 mod 8^7), carry B_s = 1042347 mod 8^7: all 64 leaves -> q = [7]: True
+   So the one-digit window states are reachable INSIDE stratum 1 and INSIDE stratum 2 for every k = 1..6 (PROVED by explicit words, re-walked here).
+
+B2. THE JOINT (TOP DIGIT, WEIGHT) k-STEP WINDOW OPERATOR. v_k(q) = sum of x^(sum pop Q) over the leaves ending at q, E_k = 8 sum (v_k(q)/W_k)^2 - 1.
+   B32: one-digit states (E_k = 7 exactly) by k: k=1: 64, k=2: 440, k=3: 2736, k=4: 15408, k=5: 64944, k=6: 51896, k=7: 0, k=8: 0, k=9: 0, k=10: 0, k=11: 0, k=12: 0   (exact backward lifting, onedigit631.py)
+   B32P: one-digit states (E_k = 7 exactly) by k: k=1: 64, k=2: 168, k=3: 0, k=4: 0, k=5: 0, k=6: 0, k=7: 0, k=8: 0   (exact backward lifting, onedigit631.py)
+   Lifting theorem (PROVED): a state is one-digit at length k iff both of its children are one-digit at length k - 1 with the same digit. So once a level is empty,
+   every longer level is empty. B32: the one-digit wall stands for k = 1..6 (64, 440, 2736, 15408, 64944, 51896 states) and DIES at k = 7. B32P: dies at k = 3.
+   The C kernel joint631.c (mask mode, every state) agrees at k = 1..5: 64 / 440 / 2736 / 15408 / 64944 on B32, 64 / 168 / 0 / 0 / 0 on B32P; Build 562's q = 1 counts 8, 55, 342 reappear.
+   Monotone theorem (PROVED): the parent's normalized law is a convex combination of its two children's laws, and 8 sum P^2 - 1 is convex,
+   so E_k(parent) <= max(E_(k-1)(child 0), E_(k-1)(child 1)); hence maxE_k is non-increasing in k.
+      checked on 900 random states k = 2..7 (B32): violations 0
+      checked on 900 random states k = 2..7 (B32P): violations 0
+   Exhaustive max / min window energy over EVERY state (joint631.c energy mode; long double ranking, extremes re-checked exactly below):
+      B32  k = 1: max E_k = 7.000000000000 at (P=1,B=1) (exact: 7), min E_k = 3.000e+00 at (P=9,B=2) (exact: 3.0)
+      B32  k = 2: max E_k = 7.000000000000 at (P=121,B=56) (exact: 7), min E_k = 1.000e+00 at (P=129,B=26) (exact: 1.0)
+      B32  k = 3: max E_k = 7.000000000000 at (P=2225,B=1) (exact: 7), min E_k = 1.230e-01 at (P=825,B=42) (exact: 0.1229628514434115)
+      B32  k = 4: max E_k = 7.000000000000 at (P=23913,B=2) (exact: 7), min E_k = -0.000e+00 at (P=24513,B=766) (exact: 0)
+      B32  k = 5: max E_k = 7.000000000000 at (P=133729,B=5) (exact: 7), min E_k = -0.000e+00 at (P=252841,B=12754) (exact: 0)
+      B32P k = 1: max E_k = 7.000000000000 at (P=1,B=0) (exact: 7), min E_k = 3.000e+00 at (P=9,B=5) (exact: 3.0)
+      B32P k = 2: max E_k = 7.000000000000 at (P=81,B=6) (exact: 7), min E_k = 1.000e+00 at (P=321,B=13) (exact: 1.0)
+      B32P k = 3: max E_k = 6.955304106232 at (P=2929,B=97) (exact: 6.955304106232), min E_k = 5.915e-02 at (P=1697,B=482) (exact: 0.059147585757404114)
+      B32P k = 4: max E_k = 6.941210953854 at (P=14889,B=1833) (exact: 6.941210953854), min E_k = 0.000e+00 at (P=15089,B=1750) (exact: 0)
+      B32P k = 5: max E_k = 6.928083956305 at (P=45345,B=697) (exact: 6.928083956305), min E_k = 2.802e-05 at (P=11033,B=19622) (exact: 2.8015590788158614e-05)
+   extremes re-walked leaf by leaf with exact integers: agree = True. A window state with E_k = 0 EXACTLY (a perfectly uniform top digit) exists from k = 4 on.
+   Past the one-digit wall, an exact backward beam (parents of the best states, every window walked leaf by leaf with exact integers) gives explicit states with:
+      B32: k=7: E_k >= 7.000000, k=8: E_k >= 6.999869, k=9: E_k >= 6.999827, k=10: E_k >= 6.999773
+      B32P: k=3: E_k >= 6.955304, k=4: E_k >= 6.857076, k=5: E_k >= 6.824173, k=6: E_k >= 6.722198, k=7: E_k >= 6.701601, k=8: E_k >= 6.693923, k=9: E_k >= 6.675938
+   READING: on B32 the worst window stays at E_k >= 6.9997 through k = 10 (no worst-case contraction at all), while on B32P it slides to 6.68.
+   The worst-case window ranks the machines BACKWARDS: the ghost machine (true E(1 | d) = 3.8..5.8 at every d) looks better mixed than B32
+   (true E(1 | d) = 3.2e-4 at d = 37). A bounded-memory worst-case operator cannot see the thing that separates them.
+
+B3. EXACT CHARACTER SPLIT OF THE SHALLOW-STRATUM ENERGIES, d = 2..37 (from borrowweld595's corner tables).
+   E = 8 sum P^2 - 1 = sum_(h=1..7) |P^(h)|^2 split exactly into three rational groups: odd h {1,3,5,7} = 4 sum_q P_q (P_q - P_(q+4)),
+   h = 4 = (sum_q (-1)^q P_q)^2 (parity of q), h in {2, 6} = 2 sum_(q,q') P_q P_q' cos(pi (q - q')/2).
+   identity odd + h4 + h26 = E checked exactly for E(1|d), E(2|d), E(3|d), E_d at every d, both machines: True
+   B32:   d |   E(1|d)    odd-h share  h=4 share  h=2,6 share |   E(2|d)    odd   h=4   h=2,6 |   E_d
+       8 | 4.936e-01    0.196      0.317      0.487     | 1.243e+00  0.57  0.06  0.37 | 2.368e-01
+      12 | 2.397e-01    0.609      0.026      0.366     | 9.845e-01  0.62  0.12  0.25 | 2.503e-01
+      16 | 1.145e-01    0.484      0.122      0.394     | 6.411e-02  0.23  0.04  0.73 | 6.271e-02
+      20 | 1.514e-02    0.977      0.012      0.011     | 2.206e-02  0.88  0.00  0.12 | 1.329e-02
+      24 | 1.513e-02    0.712      0.184      0.104     | 3.271e-02  0.63  0.01  0.36 | 1.303e-02
+      28 | 4.505e-03    0.661      0.002      0.337     | 7.012e-03  0.69  0.00  0.31 | 2.996e-03
+      32 | 1.773e-03    0.849      0.004      0.147     | 1.382e-02  0.70  0.04  0.27 | 3.538e-03
+      34 | 1.532e-03    0.425      0.001      0.573     | 3.887e-03  0.22  0.13  0.65 | 9.025e-04
+      35 | 4.760e-04    0.865      0.002      0.133     | 2.071e-03  0.21  0.01  0.79 | 7.193e-04
+      36 | 2.968e-04    0.717      0.163      0.120     | 6.617e-04  0.35  0.16  0.49 | 2.658e-04
+      37 | 3.168e-04    0.197      0.089      0.714     | 4.281e-03  0.55  0.45  0.00 | 6.824e-04
+   B32P:   d |   E(1|d)    odd-h share  h=4 share  h=2,6 share |   E(2|d)    odd   h=4   h=2,6 |   E_d
+       8 | 4.623e+00    0.479      0.170      0.350     | 1.659e+00  0.49  0.02  0.49 | 4.527e+00
+      12 | 5.752e+00    0.576      0.141      0.283     | 2.806e-01  0.31  0.19  0.51 | 5.747e+00
+      16 | 4.514e+00    0.480      0.211      0.309     | 9.610e-02  0.73  0.26  0.02 | 4.514e+00
+      20 | 5.530e+00    0.588      0.150      0.261     | 6.798e-02  0.73  0.01  0.26 | 5.530e+00
+      24 | 4.317e+00    0.480      0.180      0.341     | 8.127e-02  0.60  0.04  0.37 | 4.317e+00
+      28 | 5.839e+00    0.568      0.145      0.287     | 1.281e-02  0.69  0.00  0.31 | 5.839e+00
+      32 | 5.002e+00    0.461      0.178      0.361     | 2.619e-02  0.62  0.00  0.38 | 5.002e+00
+      34 | 3.827e+00    0.609      0.208      0.183     | 6.947e-04  0.21  0.56  0.23 | 3.827e+00
+      35 | 4.607e+00    0.595      0.113      0.293     | 1.903e-03  0.50  0.01  0.48 | 4.607e+00
+      36 | 5.771e+00    0.544      0.153      0.303     | 2.344e-03  0.95  0.00  0.05 | 5.771e+00
+      37 | 3.988e+00    0.606      0.093      0.301     | 1.349e-03  0.15  0.47  0.37 | 3.988e+00
+   B32 E1: fitted decay per unit depth over d = 16..37 (ln-slope, MEASURED): total -0.2324, odd h -0.2586, h = 4 -0.3066, h = 2,6 -0.1773  (x0.793 per column)
+   B32 E2: fitted decay per unit depth over d = 16..37 (ln-slope, MEASURED): total -0.1796, odd h -0.1989, h = 4 -0.0814, h = 2,6 -0.1944  (x0.836 per column)
+   B32P E1: fitted decay per unit depth over d = 16..37 (ln-slope, MEASURED): total -0.0021, odd h -0.0017, h = 4 -0.0085, h = 2,6 -0.0000  (x0.998 per column)
+   B32P E2: fitted decay per unit depth over d = 16..37 (ln-slope, MEASURED): total -0.2162, odd h -0.2429, h = 4 -0.2317, h = 2,6 -0.1894  (x0.806 per column)
