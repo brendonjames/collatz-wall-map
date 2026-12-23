@@ -4,7 +4,7 @@ An open-source map of the mathematical obstructions blocking a proof of the **3x
 
 *Maintained by Brendon James Thomson, former Pure Mathematics PhD student at the University of Toronto.*
 
-**Current state: through Build 600.** The repository carries the full working archive from Build 278 on, with every build's report, scripts and raw output. The latest clean gate (Build 600) replays every verifier from Build 416 through 599 live: 5189/5189 checks, archive untouched. Volumes 1–4 (Builds 97A–277) remain as the PDFs below. The newest results are in [`milestone600/LOOTBOX_600.md`](milestone600/LOOTBOX_600.md).
+**Current state: through Build 632.** The repository carries the full working archive from Build 278 on, with every build's report, scripts and raw output. Volumes 1–4 (Builds 97A–277) remain as the PDFs below. For a one-page read of where everything stands, start with [`paperclose632/CAPSTONE_SUMMARY_632.md`](paperclose632/CAPSTONE_SUMMARY_632.md). The latest clean gate (Build 630, over Builds 416–629) reads 6183/6184: the one red check flags a rewritten timing log in Build 400's folder, not a mathematical result, and is explained in [`milestone630/LOOTBOX_630.md`](milestone630/LOOTBOX_630.md).
 
 ---
 
@@ -17,7 +17,7 @@ This repository does **not** accept full proof claims. We only accept:
 
 ---
 
-## The Wall Map (Builds 97A–600)
+## The Wall Map (Builds 97A–632)
 
 - **Volume 1 (Builds 97A–202):** [Shop Log & Statistical Graveyard](vol1-collatz-shop-log.pdf). The empirical lab log, the exact laws, and the six statistical traps that killed our false positives.
 - **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](vol2-coupling-seam-monograph.pdf). Formal structural obstructions, base-6 light-cone board dynamics, unconditional theorems, and the real half-circle shadow $Z$.
@@ -43,13 +43,21 @@ This repository does **not** accept full proof claims. We only accept:
   - the fifty-entry atlas ([`atlasv2_540/ATLAS_1_540.md`](atlasv2_540/ATLAS_1_540.md));
   - the clean gate ([`cleangate542/`](cleangate542/)).
   - Every report from 505 on is bundled in [`lootbox543/WRITEUPS_505_543.md`](lootbox543/WRITEUPS_505_543.md). Build 507's supplement zips are not in git; they can be rebuilt from these folders.
-- **Builds 544–600: the same layout, one folder per build.** Three tours cover them: [`milestone551/LOOTBOX_551.md`](milestone551/LOOTBOX_551.md), [`milestone594/LOOTBOX_594.md`](milestone594/LOOTBOX_594.md) and [`milestone600/LOOTBOX_600.md`](milestone600/LOOTBOX_600.md). The campaign brief runs to Build 551 ([`harness294/MASTER_BRIEF_278_551.md`](harness294/MASTER_BRIEF_278_551.md)), and the current atlas is [`milestone600/ATLAS_1_599.md`](milestone600/ATLAS_1_599.md). The landmarks are:
+- **Builds 544–600: the same layout, one folder per build.** Three tours cover them: [`milestone551/LOOTBOX_551.md`](milestone551/LOOTBOX_551.md), [`milestone594/LOOTBOX_594.md`](milestone594/LOOTBOX_594.md) and [`milestone600/LOOTBOX_600.md`](milestone600/LOOTBOX_600.md). The campaign brief runs to Build 551 ([`harness294/MASTER_BRIEF_278_551.md`](harness294/MASTER_BRIEF_278_551.md)), and the atlas at that point is [`milestone600/ATLAS_1_599.md`](milestone600/ATLAS_1_599.md). The landmarks are:
   - co-weight 12 closed, so $\mathrm{wt}_3(2^n) \le D - 13$ for every $n > 8$ (Build 597, COMPUTER-ASSISTED);
   - the ceiling off the $2^8$ shadow ray moved to $D - 45$ (Build 596, COMPUTER-ASSISTED);
   - $w_{\min}(2^n) = 11$ at $n = 74, 75, 76$ (Build 598, COMPUTER-ASSISTED);
   - the eighth moment in closed form (Build 600, PROVED);
   - Key 7.3 and the clean gate over Builds 416–599 (Build 600).
-  - Still open: $\tau_{90}$, $H_{\max}(25)$ and seven-bit weight 3. The wall itself is not broken.
+- **Builds 601–632: the same layout, one folder per build.** The tour is [`milestone630/LOOTBOX_630.md`](milestone630/LOOTBOX_630.md), the reports for 601–630 are bundled in [`WRITEUPS_601_630.md`](WRITEUPS_601_630.md), and the current atlas is [`milestone630/ATLAS_1_629.md`](milestone630/ATLAS_1_629.md). The landmarks are:
+  - $H_{\max}(25) = 279$ over every odd integer of binary weight 25 (Builds 616–618, COMPUTER-ASSISTED);
+  - $\tau_{90} = \tau_{91} = 56$ (Build 602, COMPUTER-ASSISTED);
+  - no primitive cycle of $3x+1$ or $5x+1$ with $L \le 64$ (Build 624, COMPUTER-ASSISTED);
+  - the ceiling off the $2^8$ shadow ray moved to $D - 46$ (Builds 606 and 607, COMPUTER-ASSISTED);
+  - three-bit weight 4 with exactly one odd trit exponent closed, with exactly 6 solutions (Build 632, COMPUTER-ASSISTED);
+  - the lattice constant $\kappa(d) \le 0.750337$ for every $d \ge 10$ (Build 632, COMPUTER-ASSISTED); the overall Rung 3a rate does not move;
+  - No-Go Wall #9: no operator that reads only a finite window of the carry plus the clock can prove the shallow strata decay (Build 631, PROVED + COMPUTER-ASSISTED).
+  - Still open: $\tau_{92}$, co-weight 13 for first zero 1 to 4, seven-bit weight 3, and Lock 5b. The wall itself is not broken.
 
 ---
 
@@ -95,7 +103,7 @@ Every build is audited against mandatory negative controls before any claim is r
 
 ### Standing Trophy Table
 
-*This table is the state at Build 411. Several rows have been improved since; the current values are in [`milestone600/ATLAS_1_599.md`](milestone600/ATLAS_1_599.md).*
+*This table is the state at Build 411. Several rows have been improved since; the current values are in [`milestone630/ATLAS_1_629.md`](milestone630/ATLAS_1_629.md) and [`paperclose632/CAPSTONE_SUMMARY_632.md`](paperclose632/CAPSTONE_SUMMARY_632.md).*
 
 Status tags follow the archive: **PROVED** (a complete argument), **COMPUTER-ASSISTED** (an exhaustive or certified computation, re-checkable), **MEASURED** (exact data, no proof).
 
