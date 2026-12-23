@@ -1,0 +1,225 @@
+cell c 1000608 t 44604 TH 46: after 78: 2 (min 42) | 48: 28044 | 54: 4492 (min 42); then the stages below in the order given
+  (class mode: 640 classes for 4492 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4492 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 84.6 s)
+cell c 1023542 t 30580 TH 46: after 78: 2 (min 43) | 48: 26486 | 54: 4103 (min 43); then the stages below in the order given
+  (class mode: 622 classes for 4103 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4103 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 61.1 s)
+cell c 1028450 t 54436 TH 46: after 78: 1 (min 43) | 48: 10127 | 54: 1203 (min 43); then the stages below in the order given
+  (class mode: 200 classes for 1203 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1203 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 19.8 s)
+cell c 1052264 t 34114 TH 46: after 78: 1 (min 43) | 48: 14801 | 54: 3483 (min 43); then the stages below in the order given
+  (class mode: 398 classes for 3483 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 3483 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 139.6 s)
+cell c 1052264 t 39879 TH 46: after 78: 2 (min 43) | 48: 28823 | 54: 5476 (min 43); then the stages below in the order given
+  (class mode: 623 classes for 5476 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 5476 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 43.5 s)
+cell c 1052264 t 51209 TH 46: after 78: 3 (min 43) | 48: 50635 | 54: 13410 (min 43); then the stages below in the order given
+  (class mode: 1589 classes for 13410 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 13410 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 159.2 s)
+cell c 1054784 t 36314 TH 46: after 78: 1 (min 43) | 48: 14801 | 54: 2271 (min 43); then the stages below in the order given
+  (class mode: 293 classes for 2271 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 2271 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 39.0 s)
+cell c 105542 t 43237 TH 46: after 78: 2 (min 43) | 48: 31160 | 54: 4217 (min 43); then the stages below in the order given
+  (class mode: 488 classes for 4217 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4217 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 52.2 s)
+cell c 1062458 t 2618 TH 46: after 78: 1 (min 43) | 48: 17917 | 54: 4808 (min 43); then the stages below in the order given
+  (class mode: 471 classes for 4808 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4808 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 58.0 s)
+cell c 1062458 t 28244 TH 46: after 78: 2 (min 42) | 48: 40508 | 54: 12823 (min 42); then the stages below in the order given
+  (class mode: 1209 classes for 12823 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 12823 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 157.0 s)
+cell c 1062458 t 32789 TH 46: after 78: 1 (min 43) | 48: 17138 | 54: 4185 (min 43); then the stages below in the order given
+  (class mode: 410 classes for 4185 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4185 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 36.4 s)
+cell c 1062458 t 55596 TH 46: after 78: 2 (min 43) | 48: 42066 | 54: 13158 (min 43); then the stages below in the order given
+  (class mode: 1151 classes for 13158 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 13158 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 152.0 s)
+cell c 1062458 t 63196 TH 46: after 78: 4 (min 43) | 48: 74784 | 54: 16133 (min 43); then the stages below in the order given
+  (class mode: 1431 classes for 16133 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 16133 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 128.8 s)
+cell c 133800 t 50315 TH 46: after 78: 1 (min 43) | 48: 7790 | 54: 616 (min 43); then the stages below in the order given
+  (class mode: 136 classes for 616 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 616 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 9.8 s)
+cell c 135258 t 43744 TH 46: after 78: 1 (min 43) | 48: 9348 | 54: 1094 (min 43); then the stages below in the order given
+  (class mode: 205 classes for 1094 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1094 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 15.4 s)
+cell c 137780 t 21417 TH 46: after 78: 1 (min 43) | 48: 16359 | 54: 3861 (min 43); then the stages below in the order given
+  (class mode: 385 classes for 3861 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 3861 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 32.4 s)
+cell c 146436 t 33414 TH 46: after 78: 1 (min 43) | 48: 13243 | 54: 1576 (min 43); then the stages below in the order given
+  (class mode: 199 classes for 1576 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1576 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 16.4 s)
+cell c 149282 t 15573 TH 46: after 78: 2 (min 43) | 48: 38171 | 54: 9514 (min 43); then the stages below in the order given
+  (class mode: 903 classes for 9514 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 9514 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 76.8 s)
+cell c 149282 t 44904 TH 46: after 78: 2 (min 43) | 48: 31939 | 54: 8557 (min 43); then the stages below in the order given
+  (class mode: 889 classes for 8557 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 8557 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 111.3 s)
+cell c 149282 t 55488 TH 46: after 78: 1 (min 43) | 48: 22591 | 54: 5398 (min 43); then the stages below in the order given
+  (class mode: 463 classes for 5398 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 5398 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 40.2 s)
+cell c 154736 t 26582 TH 46: after 78: 1 (min 42) | 48: 8569 | 54: 1348 (min 42); then the stages below in the order given
+  (class mode: 281 classes for 1348 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1348 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 25.2 s)
+cell c 154736 t 50604 TH 46: after 78: 2 (min 43) | 48: 27265 | 54: 4257 (min 43); then the stages below in the order given
+  (class mode: 498 classes for 4257 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4257 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 34.3 s)
+cell c 162398 t 53115 TH 46: after 78: 1 (min 43) | 48: 5453 | 54: 314 (min 43); then the stages below in the order given
+  (class mode: 105 classes for 314 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 314 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 7.5 s)
+cell c 164288 t 19121 TH 46: after 78: 2 (min 43) | 48: 16359 | 54: 860 (min 43); then the stages below in the order given
+  (class mode: 202 classes for 860 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 860 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 16.6 s)
+cell c 177146 t 17001 TH 46: after 78: 2 (min 43) | 48: 24928 | 54: 6000 (min 43); then the stages below in the order given
+  (class mode: 790 classes for 6000 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 6000 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 69.4 s)
+cell c 177146 t 22959 TH 46: after 78: 1 (min 43) | 48: 8569 | 54: 2027 (min 43); then the stages below in the order given
+  (class mode: 390 classes for 2027 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 2027 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 35.8 s)
+cell c 177146 t 28872 TH 46: after 78: 2 (min 43) | 48: 31939 | 54: 7299 (min 43); then the stages below in the order given
+  (class mode: 850 classes for 7299 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 7299 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 74.1 s)
+cell c 177146 t 58438 TH 46: after 78: 3 (min 42) | 48: 64657 | 54: 21605 (min 42); then the stages below in the order given
+  (class mode: 1863 classes for 21605 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 21605 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 222.2 s)
+cell c 177146 t 61763 TH 46: after 78: 1 (min 43) | 48: 14801 | 54: 3132 (min 43); then the stages below in the order given
+  (class mode: 351 classes for 3132 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 3132 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 29.9 s)
+cell c 18062 t 20470 TH 46: after 78: 2 (min 43) | 48: 24928 | 54: 3811 (min 43); then the stages below in the order given
+  (class mode: 507 classes for 3811 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 3811 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 39.4 s)
+cell c 183284 t 18684 TH 46: after 78: 2 (min 43) | 48: 32718 | 54: 4670 (min 43); then the stages below in the order given
+  (class mode: 579 classes for 4670 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4670 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 46.3 s)
+cell c 183284 t 29994 TH 46: after 78: 1 (min 43) | 48: 15580 | 54: 2173 (min 43); then the stages below in the order given
+  (class mode: 268 classes for 2173 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 2173 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 28.8 s)
+cell c 191418 t 65503 TH 46: after 78: 1 (min 43) | 48: 12464 | 54: 1295 (min 43); then the stages below in the order given
+  (class mode: 175 classes for 1295 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1295 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 13.3 s)
+cell c 19682 t 42363 TH 46: after 78: 2 (min 43) | 48: 31160 | 54: 5265 (min 43); then the stages below in the order given
+  (class mode: 564 classes for 5265 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 5265 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 59.3 s)
+cell c 19682 t 64531 TH 46: after 78: 1 (min 43) | 48: 12464 | 54: 2027 (min 43); then the stages below in the order given
+  (class mode: 273 classes for 2027 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 2027 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 22.8 s)
+cell c 198476 t 16203 TH 46: after 78: 1 (min 43) | 48: 12464 | 54: 2830 (min 43); then the stages below in the order given
+  (class mode: 377 classes for 2830 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 2830 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 34.3 s)
+cell c 198476 t 19675 TH 46: after 78: 1 (min 43) | 48: 14801 | 54: 3798 (min 43); then the stages below in the order given
+  (class mode: 488 classes for 3798 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 3798 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 55.2 s)
+cell c 198476 t 22874 TH 46: after 78: 3 (min 42) | 48: 60762 | 54: 17728 (min 42); then the stages below in the order given
+  (class mode: 1635 classes for 17728 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 17728 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 234.8 s)
+cell c 198476 t 44218 TH 46: after 78: 1 (min 43) | 48: 17917 | 54: 4145 (min 43); then the stages below in the order given
+  (class mode: 394 classes for 4145 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4145 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 34.8 s)
+cell c 198476 t 59646 TH 46: after 78: 2 (min 43) | 48: 28823 | 54: 5923 (min 43); then the stages below in the order given
+  (class mode: 651 classes for 5923 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 5923 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 43.8 s)
+cell c 207672 t 26073 TH 46: after 78: 1 (min 42) | 48: 12464 | 54: 1782 (min 42); then the stages below in the order given
+  (class mode: 281 classes for 1782 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1782 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 35.6 s)
+cell c 211652 t 60671 TH 46: after 78: 1 (min 43) | 48: 17917 | 54: 2773 (min 43); then the stages below in the order given
+  (class mode: 363 classes for 2773 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 2773 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 55.5 s)
+cell c 211652 t 64219 TH 46: after 78: 1 (min 43) | 48: 8569 | 54: 858 (min 43); then the stages below in the order given
+  (class mode: 172 classes for 858 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 858 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 13.4 s)
+cell c 221418 t 7788 TH 46: after 78: 1 (min 43) | 48: 12464 | 54: 1489 (min 43); then the stages below in the order given
+  (class mode: 197 classes for 1489 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 1489 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 15.4 s)
+cell c 236924 t 55629 TH 46: after 78: 1 (min 43) | 48: 18696 | 54: 4129 (min 43); then the stages below in the order given
+  (class mode: 417 classes for 4129 residues)
+  extra L 108 (o_L 30769400156463619560): lifts per residue 551853, residues in 4129 -> out 0 (D-pairs 0), min joint over all lifts 46
+  => NO SURVIVORS: floor >= 46
+  (cell wall 47.4 s)

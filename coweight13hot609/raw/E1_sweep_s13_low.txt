@@ -1,0 +1,10 @@
+# co-weight s = 13, EFOLD 23, leaf engine stages (48, 144, 432), J 6, A 7, C join (directory 24 bits); ROWS 3000000
+  leaf (13, [13]): dead base 4112 classes 64 kills {'6481': 4112} [302.5s, join 276.5s]  (302s)
+  leaf (12, [12]): dead base 7528 classes 64 kills {'6481': 7528} [158.4s, join 158.4s]  (461s)
+  leaf (11, [11]): dead base 7790 classes 64 kills {'6481': 7790} [116.6s, join 116.6s]  (577s)
+  leaf (10, [10]): dead base 10591 classes 64 kills {'6481': 10591} [245.8s, join 245.8s]  (823s)
+  leaf (9, [9]): dead base 10858 classes 64 kills {'6481': 10858} [260.2s, join 260.1s]  (1083s)
+  leaf (8, [8]): dead base 12255 classes 64 kills {'6481': 12255} [255.7s, join 255.7s]  (1339s)
+  leaf (7, [7]): dead base 12550 classes 64 kills {'6481': 12550} [250.5s, join 250.4s]  (1590s)
+  leaf (6, [6]): dead base 12121 classes 64 kills {'6481': 12121} [222.4s, join 222.3s]  (1812s)
+  leaf (5, [5]): dead base 7084 classes 64 kills {'6481': 7084} [215.7s, join 215.6s]  (2028s)

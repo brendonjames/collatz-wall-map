@@ -1,0 +1,5 @@
+m=5 L=63 U=28 D=-28029530947764364817 side N (x < 0): words with D | N: 0; cycles []; primitive (period L): 0; searched mod |D|/113, filter hits dropped 126; passes 143; engine peak RSS 2002 MB  (6195.7 s)
+m=3 L=64 U=41 D=-18026252303461234787 side N (x < 0): words with D | N: 0; cycles []; primitive (period L): 0; searched mod |D|/23, filter hits dropped 0; passes 144; engine peak RSS 2315 MB  (7900.3 s)
+m=3 L=64 U=40 D=+6289078614652622815 side P (x > 0): words with D | N: 0; cycles []; primitive (period L): 0; passes 154; engine peak RSS 2214 MB  (8645.3 s)
+m=5 L=64 U=28 D=-18806158910909589009 side N (x < 0): words with D | N: 0; cycles []; primitive (period L): 0; searched mod |D|/3, filter hits dropped 0; passes 170; engine peak RSS 2010 MB  (8801.6 s)
+m=5 L=64 U=27 D=+10996163476785723491 side P (x > 0): words with D | N: 0; cycles []; primitive (period L): 0; searched mod |D|/4568471, filter hits dropped 350400; passes 184; engine peak RSS 1991 MB  (8940.9 s)

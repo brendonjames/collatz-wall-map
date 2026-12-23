@@ -1,0 +1,17 @@
+Build 610 verifier.
+PASS  checkpoint: 17 batches, contiguous from 578's last parent + 1 = 9350 to 10199; batches not cleared at L = 108: [10050], each cleared by its extra-moduli push or handed on OPEN with its push log
+PASS  every batch cleared at L = 108 has 0 survivors there and a min-hist at 54 or above
+PASS  live re-run from a fresh compile of both boundary batches (9350, 10150) and one seeded random batch (10100): identical stage lines and verdicts
+PASS  open batch 10050: 11 L = 108 survivors in one cell at bound 52; push log L60 -> L90 leaves 2156 (= stored file), which fold to 392 classes mod G = 92762773765200, as logged; handed on OPEN
+PASS  running total: 9,500 (through 578) + 800 here = 10300 of 30,465 parent cells certified wt3(2^n) >= 54 (open batches [10050] not counted)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build610.md: 0 hits
+PASS  namescan411 raw/E1_chain578_T54_from9350.txt: 0 hits
+PASS  namescan411 raw/E1_chain578_T54_from9750.txt: 0 hits
+PASS  namescan411 raw/E1_survivors578_T54_b10050.txt: 0 hits
+PASS  namescan411 raw/E2_push10050.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 15 PASS, 0 FAIL

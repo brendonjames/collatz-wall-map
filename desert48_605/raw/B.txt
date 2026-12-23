@@ -1,0 +1,54 @@
+B1 BIT-DESERT TREE TO LEVEL R = 45 (weight 47) (COMPUTER-ASSISTED, exact 256-bit). desert574 R 45 FL 14 frontier 2037 this_run_shards 919 seconds 2669.5 overflow 0
+   shards finished: 2037/2037 (frontier = level 14); overflow flag 0; complete: True
+   shard-by-shard overlap with desert45_574 (levels 14..44: node counts, M, smallest argmax): 2037 of 2037 finished shards identical
+   level 40 (weight 42): nodes  2,109,044,724  M(r) = 67  D_max = 67  argmax T = 401734894306375724641845612679244114380823965972486947542551 (weight 42, free run 67)
+   level 41 (weight 43): nodes  3,590,311,972  M(r) = 69  D_max = 69  argmax T = 602602149838749509084590874221889439696099340195336051955223 (weight 43, free run 69)
+   level 42 (weight 44): nodes  6,112,224,417  M(r) = 70  D_max = 70  argmax T = 14221588831423097472185543766528691758391662822585495461399 (weight 44, free run 70)
+   level 43 (weight 45): nodes 10,405,886,213  M(r) = 72  D_max = 72  argmax T = 102858256421406800732157759453600935253179383264921326954749463 (weight 45, free run 72)
+   level 44 (weight 46): nodes 17,714,947,984  M(r) = 75  D_max = 75  argmax T = 104852707830886491985778680969770096162263267472716140991649531 (weight 46, free run 75)
+   level 45 (weight 47): nodes 30,158,117,856  M(r) = 75  D_max = 75  argmax T = 109426067283449033226402922825607575110043693456295883498177961495 (weight 47, free run 75)
+   every level's smallest argmax start has binary weight r + 2 and free run M(r) (big-integer re-check): True
+   last level-to-level growth ratios: 1.7024, 1.7025, 1.7024, 1.7024
+   tau_d* re-derived from the tree alone, d = 1..75: d <= 75 equal to desert45_574: True;  new: 
+   ALL-SIZE BOUND (COMPUTER-ASSISTED, exact): no positive start of binary weight <= 47 free-runs more than D_max = 75 steps, at any size.
+   Hence tau_d* >= 48 for every d > 75.
+   tally dumps merged: 2; shard ids listed 2037, distinct 2037
+B2 WEIGHTED TALLIES (COMPUTER-ASSISTED). dump covers exactly the finished shards: True; NF[r][1] = level size for every r: True; NF[r][d] > 0 exactly up to d = M(r): True; NS <= NF everywhere: True
+B3 Z_d(16/49) FROM THE DESERT (exact rationals). P_d = weight <= 47 part of Z_d; complete (= Z_d) when 3d <= 47, i.e. d <= 15.
+   d =  1: lightest leaf weight  2, P_d(16/49) = 1.414377e-01  [= Z_d exactly],  (1/d) log P_d = -1.95590
+   d =  2: lightest leaf weight  4, P_d(16/49) = 3.016080e-02  [= Z_d exactly],  (1/d) log P_d = -1.75061
+   d =  3: lightest leaf weight  4, P_d(16/49) = 1.773837e-02  [= Z_d exactly],  (1/d) log P_d = -1.34401
+   d =  4: lightest leaf weight  6, P_d(16/49) = 4.883442e-03  [= Z_d exactly],  (1/d) log P_d = -1.33048
+   d =  5: lightest leaf weight  6, P_d(16/49) = 3.301103e-03  [= Z_d exactly],  (1/d) log P_d = -1.14270
+   d =  6: lightest leaf weight  8, P_d(16/49) = 1.080507e-03  [= Z_d exactly],  (1/d) log P_d = -1.13839
+   d =  7: lightest leaf weight  8, P_d(16/49) = 6.930391e-04  [= Z_d exactly],  (1/d) log P_d = -1.03920
+   d =  8: lightest leaf weight  9, P_d(16/49) = 3.091527e-04  [= Z_d exactly],  (1/d) log P_d = -1.01021
+   d =  9: lightest leaf weight 10, P_d(16/49) = 1.701113e-04  [= Z_d exactly],  (1/d) log P_d = -0.96434
+   d = 10: lightest leaf weight 10, P_d(16/49) = 1.222106e-04  [= Z_d exactly],  (1/d) log P_d = -0.90098
+   d = 11: lightest leaf weight 11, P_d(16/49) = 6.445495e-05  [= Z_d exactly],  (1/d) log P_d = -0.87723
+   d = 12: lightest leaf weight 11, P_d(16/49) = 3.658510e-05  [= Z_d exactly],  (1/d) log P_d = -0.85132
+   d = 13: lightest leaf weight 12, P_d(16/49) = 2.122722e-05  [= Z_d exactly],  (1/d) log P_d = -0.82771
+   d = 14: lightest leaf weight 13, P_d(16/49) = 1.136483e-05  [= Z_d exactly],  (1/d) log P_d = -0.81321
+   d = 15: lightest leaf weight 14, P_d(16/49) = 6.404100e-06  [= Z_d exactly],  (1/d) log P_d = -0.79724
+   d = 16: lightest leaf weight 14, P_d(16/49) = 3.653303e-06  [lower bound for Z_d],  (1/d) log P_d = -0.78249
+   d = 17: lightest leaf weight 15, P_d(16/49) = 2.071227e-06  [lower bound for Z_d],  (1/d) log P_d = -0.76985
+   d = 18: lightest leaf weight 16, P_d(16/49) = 1.186483e-06  [lower bound for Z_d],  (1/d) log P_d = -0.75803
+   d = 19: lightest leaf weight 16, P_d(16/49) = 6.666600e-07  [lower bound for Z_d],  (1/d) log P_d = -0.74847
+   d = 20: lightest leaf weight 17, P_d(16/49) = 3.783876e-07  [lower bound for Z_d],  (1/d) log P_d = -0.73937
+   d = 25: lightest leaf weight 20, P_d(16/49) = 2.625200e-08  [lower bound for Z_d],  (1/d) log P_d = -0.69822
+   d = 30: lightest leaf weight 22, P_d(16/49) = 1.661502e-09  [lower bound for Z_d],  (1/d) log P_d = -0.67385
+   d = 35: lightest leaf weight 26, P_d(16/49) = 1.088971e-10  [lower bound for Z_d],  (1/d) log P_d = -0.65545
+   d = 40: lightest leaf weight 27, P_d(16/49) = 7.350622e-12  [lower bound for Z_d],  (1/d) log P_d = -0.64091
+   d = 45: lightest leaf weight 31, P_d(16/49) = 4.773477e-13  [lower bound for Z_d],  (1/d) log P_d = -0.63046
+   d = 50: lightest leaf weight 33, P_d(16/49) = 2.777218e-14  [lower bound for Z_d],  (1/d) log P_d = -0.62429
+   d = 55: lightest leaf weight 36, P_d(16/49) = 1.247048e-15  [lower bound for Z_d],  (1/d) log P_d = -0.62396
+   d = 60: lightest leaf weight 39, P_d(16/49) = 3.869673e-17  [lower bound for Z_d],  (1/d) log P_d = -0.62985
+   d = 65: lightest leaf weight 41, P_d(16/49) = 8.113967e-19  [lower bound for Z_d],  (1/d) log P_d = -0.64085
+   d = 70: lightest leaf weight 44, P_d(16/49) = 1.273959e-20  [lower bound for Z_d],  (1/d) log P_d = -0.65442
+   d = 72: lightest leaf weight 45, P_d(16/49) = 2.118256e-21  [lower bound for Z_d],  (1/d) log P_d = -0.66116
+   d = 73: lightest leaf weight 46, P_d(16/49) = 7.036885e-22  [lower bound for Z_d],  (1/d) log P_d = -0.66720
+   d = 74: lightest leaf weight 46, P_d(16/49) = 1.293217e-22  [lower bound for Z_d],  (1/d) log P_d = -0.68108
+   d = 75: lightest leaf weight 46, P_d(16/49) = 8.651177e-23  [lower bound for Z_d],  (1/d) log P_d = -0.67736
+   the lightest leaf weight of Z_d equals tau_d* (least weight free-running d steps at ANY size) for every d = 1..75: True
+B4 separate relay-tree walk to depth 21 (2,097,152 leaves at depth 21): every coefficient x^S, S <= 47, equals NS[S - 2][d], and Z_d(16/49) agrees exactly for d <= 15: True
+   share of Z_d(16/49) carried by weight <= 47: d=16: 1.000000000000, d=17: 1.000000000000, d=18: 1.000000000000, d=19: 1.000000000000, d=20: 1.000000000000, d=21: 1.000000000000

@@ -1,0 +1,10 @@
+exit gate build 615 (20:26 UTC)
+1 verify: TOTAL 13 PASS, 0 FAIL
+2 namescan build615.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 312/312 passed (on attempt 3; earlier: attempt 1: K71-TIME referee CPU time 1.83 s < 1.5 s for the Key ; attempt 2: K71-TIME referee CPU time 1.69 s < 1.5 s for the Key )
+5 /tmp/b615_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 14, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in wt54batchD_615: 0
+GATE PASS

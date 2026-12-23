@@ -1,0 +1,41 @@
+== Build 578 chain (engine fastlift) T=54, class dedup at L=78 and L=108, parents 10500.. of 30465 (sorted hardest first), batches of 50
+batch 10500..10549 (bounds [52]): CLEARED t=531s
+   L48: surv 809 | min-hist 52:50
+   L54: surv 117577 | min-hist 52:809
+   L78: surv 86356 | min-hist 52:65076 54:52501 | classes scanned 50
+   L108: surv 0 | min-hist 54:86356 | classes scanned 8242
+batch 10550..10599 (bounds [52]): CLEARED t=870s
+   L48: surv 746 | min-hist 52:50
+   L54: surv 97188 | min-hist 52:746
+   L78: surv 69204 | min-hist 52:44076 54:53112 | classes scanned 50
+   L108: surv 0 | min-hist 54:69204 | classes scanned 6344
+batch 10600..10649 (bounds [52]): CLEARED t=1092s
+   L48: surv 741 | min-hist 52:50
+   L54: surv 93290 | min-hist 52:741
+   L78: surv 43829 | min-hist 52:28712 54:64578 | classes scanned 50
+   L108: surv 0 | min-hist 54:43829 | classes scanned 4330
+batch 10650..10699 (bounds [52]): CLEARED t=1413s
+   L48: surv 761 | min-hist 52:50
+   L54: surv 106552 | min-hist 52:761
+   L78: surv 52112 | min-hist 52:37742 54:68810 | classes scanned 50
+   L108: surv 0 | min-hist 54:52112 | classes scanned 5904
+batch 10700..10749 (bounds [52]): CLEARED t=1618s
+   L48: surv 702 | min-hist 52:50
+   L54: surv 86016 | min-hist 52:702
+   L78: surv 38553 | min-hist 52:30720 54:55296 | classes scanned 50
+   L108: surv 0 | min-hist 54:38553 | classes scanned 3744
+batch 10750..10799 (bounds [52]): CLEARED t=1886s
+   L48: surv 714 | min-hist 52:50
+   L54: surv 90751 | min-hist 52:714
+   L78: surv 52520 | min-hist 52:29992 54:60759 | classes scanned 50
+   L108: surv 0 | min-hist 54:52520 | classes scanned 4658
+batch 10800..10849 (bounds [52]): CLEARED t=2274s
+   L48: surv 724 | min-hist 52:50
+   L54: surv 95979 | min-hist 52:724
+   L78: surv 70216 | min-hist 52:48185 54:47794 | classes scanned 50
+   L108: surv 0 | min-hist 54:70216 | classes scanned 7211
+batch 10850..10899 (bounds [52]): CLEARED t=2385s
+   L48: surv 656 | min-hist 52:50
+   L54: surv 78617 | min-hist 52:656
+   L78: surv 19582 | min-hist 52:14330 54:64287 | classes scanned 50
+   L108: surv 0 | min-hist 54:19582 | classes scanned 2394

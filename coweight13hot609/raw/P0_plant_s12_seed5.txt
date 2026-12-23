@@ -1,0 +1,2 @@
+# co-weight s = 12, EFOLD 22, leaf engine stages (48, 144, 432), J 6, A 7, C join (directory 24 bits); ROWS 3000000
+plant 5: c = 1235923014046363198037, n = 5, D = 48, zeros [16, 18, 22, 23, 27, 31, 32, 33, 34, 38, 39, 43]; leaf (16, [16]): ALIVE base 462 nalive 462 [2898.5s, join 35.8s]

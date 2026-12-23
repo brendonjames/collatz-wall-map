@@ -1,0 +1,25 @@
+PASS  B32: merged table is complete (chunks 64/64, depth 38)
+PASS  B32: fresh Python walk of all 2^16 - 1 nodes to depth 15 equals the C table (counts, paid counts, mod-32 histogram, min images)
+PASS  B32: every depth d = 0..38 carries exactly 2^d nodes in the count table and in the mod-32 histogram
+PASS  B32: the stored smallest image of every deep class (d >= 37, r >= 8; 23 classes) has exactly that free run (exact big-int walk)
+PASS  B32: analysis matches 553 exhaustive counts on the overlap and 2^d sanity (A.json)
+PASS  B32: R_max(37) = 17 and R_max(38) = 19 as tabulated in octalwedge554/build554.md (got {37: 17, 38: 19})
+PASS  B32: (H1')/(H2') verdicts recomputed exactly from the stored Fractions at d = 16..38
+PASS  B32: C_2 and N_eff at d = 38 recomputed from the mod-32 histogram equal the stored values
+PASS  B32P: merged table is complete (chunks 64/64, depth 37)
+PASS  B32P: fresh Python walk of all 2^16 - 1 nodes to depth 15 equals the C table (counts, paid counts, mod-32 histogram, min images)
+PASS  B32P: every depth d = 0..37 carries exactly 2^d nodes in the count table and in the mod-32 histogram
+PASS  B32P: the stored smallest image of every deep class (d >= 36, r >= 8; 23 classes) has exactly that free run (exact big-int walk)
+PASS  B32P: analysis matches 553 exhaustive counts on the overlap and 2^d sanity (A.json)
+PASS  B32P: (H1')/(H2') verdicts recomputed exactly from the stored Fractions at d = 16..37
+PASS  B32P: C_2 and N_eff at d = 37 recomputed from the mod-32 histogram equal the stored values
+PASS  checkpoints: raw/chunks holds 64 per-chunk summaries for B32 depth 38 and 64 for B32P depth 37
+PASS  B32P control rejected: (H1') fails at every depth 16..37 on B32P (the trap machine cannot pass the two-scalar gate)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build568.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 24 PASS, 0 FAIL

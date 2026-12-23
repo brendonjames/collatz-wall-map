@@ -1,0 +1,21 @@
+[PASS] atomop539.c compiles into a temp dir
+[PASS] P0 grid mode, N = 16, live: 7765 states against 499's 8312 (the aggregated fallback closure merges coin-space neighbours); factor 0.89625 against 499's 0.90242, within 0.0062
+[PASS] E1: all three grid runs settled over their last 20 steps (spreads 4.2e-04, 1.7e-11, 1.1e-04)
+[PASS] E1 B5: factor 0.91936 at N = 32 and 0.93319 at N = 64 (target 0.9422 coin chain, 0.9448 carry)
+[PASS] E1 B5: the gap to 0.9422 falls from 0.0228 (N = 32) to 0.0090 (N = 64), smaller than every 499 grid (best 0.9205 at N = 24)
+[PASS] E1 B5: a first-order extrapolation in 1/N gives 0.9470, inside the 0.9422-0.9448 bracket of the two targets give or take 0.003 (HEURISTIC)
+[PASS] E1 B3,2: settled at N = 32 to 0.89201 (499 could not settle it at N = 16); 0.9167 coin target, so still 0.0247 short
+[PASS] E1: the state count is what limits N: 71,121 states at N = 32, 803,343 at N = 64; N = 128 passed 4.5 million by step 6 and was stopped (raw/*_killed.txt)
+[PASS] E1 atom mode (N = 256, top 128 atoms): the distinct lengths explode (9, 56, 285, 2913, 17490) and the top 128 must absorb 87% of the weight by step 4: the exact ladder is not sparse (MEASURED failure)
+[PASS] E1 atom mode live at N = 32, 5 steps: the top 128 atoms absorb 78% of the weight at step 5
+[PASS] lethal control: the wrong gap position (a = 0 instead of 2) moves the N = 16 factor to 0.86638
+[PASS] E2: 20 slices of width 10^15 ran to completion (10 lower + 10 mirror), none incomplete
+[PASS] E2: the starts [187, 274, 361, 448, 535, 622, 709, 796, 883, 970] are disjoint from 471's and 499's
+[PASS] E2: every one of the 113 candidate / overflow cells lies inside its slice
+[PASS] E2 live re-resolution: the best new cell has T_cell 131 and the best new T* is 129, recomputed now from the integer brackets
+[PASS] E2: T* <= T_cell - 2 on all 113 new cells (min gap 2)
+[PASS] E2: the decade-18 bounds stand at T_cell >= 137, T* >= 134 (no new slice beats them)
+[PASS] E2: deep cells stay away from the minimum gap: pooled share at gap 2 below the 0.386 all-cells baseline
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build539.md: 0 hits
+[PASS] no .pyc in atomladder539 and none written into the read-only deps

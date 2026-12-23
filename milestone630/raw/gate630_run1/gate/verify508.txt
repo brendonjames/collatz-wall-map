@@ -1,0 +1,22 @@
+[PASS] P0: join ladder equals freecarry447 m_K on every K = 20..44 (25/25)
+[PASS] lethal control B32P (+5,-7): join returns m_K = 7 for every K = 20..36
+[PASS] lethal control: 7 free-runs 500 steps on B32P (positive fixed point) and is the all-L' corner
+[PASS] every record m_K (K = 20..60) re-run in big integers: free for K steps, equals the cube corner of its switch word; r_(2), r_(3) also free
+[PASS] E1 reaches K = 60 (target 52..58 met) and records the cap honestly
+[PASS] ladder is non-decreasing in K
+[PASS] independent Python enumeration of all 2^19 corners at K = 20: (m_K, r_(2), r_(3)) match the join exactly
+[PASS] brute force over y < 2^21 gives m_K for K <= 10 equal to freecarry447 (sanity of the relay code)
+[PASS] slope of log2 m_K over K = 20..60 is 1.9967, inside [1.9, 2.1]
+[PASS] over-delivery shadow: r_(2) = step(m_K) on 8/9 over-delivering records (>= 7)
+[PASS] B32: 2^(3t+2) exactly divides D_t, and the triangular split identity holds on 2652/2652 random corners
+[PASS] B32: 3-adic mirror |G_n| = 2^n and G_n is a projected cube (n <= 6)
+[PASS] B32: the smallest endpoint y_(K-1) comes from the m_K run at every K = 4..17, and the backward walk recovers y_0
+[PASS] B32P: 2^(3t+2) exactly divides D_t, and the triangular split identity holds on 2652/2652 random corners
+[PASS] B32P: 3-adic mirror |G_n| = 2^n and G_n is a projected cube (n <= 6)
+[PASS] B32P: the smallest endpoint y_(K-1) comes from the m_K run at every K = 4..17, and the backward walk recovers y_0
+[PASS] E2: bi-base identity and both modular ends hold on every sampled survivor (both relays)
+[PASS] E2: backward step has at most one predecessor and its letter is automatic (both relays)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build508.md: 0 hits
+
+verify508: 20 PASS, 0 FAIL

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/greedyrise492/scripts/verify492.py", line 11, in <module>
+    subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'g492.py'), '1000000', '200000', pre], check=True, capture_output=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/local/bin/python3', '-I', '-B', '/mnt/attach/project-files/greedyrise492/scripts/g492.py', '1000000', '200000', '/tmp/v492_vmgtvy63/g']' returned non-zero exit status 1.

@@ -1,0 +1,21 @@
+Build 603 verifier (big integers only).
+PASS  window W < 2^168: 1024 of 4096 low chunks finished, ranges disjoint, "complete" flag = (all 4096 done) = False, 0 driver re-check failures
+PASS  all 65444 archived corners (free run >= 76): y = 4W - 5 inside the window, exact free run, cube membership of the mask, W-chart word = mask, chunk finished
+PASS  cross-check y < 2^167 on the finished chunks: the 8250 corners of mitm84_571 with free run >= 76 there are exactly this window's (independent recount; A.json agrees)
+PASS  archived m_79..m_83: each is re-found exactly when its chunk was searched (1 of 5 were), and no found start with free run >= K lies below it
+PASS  new witness y = 324870967240229926118287643148236746999934385620759: exact free run 85 >= 85, and 2^167 < y < 2^170 (mitm84_571 certified no free run >= 84 below 2^167)
+PASS  so 2^167 < m_84 <= m_85 <= y (A.json lists this y for K = 84 and K = 85)
+PASS  y sits in the shell e = 56 ([2^165, 2^168)), so R_max(56) >= 85 - 56 = 29 > 26, the old four-shell plateau value; C(56) >= 85
+PASS  the 86 residues mod 8 along the walk are 3/7 for 85 steps, then not 3 mod 4 (re-walked here; equals A5)
+PASS  PLANT 1: the witness moved by 8 (y + 8) no longer has free run 85
+PASS  PLANT 2: one flipped mask bit breaks cube membership and the W-chart word
+PASS  PLANT 3: claiming one more chunk (3679) as finished breaks the 571 cross-check
+PASS  PLANT 4: dropping one archived corner below 2^165 breaks the 571 cross-check
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build603.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 19 PASS, 0 FAIL

@@ -1,0 +1,542 @@
+=== LAYERS 1-4  Key 6.1 arena (Key 6.0 layers 1-3 + Key 6.1 layer 4), imported read-only
+=== LAYERS 1-3  Key 6.0 arena (Key 5.0 arena, seam locks, Key 6.0 parts of 5a/5b, flags, lethals), imported read-only
+=== LAYER 1  Key 5.0 arena (Locks 1-4, 5a/5b as of Key 5.0, Lock 6), imported read-only
+=== Locks 1-4 and Key 4.0 locks 5a/5b (live, from key4_arena)
+[PASS] A01 C1: 4^k has base-4 digits in {0,1} and binary weight 1 for k <= 300 (PROVED: 1 then zeros)
+      -> tau*(C1) = 1 forever: bounded, and a positive eternal point exists
+[PASS] A02 C2: TWIN98 z -> (9z + d)/8 strictly increases from every z0 >= 4 (9z - 3 > 8z), z0 < 1500, 60 steps
+      -> every z0 >= 4 is eternal (PROVED)
+[PASS] A03 C2: TWIN98 orbits of 2^k (weight 1) use all eight letters -3..4 over 400 steps, k = 2..40
+      -> letters [-3, -2, -1, 0, 1, 2, 3, 4]: the full alphabet swallows every carry, so tau* = 1
+[PASS] A04 C2: full 3/2 relay keeps u0 = 3 odd and >= 3 for 3000 steps; tau* = S2(3) = 2
+[PASS] A05 C3: -5 and -9 are fixed points of the B32 relay (the two ghosts)
+[PASS] A06 C3: S2(8^m - 5) = 3m - 1 (m <= 400) and -5 + 8^m t relays >= m steps (m <= 20, t <= 11)
+      -> the ghost cylinder tax 3m - 1 is unbounded: a key must call C3 unbounded
+[PASS] A07 C4: B32P fixes 7 (a free step, weight 3); B5 cycles 37 -> 47 -> 59 -> 74 -> 37; 5x+1 cycles through 13 and 17 (7 steps)
+      -> positive eternal points exist: a key must call C4 bounded
+[PASS] A08 B32: all 2046 periodic words of length <= 10 have their fixed point in [-9, -5] (no positive cycle; PROVED form N/(8^K - 9^K) < 0)
+[PASS] A09 digit-feed identity y_d = z_d + 9^d floor(y0 / 8^d) on 788 random relaying cases: 0 failures (PROVED, one-line lift)
+[PASS] A10 post-seam identity L - n = freerun(y_n) on 400 random seam-reaching seeds (n = 2..39): exact every time
+      -> overruns seen: max 3, mean 0.33
+[PASS] A11 post-seam ceiling: every overrun above is <= max{K : m_K <= y_n} (the 417 ladder; COMPUTER-ASSISTED for y_n < m_35)
+[PASS] A12 champion X (418): n = 76 octal digits, relay length L = 78, overrun 2 = freerun(y_76)
+[PASS] A13 m_K ladder (417): freerun(m_K) >= K live for K = 1..34, and m_K >= 2^(1.5K) for K = 2..34
+      -> m_34 = 344787631477960103675; so freerun(y) <= log2(y)/1.5 for y < m_35
+[PASS] A14 the brief's log8 ceiling is refuted: y = 23 coasts 3 free steps (417 found 2,340 violations below 2^16)
+[PASS] A15 Lock 5a control B32P: y0 = 7 has n = 1 digit and coasts forever (5000-step cap hit): overrun infinite
+      -> the lock is not vacuous: the same identity reports infinity on the machine with a positive free fixed point
+[PASS] A16 stored 418: identity 0/2421 failures, 107/107 champions, 0 ceiling violations
+[PASS] A17 stored 418: 442 starts below 2^24 reach their last digit, overrun shares 328/90/20/4
+[PASS] A18 theta_3 exact (live, lib415): B32 5/36, 759/17500, 41/1452, 109/7200 at 1/2, 9/16, 4/7, 11/19; B32P 5/24 at 1/2
+[PASS] A19 theta_3 = (X* - (1 - rho)/4)/(1 + rho), X* = (1 - rho - rho^2)/(1 - rho^2), at all four tilts (exact)
+[PASS] A20 general step law Z_(n+1)/Z_n = rho(1+rho) + (1-rho^2)(p0 - rho p3): 40 random exact instances
+[PASS] A21 golden window edges bracketed exactly: g_eff(rho^2) = 1 in (0.569787, 0.569788), mu(rho) = 1 in (0.587401, 0.587402)
+[PASS] A22 window membership: 4/7, 11/19 inside; 9/16 and 1/2 outside
+[PASS] A23 rank-7 constants at rho = 1/2: kappa = 5/9, CV^2 = 19/81 (exact)
+[PASS] A24 stored 415 horizons: Z-contraction certified at rho = 1/2 for n = 7..27; N_eff growth certified at 4/7 and 11/19 for n = 14..27
+[PASS] A25 stored 415: 9/16 (outside the window) already certifies 13 growth steps, so the window edge is not the cause (hunch refuted)
+[PASS] A26 stored 415 control: B32P certifies 0 steps of either kind at every tilt
+[PASS] A27 stored 415 subtree split: node-uniform split certificate <= 118.2 balls vs N_eff >= 2.6e5 at depth 28 (the split route is far short)
+      -> max cert 118.2, min N_eff 2.67e+05
+[PASS] A28 stored 416: top-3-bit fiber sums of D_j never vanish (all machines, ages, tilts); pairing bound exceeds the trivial 31 for j >= 5
+      -> the fiber-cancellation hunch is refuted; the old split-age kernel wall stands
+[PASS] A29 stored 417: M(52) = 85, s_min = tau* agreement, controls B32P/TWIN98/B5 behave, single-letter run law 0 exceptions
+[PASS] A30 stored 417: s_min(1..8) = 2, 4, 4, 6, 6, 8, 8, 9 and s_min is non-decreasing to m = 86
+[PASS] A31 live: no y < 2^18 with weight below s_min(m) survives m relay steps, m = 1..6 (digit supply floor)
+    (Key 4.0 lock checks: 31/31)
+=== Lock 5a (Key 5.0 upgrades, 447)
+[PASS] L5a-1 live: all 126 periodic words p <= 6 are followed (2 periods) by their own negative fixed point mod 2^(6p): no positive integer follows a periodic word forever
+[PASS] L5a-2 live: zero-switch extremes 8^K - 9 and 8^K - 5 free-run >= K steps, K < 40 (the s = 0 floor 8^K - 9 is attained)
+[PASS] L5a-3 stored 447: exact min y over <= s switches beats the proved floor (8/9)^(K-l) 8^l - 9 at every K <= 24, all s
+[PASS] L5a-4 live: m_44 = 3.77e26 and m_43 re-run in big integers coast >= 44 / 43 free steps (ladder certified to K = 44)
+[PASS] L5a-5 stored 447: m_K >= 2^(1.5K) for every K <= 44, so freerun(y) <= log2(y)/1.5 for every y < m_45
+[PASS] L5a-6 stored: 447 ladder equals 417 ladder for K <= 34 (two engines)
+=== Lock 5b (Key 5.0 upgrades, 445 / 446 / 449)
+[PASS] L5b-1 live: telescoping P(root) = sum_{|u|=k} W(u)^2 P(u) exact at k = 1..6 (horizon 6, rho = 4/7)
+[PASS] L5b-2 stored 445: k-block certified N_eff(28) >= 21,199 (rho = 4/7) and >= 1,786 (1/2) on B32 (Key 4.0: 91 / 25)
+[PASS] L5b-3 stored 445 control: the block bound cannot certify the ghost (B32P floors 64 / 9 = its true N_eff)
+[PASS] L5b-4 stored 445: rho^4-weighted cheap-coin share 0.148 on B32 vs 0.94 on B32P (the squared-tilt surplus engine)
+[PASS] L5b-5 stored 446: resonance calendar period exactly 8^j, j <= 4
+[PASS] L5b-6 live: age-1 resonance d = 7 mod 8 <=> 9^(d+1) = 1 mod 64; matches the stored calendar
+[PASS] L5b-7 stored 446: resonance-subtracted fluctuation <= 2.80 ball units (B32, m >= 16, j <= 6) vs 27..240 for the cell pairing
+[PASS] L5b-8 stored 446 control: B32P is one ball (ancestor-pair cross terms -0.020 shot units)
+[PASS] L5b-9 stored 449: tau_m* = s_min(m) independently certified m = 1..78 (UNSAT at s-1 + SAT at s), 78/78 witnesses
+[PASS] L5b-10 live: the m = 78 witness (weight 48) relays 78 steps in big integers
+=== Lock 6 (NEW, sign-quadrant law, 448)
+[PASS] L6-1 live: hull law on 30 relays, 1860 periodic words p <= 5: fixed points in [-e_max, -e_min] (negative on every (++) relay)
+[PASS] L6-2 live: every negative offset e gives the positive free fixed point -e (27/27 in the grid)
+[PASS] L6-3 live: sandwich (9/8)^t(y0+5)-5 <= y_t <= (9/8)^t(y0+9)-9 on B32, y0 < 3000: (++) orbits diverge at (9/8)^t
+[PASS] L6-4 live: shift conjugacy y -> y - 8 carries relay (5, 9) to (13, 17)
+[PASS] L6-5 stored 448: all 9 (++) relays grow N_eff (1.47..1.55 /level) and climb the free ladder (slope >= 1.66), no positive free cycle
+[PASS] L6-6 stored 448: all 21 relays with a negative offset freeze (N_eff growth <= 1.04, ladder slope <= 0.21) on their forced ghost
+    (layer 1: 53/53; Key 4.0 wall-clock bar A37 excluded, CPU bar below)
+=== LAYER 2  Key 5.5 seam locks S475..S479 + seam lethals, imported read-only
+=== S475  word cost, cofactor law, gap-12 ladder (cofactor475)
+[PASS] S475-1 live: every K-letter word costs exactly 3K - 1 bits (2^(K-1) classes mod 2^(3K-1), none decided by 3K - 2 bits), K = 2..6, four relays
+[PASS] S475-2 stored: r_w closed form, sibling digit law and branch law hold on every word (B32 16382/8191, gap12 16382/16382)
+[PASS] S475-3 stored: switch cofactor law v2(9^l u + (e' - e)/4) = 3l' (final run >= 3l - 2) on 498 + 556 record switches
+[PASS] S475-4 stored: zero-digit coin is fair, P(zero | zero) = 0.24983, 0.24988
+[PASS] S475-5 live: every gap-12 ladder entry m_K (K = 1..46) free-runs >= K steps, ladder is monotone, K <= 5 entries are the true minima; m_46 = 7439548849147363896397768091
+[PASS] S475-6 live: gap-12 ladder slope log2 m_K ~ 2.056 K (the old 1.66 was a short-range fluke)
+=== S476  sliding-height Q_k (horizonfree476)
+[PASS] S476-1 stored: on all 30 (relay, rho, k, H) rows, exact max <= run-conditioned transfer bound <= memoryless product
+[PASS] S476-2 stored: B32 horizon H = 18, k = 8: max Q = 0.502 (rho 1/2), 0.223 (rho 4/7)
+[PASS] S476-3 lethal: ghost relay B32P stays high and RISES with H (k = 8: 0.575 -> 0.858); never under the 0.8 bar
+[PASS] S476-4 stored: B32 sliding Q_8(H = 18) stays <= 0.51 at every start depth recorded
+=== S477  rho^4 shot bound, trunk split, calendar (rho4shot477)
+[PASS] S477-1 live: exact Z_d(rho^2), Z_d(rho^4) on the B32 tree, d = 0..9, match the stored C run (Z_1 = 5/64, 17/4096)
+[PASS] S477-2 stored: shot <= 2 (maxdev / g_j) / sqrt(N_d) at 774/774 points
+[PASS] S477-3 stored: B32 ball count grows x1.301/level (bound shrinks x0.877); ghost B32P slower (x1.001)
+[PASS] S477-4 stored: trunk cut at r0 = 4 leaves pooled deep sum|cross| = 1.001 shot units, worst point 3.405
+[PASS] S477-5 stored: age-j calendar is exact, period 8^j (age 5: 32768), phases sum to zero, all three relays
+=== S478  pre-seam zero-run caps and tau_m* (freecap8_478)
+[PASS] S478-1 live: proved size cap k_size(d) from the exact free-run ladder, d = 1..8: [1, 3, 5, 5, 8, 9, 10, 15]; matches stored d = 0..30
+[PASS] S478-2 live: exhaustive budget-tree walk W = 8..18 reproduces node counts and pre-seam caps {8: 2, 10: 2, 12: 3, 14: 4, 16: 6, 18: 6}
+[PASS] S478-3 stored: exhaustive cap is monotone in W, <= 8 through W = 28, and 16 at W = 46 (every input of weight <= 46)
+[PASS] S478-4 stored vs proved: no by-depth exhaustive cap exceeds the size cap k_size(d)
+[PASS] S478-5 stored: over ALL optimal inputs, m = 35..78, the longest pre-seam zero run is 10 (m = 58, 59); the old "<= 8" was a witness artifact
+[PASS] S478-6 live: the SAT witnesses for m = 81 (weight 50) and m = 82 (weight 51) are replayed: right weight, survive m free steps
+[PASS] S478-7 stored: independent certifier gives tau_79..82 = 50, 50, 50, 51 (UNSAT legs all OK), matching the archive incumbents
+[PASS] S478-8 honesty: the independent tau horizon is m = 82, not 86 (the run hit its start deadline before m = 83; recorded as a CAP line). m = 83..86 stay OPEN
+=== S479  F_K switch cube and ghost lattice (aperiodic479)
+[PASS] S479-1 live: F_K = r_0 + sum eps_j D_j mod 2^(3K-1), D_j = -(e7-e3) 8^j 9^-(j+1), K = 2..10, four relays; generators sum to -(e7-e3) mod 8^(K-1)
+[PASS] S479-2 live: ghost lattice identity 9^K u + C_w = 8^K u_K, u = y*_w mod 8^K, u_K = (9/8)^K (u - y*) + y*, on 2040/2040 words (K <= 8, four relays); y*_w in the hull
+[PASS] S479-3 live: overall min gap of F_K is exactly |e7 - e3| (4, 4, 12), achieved only by the two ghost shadows -e3, -e7 mod 2^(3K-1), K = 3..12
+[PASS] S479-4 live: initial-run law: a word opening with a equal letters (constant e) (a <= K - 1) has r + e = 0 mod 8^a and r + e >= 4 * 8^a, K <= 10
+[PASS] S479-5 live: letter-swap conjugacy y -> y + 4 maps F_K(+5,+9) onto F_K(+5,+1), K = 2..11
+[PASS] S479-6 lethal: B32P has min F_K = 7 (its positive ghost) for every K = 3..11; gap multisets differ from gap12 (the ghost moves r_0, not just the spacing)
+[PASS] S479-7 stored: bulk min-gap slope [1.457, 1.457, 1.438, 1.438] sits on the cube count log2(8/3) = 1.415, K <= 23
+=== LETHAL  mutated inputs must be caught
+[PASS] L-1 a cube shifted by 8^(K-1) is NOT F_K (the cube test can fail)
+[PASS] L-2 generators with the wrong 9-power fail the generator-sum identity
+[PASS] L-3 perturbed m_46 (minus 8, plus 2) does not survive 46 gap-12 steps
+[PASS] L-4 flipping one bit of the m = 81 witness kills it before 81 steps
+[PASS] L-5 budget walk distinguishes W = 12 from W = 14 (cap table is not a constant)
+[PASS] L-6 u off by one breaks the ghost lattice identity
+    (layer 2: 36/36)
+=== K6 Lock 5a  post-seam: lattice identity, switch refund, repulsion, floors
+[PASS] K6-5a-1 live: lattice identity 8^K y_K - 9^K y_0 = C_w on every class of F_K, K = 2..8 (254 classes, 0 bad)
+[PASS] K6-5a-2 live: ghost repulsion: the shadows of -5 and -9 are the only pair at gap |e7 - e3| = 4 in F_K (K = 3,5,7,9); both satisfy 9^K u + C_w = 8^K u exactly; every other gap > 4
+[PASS] K6-5a-3 live: switch-refund law v2(9^l u + (e'-e)/4) = 3*(next run) on every switch of every start < 2^16 (2732 switches, 0 bad)
+[PASS] K6-5a-4 live: the same law on the (+5, +17) relay over every gap-12 ladder record K = 8..46 (549 switches)
+[PASS] K6-5a-5 live: K = 44 B32 floor m_44 = 377116958760730747068258043 free-runs >= 44 steps, m_44 - 8 (same letter class) does not, ladder non-decreasing K = 1..44
+[PASS] K6-5a-6 live: B32 ladder slope log2 m_K per K over K = 8..44 is 2.062 (the fair-coin count gives about 2; 475 explains it as three bits back per terminal zero digit)
+=== K6 Lock 5b  pre-seam: sliding height, shot noise, caps, tau horizon
+[PASS] K6-5b-1 stored 476: ghost B32P worst Q_8(v;H) at depth 8 climbs with H only: [0.15, 0.35, 0.51, 0.78, 0.83] (horizon artifact of 445 removed)
+[PASS] K6-5b-2 stored 476: honest B32 at H = 18, k = 8 stays < 0.55 (rho 1/2, max 0.502) and < 0.25 (rho 4/7, max 0.223) at every depth 0..10
+[PASS] K6-5b-3 stored 476 (the honest catch): at fixed H = 12 the B32 worst node drifts up with depth (0.03 -> 0.21 -> 0.45): depth-uniformity stays OPEN
+[PASS] K6-5b-4 live exact: B32 squared-tilt ball count N_d = Z_d(rho^2)^2 / Z_d(rho^4) grows x1.491 per level on average over d = 3..9 (rho 1/2; single steps [2.95, 0.73, 2.79, 0.93, 1.53, 1.3], lumpy): the shot bound 2*(dev/g)/sqrt(N_d) shrinks
+[PASS] K6-5b-5 stored 477: shot <= rho^4 bound on all 774 stored rows
+[PASS] K6-5b-6 live: proved size cap k_max(d) = max{k : m_k <= floor((9/8)^d (8^d + 8)) - 9} rebuilt from the exact ladder, = stored d = 0..30
+[PASS] K6-5b-7 stored 478 exhaustive: pre-seam zero runs <= 8 for weight <= 28, <= 16 at weight 46, cap/W in [0.33, 0.37] for W >= 30
+[PASS] K6-5b-8 stored + live replay 478: tau_m* independently certified for m = 79..82 (50, 50, 50, 51), witnesses survive and weigh in; independent horizon is m = 82
+[PASS] K6-5b-9 flag: tau_m* for m = 83..86 rests on the archive certifier alone (478 ran out of its time cap): Key 6.0 quotes 1..86 with the 83..86 caveat
+=== K6 flags  side tracks that finished between 480 and 499
+[PASS] K6-F1 stored 482: weight floor 52 on the #406 chain: 9323/9323 open cells certified
+[PASS] K6-F2 stored 483: shadow-ray floor: no power 2^n (n > 8) on the ray with fewer than 18 zeros below its top trit
+[PASS] K6-F3 stored 485: below 10^12 only 65537 and 1492993 are deep-board primes; live: both have 2-clock dividing 2^9*3^6, p = 1 mod 1024, and 2^10 divides the 3-clock
+=== K6 lethal mutations
+[PASS] K6-L1 C_w off by one breaks the lattice identity
+[PASS] K6-L2 a refund law shifted by one bit is rejected on 25 switches below 4096
+[PASS] K6-L3 the ghost table fed into the honest-machine bar (< 0.55) fails it
+[PASS] K6-L4 deleting the lowest set digit of the m = 82 witness kills it before 82 steps
+[PASS] K6-L5 m_44 + 8^10 does not free-run 44 steps (the floor is a point, not a band)
+    (layers 1-3: 112/112)
+=== K61 Lock 5a upgrades (505-511)
+[PASS] K61-5a-1 live: exact ladder to K = 62: m_61 = 5122056372146909755252812384025269783 (~2^121.95) and m_62 = 7995474003067681779651750205920293111 (~2^122.59) free-run exactly 61 / 62 steps; m_61 - 8^10 does not; every y < m_63 coasts <= 62
+[PASS] K61-5a-2 live: ladder slope log2 m_K per K over K = 20..61 is 1.9972; ladder non-decreasing K = 1..61
+[PASS] K61-5a-3 stored 510: the 2^36-candidate forward certifier gives K_max(36) = 56 (every y < 2^108 coasts <= 55) and matches the join on 20/20 K
+[PASS] K61-5a-4 live: 3-adic mirror cube: exactly 2^n residues y mod 9^n admit n integer backward steps (n = 1..4); each backward step is automatically free
+[PASS] K61-5a-5 live: carry-relay identity (S_t - r)/8^t = -9^(-t)(y_t + 5) mod 2^60 on 469 steps (40 random runs + the records K = 10..30)
+[PASS] K61-5a-6 stored 511: hull census b odd <= 999, |x| <= 50,000: 30 eternal rationals on B32, all in [-9, -5], all eventually periodic, periodic denominators | 9^p - 8^p; outsiders die by step 16
+[PASS] K61-5a-7 live: -117/17 is a free period-2 point inside the hull (two free steps return it; 17 = 9^2 - 8^2)
+[PASS] K61-5a-8 stored 511: all-s coupled run floor log2(y0+9) >= 2 + alpha(K - 2/3)/((1 + alpha/3)^(s+1) - 1) holds on all 399 exact m_K(<= s), K <= 28; tight at s = 0
+[PASS] K61-5a-9 live: the floor holds on every record K = 20..61 at its own switch count, and its slope at s = 17 is 0.1002 > 0.1 bits/step (positive for every s)
+[PASS] K61-5a-10 stored 511: anti-periodic-shadow theorem 8^(K0+l) < 9^(K0+p)(N+9) on 34764 periodic windows of records K = 1..60, 0 violations
+[PASS] K61-5a-11 live: m_22 shadows a 6-letter block for l = 18 steps; T > 0, 8^19 | T, and 8^19 < 9^7 (N + 9)
+=== K61 Lock 5b upgrades (509, 512)
+[PASS] K61-5b-1 stored 509: horizon-free identity Z_(d+k) = sum_v x^(S_v) M_k(z_v mod 2^(3k-1), phase) exact as polynomials (150/150 per machine)
+[PASS] K61-5b-2 live: M_2(u) has period exactly 2^(3k-1) = 32 in u (16 is not a period), B32 phase 9
+[PASS] K61-5b-3 stored 512 (exact rationals): occupancy separator pi_30^(rho^2)(F_4) = 0.0029 / 0.0034 (B32) vs 0.687 / 0.571 (B32P): >= 167x
+[PASS] K61-5b-4 stored 512: k = 1 shell certificates 25/27 (rho 4/7) and 21/27 (rho 1/2) reproduce 509
+[PASS] K61-5b-5 stored 512: 32-cell profile certificates close k = 2, 3, 4 (26/26, 25/25, 24/24) on B32 at both tilts; 0 deep B32P certs at k = 4; 0 false certs anywhere
+[PASS] K61-5b-6 stored 512: bridge: every F_r image z >= m_r, z <= 9^d + 8(9/8)^d - 9, so pi_d(F_r) = 0 for r > r_max(d) (d <= 30)
+[PASS] K61-5b-7 stored 512: drain recursion Z_(d+1)(F_r) = Z_d(F_(r+1)) + I_(d+1)(F_r) and its telescoped ladder exact as integer polynomials on every machine
+[PASS] K61-5b-8 live: the drain recursion on a fresh depth-11 tree, B32 and B32P, every d < 11 and r < 8 (as multisets of popcount sums)
+[PASS] K61-5b-9 stored 512: injection constant over the whole triangle d <= 30, r <= 39: B32 3.94 (rho 1/2) vs B32P 1.9e+22 (one landing on the eternal cell 7)
+=== K61 companion flags (505, 506) and per-build verifier files
+[PASS] K61-F1 stored 505: H_max(24) = 275; conservation ints(w + 1) = nodes(w) on every weight 1..23; 185,802,869,624 weight-24 integers
+[PASS] K61-F2 live: six-bit weight 3 has exactly the 22 census values with c < 48 (largest 4785157); stored 506 closes it over all exponents (40/40)
+[PASS] K61-V-505 stored halfk24close_505: verify505: 18/18 PASS
+[PASS] K61-V-506 stored sixbitclose_506: verify506: 40/40 PASS
+[PASS] K61-V-508 stored cubemitm508: verify508: 20 PASS, 0 FAIL
+[PASS] K61-V-509 stored multistepneff509: verify509: 21 PASS, 0 FAIL
+[PASS] K61-V-510 stored hypercarry510: verify510: 23 PASS, 0 FAIL
+[PASS] K61-V-511 stored hullseries511: verify511: 26 PASS, 0 FAIL
+[PASS] K61-V-512 stored occupancylock512: verify512: 27 PASS, 0 FAIL
+=== K61 lethal mutations
+[PASS] K61-L1 B32P: 7 free-runs 200 steps on the all-L' word with 0 switches; the s = 0 floor (y + 9 >= 8^K) fails at K = 2: the proof needs y + e7 > 0, and 7 - 7 = 0
+[PASS] K61-L2 B32P: the ghost has N = -9 < 0 and the shadow integer T is exactly 0 (K0 < 12, p = 1, 2): the anti-shadow theorem has nothing to bite
+[PASS] K61-L3 m_61 + 2^121 and m_61 - 4 (same residue mod 4) both fail before 61 steps: the K = 61 floor is a point
+[PASS] K61-L4 the census's longest outsider -20209751/427 dies after exactly 16 free steps
+[PASS] K61-L5 the ghost occupancy table fed into the honest-machine bar pi_30(F_4) < 0.01 fails it
+[PASS] K61-L6 carry-relay identity with the ghost offset 5 replaced by 6 fails at t = 0
+[PASS] K61-L7 swapping the B32P injection constant in for B32 blows the telescoped bound by > 10^6
+    (layers 1-4: 148/148)
+=== K7 Lock 5a (515, 519, 520)
+[PASS] K7-5a-1 live: three-place product 9(8/9)^M 8^(-M) 9^(M-1) = 1 exactly (M < 80); compression wall delta* = 1 - log8/log9 = 0.053605; stored 515: actual product <= 1 on all 43 records
+[PASS] K7-5a-2 live: exactly 2^m starts y < 8^m free-run m steps (m = 1..5: [2, 4, 8, 16, 32]), two per corner class
+[PASS] K7-5a-3 stored 515: gate pass rate per extra free step 4^(-1) on pinned starts (B32, m = 14: 0.2501, 0.0622); B32P keeps a ghost floor (rate stalls at 1/256)
+[PASS] K7-5a-4 stored 515: balanced / substitution / folding / pair-parity words make corners at the coin rate (least-corner bits/step within 0.12 of the coin control at every length 20..60)
+[PASS] K7-5a-5 live: every integer-preserving relay has e3 = 5, e7 = 1 mod 8, so v2(e7 - e3) = 2 exactly (36/36 grid relays; stored 519 grid agrees)
+[PASS] K7-5a-6 live: D_t / 8^t = 4 mod 8 for t < 13 on six relays (B32, the four (+,+) classes, B32P)
+[PASS] K7-5a-7 live: general carry identity y_t + e3 = 9^t (r - S_t) / 8^t (mod 2^60) on 53 steps of three non-B32 relays
+[PASS] K7-5a-8 live: letter-swap conjugacy y -> y + 4 carries relay (5, 9) onto (e7 - 4, e3 - 4) = (5, 1) step for step (1000 free starts)
+[PASS] K7-5a-9 stored 519 (parsed live): m_K(5, 1) = m_K(5, 9) + 4 and m_K(13, 1) = m_K(5, 17) + 4 at every K = 2..54
+[PASS] K7-5a-10 stored 519: five relay ladders to K = 54, three genuine classes, slopes 1.965 / 2.051 / 2.016
+[PASS] K7-5a-11 stored 520: the packed 8-byte join reproduces m_K at K = 56, 60, 61, 62 exactly
+[PASS] K7-5a-12 live: exact ladder to K = 64: m_63 ~ 2^124.94, m_64 ~ 2^128.79 free-run exactly 63 / 64 steps; m_63 = r_(2)(62); every y < m_65 coasts <= 64
+[PASS] K7-5a-13 live: ladder slope over K = 20..64 is 1.9944
+[PASS] K7-5a-14 live on stored 520 rows: r_(2)(K) <= step(m_K) < (9/8)(m_K + 1) on all 17 over-delivering rungs K <= 64; equality on 15 (exceptions K = 12, 36)
+[PASS] K7-5a-15 live: one free step lowers the free-run length by exactly one (400 random starts): the over-delivery lemma
+=== K7 Lock 5b (514, 516, 517, 518)
+[PASS] K7-5b-1 stored 514: slack-factor drain theorem theta* = 4 gamma; tail gamma (d >= 10) = 0.395 / 0.527 -> theta* = 1.58 / 2.11
+[PASS] K7-5b-2 live: the per-step floor (1 + x) x^2 belongs to coin 3 (digits 3, 7) and is the smallest of the four coin polynomials termwise
+[PASS] K7-5b-3 stored 514: profile radius delta* = 0.0754; B32 cell TV <= delta* for d = 16..26; B32P cell TV (either tilt) >= 0.5 at every depth
+[PASS] K7-5b-4 stored 514: B32P injection c_max grows exactly x4 per shell (theta = 4 > theta*)
+[PASS] K7-5b-5 live: the 516 witnesses are valid relay paths of weight 52 (m = 85) and 53 (m = 86); the 83-digit prefix has weight <= 52
+[PASS] K7-5b-6 stored 516 + 478: UNSAT(83, 51), UNSAT(86, 52) and monotonicity give tau_83..86 = 52, 52, 52, 53: every tau_m*, m = 1..86, independently certified
+[PASS] K7-5b-7 live: brute-force tau_m* for m = 1..12 = [2, 4, 4, 6, 6, 8, 8, 9, 10, 10, 11, 11]
+[PASS] K7-5b-8 stored 516: survival-conditioned max pre-seam zero run over all survivors m = 35..70: 10 / 10 / 12 (slack 0 / 1 / 2), against 16 unconditioned
+[PASS] K7-5b-9 live (j = 2): period theorem D(u; h + s 2^(3+3j)) = D(u; h) and halving lemma D^(b)(h) + D^(b)(h + 2^(3j+b-3)) = 2 D^(b-1)(h), b = 3..5
+[PASS] K7-5b-10 stored 517: calendar sums 0 for j = 2, 3, 4 at every b on B32 / B52 / B32P; +-800 only at j = 1; 0 period / halving violations in the C samples
+[PASS] K7-5b-11 stored 517: shell-stratified rho^4 shot bound valid at 246/246 points
+[PASS] K7-5b-12 stored 518: fuel-state transfer bound valid and < 1 on all 36 cases; it never beats the run-length state by more than 0.02 (worst gap either way 0.042): no separation
+[PASS] K7-5b-13 live: fuel (free-run length) drops by exactly one per free step on 7,500 starts; the B32P ghost 7 has infinite fuel
+[PASS] K7-5b-14 stored 518: height-derivative separator R_H(d): honest <= 1.43 / 1.20, ghost >= 1.44 / 1.73 at every depth 0..10
+=== K7 per-build verifier files (514-520)
+[PASS] K7-V-514 stored injectionbound514: verify514: 19 PASS, 0 FAIL
+[PASS] K7-V-515 stored cubecomplexity515: verify515: 27 PASS, 0 FAIL
+[PASS] K7-V-516 stored tau86close_516: verify516: 19 PASS, 0 FAIL
+[PASS] K7-V-517 stored calendarproof517: verify517: 15 PASS, 0 FAIL
+[PASS] K7-V-518 stored fueltransfer518: verify518: 13 PASS, 0 FAIL
+[PASS] K7-V-519 stored relaysweep519: verify519: 14 PASS, 0 FAIL
+[PASS] K7-V-520 stored mitm3way520: verify520: 20 PASS, 0 FAIL
+=== K7 lethal mutations
+[PASS] K7-L1 B32P: tau_m* stalls at 3 for every m >= 2 ([2, 3, 3, 3, 3, 3, 3, 3, 3, 3]): the ghost coasts free; the B32 certificate cannot hold there
+[PASS] K7-L2 flipping one bit of the m = 86 witness breaks the coin rule; the witness is not a B32P path
+[PASS] K7-L3 the over-delivery "equality" r_(2) = step(m_K) is false at K = 12, 36: only the inequality is a theorem
+[PASS] K7-L4 relay (5, 5) (gap 0, v2 = infinity) is not integer-preserving: (9*7 + 5)/8 is not an integer; the v2 = 2 law is forced
+[PASS] K7-L5 the ghost node-wise growth Q_6(.;18) - Q_6(.;10) exceeds every honest value
+[PASS] K7-L6 m_64 - 4 fails before 64 steps while m_64 + 2^191 does not: the cube condition is exactly mod 2^(3K-1)
+[PASS] K7-L7 stored 515: on B32P N = -9 and Q = 1 at every depth: the compression lemma dies at the sign of N
+    (Key 7.0 layers: 191/191)
+=== K71 layer 6: the zero-sum calendar for every j >= 2 (544)
+[PASS] K71-CAL-1 live (j = 2, 24 cells on B32 + B32P): the paired shift Phi gives D2 + D2(Phi) = 2 D1 (beta = 3j - 1) and D1 + D1(Phi) = 0 (beta = 3j - 2)
+[PASS] K71-CAL-2 live proof arithmetic: for every j in 2..2000 both shifts sit at bit >= 3 (h stays 1 mod 8, the coin c0 is untouched) and every level-i leaf bit is >= 1; at j = 1 they do not: the theorem starts at j = 2
+[PASS] K71-CAL-3 stored 544: exhaustive j = 2, 3, 4 (51,130,368 pairs) and random j = 5, 6, 7 (1.8 M pairs) on B32 / B52 / B32P: 0 failures; ALL-j >= 2 CALENDAR PROVED
+=== K71 layer 6: the deep-window ladder (544)
+[PASS] K71-LAD-1 live: m_56 .. m_72 non-decreasing and each free-runs at least K steps in exact integers; m_72 = 8449389247459291323266991217345804193846807 (~2^142.6)
+[PASS] K71-LAD-2 stored 544: m_65 and m_72 as certified by the fixed 4-limb engine (K = 65 is a native 194-bit run)
+[PASS] K71-LAD-3 stored 520 m_64 survives the ring-bug fix: the fixed engine reproduces it
+=== K71 per-build verifier files (544-550)
+[PASS] K71-V-544 stored calendarzero544: verify544: 23 PASS, 0 FAIL
+[PASS] K71-V-545 stored rung3aclose545: verify545: 18 PASS, 0 FAIL
+[PASS] K71-V-546 stored coweight12close_546: verify546: 8 PASS, 0 FAIL
+[PASS] K71-V-547 stored dip70_72_547: verify547: 19 PASS, 0 FAIL
+[PASS] K71-V-548 stored threebitw4_close548: verify548: 17 PASS, 0 FAIL
+[PASS] K71-V-549 stored floors54_c_549: verify549: 17 PASS, 0 FAIL
+[PASS] K71-V-550 stored sevenbit_241_550: verify550: 26 PASS, 0 FAIL
+=== K71 flags: what 545-550 settled (stored records)
+[PASS] K71-F-545 stored 545: Rung 3a closed for every d at rate 0.8927645 per trit (lattice sliver closed; COMPUTER-ASSISTED + PROVED chain)
+[PASS] K71-F-547 stored 547: nine units refuted at n = 69, so w_min(2^69) = 11 and the dip 11 -> 10 at n = 70 is certified
+[PASS] K71-F-546 stored 546: the hot leaf (3, [3]) root never returned; recorded as OPEN, not claimed
+[PASS] K71-F-549 stored 549: parents 1300..2399 all certified wt3 >= 54, so 1,450 + 1100 of 30,465 cells
+[PASS] K71-F-548 stored 548: 64 / 64 K = 16 stage-A chunks joined, every three-lens survivor dead to the 480 wheel: three-bit weight 4 stage A dead at K = 16
+[PASS] K71-F-550 stored 550: 16 / 16 seven-bit stage-A stripes; 1 state passes 241 and the free tooth 7 kills it, so stage A is empty
+[PASS] K71-F-550a stored 550: the a = 0 branch: all 640 ghost states dead to the deep-2 primes, 8/8 plants alive, box F = 18 census values
+=== K71 lethal mutations
+[PASS] K71-L1 shifting h alone (no u move) breaks the paired identities on 4 of 6 cells: the u-shift is load-bearing
+[PASS] K71-L2 m_72 - 4 fails before 72 steps while m_72 + 2^215 does not: the cube condition is exactly mod 2^(3K-1)
+[PASS] K71-L3 m_71 - 2 does not free-run 71 steps
+=== Scoreboard  Key 1.0 .. Key 7.1 on the seven-lock scale (strict = PROVED only; workshop = 1/2 per finite certificate)
+   Key 1.0      locks 1-4 0/4  5a 0   5b 0   6 0    strict 0/7  workshop 0/7   raw carry count, separates nothing
+   Key 2-naive  locks 1-4 1/4  5a 0   5b 0   6 0    strict 1/7  workshop 1/7   thinness 2^m vs q^m, sees only C1
+   Key 2D       locks 1-4 3/4  5a 0   5b 0   6 0    strict 3/7  workshop 3/7   two-time norm, fails C2
+   Key 2.0      locks 1-4 4/4  5a 0   5b 0   6 0    strict 4/7  workshop 4/7   carry tax: all four controls
+   Key 3.0-3.3  locks 1-4 4/4  5a 0   5b 1/2 6 0    strict 4/7  workshop 4.5/7   wave track: tilted tree, landing tables, golden window
+   Key 3.4      locks 1-4 4/4  5a 1/2 5b 0   6 0    strict 4/7  workshop 4.5/7   operator track: digit supply, nilpotency radius, free-run ladder
+   Key 4.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1/2  strict 4/7  workshop 5.5/7   weld of 3.x + 3.4 + post-seam identity
+   Key 5.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   sign-quadrant law PROVED
+   Key 6.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   exact parts sharpened; both open sentences still open
+   Key 6.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   all-s floor, anti-shadow, drain recursion PROVED; hull lemma and uniform injection still open
+   Key 7.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   tau_m* to 86, ladder to 64, calendar period PROVED; all-K slope 2 and the uniform shell law still open
+   Key 7.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   calendar zero-sum for every j >= 2 PROVED, ladder to 72; all-K slope 2 and the uniform shell law still open
+[PASS] K71-SCORE Key 7.1 scores strict 5/7, workshop 6/7, the same as Key 7.0: the calendar theorem is a full-j sentence inside Lock 5b, but Lock 5b needs the uniform shell law too
+[PASS] K71-TIME referee CPU time 0.83 s < 1.5 s for the Key 7.1 layers (kept from key71_arena.py)
+    (Key 7.1 layers: 216/216)
+=== K72 layer 7: the tau rung at m = 89 (565 + 591)
+[PASS] K72-TAU-1 live: the 591 weight-55 word of length 89 obeys the coin rule and its octal input free-runs 89 steps (tau_89 <= 55)
+[PASS] K72-TAU-2 stored 591: (89, 54) resumed from 565's 152,962 cones and exhausted all 262,136 depth-18 cones with no witness (tau_89 >= 55)
+[PASS] K72-TAU-3 stored 591: tau_87 = tau_88 = 54, tau_89 = 55 certified; floor tau_d* >= 55 for d >= 89 (a prefix of a survivor survives)
+=== K72 layer 7: sixth-moment class sums (590)
+[PASS] K72-MOM-1 live: the 2x2 step from (1, 0) reproduces all 11 stored rows (S, C, Z) and a_(k+1) = 26 a_k - 90 a_(k-1); a_11 = 22559547424480
+[PASS] K72-MOM-2 live: a_k = [(7 + s)(13 + s)^(k-1) + (s - 7)(13 - s)^(k-1)] / (2 s), s = sqrt 79, exactly in Q(sqrt 79) for k = 1..11
+[PASS] K72-MOM-3 live regression: the fourth moment class sum is 3^(k-1) 6^(k-1) for k = 1..11
+=== K72 layer 7: unit witnesses (585, 586)
+[PASS] K72-UNIT-1 live: 5 unit witnesses (n = 71, 73..76) re-sum to 2^n exactly: 1 + sum 2^a 3^b
+[PASS] K72-UNIT-2 stored 585: nine units refuted at n = 71 twice (resume and a fresh one-shot, 67,772,318,132 nodes): w_min(2^71) = 11
+[PASS] K72-UNIT-3 stored 586: nine units refuted at n = 73 after a resume: w_min(2^73) = 11; n = 74, 75, 76 stay OPEN at 10 or 11
+=== K72 layer 7: coverage and the cone-68 champion (587, 589)
+[PASS] K72-COV-1 live: the half-tube K = 25 coverage 201,590,522,396 / 557,408,600,212 rounds to 36.1657% (exact fraction in [0.3616565, 0.3616575))
+[PASS] K72-COV-2 stored 589: the cone B = 68 tail run is EXACT with Tmax(68) = 61 at 61454877920834717463
+[PASS] K72-COV-3 stored 589: 11 cycle slices at L = 61..63, primitive cycles found: 0 (the 13 and 17 period-7 cycles only reappear)
+=== K72 per-build verifier files (552-592)
+[PASS] K72-V-552 stored twoplace552: TOTAL 24 PASS, 0 FAIL
+[PASS] K72-V-553 stored drainbridge553: TOTAL 30 PASS, 0 FAIL
+[PASS] K72-V-554 stored octalwedge554: 22 PASS, 0 FAIL
+[PASS] K72-V-555 stored circlearc555: 20 PASS, 0 FAIL
+[PASS] K72-V-556 stored bootstrap556: TOTAL: 30 PASS, 0 FAIL
+[PASS] K72-V-557 stored weightcone557: TOTAL: 20 PASS, 0 FAIL
+[PASS] K72-V-558 stored agebound558: TOTAL: 21 PASS, 0 FAIL
+[PASS] K72-V-559 stored jointtilt559: TOTAL: 23 PASS, 0 FAIL
+[PASS] K72-V-560 stored diffautomaton560: TOTAL: 29 PASS, 0 FAIL
+[PASS] K72-V-561 stored blockjump561: TOTAL: 26 PASS, 0 FAIL
+[PASS] K72-V-562 stored carrytransducer562: TOTAL: 24 PASS, 0 FAIL
+[PASS] K72-V-563 stored bibase563: TOTAL: 23 PASS, 0 FAIL
+[PASS] K72-V-564 stored realblock564: TOTAL: 30 PASS, 0 FAIL
+[PASS] K72-V-565 stored tau92push565: TOTAL 17 PASS, 0 FAIL
+[PASS] K72-V-566 stored switchreg566: TOTAL 20 PASS, 0 FAIL
+[PASS] K72-V-567 stored borrowwave567: TOTAL 16 PASS, 0 FAIL
+[PASS] K72-V-568 stored deepdrain568: TOTAL 25 PASS, 0 FAIL
+[PASS] K72-V-569 stored subtreedelay569: TOTAL 20 PASS, 0 FAIL
+[PASS] K72-V-570 stored mitm82_570: TOTAL 15 PASS, 0 FAIL
+[PASS] K72-V-571 stored mitm84_571: TOTAL 15 PASS, 0 FAIL
+[PASS] K72-V-572 stored roundedgate572: TOTAL 17 PASS, 0 FAIL
+[PASS] K72-V-573 stored pairblock573: TOTAL 12 PASS, 0 FAIL
+[PASS] K72-V-574 stored desert45_574: TOTAL 15 PASS, 0 FAIL
+[PASS] K72-V-575 stored coweight12_575: TOTAL 10 PASS, 0 FAIL
+[PASS] K72-V-576 stored offray47_576: TOTAL 13 PASS, 0 FAIL
+[PASS] K72-V-577 stored wt54batchA_577: TOTAL 16 PASS, 0 FAIL
+[PASS] K72-V-578 stored wt54batchB_578: TOTAL 17 PASS, 0 FAIL
+[PASS] K72-V-579 stored base3r5_579: TOTAL 24 PASS, 0 FAIL
+[PASS] K72-V-580 stored threebitw4_580: TOTAL 19 PASS, 0 FAIL
+[PASS] K72-V-581 stored sevenbitw3_581: TOTAL 19 PASS, 0 FAIL
+[PASS] K72-V-582 stored eightbitw3_582: TOTAL 26 PASS, 0 FAIL
+[PASS] K72-V-583 stored twobitw13_583: TOTAL 18 PASS, 0 FAIL
+[PASS] K72-V-584 stored nafreach7_584: TOTAL 15 PASS, 0 FAIL
+[PASS] K72-V-585 stored unitmin71_585: TOTAL 25 PASS, 0 FAIL
+[PASS] K72-V-586 stored unitmin75_586: TOTAL 31 PASS, 0 FAIL
+[PASS] K72-V-587 stored halftubeK25_587: TOTAL 17 PASS, 0 FAIL
+[PASS] K72-V-588 stored halftubedec18_588: TOTAL 18 PASS, 0 FAIL
+[PASS] K72-V-589 stored cyclesL64_589: TOTAL 26 PASS, 0 FAIL
+[PASS] K72-V-590 stored rung3amoment590: TOTAL 16 PASS, 0 FAIL
+[PASS] K72-V-591 stored tau95final591: TOTAL 24 PASS, 0 FAIL
+[PASS] K72-V-592 stored seamweld592: TOTAL 13 PASS, 0 FAIL
+=== K72 flags: what 585-592 settled or left OPEN (stored records)
+[PASS] K72-F-592 stored 592: the seam-weld auditor re-derives 552..591 in one exact-arithmetic file with 0 FAIL
+[PASS] K72-F-586 stored 586: w_min(2^74), w_min(2^75), w_min(2^76) are tagged OPEN, not claimed
+[PASS] K72-F-588 stored 588: positive slice record 135; negative decade 17 tagged OPEN
+[PASS] K72-F-590 stored 590: the prefactor tightening for 545 is tagged OPEN
+=== K72 lethal mutations (the four --fault-test faults, in place)
+[PASS] K72-L1 flip digit 5 of the tau_89 witness to its other coin: the word dies (weight or free-run breaks)
+[PASS] K72-L2 a_11 + 1 in the 590 table: the 2x2 step / recurrence check rejects it
+[PASS] K72-L3 closed form with 8 in place of 7: the Q(sqrt 79) identity fails
+[PASS] K72-L4 a unit witness term 2^8 -> 2^9 is rejected, and one PASS line turned FAIL in a verify record is caught by the ledger
+FAULT TEST: 4/4 planted faults caught
+=== Scoreboard  Key 1.0 .. Key 7.2 on the seven-lock scale (strict = PROVED only; workshop = 1/2 per finite certificate)
+   Key 1.0      locks 1-4 0/4  5a 0   5b 0   6 0    strict 0/7  workshop 0/7   raw carry count, separates nothing
+   Key 2-naive  locks 1-4 1/4  5a 0   5b 0   6 0    strict 1/7  workshop 1/7   thinness 2^m vs q^m, sees only C1
+   Key 2D       locks 1-4 3/4  5a 0   5b 0   6 0    strict 3/7  workshop 3/7   two-time norm, fails C2
+   Key 2.0      locks 1-4 4/4  5a 0   5b 0   6 0    strict 4/7  workshop 4/7   carry tax: all four controls
+   Key 3.0-3.3  locks 1-4 4/4  5a 0   5b 1/2 6 0    strict 4/7  workshop 4.5/7   wave track: tilted tree, landing tables, golden window
+   Key 3.4      locks 1-4 4/4  5a 1/2 5b 0   6 0    strict 4/7  workshop 4.5/7   operator track: digit supply, nilpotency radius, free-run ladder
+   Key 4.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1/2  strict 4/7  workshop 5.5/7   weld of 3.x + 3.4 + post-seam identity
+   Key 5.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   sign-quadrant law PROVED
+   Key 6.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   exact parts sharpened; both open sentences still open
+   Key 6.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   all-s floor, anti-shadow, drain recursion PROVED; hull lemma and uniform injection still open
+   Key 7.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   tau_m* to 86, ladder to 64, calendar period PROVED; all-K slope 2 and the uniform shell law still open
+   Key 7.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   calendar zero-sum for every j >= 2 PROVED, ladder to 72; all-K slope 2 and the uniform shell law still open
+   Key 7.2      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   tau_89 = 55 certified, moment closed forms, unit dips at 71 and 73; Lock 5a and 5b still need all-K laws
+[PASS] K72-SCORE Key 7.2 scores strict 5/7, workshop 6/7, the same as Key 7.1: every new result is a finite certificate or a closed form, not an all-K law for Lock 5a or 5b
+    (Key 7.2 layers: 278/278)
+=== K73 layer 8: the s0-stratified corner law (595)
+[PASS] K73-CORNER-1 live: the B32 step factors re-derived from x = 16/49: max 1 + x = 65/49, min x^2 (1 + x) = 16640/117649, as stored
+[PASS] K73-CORNER-2 live: exact energy <= exact convex bound on all 36 + 36 depth rows (d = 2..37, both machines)
+[PASS] K73-CORNER-3 stored 595: both corner engine runs reached depth 37 with 0 bad rows
+[PASS] K73-CORNER-4 stored 595: all 5 subtree runs stitch back to the whole-tree distribution and count every root
+=== K73 layer 8: the off-ray kill at L = 120 and the threshold-45 sweep (596)
+[PASS] K73-OFF-1 stored 576 + 596: 34 + 98 = all 132 classes of the L = 120 kill, each 2,111,320,219 lifts with 0 survivors and least bound >= 48 (the lone 47 cell clears 48)
+[PASS] K73-OFF-2 stored 596: all 175 other off-ray cells ran at threshold 45 and end NO SURVIVORS (they were certified at 44 only before)
+[PASS] K73-OFF-3 stored 596: so wt_3(2^n) <= D - 45 for every n > 8 off the 2^8 shadow ray (COMPUTER-ASSISTED), up from D - 44
+=== K73 layer 8: the co-weight 12 hot leaves (575 + 597)
+[PASS] K73-SPINE-1 live walk: the three hot leaves (3, [3]), (2, [2]), (1, [1]), entered through their children, are covered by 27 dead sub-cones with 0 nodes left open
+[PASS] K73-SPINE-2 stored 597: with 453 (tail j >= 23) and 524 (top leaves j = 4..22), the co-weight 12 tree is closed: global wt_3(2^n) <= D - 13 tagged COMPUTER-ASSISTED
+=== K73 layer 8: nine units at n = 74, 75, 76 (598)
+[PASS] K73-UNIT-1 live: the nine-unit ledgers at n = 74, 75, 76 cover every first term >= (2^n - 1)/9 exactly once (unit lists rebuilt in Python) and each run says REFUTED
+[PASS] K73-UNIT-2 live: the ten-unit witnesses of 586 re-sum to 2^74, 2^75, 2^76 exactly, so w_min = 11 at all three: no third dip
+=== K73 layer 8: the tau 90 rung and the K = 25 coverage (599)
+[PASS] K73-TAU-1 stored 599: (90, 55) checkpoint grew from 87,588 to 147,778 of 262,137 cones with no witness; tau_90 >= 55, equality OPEN
+[PASS] K73-TAU-2 live: K = 25 coverage = (201,590,522,396 + 83,430,962,975) / 557,408,600,212 = 51.1333% exactly; the incumbent 279 stands
+=== K73 layer 8: eighth-moment class sums (600)
+[PASS] K73-OCT-1 live: the 2x2 step from (1, 0) reproduces all 14 stored rows and a_(k+1) = 99 a_k - 1134 a_(k-1)
+[PASS] K73-OCT-2 live: a_k = (1/2 + (41/1170) s) r+^(k-1) + (1/2 - (41/1170) s) r-^(k-1), r+- = (99 +- 9 s)/2, s = sqrt 65, exact for every stored k
+[PASS] K73-OCT-3 live: the class sums obey C_(k+1) = 297 C_k - 10206 C_(k-1) (the a-recurrence scaled by 3)
+=== K73 per-build verifier and exit-gate records (593..599)
+[PASS] K73-V-593 stored key72arena593: TOTAL 16 PASS, 0 FAIL
+[PASS] K73-V-594 stored milestone594: TOTAL 28 PASS, 0 FAIL
+[PASS] K73-V-595 stored borrowweld595: TOTAL 54 PASS, 0 FAIL
+[PASS] K73-V-596 stored offray7bit596: TOTAL 29 PASS, 0 FAIL
+[PASS] K73-V-597 stored coweight12spine597: TOTAL 21 PASS, 0 FAIL
+[PASS] K73-V-598 stored unitdip76_598: TOTAL 25 PASS, 0 FAIL
+[PASS] K73-V-599 stored tau90halftube599: TOTAL 22 PASS, 0 FAIL
+[PASS] K73-G-595 stored borrowweld595: raw/exitgate.txt says GATE PASS (archive diff 0, harness, key72, namescan, /tmp clean)
+[PASS] K73-G-596 stored offray7bit596: raw/exitgate.txt says GATE PASS (archive diff 0, harness, key72, namescan, /tmp clean)
+[PASS] K73-G-597 stored coweight12spine597: raw/exitgate.txt says GATE PASS (archive diff 0, harness, key72, namescan, /tmp clean)
+[PASS] K73-G-598 stored unitdip76_598: raw/exitgate.txt says GATE PASS (archive diff 0, harness, key72, namescan, /tmp clean)
+[PASS] K73-G-599 stored tau90halftube599: raw/exitgate.txt says GATE PASS (archive diff 0, harness, key72, namescan, /tmp clean)
+=== K73 lethal mutations (the four --fault-test faults, in place)
+[PASS] K73-L1 one threshold-45 cell flipped to SURVIVORS: the 596 sweep check rejects it
+[PASS] K73-L2 the closed node (9, [3, 4]) deleted from the 597 checkpoint: the hot-leaf walk finds a hole
+[PASS] K73-L3 one first term deleted from the n = 76 nine-unit ledger: coverage breaks, REFUTED is withdrawn
+[PASS] K73-L4 a_10 + 1 in the 600 eighth-moment table: the 2x2 step / recurrence check rejects it
+FAULT TEST: 4/4 planted faults caught
+=== Scoreboard  Key 1.0 .. Key 7.3 on the seven-lock scale (strict = PROVED only; workshop = 1/2 per finite certificate)
+   Key 1.0      locks 1-4 0/4  5a 0   5b 0   6 0    strict 0/7  workshop 0/7   raw carry count, separates nothing
+   Key 2-naive  locks 1-4 1/4  5a 0   5b 0   6 0    strict 1/7  workshop 1/7   thinness 2^m vs q^m, sees only C1
+   Key 2D       locks 1-4 3/4  5a 0   5b 0   6 0    strict 3/7  workshop 3/7   two-time norm, fails C2
+   Key 2.0      locks 1-4 4/4  5a 0   5b 0   6 0    strict 4/7  workshop 4/7   carry tax: all four controls
+   Key 3.0-3.3  locks 1-4 4/4  5a 0   5b 1/2 6 0    strict 4/7  workshop 4.5/7   wave track: tilted tree, landing tables, golden window
+   Key 3.4      locks 1-4 4/4  5a 1/2 5b 0   6 0    strict 4/7  workshop 4.5/7   operator track: digit supply, nilpotency radius, free-run ladder
+   Key 4.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1/2  strict 4/7  workshop 5.5/7   weld of 3.x + 3.4 + post-seam identity
+   Key 5.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   sign-quadrant law PROVED
+   Key 6.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   exact parts sharpened; both open sentences still open
+   Key 6.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   all-s floor, anti-shadow, drain recursion PROVED; hull lemma and uniform injection still open
+   Key 7.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   tau_m* to 86, ladder to 64, calendar period PROVED; all-K slope 2 and the uniform shell law still open
+   Key 7.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   calendar zero-sum for every j >= 2 PROVED, ladder to 72; all-K slope 2 and the uniform shell law still open
+   Key 7.2      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   tau_89 = 55 certified, moment closed forms, unit dips at 71 and 73; Lock 5a and 5b still need all-K laws
+   Key 7.3      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   co-weight 12 closed (D - 13), off-ray D - 45, w_min = 11 at 74..76, eighth moment closed; Lock 5a and 5b still need all-K laws
+[PASS] K73-SCORE Key 7.3 scores strict 5/7, workshop 6/7, the same as Key 7.2: every new result is a finite certificate or a closed form, not an all-K law for Lock 5a or 5b
+    (Key 7.3 layers: 311/311)
+=== K74 layer 9: the tau ladder (602, 627)
+[PASS] K74-TAU-1 live: the (90, 56) and (91, 56) witnesses re-derived on the coin rule (weight 56, free run >= m), and (90, 55) has all 262,137 cones closed: tau_90 = tau_91 = 56
+[PASS] K74-TAU-2 live: every 627 witness re-derived ([])
+=== K74 layer 9: the weight-54 chain (577 .. 626)
+[PASS] K74-WT54-1 live: 170 batches from parent 2,400 to 10899, one contiguous checkpoint, every clear at L = 108 with min-hist >= 54
+[PASS] K74-WT54-2 live: running total 11,000 of 30,465 parent cells certified wt_3(2^n) >= 54 (batch 10,050 OPEN)
+=== K74 layer 9: seven-bit weight 3 (613, 614)
+[PASS] K74-SEVEN-1 live: the 57 census solutions re-sum exactly
+[PASS] K74-SEVEN-2 stored 614: all 14 genuine E/F solutions alive through sieve and teeth, nothing else alive
+=== K74 layer 9: the K = 25 half-tube cover (536 .. 618)
+[PASS] K74-K25-1 live: 4255 distinct roots dug with 0 duplicates, all inside the 4,255-root universe
+[PASS] K74-K25-2 live: 557,408,600,212 of 557,408,600,212 weight-25 integers = 100.0000%, max H = 279; every root dug: H_max(25) = 279 CLOSED
+=== K74 layer 9: rung 3a (622)
+[PASS] K74-LAT live: kappa(d) <= 0.898210 for every d >= 10 (m = 2 piece now 0.737042, was 0.909686)
+=== K74 layer 9: eight-term reach (623)
+[PASS] K74-REACH-1 live: all 11 r = 8 polynomials equal their stored counts at every even n from the start to 40
+[PASS] K74-REACH-2 stored 623: mirror law o <-> 8 - o, and eight powers of 2 reach all 65,537 residues
+=== K74 layer 9: three-bit weight 4 (625)
+[PASS] K74-W4-1 live: the mod 8 pin, so stage A is empty for o = 0, 1, 3, 4
+[PASS] K74-W4-2 live: the census re-sums exactly (111 lines) and obeys the pin
+=== K74 per-build verifier and exit-gate records (601..628)
+[PASS] K74-V-601 stored twocopy601: TOTAL 37 PASS, 0 FAIL
+[PASS] K74-G-601 stored twocopy601: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-602 stored tau90close602: TOTAL 19 PASS, 0 FAIL
+[PASS] K74-G-602 stored tau90close602: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-603 stored mitm86_603: TOTAL 19 PASS, 0 FAIL
+[PASS] K74-G-603 stored mitm86_603: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-604 stored gatecorr604: TOTAL 18 PASS, 0 FAIL
+[PASS] K74-G-604 stored gatecorr604: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-605 stored desert48_605: TOTAL 20 PASS, 0 FAIL
+[PASS] K74-G-605 stored desert48_605: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-606 stored offray46_606: TOTAL 18 PASS, 0 FAIL
+[PASS] K74-G-606 stored offray46_606: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-607 stored offray48_607: TOTAL 19 PASS, 0 FAIL
+[PASS] K74-G-607 stored offray48_607: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-608 stored coweight13tail608: TOTAL 28 PASS, 0 FAIL
+[PASS] K74-G-608 stored coweight13tail608: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-609 stored coweight13hot609: TOTAL 23 PASS, 0 FAIL
+[PASS] K74-G-609 stored coweight13hot609: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-610 stored wt54batchC_610: TOTAL 15 PASS, 0 FAIL
+[PASS] K74-G-610 stored wt54batchC_610: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-611 stored sevenbitC1_611: TOTAL 20 PASS, 0 FAIL
+[PASS] K74-G-611 stored sevenbitC1_611: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-612 stored sevenbitC2_612: TOTAL 21 PASS, 0 FAIL
+[PASS] K74-G-612 stored sevenbitC2_612: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-613 stored sevenbitDE_613: TOTAL 21 PASS, 0 FAIL
+[PASS] K74-G-613 stored sevenbitDE_613: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-614 stored sevenbitFclose_614: TOTAL 15 PASS, 0 FAIL
+[PASS] K74-G-614 stored sevenbitFclose_614: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-615 stored wt54batchD_615: TOTAL 13 PASS, 0 FAIL
+[PASS] K74-G-615 stored wt54batchD_615: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-616 stored halftubeK25_A_616: TOTAL 16 PASS, 0 FAIL
+[PASS] K74-G-616 stored halftubeK25_A_616: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-617 stored halftubeK25_B_617: TOTAL 16 PASS, 0 FAIL
+[PASS] K74-G-617 stored halftubeK25_B_617: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-618 stored halftubeK25_close618: TOTAL 17 PASS, 0 FAIL
+[PASS] K74-G-618 stored halftubeK25_close618: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-619 stored mirror17_619: TOTAL 15 PASS, 0 FAIL
+[PASS] K74-G-619 stored mirror17_619: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-620 stored unitdip78_620: TOTAL 16 PASS, 0 FAIL
+[PASS] K74-G-620 stored unitdip78_620: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-621 stored allmoments621: TOTAL 16 PASS, 0 FAIL
+[PASS] K74-G-621 stored allmoments621: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-622 stored rungalattice622: TOTAL 20 PASS, 0 FAIL
+[PASS] K74-G-622 stored rungalattice622: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-623 stored nafreach8_623: TOTAL 17 PASS, 0 FAIL
+[PASS] K74-G-623 stored nafreach8_623: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-624 stored cyclesL66_624: TOTAL 14 PASS, 0 FAIL
+[PASS] K74-G-624 stored cyclesL66_624: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-625 stored threebitw4all625: TOTAL 17 PASS, 0 FAIL
+[PASS] K74-G-625 stored threebitw4all625: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-626 stored wt54batchE_626: TOTAL 11 PASS, 0 FAIL
+[PASS] K74-G-626 stored wt54batchE_626: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-627 stored tau92surge627: TOTAL 16 PASS, 0 FAIL
+[PASS] K74-G-627 stored tau92surge627: raw/exitgate.txt says GATE PASS
+[PASS] K74-V-628 stored seamweld628: TOTAL 12 PASS, 0 FAIL
+[PASS] K74-G-628 stored seamweld628: raw/exitgate.txt says GATE PASS
+=== K74 lethal mutations (the four --fault-test faults, in place)
+[PASS] K74-L1 one middle batch dropped from the weight-54 chain: the contiguity check rejects it
+[PASS] K74-L2 a 616 root listed twice: the K = 25 cover finds a duplicate
+[PASS] K74-L3 one r = 8 coefficient nudged by 1: the polynomial no longer meets its stored counts
+[PASS] K74-L4 an o = 1 census line with its smallest 2-exponent moved to 3: re-sum and mod 8 pin reject it
+FAULT TEST: 4/4 planted faults caught
+=== Scoreboard  Key 1.0 .. Key 7.4 on the seven-lock scale (strict = PROVED only; workshop = 1/2 per finite certificate)
+   Key 7.3      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   co-weight 12 closed (D - 13), off-ray D - 45, w_min = 11 at 74..76, eighth moment closed
+   Key 7.4      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   tau_91 = 56, co-weight 13 tail and high leaves, K = 25 cover, r = 8 reach rows, kappa <= 0.8983; Lock 5a and 5b still need all-K laws
+[PASS] K74-SCORE Key 7.4 scores strict 5/7, workshop 6/7, the same as Key 7.3: every new result is a finite certificate, a closed form, or a sharper constant, not an all-K law for Lock 5a or 5b
+[PASS] K74-H harness294 --selftest
+[PASS] K74-N-allmoments621/build621.md namescan411 allmoments621/build621.md: 0 hits
+[PASS] K74-N-coweight13hot609/build609.md namescan411 coweight13hot609/build609.md: 0 hits
+[PASS] K74-N-coweight13tail608/build608.md namescan411 coweight13tail608/build608.md: 0 hits
+[PASS] K74-N-cyclesL66_624/build624.md namescan411 cyclesL66_624/build624.md: 0 hits
+[PASS] K74-N-desert48_605/build605.md namescan411 desert48_605/build605.md: 0 hits
+[PASS] K74-N-gatecorr604/build604.md namescan411 gatecorr604/build604.md: 0 hits
+[PASS] K74-N-halftubeK25_A_616/build616.md namescan411 halftubeK25_A_616/build616.md: 0 hits
+[PASS] K74-N-halftubeK25_B_617/build617.md namescan411 halftubeK25_B_617/build617.md: 0 hits
+[PASS] K74-N-halftubeK25_close618/build618.md namescan411 halftubeK25_close618/build618.md: 0 hits
+[PASS] K74-N-key74arena629/build629.md namescan411 key74arena629/build629.md: 0 hits
+[PASS] K74-N-mirror17_619/build619.md namescan411 mirror17_619/build619.md: 0 hits
+[PASS] K74-N-mitm86_603/build603.md namescan411 mitm86_603/build603.md: 0 hits
+[PASS] K74-N-nafreach8_623/build623.md namescan411 nafreach8_623/build623.md: 0 hits
+[PASS] K74-N-offray46_606/build606.md namescan411 offray46_606/build606.md: 0 hits
+[PASS] K74-N-offray48_607/build607.md namescan411 offray48_607/build607.md: 0 hits
+[PASS] K74-N-rungalattice622/build622.md namescan411 rungalattice622/build622.md: 0 hits
+[PASS] K74-N-seamweld628/build628.md namescan411 seamweld628/build628.md: 0 hits
+[PASS] K74-N-sevenbitC1_611/build611.md namescan411 sevenbitC1_611/build611.md: 0 hits
+[PASS] K74-N-sevenbitC2_612/build612.md namescan411 sevenbitC2_612/build612.md: 0 hits
+[PASS] K74-N-sevenbitDE_613/build613.md namescan411 sevenbitDE_613/build613.md: 0 hits
+[PASS] K74-N-sevenbitFclose_614/build614.md namescan411 sevenbitFclose_614/build614.md: 0 hits
+[PASS] K74-N-tau90close602/build602.md namescan411 tau90close602/build602.md: 0 hits
+[PASS] K74-N-tau92surge627/build627.md namescan411 tau92surge627/build627.md: 0 hits
+[PASS] K74-N-threebitw4all625/build625.md namescan411 threebitw4all625/build625.md: 0 hits
+[PASS] K74-N-twocopy601/build601.md namescan411 twocopy601/build601.md: 0 hits
+[PASS] K74-N-unitdip78_620/build620.md namescan411 unitdip78_620/build620.md: 0 hits
+[PASS] K74-N-wt54batchC_610/build610.md namescan411 wt54batchC_610/build610.md: 0 hits
+[PASS] K74-N-wt54batchD_615/build615.md namescan411 wt54batchD_615/build615.md: 0 hits
+[PASS] K74-N-wt54batchE_626/build626.md namescan411 wt54batchE_626/build626.md: 0 hits
+[PASS] K74-PYC no .pyc in key74arena629 / milestone600 / key72arena593 (0 found)
+[PASS] K74-TIME referee CPU time incl. children 2.13 s < 15 s (wall 1.80 s)
+
+KEY 7.3 CHECKS KEPT: 311/311 passed (its own time check left out here)
+KEY 7.4 ARENA: 417/417 passed

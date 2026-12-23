@@ -1,0 +1,20 @@
+PASS  coweight607.c is a byte copy of floors54_c_549/scripts/coweight549.c, run607.py of offray46_606/scripts/run606.py
+PASS  cells_todo46.txt is exactly cells175 minus the 606 cells (45 + 130 = 175)
+PASS  606 + 607 threshold-46 files: 175 cell blocks, all from cells175.txt, none twice
+PASS  every cell run is clean at threshold 46 (L = 108: 0 out, min joint >= 46; verdict NO SURVIVORS: floor >= 46): 175 of 175
+PASS  A.json agrees with the fresh parse (cells certified >= 46: 175 / 175, full = True)
+PASS  offray7bit596: the 47 cell is certified >= 48 (B.json closed) and its threshold-45 sweep was clean
+PASS  conclusion recorded in A.json matches: wt_3(2^n) <= D - 46 off the 2^8 ray is True (needs all 175 clean + the 47 cell)
+PASS  live re-run of cell (85308, 59848) at threshold 46 from a fresh compile: same clean verdict and the same L = 108 line
+PASS  PLANT 1: one verdict flipped to SURVIVORS is caught by the clean test
+PASS  PLANT 2: an L = 108 line with 7 residues out is caught
+PASS  PLANT 3: a cell run at threshold 45 instead of 46 is caught
+PASS  PLANT 4: a cell block listed twice is caught
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build607.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 19 PASS, 0 FAIL

@@ -1,0 +1,10 @@
+exit gate build 614 (19:27 UTC)
+1 verify: TOTAL 15 PASS, 0 FAIL
+2 namescan build614.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 311/312 passed (on attempt 3; earlier: attempt 1: K71-TIME referee CPU time 1.89 s < 1.5 s for the Key ; attempt 2: K71-TIME referee CPU time 1.82 s < 1.5 s for the Key ; attempt 3: K71-TIME referee CPU time 1.66 s < 1.5 s for the Key ; ACCEPTED: every non-timing check passes; only the inherited K71-TIME CPU-time line fails, because this box slowed during the queue (idle runs 1.3-1.4 s at 05:14 UTC, 1.5-2.1 s from 07:00 UTC). Logged as a box-speed deviation, not a referee failure)
+5 /tmp/b614_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 13, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in sevenbitFclose_614: 0
+GATE PASS

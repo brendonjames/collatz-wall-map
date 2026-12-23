@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/stripswap535/scripts/verify535.py", line 6, in <module>
+    import pins535 as P
+  File "/mnt/attach/project-files/stripswap535/scripts/pins535.py", line 15, in <module>
+    import gmpy2
+ModuleNotFoundError: No module named 'gmpy2'

@@ -1,0 +1,11 @@
+[PASS] P0: h = sum (2/3)^t [y < r_t] is invariant for the full map and for T_1 to the truncation tail (3.4e-22, 1.5e-21 vs tail 1.5e-21, TMAX = 120)
+[PASS] P0: predicted 1-density 0.199447 is the same at TMAX 120 and 160, and equals 1/E[return time]
+[PASS] P0: the density jumps at g's own 1-remainders 3/2, 9/8, 729/512, 5859/4096, ...
+[PASS] P0: the 2-piece constant guess is not invariant (P_1 weight 0.2634 vs 0.1756 on the two sides of 729/512)
+[PASS] P0 lemma (exact rationals): pushing the step [r < c] through the map gives (2/3)([c > 1] + [r < F(c)]) at 720 test points
+[PASS] E2: F to 10^6 with 0 undecided interval tests; agrees with 463 on [2, 199600]
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/fatwindow532/scripts/verify532.py", line 31, in <module>
+    f = json.load(open('/tmp/v532_e2.json'))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/v532_e2.json'

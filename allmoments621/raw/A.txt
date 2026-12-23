@@ -1,0 +1,39 @@
+A. THE ALL-EVEN-MOMENT CARRY MACHINE (rung 3a). |1 + e(y)|^(2m) = sum_(|eps|<=m) C(2m, m+eps) e(eps y); class sums keep the strings whose
+   digits eps (places 3^0..3^(k-2)) resolve with carries eps + c_in = 3 c_out. Invariant: |c| <= floor(m/2) (|c_out| <= (m + |c_in|)/3);
+   reachable from carry 0: |c| <= floor((m-1)/2) (to raise the carry to c needs eps = 3c - c_in >= 2c + 1 <= m). (PROVED)
+   class sum (x = 1 or 2 mod 3) = 3^(k-1) sum_cf v_k(cf) Re e(cf/3);  all x: 3^k sum_(3 | cf) v_k(cf);  zero class: 3^(k-1) sum_cf v_k(cf),
+   v_k = e_0 M^(k-1) on the reachable carries.
+=== 2m = 4: reachable carries [0]; folded 1x1 matrix [[6]]
+   characteristic polynomial (highest first): [1, -6];  roots 6.000000
+   spectral radius rho = 6.000000, rho^(1/(2m)) = 1.565085;  minimal recurrence of u_k = class sum / 3^(k-1): order 1, coefficients ['6']
+   class sums k = 2..6: ['18', '324', '5832', '104976', '1889568'];  folded-polynomial check (mod z^(3^k) - 1) k <= 9: True
+=== 2m = 6: reachable carries [-1, 0, 1]; folded 2x2 matrix [[20, 2], [15, 6]]
+   characteristic polynomial (highest first): [1, -26, 90];  roots 21.888194, 4.111806
+   spectral radius rho = 21.888194, rho^(1/(2m)) = 1.672508;  minimal recurrence of u_k = class sum / 3^(k-1): order 2, coefficients ['26', '-90']
+   class sums k = 2..6: ['57', '3636', '237438', '15575004', '1022525532'];  folded-polynomial check (mod z^(3^k) - 1) k <= 9: True
+=== 2m = 8: reachable carries [-1, 0, 1]; folded 2x2 matrix [[70, 16], [56, 29]]
+   characteristic polynomial (highest first): [1, -99, 1134];  roots 85.780160, 13.219840
+   spectral radius rho = 85.780160, rho^(1/(2m)) = 1.744510;  minimal recurrence of u_k = class sum / 3^(k-1): order 2, coefficients ['99', '-1134']
+   class sums k = 2..6: ['186', '45036', '11477376', '2949143256', '758757447576'];  folded-polynomial check (mod z^(3^k) - 1) k <= 9: True
+=== 2m = 10: reachable carries [-2, -1, 0, 1, 2]; folded 3x3 matrix [[252, 90, 0], [210, 130, 1], [120, 211, 10]]
+   characteristic polynomial (highest first): [1, -392, 17469, -96228];  roots 341.700429, 43.882020, 6.417551
+   spectral radius rho = 341.700429, rho^(1/(2m)) = 1.792110;  minimal recurrence of u_k = class sum / 3^(k-1): order 3, coefficients ['392', '-17469', '96228']
+   class sums k = 2..6: ['621', '586521', '594712611', '608782067271', '623950272751941'];  folded-polynomial check (mod z^(3^k) - 1) k <= 9: True
+=== 2m = 12: reachable carries [-2, -1, 0, 1, 2]; folded 3x3 matrix [[924, 440, 2], [792, 561, 12], [495, 804, 66]]
+   characteristic polynomial (highest first): [1, -1551, 257256, -5629338];  roots 1365.640976, 159.517903, 25.841121
+   spectral radius rho = 1365.640976, rho^(1/(2m)) = 1.825064;  minimal recurrence of u_k = class sum / 3^(k-1): order 3, coefficients ['1551', '-257256', '5629338']
+   class sums k = 2..6: ['2109', '7849008', '31790450214', '130068676621044', '532797983188353684'];  folded-polynomial check (mod z^(3^k) - 1) k <= 8: True
+=== 2m = 14: reachable carries [-3, -2, -1, 0, 1, 2, 3]; folded 4x4 matrix [[3432, 2002, 28, 0], [3003, 2366, 92, 0], [2002, 3094, 364, 1], [1001, 3446, 1001, 14]]
+   characteristic polynomial (highest first): [1, -6176, 3963141, -335533914, 2583866142];  roots 5461.594644, 616.071654, 89.780314, 8.553389
+   spectral radius rho = 5461.594644, rho^(1/(2m)) = 1.849062;  minimal recurrence of u_k = class sum / 3^(k-1): order 4, coefficients ['6176', '-3963141', '335533914', '-2583866142']
+   class sums k = 2..6: ['7251', '106689276', '1726935012648', '28256710648482576', '462908577233421723942'];  folded-polynomial check (mod z^(3^k) - 1) k <= 8: True
+   regressions: 2m = 4 class sum = 3^(k-1) 6^(k-1) (530): True;  2m = 6 = 3^(k-1)(a_k - b_k) with 590's (20, 30; 1, 6): True;  2m = 8 char poly lambda^2 - 99 lambda + 1134 (roots (99 +- 9 sqrt 65)/2, 600): True
+B. LIMIT (PROVED): C(2m, m) <= rho(M^(2m)) <= 4^m.  Lower: the (0,0) entry C(2m, m) is a closed walk of length 1 on a nonnegative matrix,
+   so rho >= M_00. Upper: every row of the full machine sums to at most sum_eps C(2m, m+eps) = 4^m. With C(2m, m) >= 4^m/(2 sqrt m),
+   rho^(1/(2m)) -> 2.
+   2m =  4: C(2m,m) = 6, rho = 6.0000, 4^m = 16; rho^(1/2m) = 1.56508; bounds hold: True
+   2m =  6: C(2m,m) = 20, rho = 21.8882, 4^m = 64; rho^(1/2m) = 1.67251; bounds hold: True
+   2m =  8: C(2m,m) = 70, rho = 85.7802, 4^m = 256; rho^(1/2m) = 1.74451; bounds hold: True
+   2m = 10: C(2m,m) = 252, rho = 341.7004, 4^m = 1024; rho^(1/2m) = 1.79211; bounds hold: True
+   2m = 12: C(2m,m) = 924, rho = 1365.6410, 4^m = 4096; rho^(1/2m) = 1.82506; bounds hold: True
+   2m = 14: C(2m,m) = 3432, rho = 5461.5946, 4^m = 16384; rho^(1/2m) = 1.84906; bounds hold: True

@@ -1,0 +1,1 @@
+# co-weight s = 12, EFOLD 22, leaf engine stages (48, 144, 432), J 6, A 7, C join (directory 24 bits); ROWS 3000000

@@ -1,0 +1,18 @@
+PASS  k25rest618.c is byte-identical to halftubeK25_B_617/scripts/k25rest617.c (= 616 = 599 = 587 = 505 verbatim); R4_runlist_next.txt is 617's file
+PASS  bookkeeping: 946 roots finished + 0 listed but not reached = the 946-root run list, disjoint
+PASS  the per-root TASK lines add up exactly to the weight-25 row (127,575,987,218 integers) and the row maximum equals the best root (H = 264 < 279, the incumbent stands)
+PASS  checkpoint K25_roots_done618.jsonl: one line per finished root (946), each equal to its TASK line; R5_runlist_next.txt = the roots not reached
+PASS  coverage: 617's 429,832,612,994 + this build's 127,575,987,218 = 557,408,600,212 of 557,408,600,212 = 100.0000% (exact fraction in B.json)
+PASS  whole tree: 4255 distinct finished roots across 536 + 587 + 599 + 616 + 617 + 618, 0 duplicates, all inside the 4255-root universe (536's roots + 587's exact rest list); weight-25 total 557,408,600,212 of 557,408,600,212; max H = 279 at root ['0 2 4 5 24 37 61 70']; CLOSED: every root dug, the total is exact
+PASS  live: the fresh compile re-digs the 2 cheapest finished roots with >= 10^6 leaves and reproduces their TASK lines exactly
+PASS  fault 1: one root's weight-25 count + 1 breaks the row sum
+PASS  fault 2: a finished root also left on the next run list breaks the disjointness test
+PASS  fault 3: a root dropped from both lists breaks the run-list identity
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build618.md: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 17 PASS, 0 FAIL

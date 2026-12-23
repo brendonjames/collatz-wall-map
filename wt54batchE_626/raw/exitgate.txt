@@ -1,0 +1,10 @@
+exit gate build 626 (01:34 UTC)
+1 verify: TOTAL 11 PASS, 0 FAIL
+2 namescan build626.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 312/312 passed
+5 /tmp/b626_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 25, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in wt54batchE_626: 0
+GATE PASS

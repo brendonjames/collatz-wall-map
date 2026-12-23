@@ -1,0 +1,22 @@
+PASS  A1 every feasible C*(tau, kappa) on the grid (25 entries, two tilts) satisfies (abar - sqrt(C* V))^2 >= kappa (M0 + (M1 - M0) tau) exactly (squared form)
+PASS  A1 the grid value at (4/7, 3/10, 6/5) equals Build 556's C* exactly
+PASS  A1 per-step floor: min over letters of rho^pop(c) + rho^pop(c+4) = rho^2 (1 + rho) = 176/343
+PASS  A2 mod-4 sibling law: B32 difference 1 (letter child 3 mod 8) or 0 (7 mod 8); B32P 3 or 2; the case is fixed by z mod 8; every z in [-1024, 1024), e = 0..30
+PASS  A2 age-1 closed form D_1^(2)(z) equals the direct two-leaf collision term for every z mod 64, both machines
+PASS  A2/B1 the two-component split and the pair (age) expansion C_2 = 3/N_eff + (2/Z^2) sum_(pairs) rho^(S+S') (4[same class] - 1) hold exactly on walked trees d = 1..8, both machines, and match the stored C_2
+PASS  B1 stored: the age-grouped divided split closed exactly at d = 1..9 in p558
+PASS  B2 calendar recomputed here: age 1 = +32 rho(1+rho^2)^2 (B32) / its negative (B32P); ages 2 and 3 identically zero on both machines
+PASS  B2 age-4 calendar (C run, every residue mod 2^14 and every phase) identically zero on both machines
+PASS  B3 eta witness: from u = 138 mod 2^14 at phase 9^41 every one of the 16 leaves of the 4-step subtree has the same parity class mod 4 up to the h = 2 character, so |pi^(2)| = 1 exactly
+PASS  B3 ghost-start subtree at -9, phase 9^0, 18 levels: C_2 = 0.1109 > C* = 0.0192 (exact integers), so no start-uniform form of (H2) holds at that depth
+PASS  THM (557+558) on the data, B32, rho 4/7, d0 = 16: (H1') C_2(pi^(rho^2)) <= 1/75 and (H2') Omega_2(d) <= C* N_eff(16) (6/5)^(d-16) - 3 hold at every d = 16..36; they give pi(F_1) <= 3/10 and C_2 <= C*; and N_eff grows by >= 6/5 at every step (MEASURED, exact)
+PASS  C4 B32P full is rejected: (H1') fails at every depth and its N_eff growth falls below 6/5
+PASS  C2 TWIN98 is rejected: C_2 of its rho^2-law at d = 10 is 1.446 > 1/75
+PASS  C4 ghost-stripped trap: removing T = 7 leaves 2^d - 1 leaves; the age expansion needs a closed binary tree (every ancestor has two children), which the stripped set breaks at the ghost path
+PASS  C3 ghosts -5, -9 (B32) and 7 (B32P) are fixed points through the letter 0 (free drain)
+PASS  harness294 blindspot selftest passes (its controls include the 4/2 relay (C1) and 5x+1)
+PASS  namescan411 build558.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside agebound558/
+TOTAL: 21 PASS, 0 FAIL

@@ -1,0 +1,15 @@
+{
+ "46": {
+  "run": 175,
+  "here": 130,
+  "overlap": 0,
+  "dead": 175,
+  "alive": {},
+  "todo": [],
+  "full": true,
+  "inlist": true,
+  "wall": 6380.1
+ },
+ "c47": true,
+ "g46": true
+}

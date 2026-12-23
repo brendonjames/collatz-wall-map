@@ -1,0 +1,17 @@
+[PASS] sieve = brute force (collision exists at d, d <= 5) on 189 small slices of 3x+1, 5x+1, 7x+1 []
+[PASS] 428 slice (8, 5) on 3x+1: sieve says "GAP d0 = 3 (exact)" (428 exhaustive: 3, 5, 7, 9) GAP d0 = 3 (exact)
+[PASS] 428 slice (19, 12) on 3x+1: sieve says "GAP d0 = 5 (exact)" (428 exhaustive: 3, 5, 7, 9) GAP d0 = 5 (exact)
+[PASS] 428 slice (27, 17) on 3x+1: sieve says "GAP d0 > 5 (proved)" (428 exhaustive: 3, 5, 7, 9) GAP d0 > 5 (proved)
+[PASS] 428 slice (30, 13) on 5x+1: sieve says "GAP d0 > 5 (proved)" (428 exhaustive: 3, 5, 7, 9) GAP d0 > 5 (proved)
+[PASS] E1: d = 1 collisions only on the trivial |D| = 1 slices 135 slices
+[PASS] E1: the sieve finds d = 2 only where the algebra allows it 
+[PASS] E1: d = 2 collisions only on tiny slices (L <= 7, |D| <= 17) 
+[PASS] E1: for every slice with L >= 9 (to L = 65) the d = 2 ALGEBRA has no candidate at all, so d0 >= 3 is proved there 120 slices
+[PASS] E1: every slice with L >= 20 has d0 > 4 (d0 > 5 up to L = 40) 
+[PASS] E1: slices covered reach L = 65 on both rings 
+[PASS] CONTROL (lethal): without the realizability filter, (8, 5) would claim d0 = 2; brute force has 0 pairs at d = 2 algebra candidates [(1, 4), (2, 2), (3, 6), (4, 4)]
+[PASS] E2: L <= 34 band reproduces 428 (3x+1 P: coin 3.572, calibrated 0.868) 3.5724 0.8680
+[PASS] E2: L <= 34 coin column reproduces 428/379 on 3x+1 N 2.106, 5x+1 P 3.595, 5x+1 N 0.746 {'3N': 2.1055, '5P': 3.5955, '5N': 0.7456}
+[PASS] E2: 3x+1 runs to L = 40, the other rings to L = 38 
+[PASS] harness selftest passed 
+16/16 PASS

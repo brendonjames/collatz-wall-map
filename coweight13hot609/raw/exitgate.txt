@@ -1,0 +1,10 @@
+exit gate build 609 (16:23 UTC)
+1 verify: TOTAL 23 PASS, 0 FAIL
+2 namescan build609.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 312/312 passed
+5 /tmp/b609_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 8, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in coweight13hot609: 0
+GATE PASS

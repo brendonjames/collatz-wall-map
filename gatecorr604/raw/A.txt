@@ -1,0 +1,40 @@
+A. ALIGNED vs RANDOM-SHIFT SECOND MOMENT of the survivor cube C_t (2^t corners on Z/q, q = 8^t), windows of length N = 8^m, J = q/N = 8^(t-m).
+   Identity (PROVED): sum_k N_k^2 = J * E_X[N(X)^2] + (J/q^2) * sum_(h != h', h = h' mod J) Chat(h) conj(Chat(h')) S_N(h) conj(S_N(h'))
+   Pair form (PROVED): sum_k N_k^2 - J E_X[N^2] = sum_(a != b in C_t) ( [a, b in one aligned window] - (1 - |a - b|_q / N)_+ ).
+   Valuation law (PROVED from v_2(a - b) = 3r): pairs sharing r >= m leading switches are = mod 8^m and distinct, so |a - b|_q >= 8^m:
+   they contribute 0 to both kernels. Aliasing (PROVED): for h' = h + cJ, the factors (1 + e(-h g_j/q)) with j >= m are identical, so the
+   off-diagonal terms only read the first m switches.
+   frequency form evaluated in floating point for (t, m) = (3,1), (4,1), (4,2), (5,2), (5,3): max |both sides - exact count| = 5.9e-12; aliasing law on sampled (h, c): True
+=== B32: aligned Var/mean vs random-shift Var/mean; off = sum_k N_k^2 - J E_X[N^2]; "hi" = part from pairs with v_2(a-b) >= 3m (must be 0)
+   t =  6  m=1: 0.998/1.025  m=2: 0.984/1.015  m=3: 0.938/0.928  m=4: 0.625/0.606  m=5: 0.312/0.168
+   t =  8  m=1: 1.000/1.007  m=2: 0.999/1.007  m=3: 0.992/1.000  m=4: 0.938/0.973  m=5: 0.953/0.950  m=6: 0.656/0.606  m=7: 0.203/0.116
+   t = 10  m=1: 1.000/1.002  m=2: 1.000/1.002  m=3: 1.000/1.001  m=4: 0.996/0.998  m=5: 0.969/0.971  m=6: 0.871/0.856  m=7: 0.992/1.047  m=8: 1.980/1.956  m=9: 2.684/2.866
+   t = 12  m=1: 1.000/1.000  m=2: 1.000/1.000  m=3: 1.000/1.000  m=4: 1.000/1.000  m=5: 0.998/0.999  m=6: 1.016/1.000  m=7: 1.059/1.082  m=8: 1.252/1.223  m=9: 0.977/0.978  m=10: 0.241/0.164  m=11: 0.083/0.061
+   t = 13  m=1: 1.000/1.000  m=2: 1.000/1.000  m=3: 1.000/1.000  m=4: 1.000/1.000  m=5: 1.000/1.000  m=6: 0.996/0.996  m=7: 1.002/1.005  m=8: 1.017/1.009  m=9: 0.901/0.906  m=10: 1.480/1.199  m=11: 0.343/0.299  m=12: 0.050/0.012
+   t = 14  m=1: 1.000/1.000  m=2: 1.000/1.000  m=3: 1.000/1.000  m=4: 1.000/1.000  m=5: 1.000/1.000  m=6: 0.999/0.999  m=7: 1.000/1.003  m=8: 0.995/0.997  m=9: 0.889/0.910  m=10: 1.177/1.092  m=11: 0.737/0.733  m=12: 0.650/0.732  m=13: 0.008/0.056
+   pairs sharing >= m switches contribute exactly 0 at every (t, m): True
+=== B52: aligned Var/mean vs random-shift Var/mean; off = sum_k N_k^2 - J E_X[N^2]; "hi" = part from pairs with v_2(a-b) >= 3m (must be 0)
+   t =  3  m=1: 0.875/0.875  m=2: 0.750/0.809
+   t =  4  m=1: 0.969/0.969  m=2: 0.875/0.910  m=3: 0.750/0.688
+   t =  5  m=1: 0.992/0.992  m=2: 0.938/0.938  m=3: 1.000/0.914  m=4: 0.188/0.140
+   t =  6  m=1: 0.998/0.998  m=2: 0.984/0.984  m=3: 1.375/1.246  m=4: 1.719/1.728  m=5: 7.656/7.956
+   t =  7  m=1: 1.000/1.000  m=2: 0.996/0.996  m=3: 1.219/1.188  m=4: 1.562/1.492  m=5: 5.359/5.206  m=6: 0.094/0.125
+   t =  8  m=1: 1.000/1.000  m=2: 0.999/0.999  m=3: 0.992/0.992  m=4: 1.125/1.124  m=5: 1.703/1.709  m=6: 0.242/0.261  m=7: 0.758/0.670
+   t =  9  m=1: 1.000/1.000  m=2: 1.000/1.000  m=3: 0.998/0.998  m=4: 1.031/1.038  m=5: 1.156/1.164  m=6: 0.949/0.911  m=7: 0.914/0.906  m=8: 4.383/4.555
+   pairs sharing >= m switches contribute exactly 0 at every (t, m): True
+=== TWIN98: aligned Var/mean vs random-shift Var/mean; off = sum_k N_k^2 - J E_X[N^2]; "hi" = part from pairs with v_2(a-b) >= 3m (must be 0)
+   t =  3  m=1: 0.000/0.000  m=2: 0.000/0.000
+   t =  4  m=1: 0.000/0.000  m=2: 0.000/0.000  m=3: 0.000/0.000
+   pairs sharing >= m switches contribute exactly 0 at every (t, m): True
+   B32 t = 12: off-diagonal (aligned minus random, in corner-pair units) split by r = v_2(a - b)/3:
+      m =  2: total -2.0 = r0:-2.0
+      m =  4: total -2.0 = r0:-2.0
+      m =  6: total +65.4 = r0:+41.9 r1:+23.5
+      m =  8: total +117.9 = r0:+93.5 r1:-46.5 r2:+66.2 r3:+6.1 r4:-1.4
+      m = 10: total +317.8 = r0:+462.1 r1:+63.7 r2:-8.4 r3:-219.4 r4:-58.9 r5:+97.1 r6:-129.0 r7:+110.5
+   B32 t = 14: off-diagonal (aligned minus random, in corner-pair units) split by r = v_2(a - b)/3:
+      m =  2: total -2.0 = r0:-2.0
+      m =  4: total -2.0 = r0:-2.0
+      m =  6: total -2.0 = r0:-2.0
+      m =  8: total -42.9 = r0:-0.1 r1:+10.9 r2:-53.7
+      m = 10: total +1402.6 = r0:+705.6 r1:-337.4 r2:-25.1 r3:+457.1 r4:+226.1 r5:+232.1 r6:+144.2

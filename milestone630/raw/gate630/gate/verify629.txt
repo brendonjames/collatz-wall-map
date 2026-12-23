@@ -1,0 +1,12 @@
+PASS Key 7.4 --verify --full: 417 checks pass, 0 real failures, 0 wall-clock deviations (logged in raw/K74_deviations.txt)
+PASS layer 9 present: 18 distinct K74 check families pass (K74-G, K74-H, K74-K25, K74-L1, K74-L2, K74-L3, K74-L4, K74-LAT, K74-N, K74-PYC, K74-REACH, K74-SCORE, K74-SEVEN, K74-TAU...)
+PASS Key 7.3 is kept whole underneath: 222 checks from the K6 .. K73 layers pass
+PASS Key 7.4 --fault-test: exit 0 and all four planted faults caught by the checks they target (4 of 4)
+PASS the referee wrote nothing: 11986 files outside this build unchanged in size and mtime across both runs
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build629.md: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 11 PASS, 0 FAIL

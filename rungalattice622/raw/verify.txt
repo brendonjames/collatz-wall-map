@@ -1,0 +1,22 @@
+Build 622 verifier.
+PASS  setup reproduces 545/600: certified lam = 3.188113720 equals 600's, same fine cell count N = 98304
+PASS  R_m has period 3^m (m = 2, 3, 4; 2,000 random points, float check of the induction a, b period 3)
+PASS  branch pairs: s' = s - u 3^(m-1) agrees with s mod 3^(m-1), differs mod 3^m, and is never a multiple of 3
+PASS  sampled true sup of F/lam^(d+1) at d = 10: m = 2: 0.736324 <= cap 0.737042;  m = 3: 0.673746 <= cap 0.674416  (and the m = 2 cap is within 0.2% of it)
+PASS  every cap is non-increasing from r0 = 8 to r0 = 11 (push lemma)
+PASS  pairing never loses against per-shift pushing, and per-shift pushing never loses against the old max-then-push (big m: max_s C_s <= c(Ghat))
+PASS  redone pieces (m = 2, 3, 4, 9, >= 10): every d >= 10: cap 0.750337;  every d >= 21: cap 0.749427;  600 had 0.909686 / 0.909677 on the same pieces
+PASS  assembled with 600's own caps for the pieces NOT redone here (m = 5..8: 0.898210 at r = 9, 0.898201 at r = 12): kappa <= 0.898210 for every d >= 10, <= 0.898201 for every d >= 21; strictly under 600's big-m floor 0.909455 and its m = 2 floor 0.909686; the new bottleneck is m = 5 (600's cap, not redone)
+PASS  lethal control (s = 0 mod 3 let in, which includes the window copy itself, small m only): the per-shift push no longer closes: m = 2, 3, 4 caps 1.1169, 1.1169, 1.1168 all >= 1, NOT closed; with the branch pairing the control still sits at 0.9689, because a pair can never be (0, 0): s' = s - u 3^(m-1) always differs from s mod 3^m, so the bare window never appears twice
+PASS  PLANT 1: a cap shaved by 1% falls below the sampled true value and is caught
+PASS  PLANT 2: a lam lowered by 1e-4 relative would undercut the certified window bound (600 found max L g / g = lam to 1e-12)
+PASS  PLANT 3: the worst pair recorded for m = 2 is a legal pair (a pair with s' = s mod 3^m would be rejected by this test)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build622.md: 0 hits
+PASS  namescan411 raw/CTRL_all_s.txt: 0 hits
+PASS  namescan411 raw/E1_lattice622.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 20 PASS, 0 FAIL

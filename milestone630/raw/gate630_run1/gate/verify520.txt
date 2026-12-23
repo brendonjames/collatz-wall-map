@@ -1,0 +1,22 @@
+[PASS] E1 regression: the packed join reproduces m_K at K = 56, 60 (508) and K = 61, 62 (511) exactly
+[PASS] E1 regression: r_(2) and r_(3) also agree wherever the old run listed them (K = 56, 60, 61, 62)
+[PASS] E1 speed: K = 62 join 104 s against 511's 886 s (8.5x), same 2^31-vs-2^33 stream split explained by Hh 30 vs 28
+[PASS] E1 exact re-check: every reported m_K (K = 56..64) free-runs >= K steps and its letter word equals the reported switch word
+[PASS] E1 push: m_63 = 40692728330184593396325618975263162363 (~2^124.94) free-runs exactly 63 steps; it is >= m_62
+[PASS] E1 push: m_64 = 587507621545368527364556461891517415415 (~2^128.79) free-runs exactly 64 steps; it is >= m_63
+[PASS] E1 consistency: m_63 is the r_(2) of K = 62 in 511/520 (the second-lowest corner of F_62 is the next rung)
+[PASS] E1 cube identity: each push record is exactly the corner r0 + sum eps_t D_t mod 2^(3K-1) of its own word; r_(2), r_(3) are larger free-runners
+[PASS] engine arithmetic: (QB - BB) + Hh = 30 + 30 = 60 <= 64 bits per entry; 2^30 entries x 8 bytes = 8 GiB + 2^28 x 4 bytes offsets = 1 GiB
+[PASS] E2: merged ladder K = 1..64 with the K = 1..22 scratch recomputation agreeing with the archive
+[PASS] E2: 17 over-delivering rungs; r_(2) = step(m_K) on 15; exceptions K = [12, 36], both with step(m_K) = r_(3)
+[PASS] E2 theorem (live): on every over-delivering rung step(m_K) free-runs >= K, so r_(2)(K) <= step(m_K) < (9/8) m_K + 9/8
+[PASS] E2 lemma (live, 3000 random y): one free step lowers the free-run length by exactly one
+[PASS] E2: ladder slope over K = 20..64 is 1.9944
+[PASS] LETHAL B32P: 7 is a corner of every cube (free-runs 500 steps on the ghost relay), so the ghost ladder is m_K = 7 forever
+[PASS] LETHAL: m_63 - 4 and m_63 + 2^188 (same class mod 4 / mod 2^(3K-1)) fail before 63 steps or are larger, so the floor is a point
+[PASS] LETHAL: with the generator exponent off by one (9^(-t) instead of 9^(-(t+1))) the K = 63 record word lands on a different residue, which does not free-run 63 steps
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build520.md: 0 hits
+[PASS] no .pyc anywhere in mitm3way520/
+
+verify520: 20 PASS, 0 FAIL

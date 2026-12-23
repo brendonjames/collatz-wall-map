@@ -1,0 +1,110 @@
+[
+ {
+  "j": 23,
+  "alive": false,
+  "base": 0,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {},
+  "t_join": 143.8,
+  "t": 167.0
+ },
+ {
+  "j": 22,
+  "alive": false,
+  "base": 0,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {},
+  "t_join": 113.3,
+  "t": 113.3
+ },
+ {
+  "j": 21,
+  "alive": false,
+  "base": 0,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {},
+  "t_join": 164.5,
+  "t": 164.5
+ },
+ {
+  "j": 20,
+  "alive": false,
+  "base": 0,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {},
+  "t_join": 227.7,
+  "t": 227.7
+ },
+ {
+  "j": 19,
+  "alive": false,
+  "base": 0,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {},
+  "t_join": 216.5,
+  "t": 216.6
+ },
+ {
+  "j": 18,
+  "alive": false,
+  "base": 262,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {
+   "6481": 262
+  },
+  "t_join": 252.2,
+  "t": 252.2
+ },
+ {
+  "j": 17,
+  "alive": false,
+  "base": 0,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {},
+  "t_join": 281.3,
+  "t": 281.3
+ },
+ {
+  "j": 16,
+  "alive": false,
+  "base": 1282,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {
+   "6481": 1282
+  },
+  "t_join": 243.0,
+  "t": 243.0
+ },
+ {
+  "j": 15,
+  "alive": false,
+  "base": 1282,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {
+   "6481": 1282
+  },
+  "t_join": 236.0,
+  "t": 236.0
+ },
+ {
+  "j": 14,
+  "alive": false,
+  "base": 4026,
+  "nalive": 0,
+  "classes": 64,
+  "killed": {
+   "6481": 4026
+  },
+  "t_join": 261.6,
+  "t": 261.6
+ }
+]

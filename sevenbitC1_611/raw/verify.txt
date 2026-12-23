@@ -1,0 +1,22 @@
+Build 611 verifier.
+PASS  sieve611.c is a byte copy of sevenbitw3_581/scripts/sieve581.c
+PASS  136 slices = all pairs 1 <= f < g <= 17
+PASS  pins, brute force mod 24 on every slice: the free odd counts allowed are exactly the MASK, the odd-trit count is forced and matches the cell parity CP
+PASS  ledger: slices 0..17 each once, right (f, g, E, MASK, CP), full cell count 536887296, 0 alive after the cheap teeth
+PASS  A.json: done 18, open 118
+PASS  fresh compile of sieve611.c
+PASS  live re-run of slice 0 from the fresh compile: identical JOB line and state list
+PASS  lethal control, live: 7/7 planted exact identities with four free bits come out of 241 with their own state; 7/7 die when E moves by 2^200
+PASS  PLANT F1 (a slice marked alive) is caught
+PASS  PLANT F2 (one cell short in a slice) is caught
+PASS  PLANT F3 (slice 0 missing) is caught
+PASS  PLANT F4 (wrong MASK on a slice) is caught
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build611.md: 0 hits
+PASS  namescan411 raw/CTRL_plants611.txt: 0 hits
+PASS  namescan411 raw/E1_stageC_log.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 20 PASS, 0 FAIL

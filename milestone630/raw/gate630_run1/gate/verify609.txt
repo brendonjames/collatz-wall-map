@@ -1,0 +1,24 @@
+PASS  leaves609.py code == leaves608.py code except the library path
+PASS  leafjoin609.c is a byte copy of coweight12spine597/scripts/leafjoin597.c
+PASS  low sweep header is co-weight 13, EFOLD 23
+PASS  low sweep: leaves [13, 12, 11, 10, 9, 8, 7, 6, 5] each searched once and dead, kill tallies add up to the base exactly
+PASS  608 top sweep: leaves 14..23 dead (re-read)
+PASS  leaf coverage: dead leaves 5..23 contiguous, open leaves [1, 2, 3, 4] match A.json
+PASS  fresh compile of leafjoin609.c
+PASS  live s = 13 leaf (11, [11]): dead, base and kills equal the sweep line
+PASS  live s = 12 regression leaf (16, [16]) equals 524 archived: base 179, kills {'6481': 179}
+PASS  lethal control s = 12 seed 5: this build engine says ALIVE, and c, n, D, zeros, leaf, base, nalive equal 524 archived
+PASS  plant seed 5: exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 48), 12 distinct zeros, leaf = first zero, c odd > 1
+PASS  the cut co-weight 13 plant is logged honestly (header only, no verdict claimed)
+PASS  PLANT F1 (first leaf flipped to ALIVE) is caught
+PASS  PLANT F2 (a base count off by one) is caught
+PASS  PLANT F3 (one leaf line deleted) is caught
+PASS  PLANT F4 (a gap in the leaf coverage) is caught
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build609.md: 0 hits
+PASS  namescan411 raw/E1_sweep_s13_low.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 23 PASS, 0 FAIL

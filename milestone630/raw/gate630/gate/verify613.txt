@@ -1,0 +1,22 @@
+PASS  sieve613.c is a byte copy of sevenbitw3_581/scripts/sieve581.c
+PASS  census: fresh loop to c <= 200 finds 57 solutions, the same list as the archived c <= 1000 run (57), and none has c > 14
+PASS  census agrees with 528 (bit-side census to k <= 220): 57 solutions
+PASS  every census entry: exact N, bits, and stage label (count of non-unit bits >= 18) recomputed
+PASS  a >= 1 solutions by stage: {'box': 25, 'F': 11, 'E': 3}; none in stages A, B, C, D
+PASS  4785165 = 3^2 + 3^7 + 3^14 is in the census as a stage E solution (two bits >= 18: 19 and 22)
+PASS  stage D pins, brute force mod 24 on all 680 slices: MASK and CP exactly right
+PASS  stage D ledger: slices 0..14 each once, right (f, g, h, E, MASK, CP), full cell count, 0 alive
+PASS  fresh compile + live re-run of stage D slice 0: identical JOB line
+PASS  PLANT F1 (a slice marked alive) is caught
+PASS  PLANT F2 (slice 0 missing) is caught
+PASS  PLANT F3 (wrong cell parity on a slice) is caught
+PASS  PLANT F4 (a fake 58th census solution) is caught
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build613.md: 0 hits
+PASS  namescan411 raw/E1_trits_c1000.txt: 0 hits
+PASS  namescan411 raw/E2_stageD_log.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 21 PASS, 0 FAIL

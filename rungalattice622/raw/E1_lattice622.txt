@@ -1,0 +1,29 @@
+window: certified L g <= lam g, lam = 3.188113720 (matches 529 env); max g = 1.000000; min g = 0.824693; 529 envelope k = 9, d1 = 9, beta/lam^d1 = 1.116950
+Ghat (max over 13122 shifts s, 3 not dividing s): max 0.825790, at z = -1.00000; Ghat/g at the edges z = -1: 1.001330, z = 0: 1.001330; window-mid z = -1/2: 0.509107 vs g 1.000000
+c_r(Ghat) = max_cells L^r Ghat / (lam^r g), and sup L^r Ghat / lam^r:
+   r =  0:  c_r = 1.001330   sup = 0.825790   -> cap (beta/lam^d1) * c_r * max g = 1.118435
+   r =  1:  c_r = 0.846622   sup = 0.776977   -> cap (beta/lam^d1) * c_r * max g = 0.945635
+   r =  2:  c_r = 0.822469   sup = 0.806512   -> cap (beta/lam^d1) * c_r * max g = 0.918657
+   r =  3:  c_r = 0.815817   sup = 0.811206   -> cap (beta/lam^d1) * c_r * max g = 0.911226
+   r =  4:  c_r = 0.815364   sup = 0.814377   -> cap (beta/lam^d1) * c_r * max g = 0.910721
+   r =  5:  c_r = 0.814827   sup = 0.814804   -> cap (beta/lam^d1) * c_r * max g = 0.910121
+   r =  6:  c_r = 0.814543   sup = 0.814018   -> cap (beta/lam^d1) * c_r * max g = 0.909804
+   r =  7:  c_r = 0.814431   sup = 0.814423   -> cap (beta/lam^d1) * c_r * max g = 0.909679
+   r =  8:  c_r = 0.814257   sup = 0.814254   -> cap (beta/lam^d1) * c_r * max g = 0.909484
+   r =  9:  c_r = 0.814230   sup = 0.814225   -> cap (beta/lam^d1) * c_r * max g = 0.909455
+   r = 10:  c_r = 0.814225   sup = 0.814217   -> cap (beta/lam^d1) * c_r * max g = 0.909449
+   r = 11:  c_r = 0.814221   sup = 0.814216   -> cap (beta/lam^d1) * c_r * max g = 0.909444
+   r = 12:  c_r = 0.814216   sup = 0.814210   -> cap (beta/lam^d1) * c_r * max g = 0.909439
+monotone c_(r+1) <= c_r (push lemma, sanity): True
+m >= 9 (r = d + 1 - m >= 9):  F/lam^(d+1) <= (beta/lam^d1) c_9(Ghat) max g = 0.909455
+B622 setup reproduced: lam = 3.188113720, N = 98304 fine cells, max g = 1.000000, min g = 0.824693
+m = 2: 6 shifts on 98304 fine cells; max R_m(. + s) = 9.4115;  per-shift push only (max_s c_s max g / lam^m): r0 = 8: 0.752942, r0 = 11: 0.752030;  with the branch pairing: r0 = 8: 0.737042 (worst pair (2, 8)), r0 = 11: 0.736317
+m = 3: 18 shifts on 98304 fine cells; max R_m(. + s) = 29.8853;  per-shift push only (max_s c_s max g / lam^m): r0 = 8: 0.738201, r0 = 11: 0.737264;  with the branch pairing: r0 = 8: 0.674416 (worst pair (8, 26)), r0 = 11: 0.673624
+m = 4: 54 shifts on 98304 fine cells; max R_m(. + s) = 95.1841;  per-shift push only (max_s c_s max g / lam^m): r0 = 8: 0.734639, r0 = 11: 0.733695;  with the branch pairing: r0 = 8: 0.652106 (worst pair (26, 80)), r0 = 11: 0.651294
+big m: 13122 shifts pushed one by one (347 s)
+big m, r0 = 8: max_s C_s = 0.671773 (old c_(r0+1)(Ghat) = 0.814230);  cap m >= 10: 0.750337;  cap m = 9 (branch pairs): 0.648618 (worst pair (19682, 6560));  old big-m cap at r = 9: 0.909455
+big m, r0 = 11: max_s C_s = 0.670959 (old c_(r0+1)(Ghat) = 0.814216);  cap m >= 10: 0.749427;  cap m = 9 (branch pairs): 0.647727 (worst pair (6560, 19682));  old big-m cap at r = 12: 0.909439
+B622 caps per piece (m = 5..8 are bounded by 545/600 at <= 0.898732 already and are not redone):
+   r0 = 8 (valid for every lattice shift r >= 9): m = 2 0.737042, m = 3 0.674416, m = 4 0.652106, m = 9 0.648618, m >= 10 0.750337  ->  max 0.750337
+   r0 = 11 (valid for every lattice shift r >= 12): m = 2 0.736317, m = 3 0.673624, m = 4 0.651294, m = 9 0.647727, m >= 10 0.749427  ->  max 0.749427
+time 361.9 s

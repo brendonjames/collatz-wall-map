@@ -1,0 +1,17 @@
+Build 614 verifier.
+PASS  sieve614.c is a byte copy of sevenbitw3_581/scripts/sieve581.c
+PASS  the 14 census solutions with a >= 1 in stages E (3) and F (11) each have exactly one slice record
+PASS  every record: exact identity, slice E, NF, MASK admits the solution's own free odd count, CP equals its own odd-trit count rule, full cell count
+PASS  POSITIVE CONTROL: all 14 genuine solutions come out of 241 as their own state and stay ALIVE through every tooth
+PASS  every other state these 14 slices let past 241 (13 of 27) is killed by the cheap teeth
+PASS  fresh compile + live re-run of the 295245 slice: identical JOB line, own state alive
+PASS  PLANT F1: a record whose own state died would fail the positive-control check
+PASS  PLANT F2: a record with a wrong trit triple fails the exact identity
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build614.md: 0 hits
+PASS  namescan411 raw/E1_known_EF.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 15 PASS, 0 FAIL

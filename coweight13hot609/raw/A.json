@@ -1,0 +1,56 @@
+{
+ "dead_leaves": [
+  13,
+  12,
+  11,
+  10,
+  9,
+  8,
+  7,
+  6,
+  5
+ ],
+ "open_leaves": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "live_leaf": 11,
+ "leaf4": {
+  "sweep": "no verdict before the sweep process hit its outer timeout (about 670 s on the leaf)",
+  "child_4_5_frontier": [
+   [
+    7,
+    [
+     4,
+     5
+    ]
+   ],
+   [
+    7,
+    [
+     4,
+     5,
+     7
+    ]
+   ]
+  ],
+  "closed_subcones": [
+   [
+    6,
+    [
+     4,
+     5,
+     6
+    ]
+   ]
+  ],
+  "child_4": "(5, [4]) not searched: its worker was killed for memory beside the planted control; restart OPEN"
+ },
+ "claims": {
+  "leaves 5..23 dead (with 608)": "COMPUTER-ASSISTED",
+  "leaves 1..4": "OPEN",
+  "wt3(2^n) <= D - 14 on the shadow ray": "OPEN"
+ }
+}

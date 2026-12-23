@@ -1,0 +1,25 @@
+[PASS] B32: prefixes -> r = S_m mod 8^m is a bijection onto the 2^m integers below 8^m with m free steps (m <= 12)
+[PASS] B32: forced-switch transducer passes exactly freerun(r) gates on 65538 targets, and its forced switch is r's own letter
+[PASS] B32: at the first failing gate, gate value mod 4 = 3 - y_t mod 4 (from c_t = -9^-t (y_t + 5))
+[PASS] B32: #corners of F_K below 8^m equals #integers below 8^m with K free steps and is <= 2^m (K <= 14)
+[PASS] B32P: prefixes -> r = S_m mod 8^m is a bijection onto the 2^m integers below 8^m with m free steps (m <= 12)
+[PASS] B32P: forced-switch transducer passes exactly freerun(r) gates on 65538 targets, and its forced switch is r's own letter
+[PASS] B32P: at the first failing gate, gate value mod 4 = 3 - y_t mod 4 (from c_t = -9^-t (y_t + 5))
+[PASS] B32P: #corners of F_K below 8^m equals #integers below 8^m with K free steps and is <= 2^m (K <= 14)
+[PASS] carry identity (S_t - r)/8^t = -9^(-t) (y_t + 5) exact mod 2^120 along 2,000 random free runs
+[PASS] E1: certifier ladder (K = 36..55) equals Build 508's join ladder on every common K (20/20): two independent engines
+[PASS] E1: K_max(m) computed for every m = 1..36; K_max(36) = 56, so m_K >= 8^36 = 2^108 for every K >= 56
+[PASS] E1: K_max(m) is non-decreasing and max freerun / log2(8^m) stays in [0.33, 0.58] for all m and in [0.47, 0.52] for m >= 14 (half a step per bit)
+[PASS] E1: the m = 36 run walked exactly 2^36 leaves (every integer below 8^36 with 36 free steps)
+[PASS] E1: gate pass rate N_surv(K+1)/N_surv(K) = 0.2500 +- 0.002 for the first 9 stages past m = 36
+[PASS] E1: brute force max freerun below 8^m (m = 1..7) = 1, 3, 5, 5, 7, 9, 10
+[PASS] lethal control B32P: for every tested m (1..24) the integer 7 survives every gate to the cap, so K_max(m) = infinity
+[PASS] E2: eventually periodic switch words: 2-adic series sum equals the cube corner (400/400) and lies in the hull (both relays)
+[PASS] E2: every rational A/b (b odd <= 17, |A/b| <= 4096) that survives 150 free steps lies in the hull (B32: [-9,-5], B32P: [-5,7])
+[PASS] E2: reflection y -> -14 - y swaps the letters of B32 (free runs equal on |y| < 10^5)
+[PASS] E2: reflection y -> 2 - y swaps the letters of B32P and maps the ghost 7 to -5
+[PASS] E2: least negative outsider -s with K free steps has s = m_K + 14 at every K = 4..48 (45 K)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build510.md: 0 hits
+
+verify510: 23 PASS, 0 FAIL

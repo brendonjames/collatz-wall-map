@@ -1,0 +1,15 @@
+A. THE CARRY-TAX CHAIN, resumed from 599 with 599's certifier (freecap599.c verbatim, k <= 5 tables, 4 threads).
+   (90, 55): found no, 262137/262137 cones (resumed 147778), 681,244,518,564 nodes in all, 2904.6 s
+   (90, 56): found open, 1544/262140 cones (resumed 0), 14,956,796,840 nodes in all, 195.6 s
+   (90, 56): found yes, 6210/262140 cones (resumed 1544), 39,015,478,833 nodes in all, 287.7 s
+      witness: legal relay path True, cost 56, start y = sum t_j 8^j has binary weight 56 and exact free run 90 (>= 90: True)
+      y = 1389593910248104044288483219872969639096115865675006475031243720928413380739291
+   (91, 56): found yes, 6209/262140 cones (resumed 0), 38,908,581,961 nodes in all, 485.5 s
+      witness: legal relay path True, cost 56, start y = sum t_j 8^j has binary weight 56 and exact free run 91 (>= 91: True)
+      y = 475210794799672679973629330751096942178895785151328824125861953948326674556223707
+   (92, 56): found open, 34/262140 cones (resumed 0), 481,085,487 nodes in all, 5.9 s
+   (90, 55) checkpoint: 262,137 lines, every cone 0..262136 exactly once: True; nodes over all cones 681,244,256,427
+B. VERDICT
+   (90, 55) exhausted with no path  =>  tau_90 >= 56 (COMPUTER-ASSISTED, per-cone certificates);  (90, 56) witness  =>  tau_90 = 56.
+   (91, 56) witness, and tau_91 >= tau_90 = 56 (a path surviving 91 levels survives 90)  =>  tau_91 = 56.
+   Floor for every d >= 90: tau_d* >= tau_90 = 56 (monotone in d).  (92, 56): open, 34 cones done.

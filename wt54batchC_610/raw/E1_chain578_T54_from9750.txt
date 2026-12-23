@@ -1,0 +1,47 @@
+== Build 578 chain (engine fastlift610) T=54, class dedup at L=78 and L=108, parents 9350.. of 30465 (sorted hardest first), batches of 50
+batch 9750..9799 (bounds [52]): CLEARED t=398s
+   L48: surv 734 | min-hist 52:50
+   L54: surv 99533 | min-hist 52:734
+   L78: surv 71351 | min-hist 52:38914 54:60619 | classes scanned 50
+   L108: surv 0 | min-hist 54:71351 | classes scanned 7093
+batch 9800..9849 (bounds [52]): CLEARED t=742s
+   L48: surv 700 | min-hist 52:50
+   L54: surv 87807 | min-hist 52:700
+   L78: surv 54232 | min-hist 52:29645 54:58162 | classes scanned 50
+   L108: surv 0 | min-hist 54:54232 | classes scanned 5968
+batch 9850..9899 (bounds [52]): CLEARED t=1139s
+   L48: surv 790 | min-hist 52:50
+   L54: surv 114340 | min-hist 52:790
+   L78: surv 74656 | min-hist 52:61879 54:52461 | classes scanned 50
+   L108: surv 0 | min-hist 54:74656 | classes scanned 7305
+batch 9900..9949 (bounds [52]): CLEARED t=1463s
+   L48: surv 730 | min-hist 52:50
+   L54: surv 94735 | min-hist 52:730
+   L78: surv 65591 | min-hist 52:38867 54:55868 | classes scanned 50
+   L108: surv 0 | min-hist 54:65591 | classes scanned 6400
+batch 9950..9999 (bounds [52]): CLEARED t=1810s
+   L48: surv 724 | min-hist 52:50
+   L54: surv 90786 | min-hist 52:724
+   L78: surv 56147 | min-hist 52:37873 54:52913 | classes scanned 50
+   L108: surv 0 | min-hist 54:56147 | classes scanned 5921
+batch 10000..10049 (bounds [52]): CLEARED t=2122s
+   L48: surv 744 | min-hist 52:50
+   L54: surv 99190 | min-hist 52:744
+   L78: surv 57260 | min-hist 52:32280 54:66910 | classes scanned 50
+   L108: surv 0 | min-hist 54:57260 | classes scanned 5734
+batch 10050..10099 (bounds [52]): SURVIVORS 11 t=2429s
+   L48: surv 786 | min-hist 52:50
+   L54: surv 109584 | min-hist 52:786
+   L78: surv 55731 | min-hist 52:51315 54:58269 | classes scanned 50
+   L108: surv 11 | min-hist 52:11 54:55720 | classes scanned 5595
+batch 10100..10149 (bounds [52]): CLEARED t=2730s
+   L48: surv 679 | min-hist 52:50
+   L54: surv 89749 | min-hist 52:679
+   L78: surv 52347 | min-hist 52:39923 54:49826 | classes scanned 50
+   L108: surv 0 | min-hist 54:52347 | classes scanned 5785
+batch 10150..10199 (bounds [52]): CLEARED t=3047s
+   L48: surv 748 | min-hist 52:50
+   L54: surv 97154 | min-hist 52:748
+   L78: surv 60917 | min-hist 52:39617 54:57537 | classes scanned 50
+   L108: surv 0 | min-hist 54:60917 | classes scanned 6226
+== stopped: parents 9350..10199 processed (450), 400 certified >= 54, elapsed 3047s

@@ -1,0 +1,32 @@
+== Build 578 chain (engine fl) T=54, class dedup at L=78 and L=108, parents 10200.. of 30465 (sorted hardest first), batches of 50
+batch 10200..10249 (bounds [52]): CLEARED t=270s
+   L48: surv 700 | min-hist 52:50
+   L54: surv 85818 | min-hist 52:700
+   L78: surv 38817 | min-hist 52:26409 54:59409 | classes scanned 50
+   L108: surv 0 | min-hist 54:38817 | classes scanned 5003
+batch 10250..10299 (bounds [52]): CLEARED t=544s
+   L48: surv 760 | min-hist 52:50
+   L54: surv 92225 | min-hist 52:760
+   L78: surv 42844 | min-hist 52:33446 54:58779 | classes scanned 50
+   L108: surv 0 | min-hist 54:42844 | classes scanned 4864
+batch 10300..10349 (bounds [52]): CLEARED t=1064s
+   L48: surv 717 | min-hist 52:50
+   L54: surv 98358 | min-hist 52:717
+   L78: surv 88800 | min-hist 52:47600 54:50758 | classes scanned 50
+   L108: surv 0 | min-hist 54:88800 | classes scanned 9372
+batch 10350..10399 (bounds [52]): CLEARED t=1245s
+   L48: surv 725 | min-hist 52:50
+   L54: surv 90653 | min-hist 52:725
+   L78: surv 30334 | min-hist 52:26402 54:64251 | classes scanned 50
+   L108: surv 0 | min-hist 54:30334 | classes scanned 3448
+batch 10400..10449 (bounds [52]): CLEARED t=1598s
+   L48: surv 715 | min-hist 52:50
+   L54: surv 84717 | min-hist 52:715
+   L78: surv 67919 | min-hist 52:28242 54:56475 | classes scanned 50
+   L108: surv 0 | min-hist 54:67919 | classes scanned 7146
+batch 10450..10499 (bounds [52]): CLEARED t=1987s
+   L48: surv 736 | min-hist 52:50
+   L54: surv 98830 | min-hist 52:736
+   L78: surv 78093 | min-hist 52:40115 54:58715 | classes scanned 50
+   L108: surv 0 | min-hist 54:78093 | classes scanned 7300
+== stopped by the outer timeout 2400 s during batch 10500..10549 (not recorded); parents 10200..10499 certified >= 54 (6 batches, 300 parents)

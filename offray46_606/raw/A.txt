@@ -1,0 +1,3 @@
+A46 threshold 46: 45 cells run (all from cells175.txt: True); NO SURVIVORS 45, SURVIVORS 0, not run 130; engine wall 2729 s (slowest cell 235 s)
+B the 47 cell (c, t) = (531,440, 62,157): certified >= 48 in offray7bit596 (B.json closed = True)
+B so: wt_3(2^n) <= D - 46 for every n > 8 off the 2^8 shadow ray: False (OPEN)

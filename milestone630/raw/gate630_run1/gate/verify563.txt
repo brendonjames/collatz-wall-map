@@ -1,0 +1,23 @@
+PASS  range lemma: w' in [2, 2 8^(d-1) + 1] <=> w_d != 0, Q_d in {0,1}, later digits 0 (every mask and split, d + r <= 12)
+PASS  leaf image z_d(T) = 4 B_(d+1) - 5 for T = 4(w_d + Q_d 8^(d-1)) - 5, Q_d in {0,1}: running the machine d steps, B32 and B32P, d = 2..11
+PASS  Z_d(x; F_r) = x^2 (1 + x) sum_(w != 0) psi_r(B_d) x^(S_2(w-2)) as integer polynomials, B32 and B32P, d = 2..12, r in {1,2,3,5,8,12} (132 pairs) vs drainbridge553 counts
+PASS  stored: the full d = 2..14, r = 1..12 comparison (312 pairs) has 0 mismatches and the Python tree agrees with 553
+PASS  uniform mean: over b mod 8^r the Q=0 and Q=1 survivor counts are both 2^r, so E[psi_r] = 4^-r for every x (r = 1..4, phases 9^d and odd non-powers, B32 and B32P)
+PASS  B32P ghost: carry 3 is fixed by the eps = 1 step with Q = 0 and survives 64 W-tests; on B32 carry 3 never gives Q in {0,1}
+PASS  bi-base automaton: r_(j+1) = (r_j - d_j) mod 8, c_j = r_(j+1) + floor((r_(j+1)+d_j)/8) gives the base-9 digits of B_(s+1) and r_s = Q_s (every step, d <= 11)
+PASS  digit-sum identity 8(S_9(B_(s+1)) - sum r_j) = Q_s + S_9(B_s) + eps and B = S_9(B) mod 8 (every step, d <= 11)
+PASS  first switch: B_(s0+1) = (7 9^s0 + 1)/8 = (7,...,7,8)_9; low column b_0(B_(s+1)) = 8 eps_(s-1) (every mask, d <= 11)
+PASS  B32P ghost carry is (0,...,0,3)_9 at every depth s = 2..25
+PASS  two-place: the explicit corners for all three 562 witnesses (depths 24, 64, 510) really carry the witness residue at the witness phase and send every window leaf to q = 1
+PASS  C column engine (colmix563.c, MEASURED double) reproduces exact Fractions at d = 12: corner sum, top-digit law and every borrow-wave column histogram
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C2 TWIN98 rejected: 3 is a positive fixed point, every node eternal; the drain identity behind the shell formula fails there (553: 2048 of 2048)
+PASS  C3 ghosts -5 and -9: negative B32 fixed points, outside the positive corner set (every corner w >= 2 or w = 0)
+PASS  C4 B32P full: the frozen carry 3 contributes x^3 to every shell, ratio pi_d(F_r)/4^-r grows like 4^r (stored d = 16: r = 8 ratio > 10^4) while B32 stays below 2
+PASS  C4 B32P ghost-stripped: removing the ghost corner w = 3 removes exactly its x^3 term from every Z_d(F_r) (psi_r(3) = 1/(1+x) for every r, weight x)
+PASS  C4 B32P halo-stripped / B52: the 4^-r mean holds for B32P too (both tests keep 2 of 8), so the mean alone cannot reject the ghost; B52 and 5x+1 have no 9 = 1 mod 8 carry, no claim made
+PASS  namescan411 build563.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc or __pycache__ inside bibase563/
+TOTAL: 22 PASS, 0 FAIL

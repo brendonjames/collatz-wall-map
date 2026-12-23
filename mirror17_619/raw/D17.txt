@@ -1,0 +1,5 @@
+negative decade 17, xi in (-10^17, -10^16]: 3 of 9 slices of 10^16 cells done; cells 30,000,000,000,000,000; tree nodes 69,246,170,600; 0 overflow
+record: Tmax = 133 at cell K = 25161129681864775 (xi in [-25161129681864776, -25161129681864775))
+  slice 1: Tmax 129 at 12596273867927130, nodes 19,189,079,581
+  slice 2: Tmax 133 at 25161129681864775, nodes 21,273,545,290
+  slice 3: Tmax 132 at 37741694522797163, nodes 28,783,545,729

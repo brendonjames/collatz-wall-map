@@ -1,0 +1,16 @@
+PASS  stored (a_k, b_k) for p = 2, 3, 4 and k = 1..11 equal a fresh carry machine (written again here)
+PASS  the stored sums are the stated combinations: S = 3^k a, C = 3^(k-1)(a - b), Z = 3^(k-1)(a + 2b), and S = 2C + Z, for every row
+PASS  p = 2 regression: the class sum is 3^(k-1) 6^(k-1) for k = 1..11 (530's identity) and b = 0
+PASS  p = 3: a_(k+1) = 26 a_k - 90 a_(k-1) and b_(k+1) = a_k + 6 b_k, a_(k+1) = 20 a_k + 30 b_k, for every k in range (exact integers)
+PASS  p = 3 closed form, exact in Q(sqrt 79): a_k = ((7 + sqrt79)(13 + sqrt79)^(k-1) + (sqrt79 - 7)(13 - sqrt79)^(k-1)) / (2 sqrt79) for k = 1..11
+PASS  method B (exact folded polynomial, independent of the machine) agreed on every row it ran (p = 2, 3 to k = 11; p = 4 to k = 9)
+PASS  method C (floating direct sums) within 1e-11 relative on every row k <= 9
+PASS  live: pure-Python exact polynomial at k = 7, p = 3 gives coefficient 98286280 at 0 and 6185816 / 6185816 at +-3^6, matching (a_7, b_7) = (98286280, 6185816)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build590.md: 0 hits
+PASS  namescan411 raw/E1_moments.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 15 PASS, 0 FAIL

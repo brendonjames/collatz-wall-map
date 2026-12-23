@@ -1,0 +1,17 @@
+PASS brute force over every digit string reproduces the class sums for 2m = 4..14 (k <= 4, k <= 3 for 2m >= 12)
+PASS direct floating sums over x = 1 mod 3 agree with the class sums, 2m = 4..14, k = 2..7 (max rel. error 9.9e-14)
+PASS characteristic polynomials re-derived by exact determinants at 5 integer points each, 2m = 4..14
+PASS the minimal recurrences hold on every stored term k <= 12, with order = folded size (1, 2, 2, 3, 3, 4)
+PASS reachable carries from 0 are exactly |c| <= floor((m - 1)/2) for m = 2..7 (the top invariant carry floor(m/2) is never reached when m is even)
+PASS regressions: 2m = 4 is 3^(k-1) 6^(k-1) (530), 2m = 6 is 590's (13 +- sqrt 79) machine, 2m = 8 has char poly x^2 - 99x + 1134 (600)
+PASS C(2m, m) <= rho <= 4^m at every 2m = 4..14, and the folded-polynomial cross-check passed for every row
+PASS limit: C(2m, m)^(1/2m) -> 2 (checked: >= 2 (2 sqrt m)^(-1/2m) for m <= 200, so rho^(1/2m) is squeezed to 2)
+PASS fault 1: one folded entry +1 changes the characteristic polynomial at lambda = 7
+PASS fault 2: a class sum nudged by 1 breaks the recurrence
+PASS C1 + 5x+1: harness294 blindspot selftest passes
+PASS C4 5x+1: 13 lies on a genuine positive cycle
+PASS C2 TWIN98: 3 is a positive fixed point; C3 ghosts -5, -9 fixed by B32; C4 B32P: 7 fixed (the moment law is machine-blind and separates none of them)
+PASS namescan411 build621.md: 0 hits
+PASS namescan411 raw/A.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 16 PASS, 0 FAIL

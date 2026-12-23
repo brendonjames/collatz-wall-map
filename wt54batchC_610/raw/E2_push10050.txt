@@ -1,0 +1,12 @@
+E2 push of batch 10050..10099's 11 L = 108 survivors (cell c = 489888, bound 52), fastlift610, T = 54
+$ fastlift610 60 441727494120 21958520882859949171754880 54 s108.txt s60.txt m60.txt
+L 60 v2 4 lifts per residue 525041 residues 11 cells 5775451
+ per-residue min joint bound: 52:11
+ survivors below 54: 325292   NewMod 11529123762857670573087353950080
+$ fastlift610 90 1209119645349000 11529123762857670573087353950080 54 s60.txt s90.txt m90.txt
+L 90 v2 3 lifts per residue 59225 residues 325292 cells 19265418700
+ per-residue min joint bound: 52:1584 54:323708
+ survivors below 54: 2156   NewMod 682812354855245539691098537693488000
+# side try: L = 49 (424 lifts per residue) keeps every residue at 52 and multiplies them to 527014 (floor too weak at 49); dropped.
+# side try: L = 42 per residue was DISCARDED: lcm(Mod, o42) exceeds the engine's 128-bit modulus, its output is invalid and not used.
+# 2156 L = 90 survivors fold to 392 classes mod G = gcd(Mod90, o120) = 92762773765200, F = o120/G = 2111320219 lifts each (828 billion lifts): L = 120 class push handed to Build 615 (OPEN here)

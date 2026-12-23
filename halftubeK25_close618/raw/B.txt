@@ -1,0 +1,5 @@
+B. THE K = 25 HALF-TUBE (587's engine, unchanged; run list = 617's 946 roots left)
+B1 bookkeeping: 946 roots finished + 0 listed but not reached = 946 = the run list: True; wall 3128 s (deadline 3300 s)
+B2 weight-25 integers walked here: 127,575,987,218; best H here 264 (incumbent 279 stands: True)
+B3 coverage: 617 had 429,832,612,994; now 557,408,600,212 of 557,408,600,212 = 100.0000% (was 77.1127%)
+B4 checkpoint: raw/K25_roots_done618.jsonl (946 finished roots, one line each); raw/R5_runlist_next.txt (0 roots still to dig)

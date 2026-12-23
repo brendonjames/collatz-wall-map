@@ -1,0 +1,5 @@
+[PASS] K74-L1 one middle batch dropped from the weight-54 chain: the contiguity check rejects it
+[PASS] K74-L2 a 616 root listed twice: the K = 25 cover finds a duplicate
+[PASS] K74-L3 one r = 8 coefficient nudged by 1: the polynomial no longer meets its stored counts
+[PASS] K74-L4 an o = 1 census line with its smallest 2-exponent moved to 3: re-sum and mod 8 pin reject it
+FAULT TEST: 4/4 planted faults caught

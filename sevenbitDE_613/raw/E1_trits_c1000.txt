@@ -1,0 +1,1 @@
+CMAX 1000: 167668501 triples, 57 solutions (18 with a = 0, 39 with a >= 1); largest c 14; by stage {'E': 3, 'F': 13, 'box': 41}; a >= 1 by stage {'E': 3, 'F': 11, 'box': 25}  [48s]

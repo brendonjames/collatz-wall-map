@@ -1,0 +1,15 @@
+[PASS] modulus set (72, 84, 96, 108, 120, 144): all shadow-capable (128 does not divide L), min pairwise gcd 12, lcm 30240
+[PASS] reverse-carry family counts k = 2..12: [1, 2, 3, 5, 7, 12, 18, 30, 45, 73, 111] (k <= 6 match Build 453)
+[PASS] every family folds to (3^e - 1)/2 exactly, spread <= k - 1, e <= k (k <= 12)
+[PASS] one-residue lemma now holds through k = 12 (spread <= 11 < 12; e <= 12 < 24 = min gcd of the 2L)
+[PASS] expiry: at k = 13 a family reaches spread 12 = min gcd (the lemma stops at |Z| = 21)
+[PASS] cone s = 5 (|Z| <= 14) on all six moduli: 0 off the exact ray, survivors = the 5 reverse-carry families
+[PASS] cone s = 6 (|Z| <= 15) on all six moduli: 0 off the exact ray, survivors = the 7 reverse-carry families
+[PASS] cone s = 7 (|Z| <= 16) on all six moduli: 0 off the exact ray, survivors = the 12 reverse-carry families
+[PASS] cone s = 8 (|Z| <= 17) on all six moduli: 0 off the exact ray, survivors = the 18 reverse-carry families
+[PASS] regression: unfiltered C cone at s = 6 gives exactly Build 453's key-candidate counts on the six shared moduli
+[PASS] E2: all 12 + 18 families, 1308622848 lifted tuples: 0 survive (a >= 1)
+[PASS] lethal (a = 0): exactly one survivor per family, the exact lift (30/30)
+[PASS] lens list contains 257 and 449 (3-clock 256 and 448 divide the clock 241920, not the pin 30240)
+
+verify483: 13 PASS, 0 FAIL

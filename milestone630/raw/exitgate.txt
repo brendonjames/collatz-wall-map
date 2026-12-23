@@ -1,0 +1,12 @@
+exit gate build 630 (03:32 UTC)
+1 verify: TOTAL 31 PASS, 0 FAIL
+2 namescan ATLAS_1_629.md: NAME SCAN CLEAN
+2 namescan LOOTBOX_630.md: NAME SCAN CLEAN
+2 namescan build630.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 312/312 passed
+5 /tmp/b630_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 29, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in milestone630: 0
+GATE PASS

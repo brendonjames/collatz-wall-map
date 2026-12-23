@@ -1,0 +1,10 @@
+exit gate build 616 (20:41 UTC)
+1 verify: TOTAL 16 PASS, 0 FAIL
+2 namescan build616.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 312/312 passed (on attempt 2; earlier: attempt 1: K71-TIME referee CPU time 2.02 s < 1.5 s for the Key )
+5 /tmp/b616_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 15, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in halftubeK25_A_616: 0
+GATE PASS

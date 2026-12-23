@@ -1,0 +1,10 @@
+exit gate build 604 (05:14 UTC)
+1 verify: TOTAL 18 PASS, 0 FAIL
+2 namescan build604.md: NAME SCAN CLEAN
+3 harness selftest: SELFTEST PASSED
+4 key73_arena --verify: KEY 7.3 ARENA: 312/312 passed
+5 /tmp/b604_* remaining: 0
+6 local mirror sha256: 11688 queue-start files, 0 changed; sealed builds 3, 0 files changed
+7 project folder: 11689 queue-start files, 0 changed (size + mtime); sealed-build files off size 0
+8 .pyc / __pycache__ in gatecorr604: 0
+GATE PASS

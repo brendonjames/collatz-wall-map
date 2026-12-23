@@ -1,0 +1,17 @@
+PASS  fast mode: exit 0 and KEY 7.2 ARENA: 279/279 passed
+PASS  full mode: exit 0 and KEY 7.2 ARENA: 288/288 passed
+PASS  all of Key 7.1's checks are kept and pass: fast 216/216 (216 expected), full 222/222 (222 expected)
+PASS  layer 7 adds 66 new checks in full mode (need 40+), all PASS
+PASS  every build 552..592 has its K72-V ledger check, all PASS
+PASS  --fault-test: exit 0 and "FAULT TEST: 4/4 planted faults caught"
+PASS  CPU time: fast 0.88 s < 3.0 s, full (incl. child processes) 1.67 s < 8.0 s
+PASS  score line: Key 7.2 strict 5/7, workshop 6/7, the same as Key 7.1 (no 6/7 claim)
+PASS  the referee imports Key 7.1 read-only (sys.dont_write_bytecode before the import) and writes nothing (no open(..., "w"))
+PASS  independent mutation: b_7 + 3 in a copy of the 590 table is rejected by moments_ok, the true table accepted
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build593.md: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 16 PASS, 0 FAIL

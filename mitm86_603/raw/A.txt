@@ -1,0 +1,20 @@
+A0 window W < 2^168 (y < 2^170), K0 = 68, n = 201 bits; ranges complete: False (4 ranges); driver re-check failures 0; ghost W = 0 listed 1 time(s); wall 6.9 s
+   free-run histogram of every non-ghost corner with free run >= 68: {'68': 3221298771, '69': 805289283, '70': 201323701, '71': 50333147, '72': 12576599, '73': 3145840, '74': 786647, '75': 196419, '76': 49193, '77': 12231, '78': 3044, '79': 740, '80': 177, '81': 40, '82': 14, '83': 4, '85': 1}
+   corners with free run >= 76 returned and re-checked: 65444
+A1 corners with free run >= 76: 65444; free run of y = 4W - 5 recomputed here equals the engine value on all of them: True
+A2 free run >= 76, slice W < 2^165 (y < 2^167), inside the 1024 finished low chunks: 8250 corners here, 8250 in 571 on the same chunks; same integers: True
+A3 least y with free run >= K among the corners found (K = 76..85); the window is PARTIAL (1024 of 4096 low chunks), so each value is only an upper bound m_K <= y, while every archived m_K <= 83 must be re-found when its chunk is done:
+   K = 76: y = 80934384784655226474632747934700824377223036919  (log2 155.8254, free run exactly 76, corners found with fr >= K: 65444)
+   K = 77: y = 345607583258895021711730488636072859168321692123  (log2 157.9198, free run exactly 77, corners found with fr >= K: 16251)
+   K = 78: y = 1299215720005308667999059561186543176851634658839  (log2 159.8302, free run exactly 79, corners found with fr >= K: 4020)
+   K = 79: y = 1299215720005308667999059561186543176851634658839  (log2 159.8302, free run exactly 79, corners found with fr >= K: 976)  [archive m_79 = 570406097452873351190171963131646762931478509563: its chunk finished False, found here False; no smaller y with free run >= 79 found: True]
+   K = 80: y = 2106999183731452544743782705174244712667483734007  (log2 160.5277, free run exactly 80, corners found with fr >= K: 236)  [archive m_80 = 2106999183731452544743782705174244712667483734007: its chunk finished True, found here True; no smaller y with free run >= 80 found: True]
+   K = 81: y = 12723416076397623924052407153564182825826114098939  (log2 163.1220, free run exactly 81, corners found with fr >= K: 59)  [archive m_81 = 9222966878337159340410297996690885118510250129403: its chunk finished False, found here False; no smaller y with free run >= 81 found: True]
+   K = 82: y = 206556280630342549912841308822835558570816168494871  (log2 167.1429, free run exactly 82, corners found with fr >= K: 19)  [archive m_82 = 51406196110070767076770306265609019045852808910587: its chunk finished False, found here False; no smaller y with free run >= 82 found: True]
+   K = 83: y = 324870967240229926118287643148236746999934385620759  (log2 167.7963, free run exactly 85, corners found with fr >= K: 5)  [archive m_83 = 117598356414881206494106421505722877262546725046263: its chunk finished False, found here False; no smaller y with free run >= 83 found: True]
+   K = 84: y = 324870967240229926118287643148236746999934385620759  (log2 167.7963, free run exactly 85, corners found with fr >= K: 1)  [NEW: 2^167 < m_84 <= this y  (lower end from 571, upper end this witness)]
+   K = 85: y = 324870967240229926118287643148236746999934385620759  (log2 167.7963, free run exactly 85, corners found with fr >= K: 1)  [NEW: 2^167 < m_85 <= this y  (lower end from 571, upper end this witness)]
+A4 e = 56: C(56) >= 85;  shell [2^165, 2^168) holds a start with free run 85, so R_max(56) >= 29
+A4 e = 57: C(57) >= 85;  shell [2^168, 2^171) (only y < 2^170 searched) holds a start with free run 83, so R_max(57) >= 26
+A5 deepest corner: y = 324870967240229926118287643148236746999934385620759 (log2 167.7963) free run 85; residues mod 8 along the walk: 73337377333777733733733733373773773337777773373773777373373337373337377373737337373372
+   (every residue before the last is 3 or 7, the last is 2, i.e. not 3 mod 4: the run is exactly 85)

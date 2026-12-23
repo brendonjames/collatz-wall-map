@@ -1,0 +1,33 @@
+== 1. tau ladder witnesses (602, 627)
+PASS  every tau witness line in 602 and 627 re-derived here (coin rule, weight K, free run >= m, fresh big integers): [(90, 56), (91, 56)]
+PASS  602: the (90, 55) checkpoint is complete (262,137 cones, no witness), so tau_90 >= 56; with the witnesses tau_90 = tau_91 = 56
+== 2. weight-54 chain (549 -> 577 -> 578 -> 610 -> 615 -> 626)
+PASS  one contiguous checkpoint from sorted parent 2,400 (549 ends at 2,399) to 10,899: 170 batches, each clear at L = 108 with min-hist >= 54; not clear at 108: [('wt54batchA_577', 4550), ('wt54batchB_578', 7850), ('wt54batchC_610', 10050)], cleared by deeper pushes: [4550, 7850], OPEN: [10050]
+PASS  running total: 2,400 (549) + 150 (parents 20,000..20,149) + the chain = 11,000 of 30,465 parent cells with wt3(2^n) >= 54
+== 3. seven-bit weight 3 (611..614)
+PASS  the census: 57 solutions of 1 + six powers of 2 = three powers of 3 with c <= 1000, each re-summed exactly; with a >= 1 by stage: {'box': 25, 'F': 11, 'E': 3}
+PASS  614 positive control: 14 slice records, every genuine E/F solution alive, 0 other states alive
+PASS  stage C slices recorded dead across 611 + 612: 27 (of 136); stage D: 15 (of 680)
+== 4. K = 25 half-tube (536, 587, 599, 616, 617, 618)
+PASS  cover: 4255 distinct roots dug, 0 duplicates, inside the 4,255-root universe; weight-25 total 557,408,600,212 = 100.0000% of 557,408,600,212; max H 279 -- CLOSED
+PASS  the H = 279 champion has 25 bits and starts with its root: [0, 2, 4, 5, 24, 37, 61, 70]
+== 5. negative mirror decade 17 (619)
+PASS  3 of 9 slices of decade 17: every histogram sums to its cell count, 0 overflow, Tmax = top entry; record 133
+== 6. w_min(2^n) (586, 598, 620)
+PASS  598: nine-unit ledgers at n = 74, 75, 76 cover every first term exactly once: {(74, 9): True, (75, 9): True, (76, 9): True}
+PASS  620: every witness line re-sums exactly (1 + units = 2^n): [(78, 11)]
+== 7. rung 3a pieces (600, 622)
+PASS  622: kappa(d) <= max(redone pieces 0.750337, 600's m = 5..8 caps) = 0.898210 for every d >= 10, below 600's 0.909686
+== 8. eight-term reach (623)
+PASS  every r = 8 polynomial equals its stored counts at every even n from its start to 40, and o <-> 8 - o share a polynomial
+PASS  fresh brute force at n = 8 (every multiset of 8 exponents mod 16): all nine single-parity counts and the any-row equal the stored values
+== 9. cycles (589, 624)
+PASS  16 cycle slices at L = 61..64 parsed; primitive cycles found: 0; (5, 63, 28) present: True
+PASS  the free control: (5x+1, 63, 27) finds exactly the 13 and 17 cycles wound nine times
+== 10. three-bit weight 4 (580, 625)
+PASS  625 census re-summed exactly: {'0': 13, '1': 6, '2': 63, '3': 20, '4': 9}; every o != 2 solution has smallest 2-exponent <= 2 (mod 8 pin)
+PASS  580 regression: its 22 ordered solutions are exactly the 15 one-odd o = 2 census multisets
+== 11. ledger 592..627
+PASS  all builds 592..627 present with verify.txt at 0 FAIL, and 601..627 with an exit gate GATE PASS (problems: [])
+TOTAL 20 PASS, 0 FAIL
+by section: 1: 2/2; 2: 2/2; 3: 3/3; 4: 2/2; 5: 1/1; 6: 2/2; 7: 1/1; 8: 2/2; 9: 2/2; 10: 2/2; 11: 1/1

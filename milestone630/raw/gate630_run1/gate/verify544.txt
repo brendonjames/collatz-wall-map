@@ -1,0 +1,25 @@
+[PASS] P0: exhaustive pair checks j = 2, 3, 4 on B32, B52, B32P (51,130,368 pairs): 0 histogram and 0 identity failures for both maps
+[PASS] P0: the full-period coin-level sums (b = 2) and parity sums (b = 1) are 0 for j = 2, 3, 4 on all three machines (exhaustive)
+[PASS] P0: random pair checks j = 5, 6, 7 (1,800,000 pairs): 0 failures
+[PASS] control j = 1: both shifts 2^(3j-1) = 4 and 2^(3j-2) = 2 push h off 1 mod 8 (every sample), and the parity flip fails there
+[PASS] control: shifting h alone (517's move) breaks both identities at j = 2 (beta = 5 and 4)
+[PASS] control: the wrong u-sign breaks the parity flip at beta = 3j - 2 (j = 2), and swapping the two betas breaks the identities at j = 3
+[PASS] fresh Python (500 samples, B32 + B32P, j = 2, 3): sibling 0 leaf histogram unchanged, sibling 1 rotated by +2 (mod 4) / swapped (mod 2)
+[PASS] fresh Python: D^(2) + D^(2)(Phi) = 2 D^(1) and D^(1) + D^(1)(Phi) = 0 on the reduced cell set
+[PASS] proof arithmetic: for every j in 2..400, beta = 3j-1 and 3j-2 are >= 3 (h stays 1 mod 8, c0 unchanged), level-i leaf bits 3i-1 >= 2 and 3i-2 >= 1, sibling-1 leaf bits 1 and 0; at j = 1 beta = 2, 1 < 3
+[PASS] E2: fixed 4-limb engine lists EXACTLY the reference corner set at K = 30, 36, 40 (0 missing, 0 extra, 0 duplicated)
+[PASS] E2: 520's 3-limb engine misses corners once a chunk holds > 32 streamed sums (K = 36: 131 missing, min corner wrong; K = 40: 22 missing): the ring bug is real
+[PASS] E2: the fix is in the source: ring of RS = 2 PF slots, written at g % RS and read at (g - PF) % RS
+[PASS] E2: 6 deep-window runs (K = 56, 60, 62, 63, 64, 65) agree on every rung they share
+[PASS] E2: m_56 .. m_64 equal the archive (so 520's K = 63, 64 records survive the ring bug)
+[PASS] E2: every rung m_56 .. m_72 free-runs at least K steps in exact integers, and the ladder is non-decreasing
+[PASS] E2: each read-off rung lies below its run's 2^Bexp window (so every smaller y with the same free run was listed)
+[PASS] E2: exact ladder through K = 72: m_72 = 8449389247459291323266991217345804193846807 ~ 2^142.60; and m_73 > 2^148 (no corner of F_65 below 2^148 free-runs 73)
+[PASS] E2: the K = 65 run is a native 4-limb run (n = 194 bits > 192), and its corners were re-checked in Python big integers
+[PASS] E2: over-delivery lemma r2(K) <= step(m_K) holds on the over-delivering rungs [59, 67, 68, 71]
+[PASS] E2: slope of log2 m_K over K = 20..72: 1.988 (still 2)
+[PASS] 519 follow-up: for K = 2..12 the gap-12 and gap-20 cubes equal y -> u(y + 5) - 5 (u = 3, 5) of the gap-4 cube exactly; but the record does not map to the record (image ranks [3, 6, 5, 14] at K = 11, 12)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build544.md: 0 hits
+
+verify544: 23 PASS, 0 FAIL

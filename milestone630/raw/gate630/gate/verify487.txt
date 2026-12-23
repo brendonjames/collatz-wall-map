@@ -1,0 +1,16 @@
+[PASS] carry lemma: sum d_i 2^i == 0 mod 2^n+1  <=>  closed carry cycle (3000 random vectors, n = 4..10) 
+[PASS] automaton count == brute-force reach (r = 1..4, every mask, n = 4..12) 103 cases
+[PASS] R_31(16) = 1761 and R_4,mod3(16) = 8193 from the stated polynomials 
+[PASS] proof table: every (r <= 5, mask) row of 456 PROVED for all even n >= its start 30 rows
+[PASS] R_31 proved from n >= 8 and R_4,mod3 from n >= 8, with R(16) = 1761, 8193 
+[PASS] starting points are sharp: R_31(6) != P(6) and R_4,mod3(6) != P(6) 63 vs 61; 65 vs 63
+[PASS] R_31: fresh automaton (K = 63) equals the polynomial on 69 consecutive even n from 8 (>= K + r + 1 needed) 
+[PASS] R_4,mod3: fresh automaton (K = 165) equals the polynomial on 172 consecutive even n from 8 (>= K + r + 1 needed) 
+[PASS] flip-chain cluster model reproduces R_31 for n = 8..30 
+[PASS] clock-64 sets: |J3| = 16400, 641 alone saturated, |J2| = 16384, 6700417 alone 15297 
+[PASS] 456 regression: 65537 candidates 230,815,080 (K = 12) and 14,771,998,052 (K = 14) 
+[PASS] 641 lens: 3,362,414 (K = 12) and 214,426,198 (K = 14), cut 68.6x and 68.9x against 68.9 predicted 
+[PASS] 6700417 lens: 0 (K = 12) and 48 (K = 14) candidates left 
+[PASS] controls: both of 456 planted quadruples pass all three lenses 
+[PASS] K = 10 rerun: 65537 count = 456 archive (3,614,104) probes 461635584; candidates after 65537: 3614104; after 65537*641: 52596; after 65537*641
+15/15 PASS

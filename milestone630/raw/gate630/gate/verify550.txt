@@ -1,0 +1,26 @@
+[PASS] sieve550.c is a marked copy of sieve528.c with 241 as the tenth prime; sieve528.c in the archive is untouched
+[PASS] sieve550.c and ghost550.c compile (into /tmp)
+[PASS] PROVED: 2 has order 24 and 3 has order 120 mod 241; 24 | 480 and 120 | 135 * 2^16 (and 135 * 2^22), so a stage-A state already fixes every exponent mod its 241-clock
+[PASS] lethal control (live, identical to the archive): 4/4 planted six-free-bit identities survive every stage INCLUDING 241 with their own state; 4/4 nudged by 2^200 die
+[PASS] regression STEP 128: every count through 23041 equals 528 (3 states), and 241 takes it to 0 states
+[PASS] E2: stripes finished: 16 of 16 ([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])
+[PASS] E2: the stripes cover 536,887,296 cells; the full stage A count (odd a <= b < 2^16, both odd) is 32768 * 32769 / 2 = 536,887,296
+[PASS] E2: stripe OFFSET 0 is exactly 528's STEP 16 run (33,570,816 cells, 48 states after 23041)
+[PASS] E2: FULL STAGE A: 786 states pass 23041 across all 16 stripes; 241 kills all but 3 lines, which are ONE state in three trit orders (stripe 9): [((971991, 3541363, 6638067), '142,157,218,226,326,365')]
+[PASS] live, PROVED by arithmetic: 7 needs no lift either (orders (3, 6)), and the straggler fails mod 7: 1 + sum 2^x = 5, sum 3^e = 1. So FULL STAGE A has 0 states (COMPUTER-ASSISTED)
+[PASS] straggler record: the state dies at 7; lethal control: 528's first genuine plant survives 7 (1 tuple) and every later cheap prime, and dies once E is nudged by 2^200
+[PASS] 528 census: 18 solutions with a = 0 ([247, 253, 487, 731, 733, 757, 973, 1459, 2269, 2917, 6563, 6565, 6805, 13123, 26245, 177157, 531469, 531523])
+[PASS] PROVED pin (checked b <= c < 60 as a sanity sweep): 3^b + 3^c has 2-part 2 or 4, so the lowest bit g is 1 or 2
+[PASS] stage F (the box, every bit <= 23): exactly the 18 census a = 0 solutions, each re-summed in big integers on both sides
+[PASS] mod 3 pins hold on the box hits: b >= 1 odd counts [3] in {0, 3, 6}; b = 0 odd counts [4] in {1, 4}
+[PASS] stage F rerun live: 18 hits
+[PASS] a = 0: stages A..E ran in both passes (b >= 1 with odd count 0/3/6, and the cell b = 0 with odd count 1/4)
+[PASS] a = 0, b = 0 pass: 0 states after 241 in every stage
+[PASS] a = 0, b >= 1: states after 241 per stage {'A': 0, 'B': 0, 'C': 256, 'D': 512, 'E': 512}; none in stages A and B
+[PASS] every surviving state (1280) is the shadow of an exact small identity: its fixed bits plus free-bit residues sum to 3^p + 3^q exactly. Four families: [((2, 3, 10, 11, 12, 19), 531469), ((1, 6, 10, 11, 12, 19), 531523), ((2, 10, 16, 18, 18, 22), 4785157), ((2, 10, 16, 19, 21, 21), 4785157)] (two split-bit forms of 2^2 + 2^10 + 2^16 + 2^19 + 2^22 = 3^7 + 3^14, and the census values 531,469 and 531,523 with their top bit read mod 480)
+[PASS] deep-2 ghost killer: 640 distinct ghost states (duplicates in the other trit order merged), all dead; the 8 genuine plants (repeated-bit and small-exponent identities with one, two and three free bits) stay alive
+[PASS] ghost killer live: the first archived ghost dies, the genuine plant lives
+[PASS] a = 0 sieve path lethal control: 4/4 planted two-trit identities (5 and 3 free bits >= 24) survive through 241; 4/4 nudged die
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build550.md: 0 hits
+[PASS] no .pyc in this build folder

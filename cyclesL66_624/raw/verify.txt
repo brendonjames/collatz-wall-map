@@ -1,0 +1,16 @@
+Build 624 verifier.
+PASS  mitm624.c = 589's mitm589.c outside its header and the one marked |D| block (the divisor route)
+PASS  5 of the 5 slices ran ([(5, 63, 28), (3, 64, 40), (3, 64, 41), (5, 64, 27), (5, 64, 28)]); every D exact, the divisor route used exactly when |D| >= 2^63 with a prime p | D bringing |D|/p under 2^63; 0 words with D | N, 0 cycles, 0 primitive
+PASS  with 589 (L = 61..63, 11 slices): primitive cycles of 3x+1 and 5x+1 ruled out for every L <= 63 (the (5, 63, 28) slice is now in); L = 64: 4 of 4 slices
+PASS  live controls, plain route: the -17 cycle of 3x+1 on (11, 7) and the 13 and 17 cycles of 5x+1 on (7, 3)
+PASS  live controls, forced divisor route (MITM_FORCEDIV): the same cycles come back after the filter hits are dropped
+PASS  live: on (5x+1, 35, 15) (the 13 and 17 cycles wound five times) the divisor route and the plain route agree on every word and cycle
+PASS  planted faults: a slice with one primitive cycle, a wrong D, a big slice claiming the plain route: all 3 rejected
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build624.md: 0 hits
+PASS  namescan411 raw/E2_cycles_L63_64.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 14 PASS, 0 FAIL

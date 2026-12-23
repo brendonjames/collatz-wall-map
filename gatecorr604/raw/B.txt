@@ -1,0 +1,14 @@
+B. GHOST-PAIR LAW (PROVED): off(t, m) = -2 (1 - 8^-m) exactly whenever 8^m <= g2(t), the smallest gap between corners other than the ghost pair.
+   t =  3: g2 = 7 (log8 0.94); law holds for every m <= 0: True; first m where off departs from the ghost value: 1
+   t =  4: g2 = 56 (log8 1.94); law holds for every m <= 1: True; first m where off departs from the ghost value: 2
+   t =  5: g2 = 399 (log8 2.88); law holds for every m <= 2: True; first m where off departs from the ghost value: 3
+   t =  6: g2 = 399 (log8 2.88); law holds for every m <= 2: True; first m where off departs from the ghost value: 3
+   t =  7: g2 = 399 (log8 2.88); law holds for every m <= 2: True; first m where off departs from the ghost value: 3
+   t =  8: g2 = 3,192 (log8 3.88); law holds for every m <= 3: True; first m where off departs from the ghost value: 4
+   t =  9: g2 = 5,753 (log8 4.16); law holds for every m <= 4: True; first m where off departs from the ghost value: 5
+   t = 10: g2 = 41,983 (log8 5.12); law holds for every m <= 5: True; first m where off departs from the ghost value: 6
+   t = 11: g2 = 96,136 (log8 5.52); law holds for every m <= 5: True; first m where off departs from the ghost value: 6
+   t = 12: g2 = 96,136 (log8 5.52); law holds for every m <= 5: True; first m where off departs from the ghost value: 6
+   t = 13: g2 = 683,633 (log8 6.46); law holds for every m <= 6: True; first m where off departs from the ghost value: 7
+   t = 14: g2 = 683,633 (log8 6.46); law holds for every m <= 6: True; first m where off departs from the ghost value: 7
+   ghost-pair law exact at every (t, m) with 8^m <= g2(t), t = 3..14: True

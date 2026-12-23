@@ -1,0 +1,32 @@
+PASS the queue folders 601..629 are all present (29 of 29)
+PASS atlas: all 64 version-2.3 entries (statement + tag line) carried word for word
+PASS atlas: the 19 new entries each have a statement, a tag from PROVED / COMPUTER-ASSISTED only, an origin and a pointer
+PASS atlas: every reproduce pointer of the new entries exists in the archive
+PASS atlas: 16 of 16 pinned numbers sit in their entry and in the origin build's own report ([])
+PASS atlas III.21: the weight-54 total 11,000 = 615's 10,600 + 400 parents from the cleared batches of 626's own ledger, and 626's report says so
+PASS atlas: the freshness table gains rows for the overtaken entries (II.19, II.20, II.25, III.19..22, IV.14, V.18, V.20, V.21)
+PASS atlas: Chapter VI rewritten where 601..629 moved it (VI.4 now H_max(26), VI.9 co-weight 13's last four leaves, VI.12 now tau_92)
+PASS atlas: the one table lists every new entry exactly once
+PASS lootbox: 29 build rows (601..629), each count equal to that build's own verify.txt, all 0 FAIL
+PASS clean gate record: real tree UNTOUCHED (0 bytes, 0 timestamps), 4/4 archive faults, comparer OK, Key 7.2, 7.3 and 7.4 fault tests 4/4, and every suite passes except 507's V25, whose only flag is a Key 2 timing log rewritten before this queue began (raw/drift630.json): logged deviation
+PASS lootbox: the clean-gate line is quoted from the gate record, and the score says strict 5/7, workshop 6/7 with no 6/7 claim
+PASS clean gate covered per-build verifiers across 416..629 (extended tier + early + era stages) and the Key 7.4 referee in the core tier
+PASS live: the Key 7.4 fault test catches 4/4 (weight-54 batch dropped, K = 25 root twice, reach coefficient + 1, census exponent moved)
+PASS every build 601..629 passed its own exit gate (raw/exitgate.txt says GATE PASS)
+PASS queue log: raw/queue_log.txt records GATE PASS for every build 601..629 (29 builds)
+PASS /tmp: no scratch left from builds 601..629 ([])
+PASS namescan411 ATLAS_1_629.md: 0 hits
+PASS namescan411 LOOTBOX_630.md: 0 hits
+PASS namescan411 build630.md: 0 hits
+PASS fault 1: the 618 lootbox count nudged by one -> the lootbox check rejects it
+PASS fault 2: entry IV.15 retagged MEASURED -> the tag test rejects it
+PASS fault 3: the n = 78 node count in V.18 nudged by one -> the pin test no longer finds it in 620's report
+PASS fault 4: a reproduce pointer to a file that does not exist -> the pointer test rejects it
+PASS fault 5: a second red suite added to the gate record -> the 507 deviation no longer applies
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build630.md: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 31 PASS, 0 FAIL

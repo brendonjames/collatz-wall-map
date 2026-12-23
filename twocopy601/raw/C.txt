@@ -1,0 +1,25 @@
+C. TWO-COPY AUDIT of the (1, 2) cross term (twocopy601.c, long double weights, MEASURED; exact totals checked in the verifier).
+   X(1,2 | d) = agree + sum_(s*=3..d-1) cross(s*), where s* is the first step at which the two copies read different switch bits.
+   cancel = |X| / (|agree| + sum |cross(s*)|) (1 = no cancellation, small = heavy cancellation).
+=== B32:  d   X(1,2)     agree      first third  middle third  last third   cancel   pairs mass reading identical bits (agree weight)
+       8  -4.191e-01  +5.88e-02  -3.871e-02   -3.386e-01    -1.006e-01   0.739
+      12  -1.294e-02  -6.04e-03  -3.055e-02   +3.823e-03    +1.982e-02   0.127
+      16  +1.998e-02  -1.33e-04  +2.553e-02   -4.447e-03    -9.642e-04   0.334
+      20  +9.122e-03  -7.64e-06  -2.588e-03   +1.171e-02    +8.609e-06   0.495
+      24  +3.850e-03  -3.06e-07  +1.727e-03   +2.122e-03    +6.742e-07   0.598
+      28  +6.838e-04  -3.66e-08  +2.009e-04   +4.837e-04    -7.633e-07   0.185
+      31  +4.120e-04  -1.51e-09  +8.036e-05   +3.325e-04    -7.857e-07   0.108
+      32  +2.346e-04  -7.49e-10  +3.274e-04   -9.269e-05    -1.243e-07   0.048
+      33  +1.186e-04  -3.28e-10  +2.142e-04   -9.561e-05    +3.185e-09   0.036
+      34  -6.729e-04  -1.25e-10  -6.766e-04   +3.711e-06    +1.020e-08   0.495
+=== B32P:  d   X(1,2)     agree      first third  middle third  last third   cancel   pairs mass reading identical bits (agree weight)
+       8  -8.181e-01  -1.63e-03  -8.174e-01   +5.363e-03    -4.474e-03   0.927
+      12  +5.530e-03  -3.40e-05  +6.445e-03   -2.404e-03    +1.523e-03   0.201
+      16  +1.534e-01  -5.28e-07  +1.552e-01   -1.625e-03    -1.754e-04   0.870
+      20  -8.736e-02  -5.87e-09  -8.741e-02   +4.364e-05    -2.571e-07   0.987
+      24  -8.220e-02  -6.02e-11  -8.222e-02   +1.492e-05    +9.734e-09   0.986
+      28  -2.213e-03  -6.74e-13  -2.198e-03   -1.525e-05    -3.477e-09   0.484
+      31  +2.605e-02  -3.24e-14  +2.605e-02   -4.706e-07    -1.203e-10   0.984
+      32  -1.092e-01  -7.23e-15  -1.092e-01   -6.734e-07    -3.957e-11   0.974
+      33  +6.912e-03  -3.36e-15  +6.911e-03   +6.876e-07    -1.803e-11   0.775
+      34  +3.028e-02  -8.48e-16  +3.028e-02   +1.314e-08    -2.673e-11   0.938

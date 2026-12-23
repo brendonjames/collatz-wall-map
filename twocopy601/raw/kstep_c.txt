@@ -1,0 +1,10 @@
+mach 0 k 1 states 8 max_num 156065 at B=7 c=1 min_num 16640 at B=1 c=1 denom 49^3
+mach 0 k 2 states 512 max_num 24356284225 at B=63 c=1 min_num 276889600 at B=57 c=1 denom 49^6
+mach 0 k 3 states 32768 max_num 3595401608441825 at B=511 c=1 min_num 5183236997120 at B=121 c=1 denom 49^9
+mach 0 k 4 states 2097152 max_num 490993409094292835185 at B=4095 c=3641 min_num 119258468577181696 at B=2737 c=3641 denom 49^12
+mach 0 k 5 states 134217728 max_num 60942838360492966128039425 at B=32767 c=18609 min_num 3843653722430133764096 at B=19121 c=3641 denom 49^15
+mach 1 k 1 states 8 max_num 130193 at B=0 c=1 min_num 25088 at B=5 c=1 denom 49^3
+mach 1 k 2 states 512 max_num 16950217249 at B=0 c=1 min_num 629407744 at B=61 c=1 denom 49^6
+mach 1 k 3 states 32768 max_num 2206799634299057 at B=0 c=1 min_num 23932600057856 at B=125 c=1 denom 49^9
+mach 1 k 4 states 2097152 max_num 270463065018387154753 at B=0 c=1 min_num 891188837651316736 at B=2133 c=2225 denom 49^12
+mach 1 k 5 states 134217728 max_num 33343939884296451389916881 at B=1216 c=8137 min_num 32205780762309787910144 at B=61 c=32257 denom 49^15

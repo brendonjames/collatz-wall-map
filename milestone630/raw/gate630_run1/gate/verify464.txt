@@ -1,0 +1,14 @@
+[PASS] E1 regression: the new engine at K = 20 equals 387 (ints, nodes, H, least champion) for every w <= 20 
+[PASS] E2: K = 23 run completed every one of the 4255 weight-8 tasks, none skipped 
+[PASS] E2: K = 23 run equals 387 for every w <= 22 (ints, nodes, H, champion) 
+[PASS] E2: weight-23 integers = 387's nodes(22) = 61,934,488,325 
+[PASS] E2: H(23) = 258, champion = 438's witness (22-champion + bit 252) 
+[PASS] E2: the weight-23 depth histogram ends at 258 with exactly one integer there, and sums to 61,934,488,325 top counts [0, 0, 0, 1]
+[PASS] E2: independent Python walk of the champion gives T = 258; dropping bit 252 gives 253 
+[PASS] E1: brute-force Python enumeration (K <= 9) equals the engine table 
+[PASS] CONTROL (lethal): dropping the cap B <= D changes T on the champion or on small integers 
+[PASS] P0 weld: the chain digits from 1/2 are exactly the greedy word g of 430/463 101000001001001010000000001000
+[PASS] P0: C(1/2) = 3/M equals the long-standing c_open to 1e-25 (438 depth-50 truncation was 8e-9 high) 1.55104518844769809173988505683
+[PASS] P0: renewal recursion = direct word counts (n <= 60); every birth to weight 19 is on the chain 
+[PASS] P0: the birth census reproduces 387's node counts (w <= 18) and 438's 34 rooms at weight 14 
+13/13 PASS

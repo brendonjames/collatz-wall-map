@@ -1,0 +1,4 @@
+m 92 K 56 want SAT found open cones 10502/262140 (resumed 34) nodes 88816366970 (+402282514 before resume) 2699.8s
+END after 2700s
+m 92 K 56 want SAT found open cones 12883/262140 (resumed 10502) nodes 87492796762 (+88803927962 before resume) 2100.0s
+END after 2100s

@@ -1,0 +1,27 @@
+{
+ "file": "key2audit400/raw/scoreboard_verify.txt",
+ "snapshot_507": {
+  "sha256": "12bf2ed7e637287ca6dc70b8e220daa59a671ec77b84124b184cad8c43538022",
+  "size": 5448,
+  "mtime_ns": 1797320390175173000
+ },
+ "snapshot_600": {
+  "sha256": "12bf2ed7e637287ca6dc70b8e220daa59a671ec77b84124b184cad8c43538022",
+  "size": 5448,
+  "mtime_ns": 1797320390175173000
+ },
+ "queue_start_snapshot": {
+  "sha256": "d89003f7a8c68955ab0556a0e035dd4dc5580735e18741a710b5ab07ea4b8c6c",
+  "size": 5448,
+  "mtime_s": "1797906243.8118270000"
+ },
+ "now": {
+  "sha256": "d89003f7a8c68955ab0556a0e035dd4dc5580735e18741a710b5ab07ea4b8c6c",
+  "size": 5448,
+  "mtime_ns": 1797906243000000000
+ },
+ "queue_start_utc": "2026-12-22T02:29:22Z",
+ "mtime_utc": "2026-12-22T02:24:03Z",
+ "rewritten_before_queue": true,
+ "differs_from_507_and_600": true
+}

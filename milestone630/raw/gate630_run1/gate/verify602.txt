@@ -1,0 +1,20 @@
+PASS freecap602.c and run_tau602.py are byte-identical to 599's freecap599.c and run_tau599.py
+PASS (90, 55) checkpoint: 599's 147,778 lines kept byte for byte at the head, 114,359 appended, every line well formed
+PASS (90, 55) checkpoint covers every cone 0..262136 exactly once
+PASS run log: (90, 55) resumed at 147,778 and ended "found no" with 262,137 / 262,137 cones
+PASS witness (90, 56): 90 legal relay digits, start y of binary weight 56, exact free run 90 >= 90
+PASS witness (91, 56): 91 legal relay digits, start y of binary weight 56, exact free run 91 >= 91
+PASS both witnesses are at weight 56 for m = 90 and 91 (so tau_90 = tau_91 = 56 with the exhaustion)
+PASS A.json: full (90, 55) cover recorded, node total equals the sum of the checkpoint lines
+PASS live: fresh compile re-searches cones [202802, 154215, 246057] (everything else resumed) and ends "found no" with the same node counts
+PASS fault 1: dropping one checkpoint line breaks the 0..262136 cover
+PASS fault 2: flipping one witness digit (t <-> t xor 4) keeps it legal but changes its weight, so the weight-56 check catches it
+PASS fault 3: a log with "found yes" at (90, 55) would contradict the exhaustion line (detected)
+PASS C1 + 5x+1: harness294 blindspot selftest passes
+PASS C4 5x+1: 13 lies on a genuine positive cycle
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts -5, -9 fixed by B32 (free run infinite there: the carry tax is about positive starts only); C4 B32P: 7 fixed
+PASS namescan411 build602.md: 0 hits
+PASS namescan411 raw/A.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 19 PASS, 0 FAIL

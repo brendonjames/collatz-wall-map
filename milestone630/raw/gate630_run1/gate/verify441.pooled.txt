@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/softtree441/scripts/verify441.py", line 12, in <module>
+    p0 = open('/tmp/v441/P0.txt').read()
+         ~~~~^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/v441/P0.txt'

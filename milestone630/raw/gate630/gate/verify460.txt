@@ -1,0 +1,10 @@
+[PASS] independent 9,000-digit run: its certified prefix equals the 26,000-digit prefix 8746 quotients
+[PASS] known head [1;1,1,2,2,3,1,5,2,23,2,2,1,1,55] 
+[PASS] 8,228 appears with index 4312 and nothing larger before it (424 saw max 8,228 in its first 5,756) 
+[PASS] lethal: theta + 10^-5000 departs from the certified CF (first difference index ~ 4,800-5,000) index 4797
+[PASS] record recomputed at 30,000 digits: g > 0 (2^p > 3^q), a = 59,599, Q_free = 13044.40 13044.4003
+[PASS] C_0 > 13,044 on the positive-cycle side; > 1,804 everywhere; the 8,228 quotient alone gives 1800.92 (< 1,804) 
+[PASS] P0: floor violations 0, parity True, prediction error < 1e-3 
+[PASS] P0: every intermediate fraction has Q_free < 0.45 (both sides) 
+[PASS] E2: metric law ratios within 4% for x <= 100 
+9/9 PASS
