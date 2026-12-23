@@ -1,0 +1,14 @@
+PASS clean_gate633.py is make_gate633.py applied to the read-only 630 gate, byte for byte
+PASS gate record: PASSED, real tree untouched, every fault test caught
+PASS exactly two suites are short of their count, by one check each: 507 and 630, both logged deviations
+PASS no suite is marked FAIL
+PASS 631, 632 and Key 7.5 ran live and passed
+PASS daterule accepts the stored 507 run with that one date-only file
+PASS daterule rejects: a content change, a missing file, an unexplained red, a second failing check, a green count
+PASS this gate's own snapshot against 507's: nothing missing, one file differs, and only in its date
+PASS 507 itself cannot tell a wrong date from a wrong byte: its V25 line is the same in both runs, so the gate has to look for itself
+PASS live: the Key 2 timing log holds the original recorded by 507 and by 600
+PASS build633.md quotes the verdict line exactly
+PASS namescan411 build633.md: 0 hits
+PASS no .pyc in this folder
+TOTAL 13 PASS, 0 FAIL

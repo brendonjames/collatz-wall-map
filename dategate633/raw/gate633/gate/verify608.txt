@@ -1,0 +1,29 @@
+PASS  tail608.py code == tailbatch453.py code except the RAW line and the SCO default
+PASS  header: s = 13, EFOLD 23 (tail j >= 24), lemma moduli listed
+PASS  every rho in 0..35 appears exactly once
+PASS  every class: stage-36 all dead, base > 0, and the kill tallies add up to the base exactly
+PASS  DONE line 36/36 => 432/432 and no SURVIVORS anywhere
+PASS  every killer is a stage-36 lens prime with 3-clock | 36
+PASS  live: batching lemma asserts at s = 13 (every base and lens modulus has 3-clock | 36), same moduli as the ledger header
+PASS  live s = 12 regression: class 0 dead at stage 36 with base 12682504 and the same kills as 453 archived
+PASS  lethal control: 4/4 planted c != 1 thirteen-zero tail solutions ALIVE through the stage-36-only engine
+PASS  plant 1: exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 69), 13 distinct zeros, first zero >= 24, c odd > 1
+PASS  plant 2: exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 59), 13 distinct zeros, first zero >= 24, c odd > 1
+PASS  plant 3: exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 79), 13 distinct zeros, first zero >= 24, c odd > 1
+PASS  plant 4: exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 63), 13 distinct zeros, first zero >= 24, c odd > 1
+PASS  top-leaf sweep: leaves j = 14..23 each searched once, all dead, kills add up to the base, only 6481 kills
+PASS  PLANT F1 (one class flipped to SURVIVORS) is caught
+PASS  PLANT F2 (one base count off by one, kills no longer add up) is caught
+PASS  PLANT F3 (class rho = 9 deleted) is caught
+PASS  PLANT F4 (ledger relabelled as co-weight 12) is caught
+PASS  PLANT F5 (a forged plant identity, c + 2) is caught
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build608.md: 0 hits
+PASS  namescan411 raw/E1_sweep_s13.txt: 0 hits
+PASS  namescan411 raw/E2_PLANT.txt: 0 hits
+PASS  namescan411 raw/E2_REP.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 28 PASS, 0 FAIL

@@ -1,0 +1,19 @@
+[PASS] V1 E1 master gate verdict PASSED  (CLEAN GATE: 1285 / 1285 live checks, all suites pass; real tree UNTOUCHED (0 bytes, 0 timestamps); fault injection caught x3 -> PASSED  (407 s))
+[PASS] V2 E1 covers the Volume 4 suites, the six key referees and every per-build verifier 416-473  (64 suites)
+[PASS] V3 E1 live total >= 1,000 with 0 failures  (1285 / 1285)
+[PASS] V4 E1 touched 0 archive files (0 changed, 0 new, 0 missing) and wrote 0 new .pyc  (changed 0, new 0, missing 0)
+[PASS] V5 MASTER_BRIEF_278_444.md and MASTER_BRIEF_278_410.md are byte-identical to their pre-campaign hashes
+[PASS] V6 the new brief carries sections 0-9 of the 278-444 brief verbatim
+[PASS] V7 section 10 has one catalog entry per build, 445 through 474, in order  (30 entries)
+[PASS] V8 every folder named in 10.5 exists on disk  (30 rows)
+[PASS] V9 the brief and the loot box quote the E1 gate total that the gate actually printed  (1,285/1,285)
+[PASS] V10 LOOTBOX_474.md has exactly the five boxes, in order
+[PASS] V11 the loot box fits about two pages (<= 1,400 words)  (1209 words)
+[PASS] V12 name scan live over every new markdown file 445-474 + specs + paper + brief + loot box: 0 hits  (34 files, 0 hits)
+[PASS] V13 lethal control: the scanner catches a planted eponym in a copy of the loot box
+[PASS] V14 git audit: 0 files above 95 MB, 0 stray executables, verdict READY
+[PASS] V15 git audit lists three chaptered add/commit blocks and runs none of them (no .git anywhere in the project)
+[PASS] V16 lethal control: the audit's binary probe flags a planted ELF header and passes plain text
+[PASS] V17 bytecode audit: the pre-existing .pyc entries all sit in folders older than 412 (or unnumbered); none in 412-474  (103 entries, 0 in 412+)
+[PASS] V18 harness self-test recorded as passed for this build
+VERIFY 474: 18/18

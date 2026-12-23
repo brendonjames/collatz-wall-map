@@ -1,0 +1,201 @@
+=== LAYERS 1-3  Key 6.0 arena (Key 5.0 arena, seam locks, Key 6.0 parts of 5a/5b, flags, lethals), imported read-only
+=== LAYER 1  Key 5.0 arena (Locks 1-4, 5a/5b as of Key 5.0, Lock 6), imported read-only
+=== Locks 1-4 and Key 4.0 locks 5a/5b (live, from key4_arena)
+[PASS] A01 C1: 4^k has base-4 digits in {0,1} and binary weight 1 for k <= 300 (PROVED: 1 then zeros)
+      -> tau*(C1) = 1 forever: bounded, and a positive eternal point exists
+[PASS] A02 C2: TWIN98 z -> (9z + d)/8 strictly increases from every z0 >= 4 (9z - 3 > 8z), z0 < 1500, 60 steps
+      -> every z0 >= 4 is eternal (PROVED)
+[PASS] A03 C2: TWIN98 orbits of 2^k (weight 1) use all eight letters -3..4 over 400 steps, k = 2..40
+      -> letters [-3, -2, -1, 0, 1, 2, 3, 4]: the full alphabet swallows every carry, so tau* = 1
+[PASS] A04 C2: full 3/2 relay keeps u0 = 3 odd and >= 3 for 3000 steps; tau* = S2(3) = 2
+[PASS] A05 C3: -5 and -9 are fixed points of the B32 relay (the two ghosts)
+[PASS] A06 C3: S2(8^m - 5) = 3m - 1 (m <= 400) and -5 + 8^m t relays >= m steps (m <= 20, t <= 11)
+      -> the ghost cylinder tax 3m - 1 is unbounded: a key must call C3 unbounded
+[PASS] A07 C4: B32P fixes 7 (a free step, weight 3); B5 cycles 37 -> 47 -> 59 -> 74 -> 37; 5x+1 cycles through 13 and 17 (7 steps)
+      -> positive eternal points exist: a key must call C4 bounded
+[PASS] A08 B32: all 2046 periodic words of length <= 10 have their fixed point in [-9, -5] (no positive cycle; PROVED form N/(8^K - 9^K) < 0)
+[PASS] A09 digit-feed identity y_d = z_d + 9^d floor(y0 / 8^d) on 788 random relaying cases: 0 failures (PROVED, one-line lift)
+[PASS] A10 post-seam identity L - n = freerun(y_n) on 400 random seam-reaching seeds (n = 2..39): exact every time
+      -> overruns seen: max 3, mean 0.33
+[PASS] A11 post-seam ceiling: every overrun above is <= max{K : m_K <= y_n} (the 417 ladder; COMPUTER-ASSISTED for y_n < m_35)
+[PASS] A12 champion X (418): n = 76 octal digits, relay length L = 78, overrun 2 = freerun(y_76)
+[PASS] A13 m_K ladder (417): freerun(m_K) >= K live for K = 1..34, and m_K >= 2^(1.5K) for K = 2..34
+      -> m_34 = 344787631477960103675; so freerun(y) <= log2(y)/1.5 for y < m_35
+[PASS] A14 the brief's log8 ceiling is refuted: y = 23 coasts 3 free steps (417 found 2,340 violations below 2^16)
+[PASS] A15 Lock 5a control B32P: y0 = 7 has n = 1 digit and coasts forever (5000-step cap hit): overrun infinite
+      -> the lock is not vacuous: the same identity reports infinity on the machine with a positive free fixed point
+[PASS] A16 stored 418: identity 0/2421 failures, 107/107 champions, 0 ceiling violations
+[PASS] A17 stored 418: 442 starts below 2^24 reach their last digit, overrun shares 328/90/20/4
+[PASS] A18 theta_3 exact (live, lib415): B32 5/36, 759/17500, 41/1452, 109/7200 at 1/2, 9/16, 4/7, 11/19; B32P 5/24 at 1/2
+[PASS] A19 theta_3 = (X* - (1 - rho)/4)/(1 + rho), X* = (1 - rho - rho^2)/(1 - rho^2), at all four tilts (exact)
+[PASS] A20 general step law Z_(n+1)/Z_n = rho(1+rho) + (1-rho^2)(p0 - rho p3): 40 random exact instances
+[PASS] A21 golden window edges bracketed exactly: g_eff(rho^2) = 1 in (0.569787, 0.569788), mu(rho) = 1 in (0.587401, 0.587402)
+[PASS] A22 window membership: 4/7, 11/19 inside; 9/16 and 1/2 outside
+[PASS] A23 rank-7 constants at rho = 1/2: kappa = 5/9, CV^2 = 19/81 (exact)
+[PASS] A24 stored 415 horizons: Z-contraction certified at rho = 1/2 for n = 7..27; N_eff growth certified at 4/7 and 11/19 for n = 14..27
+[PASS] A25 stored 415: 9/16 (outside the window) already certifies 13 growth steps, so the window edge is not the cause (hunch refuted)
+[PASS] A26 stored 415 control: B32P certifies 0 steps of either kind at every tilt
+[PASS] A27 stored 415 subtree split: node-uniform split certificate <= 118.2 balls vs N_eff >= 2.6e5 at depth 28 (the split route is far short)
+      -> max cert 118.2, min N_eff 2.67e+05
+[PASS] A28 stored 416: top-3-bit fiber sums of D_j never vanish (all machines, ages, tilts); pairing bound exceeds the trivial 31 for j >= 5
+      -> the fiber-cancellation hunch is refuted; the old split-age kernel wall stands
+[PASS] A29 stored 417: M(52) = 85, s_min = tau* agreement, controls B32P/TWIN98/B5 behave, single-letter run law 0 exceptions
+[PASS] A30 stored 417: s_min(1..8) = 2, 4, 4, 6, 6, 8, 8, 9 and s_min is non-decreasing to m = 86
+[PASS] A31 live: no y < 2^18 with weight below s_min(m) survives m relay steps, m = 1..6 (digit supply floor)
+    (Key 4.0 lock checks: 31/31)
+=== Lock 5a (Key 5.0 upgrades, 447)
+[PASS] L5a-1 live: all 126 periodic words p <= 6 are followed (2 periods) by their own negative fixed point mod 2^(6p): no positive integer follows a periodic word forever
+[PASS] L5a-2 live: zero-switch extremes 8^K - 9 and 8^K - 5 free-run >= K steps, K < 40 (the s = 0 floor 8^K - 9 is attained)
+[PASS] L5a-3 stored 447: exact min y over <= s switches beats the proved floor (8/9)^(K-l) 8^l - 9 at every K <= 24, all s
+[PASS] L5a-4 live: m_44 = 3.77e26 and m_43 re-run in big integers coast >= 44 / 43 free steps (ladder certified to K = 44)
+[PASS] L5a-5 stored 447: m_K >= 2^(1.5K) for every K <= 44, so freerun(y) <= log2(y)/1.5 for every y < m_45
+[PASS] L5a-6 stored: 447 ladder equals 417 ladder for K <= 34 (two engines)
+=== Lock 5b (Key 5.0 upgrades, 445 / 446 / 449)
+[PASS] L5b-1 live: telescoping P(root) = sum_{|u|=k} W(u)^2 P(u) exact at k = 1..6 (horizon 6, rho = 4/7)
+[PASS] L5b-2 stored 445: k-block certified N_eff(28) >= 21,199 (rho = 4/7) and >= 1,786 (1/2) on B32 (Key 4.0: 91 / 25)
+[PASS] L5b-3 stored 445 control: the block bound cannot certify the ghost (B32P floors 64 / 9 = its true N_eff)
+[PASS] L5b-4 stored 445: rho^4-weighted cheap-coin share 0.148 on B32 vs 0.94 on B32P (the squared-tilt surplus engine)
+[PASS] L5b-5 stored 446: resonance calendar period exactly 8^j, j <= 4
+[PASS] L5b-6 live: age-1 resonance d = 7 mod 8 <=> 9^(d+1) = 1 mod 64; matches the stored calendar
+[PASS] L5b-7 stored 446: resonance-subtracted fluctuation <= 2.80 ball units (B32, m >= 16, j <= 6) vs 27..240 for the cell pairing
+[PASS] L5b-8 stored 446 control: B32P is one ball (ancestor-pair cross terms -0.020 shot units)
+[PASS] L5b-9 stored 449: tau_m* = s_min(m) independently certified m = 1..78 (UNSAT at s-1 + SAT at s), 78/78 witnesses
+[PASS] L5b-10 live: the m = 78 witness (weight 48) relays 78 steps in big integers
+=== Lock 6 (NEW, sign-quadrant law, 448)
+[PASS] L6-1 live: hull law on 30 relays, 1860 periodic words p <= 5: fixed points in [-e_max, -e_min] (negative on every (++) relay)
+[PASS] L6-2 live: every negative offset e gives the positive free fixed point -e (27/27 in the grid)
+[PASS] L6-3 live: sandwich (9/8)^t(y0+5)-5 <= y_t <= (9/8)^t(y0+9)-9 on B32, y0 < 3000: (++) orbits diverge at (9/8)^t
+[PASS] L6-4 live: shift conjugacy y -> y - 8 carries relay (5, 9) to (13, 17)
+[PASS] L6-5 stored 448: all 9 (++) relays grow N_eff (1.47..1.55 /level) and climb the free ladder (slope >= 1.66), no positive free cycle
+[PASS] L6-6 stored 448: all 21 relays with a negative offset freeze (N_eff growth <= 1.04, ladder slope <= 0.21) on their forced ghost
+    (layer 1: 53/53; Key 4.0 wall-clock bar A37 excluded, CPU bar below)
+=== LAYER 2  Key 5.5 seam locks S475..S479 + seam lethals, imported read-only
+=== S475  word cost, cofactor law, gap-12 ladder (cofactor475)
+[PASS] S475-1 live: every K-letter word costs exactly 3K - 1 bits (2^(K-1) classes mod 2^(3K-1), none decided by 3K - 2 bits), K = 2..6, four relays
+[PASS] S475-2 stored: r_w closed form, sibling digit law and branch law hold on every word (B32 16382/8191, gap12 16382/16382)
+[PASS] S475-3 stored: switch cofactor law v2(9^l u + (e' - e)/4) = 3l' (final run >= 3l - 2) on 498 + 556 record switches
+[PASS] S475-4 stored: zero-digit coin is fair, P(zero | zero) = 0.24983, 0.24988
+[PASS] S475-5 live: every gap-12 ladder entry m_K (K = 1..46) free-runs >= K steps, ladder is monotone, K <= 5 entries are the true minima; m_46 = 7439548849147363896397768091
+[PASS] S475-6 live: gap-12 ladder slope log2 m_K ~ 2.056 K (the old 1.66 was a short-range fluke)
+=== S476  sliding-height Q_k (horizonfree476)
+[PASS] S476-1 stored: on all 30 (relay, rho, k, H) rows, exact max <= run-conditioned transfer bound <= memoryless product
+[PASS] S476-2 stored: B32 horizon H = 18, k = 8: max Q = 0.502 (rho 1/2), 0.223 (rho 4/7)
+[PASS] S476-3 lethal: ghost relay B32P stays high and RISES with H (k = 8: 0.575 -> 0.858); never under the 0.8 bar
+[PASS] S476-4 stored: B32 sliding Q_8(H = 18) stays <= 0.51 at every start depth recorded
+=== S477  rho^4 shot bound, trunk split, calendar (rho4shot477)
+[PASS] S477-1 live: exact Z_d(rho^2), Z_d(rho^4) on the B32 tree, d = 0..9, match the stored C run (Z_1 = 5/64, 17/4096)
+[PASS] S477-2 stored: shot <= 2 (maxdev / g_j) / sqrt(N_d) at 774/774 points
+[PASS] S477-3 stored: B32 ball count grows x1.301/level (bound shrinks x0.877); ghost B32P slower (x1.001)
+[PASS] S477-4 stored: trunk cut at r0 = 4 leaves pooled deep sum|cross| = 1.001 shot units, worst point 3.405
+[PASS] S477-5 stored: age-j calendar is exact, period 8^j (age 5: 32768), phases sum to zero, all three relays
+=== S478  pre-seam zero-run caps and tau_m* (freecap8_478)
+[PASS] S478-1 live: proved size cap k_size(d) from the exact free-run ladder, d = 1..8: [1, 3, 5, 5, 8, 9, 10, 15]; matches stored d = 0..30
+[PASS] S478-2 live: exhaustive budget-tree walk W = 8..18 reproduces node counts and pre-seam caps {8: 2, 10: 2, 12: 3, 14: 4, 16: 6, 18: 6}
+[PASS] S478-3 stored: exhaustive cap is monotone in W, <= 8 through W = 28, and 16 at W = 46 (every input of weight <= 46)
+[PASS] S478-4 stored vs proved: no by-depth exhaustive cap exceeds the size cap k_size(d)
+[PASS] S478-5 stored: over ALL optimal inputs, m = 35..78, the longest pre-seam zero run is 10 (m = 58, 59); the old "<= 8" was a witness artifact
+[PASS] S478-6 live: the SAT witnesses for m = 81 (weight 50) and m = 82 (weight 51) are replayed: right weight, survive m free steps
+[PASS] S478-7 stored: independent certifier gives tau_79..82 = 50, 50, 50, 51 (UNSAT legs all OK), matching the archive incumbents
+[PASS] S478-8 honesty: the independent tau horizon is m = 82, not 86 (the run hit its start deadline before m = 83; recorded as a CAP line). m = 83..86 stay OPEN
+=== S479  F_K switch cube and ghost lattice (aperiodic479)
+[PASS] S479-1 live: F_K = r_0 + sum eps_j D_j mod 2^(3K-1), D_j = -(e7-e3) 8^j 9^-(j+1), K = 2..10, four relays; generators sum to -(e7-e3) mod 8^(K-1)
+[PASS] S479-2 live: ghost lattice identity 9^K u + C_w = 8^K u_K, u = y*_w mod 8^K, u_K = (9/8)^K (u - y*) + y*, on 2040/2040 words (K <= 8, four relays); y*_w in the hull
+[PASS] S479-3 live: overall min gap of F_K is exactly |e7 - e3| (4, 4, 12), achieved only by the two ghost shadows -e3, -e7 mod 2^(3K-1), K = 3..12
+[PASS] S479-4 live: initial-run law: a word opening with a equal letters (constant e) (a <= K - 1) has r + e = 0 mod 8^a and r + e >= 4 * 8^a, K <= 10
+[PASS] S479-5 live: letter-swap conjugacy y -> y + 4 maps F_K(+5,+9) onto F_K(+5,+1), K = 2..11
+[PASS] S479-6 lethal: B32P has min F_K = 7 (its positive ghost) for every K = 3..11; gap multisets differ from gap12 (the ghost moves r_0, not just the spacing)
+[PASS] S479-7 stored: bulk min-gap slope [1.457, 1.457, 1.438, 1.438] sits on the cube count log2(8/3) = 1.415, K <= 23
+=== LETHAL  mutated inputs must be caught
+[PASS] L-1 a cube shifted by 8^(K-1) is NOT F_K (the cube test can fail)
+[PASS] L-2 generators with the wrong 9-power fail the generator-sum identity
+[PASS] L-3 perturbed m_46 (minus 8, plus 2) does not survive 46 gap-12 steps
+[PASS] L-4 flipping one bit of the m = 81 witness kills it before 81 steps
+[PASS] L-5 budget walk distinguishes W = 12 from W = 14 (cap table is not a constant)
+[PASS] L-6 u off by one breaks the ghost lattice identity
+    (layer 2: 36/36)
+=== K6 Lock 5a  post-seam: lattice identity, switch refund, repulsion, floors
+[PASS] K6-5a-1 live: lattice identity 8^K y_K - 9^K y_0 = C_w on every class of F_K, K = 2..8 (254 classes, 0 bad)
+[PASS] K6-5a-2 live: ghost repulsion: the shadows of -5 and -9 are the only pair at gap |e7 - e3| = 4 in F_K (K = 3,5,7,9); both satisfy 9^K u + C_w = 8^K u exactly; every other gap > 4
+[PASS] K6-5a-3 live: switch-refund law v2(9^l u + (e'-e)/4) = 3*(next run) on every switch of every start < 2^16 (2732 switches, 0 bad)
+[PASS] K6-5a-4 live: the same law on the (+5, +17) relay over every gap-12 ladder record K = 8..46 (549 switches)
+[PASS] K6-5a-5 live: K = 44 B32 floor m_44 = 377116958760730747068258043 free-runs >= 44 steps, m_44 - 8 (same letter class) does not, ladder non-decreasing K = 1..44
+[PASS] K6-5a-6 live: B32 ladder slope log2 m_K per K over K = 8..44 is 2.062 (the fair-coin count gives about 2; 475 explains it as three bits back per terminal zero digit)
+=== K6 Lock 5b  pre-seam: sliding height, shot noise, caps, tau horizon
+[PASS] K6-5b-1 stored 476: ghost B32P worst Q_8(v;H) at depth 8 climbs with H only: [0.15, 0.35, 0.51, 0.78, 0.83] (horizon artifact of 445 removed)
+[PASS] K6-5b-2 stored 476: honest B32 at H = 18, k = 8 stays < 0.55 (rho 1/2, max 0.502) and < 0.25 (rho 4/7, max 0.223) at every depth 0..10
+[PASS] K6-5b-3 stored 476 (the honest catch): at fixed H = 12 the B32 worst node drifts up with depth (0.03 -> 0.21 -> 0.45): depth-uniformity stays OPEN
+[PASS] K6-5b-4 live exact: B32 squared-tilt ball count N_d = Z_d(rho^2)^2 / Z_d(rho^4) grows x1.491 per level on average over d = 3..9 (rho 1/2; single steps [2.95, 0.73, 2.79, 0.93, 1.53, 1.3], lumpy): the shot bound 2*(dev/g)/sqrt(N_d) shrinks
+[PASS] K6-5b-5 stored 477: shot <= rho^4 bound on all 774 stored rows
+[PASS] K6-5b-6 live: proved size cap k_max(d) = max{k : m_k <= floor((9/8)^d (8^d + 8)) - 9} rebuilt from the exact ladder, = stored d = 0..30
+[PASS] K6-5b-7 stored 478 exhaustive: pre-seam zero runs <= 8 for weight <= 28, <= 16 at weight 46, cap/W in [0.33, 0.37] for W >= 30
+[PASS] K6-5b-8 stored + live replay 478: tau_m* independently certified for m = 79..82 (50, 50, 50, 51), witnesses survive and weigh in; independent horizon is m = 82
+[PASS] K6-5b-9 flag: tau_m* for m = 83..86 rests on the archive certifier alone (478 ran out of its time cap): Key 6.0 quotes 1..86 with the 83..86 caveat
+=== K6 flags  side tracks that finished between 480 and 499
+[PASS] K6-F1 stored 482: weight floor 52 on the #406 chain: 9323/9323 open cells certified
+[PASS] K6-F2 stored 483: shadow-ray floor: no power 2^n (n > 8) on the ray with fewer than 18 zeros below its top trit
+[PASS] K6-F3 stored 485: below 10^12 only 65537 and 1492993 are deep-board primes; live: both have 2-clock dividing 2^9*3^6, p = 1 mod 1024, and 2^10 divides the 3-clock
+=== K6 lethal mutations
+[PASS] K6-L1 C_w off by one breaks the lattice identity
+[PASS] K6-L2 a refund law shifted by one bit is rejected on 25 switches below 4096
+[PASS] K6-L3 the ghost table fed into the honest-machine bar (< 0.55) fails it
+[PASS] K6-L4 deleting the lowest set digit of the m = 82 witness kills it before 82 steps
+[PASS] K6-L5 m_44 + 8^10 does not free-run 44 steps (the floor is a point, not a band)
+    (layers 1-3: 112/112)
+=== K61 Lock 5a upgrades (505-511)
+[PASS] K61-5a-1 live: exact ladder to K = 62: m_61 = 5122056372146909755252812384025269783 (~2^121.95) and m_62 = 7995474003067681779651750205920293111 (~2^122.59) free-run exactly 61 / 62 steps; m_61 - 8^10 does not; every y < m_63 coasts <= 62
+[PASS] K61-5a-2 live: ladder slope log2 m_K per K over K = 20..61 is 1.9972; ladder non-decreasing K = 1..61
+[PASS] K61-5a-3 stored 510: the 2^36-candidate forward certifier gives K_max(36) = 56 (every y < 2^108 coasts <= 55) and matches the join on 20/20 K
+[PASS] K61-5a-4 live: 3-adic mirror cube: exactly 2^n residues y mod 9^n admit n integer backward steps (n = 1..4); each backward step is automatically free
+[PASS] K61-5a-5 live: carry-relay identity (S_t - r)/8^t = -9^(-t)(y_t + 5) mod 2^60 on 469 steps (40 random runs + the records K = 10..30)
+[PASS] K61-5a-6 stored 511: hull census b odd <= 999, |x| <= 50,000: 30 eternal rationals on B32, all in [-9, -5], all eventually periodic, periodic denominators | 9^p - 8^p; outsiders die by step 16
+[PASS] K61-5a-7 live: -117/17 is a free period-2 point inside the hull (two free steps return it; 17 = 9^2 - 8^2)
+[PASS] K61-5a-8 stored 511: all-s coupled run floor log2(y0+9) >= 2 + alpha(K - 2/3)/((1 + alpha/3)^(s+1) - 1) holds on all 399 exact m_K(<= s), K <= 28; tight at s = 0
+[PASS] K61-5a-9 live: the floor holds on every record K = 20..61 at its own switch count, and its slope at s = 17 is 0.1002 > 0.1 bits/step (positive for every s)
+[PASS] K61-5a-10 stored 511: anti-periodic-shadow theorem 8^(K0+l) < 9^(K0+p)(N+9) on 34764 periodic windows of records K = 1..60, 0 violations
+[PASS] K61-5a-11 live: m_22 shadows a 6-letter block for l = 18 steps; T > 0, 8^19 | T, and 8^19 < 9^7 (N + 9)
+=== K61 Lock 5b upgrades (509, 512)
+[PASS] K61-5b-1 stored 509: horizon-free identity Z_(d+k) = sum_v x^(S_v) M_k(z_v mod 2^(3k-1), phase) exact as polynomials (150/150 per machine)
+[PASS] K61-5b-2 live: M_2(u) has period exactly 2^(3k-1) = 32 in u (16 is not a period), B32 phase 9
+[PASS] K61-5b-3 stored 512 (exact rationals): occupancy separator pi_30^(rho^2)(F_4) = 0.0029 / 0.0034 (B32) vs 0.687 / 0.571 (B32P): >= 167x
+[PASS] K61-5b-4 stored 512: k = 1 shell certificates 25/27 (rho 4/7) and 21/27 (rho 1/2) reproduce 509
+[PASS] K61-5b-5 stored 512: 32-cell profile certificates close k = 2, 3, 4 (26/26, 25/25, 24/24) on B32 at both tilts; 0 deep B32P certs at k = 4; 0 false certs anywhere
+[PASS] K61-5b-6 stored 512: bridge: every F_r image z >= m_r, z <= 9^d + 8(9/8)^d - 9, so pi_d(F_r) = 0 for r > r_max(d) (d <= 30)
+[PASS] K61-5b-7 stored 512: drain recursion Z_(d+1)(F_r) = Z_d(F_(r+1)) + I_(d+1)(F_r) and its telescoped ladder exact as integer polynomials on every machine
+[PASS] K61-5b-8 live: the drain recursion on a fresh depth-11 tree, B32 and B32P, every d < 11 and r < 8 (as multisets of popcount sums)
+[PASS] K61-5b-9 stored 512: injection constant over the whole triangle d <= 30, r <= 39: B32 3.94 (rho 1/2) vs B32P 1.9e+22 (one landing on the eternal cell 7)
+=== K61 companion flags (505, 506) and per-build verifier files
+[PASS] K61-F1 stored 505: H_max(24) = 275; conservation ints(w + 1) = nodes(w) on every weight 1..23; 185,802,869,624 weight-24 integers
+[PASS] K61-F2 live: six-bit weight 3 has exactly the 22 census values with c < 48 (largest 4785157); stored 506 closes it over all exponents (40/40)
+[PASS] K61-V-505 stored halfk24close_505: verify505: 18/18 PASS
+[PASS] K61-V-506 stored sixbitclose_506: verify506: 40/40 PASS
+[PASS] K61-V-508 stored cubemitm508: verify508: 20 PASS, 0 FAIL
+[PASS] K61-V-509 stored multistepneff509: verify509: 21 PASS, 0 FAIL
+[PASS] K61-V-510 stored hypercarry510: verify510: 23 PASS, 0 FAIL
+[PASS] K61-V-511 stored hullseries511: verify511: 26 PASS, 0 FAIL
+[PASS] K61-V-512 stored occupancylock512: verify512: 27 PASS, 0 FAIL
+=== K61 lethal mutations
+[PASS] K61-L1 B32P: 7 free-runs 200 steps on the all-L' word with 0 switches; the s = 0 floor (y + 9 >= 8^K) fails at K = 2: the proof needs y + e7 > 0, and 7 - 7 = 0
+[PASS] K61-L2 B32P: the ghost has N = -9 < 0 and the shadow integer T is exactly 0 (K0 < 12, p = 1, 2): the anti-shadow theorem has nothing to bite
+[PASS] K61-L3 m_61 + 2^121 and m_61 - 4 (same residue mod 4) both fail before 61 steps: the K = 61 floor is a point
+[PASS] K61-L4 the census's longest outsider -20209751/427 dies after exactly 16 free steps
+[PASS] K61-L5 the ghost occupancy table fed into the honest-machine bar pi_30(F_4) < 0.01 fails it
+[PASS] K61-L6 carry-relay identity with the ghost offset 5 replaced by 6 fails at t = 0
+[PASS] K61-L7 swapping the B32P injection constant in for B32 blows the telescoped bound by > 10^6
+=== Scoreboard  Key 1.0 .. Key 6.1 on the seven-lock scale (strict = PROVED only; workshop = 1/2 per finite certificate)
+   Key 1.0      locks 1-4 0/4  5a 0   5b 0   6 0    strict 0/7  workshop 0/7   raw carry count, separates nothing
+   Key 2-naive  locks 1-4 1/4  5a 0   5b 0   6 0    strict 1/7  workshop 1/7   thinness 2^m vs q^m, sees only C1
+   Key 2D       locks 1-4 3/4  5a 0   5b 0   6 0    strict 3/7  workshop 3/7   two-time norm, fails C2
+   Key 2.0      locks 1-4 4/4  5a 0   5b 0   6 0    strict 4/7  workshop 4/7   carry tax: all four controls
+   Key 3.0-3.3  locks 1-4 4/4  5a 0   5b 1/2 6 0    strict 4/7  workshop 4.5/7   wave track: tilted tree, landing tables, golden window
+   Key 3.4      locks 1-4 4/4  5a 1/2 5b 0   6 0    strict 4/7  workshop 4.5/7   operator track: digit supply, nilpotency radius, free-run ladder
+   Key 4.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1/2  strict 4/7  workshop 5.5/7   weld of 3.x + 3.4 + post-seam identity
+   Key 5.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   sign-quadrant law PROVED
+   Key 6.0      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   exact parts sharpened; both open sentences still open
+   Key 6.1      locks 1-4 4/4  5a 1/2 5b 1/2 6 1    strict 5/7  workshop 6/7   all-s floor, anti-shadow, drain recursion PROVED; hull lemma and uniform injection still open
+[PASS] K61-SCORE Key 6.1 scores strict 5/7, workshop 6/7: the same as Key 6.0. 511 and 512 prove new sentences inside 5a and 5b, but neither closes an all-K / all-d sentence
+[PASS] K61-TIME referee CPU time 0.77 s < 1.5 s (wall 0.42 s; the rest is network-mount reads)
+[PASS] K61-H harness294 --selftest
+[PASS] K61-N-KEY6_1_SPEC.md namescan411 KEY6_1_SPEC.md: 0 hits
+[PASS] K61-N-build513.md namescan411 build513.md: 0 hits
+
+KEY 6.1 ARENA: 153/153 passed

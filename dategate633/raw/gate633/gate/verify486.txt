@@ -1,0 +1,34 @@
+[PASS] 457 regression STEP 4096: 147456 cells, 84880 killed by 65537, 18 joint 
+[PASS] 457 regression STEP 512: 1064960 cells, 611752 killed, 453208 stage-1, 107 joint 
+[PASS] E1: all 107 scout cells die after 480 + 97*414721 + 23041 after 97 + 414721: 7 cells (10 lift-tuple pairs); after 23041: 0 cells (0 states)
+[PASS] E1: STEP 128 sample (4,210,688 cells, 421 joint) all die 
+[PASS] E1 full stage A: 536,887,296 cells, 33,056 joint, 1,572 after 97 + 414721, 3 states after 23041 
+[PASS] E1 full stage A: the 3 last states (one triple, three cells) all fail mod 241 (independent Python) 
+[PASS] E1 refine file: ALL DEAD 
+[PASS] independent Python pipeline (MITM, 160/480 lift, 27^3 refine) agrees on every STEP-512 cell that reaches refine 7 cells
+[PASS] controls: 4/4 planted five-free-exponent stage A solutions survive every stage with their own state 
+[PASS] lethal control: plant 4 with E shifted by 2^200 (same cell) dies in the sieve PLANT joint multisets mod 32: 0
+[PASS] controls: 2/2 planted two-trit, four-free-exponent (T = 24) solutions survive with their own state 
+[PASS] a = 0 stage E (all bits <= 23): exactly the 6 census a = 0 hits of 457 [739, 811, 2191, 2215, 8749, 4785157]
+[PASS] a = 0 stages A and B: 0 joint cells 
+[PASS] a = 0 stages C, D: every surviving state lies in a slice that contains 4,785,157 (2^2, 2^10, 2^16 fixed) ['F2_10_16', 'F2_10_16_19', 'F2_10_16_22']
+[PASS] ghost kill: 384/384 ghost states dead at primes whose 3-clock has 2-part >= 2^21 
+[PASS] pins on all 22 census hits: odd count {0,3} (a >= 1) / {1,4} (a = 0); a, b, c odd when a >= 1 and g >= 3 
+[PASS] stage B (a >= 1, g <= 17, four free >= 18): 17 slices; only g = 10 leaves 3 states (one triple), and the refiner kills it 17 slices
+[PASS] stage B g = 10 triple genuinely survives prime 241 (so the extra primes were needed) 
+18/18 PASS
+/mnt/project-files/sixbit480_486/scripts/sieve486.c: In function ‘main’:
+/mnt/project-files/sixbit480_486/scripts/sieve486.c:145:37: warning: ‘__builtin___snprintf_chk’ output may be truncated before the last format character [-Wformat-truncation=]
+  145 |       snprintf(TAG, sizeof TAG, "%s ", tag); job(); } return 0; }
+      |                                     ^
+In file included from /usr/include/stdio.h:980,
+                 from /mnt/project-files/sixbit480_486/scripts/sieve486.c:18:
+In function ‘snprintf’,
+    inlined from ‘main’ at /mnt/project-files/sixbit480_486/scripts/sieve486.c:145:7:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin___snprintf_chk’ output between 2 and 65 bytes into a destination of size 64
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~

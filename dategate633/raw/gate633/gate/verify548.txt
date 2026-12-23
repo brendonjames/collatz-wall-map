@@ -1,0 +1,17 @@
+[PASS] streamjoin548.c compiles (into /tmp); 527's streamjoin527.c in the archive is untouched
+[PASS] live K = 12 run reproduces 487 / 527 exactly: 230,815,080 -> 3,362,414 -> 0
+[PASS] CTRL_plant1_K10.txt: the planted quadruple passes all three lenses and every count equals 527's plant run
+[PASS] CTRL_plant2_K12.txt: the planted quadruple passes all three lenses and every count equals 527's plant run
+[PASS] live plant (5, 8, 41, 100 | 12, 14, 17) at K = 10 survives every lens
+[PASS] K = 14 reproduces 487 / 527 exactly (14,771,998,052 -> 214,426,198 -> 48): ('14771998052', '214426198', '48')
+[PASS] the 48 K = 14 survivors are the same (a, c, b, d) set as 527's
+[PASS] K = 16 chunks 0..6 equal 527's chunk lines field for field (7/7)
+[PASS] K = 16: 64 / 64 chunks finished (buckets 0..32767 when all 64)
+[PASS] K = 16: 1944 three-lens survivors over the finished chunks, all 1944 printed
+[PASS] every K = 16 survivor's printed x = 3^a + 3^c + 3^b + 3^d mod 65537 * 641 * 6700417 recomputes exactly
+[PASS] E2: all 1944 K = 16 survivors die to the 480-wheel lenses 97 * 414721 * 23041
+[PASS] E2 lethal: 30/30 genuine small identities pass the 480-wheel test
+[PASS] the 641 lens is a per-offset bit mask on the stored residue mod 641 and J3 is a hash, as described in build548.md
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build548.md: 0 hits
+[PASS] no .pyc in threebitw4_close548

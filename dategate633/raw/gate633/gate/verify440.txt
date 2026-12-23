@@ -1,0 +1,11 @@
+[PASS] P0 live rerun reproduces raw/P0_splits.txt
+[PASS] P0: rational split triples all below 0.67
+[PASS] E1: floor 12.34 at (301994, 190537)
+[PASS] E1: 97^2 at L = 12079, Q = 3.568
+[PASS] E1b live rerun reproduces the gap-only table
+[PASS] E2 live: 1,395 seeds, lifting 0 failures, 7^2 on the 251/13 lap
+[PASS] lethal controls C1-C4
+[PASS] harness294 selftest
+[PASS] namescan411 on build440.md
+
+9/9 checks passed

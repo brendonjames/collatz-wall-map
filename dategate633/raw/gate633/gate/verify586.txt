@@ -1,0 +1,31 @@
+PASS  wmin586.c = a one-line build-586 marker + dip70_72_547/scripts/wmin547.c (rest identical)
+PASS  wmin586.c compiles (inside /tmp/b586_v)
+PASS  n = 73: 8 units REFUTED; ledger covers all 138 first terms 1603..1740 exactly once and its node sum equals the run total; unit count 1741 (fresh Python) matches the engine
+PASS  n = 73: ten-unit witness re-sums exactly: 1 + (10 units) = 2^73 (so w_min(2^73) <= 11)
+PASS  n = 73: 9-unit ledger is consistent: 145 of 145 first terms dug to the bottom with no witness, all inside 1596..1740, no duplicates; verdict REFUTED
+PASS  n = 74: 8 units REFUTED; ledger covers all 140 first terms 1648..1787 exactly once and its node sum equals the run total; unit count 1788 (fresh Python) matches the engine
+PASS  n = 74: ten-unit witness re-sums exactly: 1 + (10 units) = 2^74 (so w_min(2^74) <= 11)
+PASS  n = 74: 9-unit ledger is consistent: 30 of 147 first terms dug to the bottom with no witness, all inside 1641..1787, no duplicates; verdict OPEN (capped)
+PASS  n = 75: 8 units REFUTED; ledger covers all 142 first terms 1694..1835 exactly once and its node sum equals the run total; unit count 1836 (fresh Python) matches the engine
+PASS  n = 75: ten-unit witness re-sums exactly: 1 + (10 units) = 2^75 (so w_min(2^75) <= 11)
+PASS  n = 75: 9-unit ledger is consistent: 41 of 149 first terms dug to the bottom with no witness, all inside 1687..1835, no duplicates; verdict OPEN (capped)
+PASS  n = 76: 8 units REFUTED; ledger covers all 143 first terms 1741..1883 exactly once and its node sum equals the run total; unit count 1884 (fresh Python) matches the engine
+PASS  n = 76: ten-unit witness re-sums exactly: 1 + (10 units) = 2^76 (so w_min(2^76) <= 11)
+PASS  n = 76: 9-unit ledger is consistent: 17 of 151 first terms dug to the bottom with no witness, all inside 1733..1883, no duplicates; verdict OPEN (capped)
+PASS  live: a fresh n = 73, 8-unit run gives REFUTED with exactly the archived node count (the dig is deterministic)
+PASS  live regression and lethal control at n = 53: honest table (2^12 3^6) gives 7 refuted + an 8-unit witness that re-sums; the 2^16 3^8 table raised by one wrongly refutes 8 (control fires; on the small table the raised costs still let a witness through)
+PASS  n = 73 nine units: the resumed run says REFUTED with 45 first terms carried over; all 145 ledger entries sum exactly to its two node totals (36153805310 + 60725815258)
+PASS  dip table: w_min(2^73) = 11 (nine refuted, ten-unit witness); for n = 74, 75, 76 nine units stay OPEN (capped), so each is 10 or 11
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build586.md: 0 hits
+PASS  namescan411 raw/E1_n73_76.txt: 0 hits
+PASS  namescan411 raw/E1_n73_tasks.txt: 0 hits
+PASS  namescan411 raw/E1_n74_tasks.txt: 0 hits
+PASS  namescan411 raw/E1_n75_tasks.txt: 0 hits
+PASS  namescan411 raw/E1_n76_tasks.txt: 0 hits
+PASS  namescan411 raw/E2_n73_k9_resume.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 30 PASS, 0 FAIL

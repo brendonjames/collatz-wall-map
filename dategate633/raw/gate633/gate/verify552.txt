@@ -1,0 +1,25 @@
+[PASS] P0.1 chart equivalence on 206,000 starts, last-step formula and B32 monotonicity: 0 / 0 / 0 failures; ghosts constant
+[PASS] P0.2 shift-divisibility: 1409 kernel vectors on finite runs, identity/divisibility/size/Lambda failures all 0, valuation exactly 3L on 734 (sharp)
+[PASS] P0.3 H0: factorization both ways, W0-elimination, V0 word law, inf-norm >= 8 (813,596 exhaustive vectors, 0 hits), pigeonhole b* found 40/40
+[PASS] P0.4 C(9/8) = 1 on 500 random alpha; full-rank windows force a long V0 direction 60/60
+[PASS] P0.5 ghosts (B32P 7, B32 -9 and -5): tilde Lambda = 0 on every kernel vector, window rank <= 1, windows not distinct
+[PASS] fresh: shift-divisibility on 942 exact nullspace vectors of 60 lifted finite runs (independent nullspace code): failures 0
+[PASS] fresh: on 40 words with independent window sums, g_0 is outside the span of the V0 constraints (exact rank goes up by one): 40/40
+[PASS] fresh: no nonzero b in [-7,7]^6 (m = 5, 11,390,624 vectors) has B(8/9) = 0
+[PASS] fresh: C(9/8) = 1 for 200 random rational alpha
+[PASS] crossover: theta_0 = ln(9/8)/ln 8 = 0.056642, and 3 theta - log2(9/8) changes sign exactly there
+[PASS] E1: identity on 100% of reduced kernel vectors of every record K = 20..72 and every (m, L): 536,739 vectors, failures 0
+[PASS] E1: best log2(H*/mu) over all records and pairs is -5.15 < 0
+[PASS] fresh vacancy (exact integers, no reduction): on every record K = 20..72, every (m, L) with run length >= m+L+2 has either 8^(m+L+1) < (N+9) 9^m (so H* < 1) or a zero kernel: True
+[PASS] E2: 200 long words (m = 50..250, five families, theta 0.06..0.20), every kernel certified exact
+[PASS] E2: on all 196 full-rank-window words the V0 basis has a vector of l1 >= 9^L (the theorem's forced long direction)
+[PASS] E2: the V0 hypothesis (every basis vector below 8^L) holds on no full-rank-window word
+[PASS] C4 B32P ghost y = 7: identity and divisibility exact, tilde Lambda = 0 on every kernel vector, window rank 1, windows repeat
+[PASS] C3 ghosts y = -9 and y = -5: same (window rank 1 / 0)
+[PASS] C2 TWIN98 (positive, eternal, strictly increasing; three seeds): identity and divisibility hold on all 1170 kernel vectors
+[PASS] C2 TWIN98: its windows are full rank, tilde Lambda is nonzero somewhere on K, and the theorem stays consistent because V0 is forced long (a vector of l1 >= 9^L/4)
+[PASS] B52 (U chart, 8U' = 25U - 68 eps): identity and divisibility exact on its record run
+[PASS] harness294 blindspot selftest (C1 4/2 relay, 5x+1, B5 and the other controls) passes
+[PASS] name scan of build552.md: CLEAN (0 hits)
+[PASS] no .pyc or __pycache__ inside twoplace552/
+TOTAL 24 PASS, 0 FAIL

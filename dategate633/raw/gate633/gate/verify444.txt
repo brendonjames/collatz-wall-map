@@ -1,0 +1,14 @@
+[PASS] P0 live: name audit over 36 new reports, 0 hits
+[PASS] E1 recorded: core gate 383 / 383
+[PASS] E1 recorded: extended 338 / 338; master 721 / 721
+[PASS] E1 live: seven Volume 4 suites 230 / 230
+[PASS] E1 live: Key 3.0-3.3 verifiers 27 + 30 + 30 + 29 = 116
+[PASS] E1 live: key4_arena 37 / 37 (warm run)
+[PASS] fault injection: a doctored 12/13 is read as a failure
+[PASS] fault injection: a planted eponym is caught by the scanner
+[PASS] E2: MASTER_BRIEF_278_444 written with section 9; 278_410 still on disk
+[PASS] E2: LOOTBOX_444 has its five boxes
+[PASS] harness294 selftest
+[PASS] archive safety: no bytecode cache newer than the start of the mill
+
+12/12 checks passed

@@ -1,0 +1,15 @@
+[PASS] V1: k = 1..5 multipliers and argmax / argmin states identical to twocopy601/raw/kstep_c.txt (both machines)
+[PASS] V2: k = 6 argmax / argmin re-walked over 64 leaves (both machines) match exactly; 400/400 random states inside [m_6, M_6]
+[PASS] V3: theta*_6 recomputed from the numerators: B32 0.493410 (< 1/2), B32P 0.391547
+[PASS] V4a: brute force over every state: one-digit counts k = 1, 2: B32 64, 440; B32P 64, 168
+[PASS] V4b: fresh exact lifting: B32 [64, 440, 2736, 15408, 64944, 51896, 0] (empty at k = 7, so for every k >= 7), B32P [64, 168, 0]; equals the stored runs
+[PASS] V5: all 12 in-stratum witness words re-walked with exact integers (lengths [7, 7, 63, 63, 509, 509, 4092, 4092, 32763, 32763, 262139, 262139]): first switch at step 1 / 2 as claimed, every window lands on one digit
+[PASS] V6: stratum reach counts mod 8^m, m = 1..4, every depth up to 14, both strata, both machines: brute force equals the stored C tables
+[PASS] V7a: every recorded beam state up to k = 9 re-walked exactly reproduces its energy; B32 k = 10 state > 6.9997
+[PASS] V7b: monotone theorem E_k(parent) <= max over children of E_(k-1): 300 fresh random states, both machines, k = 2..6
+[PASS] V8: character groups (odd, h = 4, {2, 6}) of E(1 | d), E(2 | d) at d = 20, 37 recomputed with complex characters: agree with the stored exact values to 1e-12
+[PASS] F1: planted fault: M_6 numerator lowered by 1 -> the argmax re-walk rejects it
+[PASS] F2: planted fault: switch 508 of the k = 3 stratum-1 witness flipped (the last switch alone keeps the window one-digit; the next one back does not) -> the one-digit check rejects it
+[PASS] F3: planted fault: a claimed one-digit state at k = 7 -> the fresh lifting finds none
+[PASS] F4: planted fault: theta*_6 computed with m_6 replaced by M_6 -> no longer 0.49341
+TOTAL 14 PASS, 0 FAIL  (311 s)

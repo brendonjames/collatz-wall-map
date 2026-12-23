@@ -1,0 +1,5 @@
+[PASS] K75-L1 the m = 7 lattice cap raised to 0.80: kappa is no longer set by the m >= 10 piece and the assembly rejects it
+[PASS] K75-L2 a seventh o = 1 line 70 = 1 + 1 + 9 + 81 = 2 + 4 + 64 planted (the trits sum to 92): count and re-sum reject it
+[PASS] K75-L3 a one-digit window state claimed at k = 7: the lifting law and the exact counts reject it
+[PASS] K75-L4 the k = 6 numerator M_6 lowered by 1: the live 64-leaf argmax re-walk rejects it
+FAULT TEST: 4/4 planted faults caught

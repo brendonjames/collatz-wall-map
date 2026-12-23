@@ -1,0 +1,19 @@
+PASS K = 18 rerun of the engine reproduces raw/P0_regress_K18.txt byte for byte (wall time aside)
+PASS P0 rerun reproduces raw/P0.txt
+PASS P0 rerun reproduces the run list raw/E1_runlist.txt
+PASS partition: 1,818 completed + 2,437 remaining = 4,255 roots, disjoint, 0 missing, 0 duplicates
+PASS K = 18 regression: rows and T-histograms equal 464 and 387 for w = 1..18
+PASS E1: K = 24 run with no deadline completed every listed root (2,437 of 2,437), no ABORT, no SKIPPED : K 24 split 8 tasks 4255 completed 2437 listed 2437 listed_completed 2437 deadline 0 wall 1846.6
+PASS E1: one TASK line per listed root, exactly the 2,437 listed roots; the other 1,818 are NOTRUN and are exactly 493's completed set
+PASS E1: every interval fast path that could not decide fell back to the exact five-limb walk (counts reported) : leaf fallbacks 3252 (fast two-level subtrees: exact fallbacks of two-level subtrees 36723)
+PASS E2 rerun reproduces raw/E2_certificate.txt
+PASS E2: rows w = 1..23 of the glued tree equal 464 exactly, histograms too
+PASS E2: total w23 ints = 61,934,488,325 and total w24 ints = 185,802,869,624 (= 464 w23 nodes)
+PASS the global weight-24 champion re-walks in exact rationals to T = 275, and is a legal tree member : [0, 2, 4, 5, 24, 37, 61, 70, 75, 90, 93, 106, 115, 121, 126, 159, 164, 179, 201, 211, 213, 216, 218, 222]
+PASS every weight-24 integer with T >= 268 is accounted for (histogram count equals the re-walked witnesses) : {275: 1}
+PASS E2 verdict line
+PASS independent exact Python tree (Fractions) at K = 12 equals the engine per root on 10 roots (5 from 493's completed set, 5 from 505's) : mismatches 0
+PASS lethal: dropping one root from the 505 slice breaks w24 conservation
+PASS lethal: moving the champion's last bit by one changes its exact T
+PASS lethal: a doctored 493 list (one completed root swapped for a duplicate of a skipped one) fails the partition test
+verify505: 18/18 PASS

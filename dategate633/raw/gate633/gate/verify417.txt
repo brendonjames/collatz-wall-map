@@ -1,0 +1,20 @@
+[PASS] s_min = tau* on m = 1..30
+[PASS] s_min(86) = 53 and M(52) = 85
+[PASS] M(w) non-decreasing, M(1) = 0, M(2) = 1, M(10) = 10, M(20) = 26, M(40) = 62
+[PASS] slope rises: 1.60 -> 1.92 steps per bit
+[PASS] controls: B32P 7, TWIN98 2^k, B5 37-cycle all eternal at bounded weight
+[PASS] single-letter run law floor(v/3): 0 exceptions below 2^20
+[PASS] brief ceiling refuted: y = 23 runs 3 free steps against a ceiling of 1
+[PASS] brief ceiling violated by 2340 of 16384 residues below 2^16
+[PASS] fresh: m_K has exactly K free steps and m_K - 4 ... smaller y never does (K <= 12 brute)
+[PASS] m_34 = 344787631477960103675 runs >= 34 free steps (big-integer re-run)
+[PASS] m_K >= 2^(1.5K) for all K <= 34
+[PASS] ladder slope 2.0 +- 0.05
+[PASS] brute force below 2^22 reproduces the ladder
+[PASS] B32P control: m_K = 7 for K >= 2
+[PASS] zero-forced share = 4^-k exactly for k = 1..8 at both phases
+[PASS] mean cheapest weight per step falls 1.00 -> 0.79 (d0 = 0) over k = 1..8
+[PASS] worst residue pays <= k nonzero digits and at least half of k... max nonzero(8) = 6 or 7
+[PASS] namescan build417.md: 0 hits
+
+18/18 checks passed

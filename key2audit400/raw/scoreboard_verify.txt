@@ -1,7 +1,7 @@
 [ok] S01 C1: 4^k has base-4 digits in {0,1} for k <= 300, so tau_m*(C1) = S2(4^k) = 1 for every m (PROVED: 4^k = 1 followed by zeros)
       -> tau* = 1 forever; a key must call C1 bounded, and it does  (0.00s)
 [ok] S02 C1: the 4/2 ring x -> (4x + 0)/2 has exactly 2 prefixes per length (digit 0 forced after step 0), n <= 16
-      -> collapse: every digit after the first is 0  (0.10s)
+      -> collapse: every digit after the first is 0  (0.12s)
 [ok] S03 C2 TWIN98: every z >= 4 strictly increases (9z + d >= 9z - 3 > 8z), so every z0 >= 4 is eternal (PROVED); checked z0 = 4..5000, 200 steps
       -> all eternal and increasing  (0.18s)
 [ok] S04 C2 TWIN98: z0 = 2^k (k = 2..60, S2 = 1) runs 1000 steps with no tuning of any bit above bit 0; tau_m*(TWIN98) = 1 for all m
@@ -35,7 +35,7 @@
 [ok] S18 #406: no 8 < n <= 30000 has 2^n in C3 (low-trit filter mod 3^60, then full digits); 371 floor wt3 >= 46 (imported, COMPUTER-ASSISTED)
       -> none  (0.01s)
 [ok] S19 #406 live tree: classes n mod 2*3^(m-1) whose low m trits of 2^n are in {0,1}: exactly 2^(m-1) of the 2*3^(m-1) classes (m <= 14): the same 2-child law as the relays, one level shifted
-      -> counts [1, 2, 4, 8, 16, 32]... 2^(m-1)  (3.49s)
+      -> counts [1, 2, 4, 8, 16, 32]... 2^(m-1)  (3.75s)
 [ok] S20 3x+1 strict cone: every x0 < 2^60, x0 >= 2, S2 <= 3 drops below x0 within 1242 steps (spot of 345: S2 <= 12 => drop within 1242, imported)
       -> worst drop time 7; with 345: tau_m* >= 13 for m >= 1242  (0.01s)
 [ok] S21 half tube: even cores 2^B ride B free zeros (weight 1 survives B steps), so the raw tax is 1 forever; the odd-core tax s_min^odd = 1, 2, 3, 4 first at m = 1, 4, 10, 22 (355, imported)
@@ -46,4 +46,4 @@
       -> C1: tau* 1 (bounded) | C2: tau* 1 (bounded) | C3: tau* 3m-1 (unbounded) | C4: tau* 2 (bounded)  (0.00s)
 [ok] S24 Key 1 / Key 2-naive / Key 2.0 separation count on C1..C4 (from P0 and S01..S13): 0 / 1 / 4
       -> Key 1: 0/4, Key 2-naive: 1/4, Key 2.0: 4/4  (0.00s)
-24/24 checks passed in 3.9s
+24/24 checks passed in 4.2s
