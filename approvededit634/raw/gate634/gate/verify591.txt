@@ -1,0 +1,24 @@
+PASS  every SAT witness word in the log (1) obeys the coin rule, has weight <= K and its input free-runs >= m (fresh big integers from the log text)
+PASS  upper side of tau_89: a weight-55 word of length 89 whose input free-runs 89 levels exists (tau_89 <= 55)
+PASS  the log holds exactly one (89, 54) result line and it says found no with all 262136/262136 cones, resumed from 152962
+PASS  the (89, 54) checkpoint starts with tau92push565's checkpoint byte for byte (5,676,742 bytes, 152,962 lines): the resume repeated and dropped nothing
+PASS  the (89, 54) checkpoint covers every cone index 0..262135 exactly once (the union of finished cones is the whole tree)
+PASS  node accounting: log total 399,472,527,788 = sum over cone lines 399,472,265,652 + 262,136 frontier roots
+PASS  all cone checkpoints: 355,933 lines, file name matches (m, K) on every line, each index once, indices < frontier size, 565 prefixes kept
+PASS  base from tau92push565: certified tau_87 = tau_88 = 54, 54 <= tau_89 <= 55, floor 54
+PASS  bounds chain: lower bounds non-decreasing in m, every lower <= upper
+PASS  certified: tau_89 = 55 (lower 55 from the full (89, 54) exhaustion, upper 55 from the witness); floor tau_d* >= 55 for d >= 89
+PASS  "found no" at (89, 54) is backed by a complete checkpoint (262136/262136)
+PASS  open run (90, 55) is tagged OPEN, no rung claimed for m = 90 beyond its bounds, checkpoint holds 87588/262137 cones
+PASS  freecap591.c = freecap565.c verbatim below a one-line marker inside the opening comment (every code line identical)
+PASS  run_tau591.py = one marker line + run_tau565.py verbatim
+PASS  fresh Python branch-and-bound tau_1..14 = [2, 4, 4, 6, 6, 8, 8, 9, 10, 10, 11, 11, 12, 13] = archived table
+PASS  prefix check: the first 88 digits of the tau_89 witness survive 88 levels with weight <= 55 (consistent with tau_88 = 54)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build591.md: 0 hits
+PASS  namescan411 raw/B.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 23 PASS, 0 FAIL

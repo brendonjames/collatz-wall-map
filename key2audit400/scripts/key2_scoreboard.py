@@ -3,11 +3,12 @@ Key 2.0 = (pinned cylinders, past shadow, carry tax).  tau_m(omega) = min S2 (or
 tau_m* = min over live cylinders.  The verdict a key must give: bounded tau* <=> a positive eternal point exists (where one does).
 Systems: C1 base 4 / 4:2; C2 TWIN98 and the full 3/2 relay; C3 the ghost cylinders -5, -9; C4 B5 and 5x+1 (floor and strict cones);
 targets: B32 pinned relay, 3x+1 cone, 3/2 half tube (odd core), #406 (2^n in C3)."""
-import sys, time, json, random
+import os, sys, time, json, random
 sys.dont_write_bytecode = True
-sys.path.insert(0, '/mnt/project-files/key2audit400/scripts')
+HERE = os.path.dirname(os.path.abspath(__file__))   # edited 2026-12-23 (Build 634): own folder, was the fixed shop path
+sys.path.insert(0, HERE)
 from lib400 import S2, S3, b32, b5, full_b5, tc, cylinders
-RAW = '/mnt/project-files/key2audit400/raw'
+RAW = os.path.join(os.path.dirname(HERE), 'raw')
 CHECKS = []
 def check(tag, title):
     def deco(f): CHECKS.append((tag, title, f)); return f
@@ -247,5 +248,6 @@ if __name__ == '__main__':
     lines = []
     def out(s): print(s, flush=True); lines.append(s)
     good = verify(out)
-    open(f'{RAW}/scoreboard_verify.txt', 'w').write('\n'.join(lines) + '\n')
+    if '--write-log' in sys.argv:   # edited 2026-12-23 (Build 634): a check run no longer rewrites the archived log
+        open(f'{RAW}/scoreboard_verify.txt', 'w').write('\n'.join(lines) + '\n')
     sys.exit(0 if good else 1)

@@ -1,0 +1,26 @@
+PASS  sieve582.c is 550's sieve verbatim and compiles fresh
+PASS  pin g in {1, 2}: the 2-part of 3^b + 3^c is 2 or 4 (brute force b <= c < 40)
+PASS  mod 3 pin: seven bits with #odd in {2, 5} sum to 0 mod 3 (b >= 1), with #odd in {0, 3, 6} to 1 mod 3 (b = 0); brute force over parity patterns
+PASS  slice coverage recomputed: stages A, B, C have [2, 43, 441] slices (b >= 1) and [2, 43, 441] (b = 0); every legal (g, fixed bits) slice is present
+PASS  verdicts: b >= 1 stages A, B leave 0 states past 241; stage C leaves 384 state lines, all in slice F2_10_16; the b = 0 pass leaves 0 at A, B, C
+PASS  live re-run from a fresh compile: stage A (b >= 1), the exact box, and the b = 0 passes A, B, C reproduce the stored lines exactly
+PASS  independent census with no pins: 1 + 3^b + 3^c with 8 one-bits, every b <= c <= 60: [6571, 19685, 19765, 59779, 590491, 1594405]; equals the box
+PASS  ghost anatomy: all 384 stage C state lines, read with their free residues as plain exponents, add up exactly to 2^2 + 2^10 + 2^16 + (free) = 3^7 + 3^14; the 64 trit pairs are (7, 14) mod 2^16 but never exactly (7, 14): each trit is shifted by a multiple of 2^16, which no lock with a 3-clock 2-part <= 2^16 can see
+PASS  cheap teeth on the ghosts (record): 0 of 192 distinct states die; the 3 genuine plants keep a tuple at every prime used and the 3 nudged plants die, so the teeth are sound but blind to these ghosts
+PASS  lethal control, live: planted exact identities with 6, 4 and 6 free bits >= 24 come out of 241 with their own state (3/3); nudged by 2^300 they die (3/3)
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build582.md: 0 hits
+PASS  namescan411 raw/E1_a0_branch.txt: 0 hits
+PASS  namescan411 raw/E1_a0_branch_b0.txt: 0 hits
+PASS  namescan411 raw/E1_a0_states_A.txt: 0 hits
+PASS  namescan411 raw/E1_a0_states_A_b0.txt: 0 hits
+PASS  namescan411 raw/E1_a0_states_B.txt: 0 hits
+PASS  namescan411 raw/E1_a0_states_B_b0.txt: 0 hits
+PASS  namescan411 raw/E1_a0_states_C.txt: 0 hits
+PASS  namescan411 raw/E1_a0_states_C_b0.txt: 0 hits
+PASS  namescan411 raw/E2_teeth_C.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 25 PASS, 0 FAIL

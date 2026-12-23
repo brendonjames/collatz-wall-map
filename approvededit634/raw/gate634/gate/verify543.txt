@@ -1,0 +1,20 @@
+[PASS] V1 all 33 earlier briefs (278-294 .. 278-507) are byte-identical to their hashes in the 542 gate snapshot
+[PASS] V2 the new brief carries the whole 278-504 brief verbatim (sections 0-11), its title line excepted
+[PASS] V3 section 12 has one catalog entry per build, 505 through 543, in order  (39 entries)
+[PASS] V4 the where-table lists 505-543, and every folder exists in the archive
+[PASS] V5 the gate numbers in the brief are the gate's own (inner.json), and no placeholder is left  (2,996/2,996, 135 suites)
+[PASS] V6 every catalog entry quotes its build's own verifier count, and every one of those verifiers is all-PASS  (38/38)
+[PASS] V7 the loot box has the five boxes in order
+[PASS] V8 the loot box is about two pages (<= 1,300 words) and quotes the gate total  (899 words)
+[PASS] V9 P0 name scan: every .md/.tex in 505-543 and the new brief, 0 hits  (files scanned: 52)
+[PASS] V10 lethal: the same scanner catches two planted eponyms in a copy of the loot box
+[PASS] V11 git audit: verdict READY, 0 files above 95 MB, 0 .pyc; commands are printed, not run (no .git in the project)
+[PASS] V12 the Zenodo v3 manifest re-hashes clean (files outside this folder), and names both DOIs and the author  (53 files; bad [])
+[PASS] V13 lethal: a manifest line with one flipped hex digit fails the re-hash
+[PASS] V14 WRITEUPS_505_543.md: contents 505-543, and each buildNNN.md verbatim, in order  (39 reports, 386,434 chars)
+[PASS] V15 the only new file outside 514-543 since the gate snapshot is harness294/MASTER_BRIEF_278_543.md  (['MASTER_BRIEF_278_543.md'])
+[PASS] V16 harness294 blindspot selftest passed
+[PASS] V17 namescan411 CLI on build543.md, LOOTBOX_543.md and the brief: 0 hits
+[PASS] V18 no bytecode in lootbox543/
+
+verify543: 18 PASS, 0 FAIL

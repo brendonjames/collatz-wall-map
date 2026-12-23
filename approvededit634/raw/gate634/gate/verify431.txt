@@ -1,0 +1,10 @@
+[PASS] C1: replica W=256: 146/146 levels identical to 408
+[PASS] C1: replica W=1024: 146/146 levels identical to 408
+[PASS] C1 live: W=256 rerun to K=60 identical
+[PASS] P0: 12,045 children; 5.322 reproduced; Hmean R2 0.8172
+[PASS] E1: L(150) 23,203 @W32768 (slope 161.0); Hmean steers worse at W1024
+[PASS] E2: verify345 ALL OK on 127 new floors
+[PASS] harness294 selftest
+[PASS] namescan411 on build431.md
+
+8/8 checks passed

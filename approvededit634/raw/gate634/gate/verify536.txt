@@ -1,0 +1,18 @@
+[PASS] P0: the chain bound makes 0 false prunes over all 15,937,680 (node, s) pairs of the exact K = 16 tree
+[PASS] P0 lethal: the fitted gain bound (493 style) makes 286 false prunes and its record hunt hides a deeper leaf 208 times
+[PASS] P0: a record hunt at weight 16 with the chain bound walks only 2.35% of the leaves
+[PASS] P0 regression: the integer-only Python tree equals 505's C engine on every row w = 1..16 (ints, nodes, H)
+[PASS] P0: fresh rerun at K = 11, chain bound again 0 false prunes
+K 24: beam L = 275; witness bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 213 216 218 222; popcount 24; exact Fraction walk T = 275; every prefix outlives its next bit: True
+K 25: beam L = 279; witness bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 213 216 218 222 273; popcount 25; exact Fraction walk T = 279; every prefix outlives its next bit: True
+K 26: beam L = 285; witness bits 0 2 4 5 24 37 61 70 75 90 93 106 115 121 126 159 164 179 201 211 213 216 218 222 268 270; popcount 26; exact Fraction walk T = 285; every prefix outlives its next bit: True
+[PASS] E1: beam W = 32,768 weight-25 incumbent L_inc(25) = 279, re-walked in exact Fractions, a genuine tree member
+[PASS] E1: the same beam reproduces the proved H_max(24) = 275 witness
+[PASS] lethal: moving the witness's top bit from 273 to 272 changes its T
+[PASS] E2: capped stem run (700 s start-deadline, 4 threads): 422 of 672 stem roots complete, TASK lines sum to the weight-25 row (50,190,734,470), no depth abort
+[PASS] E2: the champions' own root 0 2 4 5 24 37 61 70 exhausted at K = 25: its subtree maximum is exactly 279 (the beam witness)
+[PASS] E2: the 422 other stem roots top out at 252
+[PASS] E2: covered share of the weight-25 tree 0.0909 (of 557,408,600,212 = 505's weight-24 node count)
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build536.md: 0 hits
+[PASS] no .pyc in halfk25stem_536 and none written into the read-only deps (0 pre-existing archive .pyc)

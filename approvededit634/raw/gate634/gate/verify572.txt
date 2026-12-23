@@ -1,0 +1,17 @@
+PASS  survivors of t W-tests = projected cube C_t, 2^t distinct residues (brute force, t = 1..5)
+PASS  B52 W-chart: survivors of t tests are exactly 2^t residues mod 8^t (t = 1..5); TWIN98-type all-legal relay: all 8^t residues survive
+PASS  discrepancy identity: exact count = main term + exponential-phase sum (t = 2..4, 45 random windows, max deviation 2.7e-12)
+PASS  variance identity: pair sum form = Fourier form (t = 4, four window lengths N <= q/2, max deviation 2.6e-12)
+PASS  exact variance ratios recomputed by a fresh pair sum at (t, k) = (6, 10), (8, 16), (8, 21), (9, 22) = stored Fractions
+PASS  B32 t = 10 at N = 2^28 has Var/mean > 4 (sub-random variance is not universal) and t = 12 at N = q/8 has Var/mean < 0.1
+PASS  Fourier peak |Chat_t(q/8)|^2 = 4^(t-1) |1 + e(-7/8)|^2 = (2 + sqrt 2)/4 4^t: g_0 = -9^-1 = 7 mod 8 and g_j = 0 mod 8 for j >= 1 (t = 2..12)
+PASS  records K <= 9: m_K is the first nonzero corner of C_(K-1) in the W chart (fresh scan below m_K)
+PASS  record audit range log2 m_K - 2K in [-6.27, 2.83] over K = 2..80, recomputed
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build572.md: 0 hits
+PASS  namescan411 raw/A.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 16 PASS, 0 FAIL

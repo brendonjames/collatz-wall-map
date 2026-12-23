@@ -1,0 +1,19 @@
+[PASS] wmin547.c is a marked copy of 531 (task log, resume, M2 off, bitset BFS); wmin531.c in the archive is untouched
+[PASS] wmin547.c compiles (into /tmp)
+[PASS] P0: queue BFS and bitset BFS give byte-identical cost tables (fnv64) on 3 archived builds, up to M = 2^14 3^7
+[PASS] P0 live: at n = 53, M = 2^12 3^6 the two BFS builds agree (fnv64 f884505304b24c1f)
+[PASS] P0 live: n = 53 gives 7 units refuted, an 8-unit witness that re-sums to 2^53
+[PASS] regression with the 2^16 3^8 table: n = 53, 61, 62, 63, 64 give exactly the archived outcomes of 442 / 461 / 490 / 531
+[PASS] every regression witness re-sums to 2^n in big integers (5)
+[PASS] lethal: an unsound table (every nonzero M1 cost + 1) falsely refutes 8 units at n = 53, where a witness exists
+[PASS] bench n = 69, k = 8: the 2^14 3^7 table reproduces 531's node count 1,379,211,920; bigger tables cut it to 928368405 and 720024398
+[PASS] E1: n = 69, k = 9 REFUTED (45233502874 nodes): no 9 units sum to 2^69 - 1
+[PASS] E1: the task log lists 137 distinct first terms whose node counts add up to the REFUTED total exactly
+[PASS] E1: a 10-unit witness at n = 69 re-sums to 2^69, so w_min(2^69) = 11 exactly
+[PASS] w_min(2^70) <= 10: a 9-unit witness at n = 70 re-sums to 2^70; with E1 the dip 11 -> 10 at n = 69 -> 70 is certified
+[PASS] E2: 8 units REFUTED at n = 65 (REFUTED), 66 (REFUTED), 67 (REFUTED), 68 (REFUTED), 70 (REFUTED), 72 (REFUTED)
+[PASS] E2: the 6 nine-unit witnesses re-sum to 2^n, so w_min(2^n) = 10 at each of n = 65..68, 70, 72
+[PASS] E2: n = 71, k = 9: CAPPED with 56 first terms finished (resumable); the ten-unit witness re-sums to 2^71
+[PASS] harness294 blindspot selftest passed
+[PASS] namescan411 on build547.md: 0 hits
+[PASS] no .pyc anywhere in dip70_72_547

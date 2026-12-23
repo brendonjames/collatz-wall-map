@@ -1,0 +1,30 @@
+[PASS] k = 2: every reverse-carry family folds to (3^e - 1)/2 exactly 1 families
+[PASS] k = 2: token window spread 1 < 6 = min pairwise gcd of the 8 moduli 
+[PASS] k = 3: every reverse-carry family folds to (3^e - 1)/2 exactly 2 families
+[PASS] k = 3: token window spread 2 < 6 = min pairwise gcd of the 8 moduli 
+[PASS] k = 4: every reverse-carry family folds to (3^e - 1)/2 exactly 3 families
+[PASS] k = 4: token window spread 3 < 6 = min pairwise gcd of the 8 moduli 
+[PASS] k = 5: every reverse-carry family folds to (3^e - 1)/2 exactly 5 families
+[PASS] k = 5: token window spread 4 < 6 = min pairwise gcd of the 8 moduli 
+[PASS] k = 6: every reverse-carry family folds to (3^e - 1)/2 exactly 7 families
+[PASS] k = 6: token window spread 5 < 6 = min pairwise gcd of the 8 moduli 
+[PASS] min pairwise gcd of the 8 shadow moduli is 6; lcm 393120 
+[PASS] k = 7 breaks the one-residue lemma (spread 6 reachable) 
+[PASS] cone s = 4: 0 off-ray survivors at L = 72, 144; survivors == reverse-carry families of k = 4 3 families
+[PASS] cone s = 5: 0 off-ray survivors at L = 72, 144; survivors == reverse-carry families of k = 5 5 families
+[PASS] cone s = 6: 0 off-ray survivors at L = 72, 144; survivors == reverse-carry families of k = 6 7 families
+[PASS] cone s = 4 regression vs 399 archived survivors 
+[PASS] archived full cone s = 5, 6: all 8 moduli, 0 off-ray, identical survivor lists 
+[PASS] sieve families == reverse-carry families k = 5, 6 (t = 512) 12
+[PASS] a >= 1: every lifted tuple of all 12 families dies 7995392
+[PASS] sieve families == reverse-carry families k = 5, 6 (t = 0) 12
+[PASS] lethal control a = 0: exactly one survivor in each of the 12 families (the exact lift u = r mod CLK) 
+[PASS] tail: 36/36 classes dead at stage 36 => 432/432 
+[PASS] 422 archived tail residues: base count and kills equal this build class representative (j mod 36), plus the 422 report class-0 base 12,682,504 in its report 12 archived residues
+[PASS] equivalence: full engine on j = 37, 145 reproduces class-1 representative base and kills; j = 72 reproduces class 0 
+[PASS] lethal control: 4/4 planted c != 1 twelve-zero tail solutions ALIVE through the stage-36-only engine 
+[PASS] plant exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 52), 12 zeros, first zero >= 23 
+[PASS] plant exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 78), 12 zeros, first zero >= 23 
+[PASS] plant exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 56), 12 zeros, first zero >= 23 
+[PASS] plant exact identity c 2^(n+1) + 1 + 2 sum 3^z = 3^D (D = 66), 12 zeros, first zero >= 23 
+TOTAL 29/29

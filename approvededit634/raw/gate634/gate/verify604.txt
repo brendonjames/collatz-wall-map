@@ -1,0 +1,19 @@
+PASS B32 t = 3..8: the corner set built by running the tests equals the generator cube, and every stored sum_k N_k^2, E_X[N^2], off matches a plain pair loop
+PASS valuation law: corners congruent mod 8^m are at circular distance >= 8^m (t = 3..8, every m), so they enter neither kernel
+PASS A.json: the part of off from pairs with v_2(a - b) >= 3m is 0 at every (t, m), all three machines
+PASS ghost-pair law re-derived for t = 3..8: off = -2(1 - 8^-m) at every m with 8^m <= g2(t)
+PASS ghost pair: W = q - 1 and W = 0 are both corners at every t = 3..8 (adjacent on the circle)
+PASS frequency form (all h = h' mod J) reproduces sum_k N_k^2 at t = 4, m = 2 (|err| = 7.0e-13)
+PASS TWIN98 control: every residue survives, off = 0 and both variances are 0 at every (t, m)
+PASS B52 control: the identity and the valuation law hold verbatim (machine-blind), and B52 has aligned Var/mean > 4 somewhere (no sub-random theorem)
+PASS fault 1: a planted extra corner at W = q - 2, next to the ghost W = q - 1, changes the off-diagonal value (the pair sums see it)
+PASS fault 2: a stored off value nudged by 1/8 is caught by the plain pair loop
+PASS C1 + 5x+1: harness294 blindspot selftest passes
+PASS C4 5x+1: 13 lies on a genuine positive cycle
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5, -9 fixed by B32 (they are the ghost pair W = 0, W = -1 of the law above); C4 B32P: 7 fixed
+PASS namescan411 build604.md: 0 hits
+PASS namescan411 raw/A.txt: 0 hits
+PASS namescan411 raw/B.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 18 PASS, 0 FAIL

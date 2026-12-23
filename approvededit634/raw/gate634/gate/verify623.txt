@@ -1,0 +1,18 @@
+PASS  all 11 rows at r = 8 (o = 0..8, any, mod3) are PROVED for all even n >= n0: {'0': 16, '1': 16, '2': 16, '3': 16, '4': 16, '5': 16, '6': 16, '7': 16, '8': 16, 'any': 10, 'mod3': 16}
+PASS  each stored polynomial reproduces the stored automaton counts at every even n from n0 to 40
+PASS  independent brute force over every multiset of 8 exponents at n = 8, 10, 12 equals the automaton counts in all 11 rows (any: {8: 257, 10: 1025, 12: 4097})
+PASS  mirror law o <-> 8 - o: identical polynomials and starts (v -> 2v shifts every exponent by one and flips each parity, a bijection of reach sets)
+PASS  mod3 row uses o in {0, 3, 6} (1 + (8 - o) - o = 9 - 2o = 0 mod 3) and any uses all nine counts
+PASS  R(16) for every row is at most 65537 (reach inside the 65537 ring); any, o = 4 and mod3 fill the whole ring at n = 16
+PASS  live re-proof of row any from a fresh run (machine rebuilt, minimised, window re-checked): same K, same start, same polynomial
+PASS  PLANT 1: one polynomial coefficient nudged by 1 no longer matches the automaton counts
+PASS  PLANT 2: a brute count one short at n = 10 is caught by the cross-check
+PASS  PLANT 3: a swapped row breaks the mirror law
+PASS  C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS  C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS  C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS  C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS  namescan411 build623.md: 0 hits
+PASS  namescan411 raw/E1_reach8.txt: 0 hits
+PASS  no .pyc / __pycache__ inside this build folder
+TOTAL 17 PASS, 0 FAIL

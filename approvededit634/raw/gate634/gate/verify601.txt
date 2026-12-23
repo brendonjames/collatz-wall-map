@@ -1,0 +1,38 @@
+PASS machine B32 k = 1: fresh DP over all 8 states gives exactly the C max and min
+PASS machine B32 k = 2: fresh DP over all 512 states gives exactly the C max and min
+PASS machine B32 k = 3: fresh DP over all 32768 states gives exactly the C max and min
+PASS machine B32 k = 4: the C argmax / argmin states evaluate exactly to M_k / m_k, and 300 random states lie between them
+PASS machine B32 k = 5: the C argmax / argmin states evaluate exactly to M_k / m_k, and 300 random states lie between them
+PASS machine B32P k = 1: fresh DP over all 8 states gives exactly the C max and min
+PASS machine B32P k = 2: fresh DP over all 512 states gives exactly the C max and min
+PASS machine B32P k = 3: fresh DP over all 32768 states gives exactly the C max and min
+PASS machine B32P k = 4: the C argmax / argmin states evaluate exactly to M_k / m_k, and 300 random states lie between them
+PASS machine B32P k = 5: the C argmax / argmin states evaluate exactly to M_k / m_k, and 300 random states lie between them
+PASS 10-step weights of 400 true integer carries lie between m_5^2 and M_5^2 (block composition)
+PASS B32 theta = 31/50, k = 1: every stratum weight <= x^c(s0) * block bound, Z_d >= lower bound, tail share <= bound, d = 10..37
+PASS B32 theta = 14/25, k = 5: every stratum weight <= x^c(s0) * block bound, Z_d >= lower bound, tail share <= bound, d = 10..37
+PASS B32P theta = 31/50, k = 1: every stratum weight <= x^c(s0) * block bound, Z_d >= lower bound, tail share <= bound, d = 10..37
+PASS B32P theta = 21/50, k = 5: every stratum weight <= x^c(s0) * block bound, Z_d >= lower bound, tail share <= bound, d = 10..37
+PASS B32 k = 1: crossover (ln M - ln m)/(3 ln(1/x) + ln M) = 0.61492 matches the report (0.61492)
+PASS B32 k = 5: crossover (ln M - ln m)/(3 ln(1/x) + ln M) = 0.54384 matches the report (0.54384)
+PASS B32P k = 1: crossover (ln M - ln m)/(3 ln(1/x) + ln M) = 0.47604 matches the report (0.47604)
+PASS B32P k = 5: crossover (ln M - ln m)/(3 ln(1/x) + ln M) = 0.40410 matches the report (0.4041)
+PASS B32 k = 1: M_1 = 1 + x and m_1 = x^2 (1 + x) exactly
+PASS two-copy identity: the full double sum over stratum pairs equals E_d exactly at every d = 4..37, both machines
+PASS B.json self + cross equals the recomputed E_d at every d, both machines
+PASS B32: the C total matches the exact table X(1,2 | d) at every d = 4..34 (max rel. error 4.0e-16 < 1e-12), and the printed 7-digit split sums back to it within 1.8e-07 of the gross (< 1e-6)
+PASS B32P: the C total matches the exact table X(1,2 | d) at every d = 4..34 (max rel. error 3.8e-16 < 1e-12), and the printed 7-digit split sums back to it within 2.8e-07 of the gross (< 1e-6)
+PASS exact brute-force pair enumeration (d = 6, 8, 10, 11, both machines) reproduces every printed piece of the C split to its 7 printed digits
+PASS fault 1: a 1% lowered M_3 is caught by the fresh all-state DP
+PASS fault 2: one extra corner in the d = 20 table breaks the stored E_d
+PASS fault 3: swapping two entries of the C first-disagreement split is caught by brute force
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5, -9 fixed by B32; C4 B32P: 7 is a positive fixed point
+PASS C4 B32P: the cross term cannot rescue B32P: E_d > 3 at every d = 16..37 (s0 = 1 holds the mass)
+PASS namescan411 build601.md: 0 hits
+PASS namescan411 raw/A.txt: 0 hits
+PASS namescan411 raw/B.txt: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 37 PASS, 0 FAIL

@@ -1,0 +1,12 @@
+[PASS] E1: the one-parameter scan reproduces 430's exact forbidden list up to 3000 (136 values) 136 vs 136
+[PASS] P0 reduction: the full multi-window detour equals the one-parameter detour (R0 = 3r/2, mu = 3/2) at all 78 one-positions q < 400 0 disagreements
+[PASS] CONTROL (lethal): dropping the fresh windows breaks the reduction 
+[PASS] E1 lifetime law: exact trees on I_L for L = 1..150 give max lifetime L + 3 or L + 4 (the theorem says <= L + 4) 
+[PASS] E1 breaking point: the undershoot at q = 3344 crosses at offset 19 > 17 (exact) J - q = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 19]
+[PASS] E1 self-similarity: offsets <= 400 that no detour can produce are exactly {2} and (forbidden gaps <= 399) + 1 [2, 13, 16, 50, 53, 67, 120, 162]...
+[PASS] E1 two-neighbour rule: 0 disagreements with the exact scan 
+[PASS] E1 rule: zero runs of exactly 11 and 14 are never covered (share 0.0000), and those are offsets 13, 16 
+[PASS] E2: eta in (0, 1) dies at the first passage of 2/3 (all tested) 
+[PASS] E2: the lift construction gives a >= 64-step survivor for all 333 odd B <= 999 
+[PASS] E2: independent Fraction recheck of the lift construction (B = 5, 805, 997; 40 steps) 
+11/11 PASS

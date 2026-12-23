@@ -1,0 +1,28 @@
+PASS M.json: rows k = 1..14, step / recurrence / minimal order 2 / closed form in Q(sqrt 65) / regression vs 590 all recorded true
+PASS live: the 2x2 step (a, b) -> (70a + 112b, 8a + 29b) from (1, 0) re-derives all 14 stored rows and C_k = 3^(k-1)(a_k - b_k)
+PASS live: the 590 archive's eighth-moment class sums (k = 1..11) equal these rows
+PASS P.json: the per-depth constant kappa(d) is recorded for d = 10..40 and never increases (0.909686 -> 0.909677: the m = 2 piece sets it)
+PASS atlas: all 57 version-2.2 entries (statement + tag line) carried word for word
+PASS atlas: the 7 new entries each have a statement, a tag from PROVED / COMPUTER-ASSISTED only, an origin and a pointer
+PASS atlas: every reproduce pointer of the new entries exists in the archive
+PASS atlas: each new entry's pinned number appears in its origin build's own record (596 lifts, 597 D - 13, 598 w_min, 599 coverage, 600 roots, 595 step factor)
+PASS atlas: the freshness table gains the six rows of 595..600 and Chapter VI is rewritten for co-weight 12 (VI.9 now co-weight 13)
+PASS lootbox: 5 build rows (595..599), each count equal to that build's own verify.txt, all 0 FAIL
+PASS clean gate record: PASSED, real tree UNTOUCHED (0 bytes, 0 timestamps), 4/4 archive faults, comparer OK, Key 7.2 and Key 7.3 fault tests 4/4
+PASS lootbox: the clean-gate line is quoted from the gate record, and the score says strict 5/7, workshop 6/7 with no 6/7 claim
+PASS clean gate covered every per-build verifier 416..599 (extended tier + early + era stages) and the Key 7.3 referee in the core tier
+PASS live: the Key 7.3 fault test catches 4/4 (th45 cell flipped, hot-leaf node deleted, n = 76 ledger line dropped, octic a_10 + 1)
+PASS every build 595..599 passed its own exit gate (raw/exitgate.txt says GATE PASS)
+PASS /tmp: no scratch left from builds 595..600 ([])
+PASS namescan411 ATLAS_1_599.md: 0 hits
+PASS namescan411 LOOTBOX_600.md: 0 hits
+PASS fault 1: a lootbox count nudged by one no longer matches its verify.txt
+PASS fault 2: the eighth-moment row a_5 + 1 breaks the 2x2 step re-derivation
+PASS fault 3: an atlas entry tagged MEASURED would fail the tag test
+PASS C1 + 5x+1: harness294 blindspot selftest passes (its controls include the 4/2 relay and 5x+1)
+PASS C4 5x+1: 13 lies on a genuine positive cycle (13 -> ... -> 13 in 10 steps)
+PASS C2 TWIN98: 3 is a positive fixed point of the twin relay
+PASS C3 ghosts: -5 and -9 are fixed points of B32 (outside every positive object); C4 B32P: 7 is a positive fixed point
+PASS namescan411 build600.md: 0 hits
+PASS no .pyc / __pycache__ inside this build folder
+TOTAL 27 PASS, 0 FAIL

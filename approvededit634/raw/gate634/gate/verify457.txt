@@ -1,0 +1,14 @@
+[PASS] P0: 22 weight-3 values listed 
+[PASS] P0: every listed value is exact on both sides (big-int) 
+[PASS] independent Python census k <= 40: weight-3 list == C list restricted to k <= 40 22 values
+[PASS] independent census k <= 40: all genuine six-bit hits == C candidate file genuine hits at k <= 40 315 vs 315
+[PASS] P0 pins all OK 
+[PASS] numpy reach counts == C reach counts for all 6 primes {65537: 27905, 257: 257, 5: 5, 17: 17, 41: 41, 193: 193}
+[PASS] saturation: 65537 is the only prime short of full at 5 terms (27905 / 65537) 
+[PASS] control 196833: v mod p lies in every reach set 
+[PASS] control 196833: joint clock-32 tuple (5,6,7,16,17) hits v mod M with odd count 3 
+[PASS] lethal: a residue outside the 65537 reach exists and is refused by the filter first miss 315
+[PASS] lethal: the 65537 filter matches its reach fraction on the scout (0.4256 vs 27905/65537 = 0.4258) 
+[PASS] scout rerun STEP 4096 == archived file 
+[PASS] scout STEP 512 ledger: 1,064,960 cells, 453,208 stage-1, 107 joint 
+13/13 PASS

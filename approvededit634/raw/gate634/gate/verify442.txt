@@ -1,0 +1,15 @@
+[PASS] P0: gap formula == brute sorting; convergent sides exact
+[PASS] P0: certified floor 0.7842 log2 m (was 0.2974); 0.9497 past 2^64
+[PASS] P0: 3119 greedy steps all above the floor; the 4N overclaim is caught
+[PASS] E1 live: exact search n = 2..54 reproduces every archived verdict (n, k, witness/refuted)
+[PASS] E1: w_min = 9 exactly for n = 53, 55..60, 62
+[PASS] E1: w_min(2^61) = 10 exactly (8 units refuted, 9-unit witness)
+[PASS] E1: every witness sum-checked exactly
+[PASS] E1: n = 63, 64 need at least 9 terms (7 units refuted)
+[PASS] E2: lookahead 1400 vs 1527 at n = 2*10^4; 16.784 vs 16.000 bits/term at 10^5
+[PASS] E2 live: la2 at n = 1000, 5000 reproduced
+[PASS] lethal controls (6/6)
+[PASS] harness294 selftest
+[PASS] namescan411 on build442.md
+
+13/13 checks passed
