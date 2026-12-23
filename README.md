@@ -4,7 +4,7 @@ An open-source map of the mathematical obstructions blocking a proof of the **3x
 
 *Maintained by Brendon James Thomson, former Pure Mathematics PhD student at the University of Toronto.*
 
-**Current state: through Build 632.** The repository carries the full working archive from Build 278 on, with every build's report, scripts and raw output. Volumes 1–4 (Builds 97A–277) remain as the PDFs below. For a one-page read of where everything stands, start with [`paperclose632/CAPSTONE_SUMMARY_632.md`](paperclose632/CAPSTONE_SUMMARY_632.md). The latest clean gate (Build 630, over Builds 416–629) reads 6183/6184: the one red check flags a rewritten timing log in Build 400's folder, not a mathematical result, and is explained in [`milestone630/LOOTBOX_630.md`](milestone630/LOOTBOX_630.md).
+**Current state: through Build 633.** The repository carries the full working archive from Build 278 on, with every build's report, scripts and raw output. Volumes 1–4 (Builds 97A–277) remain as the PDFs below. For a one-page read of where everything stands, start with [`paperclose632/CAPSTONE_SUMMARY_632.md`](paperclose632/CAPSTONE_SUMMARY_632.md). The latest clean gate (Build 633, over Builds 416–632) passes at 6665/6667 with the archive untouched. The two missing checks are logged deviations from one restored timing log whose contents are right and whose date is not, explained in [`dategate633/build633.md`](dategate633/build633.md).
 
 ---
 
@@ -17,7 +17,7 @@ This repository does **not** accept full proof claims. We only accept:
 
 ---
 
-## The Wall Map (Builds 97A–632)
+## The Wall Map (Builds 97A–633)
 
 - **Volume 1 (Builds 97A–202):** [Shop Log & Statistical Graveyard](vol1-collatz-shop-log.pdf). The empirical lab log, the exact laws, and the six statistical traps that killed our false positives.
 - **Volume 2 (Builds 203–248):** [The Coupling Seam and the Minimal Core](vol2-coupling-seam-monograph.pdf). Formal structural obstructions, base-6 light-cone board dynamics, unconditional theorems, and the real half-circle shadow $Z$.
@@ -49,7 +49,7 @@ This repository does **not** accept full proof claims. We only accept:
   - $w_{\min}(2^n) = 11$ at $n = 74, 75, 76$ (Build 598, COMPUTER-ASSISTED);
   - the eighth moment in closed form (Build 600, PROVED);
   - Key 7.3 and the clean gate over Builds 416–599 (Build 600).
-- **Builds 601–632: the same layout, one folder per build.** The tour is [`milestone630/LOOTBOX_630.md`](milestone630/LOOTBOX_630.md), the reports for 601–630 are bundled in [`WRITEUPS_601_630.md`](WRITEUPS_601_630.md), and the current atlas is [`milestone630/ATLAS_1_629.md`](milestone630/ATLAS_1_629.md). The landmarks are:
+- **Builds 601–633: the same layout, one folder per build.** The tour is [`milestone630/LOOTBOX_630.md`](milestone630/LOOTBOX_630.md), the reports for 601–630 are bundled in [`WRITEUPS_601_630.md`](WRITEUPS_601_630.md), and the current atlas is [`milestone630/ATLAS_1_629.md`](milestone630/ATLAS_1_629.md). The landmarks are:
   - $H_{\max}(25) = 279$ over every odd integer of binary weight 25 (Builds 616–618, COMPUTER-ASSISTED);
   - $\tau_{90} = \tau_{91} = 56$ (Build 602, COMPUTER-ASSISTED);
   - no primitive cycle of $3x+1$ or $5x+1$ with $L \le 64$ (Build 624, COMPUTER-ASSISTED);
