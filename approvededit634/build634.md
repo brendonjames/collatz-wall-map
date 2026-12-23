@@ -24,7 +24,7 @@ The gate plants 633's faults again, plus a new one: the edited script with a sin
 ## The rest of the run
 
 - **Coverage:** 234 suites, with 633's own checker among them for the first time (13/13).
-- **The log stayed put.** The 230-check runner ran inside the gate, and the timing log isn't on the list of files the suites rewrote in the copy. It used to be.
+- **The log stays put.** The full 230-check runner, started inside the project folder, passes 230/230 and leaves the log alone, bytes and date. `scripts/verify634.py` runs that live. The gate's own list of files rewritten in its copy can't show this: the log and the script are both on it, because the planted faults change them and put them back.
 - **One retry, the same one as in 633.** 585's live stop-and-resume test read 23/24 while sharing the machine, then 24/24 when run alone. Both results are kept in `raw/gate634/gate/`.
 
 ## Still loose

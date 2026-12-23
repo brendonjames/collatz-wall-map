@@ -12,8 +12,8 @@ PASS Build 400: the kept original and the live script have the two SHA-256 value
 PASS Build 400: the edit touches the import line, the two path lines and the log write, and no check
 PASS Build 400: no fixed shop path is left in the script
 PASS live: the edited script passes 24/24 and leaves the archived log alone, bytes and date
-FAIL gate: the log is not among the files the suites rewrote in the copy
+PASS live: the whole 230-check runner passes, started inside the archive, and leaves the log alone, bytes and date
 PASS build634.md quotes the verdict line exactly
 PASS namescan411 build634.md: 0 hits
 PASS no .pyc in this folder
-TOTAL 17 PASS, 1 FAIL
+TOTAL 18 PASS, 0 FAIL
